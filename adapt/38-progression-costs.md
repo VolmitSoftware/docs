@@ -523,7 +523,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Shadow Decoy | Stop sneaking to spawn a decoy wearing your skin and equipment that pulls nearby mob aggression. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Sneak Speed | Sneak faster with each level - max level sneaks at full walk speed, the vanilla sneak-speed cap | 3 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8 | 20 | no |
 | Shadowmeld | Remain sneaking while Stealth reports you undetected to become invisible. Detection, acting, taking damage, or standing ends the meld. | 4 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17 | 53 | no |
-| Assassinate | While Stealth reports you undetected, strike eligible non-boss mobs for exactly their current health instead of synthetic overkill damage. | 4 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16, 21, 26 | 80 | no |
+| Assassinate | While Stealth reports you undetected, strike an eligible non-boss mob for your weapon's own damage times a multiplier, up to a cap. | 4 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16, 21, 26 | 80 | no |
 
 ### Swords
 

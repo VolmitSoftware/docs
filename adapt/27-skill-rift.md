@@ -2,12 +2,12 @@
 title: "Skill - Rift"
 description: "Rift XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-27T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Rift (`rift`) gains XP from teleporting, throwing ender pearls or eyes of ender, and fighting End creatures. Travelling through a nether portal, end portal, or end gateway pays `portalTripXp` at most once per `portalTripXpCooldown`; a chorus fruit teleport pays `chorusTeleportXp` at most once per `chorusTeleportXpCooldown`. Killing a shulker or endermite pays its maximum health times `shulkerKillMaxHealthXpMultiplier` or `endermiteKillMaxHealthXpMultiplier`. Mobs from spawners, spawn eggs, buckets, breeding, nether portals, or golem and snowman builds, summoned minions, grave mobs, and your own pets pay no kill XP. Its 13 adaptations add short teleports, recall points, bouncing pearls, lethal-hit escape, remote storage, linked containers, item collection, targeted pearls, enderman protection, anti-levitation, and resistance after ender items are used.
+Rift (`rift`) gains XP from teleporting, throwing ender pearls or eyes of ender, and fighting End creatures. Travelling through a nether portal, end portal, or end gateway pays `portalTripXp` at most once per `portalTripXpCooldown`; a chorus fruit teleport pays `chorusTeleportXp` at most once per `chorusTeleportXpCooldown`. Killing a shulker or endermite pays its maximum health times `shulkerKillMaxHealthXpMultiplier` or `endermiteKillMaxHealthXpMultiplier`. Mobs from spawners, trial spawners, spawn eggs, buckets, breeding, nether portals, or golem and snowman builds, summoned minions, grave mobs, and your own pets pay no kill XP. Its 13 adaptations add short teleports, recall points, bouncing pearls, lethal-hit escape, remote storage, linked containers, item collection, targeted pearls, enderman protection, anti-levitation, and resistance after ender items are used.
 
 ## Earning XP
 

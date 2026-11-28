@@ -2,7 +2,7 @@
 title: "Book Menus"
 description: "Serve the Adapt resource pack so vanilla clients get book menus"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-28T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-11-26T00:00:00.000Z
 
 On Paper, Purpur, Folia, and Spigot, Adapt builds a resource pack and offers it to players on the vanilla Java client. With the pack loaded, the Skills, skill, adaptation, and Mutate menus open as book pages in each skill's theme, with animated page art. Other Adapt menus open on a plain ledger page. A player who declines the pack, or whose client cannot load it, keeps the chest menus, unless `pack.required` is on.
 
-Settings are the `pack` keys in `adapt.toml`. The keys that build, host and schedule the pack apply on restart; `reofferAfterDecline`, the nudge, menu item, mod, prompt, `required` and `uiSounds` keys apply when the file is saved. What players see and click is in [Book menus for players](/adapt/55-book-menus-players).
+Settings are the `pack` keys in `adapt.toml`. The keys that build, host and schedule the pack apply on restart; `reofferAfterDecline`, the nudge, menu item, mod, prompt, `required`, `uiSounds` and `hud` keys apply when the file is saved. What players see and click is in [Book menus for players](/adapt/55-book-menus-players).
 
 ![Skills page of the book menus](/adapt-assets/book-menus/skills.png =520x)
 
@@ -96,7 +96,7 @@ Adapt reads the folder at start and whenever the pack content changes while the 
 |---|---|---|
 | `/adapt pack offer` | `adapt.pack` | Send the pack to yourself again, even after declining it |
 
-`adapt.pack` defaults to true. `/adapt pack` does not need `adapt.main`. `adapt.pack.optional`, false by default, keeps the pack optional for its holders while `pack.required` is on. Book pages need a client that reported Adapt's pack loaded, or any server pack in [merged mode](#merged-packs), so a pack the player installed by hand counts only with `pack.merged = true`.
+`adapt.pack` defaults to true. `adapt.pack.optional`, false by default, keeps the pack optional for its holders while `pack.required` is on. Book pages need a client that reported Adapt's pack loaded, or any server pack in [merged mode](#merged-packs), so a pack the player installed by hand counts only with `pack.merged = true`.
 
 `/adapt pack offer` replies with one of these:
 
@@ -125,6 +125,7 @@ Adapt reads the folder at start and whenever the pack content changes while the 
 | `pack.strongPrompt` | `true` | Shows the full prompt that describes the book menus. `false` shows only the `pack.promptKey` text |
 | `pack.required` | `false` | Sends the pack as required; declining it disconnects the player. See [Required pack](#required-pack) |
 | `pack.uiSounds` | `true` | Plays quiet page and click sounds in book menus. `effects.soundsEnabled` and the player's effects preference also mute them |
+| `pack.hud` | `"corner"` | Where players with the pack see skill XP, ability cooldowns and statuses: `corner`, `hotbar` or `off`. See [HUD](#hud). Another value logs a warning and uses `corner` |
 | `pack.handshakeWindowMillis` | `3000` | Milliseconds after joining that Adapt waits for the Adapt client mod before offering. Clamped to 0 to 60000 |
 | `pack.serve` | `true` | Serves the pack from Adapt's own HTTP listener when players cannot use the published copy. Ignored while `pack.externalUrl` is set |
 | `pack.bind` | `"0.0.0.0"` | Address the listener binds. `0.0.0.0` listens on every interface |
@@ -244,9 +245,23 @@ On Paper, Purpur, and Folia, Adapt reads the pack status the player joined with,
 
 ## Other server packs
 
-The pack changes one vanilla text: the Inventory label above the player's inventory is blank in every language, so players with the pack see no Inventory label in any container on the server.
+The pack replaces the vanilla text shader for the [corner HUD](#hud). It also changes one vanilla text: the Inventory label above the player's inventory is blank in every language, so players with the pack see no Inventory label in any container on the server.
 
 The client holds Adapt's pack next to the `server.properties` pack and packs that other plugins send.
+
+## HUD
+
+`pack.hud` sets what players with the pack see while they play:
+
+| Value | What players with the pack see |
+|---|---|
+| `corner` | Parchment rows in the top left of the screen, as with the Adapt client mod: one per skill earning XP, up to four, each with the skill's icon, the XP gained, its name, a progress bar and its level, then a row of ability cooldowns, up to five |
+| `hotbar` | One line of icons and bars above the hotbar |
+| `off` | The plain action bar text that players without the pack see |
+
+Short notices stay above the hotbar in every mode. Players without the pack always get the plain text.
+
+The corner rows are drawn by the pack's text shader, which replaces the vanilla text shader. When another server pack also replaces the text shader, only one of the two can apply: if the other pack's shader wins, players with both packs see no corner rows. Set `pack.hud = "hotbar"` on such a server; the hotbar line needs no shader.
 
 ## Addon skills
 

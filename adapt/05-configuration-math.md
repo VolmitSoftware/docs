@@ -2,7 +2,7 @@
 title: "Configuration Math"
 description: "XP multipliers, progression curves, knowledge, and ability power"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-27T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -35,7 +35,7 @@ Line freshness falls while that skill is used and recovers while it is idle.
 
 ## Provenance and novelty
 
-Placed blocks are stamped for `placedBlockTtlMillis` and pay no harvest XP while the stamp lasts. Provenance follows piston moves and falling blocks. Fluids poured from a bucket count as placed. Mobs from spawners, eggs, buckets, breeding and portals, and withers or golems players build, pay no kill or damage XP. A break stamps the position for `replaceDenyTtlMillis`. Re-placing there inside that window pays nothing. Bonemealed growth uses `bonemealTtlMillis` and pays `bonemealHarvestMultiplier`.
+Placed blocks are stamped for `placedBlockTtlMillis` and pay no harvest XP while the stamp lasts. Provenance follows piston moves and falling blocks. Fluids poured from a bucket count as placed. Mobs from spawners, trial spawners, eggs, buckets, breeding, portals and commands, and withers or golems players build, pay no kill or damage XP unless `rewardSpawnedMobKills` is true, which pays them like natural mobs. A break stamps the position for `replaceDenyTtlMillis`. Re-placing there inside that window pays nothing. Bonemealed growth uses `bonemealTtlMillis` and pays `bonemealHarvestMultiplier`.
 
 Novelty is three multipliers. Spatial repeats reset after `spatialCellTtlMillis` idle. Activity variety depends on the frequencies in recent reward history; a dominant repeated activity receives less than an evenly varied history. Stillness multiplies the award by `stillnessFloorMultiplier` after a continuous run spanning `stillnessWindowMillis` and at least `stillnessMinEvents` awards. Positional movement beyond `stillnessEpsilon` or a world change restarts the run; turning the camera does not.
 

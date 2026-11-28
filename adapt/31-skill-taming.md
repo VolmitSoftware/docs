@@ -2,7 +2,7 @@
 title: "Skill - Taming"
 description: "Taming XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-27T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -15,8 +15,8 @@ Its 14 adaptations improve pet health, damage, regeneration, targeting, recall, 
 
 - Taming an animal pays `tameSuccessXP` and counts toward `taming.tamed`.
 - Breeding pays `breedXp` and counts toward `taming.bred`. The same two parents pay again only after `breedPairCooldownMs`.
-- A tamed pet damaging an eligible target that is not from a spawner, egg, bucket, breeding or portal pays credited damage times `tameDamageXPMultiplier` and adds that credited damage to `taming.pet.damage`.
-- A mob killed by your pet pays `petKillXP` plus `petKillMaxHealthXpMultiplier` per point of its maximum health and counts toward `taming.pet.kills`. Mobs from spawners, eggs, buckets, breeding, or portals pay nothing. The credit only fires when no player is the mob's killer, and TragOul skeletal servants and Excavation grave mobs are excluded.
+- A tamed pet damaging an eligible target that is not from a spawner, trial spawner, egg, bucket, breeding or portal pays credited damage times `tameDamageXPMultiplier` and adds that credited damage to `taming.pet.damage`.
+- A mob killed by your pet pays `petKillXP` plus `petKillMaxHealthXpMultiplier` per point of its maximum health and counts toward `taming.pet.kills`. Mobs from spawners, trial spawners, eggs, buckets, breeding, or portals pay nothing. The credit only fires when no player is the mob's killer, and TragOul skeletal servants and Excavation grave mobs are excluded.
 
 Pet damage XP has a `cooldownDelay` millisecond cooldown. Tame and pet-kill XP have no cooldown.
 

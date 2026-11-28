@@ -2,13 +2,13 @@
 title: "Commands & Permissions"
 description: "Adapt command syntax, effects, and permission nodes"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-28T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 
-`/adapt` covers menus, progression, configuration, and player data. Command routes need `adapt.main`, except personal language selection, diagnostic reports, and `/adapt pack`.
+`/adapt` covers menus, progression, configuration, and player data. Each command needs only its own permission from the tables below; a player who holds it runs the command on every platform. `/adapt` alone lists the commands you may run, and tab completion and help pages offer only those.
 
 `/adapt language` opens the picker. `/adapt language update` checks the Adapt repository and merges changed translations into installed language files; it needs `adapt.configurator` or `volmit.language.admin`. Permissions and locales: [Localization](/adapt/07-localization) and [Languages](/languages).
 
@@ -85,7 +85,7 @@ These commands require `adapt.orphans` (default `op`) and run from a player or t
 
 | Command | Permission | Purpose |
 |---|---|---|
-| `/adapt golem roster` | `adapt.main` | Open your golem roster while Golemancy is enabled |
+| `/adapt golem roster` | None | Open your golem roster while Golemancy is enabled |
 | `/adapt golem returns` | Operator and `adapt.golemancy.admin` | List node-item returns awaiting delivery confirmation |
 | `/adapt golem returns id=<return-id> outcome=delivered\|missing` | Operator and `adapt.golemancy.admin` | Confirm a listed node return was delivered, or retry it after confirming it was not delivered |
 | `/adapt golem list [player]` | `adapt.golemancy.admin` | List a player's golems with their ids, states, and last known positions |
@@ -117,7 +117,7 @@ Most command permissions default to operators. `adapt.effects`, `adapt.mutate`, 
 
 | Permission | Purpose |
 |---|---|
-| `adapt.main` | Use `/adapt` |
+| `adapt.main` | Show the plugin version with `/adapt debug version` |
 | `adapt.language.self` | Choose or reset your Adapt language; also requires `volmit.language.self` |
 | `volmit.language.self` | Shared requirement for personal language selection |
 | `adapt.gui` | Open menus by command |

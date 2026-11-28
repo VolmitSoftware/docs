@@ -209,6 +209,8 @@ AbilityDamage.deal(target, 4D, player);
 
 `AbilityDamage.dealing()` is true on the thread that is dealing ability damage right now, for a damage handler of your own that must skip it.
 
+`AbilityDamage.fix(hit, amount)` turns a melee hit into an ability's fixed strike: the hit's damage becomes `amount`, the victim's armor and protection still apply, and from then on no adaptation reads the hit as a melee hit, so nothing adds to it or scales it. Call it from a `LOWEST` handler so every later priority sees the hit as fixed. Attack contexts skip a fixed hit on their own; a damage handler of your own that adds to or scales hits without an attack context checks `AbilityDamage.fixed(hit)` and leaves the hit alone when it is true.
+
 ## Minions
 
 `Minions` and `MinionKind` are experimental. A minion is an entity that fights or works for a player. Every adaptation treats a minion as friendly and pays no kill reward for it, Adapt's own minions and those of every registered `MinionKind` alike. A kind recognises its entities and names the owner, usually from data the summoning adaptation stored on the entity:

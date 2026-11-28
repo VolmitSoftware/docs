@@ -2,7 +2,7 @@
 title: "Skill - Swords"
 description: "Swords XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-27T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -331,7 +331,7 @@ Base damage XP and its damage milestones use final damage after mitigation, capp
 | Trigger | Award | Notes |
 |---------|-------|-------|
 | Damaging a valid living entity with a sword in the main hand | `damageXPMultiplier` times the damage dealt | Rate-limited by `cooldownDelay`. Hit, damage, critical, and heavy-hit milestones count only qualifying credited hits. Parrots and invalid targets are excluded. |
-| Killing with a sword in the main hand | `killXp` | Adds `sword.kills`. Mobs from spawners, spawn eggs, buckets, breeding, nether portals, or golem and snowman builds, summoned minions, grave mobs, and your own pets pay no kill XP. |
+| Killing with a sword in the main hand | `killXp` | Adds `sword.kills`. Mobs from spawners, trial spawners, spawn eggs, buckets, breeding, nether portals, or golem and snowman builds, summoned minions, grave mobs, and your own pets pay no kill XP. |
 
 A hit counts as critical for `sword.critical` when the attacker's fall distance is above 0 and the attacker is not on the ground. A hit counts as heavy for `sword.heavy.hits` when the event damage is above 8.
 

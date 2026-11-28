@@ -2,7 +2,7 @@
 title: "Upgrades - Unarmed"
 description: "Unarmed upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-27T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -15,7 +15,7 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Unarme
 
 3 levels · 13, 13 and 16 knowledge · Fuses Unarmed Power, Iron Fists, Glass Cannon, Sucker Punch and Battering Charge
 
-A bare-hand hit takes all three originals at their top levels, in their order: the damage is multiplied by 3.57 (Unarmed Power), then Glass Cannon's rule applies, then Iron Fists adds 3. With no armor worn Glass Cannon multiplies by 5.05 and adds 1.75; with armor worn the damage is cut by your armor value instead, but never drops below what it was. The total is then raised by 10%, 20% and 30% at levels 1, 2 and 3, so a full-strength naked punch deals about 25.1, 27.3 and 29.6, against about 22.8 from the three maxed originals.
+A bare-hand hit takes all three originals at their top levels, with Unarmed Power's and Glass Cannon's bonuses added together on the fist: Unarmed Power adds 2.57 times the fist, Glass Cannon adds what its rule raises the fist by, then Iron Fists adds 3. With no armor worn Glass Cannon's rule multiplies the fist by 3.05 and adds 1.75; with armor worn the fist is cut by your armor value instead, but Glass Cannon never takes damage away. The total is then raised by 10%, 20% and 30% at levels 1, 2 and 3, so a full-strength naked punch deals about 11.4, 12.4 and 13.5, against about 10.4 from the three maxed originals.
 
 A bare-hand hit while sprinting is a sprint punch, once every 6, 5 and 4 seconds at levels 1, 2 and 3, for 1 hunger. It shoves the target away with a force of 1.4, breaks up to 3 soft blocks (hardness 0.8 or lower) at its feet and head height in the 3 blocks behind it, and knocks a raised shield down for 5 seconds. The breaks are real breaks that drop as usual and need permission to break there; blocks a player placed are never broken. With no food the sprint punch does not happen.
 
@@ -26,7 +26,7 @@ Personal controls: Unarmed damage bonus (on/off); Faster soft block breaking (on
 | Key | Code default | What it does |
 |-----|--------------|--------------|
 | `powerMultiplier` | `3.57` | Attack damage multiplier of Unarmed Power at its top level. |
-| `nakedFactor` | `5.05` | Glass Cannon's no-armor damage multiplier at its top level. |
+| `nakedFactor` | `3.05` | Glass Cannon's no-armor damage multiplier at its top level. |
 | `flatBonus` | `1.75` | Glass Cannon's flat damage at its top level. |
 | `ironBonus` | `3.0` | Iron Fists' flat damage at its top level. |
 | `bonusPerLevel` | `0.1` | Share of damage added on top of the maxed originals per level. |

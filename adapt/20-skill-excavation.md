@@ -318,7 +318,7 @@ Damage is `min(maxDamage, shovel * heft * distance * (damageMultiplierBase + lev
 | 3 | 22 blocks | 1.16 | 1.25 s |
 | 5 | 32 blocks | 1.40 | 0.5 s |
 
-Each hit on a natural mob pays `xpPerHit`; spawner, bred and other farmed mobs pay nothing. Hits also count as shovel damage for the skill's own combat XP.
+Each hit on a natural mob pays `xpPerHit`; spawner, trial spawner, bred and other farmed mobs pay nothing. Hits also count as shovel damage for the skill's own combat XP.
 
 The flying block is a snowball carrying the drop with a half-size block display riding it. Neither is ever saved: a quit, chunk unload, timeout or server stop returns the drop to you, and the drop is written into your player data until it arrives, so a crash returns it on your next join. Tagged leftovers are removed when their chunk loads.
 

@@ -2,7 +2,7 @@
 title: "Skill - Unarmed"
 description: "Unarmed XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-27T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -38,6 +38,8 @@ Combo Chain, Glass Cannon, Pressure Point, Second Wind, Sucker Punch, and Power 
 
 "Bare hands" means neither hand holds a melee tool. Blocks and other non-melee items are allowed.
 
+Sucker Punch, Unarmed Power and Glass Cannon each add a share of your bare fist, and those shares add together rather than multiplying each other: a punch deals the fist times 1 plus every active share, then flat bonuses such as Iron Fists, Combo Chain and Battering Charge are added on top.
+
 ### Sucker Punch (`unarmed-sucker-punch`)
 
 <div class="adapt-demo">
@@ -47,11 +49,11 @@ Combo Chain, Glass Cannon, Pressure Point, Second Wind, Sucker Punch, and Power 
 
 5 levels · 4 knowledge, then 2 per level
 
-A sprinting punch with the main hand exactly `AIR` multiplies damage. XP is 6.221 times the resulting damage, plus 0.42 times that damage when the punch exceeds 5, and a kill whose final damage was at least the victim's max health counts as a one-punch kill.
+A sprinting punch with the main hand exactly `AIR` adds `baseDamage + levelPercent * damageFactor` times your fist. XP is 6.221 times the resulting damage, plus 0.42 times that damage when the punch exceeds 5, and a kill whose final damage was at least the victim's max health counts as a one-punch kill.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
-| `baseDamage` | `0.2` | Fraction added to your damage at level percent 0, applied as a multiplier of 1 plus this value. |
+| `baseDamage` | `0.2` | Share of your fist added at level percent 0. |
 | `damageFactor` | `0.55` | Extra fraction at full level percent. |
 
 ### Unarmed Power (`unarmed-power`)
@@ -78,12 +80,12 @@ While neither hand holds a melee tool, attack damage gains a `MULTIPLY_SCALAR_1`
 
 7 levels · 6 knowledge, then 3 per level
 
-With no armor, damage is `damage * (maxDamageFactor + level * maxDamagePerLevelMultiplier)` plus `perLevelBonusMultiplier` per learned level; with any armor, damage is `damage - (damage * armor)` plus that same flat bonus, and both branches keep the higher of the result and the original damage. Armor is Adapt's fraction summed across the four slots; a leather helmet is 0.04, an iron helmet is 0.08, and a diamond helmet is 0.12.
+With no armor, your fist becomes `fist * (maxDamageFactor + level * maxDamagePerLevelMultiplier)` plus `perLevelBonusMultiplier` per learned level; with any armor, it becomes `fist - (fist * armor)` plus that same flat bonus, and both branches keep the higher of the result and the fist, so Glass Cannon never lowers a punch. What this adds over the fist is Glass Cannon's share. Armor is Adapt's fraction summed across the four slots; a leather helmet is 0.04, an iron helmet is 0.08, and a diamond helmet is 0.12.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `perLevelBonusMultiplier` | `0.25` | Flat health points of bonus damage per learned level, added in both branches. |
-| `maxDamageFactor` | `4.0` | Damage multiplier at zero armor before the per-level term. |
+| `maxDamageFactor` | `2.0` | Damage multiplier at zero armor before the per-level term. |
 | `maxDamagePerLevelMultiplier` | `0.15` | Extra zero-armor multiplier per learned level. |
 
 ### Battering Charge (`unarmed-battering-charge`)

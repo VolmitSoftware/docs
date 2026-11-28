@@ -276,7 +276,7 @@ Stealth,Ghost's Armor,Slowly builds a separate armor layer while you avoid damag
 Stealth,Shadow Decoy,Stop sneaking to spawn a decoy wearing your skin and equipment that pulls nearby mob aggression.,5,Core,3,2,0.6,6,"6, 6, 8, 10, 12",42,no
 Stealth,Sneak Speed,"Sneak faster with each level - max level sneaks at full walk speed, the vanilla sneak-speed cap",3,Core,3,2,0.6,6,"6, 6, 8",20,no
 Stealth,Shadowmeld,"Remain sneaking while Stealth reports you undetected to become invisible. Detection, acting, taking damage, or standing ends the meld.",4,Strong,5,3,0.6,11,"11, 11, 14, 17",53,no
-Stealth,Assassinate,"While Stealth reports you undetected, strike eligible non-boss mobs for exactly their current health instead of synthetic overkill damage.",4,Keystone,7,6,0.7,17,"17, 16, 21, 26",80,no
+Stealth,Assassinate,"While Stealth reports you undetected, strike an eligible non-boss mob for your weapon's own damage times a multiplier, up to a cap.",4,Keystone,7,6,0.7,17,"17, 16, 21, 26",80,no
 Swords,Machete,Cut through foliage with ease!,3,Minor,1,1,0.5,2,"2, 2, 2",6,no
 Swords,Crescent Guard,Killing blows with a sword grant a brief burst of absorption hearts.,5,Utility,2,1,0.5,4,"4, 4, 5, 6, 7",26,no
 Swords,Hamstring,Strikes on sprinting or fleeing targets slow them and stop them sprinting.,5,Utility,2,1,0.5,4,"4, 4, 5, 6, 7",26,no

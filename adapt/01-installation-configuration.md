@@ -2,7 +2,7 @@
 title: "Installation & Configuration"
 description: "Adapt files, requirements, settings, and uninstalling"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-28T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -21,7 +21,7 @@ Startup fills missing player-preference policies and writes adaptation settings 
 | Java | 25. A mod server needs the Java of its Minecraft version: 21 for 1.21.1, 17 for 1.20.1 |
 | Plugin jar | `Adapt v<version> [CraftBukkit] 26.1.2-26.3.jar` in each backend `plugins/` folder |
 | Mod jar | `Adapt v<version> [<loader>] <minecraft>+<loader version>.jar` in the server's `mods/` folder |
-| Command | `/adapt`, behind `adapt.main`. `adapt.use.*` defaults to true and still needs that root node |
+| Command | `/adapt`; each subcommand needs its own permission, see [Commands & Permissions](/adapt/04-commands-permissions). `adapt.use.*` defaults to true |
 
 The same mod jar is the client mod. What a player needs depends on the server:
 
@@ -178,6 +178,7 @@ Skill and adaptation files are named after their ids: the skill `adapt:swords` i
 | `playerXpPerSkillLevelUpLevelMultiplier` | `44` | Extra master XP per level already reached |
 | `maxPowerScale` | `1.6` | Max power is `floor(maxPowerScale * sqrt(masterLevel))`; each held adaptation uses 1 |
 | `xpInCreative` | `false` | Allows skill XP while in creative or spectator |
+| `rewardSpawnedMobKills` | `false` | Pays skill XP for mobs from spawners, trial spawners, spawn eggs, buckets, breeding, portals, commands, and golem, snowman, or wither builds, the same as for naturally spawned mobs. False pays nothing for them in every skill, mutation, and upgrade. See [Provenance and novelty](/adapt/05-configuration-math#provenance-and-novelty) |
 | `allowAdaptationsInCreative` | `false` | Allows adaptation effects while in creative |
 | `blacklistedWorlds` | two placeholder keys | Namespaced world keys where Adapt gameplay is off |
 | `blacklistedGrowables` | `[]` | Block names that no Adapt adaptation grows. See [Growth blacklist](#growth-blacklist). Hot-reloadable |

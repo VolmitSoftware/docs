@@ -2,12 +2,12 @@
 title: "Skill - Ranged"
 description: "Ranged XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-27T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Ranged gains XP from firing arrows, spectral arrows, or tridents, from projectile hits, with distance and damage increasing hit XP, and `killXp` for a kill made with a bow or crossbow in hand. Mobs from spawners, spawn eggs, buckets, breeding, nether portals, or golem and snowman builds, summoned minions, grave mobs, and your own pets pay no kill XP. Its 12 adaptations change projectile speed, damage, piercing, recovery, and ricochets, and add trajectory preview, item retrieval, snares, slows, lifts, and guided shots.
+Ranged gains XP from firing arrows, spectral arrows, or tridents, from projectile hits, with distance and damage increasing hit XP, and `killXp` for a kill made with a bow or crossbow in hand. Mobs from spawners, trial spawners, spawn eggs, buckets, breeding, nether portals, or golem and snowman builds, summoned minions, grave mobs, and your own pets pay no kill XP. Its 12 adaptations change projectile speed, damage, piercing, recovery, and ricochets, and add trajectory preview, item retrieval, snares, slows, lifts, and guided shots.
 
 ## Earning XP
 

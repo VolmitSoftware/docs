@@ -2,12 +2,12 @@
 title: "Skill - Seaborne"
 description: "Seaborne XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-27T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Seaborne gains XP from swimming, fishing, reeling in a non-fish entity, underwater block breaks, drowned damage, trident damage, and killing sea creatures. Swimming pays per second and per block of horizontal distance; vertical movement alone, such as idling in a bubble column, pays nothing. Sea creatures are fish, squid, glow squid, dolphins, guardians, elder guardians, drowned, turtles, axolotls, tadpoles, and nautiluses, plus any mob the platform tags as a water mob or fish. Ones spawned from buckets, spawners, spawn eggs, dispensed eggs, or breeding pay no kill XP. Its 15 adaptations add air and underwater sight, swim speed, underwater mining, storm lightning, an absorption ward, food that lasts in the rain, damage protection, escape tools, wreck salvage, coral growth, aquatic allies, trident upgrades, and burst movement.
+Seaborne gains XP from swimming, fishing, reeling in a non-fish entity, underwater block breaks, drowned damage, trident damage, and killing sea creatures. Swimming pays per second and per block of horizontal distance; vertical movement alone, such as idling in a bubble column, pays nothing. Sea creatures are fish, squid, glow squid, dolphins, guardians, elder guardians, drowned, turtles, axolotls, tadpoles, and nautiluses, plus any mob the platform tags as a water mob or fish. Ones spawned from buckets, spawners, trial spawners, spawn eggs, dispensed eggs, or breeding pay no kill XP. Its 15 adaptations add air and underwater sight, swim speed, underwater mining, storm lightning, an absorption ward, food that lasts in the rain, damage protection, escape tools, wreck salvage, coral growth, aquatic allies, trident upgrades, and burst movement.
 
 Rain counts as wet only where rain actually falls on the player: during a storm, with nothing above their feet or head that stops rain, in a biome where it rains rather than snows or stays dry. Deserts, savannas, badlands, snowy biomes and any roofed spot never count.
 
@@ -314,7 +314,7 @@ In water, while swimming, or with rain falling on the player, Regeneration is ap
 
 While rain falls on the player or they are in water, their melee hits and thrown trident hits call lightning on the target: the first hit on each target strikes, then every `strikeEvery` hits after it. In a thunderstorm's rain the strike deals `thunderDamageMultiplier` times the damage and comes one hit sooner, never more often than every second hit. Sweep hits do not count. A target is forgotten `targetMemoryMillis` after the last hit on it.
 
-The lightning is drawn with particles and thunder sounds and its damage is added to the hit itself. No lightning entity is spawned, so it starts no fire, charges no creeper, turns no pig, villager or mooshroom, powers no lightning rod and scrapes no copper. Because the damage rides on the hit, it reaches only targets the hit could reach: protected areas and PvP rules apply as for the hit, and the player's own pets are never struck. Mobs from spawners, spawn eggs, breeding and other farmed sources, minions and grave mobs are never struck, so a mob farm gains no damage, drops or XP from it. Strikes on natural mobs pay `xpPerStrike`; strikes on players pay nothing, so two players cannot trade strikes for XP.
+Each strike is a real lightning bolt on the target, seen and heard like weather lightning, and its damage is added to the hit itself. The bolt deals no damage of its own and starts no fire, so it charges no creeper and turns no pig, villager or mooshroom. Because the damage rides on the hit, it reaches only targets the hit could reach: protected areas and PvP rules apply as for the hit, and the player's own pets are never struck. Mobs from spawners, trial spawners, spawn eggs, breeding and other farmed sources, minions and grave mobs are never struck, so a mob farm gains no damage, drops or XP from it. Strikes on natural mobs pay `xpPerStrike`; strikes on players pay nothing, so two players cannot trade strikes for XP.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -362,7 +362,7 @@ Base damage XP and its damage milestones use final damage after mitigation, capp
 | Breaking a block while in water or swimming | `10` for a sea pickle broken while swimming with air below maximum, otherwise `3` | Rate-limited by `seaPickleCooldown`; player-placed blocks and rejected replacements earn neither XP nor underwater block milestone credit. |
 | Damaging a drowned | `damagedrownxpmultiplier` times final damage, capped at remaining health | Rate-limited by `drownedDamageXpCooldown`. |
 | Damaging with a trident, thrown or held in the main hand | `tridentxpmultiplier` times final damage, capped at remaining health | Rate-limited by `tridentDamageXpCooldown`. |
-| Killing a sea creature | `seaCreatureKillXp + seaCreatureMaxHealthXpMultiplier * maximum health` | Sea creatures from buckets, spawners, spawn eggs, dispensed eggs, or breeding, summoned minions, grave mobs, and your own tamed pets pay nothing. Drowned and guardian kills also add their kill stats and effects. |
+| Killing a sea creature | `seaCreatureKillXp + seaCreatureMaxHealthXpMultiplier * maximum health` | Sea creatures from buckets, spawners, trial spawners, spawn eggs, dispensed eggs, or breeding, summoned minions, grave mobs, and your own tamed pets pay nothing. Drowned and guardian kills also add their kill stats and effects. |
 
 ### Skill configuration defaults
 

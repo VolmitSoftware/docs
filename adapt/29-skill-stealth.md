@@ -2,7 +2,7 @@
 title: "Skill - Stealth"
 description: "Stealth XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-27T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -295,7 +295,7 @@ Personal controls: Private trap outlines (on/off); Trapped chests (on/off); Trip
 
 4 levels · 6 knowledge
 
-An undetected melee hit on a mob whose max health is within the cap deals enough damage to execute it after armor, resistance, and absorption. Players, wardens, and mobs that implement the boss interface are excluded.
+An undetected melee hit on a mob whose max health is within the cap deals your held weapon's own attack damage (1 for a bare hand, plus the item's attack damage attribute) times `damageMultiplierBase + levelPercent * damageMultiplierFactor`, at most `maxDamage`. That is 2.0, 2.3, 2.6 and 2.9 times the weapon at levels 1 to 4, so a netherite sword strikes for 16 to 23.2. Strength, crits, enchantments and every other damage bonus are left out of the strike, and the target's armor and protection still reduce it. Players, wardens, and mobs that implement the boss interface are excluded.
 
 Personal controls: Require sneaking (on/off); Eligible targets (All eligible mobs/Hostile monsters/Animals).
 
@@ -303,6 +303,9 @@ Personal controls: Require sneaking (on/off); Eligible targets (All eligible mob
 |-----|--------------|------------------|
 | `healthCapBase` | `22.0` | Maximum health a target may have to be executable, before level scaling. |
 | `healthCapFactor` | `38.0` | Extra executable health gained at max level. |
+| `damageMultiplierBase` | `1.7` | Weapon damage multiplier before level scaling. |
+| `damageMultiplierFactor` | `1.2` | Extra weapon damage multiplier gained at max level. |
+| `maxDamage` | `30` | Most damage one strike deals, before the target's armor. |
 | `cooldownBase` | `40000` | Milliseconds between executions, before level scaling. |
 | `cooldownFactor` | `20000` | Milliseconds removed from the cooldown at max level. Floors at 8000 ms. |
 | `xpOnExecution` | `45` | Skill XP granted per execution. |
@@ -359,7 +362,7 @@ Base damage XP and its damage milestones use final damage after mitigation, capp
 |---------|-------|-------|
 | Passive sneak pulse (every `1412` ms) | `sneakXP` scaled by elapsed time over the interval | Requires at least a quarter block of displacement between pulses while sneaking, without riding, swimming, sprinting, flying, or gliding, in survival or adventure mode. |
 | Damaging any valid living entity while sneaking | Damage dealt times `sneakCombatXPMultiplier` | Rate-limited by `sneakCombatXpCooldown`. Damage milestones count only qualifying credited hits. Parrots and invalid targets are excluded. |
-| First melee hit on a mob that is not targeting you | `unawareOpenerXp`, plus `unseenOpenerBonusXp` when you are sneaking and the mob is not looking at you | The base needs no sneaking. "Not looking" means you are more than 60 degrees off its gaze. Mobs from spawners, eggs, buckets, breeding, or portals pay nothing. Each mob pays once per player every ten minutes; summoned minions, grave mobs, and your own tamed pets pay nothing. |
+| First melee hit on a mob that is not targeting you | `unawareOpenerXp`, plus `unseenOpenerBonusXp` when you are sneaking and the mob is not looking at you | The base needs no sneaking. "Not looking" means you are more than 60 degrees off its gaze. Mobs from spawners, trial spawners, eggs, buckets, breeding, or portals pay nothing. Each mob pays once per player every ten minutes; summoned minions, grave mobs, and your own tamed pets pay nothing. |
 | Killing while sneaking | `sneakKillXP` | Tragoul skeletal servants and Excavation grave mobs are excluded. |
 | Launching a projectile while sneaking | No XP | Adds `stealth.arrows.sneaking` only. |
 
@@ -384,8 +387,8 @@ Written to `plugins/Adapt/skills/stealth.toml` on first load.
 | `challengeStealthKills100Reward` | `5000` | XP paid for `challenge_stealth_kills_100`. |
 | `challengeStealthArrows50Reward` | `1250` | XP paid for `challenge_stealth_arrows_50`. |
 | `challengeStealthArrows500Reward` | `5000` | XP paid for `challenge_stealth_arrows_500`. |
-| `unawareOpenerXp` | `150` | XP for the first melee hit on a mob that is not targeting you. |
-| `unseenOpenerBonusXp` | `200` | Extra XP for that first hit when you are sneaking and the mob is not looking at you. |
+| `unawareOpenerXp` | `75` | XP for the first melee hit on a mob that is not targeting you. |
+| `unseenOpenerBonusXp` | `100` | Extra XP for that first hit when you are sneaking and the mob is not looking at you. |
 
 ### Challenges
 

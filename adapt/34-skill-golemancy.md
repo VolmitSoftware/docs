@@ -2,7 +2,7 @@
 title: "Skill - Golemancy"
 description: "Golemancy XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-28T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-10-17T00:00:00.000Z
@@ -1485,7 +1485,7 @@ The extra slots, health, aura, second core, and stronger runes follow your Maste
 
 | Command | Permission | Purpose |
 |---|---|---|
-| `/adapt golem roster` | `adapt.main` | Open your golem roster |
+| `/adapt golem roster` | None | Open your golem roster |
 | `/adapt golem returns [id=<return-id>] [outcome=list\|delivered\|missing]` | Operator and `adapt.golemancy.admin` | Inspect node-item deliveries and confirm their outcome |
 | `/adapt golem list [player]` | `adapt.golemancy.admin` | List a player's golems |
 | `/adapt golem release <id> [player]` | `adapt.golemancy.admin` | Release one of a player's golems |
@@ -1502,8 +1502,8 @@ Item ids, the amount range, and what each command does: [04 - Commands & Permiss
 - When your bound golem damages a hostile mob, you earn the damage dealt times `assistDamageXpMultiplier` times the body multiplier: `assistBodyMultiplierFrost`, `assistBodyMultiplierCopper`, or `assistBodyMultiplierIron`. Frost golem snowballs count. Damage beyond the victim's remaining health does not count. You earn damage XP at most once per `assistCooldownMillis`, but every hit counts toward `golemancy.golem.damage`.
 - When your bound golem or its snowball kills a hostile mob, you earn the kill value, `golemKillXpBase` plus the victim's maximum health times `golemKillMaxHealthMultiplier`, and the kill counts toward `golemancy.golem.kills`. Raiders that belong to an active raid pay `raidXpMultiplier` times as much. A kill whose final blow comes from a bound golem or its snowball is a golem kill: it pays only Golemancy, and other skills and adaptations grant no kill XP or kill rewards for it, even when you hit the mob shortly before.
 - When your bound golem takes damage from a hostile mob, you earn the damage taken times `tankXpMultiplier`, at most once per `tankCooldownMillis`. Damage beyond the golem's remaining health does not count.
-- Damage, kill, and tanking XP pay in full while you are within `ownerProximityRadius` blocks of the golem. Farther away or in another world, they pay `distantOwnerXpMultiplier` times as much, and nothing while you are offline. Mobs from spawners and trial spawners pay `spawnerMobXpMultiplier` times the normal amount, and Adapt minions and Excavation grave mobs pay nothing.
-- When an iron golem or snow golem that is not bound kills a hostile mob, every player within `witnessRadius` blocks of the golem who can use Golemancy earns `witnessXpMultiplier` times the kill value. One golem pays each player at most once per `witnessCooldownMillis`, and each player earns at most `witnessHourlyCap` witness XP in any 60 minutes. Mobs from spawners and trial spawners pay `spawnerMobXpMultiplier` times the normal amount. Adapt minions, such as TragOul skeletal servants and Stealth shadow decoys, and Excavation grave mobs pay nothing.
+- Damage, kill, and tanking XP pay in full while you are within `ownerProximityRadius` blocks of the golem. Farther away or in another world, they pay `distantOwnerXpMultiplier` times as much, and nothing while you are offline. Mobs from spawners, trial spawners, spawn eggs, breeding, and other farmable sources pay nothing unless `rewardSpawnedMobKills` is true in `adapt.toml`, and Adapt minions and Excavation grave mobs pay nothing.
+- When an iron golem or snow golem that is not bound kills a hostile mob, every player within `witnessRadius` blocks of the golem who can use Golemancy earns `witnessXpMultiplier` times the kill value. One golem pays each player at most once per `witnessCooldownMillis`, and each player earns at most `witnessHourlyCap` witness XP in any 60 minutes. Mobs from spawners, trial spawners, spawn eggs, breeding, and other farmable sources pay nothing unless `rewardSpawnedMobKills` is true. Adapt minions, such as TragOul skeletal servants and Stealth shadow decoys, and Excavation grave mobs pay nothing.
 - Repairing a player-built iron golem with an iron ingot, or healing one of your bound golems with a copper ingot or snow block through Golem Mending, pays `repairXpPerHealth` per point of health restored. Only health that hostile mobs took away counts; damage from players is never paid back as XP.
 - Scraping an oxidation stage off a copper golem with an axe pays `copperScrapeXp`, for stages the golem oxidized on its own; the stages it was built with, or came back from a Dormant Golem or Shattered Core with, pay nothing. Waxing a copper golem with honeycomb pays `copperWaxXp`, once per golem.
 - Crafting Golemancy items pays `craftCrookXp`, `craftBlankCoreXp`, `craftRoleCoreXp`, `craftNodeXp`, or `craftBlankRuneXp` for each craft, and `craftBlankNodeXp` for each Blank Node a craft makes. A shift-click pays for every craft it makes. Creative mode pays nothing.
@@ -1543,7 +1543,6 @@ Written to `plugins/Adapt/skills/golemancy.toml` on first load.
 | `craftBlankNodeXp` | `5` | Skill XP for each Blank Node a craft makes, so one craft of the default recipe pays four times this value. |
 | `craftNodeXp` | `15` | Skill XP for each typed node crafted. |
 | `craftBlankRuneXp` | `10` | Skill XP for each Blank Rune craft, not per rune in the result. |
-| `spawnerMobXpMultiplier` | `0.3` | Multiplier for Golemancy XP from mobs that came from a spawner or trial spawner. |
 | `challengeBuiltReward` | `500` | Skill XP paid by the golem building challenges. |
 | `bindFrostXp` | `100` | Skill XP for the first binding of a frost golem. |
 | `bindCopperXp` | `220` | Skill XP for the first binding of a copper golem. |

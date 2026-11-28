@@ -39,7 +39,7 @@ If you accept and the menus stay chests, the download failed. Tell the server st
 
 ## Reading a page
 
-Each menu is one page. Page controls sit in the bottom row of the page, where your hotbar would be: Back on the left, Previous, the page count and Next in the middle, and tabs on the right. Every icon you can point at or click sits on an inventory slot, and a faint line under the slot marks the one you point at. Point at anything for its tooltip; costs, XP guides and descriptions are there.
+Each menu is one page. Page controls sit in the bottom row of the page, where your hotbar would be: Back on the left, Previous, the page count and Next in the middle, and tabs on the right. Every icon you can point at or click sits on an inventory slot, and the slot you point at darkens. Point at anything for its tooltip; costs, XP guides and descriptions are there.
 
 Messages such as refusals and confirmations appear in the line at the foot of the page, or in the action bar when they do not fit. Pages redraw on their own when your levels or knowledge change. Page turns, tabs, Back, confirms and refused clicks play quiet sounds that only you hear, when the server allows them.
 
@@ -62,7 +62,7 @@ On Spigot servers, Search asks in chat instead of a text box. Type `cancel` to s
 | Control | Click |
 |---|---|
 | Skill icon | Tooltip only: description, level, XP, and knowledge. Knowledge and power show as text in the header |
-| Skill switch | In the bottom row next to Back. Turns all your adaptations in this skill on or off, when the server allows personal settings |
+| Skill switch | In the bottom row next to Back. Turns all your adaptations in this skill on or off, when the server allows personal settings. On a mutated skill it also covers the parents' upgrades and the adaptations you keep from the parent skills. Off removes the effects they applied; on brings them back |
 | Mutate | Opens Mutate |
 | Split | Shown instead of Mutate on a mutated skill while you are in debug mode. Click, then click again within three seconds to undo the mutation |
 | Adaptation | Opens the adaptation |
@@ -70,7 +70,7 @@ On Spigot servers, Search asks in chat instead of a text box. Type `cancel` to s
 | Adaptation, shift-right-click | Unlearns one level |
 | Previous, Next | Turn the page when the skill has more adaptations |
 
-Adaptations sit in two columns, one row each. The row's box shows your level: plain when not learned, filled from the left in the skill's colour by the share of levels learned, and full with an ornament at its right end when maxed. A dotted outline and a faded name mean you do not meet its requirements yet. The tooltip gives the exact level, such as Level I of IV, what the next level costs or what stops you from learning it, the description, and the next level's stats. The foot of the page shows how many adaptations you have learned.
+Adaptations fill two columns, left to right and line by line, one row each. A group of adaptations stays on one page under its heading; a group too long for a page runs on under its heading again. Every row has a faint outline in the skill's colour: dotted when not learned, solid when learned. A learned row is filled from the left in the skill's colour by the share of levels learned, and a maxed row is full with an ornament at its right end. A faded name means you cannot learn it now, because of its requirements, its cost or the server. The tooltip gives the exact level, such as Level I of IV, what the next level costs or what stops you from learning it, the description, and the next level's stats. The foot of the page shows how many adaptations you have learned.
 
 On a mutated skill, adaptations are grouped under the skill they come from. The first page uses the lead skill's theme. The last page, in the partner's theme, lists Kept without learning, the adaptations you keep from the parent skills, and Tools. Click either kind to open it.
 
@@ -117,7 +117,7 @@ Learn on a permanent adaptation, Reset, Split, and the Mutate seal each take two
 
 A book page uses your inventory rows. Items you receive while it is open, for example from another plugin, show once you close the page. Your inventory itself is unchanged.
 
-With the pack loaded, the action bar shows a strip with your ability cooldowns, the XP you just earned with a bar, and short notices. Another plugin's action bar message can hide the strip for up to 1.5 seconds. Adapt's toasts, such as level-ups, show the skill's icon and colour. On chest menus you get Adapt's normal HUD.
+With the pack loaded, the top left of the screen shows a parchment row for each skill earning XP, with its icon, the XP gained, its name, a progress bar and its level, and below them your ability cooldowns. Short notices appear above the hotbar. The server can show these as one line above the hotbar instead, or as plain text. Another plugin's action bar message can hide them for up to 1.5 seconds. Adapt's toasts, such as level-ups, show the skill's icon and colour. On chest menus you get Adapt's normal HUD.
 
 ## Differences from the client mod
 
