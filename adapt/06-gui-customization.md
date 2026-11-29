@@ -2,7 +2,7 @@
 title: "GUI Customization"
 description: "Change Adapt menu size, icons, ordering, and resource-pack models"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-28T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -36,6 +36,11 @@ skillOrder = []
 [gui.adaptationIcons]
 
 [gui.adaptationOrder]
+
+[gui.darkModePreference]
+playerEditable = true
+defaultValue = "LIGHT"
+allowedValues = ["LIGHT", "DARK"]
 ```
 
 | Key | Default | What it does |
@@ -46,6 +51,11 @@ skillOrder = []
 | `gui.adaptationIcons` | empty | Adaptation registry name to Bukkit material name |
 | `gui.skillOrder` | empty | Skill registry names pinned to the front of the skills menu, in this order |
 | `gui.adaptationOrder` | empty | Skill registry name to that skill's ordered adaptation registry names |
+| `gui.darkModePreference.playerEditable` | `true` | Lets players change their **Dark mode** preference. `false` holds everyone at `defaultValue` and keeps their saved choices |
+| `gui.darkModePreference.defaultValue` | `LIGHT` | The paper of players who have not chosen, and of everyone while it is locked: `LIGHT` or `DARK` |
+| `gui.darkModePreference.allowedValues` | `["LIGHT", "DARK"]` | The values players may choose; must include `defaultValue`. A single value locks the preference |
+
+**Dark mode** draws the book on dark paper: the client mod's pages, HUD and toasts, and the resource pack's pages, tooltips and corner HUD. Chest menus keep the client's own look. The preference is personal: `playerSettingsEnabled = false` does not lock it. An invalid `darkModePreference` falls back to the defaults above.
 
 `guiBackButton` (default `true`) shows Back in the footer. `customModels` (default `true`) enables `models.toml`. Both are root keys in `adapt.toml`.
 
@@ -61,7 +71,7 @@ skillOrder = []
 
 ### Skills menu layout
 
-Seven skills per row, each row centred, between the header and footer bars. Six rows maximum. Previous and Next step one page. The header shows your level, power and knowledge.
+Seven skills per row, each row centred, between the header and footer bars. Six rows maximum. Previous and Next step one page. The header shows your level, power and knowledge. Settings in the footer opens the player's own **Aesthetic effects** and **Dark mode** switches; Back returns to the skills.
 
 ### Icon precedence
 
@@ -165,7 +175,7 @@ Click a preference to update its item in the current window. Left-click advances
 
 Some adaptations group related on/off controls behind one settings-row button, such as Growth Aura's Growables. The button shows how many entries are enabled; clicking it opens a submenu with one item per entry. Click an entry to toggle it: enabled entries show their item with an enchantment glint, disabled entries show the plain item, and gray panes mark entries the server controls or has made unavailable. Back, or Escape when `escClosesAllGuis = false`, returns to the adaptation's level screen.
 
-Accepted changes and resets play a quiet click for the viewing player. Locked or unavailable choices play a low note, and preference-page navigation plays a page-turn sound. These sounds honor the player's effects toggle, the skill or adaptation's `showSounds`, and global `effects.soundsEnabled`. Controls continue to work when sounds are disabled. After a skill registry reload, reopen its menu before changing preferences. Controls retained from the previous registry ignore clicks.
+Accepted changes and resets play a quiet click for the viewing player. Locked or unavailable choices play a low note, and preference-page navigation plays a page-turn sound. These sounds honor the player's **Aesthetic effects** preference, the skill or adaptation's `showSounds`, and `effects.aestheticSounds`. Controls continue to work when sounds are disabled. After a skill registry reload, reopen its menu before changing preferences. Controls retained from the previous registry ignore clicks.
 
 Set `playerSettingsEnabled = false` in `adapt.toml` to hide all skill/adaptation settings rows, including enable switches and reset buttons, and force their server defaults. Learning and unlearning controls remain available. Individual control policies live in the corresponding skill or adaptation configuration under `playerPreferences`; see [configuration](/adapt/01-installation-configuration#player-preferences). Blink's controls and unlocks are listed in [Rift](/adapt/27-skill-rift#rift-blink-rift-blink).
 

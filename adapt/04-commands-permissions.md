@@ -25,7 +25,8 @@ Commands name skills and adaptations by id: `swords`, `rift`, `herbalism/luck`, 
 | `/adapt gui [target=main] [player] [force=false]` | `adapt.gui` | Open an Adapt menu |
 | `/adapt debug version` | `adapt.main` | Show the installed plugin version |
 | `/adapt debug dump [upload=true]` | `adapt.debugdump` | Save a diagnostic report, uploading by default |
-| `/adapt effects [enabled=toggle]` | `adapt.effects` | Toggle your particles and sounds |
+| `/adapt effects [enabled=toggle]` | `adapt.effects` | Turns the aesthetic particles and sounds of your own abilities on or off. `true`, `on`, `false` or `off` set it; omitted, it toggles. Refused while the server sets the preference |
+| `/adapt theme [tone=toggle]` | `adapt.theme` | Shows the Adapt book on light or dark paper. `light` or `dark` sets it; omitted, it switches. Refused while the server sets the preference |
 | `/adapt configure` | `adapt.configurator` | Open the configuration menu |
 | `/adapt boost [seconds=10] [multiplier=10] [player]` | `adapt.boost` | Add a temporary player XP multiplier |
 | `/adapt global-boost [seconds=10] [multiplier=10]` | `adapt.boost.global` | Add a temporary server XP multiplier |
@@ -36,7 +37,7 @@ Commands name skills and adaptations by id: `swords`, `rift`, `herbalism/luck`, 
 | `/adapt mutate [lead] [partner]` | `adapt.mutate` | Merge two of your skills into a mutated skill. See [Mutations](/adapt/35-mutations) |
 | `/adapt unmutate <player> <skill>` | `adapt.mutate.reset` | Remove one of a player's mutations; both parent skills come back. `skill` is the mutated skill, its lead or its partner. See [Mutations](/adapt/35-mutations#undoing-a-mutation) |
 | `/adapt mutation-reset [player]` | `adapt.mutate.reset` | Remove all of a player's mutations, each as `unmutate` does |
-| `/adapt pack offer` | `adapt.pack` | Send yourself the Adapt resource pack again. Paper, Purpur, Folia, and Spigot only. See [Book menus](/adapt/54-book-menus) |
+| `/adapt pack offer` | `adapt.pack` | Send yourself the Adapt resource pack again. Not on Fabric, Forge, or NeoForge for 1.20.1 or 1.21.1. See [Book menus](/adapt/54-book-menus) |
 
 Boosts stack. The final XP multiplier is limited to `0.01`–`1000`.
 
@@ -113,7 +114,7 @@ The player-targeted admin commands default to you. `list` also reads an offline 
 
 ## Permissions
 
-Most command permissions default to operators. `adapt.effects`, `adapt.mutate`, `adapt.pack`, `adapt.language.self`, and `volmit.language.self` are available to players by default.
+Most command permissions default to operators. `adapt.effects`, `adapt.theme`, `adapt.mutate`, `adapt.pack`, `adapt.language.self`, and `volmit.language.self` are available to players by default.
 
 | Permission | Purpose |
 |---|---|
@@ -132,7 +133,8 @@ Most command permissions default to operators. `adapt.effects`, `adapt.mutate`, 
 | `adapt.clear` | Clear or reset profiles |
 | `adapt.orphans` | List, refund, and delete progress of missing addons; default `op` |
 | `adapt.golemancy.admin` | List, release, and wake other players' golems, give Golemancy items, and manage node returns; node returns also require operator status |
-| `adapt.effects` | Toggle personal effects |
+| `adapt.effects` | Use `/adapt effects` |
+| `adapt.theme` | Use `/adapt theme` |
 | `adapt.debug` | Use debug mode |
 | `adapt.debugdump` | Save and optionally upload diagnostic reports; default `op` |
 | `adapt.update` | Receive Adapt update notices and see Adapt in `/volmit plugins updates`; default `op`. See [Update notifications](/volmlib/api/github-releases) |

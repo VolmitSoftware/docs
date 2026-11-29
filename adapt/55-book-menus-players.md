@@ -2,15 +2,15 @@
 title: "Book Menus for Players"
 description: "Use Adapt's book pages without the client mod"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-28T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
 ---
 
-On Paper, Purpur, Folia, and Spigot servers that offer it, Adapt sends a resource pack after you join. Accept it and the Adapt menus open as book pages in each skill's theme, with animated page art. Decline it and you keep the chest menus. A server can require the pack; there, declining disconnects you, and you rejoin and accept it. Players with the Adapt client mod use the mod's own book and are not offered the pack.
+On servers that offer it, Adapt sends a resource pack after you join. Accept it and the Adapt menus open as book pages in each skill's theme, with animated page art. Decline it and you keep the chest menus. A server can require the pack; there, declining disconnects you, and you rejoin and accept it. Players with the Adapt client mod use the mod's own book and are not offered the pack.
 
-On Fabric, Forge, and NeoForge servers there is no pack. Install the Adapt client mod for book menus; without it you get the chest menus and the action bar.
+Fabric, Forge, and NeoForge servers for Minecraft 1.20.1 and 1.21.1 offer no pack. Install the Adapt client mod for book menus; without it you get the chest menus and the action bar.
 
 Server owners set up the pack in [Book menus](/adapt/54-book-menus).
 
@@ -49,6 +49,8 @@ Messages such as refusals and confirmations appear in the line at the foot of th
 |---|---|
 | Skill card | Opens the skill. The tooltip shows level, XP to the next level, knowledge, and how the skill earns XP. Greyed cards are skills you have not started |
 | Search | Opens a text box. Right-click clears the search |
+| Aesthetic effects | In the bottom row beside Previous. Turns the decorative particles and sounds of your own abilities on or off for everyone; functional effects always show. Does nothing while the server sets it |
+| Dark mode | In the bottom row beside Aesthetic effects. Draws the book's pages, tooltips and corner HUD on dark paper, or back on light paper. Does nothing while the server sets it |
 | Previous, Next | Turn the page |
 
 The page shows nine skills at a time, with Search and your knowledge and power totals at the top.
@@ -64,7 +66,7 @@ On Spigot servers, Search asks in chat instead of a text box. Type `cancel` to s
 | Skill icon | Tooltip only: description, level, XP, and knowledge. Knowledge and power show as text in the header |
 | Skill switch | In the bottom row next to Back. Turns all your adaptations in this skill on or off, when the server allows personal settings. On a mutated skill it also covers the parents' upgrades and the adaptations you keep from the parent skills. Off removes the effects they applied; on brings them back |
 | Mutate | Opens Mutate |
-| Split | Shown instead of Mutate on a mutated skill while you are in debug mode. Click, then click again within three seconds to undo the mutation |
+| Unmutate | Shown instead of Mutate on a mutated skill while you are in debug mode. Click, then click again within three seconds to undo the mutation |
 | Adaptation | Opens the adaptation |
 | Adaptation, shift-click | Learns the next level. On a permanent adaptation, shift-click again within three seconds to confirm |
 | Adaptation, shift-right-click | Unlearns one level |
@@ -78,7 +80,7 @@ On a mutated skill, adaptations are grouped under the skill they come from. The 
 
 ![Adaptation page with level pips and Learn](/adapt-assets/book-menus/adaptation.png =520x)
 
-Tabs at the bottom right switch between Levels, Recipes, and Settings. Recipes appears only when the adaptation has recipes, and Settings only when it has personal settings and the server allows them.
+Tabs at the bottom right switch between Levels, Recipes, and Settings. Recipes appears only when the adaptation has recipes, and Settings only when it has personal settings and the server allows them. When an adaptation has more settings than one page holds, Previous and Next in the bottom row turn to the rest.
 
 | Tab | Control | Click |
 |---|---|---|
@@ -111,7 +113,7 @@ The seal appears once a partner is picked, and its tooltip warns that a mutation
 
 ## Confirming with a second click
 
-Learn on a permanent adaptation, Reset, Split, and the Mutate seal each take two clicks. Unlearn happens on the first click. The first click arms the control and shows Confirm learn (Confirm on the Learn button), Confirm reset, Confirm split, or Confirm mutate. Click the same control again within three seconds to go ahead. Clicking a different control arms that one instead, and leaving the page cancels.
+Learn on a permanent adaptation, Reset, Unmutate, and the Mutate seal each take two clicks. Unlearn happens on the first click. The first click arms the control and shows Confirm learn (Confirm on the Learn button), Confirm reset, Confirm unmutate, or Confirm mutate. Click the same control again within three seconds to go ahead. Clicking a different control arms that one instead, and leaving the page cancels.
 
 ## While a page is open
 

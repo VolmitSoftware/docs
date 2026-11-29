@@ -2,7 +2,7 @@
 title: "Mutation Blocks - Crafting"
 description: "What Crafting brings to every mutation it joins"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-28T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -41,7 +41,7 @@ The pickaxe, axe, shovel or hoe in your main hand mines as if it had one more le
 
 ### Crafting Boon (`block-crafting-boon`)
 
-The item in your main hand repairs 6 durability at the first level and 12 at the top level. With an empty main hand, your most damaged armor piece repairs instead. In a Barter whose Fuel is Swords, Axes or Pickaxes durability, which has just worn the item in your hand, every armor piece you wear repairs by that amount instead.
+The item in your main hand repairs 6 durability at the first level and 12 at the top level. When the main hand holds nothing that takes durability, your most damaged armor piece repairs instead. In a Barter whose Fuel is Swords, Axes or Pickaxes durability, which has just worn the item in your hand, every armor piece you wear repairs by that amount instead.
 
 | Key | Code default | What it does |
 |-----|--------------|--------------|

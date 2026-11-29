@@ -43,7 +43,7 @@ Left-click a control to cycle forward. Right-click to cycle backward. Each contr
 
 Some controls open a submenu of on/off entries. Growth Aura's **Growables** button, for example, lists each plant the aura can grow. Click an entry to toggle it. Entries the server has made unavailable are grayed out. Use Back or Escape to return to the level screen.
 
-Changes, resets, locked choices, and control-page navigation have distinct quiet sounds. Your effects preference and the server sound settings control whether you hear them.
+Changes, resets, locked choices, and control-page navigation have distinct quiet sounds. Your **Aesthetic effects** preference and the server sound settings control whether you hear them.
 
 Gray controls are server-controlled or not yet unlocked. The tooltip shows level requirements and unavailable choices.
 
@@ -51,6 +51,8 @@ Gray controls are server-controlled or not yet unlocked. The tooltip shows level
 
 Last Rites, Hourglass Guard, and Void Skin each offer a **Death-save priority** control: First, Normal, or Last. Adapt applies damage modifiers and Borrowed Time before checking whether a hit is lethal, then tries eligible saves in your chosen order. Equal priorities use Last Rites, then Hourglass Guard, then Void Skin. Only the winning save spends its cooldown or pearl; unavailable saves fall through to the next choice. Existing Hourglass protection or a pending Void Skin escape does not spend another save. Cooldowns keep counting while you are offline and survive reconnects, restarts, reloads, unlearning, and changes to these controls.
 
-`/adapt effects` with `adapt.effects` toggles that player's particles and sounds.
+**Aesthetic effects** turns the decorative particles and sounds of your skills and adaptations on or off: trails, sparkles, auras, celebration bursts and level-ups. Off, nobody sees or hears them, you included. Functional effects, such as pings, range rings, warnings and ready cues, always show. Find it in Settings or use `/adapt effects` with `adapt.effects`. It is gray when the server sets it for everyone.
+
+**Dark mode** draws the Adapt book on dark paper: its pages, tooltips, toasts and HUD. Find it in Settings or use `/adapt theme` with `adapt.theme`; `/adapt theme tone=dark` and `/adapt theme tone=light` set it. It is gray when the server sets it for everyone.
 
 Menu layout and icons: [GUI](/adapt/06-gui-customization).

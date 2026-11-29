@@ -2,7 +2,7 @@
 title: "Progression and costs"
 description: "Adaptation prices, knowledge per level, power, and time-to-level estimates"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-28T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-23T00:00:00.000Z
@@ -577,7 +577,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Marrow Armor | Bones in your inventory shatter to absorb part of incoming hits! | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Plague Bearer | Mobs that die poisoned or withered by you spread an amplified affliction across a large radius to any nearby mob you can damage. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Thorns | Reflect damage back to your attacker! | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
-| Skeletal Servant | Sneak and right-click with bones to raise temporary skeletal servants, one living servant per level! Servants spawn with level-scaled random gear, inherit your other Tragoul perks, and hunt your mark: whatever you strike, or whatever struck you last. Summoning at the cap recycles your oldest servant. Consumes bones on summon, fewer at higher levels. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
+| Skeletal Servant | Sneak and right-click with bones to raise skeletal servants, one living servant per level! Each takes the role of its loadout slot: a sword-and-shield Guard that stays near you, a Bowman that keeps its distance, or an axe-wielding Berserker that hits hard and chases far. Sneak and right-click a servant with a bone to switch its slot to the next role. Servants last up to 2 minutes and never expire from level 3; lifetime past 2 minutes adds damage instead. They inherit your other Tragoul perks and hunt your mark: whatever you strike, or whatever struck you last. Summoning at the cap recycles your oldest servant. Consumes bones on summon, fewer at higher levels. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 | Soul Siphon | Every player-attributed damage source siphons part of its final damage as health. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 | Will of Pain | Every eligible attacker who damages you loses a small fixed amount of life, which is restored to you. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 | Last Rites | A killing blow leaves you at 1 HP as a fleeting spirit instead of dying! | 5 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16, 21, 26, 31 | 111 | no |

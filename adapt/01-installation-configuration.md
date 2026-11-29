@@ -27,8 +27,8 @@ The same mod jar is the client mod. What a player needs depends on the server:
 
 | Server | Player |
 |---|---|
-| Paper, Purpur, Folia, or Spigot | Nothing. The plugin offers a resource pack for book menus on every join; a player who declines it gets chest menus unless the server requires the pack. See [Book menus](/adapt/54-book-menus). Players with the client mod get its own book menus and HUD |
-| Fabric, Forge, or NeoForge | The Adapt client mod for book menus and HUD, with all art built in. Without it, chest menus and the action bar. These servers offer no resource pack |
+| Paper, Purpur, Folia, or Spigot, or Fabric, Forge, or NeoForge on 26.1.2 through 26.3 | Nothing. Adapt offers a resource pack for book menus on every join; a player who declines it gets chest menus unless the server requires the pack. See [Book menus](/adapt/54-book-menus). Players with the client mod get its own book menus and HUD |
+| Fabric, Forge, or NeoForge on 1.21.1 or 1.20.1 | The Adapt client mod for book menus and HUD, with all art built in. Without it, chest menus and the action bar. These servers offer no resource pack |
 
 On a mod server, the files this page places under `plugins/Adapt/` are under `config/adapt/`.
 
@@ -90,6 +90,10 @@ excludedBlocks = ["#forge:ores/tin"]
 ```
 
 Tinkers' Construct tools count with no setup. The pickaxe, sledge hammer and vein hammer are pickaxes, the hand axe and broad axe are axes, and the excavator is a shovel. The pickadze is a pickaxe and a shovel, the mattock an axe and a shovel, and the block decides which skill a break feeds. A broken Tinkers tool earns nothing and triggers no adaptation until it is repaired. On Forge 1.20.1 and 1.21.1, every extra block a hammer, excavator, vein hammer or broad axe breaks pays XP on its own. Drop to Inventory also collects the drops of those extra blocks. On NeoForge only the block the player breaks pays.
+
+## Modded armor
+
+Armor from other mods counts as armor in every adaptation with no setup, found by its armor tags and by the armor it gives in an armor slot; list items in [`[armor]`](#armor) to add or exclude them.
 
 ## SQL and Redis
 
@@ -212,7 +216,8 @@ Default `blacklistedWorlds` entries are `minecraft:some_world_adapt_should_not_r
 | `actionbarNotifyLevel` | `true` | Shows skill-level notifications without controlling their sounds |
 | `actionbarNotifyMasterLevel` | `true` | Shows account-wide master-level and maximum-power notifications without changing progression |
 | `actionbarLevelDurationMillis` | `2500` | Shared skill-level and master-level notification lifetime in milliseconds, clamped to `100`-`60000` |
-| `progressionSoundsEnabled` | `true` | Plays skill-level and master-level progression sounds independently of the visual switches |
+| `progressionSoundsEnabled` | `true` | Plays the sounds of skill and master level-ups and of learning an adaptation |
+| `progressionParticlesEnabled` | `true` | Draws the small particle burst of a skill level-up and the closing dome of learning an adaptation |
 | `unlearnAllButton` | `false` | Shows the bulk-unlearn control |
 | `guiShowAllSkills` | `false` | Lists every enabled skill even when the player has no progress in it. Display only. Use permissions still apply |
 
@@ -222,15 +227,41 @@ The `[gui]` subsection, icon precedence, and menu ordering are in [06 - GUI Cust
 
 ```toml
 [effects]
-particlesEnabled = true
-soundsEnabled = true
+aestheticParticles = true
+aestheticSounds = true
+[effects.aestheticPreference]
+playerEditable = true
+defaultValue = "ON"
+allowedValues = ["ON", "OFF"]
 [effects.adaptationParticleOverrides]
 "adaptation-name" = true
 [effects.skillParticleOverrides]
 "skill-name" = true
 ```
 
-`particlesEnabled` and `soundsEnabled` are the global switches. The two override maps are keyed by registry ID and act as extra gates. `false` turns that component's particles off. `true` leaves the global decision alone. The player's own `/adapt effects` preference is a further gate. Progression audio also requires `progressionSoundsEnabled`; disabling that root key leaves adaptation gameplay sounds available. The `adaptation-name` and `skill-name` rows are placeholders.
+Every particle and sound a skill or adaptation makes is either functional or aesthetic. Functional effects carry information: pings, markers, range and area rings, telegraphs of a hit or hazard, aim previews, cooldown, charge and ready cues, deny and failure cues. They always show, whatever these keys and the player's preference say. Aesthetic effects decorate: trails, sparkles, auras, success and celebration bursts, item-flight trails such as Drop to Inventory's, level-ups.
+
+| Key | Default | What it does |
+|---|---:|---|
+| `aestheticParticles` | `true` | Draws aesthetic particles. `false` hides them for everyone |
+| `aestheticSounds` | `true` | Plays aesthetic sounds and menu click sounds. `false` mutes them for everyone |
+| `aestheticPreference.playerEditable` | `true` | Lets players change their **Aesthetic effects** preference. `false` holds everyone at `defaultValue` and keeps their saved choices |
+| `aestheticPreference.defaultValue` | `ON` | The preference of players who have not chosen, and of everyone while it is locked |
+| `aestheticPreference.allowedValues` | `["ON", "OFF"]` | The values players may choose; must include `defaultValue`. A single value locks the preference |
+
+A player's **Aesthetic effects** preference applies to the effects that player's own skills and adaptations make. Off means those aesthetic particles and sounds are sent to nobody, the player included; aesthetic effects of other players still reach them. The preference is personal: `playerSettingsEnabled = false` does not lock it. An invalid `aestheticPreference` falls back to the defaults above.
+
+The two override maps are keyed by registry ID and act as extra gates on aesthetic particles. `false` turns that component's aesthetic particles off. `true` leaves the decision to `aestheticParticles`. A skill or adaptation's own `showParticles` and `showSounds` likewise switch off only its aesthetic effects. The `adaptation-name` and `skill-name` rows are placeholders.
+
+Level-ups and learning follow `progressionParticlesEnabled` and `progressionSoundsEnabled` as well as the aesthetic switches and the player's preference. The XP sparkle follows only the aesthetic switches and the preference.
+
+| Event | Particles | Sounds |
+|---|---|---|
+| Skill level-up | One burst of about a dozen dust particles in a ring half a block wide at the chest, at most one every 2 seconds per player, so several level-ups at once draw one | Two quiet chimes for the player; every tenth level, a short fanfare |
+| Master level-up | None | Four quiet chimes for the player |
+| Knowledge gained | None | None; the level-up line or toast shows the amount |
+| Adaptation learned | A dome of enchantment particles closing on the player over 6 ticks | The learn chord, and one chime |
+| XP sparkle, for awards above 50 XP with `useEnchantmentTableParticleForActiveEffects` | Up to 20 enchantment particles at the source, for that player only | None |
 
 ### `[abilityApi]`
 
@@ -252,6 +283,13 @@ An unrecognized failure-mode string falls back to `deny` for use policies and `a
 | `addons.vetoProtectedNamespaces` | `[]` | Namespaces whose skills and adaptations no addon may disable at runtime. List `adapt` to keep every built-in skill and adaptation available whatever addons are installed. A refused attempt is logged. Hot-reloadable for later attempts; vetoes already in force stay until lifted |
 
 Addons can place runtime vetoes on other addons' content, see [Players and content](/adapt/48-api-players-content#vetoes).
+
+### `[armor]`
+
+| Key | Default | What it does |
+|---|---:|---|
+| `armor.extraArmor` | `[]` | Items that count as armor besides the ones Adapt finds by itself, by id or `#tag`. See [Modded armor](#modded-armor). Hot-reloadable |
+| `armor.excludedArmor` | `[]` | Items that never count as armor, by id or `#tag`. Wins over `extraArmor`, and their armor points are ignored. Hot-reloadable |
 
 ### `[learningEconomy]`
 
@@ -385,7 +423,7 @@ Removing Adapt deletes every player's skills, knowledge, and learned adaptations
 
 1. Stop every backend that runs Adapt. With SQL storage, stop every server that shares the schema.
 2. Delete `Adapt v<version> [CraftBukkit] 26.1.2-26.3.jar` from each backend's `plugins/` folder, or the Adapt jar from a mod server's `mods/` folder. Players who installed the client mod can remove it from their own `mods/` folder.
-3. Delete `plugins/Adapt/` (`config/adapt/` on a mod server) on each backend. It holds the configuration, language files and per-player language choices, local player profiles, the advancement store, per-world block data, diagnostic reports, the runtime cache, downloaded libraries, and on plugin servers the resource pack cache and export.
+3. Delete `plugins/Adapt/` (`config/adapt/` on a mod server) on each backend. It holds the configuration, language files and per-player language choices, local player profiles, the advancement store, per-world block data, diagnostic reports, the runtime cache, downloaded libraries, and, where the server offers the pack, the resource pack cache and export.
 4. With `sql.enabled = true`, drop Adapt's tables from the `sql.database` schema:
 
 | Tables | Created when |

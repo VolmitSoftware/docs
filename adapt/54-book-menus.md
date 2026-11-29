@@ -2,13 +2,13 @@
 title: "Book Menus"
 description: "Serve the Adapt resource pack so vanilla clients get book menus"
 published: true
-date: 2026-11-28T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
 ---
 
-On Paper, Purpur, Folia, and Spigot, Adapt builds a resource pack and offers it to players on the vanilla Java client. With the pack loaded, the Skills, skill, adaptation, and Mutate menus open as book pages in each skill's theme, with animated page art. Other Adapt menus open on a plain ledger page. A player who declines the pack, or whose client cannot load it, keeps the chest menus, unless `pack.required` is on.
+On Paper, Purpur, Folia, and Spigot, and on Fabric, Forge, and NeoForge servers for Minecraft 26.1.2 to 26.3, Adapt builds a resource pack and offers it to players whose Java client has no Adapt mod. With the pack loaded, the Skills, skill, adaptation, and Mutate menus open as book pages in each skill's theme, with animated page art. Other Adapt menus open on a plain ledger page. A player who declines the pack, or whose client cannot load it, keeps the chest menus, unless `pack.required` is on.
 
 Settings are the `pack` keys in `adapt.toml`. The keys that build, host and schedule the pack apply on restart; `reofferAfterDecline`, the nudge, menu item, mod, prompt, `required`, `uiSounds` and `hud` keys apply when the file is saved. What players see and click is in [Book menus for players](/adapt/55-book-menus-players).
 
@@ -20,13 +20,12 @@ Settings are the `pack` keys in `adapt.toml`. The keys that build, host and sche
 |---|---|---|
 | Paper, Purpur, or Folia, Minecraft 26.1.2 to 26.3 | Through the pack | A dialog over the page |
 | Spigot, Minecraft 26.1.2 to 26.3 | Through the pack | Typed in chat. `cancel` stops |
-| Fabric, Forge, or NeoForge | Through the Adapt client mod only | Handled by the client mod |
+| Fabric, Forge, or NeoForge, Minecraft 26.1.2 to 26.3 | Through the pack | A dialog over the page |
+| Fabric, Forge, or NeoForge, Minecraft 1.20.1 or 1.21.1 | Through the Adapt client mod only | Handled by the client mod |
 
-Fabric, Forge, and NeoForge servers have no pack, no pack prompt, no `/adapt pack` command, and no pack folder, and nothing on this page applies to them. Players there install the Adapt client mod, which has the book pages and all of their art built in. A player without the client mod on such a server gets the chest menus and the action bar.
+Adapt builds one pack for 26.1.2 through 26.3 clients. Fabric, Forge, and NeoForge servers for 1.20.1 and 1.21.1 have no pack, no pack prompt, no `/adapt pack` command, and no pack folder, since those clients cannot load the pack, and nothing on this page applies to them. A player without the client mod on such a server gets the chest menus and the action bar.
 
-The plugin builds one pack for 26.1.2 through 26.3 clients.
-
-Full pages draw over the player's inventory rows while a page is open. If the server build cannot open those windows, Adapt logs `Pack canvas windows are not available on this server build; pack menus use plain chests` once. Pages then use the chest rows only, and the player's inventory shows below the page.
+Full pages draw over the player's inventory rows while a page is open. If a plugin server's build cannot open those windows, Adapt logs `Pack canvas windows are not available on this server build; pack menus use plain chests` once. Pages then use the chest rows only, and the player's inventory shows below the page.
 
 ## Who gets book menus
 
@@ -37,11 +36,11 @@ Full pages draw over the player's inventory rows while a page is open. If the se
 | Adapt client mod | The mod's own book. The pack is never offered |
 | Bedrock, through Geyser or Floodgate | Chest menus. The pack is never offered |
 
-A player who runs the Adapt client mod is recognised when the mod answers within `pack.handshakeWindowMillis` of joining. Bedrock players are recognised through the Floodgate or Geyser API when either plugin is loaded. Players cannot switch book menus off for themselves: a player with the pack loaded gets book pages.
+A player who runs the Adapt client mod is recognised when the mod answers within `pack.handshakeWindowMillis` of joining. Bedrock players are recognised through the Floodgate or Geyser API when either is installed. Players cannot switch book menus off for themselves: a player with the pack loaded gets book pages.
 
 ## How the pack reaches players
 
-1. On start, Adapt builds the pack off the main thread and stores it in `plugins/Adapt/pack/cache/`. A later start with the same content loads the stored pack. When a [pack zip](#pack-zip) that fits is in `plugins/Adapt/pack/`, Adapt uses it instead of building.
+1. On start, Adapt builds the pack off the main thread and stores it in `plugins/Adapt/pack/cache/`, or `config/adapt/pack/cache/` on a mod server. A later start with the same content loads the stored pack. When a [pack zip](#pack-zip) that fits is in that `pack/` folder, Adapt uses it instead of building.
 2. The log reports the result: `Baked the Adapt pack in <seconds> s: <size> MB, sha1 <hash>.`, or `Loaded the cached Adapt pack ...` for a stored pack.
 3. Adapt picks where players download the pack, as described in [Hosting the pack](#hosting-the-pack). By default that is the published copy on GitHub.
 4. Adapt offers the pack as `pack.offer` sets: on every join after the client mod window, on the player's first Adapt menu after each join, or only through `/adapt pack offer`.
@@ -70,10 +69,10 @@ If the build fails, Adapt logs `Could not build the Adapt resource pack; players
 
 ## Pack zip
 
-Each Adapt release comes with `Adapt Pack v<version>.zip`. You do not need it: the plugin builds the same pack itself at startup. To skip that build, use the zip:
+Each Adapt release comes with `Adapt Pack v<version>.zip`. You do not need it: Adapt builds the same pack itself at startup. To skip that build, use the zip:
 
 1. Download the zip from the same release as your Adapt jar.
-2. Put the zip in `plugins/Adapt/pack/`. Create the folder if it is missing.
+2. Put the zip in `plugins/Adapt/pack/`, or `config/adapt/pack/` on a mod server. Create the folder if it is missing.
 3. Restart the server.
 
 When Adapt uses the zip, it logs `Using the Adapt pack zip <file>, nothing baked: <size> MB, sha1 <hash>.` Players then get the pack as they would a pack Adapt built: the same prompt, the same download address, and the same book menus. The zip only skips the local build; it does not change where players download from.
@@ -104,7 +103,7 @@ Adapt reads the folder at start and whenever the pack content changes while the 
 |---|---|
 | Sent the Adapt pack. | The prompt is on its way |
 | No Adapt pack is available. | No pack is built yet |
-| The server could not host the Adapt pack. | Players cannot get the published copy, and nothing else hosts the pack: `pack.serve` is off with no `pack.externalUrl`, or the listener could not open |
+| The server could not host the Adapt pack. | Players cannot get the published copy, and nothing else hosts the pack: `pack.serve` is off with no `pack.externalUrl`, the listener could not open, or the listener has a private address and the player connects from outside that network |
 | This server does not offer the Adapt pack. | `pack.enabled` is off or `pack.merged` is on |
 | Your Adapt client already shows book menus. | The player runs the Adapt client mod |
 | Bedrock clients cannot load the Adapt pack. | The player is on Bedrock |
@@ -124,13 +123,13 @@ Adapt reads the folder at start and whenever the pack content changes while the 
 | `pack.modUrl` | `"https://github.com/VolmitSoftware/Adapt/releases"` | Download link for the client mod in the chat lines. Blank names the mod without a link |
 | `pack.strongPrompt` | `true` | Shows the full prompt that describes the book menus. `false` shows only the `pack.promptKey` text |
 | `pack.required` | `false` | Sends the pack as required; declining it disconnects the player. See [Required pack](#required-pack) |
-| `pack.uiSounds` | `true` | Plays quiet page and click sounds in book menus. `effects.soundsEnabled` and the player's effects preference also mute them |
+| `pack.uiSounds` | `true` | Plays quiet page and click sounds in book menus. `effects.aestheticSounds` and the player's **Aesthetic effects** preference also mute them |
 | `pack.hud` | `"corner"` | Where players with the pack see skill XP, ability cooldowns and statuses: `corner`, `hotbar` or `off`. See [HUD](#hud). Another value logs a warning and uses `corner` |
 | `pack.handshakeWindowMillis` | `3000` | Milliseconds after joining that Adapt waits for the Adapt client mod before offering. Clamped to 0 to 60000 |
-| `pack.serve` | `true` | Serves the pack from Adapt's own HTTP listener when players cannot use the published copy. Ignored while `pack.externalUrl` is set |
+| `pack.serve` | `true` | Serves the pack from Adapt's own HTTP listener when players cannot use the published copy. While `pack.publicUrl` is blank and the listener's address is private, only players on a private network are offered it. Ignored while `pack.externalUrl` is set |
 | `pack.bind` | `"0.0.0.0"` | Address the listener binds. `0.0.0.0` listens on every interface |
 | `pack.port` | `8164` | TCP port of the listener. `0` picks a free port at each start |
-| `pack.publicUrl` | `""` | Base address players download from, such as `http://play.example.com:8164`. Blank uses the bind address, or this machine's address when binding `0.0.0.0` |
+| `pack.publicUrl` | `""` | Base address players download from, such as `http://play.example.com:8164`. Blank uses the bind address, or this machine's address when binding `0.0.0.0`. When that address is private, players connecting from the internet are not offered the pack |
 | `pack.externalUrl` | `""` | Address of a pack you host yourself. `{sha1}` is replaced with the pack hash. While set, players always download from it and the listener stays closed |
 | `pack.releaseUrl` | `"https://github.com/VolmitSoftware/Adapt/releases/download/ResourcePack/Adapt.Pack.v{version}.zip"` | Address of the published pack. `{version}` is replaced with the Adapt version. Blank always hosts the pack on this server |
 | `pack.promptKey` | `"adapt.pack.prompt"` | Message key of the prompt text while `pack.strongPrompt` is off. An unknown key uses `adapt.pack.prompt` |
@@ -138,7 +137,7 @@ Adapt reads the folder at start and whenever the pack content changes while the 
 | `pack.merged` | `false` | Players get Adapt's files inside another pack. Adapt still builds and exports the pack, but neither serves nor offers it. See [Merged packs](#merged-packs) |
 | `pack.bakeThreads` | `0` | Threads that build the pack. `0` uses half the processor cores, at most four. Clamped to 0 to 16. More threads build faster and use more memory |
 
-Paths are inside `plugins/Adapt/`.
+Paths are inside `plugins/Adapt/`, or `config/adapt/` on a mod server.
 
 To change the prompt text, edit the `adapt.pack.prompt_strong` message, or `adapt.pack.prompt` with `pack.strongPrompt = false`, in your language file. See [Localization](/adapt/07-localization).
 
@@ -185,6 +184,14 @@ Adapt opens the listener the first time it needs it and logs `Serving the Adapt 
 3. Restart.
 
 A player who cannot reach the listener accepts the prompt, the download fails, and the player stays on chest menus.
+
+When `pack.publicUrl` is blank and the listener's address is private (loopback, `10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16`, link-local, carrier-grade NAT `100.64.0.0/10`, or an IPv6 unique-local or link-local address), Adapt offers the pack only to players who also connect from such an address, so players on your LAN still get it. Everyone else keeps chest menus without a prompt or a chat line. Adapt logs this once at start:
+
+```none
+Players are offered the Adapt pack at http://<address>:<port>, a private address, only when they connect from a private network. Set pack.publicUrl to the address players reach, or pack.externalUrl to a pack you host elsewhere.
+```
+
+This applies only to the built-in listener. Players sent to the published copy, or to `pack.externalUrl`, are offered the pack wherever they connect from.
 
 If the port is in use, Adapt logs `Could not serve the Adapt pack on <bind>:<port>: <reason>; the pack is not offered.` Choose another port and restart. With `pack.port = 0` the port changes at every start, so it cannot be opened in a firewall ahead of time.
 
@@ -241,7 +248,7 @@ When two packs add the same file, the plugin that builds the merged pack decides
 
 In merged mode a player gets book pages once their client reports that a server pack loaded. A later report that a pack was declined, failed, or was discarded returns the player to chest menus. Adapt cannot tell which pack loaded, so a client that loaded an unrelated server pack also gets book pages. Bedrock players keep chest menus.
 
-On Paper, Purpur, and Folia, Adapt reads the pack status the player joined with, so a `server.properties` pack counts. On Spigot, only packs sent after the player joined count, so a `server.properties` pack does not give book pages there.
+On Paper, Purpur, Folia, and mod servers, Adapt reads the pack status the player joined with, so a `server.properties` pack counts. On Spigot, only packs sent after the player joined count, so a `server.properties` pack does not give book pages there.
 
 ## Other server packs
 

@@ -2,7 +2,7 @@
 title: "Skill - TragOul"
 description: "TragOul XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-28T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -30,9 +30,9 @@ Every adaptation has an enable switch in the bottom settings row of its level sc
 | Death Sense | Select the same target presets; use red-to-yellow or blue-to-white health outlines. |
 | Life Share, Thorns | Ignore passive mobs. |
 | Marrow Armor | Keep 0, 4, or 8 bones after the full absorption cost. |
-| Skeletal Servant | Permit replacement at the server's cap; keep a bone reserve; choose assist-and-hunt, defend-owner, or passive behavior. |
+| Skeletal Servant | Permit replacement at the server's cap; keep a bone reserve; choose assist-and-hunt, defend-owner, or passive behavior; pick Guard, Bowman, or Berserker for each of Servant 1 to 5. |
 
-Blood Pact, Curse of Frailty, Last Rites, Soul Siphon, and Healing have the enable switch. Turning off Skeletal Servant dismisses owned servants without refunding bones or resetting the summon cooldown. Changing stance clears their current targets. Undead includes zombies and variants, skeletons and variants, phantoms, zombified piglins, zoglins, withers, and undead horses; arthropods includes spiders, cave spiders, silverfish, endermites, and bees.
+Blood Pact, Curse of Frailty, Last Rites, Soul Siphon, and Healing have the enable switch. Turning off Skeletal Servant dismisses owned servants without refunding bones or resetting the summon cooldown. Changing stance clears their current targets, and changing a servant slot's role rearms the living servant in that slot at once. Undead includes zombies and variants, skeletons and variants, phantoms, zombified piglins, zoglins, withers, and undead horses; arthropods includes spiders, cave spiders, silverfish, endermites, and bees.
 
 ## Adaptations
 
@@ -214,7 +214,17 @@ Damage you are credited for heals you, including melee, arrows, TNT you lit, lin
 
 5 levels · 5 knowledge
 
-Sneak-right-click air or a block with bones in the main hand to raise a skeleton at your feet that takes your current mark; item-use protection blocks the summon, and block-use protection blocks it on that block. Servants are tagged `adapt:tragoul_servant_owner`, do not burn in daylight, drop nothing, cannot damage you, inherit your other TragOul effects, including siphon, curse, and plague, and wear leather, chainmail, iron, or diamond plus a sword or bow, and creative mode skips the bone cost. Servants never target your tamed pets, marker armor stands, invulnerable mobs, NPCs, or Adapt minions, such as bound golems and other skeletal servants.
+Sneak-right-click air or a block with bones in the main hand to raise a skeleton at your feet that takes your current mark; item-use protection blocks the summon, and block-use protection blocks it on that block. Servants are tagged `adapt:tragoul_servant_owner`, do not burn in daylight, drop nothing, cannot damage you, inherit your other TragOul effects, including siphon, curse, and plague, and wear leather, chainmail, iron, or diamond, and creative mode skips the bone cost. Servants never target your tamed pets, marker armor stands, invulnerable mobs, NPCs, or Adapt minions, such as bound golems and other skeletal servants.
+
+Each servant takes the role of the loadout slot it fills, Servant 1 to Servant 5, one per adaptation level. A slot unlocks at the level that allows that many servants, and a new servant fills the lowest slot no living servant holds. A sixth or seventh servant from the Golemancy bonus takes the role of Servant 1 or Servant 2. Any mix works, including three of one role. Sneak-right-click one of your servants with a bone to move its slot to the next role the server allows; the servant rearms on the spot, keeps its armor and the same share of its health, and the choice is saved like the Settings tab.
+
+| Role | Weapons | Fights |
+|------|---------|--------|
+| Guard | Sword and shield | `guardHealthMultiplier` health and `guardDamageMultiplier` melee damage, armor in each slot at `guardArmorChance`. The shield stops `guardFrontBlockFraction` of any hit from within 60 degrees of where the guard faces. A guard more than `guardLeashRadius` blocks from you drops its target and walks back. |
+| Bowman | Bow | `bowmanHealthMultiplier` health, armor at `bowmanArmorChance`, arrows deal `bowmanArrowDamageMultiplier` times their damage. Shoots like a skeleton and steps away from a target that closes inside `bowmanRetreatDistance` blocks. |
+| Berserker | Axe | `berserkerHealthMultiplier` health, the axe's higher damage times `berserkerDamageMultiplier`, armor at `berserkerArmorChance`, `berserkerSpeedMultiplier` movement speed, and `berserkerChaseMultiplier` times the search radius and follow range. Half a swing after a landed hit it strikes again for `berserkerFollowUpFraction` of that hit, while it still targets the victim. |
+
+Servants last `durationTicksBase` plus `durationTicksFactor` at full level percent, never past `lifetimeCeilingTicks` (2 minutes by default): 40 seconds at level 1 and 80 seconds at level 2. From `permanentAtLevel` (level 3) they never expire; they still leave when they die, when the cap replaces the oldest, or when you log out, die, change dimension, unlearn or turn off the adaptation, or the server stops. Lifetime granted past the ceiling, from higher levels or Golemancy, adds `damageBonusPerExtraTenSeconds` damage per 10 seconds instead: 6% at level 4 and 12% at level 5 without Golemancy. Bone golem labels show no timer for a permanent servant.
 
 Your Golemancy skill level raises the servant cap by one for every `golemancyCapBonusEveryLevels` levels, up to `golemancyCapBonusMax` extra servants and never past 16, and lengthens servant lifetime by `golemancyDurationBonusPerLevel` per level, up to `golemancyDurationBonusMax`; each extra servant still costs `healthCostPerMinion` maximum health. With Golemancy's [Bone Frame](/adapt/34-skill-golemancy#bone-frame-golem-bone-frame), your servants also answer Crook signals, show status labels, wear a Bone Lattice of runes, and pay Golemancy XP for their kills, and with [Golem Mending](/adapt/34-skill-golemancy#golem-mending-golem-mending), bone meal heals them.
 
@@ -226,17 +236,33 @@ Unlearning Skeletal Servant dismisses your ordinary servants and bound bone gole
 |-----|--------------|------------------|
 | `boneCostBase` | `8` | Bones per summon at level percent 0. |
 | `boneCostReduction` | `5` | Bones removed from that cost at full level percent, floored at 1. |
-| `durationTicksBase` | `400` | Servant lifetime in ticks at level percent 0. |
-| `durationTicksFactor` | `800` | Extra lifetime ticks at full level percent, floored at 100. |
+| `durationTicksBase` | `0` | Servant lifetime in ticks at level percent 0. |
+| `durationTicksFactor` | `4000` | Extra lifetime ticks at full level percent, floored at 100. |
+| `lifetimeCeilingTicks` | `2400` | Longest a servant lasts in ticks. Lifetime past it becomes damage instead of time. |
+| `permanentAtLevel` | `3` | Level from which summoned servants never expire. 0 keeps every servant timed. |
+| `damageBonusPerExtraTenSeconds` | `0.015` | Extra servant damage per 10 seconds of lifetime past the ceiling, as a fraction. 0.015 is 1.5%. |
 | `cooldownMillisBase` | `10000` | Milliseconds between summons at level percent 0. |
 | `cooldownMillisFactor` | `9000` | Milliseconds removed at full level percent, floored at 1000. |
 | `servantCapPerLevel` | `1.0` | Living servants allowed per learned level, hard-capped at 16 per owner. |
 | `replaceOldestAtCap` | `true` | True recycles your oldest servant when summoning at the cap. False refuses the summon. |
 | `playerThreatWindowMillis` | `5000` | Milliseconds the last thing you hit or that hit you stays the pack's mark. |
-| `gearChancePerPiece` | `0.55` | Chance per armor slot that a new servant spawns wearing something, 0-1. |
 | `enchantChanceBase` | `0.0` | Chance an equipped piece is enchanted at level percent 0, 0-1. |
 | `enchantChanceFactor` | `0.45` | Extra enchant chance at full level percent. |
-| `bowChance` | `0.3` | Chance a servant spawns with a bow instead of a sword, 0-1. |
+| `guardHealthMultiplier` | `1.2` | Guard max health as a multiple of a plain servant's. |
+| `guardDamageMultiplier` | `0.75` | Guard melee damage as a multiple of a plain servant's. |
+| `guardArmorChance` | `0.8` | Chance per armor slot that a new guard spawns wearing something, 0-1. |
+| `guardFrontBlockFraction` | `0.4` | Share of a hit from within 60 degrees of the guard's facing that its shield stops, 0-1. |
+| `guardLeashRadius` | `8` | Blocks a guard may stray from you before it walks back. 0 lets guards roam. |
+| `bowmanHealthMultiplier` | `0.75` | Bowman max health as a multiple of a plain servant's. |
+| `bowmanArrowDamageMultiplier` | `1.25` | Bowman arrow damage as a multiple of a plain archer servant's. |
+| `bowmanArmorChance` | `0.35` | Chance per armor slot that a new bowman spawns wearing something, 0-1. |
+| `bowmanRetreatDistance` | `5` | Blocks inside which a bowman steps back from its target. 0 holds its ground. |
+| `berserkerHealthMultiplier` | `0.8` | Berserker max health as a multiple of a plain servant's. |
+| `berserkerDamageMultiplier` | `1.0` | Berserker melee damage as a multiple of a plain servant's, on top of the axe's higher damage. |
+| `berserkerArmorChance` | `0.3` | Chance per armor slot that a new berserker spawns wearing something, 0-1. |
+| `berserkerSpeedMultiplier` | `1.15` | Berserker movement speed as a multiple of a plain skeleton's. |
+| `berserkerChaseMultiplier` | `1.5` | Berserker search radius and follow range as a multiple of a plain servant's; search stays capped at 24. |
+| `berserkerFollowUpFraction` | `0.35` | Share of a landed berserker hit struck again half a swing later, 0-1. 0 turns it off. |
 | `healthBonusPerLevel` | `3.0` | Health points of max health added to a servant per learned level. |
 | `attackBonusPerLevel` | `1.0` | Health points of attack damage added to a servant per learned level. |
 | `retargetIntervalTicks` | `20` | Ticks between retarget pulses, floored at 10. |

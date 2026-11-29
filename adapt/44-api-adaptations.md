@@ -2,7 +2,7 @@
 title: "API - Adaptations"
 description: "Defining an adaptation: config, costs, requirements, levels, preferences, stat lines, recipes, custom items, HUD, pulses and threading"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-28T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
@@ -32,6 +32,7 @@ import art.arcane.adapt.api.content.AdaptationConfig;
 import art.arcane.adapt.api.content.Cooldowns;
 import art.arcane.adapt.api.content.SimpleAdaptation;
 import art.arcane.adapt.api.content.StatLines;
+import art.arcane.adapt.api.fx.FxKind;
 import art.arcane.adapt.api.fx.FxPriority;
 import art.arcane.adapt.api.fx.Particles;
 import art.arcane.adapt.api.fx.Sounds;
@@ -84,9 +85,9 @@ public final class Prospect extends SimpleAdaptation<Prospect.Config> {
     HudStatus.cooldown(player, this, cooldown);
     List<BlockRef> ores = scan(event.clickedBlock(), radius(level, GeodeLens.holds(player)));
     for (BlockRef found : ores.subList(0, Math.min(ores.size(), getConfig().maxMarkers))) {
-      fx(found.location().add(0.5D, 0.5D, 0.5D), FxPriority.GAMEPLAY).only(player).burst(Particles.WAX_OFF, 6, 0.3D);
+      fx(found.location().add(0.5D, 0.5D, 0.5D), FxPriority.GAMEPLAY, FxKind.FUNCTIONAL, player).only(player).burst(Particles.WAX_OFF, 6, 0.3D);
     }
-    fx(player.location(), FxPriority.GAMEPLAY).sound(Sounds.BLOCK_AMETHYST_BLOCK_CHIME, 0.8F, ores.isEmpty() ? 0.6F : 1.4F);
+    fx(player.location(), FxPriority.GAMEPLAY, FxKind.FUNCTIONAL, player).sound(Sounds.BLOCK_AMETHYST_BLOCK_CHIME, 0.8F, ores.isEmpty() ? 0.6F : 1.4F);
     HudStatus.show(player, this, text("hud.found").with("count", ores.size()));
     addStat(player, USES_STAT, 1D);
   }
@@ -139,6 +140,8 @@ public final class Prospect extends SimpleAdaptation<Prospect.Config> {
   }
 }
 ```
+
+Every `fx`, `timeline` and `sfx` call states an `FxKind` and the player whose ability makes the effect. `FxKind.FUNCTIONAL` effects carry information, such as Prospect's ore markers and its found-or-not chime, and always show. `FxKind.AESTHETIC` effects decorate; they show only while the server's `effects.aestheticParticles` and `effects.aestheticSounds`, the adaptation's `showParticles` and `showSounds`, and that player's **Aesthetic effects** preference allow them, and otherwise reach nobody. The overloads without a kind make aesthetic effects with no causing player. `Fx.particlesAllowed` and `Fx.soundsAllowed` answer the same question for an effect sent straight to the platform.
 
 The scan reads every block in the cube at once on the event's thread, which is fine for Prospect's small radius. A wider search belongs in a [block scan](/adapt/50-api-abilities-protection#block-scans), which spreads its reads over ticks.
 
