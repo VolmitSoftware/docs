@@ -2,7 +2,7 @@
 title: "API - Text and Translations"
 description: "Message bundles, convention keys, Text values and arguments, config field labels, and admin overrides of addon messages"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
@@ -37,6 +37,7 @@ name = "Geology"
 description = "Read the rock you break and learn what lies inside it."
 quip = "Every stone has a story."
 xp_note = "Placed blocks pay nothing."
+fuel = "spend a bite of hunger"
 
 [skill.geology.group]
 field = "Field work"
@@ -107,8 +108,8 @@ For the skill `example:geology` and the adaptation `example:geology/prospect`, w
 | `example.skill.geology.unlock_quip.1` | Toast lines for unlocked adaptations, numbered from 1. Optional |
 | `example.skill.geology.xp.<source>` | The XP guide line of a declared source |
 | `example.skill.geology.mutated.noun`, `.mutated.adjective` | Mutation name when the skill leads or joins as partner |
-| `example.skill.geology.block.<slot>` | The phrase of each mutation block |
-| `example.pair.<lead>.<partner>.<recipe>` | Text of a signature or pair text this addon registers, with both parent ids dotted, such as `example.pair.example.geology.adapt.pickaxe.graft`. `TextKeys.pair(namespace, slot)` builds it |
+| `example.skill.geology.fuel` | The phrase naming what the skill's Fuel costs. `TextKeys.fuel(skill)` builds it |
+| `example.pair.<lead>.<partner>.<slot>` | Name, description and stat labels of a signature this addon registers, with both parent ids dotted and the slot `first`, `second` or `third`, such as `example.pair.example.geology.adapt.pickaxe.first`. `TextKeys.pair(namespace, slot)` builds it |
 | `example.adaptation.geology.prospect.name` | Adaptation name |
 | `example.adaptation.geology.prospect.description` | Adaptation description |
 | `example.adaptation.geology.prospect.short_name` | Name on its skill's pages. Optional |
@@ -126,7 +127,7 @@ A path's `/` becomes a dot. `TextKeys` builds each of these from an id: `TextKey
 
 Inside a skill or adaptation, `text("relative.key")` is a message below the component's own key: in Prospect, `text("hud.found")` is `example.adaptation.geology.prospect.hud.found`.
 
-Adapt declares the config field keys of every skill, adaptation, upgrade and mutation block an addon registers, in English, from the config class: the label is the field name split into words, `stoneXp` as "Stone Xp", and the description is the field's `@ConfigDoc` text followed by `Effect: ` and its `impact`. Editing the annotation edits the English everywhere, the TOML file comment and the config menu alike. A bundle translates these keys in any locale without restating the English, and an `en_US` entry for one of them replaces the derived English. Adapt's built-in content gets its config field English the same way.
+Adapt declares the config field keys of every skill, adaptation, upgrade, signature and Fuel an addon registers, in English, from the config class: the label is the field name split into words, `stoneXp` as "Stone Xp", and the description is the field's `@ConfigDoc` text followed by `Effect: ` and its `impact`. Editing the annotation edits the English everywhere, the TOML file comment and the config menu alike. A bundle translates these keys in any locale without restating the English, and an `en_US` entry for one of them replaces the derived English. Adapt's built-in content gets its config field English the same way.
 
 The built-in content's own messages are the bundle of the namespace `adapt`, and every built-in key starts with `adapt.`, as in `adapt.skill.swords.name` or `adapt.gui.preferences.reset`. Built-in keys and addon keys share one key space split by namespace, so no addon namespace, `gui`, `skill` or `herbalism` included, can clash with a built-in key. `TextKeys` builds a built-in key from a built-in id the same way as an addon's: `TextKeys.skill(Id.adapt("swords"))` is `adapt.skill.swords`.
 

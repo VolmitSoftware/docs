@@ -2,7 +2,7 @@
 title: "Installation & Configuration"
 description: "Adapt files, requirements, settings, and uninstalling"
 published: true
-date: 2026-11-28T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -183,6 +183,7 @@ Skill and adaptation files are named after their ids: the skill `adapt:swords` i
 | `maxPowerScale` | `1.6` | Max power is `floor(maxPowerScale * sqrt(masterLevel))`; each held adaptation uses 1 |
 | `xpInCreative` | `false` | Allows skill XP while in creative or spectator |
 | `rewardSpawnedMobKills` | `false` | Pays skill XP for mobs from spawners, trial spawners, spawn eggs, buckets, breeding, portals, commands, and golem, snowman, or wither builds, the same as for naturally spawned mobs. False pays nothing for them in every skill, mutation, and upgrade. See [Provenance and novelty](/adapt/05-configuration-math#provenance-and-novelty) |
+| `xpProtections` | `true` | Applies all of Adapt's XP anti-farming rules: skill freshness and repeat decay (`farmPrevention`), novelty, stillness and field-cycle decay (`xpIntegrity`), the per-minute limits in `xpEarningLimits`, no XP for placed, replaced or bone-mealed blocks or for spawner, egg, bucket and bred mobs, the per-victim combat XP budget, the item transfer XP allowance and the per-minute cap on upgrade XP. False turns all of them off at once and pays every source in full, whatever those sections and `rewardSpawnedMobKills` say. Minions, grave mobs and the killer's own pets still pay nothing, and placed blocks still give no extra drops. Hot-reloadable |
 | `allowAdaptationsInCreative` | `false` | Allows adaptation effects while in creative |
 | `blacklistedWorlds` | two placeholder keys | Namespaced world keys where Adapt gameplay is off |
 | `blacklistedGrowables` | `[]` | Block names that no Adapt adaptation grows. See [Growth blacklist](#growth-blacklist). Hot-reloadable |
@@ -194,6 +195,8 @@ Skill and adaptation files are named after their ids: the skill `adapt:swords` i
 | `advancementUnlockToasts` | `true` | Shows Adapt's advancement unlock popup. Disable it to suppress the popup and its client-controlled sound without suppressing the recorded grant |
 | `levelMilestoneSoundVolume` | `0.175` | Volume from 0 to 1 for Adapt's explicit paired sounds every ten skill levels. This cannot independently change Minecraft's built-in advancement-toast sound |
 | `preventHunterSkillsWhenHungerApplied` | `true` | Blocks Hunter passives while the player has the Hunger effect |
+
+Each skill file can tune its own XP. `xpMultiplier` scales the whole skill. `[xpSources]` scales or zeroes single sources by name, for example `mine = 0.0` in the Pickaxes skill file stops XP for mining while combat XP still pays. `[xpProtections]` overrides the anti-farming rules for that skill: `spawnedMobs = "off"` in the Hunter file pays spawner kills for Hunter only, and `all = "on"` keeps every rule for one skill when `xpProtections = false` in `adapt.toml`. Settings left at their defaults change nothing. Each skill page lists its source names.
 
 Default `blacklistedWorlds` entries are `minecraft:some_world_adapt_should_not_run_in` and `example:another_world`, neither of which matches a real world.
 

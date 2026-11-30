@@ -2,7 +2,7 @@
 title: "Configuration Math"
 description: "XP multipliers, progression curves, knowledge, and ability power"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -66,6 +66,8 @@ L(xp) = (sqrt(1440000 + 400 * xp) - 1200) / 200
 
 Level 1 is 1,300 XP. Level 10 is 22,000. Level 100 is 1,120,000. Other names are listed under Reference.
 
+`LINEAR_STEP_10` costs 100 XP for level 1 and 10 more for each level after: xp(L) = 5 * L^2 + 95 * L, so levels 1 to 4 sit at 100, 210, 330 and 460 XP.
+
 `experienceMaxLevel` defaults to 1000. On the one-second tick, XP past the cap grants 1 wisdom and sets that line to the XP for one level under the cap. Level lookups clamp to the cap.
 
 ## Master XP and power
@@ -105,7 +107,7 @@ If max power drops below used power, Adapt removes whole learned adaptations unt
 Accepted values for `xpCurve`. `ADAPT_BALANCED` is the default.
 
 ```
-ADAPT_BALANCED  LINEAR_EXPONENTIAL_1  LINEAR_EXPONENTIAL_2  LINEAR_EXPONENTIAL_3
+ADAPT_BALANCED  LINEAR_STEP_10  LINEAR_EXPONENTIAL_1  LINEAR_EXPONENTIAL_2  LINEAR_EXPONENTIAL_3
 QLOG  ELIN  CUBRT  HYPER  SIGM  SKYRIM  WOW
 X1D2  X1D5  X2  X3  X4  X5  X6  X7
 L1K  L4K  L8K  L16K
@@ -152,13 +154,6 @@ XL20L7  XL40L7  XL80L7  XL100L7  XL160L7
 | `maxMutations` | `0` | Most mutations one player may hold; `0` means no limit. A skill is in one mutation only, so 24 skills allow at most 12 |
 | `sameActionSmallerShare` | `0.25` | Share of the smaller award kept when one action pays both parents of a mutated skill |
 | `rateAllowanceMultiplier` | `1.5` | Scales a mutated skill's per-skill allowance in `[xpEarningLimits]` |
-| `triggerCooldownMillisAtFirstLevel` | `8000` | Graft and Echo cooldown at level 1 |
-| `triggerCooldownMillisAtTopLevel` | `4000` | Graft and Echo cooldown at the top level; levels between scale linearly |
-| `convergenceCooldownMillis` | `45000` | Convergence cooldown |
-| `barterCooldownMillis` | `6000` | Barter cooldown, at least 500 |
-| `attunementIntervalMillis` | `20000` | Time between Attunement boons while its State holds, at least 1000 |
-| `hostileRadius` | `6.0` | Blocks within which a hostile makes an either Trigger use the fight Strike and becomes its target |
-| `doubleSneakWindowMillis` | `400` | Longest gap between the two presses of Barter's double-tap sneak, at least 50 |
 | `upgradeXpPerMinute` | `600.0` | Most skill XP one upgrade pays a player each minute |
 | `overchargeStrength` | `1.5` | Multiplier on an upgrade's effect when it spends the partner skill's Fuel, from 1 to 4 |
 | `buildBlocksPerTick` | `64` | Most blocks all build batches together place, break or undo in one tick, from 1 to 4096 |

@@ -2,7 +2,7 @@
 title: "Skill - Swords"
 description: "Swords XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -337,12 +337,15 @@ A hit counts as critical for `sword.critical` when the attacker's fall distance 
 
 ### Skill configuration defaults
 
-Written to `plugins/Adapt/skills/swords.toml` on first load.
+Written to `plugins/Adapt/skills/adapt/swords.toml` on first load.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `enabled` | `true` | Set to false to disable the whole skill. |
 | `skillColor` | `"&e"` | Legacy ampersand color code used for this skill in menus and text. |
+| `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
+| `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `combat`, `kill`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `combat = 0.0`. |
+| `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
 | `cooldownDelay` | `1250` | Milliseconds between sword damage XP awards, per player. |
 | `damageXPMultiplier` | `6` | Multiplier applied to sword damage dealt when converting it to XP. |
 | `challengeSwordReward` | `500` | XP paid for `challenge_sword_100`. The 1k tier pays double and the 10k tier pays five times this value. |

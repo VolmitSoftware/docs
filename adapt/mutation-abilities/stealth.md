@@ -1,0 +1,1013 @@
+---
+title: "Mutation Abilities - Stealth"
+description: "The abilities of every mutation Stealth leads"
+published: true
+date: 2026-11-29T00:00:00.000Z
+tags: "adapt"
+editor: markdown
+dateCreated: 2026-11-29T00:00:00.000Z
+---
+These are the abilities of every [mutation](/adapt/35-mutations) Stealth leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Stealth is the partner, the abilities are on the lead's page.
+
+Each ability's settings are in `adaptations/adapt/mutated/stealth/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/stealth/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
+
+## Agility
+
+Stealth leading Agility makes the Fleet Shade.
+
+### Clinging Shadow
+
+First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+
+While you cling to a wall sneaking, mobs past close range cannot target you, whichever way they face. Letting go leaves a Shadow Decoy clinging to the wall.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `hiddenBeyondByLevel` | `6, 4, 2` | Only a mob watching from within this many blocks sees you while you cling, at levels 1, 2 and 3. |
+| `decoyTicks` | `80` | How long the clinging decoy stands, in ticks. |
+| `decoyAggroRadius` | `12` | Reach in blocks the clinging decoy pulls mobs from. |
+| `checkMillis` | `250` | Time between two checks for close watchers while you cling, in milliseconds. |
+
+### Running Snatch
+
+Second slot. No cooldown.
+
+Item Snatch works while you sprint at full Wind Up, pulling drops along your path into your inventory without stopping to sneak.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `2, 3, 4` | Reach in blocks drops are pulled from at levels 1, 2 and 3. |
+| `itemsByLevel` | `8, 16, 32` | Most drops pulled on each pulse at levels 1, 2 and 3. |
+| `windUpMillis` | `2000` | How long a sprint must last before Wind Up is full, in milliseconds. |
+| `pulseMillis` | `250` | Time between two pulls while you sprint, in milliseconds. |
+
+### Pounce Strike
+
+Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
+
+A hit landed while you are unseen, within 1 s of an air dash or of letting go of a wall, kills outright like Death Mark on mobs bigger than its health cap.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `15000, 12000, 9000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `capScaleByLevel` | `1.25, 1.5, 1.75` | How far past Death Mark's health cap a pounce can kill, at levels 1, 2 and 3, as a multiple of the cap. |
+| `windowMillis` | `1000` | How long after a dash or wall release the hit must land, in milliseconds. |
+| `dashStep` | `0.55` | Horizontal blocks per move, while airborne, that count as an air dash. |
+
+## Architect
+
+Stealth leading Architect makes the Stonewrought Shade.
+
+### Smoke Blind
+
+First slot. No cooldown.
+
+A Smoke Pellet cloud also raises a ring of tinted glass where it lands. Mobs outside cannot see in, and the glass drops nothing.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `heightByLevel` | `2, 2, 3` | Height of the glass ring in blocks at levels 1, 2 and 3. |
+| `lastMillisByLevel` | `3000, 5000, 8000` | How long the ring stands at levels 1, 2 and 3, in milliseconds. |
+| `maxBlocks` | `96` | Most glass blocks one ring places. |
+
+### Lifted Traps
+
+Second slot. No cooldown.
+
+Traps Trap Sense outlines can be taken apart while you sneak, as Mason's Eraser takes back what you placed: the item comes back to you, with no sound.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `trapsPerSneakByLevel` | `2, 4, 6` | Traps you can lift per sneak at levels 1, 2 and 3. |
+
+### Safe House
+
+Third slot. No cooldown.
+
+Ghost's Armor refills faster while you stand under a roof you built.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `refillByLevel` | `1.5, 2, 2.5` | Ghost's Armor refill under your roof at levels 1, 2 and 3, as a multiple of its usual rate. |
+| `roofReach` | `6` | Blocks over your head searched for the roof. |
+
+## Axes
+
+Stealth leading Axes makes the Cleaving Shade.
+
+### Ambush Cleave
+
+First slot. No cooldown.
+
+An unseen axe hit spreads its Assassinate damage to the creatures in the Cleave cone in front of you, not only the one you struck.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `spreadByLevel` | `0.4, 0.6, 0.8` | Share of the hit's damage each other creature takes at levels 1, 2 and 3. |
+| `targetsByLevel` | `2, 3, 4` | Most other creatures hit at levels 1, 2 and 3. |
+| `reach` | `3.5` | Reach of the cleave in blocks. |
+| `coneDot` | `0.3` | How wide the cone is, as the lowest facing dot a creature may sit at; 0 is a half circle. |
+
+### Armed Decoy
+
+Second slot. Cooldown: 2 s, 1.5 s, 1 s at levels 1, 2 and 3.
+
+While you hold an axe, hunters that strike your Shadow Decoy take a Cleave hit back and Sunder stacks.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `2000, 1500, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `sunderStacksByLevel` | `1, 2, 3` | Sunder stacks put on the hunter at levels 1, 2 and 3. |
+| `cleaveShare` | `0.5` | Share of your attack damage the Cleave hit back deals. |
+| `shredPerStack` | `2` | Armor points removed per Sunder stack. |
+| `toughnessShredRatio` | `0.5` | Share of each stack's armor shred also taken from armor toughness. |
+| `sunderTicks` | `120` | How long the Sunder stacks last, in ticks. |
+
+### Quiet Woodcutter
+
+Third slot. No cooldown.
+
+While Shadowmeld hides you, logs you chop with an axe do not break your veil, and the falling wood alerts no one.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `logsByLevel` | `4, 8, 16` | Logs you can chop per meld at levels 1, 2 and 3. |
+| `hushRadius` | `16` | Reach in blocks of the mobs the falling wood does not alert. |
+
+## Blocking
+
+Stealth leading Blocking makes the Shielded Shade.
+
+### Shielded Decoy
+
+First slot. No cooldown.
+
+Your Shadow Decoy raises your shield. Arrows that hit it fly back at their shooters, and melee hits it takes build counter stacks that your next melee hit spends as extra damage.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reflectsByLevel` | `1, 2, 3` | Arrows each decoy sends back at levels 1, 2 and 3. |
+| `hitsPerStackByLevel` | `2, 1, 1` | Melee hits on the decoy per counter stack at levels 1, 2 and 3. |
+| `maxStacksByLevel` | `3, 4, 5` | Most counter stacks held at levels 1, 2 and 3. |
+| `damagePerStack` | `1.5` | Extra damage per stack on your next melee hit. |
+| `stackMillis` | `10000` | How long stacks wait for your next hit, in milliseconds. |
+| `maxRememberedDecoys` | `1024` | Decoys remembered for their reflect count before the record is cleared. |
+
+### Smoke Wall
+
+Second slot. No cooldown.
+
+A Smoke Pellet cloud you throw works as a Shield Wall for anyone behind it. Arrows that pass through the smoke lose most of their bite.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cutByLevel` | `0.5, 0.7, 0.9` | Share of projectile damage the smoke takes away at levels 1, 2 and 3. |
+| `maxWalls` | `64` | Most smoke walls standing at once across the server. |
+
+### Vanish Guard
+
+Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
+
+The first hit you take while Shadowmeld hides you is turned aside as a Perfect Guard parry, with or without a shield. You are revealed after it.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `parryShare` | `1` | Share of the hit the parry turns aside. |
+
+## Brewing
+
+Stealth leading Brewing makes the Distilled Shade.
+
+### Coated Ambush
+
+First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+
+An unseen hit uses one harmful potion from your off hand on the target, at a longer duration. Poison, Weakness, Slowness and the Bottled brews all work.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `durationScaleByLevel` | `1.5, 2, 3` | How many times the potion's duration the target gets at levels 1, 2 and 3. |
+
+### Laced Smoke
+
+Second slot. No cooldown.
+
+A Smoke Pellet thrown with a lingering potion in your other hand mixes the potion into the cloud. Mobs blinded inside also get its effect. One potion per throw.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `durationShareByLevel` | `0.4, 0.6, 0.8` | Share of the potion's duration the mobs in the cloud get at levels 1, 2 and 3. |
+| `maxTargets` | `32` | Most creatures dosed on each pulse. |
+
+### Umbral Refill
+
+Third slot. No cooldown.
+
+A crouched kill tops up the good potion effects you have active, up to the time each potion started with.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `refillMillisByLevel` | `5000, 8000, 12000` | Time added to each good potion effect per crouched kill at levels 1, 2 and 3, in milliseconds. |
+
+## Chronos
+
+Stealth leading Chronos makes the Timeless Shade.
+
+### Still Shadows
+
+First slot. No cooldown.
+
+While Shadowmeld hides you, mobs near you move slower. At level 3 projectiles near you hang in the air until you break it.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `4, 6, 8` | Reach in blocks of the slowing aura at levels 1, 2 and 3. |
+| `slownessAmplifierByLevel` | `0, 1, 2` | Slowness amplifier at levels 1, 2 and 3; each step slows by 15%. |
+| `projectilesFromLevel` | `3` | Level from which projectiles near you hang in the air. |
+| `slownessTicks` | `30` | How long each slowness pulse lasts, in ticks. |
+| `pulseMillis` | `1000` | Time between two aura pulses, in milliseconds. |
+| `maxEntities` | `32` | Most entities checked on each pulse. |
+| `maxProjectiles` | `16` | Most projectiles held at once. |
+
+### Retracing Decoy
+
+Second slot. No cooldown.
+
+Your Shadow Decoy walks back along the path you took in the last few seconds, as Rewind would replay it, so the hunters follow it away from you.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `replayMillisByLevel` | `2000, 3000, 4000` | How much of your recent path the decoy replays at levels 1, 2 and 3, in milliseconds. |
+| `sampleMillis` | `250` | Time between two recorded points of your path, in milliseconds. |
+| `stepTicks` | `5` | Ticks the decoy spends on each recorded point. |
+
+### Felt Before
+
+Third slot. No cooldown.
+
+When a hit breaks your Ghost's Armor, Deja Vu takes that damage as already felt, so the next hits of that kind are reduced.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `hitsByLevel` | `2, 3, 4` | Hits of the same kind reduced after the break at levels 1, 2 and 3. |
+| `reduction` | `0.3` | Share of each felt hit taken away, as Deja Vu reduces. |
+
+## Crafting
+
+Stealth leading Crafting makes the Forged Shade.
+
+### Quiet Disassembly
+
+First slot. No cooldown.
+
+An unseen hit can take apart the mob's held crossbow, axe or sword: part of its materials falls into your inventory, and the mob fights barehanded.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `chanceByLevel` | `0.3, 0.5, 0.7` | Chance an unseen hit takes the weapon apart at levels 1, 2 and 3. |
+| `yieldByLevel` | `0.25, 0.4, 0.5` | Share of the weapon's materials you get at levels 1, 2 and 3. |
+
+### Snatch and Pack
+
+Second slot. No cooldown.
+
+Item Snatch packs what it pulls in: when it brings your count of a compactable item to nine, it is turned into a block on the spot. Ingots and gems first, crops from level 2, everything Compactor knows at level 3.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cropsFromLevel` | `2` | Level from which crops are packed too. |
+| `everythingFromLevel` | `3` | Level from which everything Compactor knows is packed. |
+| `pulseMillis` | `500` | Time between two packing checks while you sneak, in milliseconds. |
+
+### Stolen Pattern
+
+Third slot. No cooldown.
+
+An unseen hit on a pillager, vindicator or piglin can lift the pattern of its weapon. Your next craft of that weapon gives back part of its ingredients.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `chanceByLevel` | `0.2, 0.3, 0.4` | Chance an unseen hit lifts the pattern at levels 1, 2 and 3. |
+| `savedByLevel` | `0.25, 0.35, 0.5` | Share of the weapon's ingredients given back on the next craft at levels 1, 2 and 3. |
+
+## Discovery
+
+Stealth leading Discovery makes the Wayfaring Shade.
+
+### Shadow Survey
+
+First slot. No cooldown.
+
+While Shadowmeld hides you, chests and spawners around you glow for you through walls, and from level 2 creatures do too.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `12, 18, 24` | Reach in blocks of the survey at levels 1, 2 and 3. |
+| `creaturesFromLevel` | `2` | Level from which creatures are outlined too. |
+| `maxMarks` | `32` | Most chests, spawners or creatures shown at once. |
+| `markerTicks` | `50` | How long a chest or spawner outline lasts, in ticks. |
+| `pulseMillis` | `2000` | Time between two surveys while melded, in milliseconds. |
+
+### Relic Pilfer
+
+Second slot. No cooldown.
+
+An unseen hit can lift a relic from the mob: a head, a pottery sherd or a trim template, worth Discovery XP through Relic Appraiser when you look it over. Once per mob.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `chanceByLevel` | `0.05, 0.1, 0.15` | Chance an unseen hit lifts a relic at levels 1, 2 and 3. |
+
+### Stone Ghost
+
+Third slot. No cooldown.
+
+Ghost's Armor refills faster underground, as World Armor reads the stone around you.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `fasterByLevel` | `0.2, 0.35, 0.5` | How much faster Ghost's Armor refills underground at levels 1, 2 and 3. |
+| `stoneHardness` | `1.5` | Least hardness of the block underfoot that counts as stone. |
+| `ceilingReach` | `4` | Blocks over your head searched for a stone ceiling. |
+
+## Enchanting
+
+Stealth leading Enchanting makes the Runic Shade.
+
+### Lifted Enchant
+
+First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+
+An unseen hit on a mob wearing or holding enchanted gear lifts its highest enchantment onto a book in your inventory, and the mob's item loses it. Once per mob.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `levelsLostByLevel` | `1, 0, 0` | Enchantment levels lost on the way to the book at levels 1, 2 and 3. |
+
+### Thorny Double
+
+Second slot. Cooldown: 0.5 s.
+
+Mobs that strike your Shadow Decoy take the Thorns on your armor, and from level 2 Fire Aspect on your weapon sets them burning.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `500, 500, 500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `thornsScaleByLevel` | `1, 1.5, 2` | How many times the Thorns damage is dealt at levels 1, 2 and 3. |
+| `thornsDamagePerLevel` | `1` | Damage per Thorns level summed over your armor, before the level scale. |
+| `maxThornsDamage` | `12` | Most damage one decoy hit can reflect. |
+| `fireAspectFromLevel` | `2` | Level from which Fire Aspect on your weapon burns hunters. |
+| `fireTicksPerLevel` | `80` | Burn time per Fire Aspect level, in ticks. |
+
+### Enchanted Snatch
+
+Third slot. No cooldown.
+
+While you sneak, Item Snatch pulls enchanted books and enchanted gear first, and from farther away than other drops.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `extraReachByLevel` | `2, 3, 4` | Blocks added to Item Snatch's reach for enchanted items at levels 1, 2 and 3. |
+| `snatchReach` | `3` | Item Snatch's own reach the bonus adds to, in blocks. |
+| `maxItems` | `16` | Most enchanted drops pulled on each pulse. |
+| `pulseMillis` | `200` | Time between two pulls while you sneak, in milliseconds. |
+
+## Excavation
+
+Stealth leading Excavation makes the Earthen Shade.
+
+### Dust Cloud
+
+First slot. No cooldown.
+
+Sneak with dirt, sand, gravel or other soft ground in hand and no gunpowder to throw it as a Smoke Pellet. The cloud is smaller but blinds longer.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `sizeByLevel` | `0.6, 0.7, 0.8` | Size of the dust cloud against a gunpowder one at levels 1, 2 and 3. |
+| `extraBlindMillisByLevel` | `1000, 1500, 2000` | Extra blindness the dust gives at levels 1, 2 and 3, in milliseconds. |
+| `maxTargets` | `32` | Most creatures blinded on each pulse. |
+
+### Mound Decoy
+
+Second slot. No cooldown.
+
+Leave a Shadow Decoy with dirt, sand, gravel or other soft ground in your main hand and the decoy is packed from it, standing longer. The block is used up.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lifetimeByLevel` | `1.5, 2, 2.5` | How many times Phantom Decoy's lifetime a packed decoy stands, at levels 1, 2 and 3. |
+
+### Sounding Steps
+
+Third slot. No cooldown.
+
+While you sneak, Trap Sense also outlines the ore around you that Seismic Ping would find.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `4, 6, 8` | Reach in blocks of the ore outlines at levels 1, 2 and 3. |
+| `maxMarkers` | `24` | Most ore blocks outlined per scan. |
+| `markerTicks` | `50` | How long an ore outline lasts, in ticks. |
+| `pulseMillis` | `2000` | Time between two scans while you sneak, in milliseconds. |
+
+## Golemancy
+
+Stealth leading Golemancy makes the Clockwork Shade.
+
+### Golem Double
+
+First slot. No cooldown.
+
+Your Shadow Decoy wraps your nearest golem instead of leaving a copy: hunters go for the golem, which takes less damage for a few seconds. The swap hands key trades places with it.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reductionByLevel` | `0.25, 0.4, 0.5` | Share of damage the wrapped golem is spared at levels 1, 2 and 3. |
+| `wrapMillisByLevel` | `3000, 4000, 5000` | How long the golem stays wrapped at levels 1, 2 and 3, in milliseconds. |
+| `golemRadius` | `16` | Reach in blocks searched for your golem. |
+| `aggroRadius` | `12` | Reach in blocks of the hunters sent at the golem. |
+
+### Overflow Snatch
+
+Second slot. No cooldown.
+
+When your inventory is full, Item Snatch sends what it grabs to your nearest Gatherer golem, which takes it home.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `golemRadiusByLevel` | `8, 16, 32` | Reach in blocks of the Gatherer golem the drops go to at levels 1, 2 and 3. |
+| `snatchReach` | `3` | Item Snatch's reach for the drops, in blocks. |
+| `maxItems` | `16` | Most drops sent on each pulse. |
+| `pulseMillis` | `250` | Time between two sends while you sneak, in milliseconds. |
+
+### Flanking Assassin
+
+Third slot. No cooldown.
+
+A creature busy fighting your golem stops watching you. After a moment it counts as unaware for Death Mark.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `unawareMillisByLevel` | `1500, 1000, 500` | How long a creature must fight your golem before it counts as unaware, at levels 1, 2 and 3, in milliseconds. |
+| `openingMillis` | `500` | How long the opening stays for the hit that set it, in milliseconds. |
+| `maxTracked` | `4096` | Creatures tracked at once before the record is cleared. |
+
+## Herbalism
+
+Stealth leading Herbalism makes the Verdant Shade.
+
+### Hedge Hide
+
+First slot. No cooldown.
+
+While you sneak in tall grass, crops or flowers, creatures that are not close cannot target you, even when they watch. From level 2 the cover also pulls crop drops to you and sows their seeds on empty farmland.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `concealedBeyondByLevel` | `6, 4, 2` | Only a mob watching from within this many blocks sees you while you sneak in plants, at levels 1, 2 and 3. |
+| `snatchFromLevel` | `2` | Level from which the cover pulls crop drops and sows their seeds. |
+| `snatchRange` | `4` | Reach in blocks crop drops are pulled from. |
+| `maxItemsPerPulse` | `8` | Most drops pulled each pulse. |
+| `sowReach` | `2` | Reach in blocks searched for empty farmland to sow on. |
+| `pulseMillis` | `500` | Time between two cover pulses while you sneak in plants, in milliseconds. |
+
+### Scarecrow Decoy
+
+Second slot. No cooldown.
+
+A Shadow Decoy left on farmland stands longer and pulses growth on the crops around it.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lifetimeByLevel` | `1.5, 1.75, 2` | How many times Phantom Decoy's lifetime the decoy stands on farmland, at levels 1, 2 and 3. |
+| `radiusByLevel` | `2, 3, 4` | Radius in blocks of the growth pulses at levels 1, 2 and 3. |
+| `pulseTicks` | `20` | Ticks between two growth pulses. |
+| `growChance` | `0.2` | Chance that each crop in range grows one stage on a pulse. |
+
+### Hidden Forage
+
+Third slot. No cooldown.
+
+A kill made while crouched among plants feeds you more, as Herbalist's Hippo does for a meal.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `foodByLevel` | `2, 3, 4` | Extra hunger and saturation per crouched kill among plants at levels 1, 2 and 3. |
+
+## Hunter
+
+Stealth leading Hunter makes the Feral Shade.
+
+### Stalker's Ramp
+
+First slot. No cooldown.
+
+An unseen hit starts a Predator Focus ramp on the target part way up and opens a Blood Trail on it, so the chase after an ambush hits hard from the first swing.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `startShareByLevel` | `0.5, 0.75, 1` | Share of the full ramp an ambush starts at, at levels 1, 2 and 3. |
+| `rampCap` | `6` | Most ramp stacks, as Predator Focus counts them. |
+| `perStackBonus` | `0.07` | Damage added per ramp stack, as a share of the hit. |
+| `decayMillis` | `3500` | Time without a hit on the target before the ramp lapses, in milliseconds. |
+| `trailTicks` | `200` | How long the blood trail marks the target, in ticks. |
+
+### Decoy Instinct
+
+Second slot. No cooldown.
+
+When a mob attacks your Shadow Decoy, you get Hunter's Strength as if the hit were yours, once per decoy.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `strengthShareByLevel` | `0.5, 0.75, 1` | Share of Hunter's Strength damage bonus given at levels 1, 2 and 3. |
+| `ticksPerHunterLevel` | `25` | Strength time per Hunter's Strength level, in ticks, as Hunter's Strength gives. |
+| `maxRememberedDecoys` | `1024` | Decoys remembered as already struck before the record is cleared. |
+
+### Snare Ambush
+
+Third slot. No cooldown.
+
+A mob held in your Hunter's Snare cannot see you, so your first hit on it lands as an Assassinate.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `multiplierShareByLevel` | `0.75, 0.9, 1` | Share of Assassinate's multiplier the first hit gets at levels 1, 2 and 3. |
+| `assassinateMultiplier` | `2` | Assassinate's damage multiplier the opener borrows. |
+| `maxRemembered` | `4096` | Attacker and mob pairs remembered as opened before the record is cleared. |
+
+## Kinetics
+
+Stealth leading Kinetics makes the Kinetic Shade.
+
+### Low Glide
+
+First slot. No cooldown.
+
+Dropping into a crouch out of a Surface Skate sprint keeps you sliding instead of braking. From level 2 mobs cannot target you while you slide crouched.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `keptSpeedByLevel` | `0.5, 0.75, 1` | Share of the skate speed kept when you drop into a crouch at levels 1, 2 and 3. |
+| `hiddenFromLevel` | `2` | Level from which the crouched slide veils you. |
+| `slideMillis` | `1500` | How long a crouched slide lasts for hiding, in milliseconds. |
+| `sprintMemoryMillis` | `250` | How recent the last sprint step must be when you crouch, in milliseconds. |
+
+### Pinned Pockets
+
+Second slot. No cooldown.
+
+A mob held by your Impale Pin can have its pockets picked as Cutpurse does, even if it has seen you. Once per mob.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rollShareByLevel` | `0.5, 0.75, 1` | Share of Cutpurse's steal chance you roll at levels 1, 2 and 3. |
+| `cutpurseChance` | `0.65` | Cutpurse's steal chance the roll is a share of. |
+| `lootStacks` | `2` | Loot stacks taken from a robbed mob. |
+| `lootQuality` | `1` | Loot luck used when rolling stolen loot. |
+
+### Grounded Ghost
+
+Third slot. No cooldown.
+
+While your Ghost's Armor layer is full, you also hold knockback resistance, as Quake Guard braces you after a smash.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `resistanceByLevel` | `0.3, 0.5, 0.7` | Knockback resistance while the layer is full at levels 1, 2 and 3; 1 stops all knockback. |
+| `checkMillis` | `250` | Time between two checks of the layer, in milliseconds. |
+
+## Nether
+
+Stealth leading Nether makes the Infernal Shade.
+
+### Ember Pellet
+
+First slot. No cooldown.
+
+Smoke Pellet clouds in the Nether or near fire burn: mobs inside catch fire and go blind, and you get Fire Resistance while inside.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `fireMillisByLevel` | `1000, 2000, 3000` | Burn time put on mobs in the cloud at levels 1, 2 and 3, in milliseconds. |
+| `fireResistanceMillisByLevel` | `3000, 4000, 5000` | Fire Resistance you get in the cloud at levels 1, 2 and 3, in milliseconds. |
+| `fireReach` | `2` | Reach in blocks around the cloud searched for fire or lava outside the Nether. |
+| `maxTargets` | `32` | Most creatures affected on each pulse. |
+
+### Lava Snatch
+
+Second slot. No cooldown.
+
+While you sneak, Item Snatch pulls drops out of lava and fire before they burn.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `2, 3, 4` | Reach in blocks over lava and fire at levels 1, 2 and 3. |
+| `maxItems` | `16` | Most drops saved on each pulse. |
+| `pulseMillis` | `150` | Time between two pulls while you sneak, in milliseconds. |
+
+### Crouched Ember
+
+Third slot. No cooldown.
+
+A kill made while crouched also gives you Fire Resistance, as the Nether looks after its own.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `fireResistanceMillisByLevel` | `5000, 10000, 15000` | Fire Resistance given per crouched kill at levels 1, 2 and 3, in milliseconds. |
+
+## Pickaxes
+
+Stealth leading Pickaxes makes the Deep Shade.
+
+### Burglar's Pick
+
+First slot. No cooldown.
+
+Mine a trap that Trap Sense shows you, sneaking with a pickaxe, and it drops as an item without going off: tripwires and pressure plates, then empty trapped chests, then sculk sensors and shriekers.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `chestsFromLevel` | `2` | Level from which empty trapped chests are lifted too. |
+| `sculkFromLevel` | `3` | Level from which sculk sensors and shriekers are lifted too. |
+
+### Sneak Rations
+
+Second slot. No cooldown.
+
+Each ore you mine while crouched gives back a little hunger, as a crouched kill would.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `foodPerOreByLevel` | `0.5, 1, 1.5` | Hunger points given back per ore mined crouched at levels 1, 2 and 3; halves add up. |
+
+### Hidey Hole
+
+Third slot. Cooldown: 40 s, 30 s, 20 s at levels 1, 2 and 3.
+
+Crouch in a one by two gap you mined yourself in the last half minute and Shadowmeld takes you at once, with no wait.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `40000, 30000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `holeMillisByLevel` | `15000, 30000, 45000` | How recently the hole must have been mined at levels 1, 2 and 3, in milliseconds. |
+| `wallsNeeded` | `3` | Solid sides each of the two hole blocks needs, out of 4. |
+| `maxRemembered` | `64` | Blocks you mined remembered per player. |
+| `checkMillis` | `250` | Time between two hole checks while you crouch, in milliseconds. |
+
+## Ranged
+
+Stealth leading Ranged makes the Far-Sighted Shade.
+
+### Decoy Archer
+
+First slot. No cooldown.
+
+Your Shadow Decoy shoots arrows from your inventory at the mobs it draws, as your own shots. Arrows it misses come back to you.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shotMillisByLevel` | `2000, 1500, 1000` | Time between the decoy's shots at levels 1, 2 and 3, in milliseconds. |
+| `arrowsByLevel` | `3, 5, 8` | Most arrows the decoy shoots at levels 1, 2 and 3. |
+| `range` | `16` | Reach in blocks of the mobs the decoy shoots at. |
+| `arrowSpeed` | `2.5` | Arrow speed in blocks per tick. |
+
+### Smoke Arrow
+
+Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+
+With gunpowder in your off hand, a fully drawn arrow bursts into a Smoke Pellet cloud where it lands, using one gunpowder.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `sizeByLevel` | `0.5, 0.75, 1` | Size of the arrow's cloud against a thrown pellet at levels 1, 2 and 3. |
+| `fullDraw` | `0.95` | Draw force that counts as a full draw, from 0 to 1. |
+| `maxTrackedArrows` | `512` | Arrows in flight tracked at once before the record is cleared. |
+
+### Hunter's Sight Line
+
+Third slot. No cooldown.
+
+While you sneak with a bow drawn, Stealth Vision outlines the mobs in front of you.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `16, 24, 32` | Reach in blocks of the outlines at levels 1, 2 and 3. |
+| `coneDot` | `0.8` | How wide the aim cone is, as the lowest dot to a mob; 1 is a straight line. |
+| `maxMarks` | `16` | Most mobs outlined at once. |
+| `pulseMillis` | `500` | Time between two outline refreshes, in milliseconds. |
+
+## Rift
+
+Stealth leading Rift makes the Rifted Shade.
+
+### Void Step
+
+First slot. No cooldown.
+
+Soon after a blink, right-click a creature that cannot see you with an empty hand to Shadow Step behind it without a Smoke Pellet, at your Shadow Step's range and cooldown. While no mob hunts you, Phase Step blinks leave no particles or sound.
+
+| Key | Default | What it does |
+|---|---|---|
+| `blinkWindowMillisAtFirstLevel` | `3000` | Time after a blink in which Shadow Step needs no pellet at level 1, in milliseconds. |
+| `blinkWindowMillisAtTopLevel` | `5000` | Time after a blink in which Shadow Step needs no pellet at the top level, in milliseconds. |
+| `huntRadius` | `16` | Reach in blocks within which a mob targeting you counts as seeing your blink. |
+
+### Pearl Decoy
+
+Second slot. No cooldown.
+
+Throw a plain pearl while your Shadow Decoy stands and the decoy goes where the pearl lands instead of you, as Ender Taglock sends a tagged mob. The hunters follow it. Once per decoy.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `16, 24, 32` | Farthest the decoy can be sent at levels 1, 2 and 3, in blocks. |
+| `keepMillis` | `1000` | How long after the landing your own pearl teleport is held back, in milliseconds. |
+| `maxRememberedDecoys` | `1024` | Decoys remembered as already sent before the record is cleared. |
+
+### Quiet Spoils
+
+Third slot. No cooldown.
+
+A kill landed by an unseen hit sends some of its drops straight into your ender chest.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `dropsByLevel` | `1, 2, 3` | Drops sent to your ender chest per unseen kill at levels 1, 2 and 3. |
+| `strikeMillis` | `1000` | How recent the unseen hit must be when the mob dies, in milliseconds. |
+| `maxTracked` | `4096` | Struck mobs tracked at once before the record is cleared. |
+
+## Seaborne
+
+Stealth leading Seaborne makes the Tidal Shade.
+
+### Below the Surface
+
+First slot. No cooldown.
+
+Sneaking in water hides you even from mobs looking at you. At level 3 guardians and drowned cannot target you at all while you stay down.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `hiddenWithinByLevel` | `8, 16, 24` | Mobs within this many blocks do not see you while you sneak in water, at levels 1, 2 and 3. |
+| `watchRadius` | `24` | Farthest a watching mob can be and still see you, in blocks. |
+| `aquaticFromLevel` | `3` | Level from which guardians and drowned cannot target you while you stay down. |
+| `checkMillis` | `250` | Time between two checks for watchers while you stay down, in milliseconds. |
+
+### Held Breath
+
+Second slot. No cooldown.
+
+A kill you make while crouched underwater gives back air as well as hunger.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `bubblesByLevel` | `3, 5, 8` | Air bubbles given back per crouched kill underwater at levels 1, 2 and 3; a full bar is 10. |
+
+### Bait Decoy
+
+Third slot. No cooldown.
+
+A Shadow Decoy you leave in water draws guardian beams and drowned throws to itself, so you can swim past a monument wall.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `holdMillisByLevel` | `3000, 5000, 8000` | How long the decoy holds the aquatic mobs at levels 1, 2 and 3, in milliseconds. |
+| `drawRadius` | `24` | Reach in blocks the decoy draws guardians and drowned from. |
+| `drawTicks` | `10` | Ticks between two draws. |
+
+## Swords
+
+Stealth leading Swords makes the Bladed Shade.
+
+### Shadow Riposte
+
+First slot. No cooldown.
+
+While you sneak and no other mob hunts you, a melee hit you take is partly parried and a free Shadow Step puts you behind the attacker, where your next hit on it is a Death Mark opening. Needs Shadow Step ready and room behind it. 15 s cooldown.
+
+| Key | Default | What it does |
+|---|---|---|
+| `parryAtFirstLevel` | `0.5` | Share of the hit parried at level 1. |
+| `parryAtTopLevel` | `0.7` | Share of the hit parried at the top level. |
+| `huntRadius` | `16` | Reach in blocks within which a mob other than the attacker targeting you stops the riposte. |
+| `cooldownMillis` | `15000` | Cooldown after a riposte, in milliseconds. |
+
+### Decoy Blade
+
+Second slot. No cooldown.
+
+While you hold a sword, mobs that swing at your Shadow Decoy are cut back with a Bloody Blade bleed.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `strengthByLevel` | `0.5, 0.75, 1` | Bleed strength at levels 1, 2 and 3, as a share of the full bleed. |
+| `bleedPerPulse` | `1` | Full bleed damage per pulse, before the level share. |
+| `bleedMillis` | `3000` | How long the bleed lasts, in milliseconds. |
+
+### Silent Lunge
+
+Third slot. No cooldown.
+
+A Lunge Strike started out of a sneak keeps Silent Step's cover through the lunge and reaches a little farther.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `extraReachByLevel` | `1, 1.5, 2` | Blocks of reach added to the lunge at levels 1, 2 and 3. |
+| `surgePerBlock` | `0.25` | Forward push per block of extra reach. |
+| `fromSneakMillis` | `1500` | How soon after leaving a sneak the lunge must start, in milliseconds. |
+| `coverTicks` | `20` | How long the reach and veil last, in ticks. |
+
+## Taming
+
+Stealth leading Taming makes the Wild Shade.
+
+### Silent Pack
+
+First slot. No cooldown.
+
+While you are invisible or sneaking unseen, your pets near you cannot be targeted either, and a pet's first bite on a mob that was not after it deals Assassinate damage.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `petRadiusByLevel` | `4, 6, 8` | Reach in blocks of the pets that share your cover at levels 1, 2 and 3. |
+| `biteShareByLevel` | `0.5, 0.75, 1` | Share of Assassinate's multiplier a pet's first bite gets at levels 1, 2 and 3. |
+| `assassinateMultiplier` | `2` | Assassinate's damage multiplier the bites borrow. |
+| `maxRememberedBites` | `4096` | Pet and mob pairs remembered as already bitten before the record is cleared. |
+
+### Pack Swap
+
+Second slot. Cooldown: 1 s.
+
+With no decoy standing, press the swap hands key while sneaking to trade places with your nearest pet, as Decoy Swap does with a decoy.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `1000, 1000, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `16, 24, 32` | Reach in blocks of the pet you can swap with at levels 1, 2 and 3. |
+
+### Den Meal
+
+Third slot. No cooldown.
+
+A kill you make while crouched feeds your pets too: the pets near you heal.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `8, 12, 16` | Reach in blocks for the pets healed at levels 1, 2 and 3. |
+| `healByLevel` | `2, 3, 4` | Health given to each pet at levels 1, 2 and 3; 2 is one heart. |
+| `maxPets` | `8` | Most pets healed per kill. |
+
+## TragOul
+
+Stealth leading TragOul makes the Sanguine Shade.
+
+### Silent Harvest
+
+First slot. No cooldown.
+
+A mob you kill with an unseen hit rises as a Skeletal Servant for a short time, no bones needed.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `servantMillisByLevel` | `10000, 20000, 30000` | How long the risen servant stays at levels 1, 2 and 3, in milliseconds. |
+| `maxServantsByLevel` | `1, 2, 3` | Most servants this ability keeps risen at once at levels 1, 2 and 3. |
+| `strikeMillis` | `1000` | How recent the unseen hit must be when the mob dies, in milliseconds. |
+| `maxTracked` | `4096` | Struck mobs tracked at once before the record is cleared. |
+
+### Umbral Blood
+
+Second slot. No cooldown.
+
+A crouched kill also puts blood into your Crimson Tide reservoir.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `heartsByLevel` | `1, 1.5, 2` | Hearts of blood stored per crouched kill at levels 1, 2 and 3. |
+
+### Plague Smoke
+
+Third slot. No cooldown.
+
+Poison or Wither spreads through a Smoke Pellet cloud: one mob inside carrying it passes it to every other mob in the cloud, once per pellet.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `spreadMillisByLevel` | `3000, 5000, 7000` | How long the spread effect lasts at levels 1, 2 and 3, in milliseconds. |
+| `maxTargets` | `32` | Most creatures checked on each pulse. |
+
+## Unarmed
+
+Stealth leading Unarmed makes the Iron-Fisted Shade.
+
+### Silent Chokehold
+
+First slot. No cooldown.
+
+An unseen bare hand hit is a chokehold: it strikes with Assassinate's multiplier on your Unarmed fist damage, and makes no sound, so Shadowmeld holds.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `fistShareByLevel` | `0.5, 0.75, 1` | Share of your fist damage the chokehold multiplies at levels 1, 2 and 3. |
+| `assassinateMultiplier` | `2` | Assassinate's damage multiplier the chokehold borrows. |
+
+### Swinging Decoy
+
+Second slot. Cooldown: 2 s.
+
+While your hands are free, hunters that strike your Shadow Decoy take a share of your fist damage.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `2000, 2000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `fistShareByLevel` | `0.25, 0.4, 0.5` | Share of your fist damage dealt back at levels 1, 2 and 3. |
+
+### Quiet Recovery
+
+Third slot. No cooldown.
+
+A crouched bare hand kill gives both Umbral Recovery and Second Wind, and stretches any Invisibility you have.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `invisibilityMillisByLevel` | `2000, 3000, 4000` | Invisibility added per crouched bare hand kill at levels 1, 2 and 3, in milliseconds. |
+| `maxInvisibilityTicks` | `1200` | Longest Invisibility the stretch can reach, in ticks. |
+| `secondWindFood` | `2` | Hunger points the Second Wind gives back. |
+| `secondWindSaturation` | `1.5` | Saturation the Second Wind gives back. |
+| `secondWindRegenTicks` | `60` | Regeneration the Second Wind gives, in ticks. |
+
+## Fuel
+
+An upgrade that overcharges with Stealth's Fuel takes your cover and 2 points of hunger (you are revealed). The settings are in `adaptations/adapt/stealth/fuel.toml`.
+
+| Key | Default | What it does |
+|---|---|---|
+| `revealMillis` | `5000` | How long you glow after spending your cover, in milliseconds. |
+| `huntRadius` | `32` | Reach in blocks within which a mob targeting you breaks your cover. |
+| `hunger` | `2` | Hunger points taken per use. |
+
+## See also
+
+Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Stealth upgrades](/adapt/upgrades/stealth). Skill: [Stealth](/adapt/29-skill-stealth).

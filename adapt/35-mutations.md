@@ -1,13 +1,13 @@
 ---
 title: "Mutations"
-description: "Merge two skills into a mutated skill and learn its upgraded adaptations"
+description: "Merge two skills into a mutated skill with upgrades and pair abilities"
 published: true
-date: 2026-11-28T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
-A mutation merges two of your skills into one mutated skill. Open the skill menu: once both skills reach the mutate level (15 by default, or whatever the server sets), you can mutate one with the other. The mutated skill replaces both, earns XP from both, and trades their adaptations for upgraded ones. You cannot undo a mutation yourself.
+A mutation merges two of your skills into one mutated skill. Open the skill menu: once both skills reach the mutate level (15 by default, or whatever the server sets), you can mutate one with the other. The mutated skill replaces both, earns XP from both, and trades their adaptations for upgrades and abilities made for the pair. You cannot undo a mutation yourself.
 
 ## Requirements
 
@@ -27,7 +27,7 @@ A mutation merges two of your skills into one mutated skill. Open the skill menu
 
 ## Lead and partner
 
-The skill you start from leads. The mutated skill takes the partner's adjective, the lead's noun, and the lead's icon and colour: Swords leading Stealth becomes Silent Duelist. The lead's upgrades are listed first, and the lead and partner decide which pieces each mutated adaptation uses.
+The skill you start from leads. The mutated skill takes the partner's adjective, the lead's noun, and the lead's icon and colour: Swords leading Stealth becomes Silent Duelist. The lead's upgrades are listed first, and the order decides which abilities you get: Stealth leading Swords is another mutation with its own.
 
 ## What you lose
 
@@ -41,9 +41,9 @@ The skill you start from leads. The mutated skill takes the partner's adjective,
 - Six upgrades: the lead's three, then the partner's three. Each has 3 levels for 13, 13 and 16 knowledge and uses one power slot. Upgrades that give you a craftable tool or deployable cost 15, 14 and 18: Master Builder, Skyhook, Wrecking Hand, Pocket Realm, Earthshaker, Landshaper, Field Workshop, Harvest Moon, Leviathan, One Mind, Skyrunner, Omniscience, Forgemaster, Stormshot, Apex Predator, Tempest Flow and Master Distiller.
 - Each upgrade fuses some of its skill's original adaptations. A fused original works only through its upgrade, at the level the upgrade gives, and cannot be raised. Its recipes and custom potions stay available while you hold the upgrade.
 - Every other original adaptation is kept without learning (see below).
-- Five mutated adaptations built from both skills (see below).
+- Up to three abilities made for this pair (see below).
 
-Upgrades pay skill XP only for natural blocks, natural mobs and real attackers, at most 600 a minute each. Mutated adaptations pay no skill XP.
+Upgrades pay skill XP only for natural blocks, natural mobs and real attackers, at most 600 a minute each. Abilities pay no skill XP.
 
 ## Kept adaptations
 
@@ -58,46 +58,17 @@ The mutated skill lists these under Kept without learning. You can raise one abo
 
 Raised levels count as spent knowledge on the mutated skill. A power budget trim can drop a raised adaptation back to its kept level.
 
-## Mutated adaptations
+## Abilities
 
-Every skill brings six pieces: a Trigger (something you do), a Fight Strike and a Work Strike (what happens to an enemy or to the world), a Boon (a short benefit), a Fuel (a cost you pay) and a State (a condition you are in). Each skill's pieces are on its mutation blocks page, linked in the table at the end. The mutated skill combines them into five adaptations:
+Every ordered pair of skills has its own abilities, in a first, second and third slot. Swords leading Stealth and Stealth leading Swords are different mutations with different abilities. The mutated skill lists them after the six upgrades.
 
-| Adaptation | How it works | Levels and knowledge |
-|---|---|---|
-| Graft | When you do the lead's Trigger, the partner's Strike hits. | 5 levels: 9, 8, 11, 13, 16 |
-| Echo | When you do the partner's Trigger, the lead's Strike hits. | 5 levels: 9, 8, 11, 13, 16 |
-| Barter | A gesture spends the partner's Fuel to give you the lead's Boon. 6 s cooldown. | 3 levels: 6, 6, 7 |
-| Attunement | While you are in the lead's State, you gain the partner's Boon every 20 s. | 3 levels: 13, 13, 16 |
-| Convergence | When you do the lead's Trigger while in the partner's State, both Strikes hit. 45 s cooldown. | 3 levels: 22, 21, 27 |
+- Each ability has 3 levels for 13, 13 and 16 knowledge and uses one power slot.
+- Most abilities build on an upgrade or adaptation of a parent, which their description names.
+- Each ability has its own cooldown, from none up to 30 minutes, listed with the ability.
+- An ability that gives items, XP, healing, repairs or growth does nothing on farmed targets: spawner, trial spawner, bred and egg mobs, placed blocks, and crops grown by bone meal or by Adapt.
+- A slot with no ability, or one whose ability needs something this Minecraft version lacks, is not offered. Crafting leading Stealth has one ability, and seven other mutations have two.
 
-- Each uses one power slot. Graft and Echo cool down for 8 s at level 1, down to 4 s at the top level.
-- A fight Trigger sets off a Fight Strike and a work Trigger a Work Strike. A Trigger that counts as either uses the Fight Strike when a hostile mob is within 6 blocks.
-- Strikes that give items, XP, healing, repairs or growth do nothing on farmed targets: spawner, trial spawner, bred and egg mobs, placed blocks, and crops grown by bone meal or by Adapt.
-- Triggers never grant a Boon. Boons come only from Barter and Attunement.
-- Extra blocks that a strike or an upgrade breaks never set off a Trigger.
-- Some pairs word a piece their own way. The description in game always shows the version that applies.
-
-Some pairs replace one of the five with a signature, an effect made for that pair. [Mutation signatures](/adapt/56-mutation-signatures) lists them.
-
-### Barter gestures
-
-Barter uses the first of these gestures that neither skill already uses, and its description names it:
-
-1. Sneak and swap hands
-2. Double-tap sneak
-3. Sneak and left-click the air
-4. Sneak and scroll the hotbar
-
-| Skill | Gestures it keeps for itself |
-|---|---|
-| Chronos | Sneak and swap hands; sneak and left-click the air |
-| Crafting | Sneak and swap hands |
-| Kinetics, Stealth | Sneak and swap hands; double-tap sneak |
-| Seaborne | Double-tap sneak; sneak and left-click the air |
-| Agility, Architect, Discovery, Rift, Taming, Unarmed | Sneak and left-click the air |
-| Brewing | Sneak and scroll the hotbar |
-
-Barter does not fire while you hold a golem crook. The Agility, Kinetics, Seaborne and Stealth Fuels also cost 2 hunger points, and Barter does not fire with less food than that. A Barter whose Fuel you cannot pay does nothing and starts no cooldown.
+40 mutations have a signature in the first slot: [Mutation signatures](/adapt/56-mutation-signatures) lists them.
 
 ### Overcharge
 
@@ -110,40 +81,74 @@ Some upgrades can spend the other skill's Fuel for a stronger effect, half again
 | Skyhook | Stamps one template repeat lays along a guide |
 | Wrecking Hand | Blocks one replace swaps |
 
+Each skill's Fuel:
+
+| Skill | Fuel |
+|---|---|
+| Agility | Your momentum and 2 points of hunger (you stop) |
+| Architect | 4 blocks from your hand |
+| Axes | 5 durability from your axe |
+| Blocking | 10 shield durability |
+| Brewing | A quarter of the potion in your Bandolier or off hand |
+| Chronos | A 20 s cooldown on your clock |
+| Crafting | 1 iron nugget |
+| Discovery | 1 paper or map |
+| Enchanting | 1 vanilla XP level |
+| Excavation | 8 dirt, sand or gravel |
+| Golemancy | 1 copper or iron nugget |
+| Herbalism | 3 seeds or crops |
+| Hunter | 2 points of hunger |
+| Kinetics | Your fall height and 2 points of hunger (the landing is cancelled) |
+| Nether | 1 blaze powder |
+| Pickaxes | 5 durability from your pickaxe |
+| Ranged | 1 arrow |
+| Rift | 1 ender pearl |
+| Seaborne | 3 air bubbles and 2 points of hunger |
+| Stealth | Your cover and 2 points of hunger (you are revealed) |
+| Swords | 5 durability from your sword |
+| Taming | 1 bone or piece of meat |
+| TragOul | 1 heart of your own health |
+| Unarmed | 1 point of hunger |
+{.dense}
+
+Fuel settings are on each skill's abilities page.
+
 ### Tools
 
 Tool upgrades give craftable items. A tool works only while you hold its upgrade at the level it needs; for anyone else it does nothing. It can never be placed, eaten, enchanted, smelted, traded or crafted into anything but its own recipes. Its recipe joins your recipe book when you learn the upgrade, and the mutated skill lists each tool with its recipe.
 
 Tools that place or break many blocks work a few blocks per tick. Each placed block costs one real item from your hand, then your inventory, passes protection, is logged by block-logging plugins and counts as player-placed. Each broken block is a normal break with your held tool. Undo, where a tool offers it, gives back exactly what each block cost, only for blocks still of the placed type, and survives restarts.
 
-## Upgrades and pieces by skill
+## Upgrades and abilities by skill
 
-| Skill | Upgrades | Mutation blocks |
+The abilities page of a skill covers the mutations it leads.
+
+| Skill | Upgrades | Abilities |
 |---|---|---|
-| Agility | [Agility upgrades](/adapt/upgrades/agility) | [Agility blocks](/adapt/mutation-blocks/agility) |
-| Architect | [Architect upgrades](/adapt/upgrades/architect) | [Architect blocks](/adapt/mutation-blocks/architect) |
-| Axes | [Axes upgrades](/adapt/upgrades/axes) | [Axes blocks](/adapt/mutation-blocks/axes) |
-| Blocking | [Blocking upgrades](/adapt/upgrades/blocking) | [Blocking blocks](/adapt/mutation-blocks/blocking) |
-| Brewing | [Brewing upgrades](/adapt/upgrades/brewing) | [Brewing blocks](/adapt/mutation-blocks/brewing) |
-| Chronos | [Chronos upgrades](/adapt/upgrades/chronos) | [Chronos blocks](/adapt/mutation-blocks/chronos) |
-| Crafting | [Crafting upgrades](/adapt/upgrades/crafting) | [Crafting blocks](/adapt/mutation-blocks/crafting) |
-| Discovery | [Discovery upgrades](/adapt/upgrades/discovery) | [Discovery blocks](/adapt/mutation-blocks/discovery) |
-| Enchanting | [Enchanting upgrades](/adapt/upgrades/enchanting) | [Enchanting blocks](/adapt/mutation-blocks/enchanting) |
-| Excavation | [Excavation upgrades](/adapt/upgrades/excavation) | [Excavation blocks](/adapt/mutation-blocks/excavation) |
-| Golemancy | [Golemancy upgrades](/adapt/upgrades/golemancy) | [Golemancy blocks](/adapt/mutation-blocks/golemancy) |
-| Herbalism | [Herbalism upgrades](/adapt/upgrades/herbalism) | [Herbalism blocks](/adapt/mutation-blocks/herbalism) |
-| Hunter | [Hunter upgrades](/adapt/upgrades/hunter) | [Hunter blocks](/adapt/mutation-blocks/hunter) |
-| Kinetics | [Kinetics upgrades](/adapt/upgrades/kinetics) | [Kinetics blocks](/adapt/mutation-blocks/kinetics) |
-| Nether | [Nether upgrades](/adapt/upgrades/nether) | [Nether blocks](/adapt/mutation-blocks/nether) |
-| Pickaxes | [Pickaxes upgrades](/adapt/upgrades/pickaxe) | [Pickaxes blocks](/adapt/mutation-blocks/pickaxe) |
-| Ranged | [Ranged upgrades](/adapt/upgrades/ranged) | [Ranged blocks](/adapt/mutation-blocks/ranged) |
-| Rift | [Rift upgrades](/adapt/upgrades/rift) | [Rift blocks](/adapt/mutation-blocks/rift) |
-| Seaborne | [Seaborne upgrades](/adapt/upgrades/seaborne) | [Seaborne blocks](/adapt/mutation-blocks/seaborne) |
-| Stealth | [Stealth upgrades](/adapt/upgrades/stealth) | [Stealth blocks](/adapt/mutation-blocks/stealth) |
-| Swords | [Swords upgrades](/adapt/upgrades/swords) | [Swords blocks](/adapt/mutation-blocks/swords) |
-| Taming | [Taming upgrades](/adapt/upgrades/taming) | [Taming blocks](/adapt/mutation-blocks/taming) |
-| TragOul | [TragOul upgrades](/adapt/upgrades/tragoul) | [TragOul blocks](/adapt/mutation-blocks/tragoul) |
-| Unarmed | [Unarmed upgrades](/adapt/upgrades/unarmed) | [Unarmed blocks](/adapt/mutation-blocks/unarmed) |
+| Agility | [Agility upgrades](/adapt/upgrades/agility) | [Agility abilities](/adapt/mutation-abilities/agility) |
+| Architect | [Architect upgrades](/adapt/upgrades/architect) | [Architect abilities](/adapt/mutation-abilities/architect) |
+| Axes | [Axes upgrades](/adapt/upgrades/axes) | [Axes abilities](/adapt/mutation-abilities/axes) |
+| Blocking | [Blocking upgrades](/adapt/upgrades/blocking) | [Blocking abilities](/adapt/mutation-abilities/blocking) |
+| Brewing | [Brewing upgrades](/adapt/upgrades/brewing) | [Brewing abilities](/adapt/mutation-abilities/brewing) |
+| Chronos | [Chronos upgrades](/adapt/upgrades/chronos) | [Chronos abilities](/adapt/mutation-abilities/chronos) |
+| Crafting | [Crafting upgrades](/adapt/upgrades/crafting) | [Crafting abilities](/adapt/mutation-abilities/crafting) |
+| Discovery | [Discovery upgrades](/adapt/upgrades/discovery) | [Discovery abilities](/adapt/mutation-abilities/discovery) |
+| Enchanting | [Enchanting upgrades](/adapt/upgrades/enchanting) | [Enchanting abilities](/adapt/mutation-abilities/enchanting) |
+| Excavation | [Excavation upgrades](/adapt/upgrades/excavation) | [Excavation abilities](/adapt/mutation-abilities/excavation) |
+| Golemancy | [Golemancy upgrades](/adapt/upgrades/golemancy) | [Golemancy abilities](/adapt/mutation-abilities/golemancy) |
+| Herbalism | [Herbalism upgrades](/adapt/upgrades/herbalism) | [Herbalism abilities](/adapt/mutation-abilities/herbalism) |
+| Hunter | [Hunter upgrades](/adapt/upgrades/hunter) | [Hunter abilities](/adapt/mutation-abilities/hunter) |
+| Kinetics | [Kinetics upgrades](/adapt/upgrades/kinetics) | [Kinetics abilities](/adapt/mutation-abilities/kinetics) |
+| Nether | [Nether upgrades](/adapt/upgrades/nether) | [Nether abilities](/adapt/mutation-abilities/nether) |
+| Pickaxes | [Pickaxes upgrades](/adapt/upgrades/pickaxe) | [Pickaxes abilities](/adapt/mutation-abilities/pickaxe) |
+| Ranged | [Ranged upgrades](/adapt/upgrades/ranged) | [Ranged abilities](/adapt/mutation-abilities/ranged) |
+| Rift | [Rift upgrades](/adapt/upgrades/rift) | [Rift abilities](/adapt/mutation-abilities/rift) |
+| Seaborne | [Seaborne upgrades](/adapt/upgrades/seaborne) | [Seaborne abilities](/adapt/mutation-abilities/seaborne) |
+| Stealth | [Stealth upgrades](/adapt/upgrades/stealth) | [Stealth abilities](/adapt/mutation-abilities/stealth) |
+| Swords | [Swords upgrades](/adapt/upgrades/swords) | [Swords abilities](/adapt/mutation-abilities/swords) |
+| Taming | [Taming upgrades](/adapt/upgrades/taming) | [Taming abilities](/adapt/mutation-abilities/taming) |
+| TragOul | [TragOul upgrades](/adapt/upgrades/tragoul) | [TragOul abilities](/adapt/mutation-abilities/tragoul) |
+| Unarmed | [Unarmed upgrades](/adapt/upgrades/unarmed) | [Unarmed abilities](/adapt/mutation-abilities/unarmed) |
 {.dense}
 
 ## Undoing a mutation
@@ -152,7 +157,7 @@ Players cannot undo their own mutations. An admin can with `/adapt unmutate` or 
 
 Undoing a mutation:
 
-- Unlearns every adaptation on the mutated skill, including signatures and raised kept adaptations, and returns their knowledge.
+- Unlearns every adaptation on the mutated skill, including abilities and raised kept adaptations, and returns their knowledge.
 - Brings both skills back at the mutated skill's XP and level, or at the XP each had when it merged if that was more.
 - Splits the mutated skill's knowledge evenly between the two skills; an odd point goes to the lead.
 - Pays no level-up rewards, master XP or level-up notices.
@@ -182,7 +187,7 @@ The `[mutations]` table in the main config:
 | `overchargeStrength` | `1.5` | Multiplier on an upgrade's effect when it spends the other skill's Fuel |
 | `buildBlocksPerTick` | `64` | Most blocks all tools together place, break or undo in one tick |
 
-Cooldowns, the Attunement interval, the hostile radius and the double-tap window are in [Progression math](/adapt/05-configuration-math). Each upgrade's own settings live in `adaptations/<upgrade-id>.toml` and are listed on its skill's upgrade page.
+Each upgrade's own settings live in `adaptations/<upgrade-id>.toml` and are listed on its skill's upgrade page. Each ability's settings, its cooldown included, are listed on its lead's abilities page.
 
 ## See also
 

@@ -2,7 +2,7 @@
 title: "Skill - Nether"
 description: "Nether XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -343,11 +343,14 @@ A wither skeleton kill adds extra bones and coal, and adds a skull only when tha
 
 ### Skill configuration defaults
 
-Written to `plugins/Adapt/skills/nether.toml` on first load.
+Written to `plugins/Adapt/skills/adapt/nether.toml` on first load.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `skillColor` | `"&8"` | Legacy ampersand color code used for Nether in menus and text. |
+| `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
+| `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `ore`, `kill`, `wither`, `rose`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `ore = 0.0`. |
+| `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
 | `enabled` | `true` | Turns the whole Nether skill on or off. |
 | `witherDamageXp` | `26.0` | XP for taking a tick of Wither effect damage that did not come from a block source. |
 | `witherDamageXpCooldown` | `1500` | Milliseconds between wither-damage XP awards. |

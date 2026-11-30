@@ -2,7 +2,7 @@
 title: "Skill - Pickaxes"
 description: "Pickaxes XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -260,12 +260,15 @@ Each break of a Tunnel Bore block adds one stack and refreshes Resistance. Ampli
 
 ### Skill configuration defaults
 
-Written to `plugins/Adapt/skills/pickaxe.toml` on first load.
+Written to `plugins/Adapt/skills/adapt/pickaxe.toml` on first load.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `enabled` | `true` | Turns the whole Pickaxes skill off when false. |
 | `skillColor` | `"&6"` | Legacy ampersand color code used for this skill in menus and text. |
+| `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
+| `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `combat`, `mine`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `combat = 0.0`. |
+| `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
 | `getXpForAttackingWithTools` | `true` | When false, hitting mobs with a pickaxe grants no Pickaxes XP. |
 | `damageXPMultiplier` | `6.0` | XP granted per point of damage dealt with a pickaxe. |
 | `blockValueMultiplier` | `0.125` | Scales the configured material value before hardness and ore bonuses are added. |

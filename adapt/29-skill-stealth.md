@@ -2,7 +2,7 @@
 title: "Skill - Stealth"
 description: "Stealth XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -368,12 +368,15 @@ Base damage XP and its damage milestones use final damage after mitigation, capp
 
 ### Skill configuration defaults
 
-Written to `plugins/Adapt/skills/stealth.toml` on first load.
+Written to `plugins/Adapt/skills/adapt/stealth.toml` on first load.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `enabled` | `true` | Set to false to disable the whole skill. |
 | `skillColor` | `"&8"` | Legacy ampersand color code used for this skill in menus and text. |
+| `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
+| `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `opener`, `combat`, `kill`, `sneak`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `opener = 0.0`. |
+| `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
 | `challengeSneak1kReward` | `1750` | XP paid for `challenge_sneak_1k`. |
 | `challengeSneak5kReward` | `3500` | XP paid for `challenge_sneak_5k`. |
 | `challengeSneak20kReward` | `8750` | XP paid for `challenge_sneak_20k`. |

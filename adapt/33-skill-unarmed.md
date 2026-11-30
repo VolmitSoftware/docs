@@ -2,7 +2,7 @@
 title: "Skill - Unarmed"
 description: "Unarmed XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -256,7 +256,7 @@ With both hands free of tools, sneak-punch to grab a target, then punch again or
 
 5 levels · 4 knowledge, then 3 per level
 
-A direct bare-hand kill on a non-player mob restores hunger and saturation and starts Regeneration. Friendly targets, including your pets, are skipped, food is clamped to 20, and saturation is clamped to your current food level. A kill the [Unarmed Boon](/adapt/mutation-blocks/unarmed) already paid for restores nothing more.
+A direct bare-hand kill on a non-player mob restores hunger and saturation and starts Regeneration. Friendly targets, including your pets, are skipped, food is clamped to 20, and saturation is clamped to your current food level.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -293,12 +293,15 @@ With both hands completely empty, after the combat lockout, sneak and stand stil
 
 ### Skill configuration defaults
 
-Written to `plugins/Adapt/skills/unarmed.toml` on first load.
+Written to `plugins/Adapt/skills/adapt/unarmed.toml` on first load.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `enabled` | `true` | Turns the whole Unarmed skill on or off. |
 | `skillColor` | `"&e"` | Legacy ampersand color code used for Unarmed in menus and text. |
+| `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
+| `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `combat`, `kill`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `combat = 0.0`. |
+| `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
 | `damageXPMultiplier` | `5.0` | Skill XP per point of damage you deal without a melee tool. |
 | `killXp` | `300` | Skill XP for a kill made without a melee tool. |
 | `cooldownDelay` | `1250` | Milliseconds between XP awards for unarmed damage. |

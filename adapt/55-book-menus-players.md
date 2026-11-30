@@ -2,7 +2,7 @@
 title: "Book Menus for Players"
 description: "Use Adapt's book pages without the client mod"
 published: true
-date: 2026-11-28T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
@@ -65,6 +65,7 @@ On Spigot servers, Search asks in chat instead of a text box. Type `cancel` to s
 |---|---|
 | Skill icon | Tooltip only: description, level, XP, and knowledge. Knowledge and power show as text in the header |
 | Skill switch | In the bottom row next to Back. Turns all your adaptations in this skill on or off, when the server allows personal settings. On a mutated skill it also covers the parents' upgrades and the adaptations you keep from the parent skills. Off removes the effects they applied; on brings them back |
+| Guide | Opens the skill's guide, on skills that have one, such as Golemancy |
 | Mutate | Opens Mutate |
 | Unmutate | Shown instead of Mutate on a mutated skill while you are in debug mode. Click, then click again within three seconds to undo the mutation |
 | Adaptation | Opens the adaptation |

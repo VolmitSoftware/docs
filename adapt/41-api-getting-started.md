@@ -2,7 +2,7 @@
 title: "API - Getting Started"
 description: "The Adapt API artifact, the example addon, and depending on Adapt from a plugin or mod"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
@@ -25,7 +25,7 @@ The API holds no Bukkit, Minecraft or loader types. Players, blocks, items and e
 | Part | Holds | An addon sees it as |
 |---|---|---|
 | `adapt-api` | Every public type, in `art.arcane.adapt.api.*` and `art.arcane.adapt.platform.*` | The one compile dependency |
-| Built-in content | The 24 skills, their adaptations, mutation blocks, upgrades, signatures, items, golemancy and the English text, as the addon `adapt` | Another addon. It is compiled against `adapt-api` alone and installed through `AdaptAddon` like yours, so everything a built-in skill does is open to an addon |
+| Built-in content | The 24 skills, their adaptations, Fuels, upgrades, signatures, items, golemancy and the English text, as the addon `adapt` | Another addon. It is compiled against `adapt-api` alone and installed through `AdaptAddon` like yours, so everything a built-in skill does is open to an addon |
 | Engine | Registry, saves, menus, the client protocol, localization | Nothing. It implements the API behind `AdaptApi` |
 | Plugin and mod jars | Engine, built-in content and the platform host for each loader | The plugin or mod your addon depends on at runtime |
 
@@ -37,7 +37,7 @@ The Adapt source tree has a complete addon in `examples/`, and the developer pag
 
 | Folder | Holds |
 |---|---|
-| `examples/example-content` | The addon itself: the `example:geology` skill, four adaptations, one adaptation for the built-in Pickaxes skill, a mutation kit, a field notes section in each player's save, the `/adapt geology` command, English and German text, and 16x16 sprites |
+| `examples/example-content` | The addon itself: the `example:geology` skill, four adaptations, one adaptation for the built-in Pickaxes skill, a mutation kit, an ability for each order of the Geology and Pickaxes mutation, a field notes section in each player's save, the `/adapt geology` command, English and German text, and 16x16 sprites |
 | `examples/example-plugin` | A Bukkit plugin that installs it |
 | `examples/example-mod` | One Fabric, one Forge and one NeoForge jar that install it, from one source tree |
 
@@ -236,7 +236,7 @@ See [Versioning and compatibility](/adapt/52-api-versioning) for how versions ar
 | [Commands](/adapt/53-api-commands) | `/adapt` subcommands, typed arguments, completion and permissions |
 | [Text and translations](/adapt/45-api-text) | Message bundles, convention keys, `Text`, admin overrides |
 | [Icons, art and themes](/adapt/46-api-art-themes) | Asset layout, icons, theme kits, hover frames, client code |
-| [Mutations](/adapt/47-api-mutations) | Mutating players' skills, kits, upgrades, pair content and mutated ids |
+| [Mutations](/adapt/47-api-mutations) | Mutating players' skills, kits and Fuel, pair abilities, upgrades and mutated ids |
 | [Players and content](/adapt/48-api-players-content) | `ContentCatalog`, vetoes, `PlayerProfile`, learning, boosts, orphans, server settings |
 | [Events](/adapt/49-api-events) | Progress, lifecycle and platform events |
 | [Abilities, protection and world](/adapt/50-api-abilities-protection) | Gating and pricing abilities, protectors, ability damage, minions, integrations, block scans and build batches |

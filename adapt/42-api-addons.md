@@ -115,7 +115,7 @@ Content is passed as suppliers. Adapt builds a fresh instance on each core start
 | `command(AdaptCommand)` | A command below `/adapt`, see [Commands](/adapt/53-api-commands). Its permission nodes start with `<namespace>.` |
 | `playerSection(path, type, initial)` | The addon's own data section `<namespace>:<path>` in each player's save. Returns the `PlayerSection` that reads it. Experimental, see [Players and content](/adapt/48-api-players-content#your-own-data-in-the-players-save) |
 | `blockSlice(path, type, codec)` | A kind of per-block value `<namespace>:<path>` kept in world data. Returns the `BlockSlice` that reads it. Experimental, see [Players and content](/adapt/48-api-players-content#values-per-block) |
-| `signature(...)`, `pairText(...)`, `pairName(...)` | Content for one mutation pair: a hand-made adaptation, a description, a name. Experimental, see [pair content](/adapt/47-api-mutations#pair-content) |
+| `signature(...)`, `pairName(...)` | Content for one mutation pair: the hand-made ability of one slot, a name. Experimental, see [abilities](/adapt/47-api-mutations#abilities) |
 
 Every id must be in the addon's own namespace. A second registration of an id that already exists is refused with both owners named; nothing is overwritten. Any refusal, and any exception thrown from `register`, rejects the whole addon. The reason is logged and kept on its handle, and other addons are not affected.
 

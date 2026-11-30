@@ -2,7 +2,7 @@
 title: "Skill - Blocking"
 description: "Blocking XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -342,12 +342,15 @@ Sneak while blocking to pull part of a nearby ally's damage onto the shield inst
 
 ### Skill configuration defaults
 
-Written to `plugins/Adapt/skills/blocking.toml` on first load.
+Written to `plugins/Adapt/skills/adapt/blocking.toml` on first load.
 
 | Key | Code default | What it does |
 |-----|--------------|--------------|
 | `enabled` | `true` | Turns the whole Blocking skill off when false. |
 | `skillColor` | `"&8"` | Legacy ampersand color code used for this skill in menus and text. |
+| `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
+| `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `blocked-hit`, `shield-hold`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `blocked-hit = 0.0`. |
+| `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
 | `challengeBlock1kReward` | `500` | XP paid by the smaller tier of each Blocking milestone pair, and by `challenge_block_5k`. |
 | `cooldownDelay` | `1500` | Milliseconds between blocked-hit XP awards. |
 | `passiveXpForUsingShield` | `0` | Silent XP per skill interval while actively blocking after a qualifying block within 2500 ms. 0 turns it off. |

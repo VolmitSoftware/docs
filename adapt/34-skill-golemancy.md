@@ -2,7 +2,7 @@
 title: "Skill - Golemancy"
 description: "Golemancy XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-28T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-10-17T00:00:00.000Z
@@ -20,6 +20,12 @@ A Gatherer can collect items around its home and deliver them to a linked chest.
 5. Leave the golem in **Work** mode and drop an item near its home. It picks up the item and delivers it to the chest.
 
 This setup needs no placed nodes, frame upgrades, runes, or Animus Plinth. Add Collection Nodes when you want to define pickup areas or filters. A Blank Animus Core binds a Companion that follows and guards you. Use a role core when you want a worker.
+
+## In-game guide
+
+The Golemancy skill page has a **Guide** button. The guide lists how-to pages and one page per Golemancy item, with the crafting grid or the plinth infusion, the steps in order, and which golem bodies the item fits. It shows the pages you have unlocked, and the pages one adaptation level away as locked with the level that unlocks them. Its last page lists which adaptation level unlocks which page. The golem window, the node window and the roster have a Guide button too. The guide opens in the client mod's book, on resource pack pages, or as chest menus, whichever you use.
+
+Every core, rune and Masterwork Heart names the golem bodies it fits in its tooltip, such as "Fits: Frost, Copper, Iron". When a golem refuses a core or a rune, the message names the bodies it fits.
 
 ## Items and crafting
 
@@ -126,26 +132,26 @@ Unused menu space is black. Empty rune slots are magenta, equipment slots are cy
 
 The top row holds:
 
-- **Body**: the golem's body, health, and current work status, with a note while it is asleep.
-- **Core**: the core the golem was bound with, and for a masterwork the second core slot described under Masterwork.
+- **Body**: the golem's body, health, and current work status, with a note while it is asleep, and its kills, damage dealt, tasks completed, and items moved.
 - **Mode**: left-click for the next mode and right-click for the previous one. Companion golems cycle Follow, Stay, and Home; golems with a role core also have Work. In Follow the golem walks after you. In Stay it stands where it was when the mode changed and moves only to fight; after a fight it stands where the fight ended, unless the fight took it more than `leashRadius` blocks from that spot, and then it walks back. In Home it walks home and stands there. In Work it walks only to a job, to deliver what it carries, or back home, and otherwise stands still. Bound golems never wander or flee on their own.
 - **Combat**: left-click to turn the golem's combat off or on; it starts on. A golem with combat off never targets or attacks anything: it ignores hostile mobs, does not hit back at what hurts it, does not defend you, takes no Sic from the Overseer, and throws no snowballs. Fights never pull it from its work, and it earns no combat XP. A golem with a Guardian Core, or a masterwork golem with a Guardian Core in either core slot, cannot turn combat off: its button reads Combat: On (Locked) and does nothing when clicked. The setting stays with the golem through chunk unloads, restarts, Stasis packing, and Shattered Core rebuilds. Copper golems never fight, so it changes nothing for them.
 - **Channel**: opens a picker with all 16 dye colors and a clear button. Click a color to select it. Without an Order rune, choosing a color replaces the current channel. An active Order rune lets you select several channels, up to its limit. A node with no channel accepts any of your workers; a colored node needs a matching golem channel.
 - **Set Home Here**: makes the spot where you stand the golem's home. A golem's home starts where it stood when you bound it. The button shows its job reach, including its Tide rune, and the distance it may travel before returning.
 - **Link Home Chest**: shows the golem's home chest, if it has one. Click it, then within 30 seconds right-click a container with the Crook in your main hand to make that container the home chest. Region protection must let you open the container, and the container must be in the golem's world within the skill's `leashRadius` blocks of the golem's home. Working golems deliver items to their home chest when no Deposit Node accepts them. Some roles take supplies and tools from it. Their Core adaptations and [Tools](/adapt/34-skill-golemancy#tools) describe these requirements. Below the chest's position, the button shows the tool the golem holds, or in red the tool its work needs and its home chest lacks. Bone golems have no home chest button. Their Home mode still uses their home position.
 
-The second row holds the rune slots described under Runic Augments. The two rows below it show the items the golem carries; click a stack to take it into your inventory, or onto the ground at your feet when your inventory is full. A golem carrying more than 18 stacks shows 17 of them and the count of the rest.
+The third row holds the golem's cores on the left and its actions on the right:
 
-A bone golem carries nothing, so its third row is an equipment row with six slots: Helmet, Chestplate, Leggings, Boots, Main Hand, and Off Hand. Pick up an item and click an empty slot to put one of it on the skeleton. Each armor piece fits only its own slot, a carved pumpkin or a mob head fits the Helmet slot, and either hand takes any item. Click a worn item to take it back. It goes into your inventory, or onto the ground at your feet when your inventory is full. The skeleton wears or holds what you equip. Weapons lose durability on attacks, bows on shots, and armor on hits that armor can absorb. Unbreaking and unbreakable items follow Minecraft rules. Broken items disappear. Equipment and its remaining durability stay with the golem through chunk unloads, restarts, and Stasis packing.
-
-The bottom row holds:
-
-- **Statistics**: the golem's kills, damage dealt, tasks completed, and items moved.
+- **Core**: the core the golem was bound with. Beside it, a masterwork shows the second core slot and the Masterwork slot, both described under Masterwork.
+- **Carried Items**: opens a page with the items the golem carries. Click a stack to take it into your inventory, or onto the ground at your feet when your inventory is full. A golem carrying more than 18 stacks shows 17 of them and the count of the rest. **Back** returns to the main page.
 - **Snow Trail** on frost golems, described under Animus Binding, or **Colossus Form** on iron golems once you reach Iron Frame's `colossusLevel`.
-- **Masterwork** slot, described under Masterwork.
 - **Essence** on Gatherers and on golems that hold essence, described under Gatherer Core.
 - **Pack**, with Stasis, described under Stasis.
 - **Release**: after you confirm, the golem drops its cores, runes, Masterwork Heart, and carried items, gives you its stored essence as experience, returns the tool it holds to your inventory, or to your feet when your inventory is full, and leaves your roster. A snow, copper, or iron golem turns back into an ordinary golem at its normal size; a bone golem crumbles away, its equipment goes into your inventory or onto the ground at your feet when your inventory is full, and its maximum health cost on you ends.
+
+The bottom row holds the rune slots described under Runic Augments.
+
+A bone golem carries nothing, so in place of Carried Items it has **Equipment**, a page with six slots: Helmet, Chestplate, Leggings, Boots, Main Hand, and Off Hand. Pick up an item and click an empty slot to put one of it on the skeleton. Each armor piece fits only its own slot, a carved pumpkin or a mob head fits the Helmet slot, and either hand takes any item. Click a worn item to take it back. It goes into your inventory, or onto the ground at your feet when your inventory is full. The skeleton wears or holds what you equip. Weapons lose durability on attacks, bows on shots, and armor on hits that armor can absorb. Unbreaking and unbreakable items follow Minecraft rules. Broken items disappear. Equipment and its remaining durability stay with the golem through chunk unloads, restarts, and Stasis packing.
+
 
 ### Tools
 
@@ -265,11 +271,11 @@ Infusions are the `infusionRecipes` tables in the skill configuration, one table
 | `pedestals` | Exactly four material names or Golemancy items, matched in any order. Repeat an entry to need it on more than one pedestal. |
 | `essenceLevels` | Experience levels charged when the infusion completes. |
 | `durationTicks` | Ticks the ritual takes, clamped to 20-6000. |
-| `unlockAdaptation` | Id of the Golemancy adaptation that unlocks the infusion, such as `golem-runic-augments` or `golem-masterwork`. Its region protection rules apply to the ritual. |
+| `unlockAdaptation` | Id of the Golemancy adaptation that unlocks the infusion, such as `adapt:golem/runic_augments` or `adapt:golem/masterwork`. Its region protection rules apply to the ritual. |
 | `unlockLevel` | Lowest level of `unlockAdaptation` that can perform the infusion, at least 1. |
 | `enabled` | Set to `false` to turn the infusion off. |
 
-A material name never matches a Golemancy item made from that material, so a Masterwork Heart does not count as a plain `HEART_OF_THE_SEA`, and a rune does not count as the plain pottery sherd it is made from, such as `GUSTER_POTTERY_SHERD`. When two infusions match the same items, the one listed first runs. A table is skipped with a console warning when its `result` is not a rune or the Masterwork Heart, when its `center` or a pedestal is empty, names a material that is not an item, or names an unknown Golemancy item, when `pedestals` does not hold exactly four entries, or when `unlockAdaptation` is empty.
+A material name never matches a Golemancy item made from that material, so a Masterwork Heart does not count as a plain `HEART_OF_THE_SEA`, and a rune does not count as the plain pottery sherd it is made from, such as `EXPLORER_POTTERY_SHERD`. When two infusions match the same items, the one whose table name comes first alphabetically runs. A table is skipped with a console warning when its `result` is not a rune or the Masterwork Heart, when its `center` or a pedestal is empty, names a material that is not an item, or names an unknown Golemancy item, when `pedestals` does not hold exactly four entries, or when `unlockAdaptation` is empty.
 
 ## Player preferences
 
@@ -302,10 +308,10 @@ Golemancy's adaptations unlock golem binding, frames that strengthen each golem 
 
 The Golemancy skill screen draws four centered rows, one per group, on a single page:
 
-1. Foundation: Animus Binding and Node Weaving.
+1. Binding: Animus Binding and Node Weaving.
 2. Frames: Frost, Copper, Iron, and Bone Frame.
 3. Cores: Guardian, Gatherer, Harvester, Lumber, Breaker, Rancher, Sorter, and Angler Core.
-4. Augments: Runic Augments, Masterwork, Overseer, Golem Mending, and Stasis.
+4. Command & Care: Runic Augments, Masterwork, Overseer, Golem Mending, and Stasis.
 
 `gui.adaptationOrder` for `golemancy` reorders adaptations inside their own row and never moves one to another row. An adaptation you cannot use is left out without a gap, and a row with nothing left takes no space.
 
@@ -320,11 +326,11 @@ Arrows point from each prerequisite to the adaptations it unlocks; unlabelled ar
 <video aria-label="Third-person demonstration of Animus Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-animus-binding-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level
+5 levels · 4, 4, 5, 6, 7 knowledge by level
 
 Binds a golem to you as a companion and unlocks the Artificer's Crook and Blank Animus Core recipes at level 1.
 
-Hold an Animus Core in your main hand, sneak, and right-click a snow, copper, or iron golem, or one of your own TragOul skeletal servants. The core leaves your hand as the ritual starts, and the golem freezes and shrinks toward its bound size while the ritual runs. Moving more than 4 blocks from the golem, logging out, the golem dying, the server stopping, or the golem being attacked, set on fire, caught in lava, or caught in an explosion breaks the ritual: the golem returns to its normal size and the core comes back to your inventory, or drops at your feet for you alone when your inventory is full. Switching your held item, rain, and melting do not break it. When the ritual finishes, the tithe levels are used up and the golem is named "*Owner*'s *Body* Golem", which you can change with a name tag as described under [Names and status](/adapt/34-skill-golemancy#names-and-status); a binding refused at that moment gives the core back. A Companion golem starts following you; a golem bound with a role core starts working. Creative players pay no levels, but the core is still used.
+Hold an Animus Core in your main hand, sneak, and right-click a snow, copper, or iron golem, or one of your own TragOul skeletal servants. The core leaves your hand as the ritual starts, and the golem freezes and shrinks toward its bound size while the ritual runs. Moving more than 4 blocks from the golem, logging out, the golem dying, the server stopping, or the golem being attacked, standing in fire, caught in lava, or caught in an explosion breaks the ritual: the golem returns to its normal size and the core comes back to your inventory, or drops at your feet for you alone when your inventory is full. Switching your held item, burning after leaving the fire, rain, and melting do not break it. When the ritual finishes, the tithe levels are used up and the golem is named "*Owner*'s *Body* Golem", which you can change with a name tag as described under [Names and status](/adapt/34-skill-golemancy#names-and-status); a binding refused at that moment gives the core back. A Companion golem starts following you; a golem bound with a role core starts working. Creative players pay no levels, but the core is still used.
 
 A binding needs all of the following:
 
@@ -384,7 +390,7 @@ A Companion golem, bound with a Blank Animus Core, follows you by default. Its G
 <video aria-label="Third-person demonstration of Node clicks" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-node-config-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Animus Binding level 1
+5 levels · 4, 4, 5, 6, 7 knowledge by level · requires Animus Binding level 1
 
 Anchors nodes to block faces so your golems know where to work, and unlocks the Blank Node and Deposit Node recipes at level 1. Each Core adaptation unlocks the recipes for its own nodes.
 
@@ -420,9 +426,9 @@ The Node GUI shows the node type and its block, and holds these controls:
 - **Channel**: click to open the dye picker, then choose a color or **No channel**.
 - **Priority** (level 3): left-click raises it and right-click lowers it, from 1 to 5.
 - **Redstone** (level 4): cycles Ignored, Works while powered, and Works while unpowered. A node set to work while powered does no work while its block receives no redstone power, and a node set to work while unpowered does no work while its block is powered.
-- **X, Y, and Z Area**: show each dimension and its offsets from the block in front of the node. Left-click adds one block to that dimension, and right-click removes one. Shift-click changes it by four blocks. The preview describes the resulting size or the limit that prevents it. Each dimension is at most 16 blocks, and the box must contain the node's anchor.
-- **Shift Area with the Crook**: closes the GUI and selects this area for shifting. Click again to finish shifting.
-- **Copy Settings / Paste Settings**: copy common settings to your clipboard, then paste onto another node you own of the same type. This copies the channel, priority, redstone mode, area offsets, item and tag filters, and whitelist mode. The destination keeps its location, face, owner, type, and role-specific settings. All copied settings must fit your current unlocks and limits. The clipboard lasts for your session.
+- **X, Y, and Z Area**: show each dimension and its offsets from the block in front of the node. Left-click adds one block to that dimension, and right-click removes one. Shift-click changes it by four blocks. The preview describes the resulting size or the limit that prevents it. Each dimension is at most 16 blocks, and the box must contain the block in front of the node.
+- **Shift work area**: closes the GUI and selects this area for shifting. While you shift, the button reads **Finish Shifting the Area**; click it in the reopened Node GUI to finish.
+- **Copy node settings / Paste node settings**: copy common settings to your clipboard, then paste onto another node you own of the same type. This copies the channel, priority, redstone mode, area offsets, item and tag filters, and whitelist mode. The destination keeps its location, face, owner, type, and role-specific settings. All copied settings must fit your current unlocks and limits. The clipboard lasts for your session.
 - **Filter slots**: pick up an item in your inventory and click an empty lime slot to add it or a filled slot to replace that entry, or right-click a slot to clear it. Your level sets how many slots you have. Locked slots are black and explain the requirement on hover. Setting a filter copies a sample and keeps your item. The sample retains its name, enchantments, and potion type but excludes the contents of shulker boxes, bundles, or other containers, so two different potions take two slots and the same item never takes two. Golems match filter entries by item type, and Sorters with enough Sorter Core levels also tell enchanted books and potions apart, as described under Sorter Core.
 - **Whitelist or Blacklist** (level 5): a whitelist lets golems use only matching items, and a blacklist lets them use everything except matching items. An empty filter matches every item, except on a Filter Node, as described under Sorter Core.
 - **Add Tag** (level 5): closes the GUI and asks you to type an item tag, such as `#logs` or `#minecraft:saplings`, in chat. A tag without a namespace means `minecraft`. Typing a tag the filter already holds removes it, and typing `cancel` stops. Each tag uses one filter slot, and the prompt ends after 45 seconds.
@@ -479,7 +485,7 @@ Nodes are stored with their chunk and appear again with their settings when the 
 <video aria-label="Third-person demonstration of Frost Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-frost-frame-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Animus Binding level 1
+5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Animus Binding level 1
 
 Strengthens your bound frost golems with extra health, damaging snowballs, and protection from rain and heat. Frost golems bind with Animus Binding alone; Frost Frame only makes them stronger.
 
@@ -521,7 +527,7 @@ When a snowball from one of your bound frost golems hits the golem's target or a
 <video aria-label="Third-person demonstration of Copper Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-copper-frame-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Animus Binding level 1
+5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Animus Binding level 1
 
 Lets you bind copper golems and strengthens them with extra health, carry capacity, and speed, plus armor from their patina. Copper golems bind only after you learn Copper Frame.
 
@@ -563,7 +569,7 @@ Bound copper golems never turn into statues as they oxidize. Each oxidation stag
 <video aria-label="Third-person demonstration of Iron Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-iron-frame-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Animus Binding level 1
+5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Animus Binding level 1
 
 Lets you bind iron golems and strengthens them with extra health, armor, and attack, stronger ingot repairs, sweeping punches, and a full-size Colossus Form. Iron golems bind only after you learn Iron Frame.
 
@@ -604,7 +610,7 @@ While you are online, anyone who repairs one of your bound iron golems with an i
 <video aria-label="Third-person demonstration of Bone Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-bone-frame-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-3 levels · 2 knowledge, then 4 per level · requires Animus Binding level 1 and TragOul's Skeletal Servant level 1
+3 levels · 4, 4, 5 knowledge by level · requires Animus Binding level 1 and TragOul's Skeletal Servant level 1
 
 Brings your TragOul skeletal servants into Golemancy: they answer your Crook signals, glow in your servant channel with status labels only you see, wear a Bone Lattice of runes, and pay Golemancy XP for their kills.
 
@@ -613,7 +619,7 @@ Bone Frame works on the servants you summon with Skeletal Servant. Servants neve
 - **Crook signals** (level 1): with Overseer, your servants within the signal radius answer Follow, Hold, and Sic; Home and Work do not reach them. Follow makes a servant walk back to you when it is more than 4 blocks away and has no live target; a fighting servant keeps its fight until it is more than the skill's `leashRadius` blocks from you, and then drops it and walks back. Hold makes a servant stand where it was when the signal arrived and attack only what attacks it, then walk back to that spot. Sic sends every servant in range after the creature you look at for the Overseer's `sicHoldSeconds` seconds, or until the creature dies or leaves their world, whatever the servant stance and even while it holds; then the servant goes back to its Follow or Hold order, and a holding servant walks back to its spot. A Follow or Hold signal ends the attack sooner. An order lasts until the servant's lifetime ends or another signal replaces it. When your Crook has a channel, only servants on that channel answer, so servants without a channel ignore it.
 - **Servant channel and labels** (level 1): while you hold the Crook, a Node, a Core, or a Dormant Golem, your servants within the skill's `revealRange` blocks glow for you alone in your servant channel's color, or white when you have none, and those within `servantLabelRange` blocks show you a status with the servant's name, health, seconds left, and channel. The status is a floating label only you see; with Gloss entity overlays on, it shows in the Gloss overlay of the servant you look at, or in your Discovery Insight readout of it, instead.
 - **Servant menu** (level 1): open your golem roster and click Bone Lattice at the bottom. The lower rows hold the 16 dye channels; click one to set your servant channel, or click Servant Channel: None to clear it. The top row holds your lattice slots. Empty slots are magenta. Locked slots are black and name the Bone Frame level that opens them.
-- **Bone Lattice** (level 2): pick up a rune from your inventory and click an empty slot in the servant menu to set it. Only the aspects in `latticeAspects` fit, and the lattice holds one rune of each aspect. Click a slotted rune to take it back; it goes into your inventory, or drops at your feet when your inventory is full. A rune in a slot your level does not open does nothing, but you can still take it back.
+- **Bone Lattice** (level 2): pick up a rune from your inventory and click an empty slot in the servant menu to set it. Only the aspects in `latticeAspects` fit, and runes of one aspect stack as they do in a golem. Click a slotted rune to take it back; it goes into your inventory, or drops at your feet when your inventory is full. A rune in a slot your level does not open does nothing, but you can still take it back.
 - **Lattice runes on summon:** each servant you summon wears the lattice runes for its lifetime, each at the lower of the rune's tier and the highest tier your Runic Augments level allows, with the Runic Augments values for that tier. Swiftness adds movement speed, Might adds attack damage, Bulwark adds armor, armor toughness, and knockback resistance, and Ember sets what the servant hits on fire. At the tiers where Runic Augments makes golems immune to fire, an Ember rune gives the servant Fire Resistance. Without Runic Augments, lattice runes do nothing. Changes to the lattice apply to servants you summon afterwards. The lattice applies only to unbound servants: binding a servant removes its lattice effects, and from then on the runes in the bone golem's own slots drive its stats.
 - **Servant kill XP** (level 1): your servants' kills of hostile mobs pay Golemancy XP, as described in [Earning XP](/adapt/34-skill-golemancy#earning-xp).
 - **Bone golems** (level 1): bind one of your own servants with Animus Binding and a Blank Animus Core or a Guardian Core to make it a Companion or Guardian bone golem, as described under [Animus Binding](/adapt/34-skill-golemancy#animus-binding-golem-animus-binding).
@@ -649,7 +655,7 @@ A bone golem works like your other bound golems, with these differences:
 <video aria-label="Third-person demonstration of Guardian Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-guardian-core-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Animus Binding level 1
+5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Animus Binding level 1
 
 Makes golems bound with a Guardian Core defend their home, you, or a Guard Node's area, and unlocks the Guardian Core and Guard Node recipes at level 1.
 
@@ -709,7 +715,7 @@ With `guardWhileOwnerOffline` on in the skill configuration, your Guardians stay
 <video aria-label="Third-person demonstration of Gatherer Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-gatherer-core-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Node Weaving level 1
+5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Node Weaving level 1
 
 Makes golems bound with a Gatherer Core pick up dropped items and deliver them, and unlocks the Gatherer Core and Collection Node recipes at level 1.
 
@@ -770,7 +776,7 @@ Higher levels add these perks:
 <video aria-label="Third-person demonstration of Harvester Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-harvester-core-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Node Weaving level 1
+5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Node Weaving level 1
 
 Makes golems bound with a Harvester Core harvest and replant the crops in a Harvest Node's area, then tend and till the field at higher levels, and unlocks the Harvester Core and Harvest Node recipes at level 1.
 
@@ -823,7 +829,7 @@ Each harvested crop pays `workXpPerCrop` work XP, as described in Earning XP; ti
 <video aria-label="Third-person demonstration of Lumber Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-lumber-core-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Node Weaving level 1
+5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Node Weaving level 1
 
 Makes golems bound with a Lumber Core fell the natural trees in a Lumber Node's area and carry off their logs, then replant, sweep leaves, and fell bigger trees at higher levels, and unlocks the Lumber Core and Lumber Node recipes at level 1.
 
@@ -886,7 +892,7 @@ Each felled log or stem pays `workXpPerLog` work XP, as described in Earning XP;
 <video aria-label="Third-person demonstration of Breaker Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-breaker-core-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Node Weaving level 1
+5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Node Weaving level 1
 
 Makes golems bound with a Breaker Core break the blocks a Breaker Node's filter lists inside its work area, such as the output of a cobblestone or basalt generator or the ice of an ice farm, and unlocks the Breaker Core and Breaker Node recipes at level 1.
 
@@ -939,7 +945,7 @@ Each broken block pays `workXpPerBlock` work XP, as described in Earning XP. Gol
 <video aria-label="Third-person demonstration of Rancher Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-rancher-core-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Node Weaving level 1
+5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Node Weaving level 1
 
 Makes golems bound with a Rancher Core tend the animals in a Pasture Node's area: they breed pairs up to the node's keep count, and at higher levels shear sheep, milk cows, goats, and mooshrooms, and cull spare adults. Unlocks the Rancher Core and Pasture Node recipes at level 1.
 
@@ -1001,7 +1007,7 @@ A Rancher delivers what it carries to a Deposit Node or its home chest like any 
 <video aria-label="Third-person demonstration of Sorter Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-sorter-core-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Node Weaving level 1
+5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Node Weaving level 1
 
 Makes copper golems bound with a Sorter Core empty the container under an Input Node into the containers around it that already hold each item, and unlocks the Sorter Core and Input Node recipes at level 1 and the Filter Node recipe at level `filterLevel`.
 
@@ -1081,7 +1087,7 @@ Each stack a Sorter puts away, restocks, or brings you pays `workXpPerStack` wor
 <video aria-label="Third-person demonstration of Angler Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-angler-core-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Node Weaving level 1
+5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Node Weaving level 1
 
 Makes golems bound with an Angler Core fish the open water in front of a Fishing Node with a fishing rod from their home chest and deliver the catch, with more luck, a junk filter, faster catches in the rain, and double catches at higher levels, and unlocks the Angler Core and Fishing Node recipes at level 1.
 
@@ -1149,15 +1155,15 @@ Each catch pays `workXpPerCatch` work XP, as described in Earning XP, including 
 <video aria-label="Third-person demonstration of Runic Augments" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-runic-augments-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Animus Binding level 2
+5 levels · 11, 11, 14, 17, 20 knowledge by level · requires Animus Binding level 2
 
 Lets you infuse runes at the Animus Plinth and slot them into your bound golems for speed, carrying, fire, reach, channels, yield, and armor. Level 1 unlocks loading and using the Animus Plinth, tier 1 rune infusions, and the Blank Rune recipe. The level screen lists the levels it costs to infuse each tier your level unlocks, as a range when the aspects of a tier cost different amounts.
 
-Each bound golem has rune slots: `frostSlots` for a frost golem, `copperSlots` for a copper golem, `ironSlots` for an iron golem, or `boneSlots` for a bone golem, plus your level's `extraSlotsByLevel`. With the defaults, frost golems have 1, 2, and 3 slots at levels 1, 3, and 5, copper and bone golems 2, 3, and 4, and iron golems 3, 4, and 5. A masterwork golem has Masterwork's `extraRuneSlots` more. The Golem GUI shows the slots in its second row; a locked slot names the Runic Augments level that opens it.
+Each bound golem has rune slots: `frostSlots` for a frost golem, `copperSlots` for a copper golem, `ironSlots` for an iron golem, or `boneSlots` for a bone golem, plus your level's `extraSlotsByLevel`. With the defaults, frost golems have 1, 2, and 3 slots at levels 1, 2, and 4, copper and bone golems 2, 3, and 4, and iron golems 3, 4, and 5. A masterwork golem has Masterwork's `extraRuneSlots` more. The Golem GUI shows the slots in its bottom row; a locked slot names the Runic Augments level that opens it.
 
-- **Slotting a rune:** with the Golem GUI open, pick up a rune from your inventory and click an empty slot. One rune from the stack moves into the golem.
-- **Taking a rune back:** click a slotted rune. It goes into your inventory, or drops at your feet when your inventory is full.
-- A golem holds one rune of each aspect.
+- **Slotting a rune:** with the Golem GUI open, pick up a rune from your inventory and click an empty slot, or shift-click the rune in your inventory. One rune from the stack moves into the golem.
+- **Taking a rune back:** click or shift-click a slotted rune. It goes into your inventory, or drops at your feet when your inventory is full.
+- A golem can hold several runes of one aspect, in the same or different tiers. The strongest counts in full and each further one counts `stackFalloff` times the one before it: 100%, 50%, 25% with the default 0.5. Speed, melee damage, carrying, reach, armor, armor toughness, extra channels, and Ember and Weakness seconds add up. Work-delay and retry cuts and Entropy's doubling chance combine so they stay below 100%. Weakness strength comes from the strongest rune, and fire, lava, and water protection hold while any of the runes grants them. Knockback resistance and water movement stop at 1.
 - A body cannot take the runes `runeBodyBlocks` lists for it; by default, frost golems cannot take Ember runes.
 - Your golems use runes up to your level's `maxTierByLevel` tier. A higher-tier rune can still be slotted, but it stays inert, and the Golem GUI shows why in red. Runes in slots your level does not open, and runes a body cannot use, are inert the same way.
 - Rune effects follow your level: when you learn or unlearn levels, your awake golems update shortly and sleeping golems update when they wake.
@@ -1173,9 +1179,9 @@ Each bound golem has rune slots: `frostSlots` for a frost golem, `copperSlots` f
 
 #### Runes
 
-Rune item tooltips show configured effects. Installed rune tooltips show active effects with Masterwork strength, or the reason the rune is inactive.
+Rune item tooltips show configured effects. Installed rune tooltips show active effects with Masterwork strength, or the reason the rune is inactive. When a golem holds more than one rune of an aspect, each of those runes shows its strength and the aspect's total, and every installed rune shows what one more rune of its tier would add.
 
-Each rune has an aspect, which determines its effect, and a tier from I to III, which determines its strength. A golem can hold one rune of each aspect. The values below use the default configuration and apply to bound golems. [Masterwork](/adapt/34-skill-golemancy#golem-masterwork-golem-masterwork) can strengthen these effects.
+Each rune has an aspect, which determines its effect, and a tier from I to III, which determines its strength. The values below are for one rune, use the default configuration and apply to bound golems. [Masterwork](/adapt/34-skill-golemancy#golem-masterwork-golem-masterwork) can strengthen these effects.
 
 | Rune | Tier 1 | Tier 2 | Tier 3 |
 |---|---|---|---|
@@ -1245,6 +1251,7 @@ Unbound Skeletal Servants use the separate [Bone Lattice rules](/adapt/34-skill-
 | `boneSlots` | `2` | Rune slots a bound bone golem has before Runic Augments adds extra slots, from 0 to 9. |
 | `copperSlots` | `2` | Rune slots a bound copper golem has before Runic Augments adds extra slots, from 0 to 9. |
 | `ironSlots` | `3` | Rune slots a bound iron golem has before Runic Augments adds extra slots, from 0 to 9. |
+| `stackFalloff` | `0.5` | How much each further rune of an aspect counts, from 0 to 1. A golem's strongest rune of an aspect counts in full; 0.5 makes the next count 50%, then 25%, and so on. 0 makes extra runes of an aspect do nothing. |
 | `runeBodyBlocks` | `["ember:frost"]` | Runes a golem body cannot use, as `aspect:body` entries. Listed runes cannot be slotted into that body, and any already slotted do nothing. Unknown entries are ignored with a console warning. |
 | `blankRuneRecipe` | ` A ` / `ASA` / ` A `, yields 2 | Blank Rune recipe. |
 | `swiftnessSpeedByTier` | `[0.1, 0.2, 0.3]` | Fraction added to a golem's movement speed by a Swiftness rune of tier 1, 2, and 3. 0.1 is 10% faster. |
@@ -1273,7 +1280,7 @@ Unbound Skeletal Servants use the separate [Bone Lattice rules](/adapt/34-skill-
 <video aria-label="Third-person demonstration of Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-overseer-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Animus Binding level 1
+5 levels · 4, 4, 5, 6, 7 knowledge by level · requires Animus Binding level 1
 
 Lets you signal your bound golems with the Artificer's Crook to follow you, hold, go home, or work, and as it grows, to attack what you look at, answer only on one channel, rally to you, and guard you in formation.
 
@@ -1326,7 +1333,7 @@ A signal reaches your awake golems within your level's `radiusByLevel` blocks of
 <video aria-label="Third-person demonstration of Golem Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-mending-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 2 knowledge, then 4 per level · requires Animus Binding level 1
+5 levels · 4, 4, 5, 6, 7 knowledge by level · requires Animus Binding level 1
 
 Heals your golems with copper ingots, snow blocks, and bone meal, lets them regenerate near you and at home, and rebuilds a fallen golem from the Shattered Core it leaves behind.
 
@@ -1338,7 +1345,7 @@ Right-click one of your bound golems or servants with its healing item to heal i
 | Snow block | Your bound frost golems | `snowBlockHeal` |
 | Bone meal | Your TragOul skeletal servants and bone golems | `boneMealHeal` |
 
-Each heal restores its base health plus your level's `healBonusByLevel` fraction of it, never above the maximum health, and uses up one item unless you are in creative mode. A golem or servant at full health refuses the item, and an action-bar message says so. Heals on golems count toward repair XP as described in Earning XP. While you are online, an iron ingot repair of one of your bound iron golems, by anyone, also heals your level's `healBonusByLevel` fraction of the vanilla 25 health, on top of the vanilla repair and any Iron Frame bonus.
+Each heal restores its base health plus your level's `healBonusByLevel` fraction of it, never above the maximum health, and uses up one item unless you are in creative mode. A golem or servant at full health refuses the item, and an action-bar message says so. Copper ingot and snow block heals on golems count toward repair XP as described in Earning XP; bone meal heals do not. While you are online, an iron ingot repair of one of your bound iron golems, by anyone, also heals your level's `healBonusByLevel` fraction of the vanilla 25 health, on top of the vanilla repair and any Iron Frame bonus.
 
 - **Regeneration near you** (level `ownerRegenLevel`): your awake golems heal `ownerRegenAmount` health every `regenIntervalSeconds` seconds while they are within `ownerRegenRadius` blocks of you in the same world.
 - **Regeneration at home** (level `homeRegenLevel`): a golem with no job and no target heals `homeRegenAmount` health every `regenIntervalSeconds` seconds while it is within `homeRegenRadius` blocks of its home. When both regenerations apply, the golem heals the larger amount, not both. Sleeping golems never regenerate.
@@ -1390,7 +1397,7 @@ Shift-right-click a shattered golem in the Roster GUI to release it for good. It
 <video aria-label="Third-person demonstration of Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-stasis-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-3 levels · 2 knowledge, then 4 per level · requires Animus Binding level 2
+3 levels · 6, 6, 8 knowledge by level · requires Animus Binding level 2
 
 Packs one of your bound golems into a Dormant Golem block that you carry and place to wake the golem again, with its loadout, cargo, and health.
 
@@ -1437,11 +1444,11 @@ Shift-right-click a packed golem in the Roster GUI to release it for good. Its D
 <video aria-label="Third-person demonstration of Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-masterwork-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-3 levels · 2 knowledge, then 4 per level · requires Runic Augments level 3 and Animus Binding level 5
+3 levels · 11, 11, 14 knowledge by level · requires Runic Augments level 3 and Animus Binding level 5
 
 Turns one of your golems into a masterwork with a Masterwork Heart infused at the Animus Plinth. A masterwork has an extra rune slot, more health, a gold frame on its label, and a gold aura, and at higher levels a second core and stronger runes. Level 1 unlocks the Masterwork Heart infusion, and the level screen lists the levels it costs.
 
-To designate a masterwork, open the golem's Golem GUI, pick up a Masterwork Heart, and click the Masterwork slot in the bottom row. One Heart from the stack goes into the golem. The slot shows how many masterworks you have and how many your level allows. A designation needs all of the following:
+To designate a masterwork, open the golem's Golem GUI, pick up a Masterwork Heart, and click the Masterwork slot in the third row, beside the cores. One Heart from the stack goes into the golem. The slot shows how many masterworks you have and how many your level allows. A designation needs all of the following:
 
 - You have Masterwork level 1.
 - You have fewer masterworks than your level's `maxMasterworksByLevel`. Every masterwork in your roster counts: golems in unloaded chunks, packed golems, and shattered golems too.
@@ -1455,7 +1462,7 @@ A masterwork golem gains:
 
 Its size stays the same.
 
-- **Second core** (level `dualCoreLevel`): the Golem GUI of a masterwork shows a second core slot in its top row, beside the core. Pick up a role core and click the slot to put it in. The second core must be a role core the golem does not hold yet, allowed for that body by the skill's `allowedCoresFrost`, `allowedCoresCopper`, or `allowedCoresIron`, and its Core adaptation must be learned; a Blank Animus Core never fits. A bone body allows only Blank and Guardian cores, so a bone golem bound with a Blank Animus Core can take a Guardian Core as its second core, and one bound with a Guardian Core has nothing to add. The golem then works the nodes and jobs of both cores. With a Guardian Core as either core, it picks its targets as a Guardian, and fighting comes before work. A Companion golem with a second role core can also be set to Work mode. Click the second core to take it back. Below level `dualCoreLevel`, a second core that is still slotted does nothing.
+- **Second core** (level `dualCoreLevel`): the Golem GUI of a masterwork shows a second core slot in its third row, beside the core. Pick up a role core and click the slot to put it in. The second core must be a role core the golem does not hold yet, allowed for that body by the skill's `allowedCoresFrost`, `allowedCoresCopper`, or `allowedCoresIron`, and its Core adaptation must be learned; a Blank Animus Core never fits. A bone body allows only Blank and Guardian cores, so a bone golem bound with a Blank Animus Core can take a Guardian Core as its second core, and one bound with a Guardian Core has nothing to add. The golem then works the nodes and jobs of both cores. With a Guardian Core as either core, it picks its targets as a Guardian, and fighting comes before work. A Companion golem with a second role core can also be set to Work mode. Click the second core to take it back. Below level `dualCoreLevel`, a second core that is still slotted does nothing.
 - **Runes one tier higher** (level `tierUpLevel`): a masterwork's runes act one tier higher. A tier 1 rune uses the tier 2 values, a tier 2 rune the tier 3 values, and a tier 3 rune the tier 3 values plus `tierThreeBoost`, 25% more by default. Whole-number values, such as burn seconds, channels, and Weakness levels, round to the nearest whole number. Fire immunity, lava immunity, and water breathing follow the rune's own tier, and a rune above your Runic Augments `maxTierByLevel` stays inert.
 
 Click the Masterwork Heart in the Golem GUI to take the designation back. The Heart, the second core, and each rune beyond the slots the golem has without the masterwork bonus go into your inventory, or drop at your feet when your inventory is full. A Companion golem in Work mode that loses its second core goes back to Follow.
@@ -1516,12 +1523,15 @@ Item ids, the amount range, and what each command does: [04 - Commands & Permiss
 
 ### Skill configuration defaults
 
-Written to `plugins/Adapt/skills/golemancy.toml` on first load.
+Written to `plugins/Adapt/skills/adapt/golemancy.toml` on first load.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `enabled` | `true` | Turns the whole Golemancy skill on or off. |
-| `skillColor` | `"&3"` | Legacy ampersand color code used for Golemancy in menus and text. |
+| `skillColor` | `""` | Color for Golemancy in menus and text, as `#RRGGBB`. Empty uses the skill's own teal. |
+| `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
+| `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `build`, `bind`, `first_bind`, `craft`, `assist`, `tank`, `kill`, `servant`, `work`, `repair`, `copper`, `witness`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `build = 0.0`. |
+| `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
 | `buildSnowXp` | `40` | Skill XP paid for building a snow golem. |
 | `buildCopperXp` | `90` | Skill XP paid for building a copper golem. |
 | `buildIronXp` | `180` | Skill XP paid for building an iron golem. |

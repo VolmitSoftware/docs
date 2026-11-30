@@ -2,7 +2,7 @@
 title: "Skill - Agility"
 description: "Agility XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -316,12 +316,15 @@ Personal controls: Recovery speed burst (on/off).
 
 ### Skill configuration defaults
 
-Written to `plugins/Adapt/skills/agility.toml` on first load.
+Written to `plugins/Adapt/skills/adapt/agility.toml` on first load.
 
 | Key | Code default | What it does |
 |-----|--------------|--------------|
 | `enabled` | `true` | Turns the whole Agility line off when false. |
 | `skillColor` | `"&a"` | Legacy ampersand color code used for Agility in menus and text. |
+| `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
+| `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `move`, `sprint`, `swim`, `jump`, `climb`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `move = 0.0`. |
+| `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
 | `challengeMove1kReward` | `500` | Skill XP paid for completing `challenge_move_1k`. |
 | `challengeSprint5kReward` | `2000` | Skill XP paid for `challenge_sprint_dist_5k`, the two swim challenges, the two fly challenges, and the two sneak challenges. The larger tier of each pair pays double this. |
 | `challengeSprintMarathonReward` | `6500` | Skill XP paid for `challenge_sprint_marathon`. |

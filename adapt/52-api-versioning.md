@@ -57,7 +57,7 @@ Code that follows these rules keeps compiling and running across `1.x`:
 | Add accessors to values Adapt creates, such as `LearnResult`, `OrphanedLine`, `BuildResult`, `AbilityContext`, `AbilityCostContext`, `AbilityCharge`, `LastDamage`, `RecipeView`, `AdvancementNode`, `MutationResult`, `BlockScan.Match` and `BlockScan.Result` | Reads them through their accessors. These values are `NonExtendable` interfaces, so new accessors break nothing |
 | Add factories or builder steps to values you create, such as `XpAward`, `LearnOptions`, `Toast`, `EffectInstance`, `PotionContents`, `MenuIcon`, `MenuMeta`, `MenuHint`, `ArmorStandStyle`, `Icon`, `VelocityBurst.Profile`, `AbilityQuote`, `AbilityReservation`, `AbilityUseDecision`, the `RecipeSpec` kinds and `BlockScan.Supplied` | Builds them with their factories, such as `XpAward.of`, `RecipeSpec.shaped` and `BlockScan.Supplied.at`, or their builders, such as `VelocityBurst.Profile.builder()` and `InsightView.builder`. These are final classes without public constructors |
 
-Records in the API are closed values that will not grow: `Id`, `Rgb`, `BlockPos`, `Vec3`, `ChunkPos`, `SkillPair`, `BlockKey` and the like.
+Records in the API are closed values that will not grow: `Id`, `Rgb`, `BlockPos`, `Vec3`, `ChunkPos`, `SkillPair`, `MutationSlot` and the like.
 
 ## Platforms
 

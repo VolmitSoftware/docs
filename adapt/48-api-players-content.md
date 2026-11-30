@@ -2,7 +2,7 @@
 title: "API - Players and Content"
 description: "ContentCatalog, vetoes, PlayerProfile, SkillProgress, learning, XP awards and boosts, orphaned progress, and server settings"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
@@ -18,11 +18,11 @@ Anything an admin can do to content or to a player's progress, an addon can do t
 |---|---|
 | `skill(id)`, `skills()` | A skill by id, or every registered skill in registration order, disabled and vetoed ones included |
 | `adaptation(id)`, `adaptations()` | An adaptation by id, or every learnable adaptation in skill then registration order |
-| `item(id)`, `items()` | Registered custom items, each id once: those addons registered directly, then those of adaptations, upgrades, mutation blocks and signatures. Mutation tools are not listed |
+| `item(id)`, `items()` | Registered custom items, each id once: those addons registered directly, then those of adaptations, upgrades, Fuels and signatures. Mutation tools are not listed |
 | `owner(id)` | The namespace of the addon that registered an id |
 | `revision()` | A number that rises on every change to the catalog |
 | `vetoes()` | The vetoes in force |
-| `mutated(slot)` | The adaptation a mutation slot holds, its signature if one is registered, once the pair is built. Experimental, see [Mutations](/adapt/47-api-mutations#pairs-slots-and-ids) |
+| `mutated(slot)` | The signature a mutation slot holds, once the pair is built; empty for a slot no addon filled. Experimental, see [Mutations](/adapt/47-api-mutations#pairs-slots-and-ids) |
 
 The instances returned are the live ones Adapt ticks and sends events to. A config reload or an addon refresh replaces them, so look content up again after a `CatalogChangedEvent` instead of keeping it.
 

@@ -2,7 +2,7 @@
 title: "Skill - Discovery"
 description: "Discovery XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -313,7 +313,7 @@ Each discovery pays once. The record is kept per player per key.
 | Trigger | Key recorded | XP | Stat |
 |---------|--------------|----|------|
 | Looking at a block, or clicking one | block data string | `discoverBlockBaseXP + value * discoverBlockValueXPMultiplier` | `discovery.blocks` |
-| Any item seen (pickup, consume, or the material of a seen block) | `Material` | `discoverItemBaseXP + value * discoverItemValueXPMultiplier` | `discovery.items` |
+| Any item seen (pickup, consume, the material of a seen block, an opened container, or your own inventory) | `Material` | `discoverItemBaseXP + value * discoverItemValueXPMultiplier` | `discovery.items` |
 | Enchantment on a seen item | enchantment name plus roman level | `discoverEnchantBaseXP + min(discoverEnchantMaxXP, level * discoverEnchantLevelXPMultiplier)` | none |
 | Taking a craft result | recipe key | `discoverRecipeBaseXP` | none |
 | Eating or drinking | `Material` | `discoverFoodTypeXP` | `discovery.foods` |
@@ -332,16 +332,21 @@ Each player remembers the chunks they have entered in 32 by 32 chunk regions, up
 
 The look-ahead check takes up to `maxTargetChecksPerPass` players per skill tick and looks five blocks ahead, ignoring fluids. Looking at the same block again is skipped.
 
+Opening a container pays item discovery XP for every item type inside that you have not found before. Your own inventory is checked every `inventorySweepMillis`, so items given by commands or other plugins count as well. Both reads take at most `itemScanSlotsPerTick` slots per player per tick, so a container with hundreds of thousands of slots is read over several ticks and each type pays once. Closing the container stops the read, and opening it again continues where it stopped. A container read to the end is not read again for `containerRescanSeconds`. Only inventories held by a block, an entity or your own ender chest count, so plugin menus pay nothing for their icons unless `discoverVirtualContainers` is on.
+
 Discoveries with a value of 24 or more play the rare-find timeline effect instead of the plain particle.
 
 ### Skill configuration defaults
 
-Written to `plugins/Adapt/skills/discovery.toml` on first load.
+Written to `plugins/Adapt/skills/adapt/discovery.toml` on first load.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `enabled` | `true` | Turns the whole skill on or off. |
 | `skillColor` | `"&b"` | Legacy ampersand color code for this skill in menus and text. |
+| `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
+| `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `new`, `chunk`, `loot-container`, `advancement`, `world`, `orbs`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `new = 0.0`. |
+| `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
 | `showParticles` | `true` | Plays the discovery particle and sound flourishes. |
 | `forceDiscoveryParticles` | `true` | Sends the new block reveal particles forced, so they show on reduced particle settings and are never thinned under load. |
 | `discoverBiomeXP` | `15` | XP for a biome you have never been in. |
@@ -365,6 +370,11 @@ Written to `plugins/Adapt/skills/discovery.toml` on first load.
 | `maxTargetChecksPerPass` | `64` | Players given a look-ahead ray trace per skill tick, taken from a rotating cursor. |
 | `discoverChunkXP` | `2` | XP the first time you enter each chunk. |
 | `discoverLootContainerXP` | `40` | XP for opening a naturally generated loot container before anyone else. |
+| `discoverContainerItems` | `true` | Pays item discovery XP for new item types in opened containers and in your own inventory. |
+| `discoverVirtualContainers` | `false` | Also counts inventories no block or entity holds, such as plugin menus. |
+| `itemScanSlotsPerTick` | `2048` | Most container and inventory slots read for one player per tick while looking for new item types. |
+| `containerRescanSeconds` | `300` | Seconds after a container has been read to the end before reopening it reads it again. |
+| `inventorySweepMillis` | `1000` | Milliseconds between checks of each player's own inventory for new item types. |
 
 ### Challenges
 

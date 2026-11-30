@@ -2,7 +2,7 @@
 title: "Recipes, Brewing & Value"
 description: "Crafting recipes, custom brewing, and material value settings"
 published: true
-date: 2026-10-19T22:30:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -123,7 +123,7 @@ Crafting: Reconstruction registers 19 shapeless recipes, all at adaptation level
 
 ### Golemancy infusions
 
-The Animus Plinth performs 22 infusions, one table each under `infusionRecipes` in `skills/golemancy.toml`. A tier 1 rune takes a Blank Rune on the lodestone, and each higher tier takes the rune of the same aspect one tier lower. Tier 1 costs 2 levels over 100 ticks and needs Runic Augments level 1, tier 2 costs 5 levels over 160 ticks at level 3, and tier 3 costs 10 levels over 240 ticks at level 5. The ritual: [Animus Plinth](/adapt/34-skill-golemancy#animus-plinth).
+The Animus Plinth performs 22 infusions, one table each under `infusionRecipes` in `skills/adapt/golemancy.toml`. A tier 1 rune takes a Blank Rune on the lodestone, and each higher tier takes the rune of the same aspect one tier lower. Tier 1 costs 2 levels over 100 ticks and needs Runic Augments level 1, tier 2 costs 5 levels over 160 ticks at level 3, and tier 3 costs 10 levels over 240 ticks at level 5. The ritual: [Animus Plinth](/adapt/34-skill-golemancy#animus-plinth).
 
 | Rune | `<aspect>_1` pedestals | `<aspect>_2` pedestals | `<aspect>_3` pedestals |
 |---|---|---|---|

@@ -2,7 +2,7 @@
 title: "Skill - Crafting"
 description: "Crafting XP sources, adaptations, recipes, and configuration"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -247,12 +247,15 @@ Smelting pays `furnaceBaseXP + resultValue * furnaceValueXPMultiplier`, granted 
 
 ### Skill configuration defaults
 
-Written to `plugins/Adapt/skills/crafting.toml` on first load.
+Written to `plugins/Adapt/skills/adapt/crafting.toml` on first load.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `enabled` | `true` | Turns the whole skill on or off. |
 | `skillColor` | `"&e"` | Legacy ampersand color code for this skill in menus and text. |
+| `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
+| `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `recipe`, `smelt`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `recipe = 0.0`. |
+| `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
 | `furnaceBaseXP` | `30` | Flat XP granted for a furnace smelt, before item value. |
 | `furnaceValueXPMultiplier` | `4` | Multiplier applied to the smelted result's value when adding to furnace XP. |
 | `furnaceXPRadius` | `32` | Blocks from the furnace within which players receive the XP. |

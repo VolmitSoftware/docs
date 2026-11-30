@@ -1,0 +1,965 @@
+---
+title: "Mutation Abilities - Hunter"
+description: "The abilities of every mutation Hunter leads"
+published: true
+date: 2026-11-29T00:00:00.000Z
+tags: "adapt"
+editor: markdown
+dateCreated: 2026-11-29T00:00:00.000Z
+---
+These are the abilities of every [mutation](/adapt/35-mutations) Hunter leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Hunter is the partner, the abilities are on the lead's page.
+
+Each ability's settings are in `adaptations/adapt/mutated/hunter/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/hunter/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
+
+## Agility
+
+Hunter leading Agility makes the Fleet Predator.
+
+### Startle Leap
+
+First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+
+A hit that lands on you mid sprint throws you clear of the attacker, and Blood Frenzy's regeneration and speed from that hit last longer.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `throwBlocksByLevel` | `3, 4, 5` | How far you are thrown at levels 1, 2 and 3, in blocks. |
+| `longerByLevel` | `0.25, 0.5, 0.75` | How much longer Blood Frenzy's regeneration and speed last at levels 1, 2 and 3. |
+| `pushPerBlock` | `0.3` | Push per block thrown. |
+| `lift` | `0.4` | Upward lift of the throw. |
+| `frenzySpeedTicks` | `60` | Length of Blood Frenzy's speed burst the extra speed is a share of, in ticks. |
+
+### Running Kill
+
+Second slot. No cooldown.
+
+A kill made at Slipstream's top running speed counts as a clean trophy kill, and can add a feather or a rabbit's foot.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `extraChanceByLevel` | `0.1, 0.15, 0.2` | Chance of the extra feather or rabbit's foot at levels 1, 2 and 3. |
+
+### Ghost Slide
+
+Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
+
+While Vanishing Step keeps you invisible, a Slipstream slide carries you further, and every mob you slide past loses track of you.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `15000, 12000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `longerByLevel` | `0.2, 0.35, 0.5` | How much further the slide carries you at levels 1, 2 and 3. |
+| `slideTicks` | `20` | How long passing mobs are shaken off after the slide starts, in ticks. |
+| `passRadius` | `2` | How close a mob must be to lose track of you, in blocks. |
+
+## Architect
+
+Hunter leading Architect makes the Stonewrought Predator.
+
+### Sudden Blind
+
+First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
+
+When a mob hits you, a short wall of tinted glass rises between you and fades after a few seconds. Killing that mob while the wall stands counts as a clean trophy kill.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `20000, 16000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `widthByLevel` | `1, 3, 3` | Wall width at levels 1, 2 and 3, in blocks. |
+| `lastsTicksByLevel` | `60, 80, 100` | How long the wall stands at levels 1, 2 and 3, in ticks. |
+
+### Chalked Trail
+
+Second slot. No cooldown.
+
+Your blood trail is chalked on the ground as marks only you see, so it stays readable after the mob turns a corner. The marks fade a while after the trail ends.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lastsMillisByLevel` | `30000, 45000, 60000` | How long each chalk mark lasts at levels 1, 2 and 3, in milliseconds. |
+| `spacing` | `1.5` | Least distance between two chalk marks, in blocks. |
+| `maxMarks` | `48` | Most chalk marks one player has down at once. |
+
+### Home Ground
+
+Third slot. No cooldown.
+
+Mobs standing on blocks you placed are on your ground: your hits on them build Apex Predator's ramp faster.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `extraStacksByLevel` | `1, 1, 2` | Extra ramp stacks per hit at levels 1, 2 and 3. |
+| `memoryMillisByLevel` | `600000, 1200000, 1800000` | How long a placed block counts as your ground at levels 1, 2 and 3, in milliseconds. |
+| `maxBlocks` | `2048` | Placed blocks remembered per player. |
+
+## Axes
+
+Hunter leading Axes makes the Cleaving Predator.
+
+### Wounded Swing
+
+First slot. No cooldown.
+
+While you are hurt, Blood Frenzy's low-health boost reaches Sundering Cleave's side hits, and its cone widens as your health falls.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `bonusShareByLevel` | `0.5, 0.75, 1` | Share of Blood Frenzy's low-health boost added to side hits at levels 1, 2 and 3. |
+| `coneWidthByLevel` | `1.5, 1.75, 2` | How many times as wide Sundering Cleave's cone gets near zero health, at levels 1, 2 and 3. |
+| `maxHalfArcDegrees` | `90` | Widest half angle the widened cone may reach, in degrees. |
+
+### Bark Mend
+
+Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
+
+Taking a hit spends one Bark Hide layer to make Blood Frenzy's regeneration run longer.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `extraTicksByLevel` | `20, 40, 60` | Regeneration ticks added per spent layer at levels 1, 2 and 3. |
+
+### Big Game Sunder
+
+Third slot. No cooldown.
+
+With Apex Predator, each Sundering Cleave layer on a ravager, warden, iron golem or other big game adds to your damage against it.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `bonusPerStackByLevel` | `0.03, 0.04, 0.05` | Damage added per Sundering Cleave layer on big game at levels 1, 2 and 3. 0.03 is 3%. |
+
+## Blocking
+
+Hunter leading Blocking makes the Shielded Predator.
+
+### Cornered Quarry
+
+First slot. No cooldown.
+
+When a mob on your blood trail turns to fight, some of its melee hits from the front are stopped by the shield in your off hand without raising it. Each one stopped adds an Apex Predator stack on that mob.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `stopChanceByLevel` | `0.333, 0.5, 0.667` | Chance a front melee hit from a trailed mob is stopped at levels 1, 2 and 3. |
+
+### Tusk Guard
+
+Second slot. No cooldown.
+
+With Apex Predator, blocking a ravager, warden, iron golem or other big game takes no knockback and wears your shield less.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `wearCutByLevel` | `0.5, 0.7, 0.9` | Share of the shield wear taken away at levels 1, 2 and 3. |
+| `windowMillis` | `250` | How long after the blocked hit knockback and wear are cut, in milliseconds. |
+
+### Trail Return
+
+Third slot. No cooldown.
+
+Shots Mirror Guard sends back from your raised shield bend toward the nearest mob on your blood trail instead of the shooter.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `seekByLevel` | `8, 12, 16` | Farthest trailed mob a sent-back shot seeks at levels 1, 2 and 3, in blocks. |
+| `minSpeed` | `1.2` | Slowest speed a bent shot flies at. |
+
+## Brewing
+
+Hunter leading Brewing makes the Distilled Predator.
+
+### Trophy Reagents
+
+First slot. No cooldown.
+
+Clean trophy kills can drop that species' brewing ingredient: spider eyes, blaze powder, ghast tears, rabbit feet, phantom membranes, magma cream. At the top level, big game drops two.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `chanceByLevel` | `0.25, 0.5, 0.75` | Chance of the ingredient at levels 1, 2 and 3. |
+| `bigGameReagent` | `"minecraft:ghast_tear"` | Ingredient big game drops, as it has no ingredient of its own. |
+
+### Reflex Swig
+
+Second slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
+
+A hit that drops you below half health makes you drink the first healing or regeneration potion in your hotbar, without stopping to do it.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `healthFraction` | `0.5` | Share of your health a hit must drop you below. |
+
+### Blooded Vial
+
+Third slot. No cooldown.
+
+Killing a mob on your blood trail can leave a vial of its blood. Drinking it gives you strength for a while.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `chanceByLevel` | `0.1, 0.15, 0.2` | Chance of a vial at levels 1, 2 and 3. |
+| `draughtTicksByLevel` | `600, 900, 1200` | Strength the vial gives at levels 1, 2 and 3, in ticks. |
+
+## Chronos
+
+Hunter leading Chronos makes the Timeless Predator.
+
+### Patient Predator
+
+First slot. No cooldown.
+
+Apex Predator's ramp no longer resets when you break off or switch targets: each mob keeps its own stacks for a while, so you can back away, heal and return to the same ramp.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `keptMillisByLevel` | `10000, 20000, 30000` | How long a mob's stacks are kept at levels 1, 2 and 3, in milliseconds. |
+| `targetsByLevel` | `2, 3, 4` | Mobs whose stacks are kept at once at levels 1, 2 and 3. |
+
+### Hunted Mark
+
+Second slot. Cooldown: 90 s, 70 s, 50 s at levels 1, 2 and 3.
+
+A hit that drops you below half health marks where you stood just before it, so your next Second Chance rewind takes you back there with the health you had.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `90000, 70000, 50000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `backMillisByLevel` | `1000, 2000, 3000` | How far back the mark reaches at levels 1, 2 and 3, in milliseconds. |
+| `markMillis` | `30000` | How long the mark waits for your rewind, in milliseconds. |
+
+### Clean Hour
+
+Third slot. No cooldown.
+
+Every clean trophy kill adds stored time to the Time Lord bottle you carry; big game adds more.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `secondsByLevel` | `2, 3, 5` | Seconds banked per clean kill at levels 1, 2 and 3. |
+| `bigGameSecondsByLevel` | `10, 8, 6` | Extra seconds banked for big game at levels 1, 2 and 3. |
+
+## Crafting
+
+Hunter leading Crafting makes the Forged Predator.
+
+### Field Dressing
+
+First slot. No cooldown.
+
+Kill drops that Items Drop to Inventory catches are dressed on the spot: bones become bone meal, string becomes wool by fours, rotten flesh becomes leather.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `itemsByLevel` | `2, 4, 8` | Drop items converted per kill at levels 1, 2 and 3. |
+
+### Lucky Craft
+
+Second slot. No cooldown.
+
+Hunter's Luck from a hit also raises your Masterwork rolls for a while: gear you craft plain gets a second Masterwork chance.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `chanceByLevel` | `0.05, 0.08, 0.12` | Second Masterwork chance at levels 1, 2 and 3. |
+| `windowMillis` | `60000` | How long the luck lasts after the hit, in milliseconds. |
+
+### Honed Focus
+
+Third slot. No cooldown.
+
+Apex Predator's ramp climbs past its cap with a Masterwork weapon in your hand, one step for each share of Masterwork durability it carries.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `durabilityPerStepByLevel` | `150, 120, 100` | Masterwork durability per extra ramp step at levels 1, 2 and 3. |
+| `maxSteps` | `3` | Most extra ramp steps. |
+
+## Discovery
+
+Hunter leading Discovery makes the Wayfaring Predator.
+
+### Big Game Compass
+
+First slot. No cooldown.
+
+Omniscience reads out the nearest wild ravager, warden or elder guardian with its distance and bearing.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `64, 96, 128` | How far the quarry is sensed at levels 1, 2 and 3, in blocks. |
+| `verticalReach` | `48` | How far above and below you the search reaches, in blocks. |
+| `quarries` | `"minecraft:ravager", "minecraft:warden", "minecraft:elder_guardian"` | Entity ids counted as quarry. |
+
+### First Trophy
+
+Second slot. No cooldown.
+
+The first kill of each species you note with Explorer's Luck counts as a clean Stalker's Trail trophy kill, with a better chance at its head.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `headMultiplierByLevel` | `1.5, 2, 3` | Times Trophy Skinner's head chance on a first kill at levels 1, 2 and 3. |
+
+### Snare Alarm
+
+Third slot. No cooldown.
+
+When one of your snares catches a mob, Omniscience shows its direction and distance for a while.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shownMillisByLevel` | `10000, 20000, 30000` | How long the catch is shown at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `64, 128, 256` | Farthest you can be from the catch at levels 1, 2 and 3, in blocks. |
+
+## Enchanting
+
+Hunter leading Enchanting makes the Runic Predator.
+
+### Enchanted Quarry
+
+First slot. No cooldown.
+
+Killing a mob on your blood trail that wears enchanted gear can drop one of its enchantments as a book, as Arcane Siphon does.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `bookChanceByLevel` | `0.5, 0.75, 1` | Chance of the book at levels 1, 2 and 3. |
+
+### Trophy Tome
+
+Second slot. No cooldown.
+
+A clean kill of big game can leave an enchanted book made for that kind of quarry: Smite for the undead, Bane of Arthropods for spiders, Impaling for sea beasts, Sharpness for the rest.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `chanceByLevel` | `0.2, 0.35, 0.5` | Chance of the book at levels 1, 2 and 3. |
+
+### Rune Trail
+
+Third slot. No cooldown.
+
+While you follow a mob on your blood trail, the action bar names the enchantments on its gear.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shownByLevel` | `1, 2, 99` | Enchantments named at levels 1, 2 and 3; the all-at value or more names every one. |
+| `allAt` | `99` | Count at which every enchantment is named. |
+
+## Excavation
+
+Hunter leading Excavation makes the Earthen Predator.
+
+### Go to Ground
+
+First slot. Cooldown: 25 s, 20 s, 15 s at levels 1, 2 and 3.
+
+A hit you take on dirt, sand or gravel sinks you 2 blocks into the earth, which closes over you for a moment. Mobs lose you, and Blood Frenzy's regeneration runs faster while you are under.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `25000, 20000, 15000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `underTicksByLevel` | `40, 60, 60` | How long you stay under at levels 1, 2 and 3, in ticks. |
+| `shakeRadius` | `24` | How far around you hunting mobs lose you, in blocks. |
+
+### Ambush Shaft
+
+Second slot. No cooldown.
+
+Hits you make from a shaft, with your head below the ground, land several Apex Predator stacks at once, and kills from there count as clean trophy kills.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `stacksByLevel` | `2, 3, 4` | Ramp stacks a shaft hit lands at levels 1, 2 and 3. |
+| `coverDepth` | `3` | How far above your head ground counts as cover, in blocks. |
+
+### Lucky Sifting
+
+Third slot. No cooldown.
+
+For a while after a hit, Hunter's Luck gives sand and gravel you dig an extra treasure roll.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `chanceByLevel` | `0.02, 0.04, 0.06` | Extra treasure chance per block at levels 1, 2 and 3. 0.02 is 2 points. |
+| `windowMillis` | `60000` | How long the luck lasts after the hit, in milliseconds. |
+| `treasures` | `"minecraft:gold_nugget", "minecraft:iron_nugget", "minecraft:flint", "minecraft:emerald", "minecraft:amethyst_shard", "minecraft:prismarine_crystals"` | Treasures the extra roll picks from. |
+
+## Golemancy
+
+Hunter leading Golemancy makes the Clockwork Predator.
+
+### Shared Instinct
+
+First slot. No cooldown.
+
+When a hit sets off Blood Frenzy or Hunter's Resistance, your golems nearby get strength, speed or resistance for part of the time.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `8, 12, 16` | How far from you golems share the buffs at levels 1, 2 and 3, in blocks. |
+| `shareByLevel` | `0.5, 0.75, 1` | Share of the buff's length the golems get at levels 1, 2 and 3. |
+| `frenzyTicks` | `100` | Full length of the strength and speed golems take from Blood Frenzy, in ticks. |
+
+### Gatherer Spoils
+
+Second slot. No cooldown.
+
+Kill drops that Items Drop to Inventory cannot fit land at your nearest Gatherer golem instead, which gathers them and carries them home.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `16, 24, 32` | How far your Gatherer golem may be at levels 1, 2 and 3, in blocks. |
+
+### Iron Adrenaline
+
+Third slot. No cooldown.
+
+Blood Frenzy's low-health boost reads the lower of your health and your nearest golem's, so a battered golem drives your hits too.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `6, 8, 10` | How far your golem may be at levels 1, 2 and 3, in blocks. |
+| `weightByLevel` | `0.5, 0.75, 1` | Weight of the golem's missing health at levels 1, 2 and 3. |
+
+## Herbalism
+
+Hunter leading Herbalism makes the Verdant Predator.
+
+### Swarm Call
+
+First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+
+With Wildgrowth, taking a hit while you hold a flower sends nearby bees at the attacker.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `beesByLevel` | `2, 4, 8` | Most bees sent at levels 1, 2 and 3. |
+| `beeRadius` | `16` | How far from you bees answer the call, in blocks. |
+| `flowers` | `"minecraft:dandelion", "minecraft:poppy", "minecraft:blue_orchid", "minecraft:allium", "minecraft:azure_bluet", "minecraft:red_tulip", "minecraft:orange_tulip", "minecraft:white_tulip", "minecraft:pink_tulip", "minecraft:oxeye_daisy", "minecraft:cornflower", "minecraft:lily_of_the_valley", "minecraft:torchflower", "minecraft:sunflower", "minecraft:lilac", "minecraft:rose_bush", "minecraft:peony", "minecraft:pink_petals", "minecraft:wither_rose"` | Items that count as a flower in hand. |
+
+### Baited Snare
+
+Second slot. No cooldown.
+
+Set a snare with wheat, seeds or carrots in your off hand and it takes one as bait: passive animals that eat it walk to the snare and are held there.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lureRadiusByLevel` | `8, 12, 16` | How far animals smell the bait at levels 1, 2 and 3, in blocks. |
+| `holdTicksByLevel` | `200, 400, 600` | How long a lured animal is held at levels 1, 2 and 3, in ticks. |
+| `holdRadius` | `1.6` | How close to the snare an animal is held, in blocks. |
+| `baitMillis` | `120000` | How long bait keeps drawing animals, in milliseconds. |
+| `animalsPerBait` | `3` | Animals one bait draws and holds. |
+| `maxBaitsPerPlayer` | `4` | Baited snares one player may have at once. |
+| `maxBaits` | `64` | Baited snares on the server at once. |
+
+### Rooted Stand
+
+Third slot. No cooldown.
+
+Taking a hit while you stand on farmland, grass or moss gives Hunter's Resistance one level higher and longer.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lengthByLevel` | `1.25, 1.5, 2` | How many times as long the resistance lasts at levels 1, 2 and 3. |
+
+## Kinetics
+
+Hunter leading Kinetics makes the Kinetic Predator.
+
+### Wounded Charge
+
+First slot. No cooldown.
+
+The speed burst Blood Frenzy gives you after a hit counts as a charge: your next spear hit within 3 seconds deals part of Lancer's full charge damage.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillis` | `3000` | How long after the hit the charge waits for a spear hit, in milliseconds. |
+| `chargeShareByLevel` | `0.5, 0.75, 1` | Share of Lancer's full charge damage the hit deals at levels 1, 2 and 3. |
+
+### Big Game Breach
+
+Second slot. No cooldown.
+
+With Apex Predator, Comet's smash strips more armor from ravagers, wardens and other big game.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `stripByLevel` | `1.25, 1.5, 2` | How many times Comet's armor strip big game takes at levels 1, 2 and 3. |
+
+### Trail Lunge
+
+Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+
+A spear lunge at a mob on your blood trail homes onto it.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `6, 8, 10` | Farthest trailed mob the lunge homes onto at levels 1, 2 and 3, in blocks. |
+| `minAim` | `0.5` | How closely you must face the prey, as the cosine of the angle off your aim. |
+| `speedPerBlock` | `0.22` | Lunge speed per block of distance to the prey. |
+| `maxSpeed` | `2.2` | Fastest the homing lunge may launch you. |
+| `lift` | `0.15` | Upward lift added to the lunge. |
+
+## Nether
+
+Hunter leading Nether makes the Infernal Predator.
+
+### Fire Blooded
+
+First slot. No cooldown.
+
+Lava and magma damage count as a hit for Blood Frenzy, so standing in flame keeps its regeneration, strength and speed running.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `intervalMillisByLevel` | `3000, 2000, 1000` | Shortest time between two burns that count as a hit at levels 1, 2 and 3, in milliseconds. |
+
+### Nether Trophies
+
+Second slot. No cooldown.
+
+Clean kills of blazes, ghasts and wither skeletons can drop a blaze rod, ghast tear or wither skeleton skull.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `chanceByLevel` | `0.1, 0.2, 0.3` | Chance of the extra rare drop at levels 1, 2 and 3. |
+
+### Ember Snare
+
+Third slot. No cooldown.
+
+Your snares in the Nether set fire to whatever trips them.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `fireTicksByLevel` | `40, 60, 80` | How long the caught mob burns at levels 1, 2 and 3, in ticks. |
+
+## Pickaxes
+
+Hunter leading Pickaxes makes the Deep Predator.
+
+### Spawner Hunt
+
+First slot. No cooldown.
+
+Kill enough mobs from one spawner and your next pickaxe break on it drops the spawner, as Silk-Spawner does, with no Silk Touch or sneak needed.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `killsByLevel` | `40, 30, 20` | Kills from one spawner needed at levels 1, 2 and 3. |
+| `spawnerReach` | `4` | How far from a spawned mob its spawner is looked for, in blocks. |
+| `maxTracked` | `4096` | Spawner mobs remembered at once. |
+
+### Stone Trail
+
+Second slot. No cooldown.
+
+A wounded mob on your blood trail that hides behind rock glows for you through it, so it can still be followed.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `throughBlocksByLevel` | `4, 8, 12` | Most solid blocks the glow shows through at levels 1, 2 and 3. |
+| `maxDistance` | `48` | Farthest prey that can glow through rock, in blocks. |
+
+### Hard Hide
+
+Third slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
+
+A hit you take while mining adds a Stone Skin stack from Eternal Pick.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `4000, 3000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `miningMillis` | `3000` | How long after a pickaxe break you count as mining, in milliseconds. |
+
+## Ranged
+
+Hunter leading Ranged makes the Far-Sighted Predator.
+
+### Called Shot
+
+First slot. No cooldown.
+
+The nearest wild creature of your Tracker's Compass species glows for you far past the compass's range, and a bow drawn at it locks on so the arrow seeks it.
+
+| Key | Default | What it does |
+|---|---|---|
+| `glowRangeAtFirstLevel` | `96` | How far the quarry glows for you at level 1, in blocks. |
+| `glowRangeAtTopLevel` | `128` | How far the quarry glows for you at the top level, in blocks. |
+| `lockRangeAtFirstLevel` | `40` | Farthest a drawn bow locks on at level 1, in blocks. |
+| `lockRangeAtTopLevel` | `64` | Farthest a drawn bow locks on at the top level, in blocks. |
+| `aimConeDegrees` | `12` | Widest angle between your aim and the quarry that still locks, in degrees. |
+| `rescanPulses` | `6` | Glow pulses a found quarry, or finding none, is kept before the area is searched again. |
+| `lockMillis` | `4000` | How long a lock waits for the shot, in milliseconds. |
+| `maxFlightMillis` | `6000` | Longest a called arrow steers, in milliseconds. |
+| `initialArcDistance` | `12` | Distance the opening curve lasts, in blocks. |
+| `initialArcControlDistance` | `8` | How far ahead the opening curve bends from, in blocks. |
+| `lungeRadius` | `2.5` | Distance from the quarry where the arrow turns hardest, in blocks. |
+| `turnDegreesPerTick` | `10` | Steering per tick in flight, in degrees. |
+| `lungeTurnDegreesPerTick` | `18` | Steering per tick near the quarry, in degrees. |
+| `cooldownMillis` | `0` | Cooldown after a called shot, in milliseconds. |
+
+### Spooked Draw
+
+Second slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
+
+A hit you take puts your next arrow on edge. Shot within a few seconds, it flies faster and pins whatever it strikes.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `15000, 12000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillisByLevel` | `3000, 4000, 5000` | How long after the hit the arrow is on edge at levels 1, 2 and 3, in milliseconds. |
+| `speedFactor` | `1.5` | How many times as fast the edged arrow flies. |
+| `pinTicks` | `40` | How long a struck target is pinned, in ticks. |
+| `flightTicks` | `200` | How long an edged arrow keeps its pin, in ticks. |
+| `maxArrows` | `256` | Edged arrows in flight at once on the server. |
+
+### Long Game
+
+Third slot. No cooldown.
+
+With Apex Predator, ravagers, wardens and other big game take extra damage from your arrows too.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `bigGameBonus` | `0.6` | Full bonus on big game, as Big Game Hunter gives in melee at its top level. 0.6 is 60%. |
+| `shareByLevel` | `0.5, 0.75, 1` | Share of the full bonus at levels 1, 2 and 3. |
+
+## Rift
+
+Hunter leading Rift makes the Rifted Predator.
+
+### Pearl Yank
+
+First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+
+A mob you wound into a blood trail is tagged while the trail lasts. Throw a plain ender pearl and it is pulled to where the pearl lands.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `16, 24, 32` | Farthest trailed mob the pearl pulls at levels 1, 2 and 3, in blocks. |
+
+### Hunted Blink
+
+Second slot. No cooldown.
+
+A hit that sets off Blood Frenzy's speed burst also makes Phase Step's blink ready again, so the burst can end in a blink away.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `intervalMillisByLevel` | `12000, 9000, 6000` | Shortest time between two rearms at levels 1, 2 and 3, in milliseconds. |
+
+### Pearl Snare
+
+Third slot. No cooldown.
+
+A mob caught in your snare is tagged, so your next ender pearl moves it to where the pearl lands.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `tagMillisByLevel` | `10000, 20000, 30000` | How long the tag lasts at levels 1, 2 and 3, in milliseconds. |
+
+## Seaborne
+
+Hunter leading Seaborne makes the Tidal Predator.
+
+### Blood in the Water
+
+First slot. Cooldown: 2 s.
+
+A wounded mob leaving a blood trail in water draws the sea on it: nearby dolphins and axolotls hunt it down, and it can no longer outswim you.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `2000, 2000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `huntersByLevel` | `1, 2, 4` | Dolphins and axolotls sent at levels 1, 2 and 3. |
+| `reachByLevel` | `12, 18, 24` | How far the sea hunters answer at levels 1, 2 and 3, in blocks. |
+| `slowTicks` | `100` | How long the prey is slowed, in ticks. |
+| `slowAmplifier` | `1` | Amplifier of the prey's slowness. |
+
+### Shark Burst
+
+Second slot. Cooldown: 2 s.
+
+A hit taken while swimming throws you forward in a burst of swim speed.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `2000, 2000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `speedByLevel` | `1.5, 2, 2.5` | How many times normal swim speed the burst reaches at levels 1, 2 and 3. |
+| `swimSpeed` | `0.4` | Normal swim speed the burst multiplies, in blocks per tick. |
+| `burstTicks` | `40` | How long the burst keeps you gliding through water, in ticks. |
+
+### Sea Trophies
+
+Third slot. No cooldown.
+
+Clean kills in water roll sea trophies: prismarine or ink sacs, and rarely a nautilus shell or a drowned's trident.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rareChanceByLevel` | `0.03, 0.05, 0.08` | Chance of the rare trophy at levels 1, 2 and 3. |
+| `commonChance` | `0.5` | Chance of prismarine or an ink sac. |
+
+## Stealth
+
+Hunter leading Stealth makes the Silent Predator.
+
+### Ambush Instinct
+
+First slot. No cooldown.
+
+When a hit turns you invisible with Vanishing Step, mobs hunting you drop you and new ones cannot pick you up for a moment.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `hiddenMillisByLevel` | `2000, 3000, 4000` | How long mobs cannot pick you up at levels 1, 2 and 3, in milliseconds. |
+| `dropRadius` | `24` | How far around you hunting mobs drop you, in blocks. |
+
+### Smoke Flight
+
+Second slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
+
+The speed burst Blood Frenzy gives you after a hit leaves a smoke cloud behind you, spending one gunpowder. Mobs inside lose track of you.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `30000, 24000, 18000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cloudRadius` | `3` | Radius of the smoke cloud, in blocks. |
+| `cloudMillis` | `6000` | How long the smoke cloud lasts, in milliseconds. |
+| `maxClouds` | `32` | Smoke clouds on the server at once. |
+
+### Shadow Mend
+
+Third slot. No cooldown.
+
+Blood Frenzy's regeneration after a hit is one level stronger and lasts longer while you are invisible or inside a Smoke Flight cloud.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lengthByLevel` | `1.25, 1.5, 2` | How many times as long the regeneration lasts at levels 1, 2 and 3. |
+
+## Swords
+
+Hunter leading Swords makes the Bladed Predator.
+
+### Patient Kill
+
+First slot. No cooldown.
+
+With Duelist's Verdict, each Apex Predator stack on a target raises a finishing threshold: a sword hit that leaves it below that share of its health finishes it.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `perStackByLevel` | `0.02, 0.035, 0.05` | Finishing threshold added per stack at levels 1, 2 and 3. 0.02 is 2% of its health. |
+| `capByLevel` | `0.2, 0.3, 0.4` | Highest finishing threshold at levels 1, 2 and 3. |
+
+### Trail Closer
+
+Second slot. Cooldown: 2 s.
+
+A sprinting Lunge Strike at a creature on your blood trail lunges further and closes the gap.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `2000, 2000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `extraBlocksByLevel` | `1, 2, 3` | Extra lunge at levels 1, 2 and 3, in blocks. |
+| `surgePerBlock` | `0.3` | Push given per block of extra lunge. |
+
+### Desperate Bleed
+
+Third slot. No cooldown.
+
+Witherblade's wound lasts longer the lower your health is when you strike.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `extraMillisByLevel` | `1000, 2000, 3000` | Wound time added near zero health at levels 1, 2 and 3, in milliseconds. |
+
+## Taming
+
+Hunter leading Taming makes the Wild Predator.
+
+### Pack Hunt
+
+First slot. Cooldown: 5 s.
+
+Your pets take up your blood trail or your Tracker's Compass species on their own, never past 32 blocks from you, and their bites on that quarry build and use your Apex Predator ramp.
+
+| Key | Default | What it does |
+|---|---|---|
+| `rangeAtFirstLevel` | `16` | How far from you the pack picks up a quarry at level 1, in blocks. |
+| `rangeAtTopLevel` | `32` | How far from you the pack picks up a quarry at the top level, in blocks. |
+| `leash` | `32` | Farthest a hunting pet goes from you, in blocks. |
+| `recallMargin` | `16` | Extra reach past the leash searched for pets to call back, in blocks. |
+| `petsAtFirstLevel` | `2` | Pets that join a hunt at level 1. |
+| `petsAtTopLevel` | `4` | Pets that join a hunt at the top level. |
+| `perStackAtFirstLevel` | `0.05` | Pet damage added per Apex Predator ramp stack on the quarry at level 1. 0.05 is 5%. |
+| `perStackAtTopLevel` | `0.1` | Pet damage added per ramp stack on the quarry at the top level. |
+| `cooldownMillis` | `5000` | Cooldown between two hunts, in milliseconds. |
+
+### Pack Adrenaline
+
+Second slot. No cooldown.
+
+When a hit sets off Blood Frenzy, pets near you get speed and strength at half its length.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `8, 12, 16` | How far from you pets share the frenzy at levels 1, 2 and 3, in blocks. |
+| `frenzyTicks` | `100` | Full length of Blood Frenzy's speed and strength for pets, in ticks; pets get half. |
+
+### Trophy Treats
+
+Third slot. No cooldown.
+
+A clean kill drops scraps your pets eat on the spot: wolves near the body heal and get a short Strength.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `healByLevel` | `4, 6, 8` | Health each wolf regains at levels 1, 2 and 3. |
+| `strengthTicks` | `100` | How long the wolves' strength lasts, in ticks. |
+| `feedRadius` | `8` | How far from the body wolves eat, in blocks. |
+
+## TragOul
+
+Hunter leading TragOul makes the Sanguine Predator.
+
+### Bleeding Kin
+
+First slot. No cooldown.
+
+While a mob carries your blood trail, each melee hit on it also strikes the nearest mob of its kind for part of the hit.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `8, 12, 16` | How far the kin may be at levels 1, 2 and 3, in blocks. |
+| `shareByLevel` | `0.3, 0.4, 0.5` | Share of the hit the kin takes at levels 1, 2 and 3. |
+
+### Bleeding Snare
+
+Second slot. No cooldown.
+
+A mob caught in your snare bleeds each second while it is held, and you heal for what it loses.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `drainByLevel` | `1, 1.5, 2` | Health drained each second at levels 1, 2 and 3. |
+| `drains` | `4` | Seconds the snared mob bleeds, about as long as a snare holds it. |
+
+### Trophy Bones
+
+Third slot. No cooldown.
+
+Clean trophy kills can drop a Bone Harvest globe along with the trophy.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `chanceByLevel` | `0.25, 0.4, 0.6` | Chance of the globe at levels 1, 2 and 3. |
+
+## Unarmed
+
+Hunter leading Unarmed makes the Iron-Fisted Predator.
+
+### Cornered Brawler
+
+First slot. No cooldown.
+
+Blood Frenzy's low-health boost drives your bare-hand hits, and a hit that sets off Blood Frenzy adds Unbroken Combo stacks.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `boostByLevel` | `1.25, 1.5, 2` | How many times Blood Frenzy's low-health boost bare-hand hits get at levels 1, 2 and 3. |
+| `stacksByLevel` | `2, 3, 4` | Combo stacks a frenzied hit adds at levels 1, 2 and 3. |
+
+### Trail Pounce
+
+Second slot. No cooldown.
+
+A sprinting punch on a mob on your blood trail lands harder and keeps the trail going.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `bonusByLevel` | `0.2, 0.35, 0.5` | Extra punch damage at levels 1, 2 and 3. 0.2 is 20%. |
+
+### Clean Fist
+
+Third slot. No cooldown.
+
+A bare-hand kill counts as a clean trophy kill, so brawling can bring in trophies and heads.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shareByLevel` | `0.5, 0.75, 1` | Share of Stalker's Trail's trophy chance a bare-hand kill rolls at levels 1, 2 and 3. |
+
+## Fuel
+
+An upgrade that overcharges with Hunter's Fuel takes 2 points of hunger. The settings are in `adaptations/adapt/hunter/fuel.toml`.
+
+| Key | Default | What it does |
+|---|---|---|
+| `hunger` | `2` | Hunger points taken per use. |
+
+## See also
+
+Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Hunter upgrades](/adapt/upgrades/hunter). Skill: [Hunter](/adapt/22-skill-hunter).

@@ -2,7 +2,7 @@
 title: "Skill - Brewing"
 description: "Brewing XP sources, custom potions, and configuration"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -224,12 +224,15 @@ Menu icon: `BAKED_POTATO`.
 
 ### Skill configuration defaults
 
-Written to `plugins/Adapt/skills/brewing.toml` on first load.
+Written to `plugins/Adapt/skills/adapt/brewing.toml` on first load.
 
 | Key | Code default | What it does |
 |-----|--------------|--------------|
 | `enabled` | `true` | Turns the whole Brewing skill off when false. |
 | `skillColor` | `"&d"` | Legacy ampersand color code used for this skill in menus and text. |
+| `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
+| `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `drink`, `splash`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `drink = 0.0`. |
+| `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
 | `challengeBrew1k` | `1000` | XP paid by the consumed, stand-placed and strong-potion milestones. The larger tier of each pair pays double. |
 | `challengeBrewSplash1k` | `1000` | XP paid by the splash and splash-hit milestones. The larger tier of each pair pays double. |
 | `splashXP` | `100` | Flat XP paid for drinking a potion and for landing a splash potion. Despite the name it covers both. |

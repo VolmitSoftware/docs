@@ -2,7 +2,7 @@
 title: "Skill - TragOul"
 description: "TragOul XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-28T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -389,7 +389,7 @@ Personal controls include Death-save priority: First, Normal, or Last. Only one 
 
 ### Skill configuration defaults
 
-Written to `plugins/Adapt/skills/tragoul.toml` on first load.
+Written to `plugins/Adapt/skills/adapt/tragoul.toml` on first load.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -397,6 +397,9 @@ Written to `plugins/Adapt/skills/tragoul.toml` on first load.
 | `takeAwaySkillsOnDeath` | `false` | True makes death cost TragOul XP and drop every learned TragOul adaptation by one level. |
 | `enabled` | `true` | Turns the whole TragOul skill on or off. |
 | `skillColor` | `"&b"` | Legacy ampersand color code used for TragOul in menus and text. |
+| `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
+| `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `damage-received`, `low-health`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `damage-received = 0.0`. |
+| `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
 | `showParticles` | `true` | Emits the skill's own damage and death particle effects. Sounds still play. |
 | `cooldownDelay` | `450` | Milliseconds between XP awards for taking damage. |
 | `damageReceivedXpMultiplier` | `14.4` | Skill XP per point of damage you take. |
