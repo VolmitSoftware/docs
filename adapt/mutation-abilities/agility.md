@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Agility"
 description: "The abilities of every mutation Agility leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Agility leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Agility is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Agility leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Agility is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/agility/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/agility/adapt/architect/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/agility/adapt/<partner
 Agility leading Architect makes the Stonewrought Runner.
 
 ### Running Bridge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Running Bridge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/1-running-bridge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
 
@@ -31,6 +35,10 @@ At Slipstream's top speed, running off an edge lays a tinted glass path under ea
 
 ### Pocket Handhold
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pocket Handhold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/2-pocket-handhold.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Sneak in the air with no wall in reach and a block from your hotbar sets beside you for Skyrunner to latch onto. It comes back to your inventory when it expires.
@@ -43,6 +51,10 @@ Sneak in the air with no wall in reach and a block from your hotbar sets beside 
 | `restTicksByLevel` | `400, 300, 200` | Ticks after landing from a climb that used handholds before new ones can be set, at levels 1, 2 and 3. |
 
 ### Scaffold Climber
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scaffold Climber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/3-scaffold-climber.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -62,6 +74,10 @@ Agility leading Axes makes the Cleaving Runner.
 
 ### Splitting Dash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splitting Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/1-splitting-dash.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 An air dash with an axe in your main hand carries you through creatures instead of stopping at them. Each one you pass takes a cleave hit and a sunder that cracks its armor.
@@ -78,6 +94,10 @@ An air dash with an axe in your main hand carries you through creatures instead 
 
 ### Bark Sprint
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bark Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/2-bark-sprint.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 With an axe in hand, the Armor-Up you built on a sprint does not drain away when you stop. It hardens into Bark Hide absorption for 10 seconds.
@@ -90,6 +110,10 @@ With an axe in hand, the Armor-Up you built on a sprint does not drain away when
 | `barkTicks` | `200` | Ticks the hide lasts. |
 
 ### Rising Hew
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rising Hew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/3-rising-hew.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
 
@@ -108,6 +132,10 @@ Agility leading Blocking makes the Shielded Runner.
 
 ### Kite Shield
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Kite Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/1-kite-shield.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While you sprint with a shield in your off hand, shots from behind hit the shield without you raising it, and some are sent back at the shooter. Each shot caught this way wears the shield as a normal block would.
@@ -121,6 +149,10 @@ While you sprint with a shield in your off hand, shots from behind hit the shiel
 
 ### Shield Roll
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shield Roll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/2-shield-roll.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A roll with a shield in your off hand comes up straight into Bastion Stance, no standing still needed. You keep its knockback resistance and projectile cut for a few seconds.
@@ -133,6 +165,10 @@ A roll with a shield in your off hand comes up straight into Bastion Stance, no 
 | `projectileCut` | `0.4` | Share of projectile damage the stance takes off. |
 
 ### Slide Tackle
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Slide Tackle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/3-slide-tackle.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -154,6 +190,10 @@ Agility leading Brewing makes the Distilled Runner.
 
 ### Running Dose
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Running Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/1-running-dose.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Drinking a potion while sprinting keeps you sprinting. A potion drunk at Slipstream's top speed lasts longer, and from level 2 a leaping brew drunk mid sprint banks an extra mid-air charge for your next jump.
@@ -166,6 +206,10 @@ Drinking a potion while sprinting keeps you sprinting. A potion drunk at Slipstr
 
 ### Cloud Skimmer
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cloud Skimmer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/2-cloud-skimmer.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A slide through a lingering cloud you threw soaks up its effect as you pass. You keep it for a few seconds after leaving the cloud.
@@ -177,6 +221,10 @@ A slide through a lingering cloud you threw soaks up its effect as you pass. You
 | `freshTicks` | `400` | Longest an effect can be and still count as fresh from the cloud, in ticks. |
 
 ### Bottle Dodge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bottle Dodge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/3-bottle-dodge.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -195,6 +243,10 @@ Agility leading Chronos makes the Timeless Runner.
 
 ### Wall Stasis
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wall Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/1-wall-stasis.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 16 s, 13 s, 10 s at levels 1, 2 and 3.
 
 While you hang latched on a wall, projectiles near you stop in the air as in a Stasis Field. They fly on when you let go.
@@ -208,6 +260,10 @@ While you hang latched on a wall, projectiles near you stop in the air as in a S
 
 ### Echo Dash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Echo Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/2-echo-dash.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 An Air Dash plays itself again a moment later as a Temporal Echo, a second, shorter push along wherever you aim by then. Once per airtime.
@@ -220,6 +276,10 @@ An Air Dash plays itself again a moment later as a Temporal Echo, a second, shor
 | `echoLift` | `0.08` | Upward push the echo adds, in blocks per tick. |
 
 ### Familiar Volley
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Familiar Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/3-familiar-volley.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -251,6 +311,10 @@ Each Masterwork piece you wear makes Armor-Up's plating thicker while you sprint
 
 ### Runner's Ration
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Runner&#x27;s Ration" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/2-runners-ration.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Crafted food eaten at a full sprint keeps you sprinting and gives your stride back with a short burst of Speed.
@@ -261,6 +325,10 @@ Crafted food eaten at a full sprint keeps you sprinting and gives your stride ba
 | `speedTicksByLevel` | `25, 40, 50` | Ticks of Speed after a meal on the run at levels 1, 2 and 3. |
 
 ### Shed Plating
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shed Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/3-shed-plating.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
@@ -279,6 +347,10 @@ Agility leading Discovery makes the Wayfaring Runner.
 
 ### Bearing Dash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bearing Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/1-bearing-dash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 An air dash aimed close to the nearest structure Omniscience senses bends onto its bearing and carries farther.
@@ -292,6 +364,10 @@ An air dash aimed close to the nearest structure Omniscience senses bends onto i
 | `cacheTicks` | `100` | Ticks a structure search is reused while you stay in the same chunk. |
 
 ### Stone Stride
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stone Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/2-stone-stride.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -307,6 +383,10 @@ Armor-Up reads the ground as World Armor does: sprinting among stone adds armor 
 | `hardness` | `1.5` | Least block hardness that counts as hard; stone is 1.5. |
 
 ### Studied Dodge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Studied Dodge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/3-studied-dodge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -327,6 +407,10 @@ Agility leading Enchanting makes the Runic Runner.
 
 ### Roadworn Runes
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Roadworn Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/1-roadworn-runes.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Sprinting with Slipstream charges your enchanted boots, 1 point per block. At full charge one boot enchantment (Feather Falling, Depth Strider, Soul Speed or Swift Sneak) rises one level past its normal cap.
@@ -341,6 +425,10 @@ Sprinting with Slipstream charges your enchanted boots, 1 point per block. At fu
 
 ### Studied Roll
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Studied Roll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/2-studied-roll.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A roll from 12 blocks or more in enchanted boots mends them.
@@ -352,6 +440,10 @@ A roll from 12 blocks or more in enchanted boots mends them.
 | `longFallBlocks` | `12` | Least fall, in blocks, that mends the boots. |
 
 ### Warded Reflexes
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Warded Reflexes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/3-warded-reflexes.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -368,6 +460,10 @@ Projectile Protection on your leggings or boots makes Untouchable slip more shot
 Agility leading Excavation makes the Earthen Runner.
 
 ### Sand Swimmer
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sand Swimmer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/1-sand-swimmer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
@@ -393,6 +489,10 @@ Slipstream's run builds faster on sand, gravel, dirt paths and mud, and landings
 | `sampleTicks` | `5` | Ticks between ground checks while you sprint. |
 
 ### Kicked Dirt
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Kicked Dirt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/3-kicked-dirt.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -456,6 +556,10 @@ Agility leading Herbalism makes the Verdant Runner.
 
 ### Running Harvest
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Running Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/1-running-harvest.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Sprint through a field with a hoe in either hand and the grown crops along your path are harvested and replanted, with the drops going to your inventory.
@@ -467,6 +571,10 @@ Sprint through a field with a hoe in either hand and the grown crops along your 
 | `cropsByLevel` | `8, 16, 24` | Crops one sprint reaps at levels 1, 2 and 3. |
 
 ### Haystack Roll
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Haystack Roll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/2-haystack-roll.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -497,6 +605,10 @@ Agility leading Hunter makes the Feral Runner.
 
 ### Run It Down
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Run It Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/1-run-it-down.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While you sprint after a creature you wounded, Slipstream's run holds at its top speed for a while, and an air dash aimed at it gives its charge back.
@@ -511,6 +623,10 @@ While you sprint after a creature you wounded, Slipstream's run holds at its top
 | `aimCos` | `0.7` | Cosine of the widest angle between your look and the quarry. |
 
 ### Sliding Tackle
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sliding Tackle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/2-sliding-tackle.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 8 s.
 
@@ -527,6 +643,10 @@ A slide into a mob's legs sweeps it: it is held in place as if caught in a snare
 | `reach` | `1.4` | How close a mob must come to be swept, in blocks. |
 
 ### Quarry Pounce
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quarry Pounce" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/3-quarry-pounce.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 6 s.
 
@@ -546,6 +666,10 @@ Agility leading Kinetics makes the Kinetic Runner.
 
 ### Sideways Smash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sideways Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/1-sideways-smash.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
 An air dash that ends in a creature while you hold a mace lands as a mace smash from a set height. It throws the crowd around the target and cracks its armor.
@@ -564,6 +688,10 @@ An air dash that ends in a creature while you hold a mace lands as a mace smash 
 
 ### Slick Slide
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Slick Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/2-slick-slide.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Slipstream's slide keeps a skate's slick under you, so it holds its speed and runs much longer.
@@ -576,6 +704,10 @@ Slipstream's slide keeps a skate's slick under you, so it holds its speed and ru
 | `maxTicks` | `120` | Ticks a slide is followed at most. |
 
 ### Dive Roll
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Dive Roll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/3-dive-roll.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
@@ -593,6 +725,10 @@ Rolling out of a mace dive leaves you braced as if you had landed a smash, with 
 Agility leading Nether makes the Infernal Runner.
 
 ### Ember Skim
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ember Skim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/1-ember-skim.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
@@ -612,6 +748,10 @@ A slide that runs into lava skims across its surface without burning you. An air
 
 ### Gap Vault
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Gap Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/2-gap-vault.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Vault reads lava pools and fire lines as fences. Sprinting at one throws a jump long and high enough to clear it.
@@ -627,6 +767,10 @@ Vault reads lava pools and fire lines as fences. Sprinting at one throws a jump 
 | `debounceTicks` | `10` | Least ticks between two vaults. |
 
 ### Blast Rider
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blast Rider" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/3-blast-rider.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
@@ -645,6 +789,10 @@ Agility leading Pickaxes makes the Deep Runner.
 
 ### Breaching Dash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Breaching Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/1-breaching-dash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 An air dash with a pickaxe in your main hand smashes the stone in its path and keeps going. Each block breaks as your pickaxe would break it and wears the pickaxe.
@@ -659,6 +807,10 @@ An air dash with a pickaxe in your main hand smashes the stone in its path and k
 
 ### Pick Brake
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pick Brake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/2-pick-brake.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Sneak while falling beside stone with a pickaxe in hand and you drag the pick down the rock, slowing your fall to a slide. Each block of rock you scrape costs 1 durability.
@@ -670,6 +822,10 @@ Sneak while falling beside stone with a pickaxe in hand and you drag the pick do
 | `minFallSpeed` | `0.2` | Least downward speed that starts the brake, in blocks per tick. |
 
 ### Quarry Legs
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quarry Legs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/3-quarry-legs.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -688,6 +844,10 @@ Agility leading Ranged makes the Far-Sighted Runner.
 
 ### Arrow Pitons
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Arrow Pitons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/1-arrow-pitons.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Arrows you shot that stuck in a block are pitons: sneak beside one in the air to hang from it, and let go to jump off. From level 2, the latch pulls the arrow back into your inventory.
@@ -703,6 +863,10 @@ Arrows you shot that stuck in a block are pitons: sneak beside one in the air to
 
 ### Sliding Draw
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sliding Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/2-sliding-draw.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Drawing a bow during a slide keeps the slide's speed, and the slide carries on a little longer while the bow is drawn. Loosing the arrow ends the slide.
@@ -715,6 +879,10 @@ Drawing a bow during a slide keeps the slide's speed, and the slide carries on a
 | `maxTicks` | `120` | Ticks a slide is followed at most. |
 
 ### Return Fire
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Return Fire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/3-return-fire.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -734,6 +902,10 @@ Agility leading Rift makes the Rifted Runner.
 
 ### Phase Dash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Phase Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/1-phase-dash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
 An air dash aimed into a thin wall passes through it and comes out on the far side, if there is room to stand there. Once per airtime.
@@ -745,6 +917,10 @@ An air dash aimed into a thin wall passes through it and comes out on the far si
 | `searchAhead` | `2` | How far ahead a wall may start and still be phased, in blocks. |
 
 ### Slipstream Pocket
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Slipstream Pocket" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/2-slipstream-pocket.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -758,6 +934,10 @@ During a slide, item drops you slide past fly into your ender chest as Void Magn
 | `maxTicks` | `60` | Ticks of a slide that are swept at most. |
 
 ### Blink Reflex
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blink Reflex" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/3-blink-reflex.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
@@ -774,6 +954,10 @@ Agility leading Seaborne makes the Tidal Runner.
 
 ### Skipping Stone
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skipping Stone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/1-skipping-stone.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A slide that runs off land onto water keeps going across the surface, skipping like a stone. When you sink, your run carries into the swim as Dolphin's Grace.
@@ -788,6 +972,10 @@ A slide that runs off land onto water keeps going across the surface, skipping l
 
 ### Waterfall Latch
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Waterfall Latch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/2-waterfall-latch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 You can latch onto falling water and bubble columns as if they were walls. Latches there do not use up Skyrunner's charges.
@@ -800,6 +988,10 @@ You can latch onto falling water and bubble columns as if they were walls. Latch
 | `jumpVelocity` | `0.75` | Upward speed of the jump off the water, in blocks per tick. |
 
 ### Ink Kick
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ink Kick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/3-ink-kick.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -818,6 +1010,10 @@ Agility leading Stealth makes the Silent Runner.
 
 ### Blur Sprint
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blur Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/1-blur-sprint.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
 At Slipstream's top speed, mobs beyond a set distance cannot start targeting you. A shot you sidestep can also make its shooter lose you.
@@ -828,6 +1024,10 @@ At Slipstream's top speed, mobs beyond a set distance cannot start targeting you
 | `blurBlocksByLevel` | `20, 16, 12` | Distance past which mobs cannot start targeting you at top speed, at levels 1, 2 and 3, in blocks. |
 
 ### Shadow Dash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shadow Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/2-shadow-dash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -840,6 +1040,10 @@ An air dash made while invisible keeps you hidden, and the mobs hunting you near
 | `radiusByLevel` | `6, 8, 10` | Radius in which hunters lose you at levels 1, 2 and 3, in blocks. |
 
 ### Tuck and Vanish
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tuck and Vanish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/3-tuck-and-vanish.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
 
@@ -856,6 +1060,10 @@ A roll leaves a decoy where you hit the ground, and you roll on unseen while hun
 Agility leading Swords makes the Bladed Runner.
 
 ### Wall Spring Cut
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wall Spring Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-swords/1-wall-spring-cut.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -874,6 +1082,10 @@ Launching off a wall toward a creature makes your next sword swing within 1 seco
 
 ### Low Slash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Low Slash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-swords/2-low-slash.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A slide past a creature with a sword drawn cuts at its legs. It is slowed as Hamstring does, even if it was standing still.
@@ -888,6 +1100,10 @@ A slide past a creature with a sword drawn cuts at its legs. It is slowed as Ham
 | `reach` | `1.5` | How close a creature must come to be cut, in blocks. |
 
 ### Springback Riposte
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Springback Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-swords/3-springback-riposte.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -907,6 +1123,10 @@ Agility leading Taming makes the Wild Runner.
 
 ### Saddle Drop
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Saddle Drop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-taming/1-saddle-drop.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 Fall onto your own horse, donkey, mule, llama, strider or pig and you drop straight into the saddle with no fall damage. The mount gets a short burst of Speed.
@@ -921,6 +1141,10 @@ Fall onto your own horse, donkey, mule, llama, strider or pig and you drop strai
 
 ### Running Pack
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Running Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-taming/2-running-pack.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While you sprint well into Slipstream's run, your pets within 16 blocks run at your pace. Wolves and cats keep up through a long run instead of falling behind.
@@ -934,6 +1158,10 @@ While you sprint well into Slipstream's run, your pets within 16 blocks run at y
 | `paceTicks` | `20` | Ticks between pace refreshes. |
 
 ### Leap Frog
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Leap Frog" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-taming/3-leap-frog.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
@@ -951,6 +1179,10 @@ Agility leading TragOul makes the Sanguine Runner.
 
 ### Bloodline Dash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bloodline Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-tragoul/1-bloodline-dash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 An air dash that passes through creatures drains health from each one and heals you for what they lost. A dash that drained enough of them gives its charge straight back.
@@ -967,6 +1199,10 @@ An air dash that passes through creatures drains health from each one and heals 
 
 ### Hamstring Slide
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hamstring Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-tragoul/2-hamstring-slide.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A slide into mobs cuts at their legs. Each mob you slide through gets Curse of Frailty's Weakness and Slowness for a few seconds, as if it had hit you.
@@ -980,6 +1216,10 @@ A slide into mobs cuts at their legs. Each mob you slide through gets Curse of F
 | `reach` | `1.5` | How close a mob must come to be cursed, in blocks. |
 
 ### Bone Roll
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bone Roll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-tragoul/3-bone-roll.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -996,6 +1236,10 @@ Agility leading Unarmed makes the Iron-Fisted Runner.
 
 ### Flying Kick
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Flying Kick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-unarmed/1-flying-kick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A bare hand punch right after a wall jump or an air dash counts as a sprinting Sucker Punch, and its knockback grows with your speed.
@@ -1011,6 +1255,10 @@ A bare hand punch right after a wall jump or an air dash counts as a sprinting S
 
 ### Wall Kick
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wall Kick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-unarmed/2-wall-kick.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 While latched on a wall, punch a mob within reach to kick off it. You launch away as from a wall jump, and the mob takes your fist with Pressure Point's slow.
@@ -1025,6 +1273,10 @@ While latched on a wall, punch a mob within reach to kick off it. You launch awa
 | `slowAmplifier` | `1` | Slowness amplifier on the kicked mob, 0 for Slowness I. |
 
 ### Light Plating
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Light Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-unarmed/3-light-plating.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

@@ -2,18 +2,23 @@
 title: "Upgrades - Taming"
 description: "Taming upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
-These upgrades are available only after you mutate Taming (see [Mutations](/adapt/35-mutations)), and they replace the [Taming](/adapt/31-skill-taming) adaptations they fuse.
+These upgrades are available only after you mutate Taming (see [Mutations](/adapt/35-mutations)), and they replace the [Taming](/adapt/31-skill-taming) adaptations listed under each one.
 
 ## Upgrades
 
 ### Alpha (`upgraded-taming-alpha`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Tame Damage, Tame Health, Tame Regeneration and Pack Leader Aura
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Alpha" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-alpha.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Alpha" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-alpha.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Tame Damage, Tame Health, Tame Regeneration and Pack Leader Aura
 
 While you are online, every loaded pet you own gets bonuses, refreshed once a second:
 
@@ -55,7 +60,12 @@ Personal controls: Speed bonus (on/off); Pack regeneration (on/off).
 
 ### One Mind (`upgraded-taming-one-mind`)
 
-3 levels · 15, 14 and 18 knowledge · Fuses Alpha's Command, Beast Recall and Fetch
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of One Mind" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of One Mind" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 15, 14 and 18 knowledge · Replaces Alpha's Command, Beast Recall and Fetch
 
 One Mind gives you the **Beastmaster's Whistle**, crafted from a goat horn or a bone with a string and an iron nugget. It works only for you while you hold One Mind; for anyone else it does nothing. Bones are no longer used for commands, so they feed wolves again.
 
@@ -92,7 +102,12 @@ Personal controls: Eligible pet types; Command targets; Include sitting pets (on
 
 ### Blood Bond (`upgraded-taming-blood-bond`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Shared Pain, Guardian Instinct and Last Breath
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-blood_bond.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-blood_bond.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Shared Pain, Guardian Instinct and Last Breath
 
 - **Shared damage:** 35%, 45% or 55% of each hit you take at levels 1, 2 and 3, counted after armor, is spread across up to 8 of your pets within 12 blocks, and you take the rest. Each pet stops taking shared damage at 2 health.
 - **Intercepts:** when a projectile hits you, there is a 55%, 70% or 85% chance that your nearest pet within 12 blocks leaps in front of it. You take no damage and the pet takes 40% of it. Intercepts have a 1 second cooldown.

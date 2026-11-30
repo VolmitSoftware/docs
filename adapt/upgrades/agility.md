@@ -2,7 +2,7 @@
 title: "Upgrades - Agility"
 description: "Agility upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -13,7 +13,12 @@ These upgrades are available only after you merge Agility into a mutated skill (
 
 ### Slipstream (`upgraded-agility-slipstream`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Wind Up, Slipstream Slide and Marathoner
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Slipstream" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream.bf8fe36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slipstream" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Wind Up, Slipstream Slide and Marathoner
 
 Sprinting builds movement speed up to 60, 80 or 100 percent extra at levels 1, 2 and 3: every 5 seconds of continuous running adds 15, 20 or 25 percent. The bonus resets when you stop sprinting, start swimming, flying or gliding, mount something, or leave Survival or Adventure.
 
@@ -47,7 +52,12 @@ Personal controls: Slide control (Tap sneak/Hold sneak). With Hold sneak, releas
 
 ### Skyrunner (`upgraded-agility-skyrunner`)
 
-3 levels · 15, 14 and 18 knowledge · Fuses Wall Jump, Super Jump and Air Dash
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 15, 14 and 18 knowledge · Replaces Wall Jump, Super Jump and Air Dash
 
 Leaving the ground gives you 1, 2 or 2 mid-air charges at levels 1, 2 and 3. A wall jump, a mid-air high jump, an air dash or a grapple spends one, and latching onto a wall gives one back, at most 3 times before you land again. Landing clears the charges.
 
@@ -82,7 +92,12 @@ Wall latching needs the gravity attribute and high jumps need the jump strength 
 
 ### Untouchable (`upgraded-agility-untouchable`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Cat Reflexes, Roll Landing and Kip-Up
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Untouchable" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Untouchable" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Cat Reflexes, Roll Landing and Kip-Up
 
 While you sprint, 50, 70 or 90 percent of the projectiles that would hit you at levels 1, 2 and 3 are cancelled and you sidestep them. Fall damage from falls up to 12, 20 or 30 blocks is cancelled; you drop into a short roll on landing instead. Taller falls hurt as usual. Ender pearl landings are not rolled and deal their normal damage. Dodges, rolls and recovery pushes pay no skill XP.
 

@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Nether"
 description: "The abilities of every mutation Nether leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Nether leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Nether is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Nether leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Nether is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/nether/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/nether/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/nether/adapt/<partner>
 Nether leading Agility makes the Fleet Ashwalker.
 
 ### Blaze Stride
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blaze Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/1-blaze-stride.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -32,6 +36,10 @@ While you burn or stand on magma, sprinting runs at Wind Up's top speed at once.
 
 ### Skull Launch
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skull Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-skull-launch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 25 s, 20 s, 15 s at levels 1, 2 and 3.
 
 A wither skull thrown at the ground while you are in the air bursts under you and throws you along your look like an Air Dash.
@@ -44,6 +52,10 @@ A wither skull thrown at the ground while you are in the air bursts under you an
 | `minimumPitch` | `45` | How far down you must look, in degrees, for the throw to count as at the ground. |
 
 ### Fungus Runner
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fungus Runner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/3-fungus-runner.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -61,6 +73,10 @@ Nether leading Architect makes the Stonewrought Ashwalker.
 
 ### Brickfired Quarry
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brickfired Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/1-brickfired-quarry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Nether stone you mine in the Nether can drop already dressed: netherrack as nether bricks, basalt as polished basalt, blackstone as polished blackstone bricks.
@@ -71,6 +87,10 @@ Nether stone you mine in the Nether can drop already dressed: netherrack as neth
 | `chanceByLevel` | `0.4, 0.7, 1` | Share of matching drops that come out dressed, at levels 1, 2 and 3. |
 
 ### Soul Road
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Soul Road" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/2-soul-road.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -102,6 +122,10 @@ Nether leading Axes makes the Cleaving Ashwalker.
 
 ### Burning Cleave
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Burning Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/1-burning-cleave.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Fight on fire and Magma Skin's ignite spreads to the mobs in your axe's cleave cone. Burning targets take an extra layer of Sunder.
@@ -120,6 +144,10 @@ Fight on fire and Magma Skin's ignite spreads to the mobs in your axe's cleave c
 
 ### Ember Lumber
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ember Lumber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/2-ember-lumber.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While you are on fire, logs your axe breaks can drop as charcoal, cooked by the flames on you.
@@ -130,6 +158,10 @@ While you are on fire, logs your axe breaks can drop as charcoal, cooked by the 
 | `chanceByLevel` | `0.333, 0.667, 1` | Chance each log drop comes out as charcoal, at levels 1, 2 and 3. |
 
 ### Ghast Splitter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ghast Splitter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/3-ghast-splitter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
@@ -145,6 +177,10 @@ Swing your axe at a ghast fireball close to you and it splits in the air, bursti
 Nether leading Blocking makes the Shielded Ashwalker.
 
 ### Lava Plow
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lava Plow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/1-lava-plow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 3 s.
 
@@ -162,6 +198,10 @@ Stride across lava with your shield raised and it pushes a wave ahead of you tha
 
 ### Ghast Shelter
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ghast Shelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/2-ghast-shelter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While you block, Ghast Ward also covers the players behind you, at part of its strength.
@@ -173,6 +213,10 @@ While you block, Ghast Ward also covers the players behind you, at part of its s
 | `rangeByLevel` | `4, 6, 8` | How far behind you the cover reaches, in blocks, at levels 1, 2 and 3. |
 
 ### Heat Tempered
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Heat Tempered" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/3-heat-tempered.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 1.5 s.
 
@@ -209,6 +253,10 @@ Your thrown splash potions leave a ring of harmless soul fire for 4 s that gives
 
 ### Skull Flask
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skull Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/2-skull-flask.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A wither skull thrown with a lingering potion in your off hand spends the potion and bursts into a cloud of it where it hits.
@@ -221,6 +269,10 @@ A wither skull thrown with a lingering potion in your off hand spends the potion
 | `cloudTicks` | `60` | How long the cloud keeps dosing newcomers, in ticks. |
 
 ### Piglin Apothecary
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Piglin Apothecary" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-piglin-apothecary.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -237,6 +289,10 @@ Nether leading Chronos makes the Timeless Ashwalker.
 
 ### Withering Hour
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Withering Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/1-withering-hour.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A wither skull you throw opens a Time Bomb field where it hits. Mobs inside are slowed and withered, and arrows flying in stop dead.
@@ -251,6 +307,10 @@ A wither skull you throw opens a Time Bomb field where it hits. Mobs inside are 
 
 ### Caught Fireball
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Caught Fireball" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-caught-fireball.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 10 s.
 
 A ghast fireball that would hit you stops in the air for a moment, as if caught in a Stasis Field, giving you time to punch it back.
@@ -261,6 +321,10 @@ A ghast fireball that would hit you stops in the air for a moment, as if caught 
 | `frozenTicksByLevel` | `20, 30, 40` | How long the fireball stays frozen, in ticks, at levels 1, 2 and 3. |
 
 ### Slow Burn
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Slow Burn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/3-slow-burn.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -281,6 +345,10 @@ Part of the fire and lava damage you take is deferred and paid back a little at 
 Nether leading Crafting makes the Forged Ashwalker.
 
 ### Brick Mason
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brick Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/1-brick-mason.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -303,6 +371,10 @@ Piglin barters credited to you can hand over their items twice.
 | `chanceByLevel` | `0.1, 0.2, 0.3` | Chance a credited barter pays its items a second time, at levels 1, 2 and 3. |
 
 ### Smelted Wounds
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Smelted Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -345,6 +417,10 @@ Nether stone you break in the Nether can turn up archaeology finds: mostly gold 
 
 ### Skull Seek
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skull Seek" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/3-skull-seek.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 A wither skull you throw curves gently toward a creature you studied a moment ago: one you clicked, or the one in your sights.
@@ -363,6 +439,10 @@ Nether leading Enchanting makes the Runic Ashwalker.
 
 ### Ash Lettering
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ash Lettering" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/1-ash-lettering.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 3 min, 2 min, 90 s at levels 1, 2 and 3.
 
 A mob that dies burning while you are on fire or wield Fire Aspect can leave the best enchantment on its gear as a book.
@@ -374,6 +454,10 @@ A mob that dies burning while you are on fire or wield Fire Aspect can leave the
 
 ### Kindled Blade
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Kindled Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/2-kindled-blade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 10 s.
 
 A hit with a Fire Aspect weapon makes you count as burning for Magma Skin for a few seconds, so its bonus damage lands without you being on fire.
@@ -384,6 +468,10 @@ A hit with a Fire Aspect weapon makes you count as burning for Magma Skin for a 
 | `kindledMillisByLevel` | `3000, 4000, 5000` | How long you count as burning after a Fire Aspect hit, in milliseconds, at levels 1, 2 and 3. |
 
 ### Bartered Lore
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bartered Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/3-bartered-lore.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -400,6 +488,10 @@ Nether leading Excavation makes the Earthen Ashwalker.
 
 ### Blasting Skull
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blasting Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/1-blasting-skull.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 A wither skull you throw that hits the ground blasts out a 3 by 3 pocket of soft ground and netherrack, and the drops go to your inventory.
@@ -410,6 +502,10 @@ A wither skull you throw that hits the ground blasts out a 3 by 3 pocket of soft
 | `depthByLevel` | `1, 2, 3` | Depth of the 3 by 3 pocket in blocks, at levels 1, 2 and 3. |
 
 ### Ash Treasure
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ash Treasure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/2-ash-treasure.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -422,6 +518,10 @@ Nether stone you break in the Nether can turn up Nether finds: gold nuggets, qua
 | `debrisChance` | `0.05` | Share of finds that are ancient debris. |
 
 ### Crater Salvage
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Crater Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/3-crater-salvage.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 20 s.
 
@@ -464,6 +564,10 @@ When Blaze Leech would feed you, as fire hurts you or you strike a burning targe
 
 ### Wither Recruit
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wither Recruit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-wither-recruit.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 A wither skeleton you kill can rise again as your servant for a minute, sword and all. One recruit at a time.
@@ -480,6 +584,10 @@ Nether leading Herbalism makes the Verdant Ashwalker.
 
 ### Fungal Diet
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fungal Diet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/1-fungal-diet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Nether plants you eat with Crimson Feast count as food for Herbalist's Hippo, and each gives a short Fire Resistance in any world.
@@ -490,6 +598,10 @@ Nether plants you eat with Crimson Feast count as food for Herbalist's Hippo, an
 | `fireResistTicksByLevel` | `100, 160, 200` | Fire Resistance each plant gives, in ticks, at levels 1, 2 and 3. |
 
 ### Fungus Rein
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fungus Rein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/2-fungus-rein.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 20 s.
 
@@ -502,6 +614,10 @@ A strider you ride eats a warped fungus from your inventory for a burst of speed
 | `speedBonus` | `0.6` | Speed bonus of the burst, as a share of the strider's speed. |
 
 ### Leech Feast
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Leech Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -519,6 +635,10 @@ When Blaze Leech would feed you, as fire hurts you or you strike a burning targe
 Nether leading Hunter makes the Feral Ashwalker.
 
 ### Trailing Skull
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trailing Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/1-trailing-skull.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -546,6 +666,10 @@ Piglin barters credited to you can pay one more of an item they handed over.
 
 ### Blast Adrenaline
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blast Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-blast-adrenaline.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 A ghast fireball or explosion that hurts you fills Adrenaline as if you were badly wounded, until the ringing fades.
@@ -563,6 +687,10 @@ Nether leading Kinetics makes the Kinetic Ashwalker.
 
 ### Lava Skater
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lava Skater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/1-lava-skater.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 1 s.
 
 Lava Walker carries your sprint: you skate across lava near sprint speed, and jumping off lava bounces you up as Rubber Soul does.
@@ -574,6 +702,10 @@ Lava Walker carries your sprint: you skate across lava near sprint speed, and ju
 | `bounceBlocksByLevel` | `2, 3, 4` | Height of a bounce off lava in blocks, at levels 1, 2 and 3. |
 
 ### Ghast Launch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ghast Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/2-ghast-launch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -588,6 +720,10 @@ Blasts that Ghast Ward softens throw you as a controlled launch along your look 
 | `safeFallByLevel` | `10, 15, 20` | Longest fall after a launch that does no damage, in blocks, at levels 1, 2 and 3. |
 
 ### Strider Charge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Strider Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/3-strider-charge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -608,6 +744,10 @@ Nether leading Pickaxes makes the Deep Ashwalker.
 
 ### Forge Hands
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Forge Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/1-forge-hands.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While you are on fire, ore you mine comes out smelted. At the top level ancient debris comes out as netherite scrap.
@@ -620,6 +760,10 @@ While you are on fire, ore you mine comes out smelted. At the top level ancient 
 
 ### Skull Blast
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skull Blast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/2-skull-blast.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
 A wither skull you throw breaks the stone and netherrack around where it hits into your inventory, ore smelted as Autosmelt does.
@@ -630,6 +774,10 @@ A wither skull you throw breaks the stone and netherrack around where it hits in
 | `radiusByLevel` | `1, 2, 3` | Radius of the blast in blocks, at levels 1, 2 and 3. |
 
 ### Brimstone Skin
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brimstone Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/3-brimstone-skin.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -649,6 +797,10 @@ Nether leading Ranged makes the Far-Sighted Ashwalker.
 
 ### Burning Quiver
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Burning Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/1-burning-quiver.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While you are on fire, your arrows fly burning and set what they hit alight. From level 2, a burning arrow that lands feeds you as Blaze Leech does.
@@ -666,6 +818,10 @@ While you are on fire, your arrows fly burning and set what they hit alight. Fro
 
 ### Sighted Skull
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sighted Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/2-sighted-skull.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Sneak with a wither skeleton skull in hand to see where a throw would fly, and Force Shot's speed carries into the skull you throw.
@@ -678,6 +834,10 @@ Sneak with a wither skeleton skull in hand to see where a throw would fly, and F
 | `previewBlocks` | `24` | Length of the path preview in blocks. |
 
 ### Shrugged Wither
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shrugged Wither" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/3-shrugged-wither.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -695,6 +855,10 @@ Nether leading Rift makes the Rifted Ashwalker.
 
 ### Ashen Return
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ashen Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
 Lava never keeps you: fall into it, or burn low in it, and you blink out to the last solid block you stood on, spending one ender pearl.
@@ -706,6 +870,10 @@ Lava never keeps you: fall into it, or burn low in it, and you blink out to the 
 | `fallBlocks` | `4` | Fall in blocks that counts as falling into the lava, which blinks you at any health. |
 
 ### Warped Step
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Warped Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/2-warped-step.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 10 s.
 
@@ -753,6 +921,10 @@ Step onto lava while wet and it cools under your feet for a moment, then melts b
 
 ### Scalding Skin
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scalding Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/2-scalding-skin.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Soaked through, you count as burning for Magma Skin: your melee hits deal part of its bonus and scald the target without fire touching you.
@@ -764,6 +936,10 @@ Soaked through, you count as burning for Magma Skin: your melee hits deal part o
 | `burnTicksByLevel` | `20, 40, 60` | How long a scalded target burns, in ticks, at levels 1, 2 and 3. |
 
 ### Hot Spring
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hot Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 4 s.
 
@@ -795,6 +971,10 @@ While you are on fire you leave a smoke cloud now and then, with no gunpowder sp
 
 ### Gilded Shadow
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Gilded Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/2-gilded-shadow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Piglins leave you alone while you sneak, and at the top level always. Piglin Broker also credits you with barters from further away.
@@ -823,6 +1003,10 @@ Nether leading Swords makes the Bladed Ashwalker.
 
 ### Ember Bleed
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ember Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/1-ember-bleed.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Sword hits while you burn open a Bloody Blade bleed. Its pulses set the target alight and can feed you as Blaze Leech does.
@@ -842,6 +1026,10 @@ Sword hits while you burn open a Bloody Blade bleed. Its pulses set the target a
 
 ### Skull Opener
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skull Opener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/2-skull-opener.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A wither skull you throw that hits a mob stops it healing, as Witherblade does, and your next sword hit on it within a few seconds cuts deeper.
@@ -853,6 +1041,10 @@ A wither skull you throw that hits a mob stops it healing, as Witherblade does, 
 | `openedHitMultiplier` | `1.5` | Damage multiplier of the follow-up sword hit. |
 
 ### Hot Flow
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hot Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/3-hot-flow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -871,6 +1063,10 @@ Nether leading Taming makes the Wild Ashwalker.
 
 ### Hounds of Hell
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hounds of Hell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/1-hounds-of-hell.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While you are in the Nether or on fire, pets near you take no fire, lava or magma damage, and their bites can set targets alight.
@@ -882,6 +1078,10 @@ While you are in the Nether or on fire, pets near you take no fire, lava or magm
 | `igniteChanceByLevel` | `0.3, 0.6, 1` | Chance a pet's bite sets the target alight, at levels 1, 2 and 3. |
 
 ### Lava Leash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lava Leash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/2-lava-leash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 1 s.
 
@@ -897,6 +1097,10 @@ Lava Walker carries your pets with you. Pets close behind follow you across lava
 | `lift` | `0.2` | Upward speed that keeps a pet on the lava surface. |
 
 ### Blast Cover
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blast Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/3-blast-cover.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -914,6 +1118,10 @@ Nether leading TragOul makes the Sanguine Ashwalker.
 
 ### Skull Siphon
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skull Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/1-skull-siphon.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A wither skull you throw drinks from what it hits: part of its damage heals you, and what you cannot use goes to your blood reservoir. At the top level, a mob the skull kills bursts in a plague nova.
@@ -930,6 +1138,10 @@ A wither skull you throw drinks from what it hits: part of its damage heals you,
 
 ### Burning Siphon
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Burning Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/2-burning-siphon.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While you are on fire, the damage you deal heals you as Soul Siphon does, and more.
@@ -940,6 +1152,10 @@ While you are on fire, the damage you deal heals you as Soul Siphon does, and mo
 | `extraHealingByLevel` | `0.1, 0.2, 0.3` | Healing on top of Soul Siphon's own while you burn, as a share of it, at levels 1, 2 and 3. |
 
 ### Hellfire Burial
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hellfire Burial" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/3-hellfire-burial.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -957,6 +1173,10 @@ Nether leading Unarmed makes the Iron-Fisted Ashwalker.
 
 ### Banked Embers
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Banked Embers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/1-banked-embers.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Standing in fire or on magma banks heat charges. Your next bare-hand hit spends them all for fire damage and sets the target alight.
@@ -970,6 +1190,10 @@ Standing in fire or on magma banks heat charges. Your next bare-hand hit spends 
 
 ### Burning Grip
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Burning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/2-burning-grip.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A creature you grab with a sneaking bare-hand hit while you are on fire catches fire and burns for as long as you hold on.
@@ -982,6 +1206,10 @@ A creature you grab with a sneaking bare-hand hit while you are on fire catches 
 | `holdRange` | `5` | How far the held creature may be before the burn stops, in blocks. |
 
 ### Hellfire Volley
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hellfire Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/3-hellfire-volley.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

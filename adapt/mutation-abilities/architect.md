@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Architect"
 description: "The abilities of every mutation Architect leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Architect leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Architect is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Architect leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Architect is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/architect/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/architect/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/architect/adapt/<partn
 Architect leading Agility makes the Fleet Mason.
 
 ### Handhold Masonry
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Handhold Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-handhold-masonry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -33,6 +37,10 @@ Blocks you placed recently are handholds: a Wall Jump kick off one launches hard
 
 ### Running Brickbat
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Running Brickbat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/2-running-brickbat.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Brickbat throws carry your run: a block thrown while Wind Up carries you hits harder the closer you are to top speed.
@@ -45,6 +53,10 @@ Brickbat throws carry your run: a block thrown while Wind Up carries you hits ha
 | `topSpeed` | `0.42` | Speed in blocks per tick that counts as Wind Up's top speed and gives the full bonus. |
 
 ### Demolition Slide
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Demolition Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/3-demolition-slide.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
@@ -64,6 +76,10 @@ Architect leading Axes makes the Cleaving Mason.
 
 ### Sawyer's Fill
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sawyer&#x27;s Fill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-sawyers-fill.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Builder's Wand fill of planks that runs short cuts the matching logs you carry into planks. From level 2 it strips logs for stripped log fills.
@@ -75,6 +91,10 @@ A Builder's Wand fill of planks that runs short cuts the matching logs you carry
 
 ### Log Toss
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Log Toss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/2-log-toss.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Brickbat can throw a log, and it lands like an axe blow, adding damage to what it hits.
@@ -85,6 +105,10 @@ Brickbat can throw a log, and it lands like an axe blow, adding damage to what i
 | `damageByLevel` | `1, 2, 3` | Damage a thrown log adds at levels 1, 2 and 3. |
 
 ### Timber Brace
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Timber Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/3-timber-brace.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -116,6 +140,10 @@ Glass you placed recently can send shots back: a projectile that hits it may fly
 
 ### Gate Guard
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Gate Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-gate-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
 Take Bastion Stance and your Redstone Remote pulses its bound block, so planting your shield can slam a gate shut or light a signal.
@@ -126,6 +154,10 @@ Take Bastion Stance and your Redstone Remote pulses its bound block, so planting
 | `reachByLevel` | `16, 32, 64` | Farthest the remote's bound block may be at levels 1, 2 and 3, in blocks. |
 
 ### Return Brick
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Return Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/3-return-brick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -145,6 +177,10 @@ Architect leading Brewing makes the Distilled Mason.
 
 ### Tinctured Mortar
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tinctured Mortar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/1-tinctured-mortar.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Sneak-place blocks with a splash or lingering potion in your off hand and the brew sets into them. Each creature standing on one gets its effect.
@@ -159,6 +195,10 @@ Sneak-place blocks with a splash or lingering potion in your off hand and the br
 
 ### Potion Supply Line
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Potion Supply Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/2-potion-supply-line.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Drink or throw the last potion of a kind in your hand and the same brew refills it from your bundles, backpacks and shulker boxes.
@@ -169,6 +209,10 @@ Drink or throw the last potion of a kind in your hand and the same brew refills 
 | `refillsPerMinuteByLevel` | `4, 8, 12` | Most potion refills a minute at levels 1, 2 and 3. |
 
 ### Sealed Stillroom
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sealed Stillroom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/3-sealed-stillroom.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -188,6 +232,10 @@ A brewing stand inside a room you built yourself, walls, floor and roof, brews f
 Architect leading Chronos makes the Timeless Mason.
 
 ### Build Memory
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Build Memory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/1-build-memory.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -214,6 +262,10 @@ Use a Redstone Remote with a clock in your off hand to send its pulse later inst
 | `repeatEveryMillis` | `2000` | Time between repeated pulses, in milliseconds. |
 
 ### Echo Fill
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Echo Fill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/3-echo-fill.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 4 s.
 
@@ -248,6 +300,10 @@ When a chalk fill or template build runs short of stairs, slabs, walls or other 
 
 ### Recut in Place
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Recut in Place" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/2-recut-in-place.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Sneak-punch a placed stair, slab or wall with a block in hand to swap it for another shape of the same family. A bigger shape takes a slab from you, a smaller one gives one back.
@@ -257,6 +313,10 @@ Sneak-punch a placed stair, slab or wall with a block in hand to swap it for ano
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 
 ### Offcut Refund
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Offcut Refund" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/3-offcut-refund.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -274,6 +334,10 @@ Architect leading Discovery makes the Wayfaring Mason.
 
 ### Built Bulwark
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Built Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/1-built-bulwark.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Blocks you placed nearby give armor by their hardness. At the top level, standing in a room you built with a roof and four walls gives the most.
@@ -289,6 +353,10 @@ Blocks you placed nearby give armor by their hardness. At the top level, standin
 
 ### Lookout Tower
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lookout Tower" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/2-lookout-tower.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Stand on top of a tall scaffolding column and Keen Eye looks all the way around you and farther than usual, lighting up hostiles.
@@ -302,6 +370,10 @@ Stand on top of a tall scaffolding column and Keen Eye looks all the way around 
 | `maxMarked` | `24` | Most hostiles lit each look. |
 
 ### Studied Brickbat
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Studied Brickbat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/3-studied-brickbat.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -329,6 +401,10 @@ Bookshelves you placed near an enchanting table power it, not only the ring two 
 
 ### Lapis Footing
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lapis Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/2-lapis-footing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Magic Foundation keeps going past its budget by burning lapis lazuli from your inventory.
@@ -340,6 +416,10 @@ Magic Foundation keeps going past its budget by burning lapis lazuli from your i
 | `lastsMillis` | `10000` | How long each extra glass block stands, in milliseconds. |
 
 ### Efficient Eraser
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Efficient Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/3-efficient-eraser.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -358,6 +438,10 @@ Architect leading Excavation makes the Earthen Mason.
 
 ### Ground Sourced
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ground Sourced" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/1-ground-sourced.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Placing your last dirt, sand, gravel, clay or mud refills your hand from matching ground nearby, dug with the shovel on your hotbar.
@@ -370,6 +454,10 @@ Placing your last dirt, sand, gravel, clay or mud refills your hand from matchin
 
 ### Wide Eraser
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wide Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/2-wide-eraser.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Mason's Eraser on one of your placed blocks also takes the matching placed blocks touching it.
@@ -381,6 +469,10 @@ Mason's Eraser on one of your placed blocks also takes the matching placed block
 | `windowMillis` | `60000` | How long a placement can be erased this way, in milliseconds. |
 
 ### Survey Chalk
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Survey Chalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/3-survey-chalk.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 2 s.
 
@@ -425,6 +517,10 @@ Your golems ride the Elevators you built toward their home floor, so they can wo
 
 ### Catch Scaffold
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Catch Scaffold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/3-catch-scaffold.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 When one of your golems falls 4 blocks or more, or drops toward lava or the void, a scaffold of glass appears under it and holds it.
@@ -442,6 +538,10 @@ Architect leading Herbalism makes the Verdant Mason.
 
 ### Garden Wand
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Garden Wand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/1-garden-wand.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Builder's Wand also plants. Aim at farmland, grass or dirt with seeds, saplings or flowers in hand and the wand fills the flat ground, one item per spot.
@@ -452,6 +552,10 @@ Builder's Wand also plants. Aim at farmland, grass or dirt with seeds, saplings 
 | `spotsByLevel` | `9, 25, 49` | Most spots one fill plants at levels 1, 2 and 3. |
 
 ### Bramble Throw
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bramble Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/2-bramble-throw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3.
 
@@ -464,6 +568,10 @@ With Brickbat, sweet berries and cobwebs can be thrown. The throw plants a berry
 | `throwSpeed` | `1.4` | Throw speed in blocks per tick. |
 
 ### Hand Pick
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hand Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/3-hand-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -478,6 +586,10 @@ With an empty hand or a non-tool, breaking leaves, grass, ferns, vines and other
 Architect leading Hunter makes the Feral Mason.
 
 ### Pitfall Scaffolds
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pitfall Scaffolds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-hunter/1-pitfall-scaffolds.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -504,6 +616,10 @@ Set a Hunter's Snare with Builder's Wand ready and a line of snares is laid ahea
 
 ### Stoning the Quarry
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stoning the Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-hunter/3-stoning-the-quarry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Brickbat hits build Predator Focus on their target and mark it with Blood Trail, so you can wear down prey before you close in.
@@ -522,6 +638,10 @@ Architect leading Kinetics makes the Kinetic Mason.
 
 ### Bounce Pad
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bounce Pad" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/1-bounce-pad.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Magic Foundation glass bounces you like slime and takes the fall. From level 2, mobs bounce too.
@@ -534,6 +654,10 @@ Magic Foundation glass bounces you like slime and takes the fall. From level 2, 
 | `maxSpeed` | `2.5` | Most upward speed a bounce gives, in blocks per tick. |
 
 ### Momentum Brick
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Momentum Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/2-momentum-brick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -557,13 +681,16 @@ For a few seconds after a landed mace smash, the blocks you place are braced: ex
 | `blocksByLevel` | `2, 3, 4` | Blocks braced after a smash at levels 1, 2 and 3. |
 | `bracedMillisByLevel` | `20000, 30000, 40000` | How long a braced block holds at levels 1, 2 and 3, in milliseconds. |
 | `windowMillis` | `3000` | How long after a smash placed blocks are braced, in milliseconds. |
-| `smashFall` | `1.5` | Least fall height in blocks that makes a mace hit a smash. |
 
 ## Nether
 
 Architect leading Nether makes the Infernal Mason.
 
 ### Lava Footing
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lava Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-nether/1-lava-footing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -577,6 +704,10 @@ Magic Foundation over lava lays smooth basalt drawn from the lava itself, and yo
 
 ### Magma Brick
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Magma Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-nether/2-magma-brick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Brickbat can throw magma blocks and netherrack. Magma sets what it hits alight, and netherrack lights a small fire where it lands.
@@ -587,6 +718,10 @@ Brickbat can throw magma blocks and netherrack. Magma sets what it hits alight, 
 | `burnMillisByLevel` | `2000, 3000, 4000` | How long a magma hit burns at levels 1, 2 and 3, in milliseconds. |
 
 ### Ghast Bulwark
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ghast Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-nether/3-ghast-bulwark.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -605,6 +740,10 @@ Architect leading Pickaxes makes the Deep Mason.
 
 ### Face Carver
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Face Carver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-pickaxe/1-face-carver.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Hold a pickaxe in your off hand and Builder's Wand works in reverse: swing at a face of the block you hold and it is mined one block deep, drops to your inventory, Autosmelt applied.
@@ -617,6 +756,10 @@ Hold a pickaxe in your off hand and Builder's Wand works in reverse: swing at a 
 
 ### Cobble Foundation
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cobble Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-pickaxe/2-cobble-foundation.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Magic Foundation lays cobblestone or cobbled deepslate from your inventory before its glass, a real floor that costs none of its budget.
@@ -627,6 +770,10 @@ Magic Foundation lays cobblestone or cobbled deepslate from your inventory befor
 | `blocksByLevel` | `8, 16, 32` | Most stone blocks laid per foundation use at levels 1, 2 and 3. |
 
 ### Kiln Eraser
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Kiln Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-pickaxe/3-kiln-eraser.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -656,6 +803,10 @@ With a placeable block in your off hand, a fully drawn bow fires the block inste
 
 ### Arrow Slit
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Arrow Slit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-ranged/2-arrow-slit.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Shots you fire through a one block gap in a wall you built hit harder and show their path.
@@ -668,6 +819,10 @@ Shots you fire through a one block gap in a wall you built hit harder and show t
 | `pathLength` | `16` | Length of the shown shot path, in blocks. |
 
 ### Signal Arrow
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Signal Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-ranged/3-signal-arrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 1 s.
 
@@ -685,6 +840,10 @@ Architect leading Rift makes the Rifted Mason.
 
 ### Far Elevator
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Far Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/1-far-elevator.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 2 s.
 
 Your two newest Elevators that do not share a column link, however far apart, and sneaking on one blinks you to the other, keeping your facing.
@@ -696,6 +855,10 @@ Your two newest Elevators that do not share a column link, however far apart, an
 
 ### Pocket Wand
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pocket Wand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/2-pocket-wand.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 When Builder's Wand is short of the block you fill with, it tops up your hand from the same stack in your ender chest.
@@ -706,6 +869,10 @@ When Builder's Wand is short of the block you fill with, it tops up your hand fr
 | `blocksByLevel` | `16, 32, 64` | Most blocks pulled from the ender chest per fill at levels 1, 2 and 3. |
 
 ### Rift Placement
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rift Placement" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/3-rift-placement.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -723,6 +890,10 @@ Architect leading Seaborne makes the Tidal Mason.
 
 ### Dry Caisson
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Dry Caisson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/1-dry-caisson.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 30 s, 20 s, 10 s at levels 1, 2 and 3.
 
 A Builder's Wand fill underwater pumps out the water it closes in around you, so a sealed box becomes a dry room. From level 2 you dig faster inside.
@@ -735,6 +906,10 @@ A Builder's Wand fill underwater pumps out the water it closes in around you, so
 | `hasteTicks` | `400` | Ticks of Turtle Miner's haste given inside the dried room from level 2. |
 
 ### Breathing Scaffold
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Breathing Scaffold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/2-breathing-scaffold.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -749,6 +924,10 @@ A scaffold you sneak-place underwater holds a pocket of air. Swimming next to on
 | `reach` | `2` | How near a pocket you must swim, in blocks. |
 
 ### Sea Elevator
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sea Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/3-sea-elevator.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -776,9 +955,29 @@ A block you sneak-place between yourself and a mob hunting you breaks its sight:
 | `hiddenHitBonus` | `0.5` | Share added to your first hit on a mob that lost you. |
 | `reach` | `16` | How far from you hunting mobs are checked, in blocks. |
 
-No ability fills the second slot.
+### Mortar Dust
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mortar Dust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+
+Erasing one of your blocks with Mason's Eraser leaves a puff of mortar dust. Mobs inside it that were after you lose you and cannot target you again until it settles, as if a Smoke Pellet had hit them.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lostMillisByLevel` | `2000, 3000, 4000` | How long a mob in the dust cannot target you again at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `2.5, 3.5, 4.5` | Blocks around the erased block the dust reaches at levels 1, 2 and 3. |
+| `mostMobs` | `8` | Most mobs one puff of dust can catch. |
+| `windowMillis` | `60000` | How long a placement counts as yours to erase, in milliseconds. Keep it near Mason's Eraser's window. |
 
 ### Thrown Distraction
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Thrown Distraction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/3-thrown-distraction.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
@@ -796,6 +995,10 @@ Architect leading Swords makes the Bladed Mason.
 
 ### Sharp Masonry
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sharp Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/1-sharp-masonry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Blocks you throw with Brickbat bleed what they hit. A thrown glass block shatters and bleeds every creature near it too.
@@ -808,6 +1011,10 @@ Blocks you throw with Brickbat bleed what they hit. A thrown glass block shatter
 | `damagePerProc` | `0.5` | Damage each half second of bleeding. |
 
 ### High Ground
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of High Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/2-high-ground.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
@@ -822,6 +1029,10 @@ From a pillar you sneak-placed, your sword hits on mobs below you land as fallin
 | `sweepRadius` | `2.5` | Blocks around the target the swing cuts. |
 
 ### Iron Bar Pikes
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Iron Bar Pikes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/3-iron-bar-pikes.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -840,9 +1051,29 @@ Iron bars you place cut any hostile pushed or walking into them, with a short bl
 
 Architect leading Taming makes the Wild Mason.
 
-No ability fills the first slot.
+### Hod Carrier
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hod Carrier" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/1-hod-carrier.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+First slot. Cooldown: 10 s.
+
+When Supply Line has nothing left to refill your last block, your nearest donkey, mule or llama walks over so you can restock from its packs. Chested animals answer first.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `10000, 10000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `8, 16, 24` | Blocks to the farthest pack animal that answers at levels 1, 2 and 3. |
+| `besideDistance` | `3` | Blocks within which an animal already counts as beside you, so none is called. |
+| `walkSpeed` | `1.3` | Walking speed of the called animal, as a pathfinding multiplier. |
+| `waitTicks` | `3` | Ticks to wait after the placement, so Supply Line refills first. Keep it above Supply Line's 1 tick. |
 
 ### Kennel Yard
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Kennel Yard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/2-kennel-yard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -858,6 +1089,10 @@ Pets sitting near a bed you placed heal over time while you are away, and they s
 | `awayDistance` | `24` | Blocks from the bed you must be for it to count as away. |
 
 ### Chalk Leash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Chalk Leash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/3-chalk-leash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -875,6 +1110,10 @@ Architect leading TragOul makes the Sanguine Mason.
 
 ### Thorned Masonry
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Thorned Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/1-thorned-masonry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Blocks you placed recently carry thorns. A hostile touching one takes damage every second, and you heal part of what it loses.
@@ -889,6 +1128,10 @@ Blocks you placed recently carry thorns. A hostile touching one takes damage eve
 
 ### Marrow Masonry
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Marrow Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/2-marrow-masonry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 When Magic Foundation runs out and leaves you over the drop, it keeps going on your health and lays bone blocks instead.
@@ -900,6 +1143,10 @@ When Magic Foundation runs out and leaves you over the drop, it keeps going on y
 | `stopHeartsByLevel` | `3, 2, 1` | Hearts left at which it stops at levels 1, 2 and 3. |
 
 ### Splintering Brick
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splintering Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/3-splintering-brick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -919,6 +1166,10 @@ Architect leading Unarmed makes the Iron-Fisted Mason.
 
 ### Knuckle Eraser
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Knuckle Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/1-knuckle-eraser.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Blocks you placed recently break in one sneaking punch without a tool and go back to your inventory, and clearing them builds Combo Chain stacks.
@@ -932,6 +1183,10 @@ Blocks you placed recently break in one sneaking punch without a tool and go bac
 
 ### Brick Fists
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brick Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/2-brick-fists.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Brickbat hits count as punches for Combo Chain and carry Pressure Point's Slowness. A stack of cobblestone becomes ranged knuckles.
@@ -944,6 +1199,10 @@ Brickbat hits count as punches for Combo Chain and carry Pressure Point's Slowne
 | `slownessTicks` | `60` | Ticks the Slowness lasts. |
 
 ### Hand Chisel
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hand Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/3-hand-chisel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

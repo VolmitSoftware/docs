@@ -2,18 +2,23 @@
 title: "Upgrades - Discovery"
 description: "Discovery upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
-These upgrades are available only after you mutate Discovery (see [Mutations](/adapt/35-mutations)), and they replace the [Discovery](/adapt/18-skill-discovery) adaptations they fuse.
+These upgrades are available only after you mutate Discovery (see [Mutations](/adapt/35-mutations)), and they replace the [Discovery](/adapt/18-skill-discovery) adaptations listed under each one.
 
 ## Upgrades
 
 ### Omniscience (`upgraded-discovery-omniscience`)
 
-3 levels · 15, 14 and 18 knowledge · Fuses Insight, Keen Eye and Sixth Sense
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Omniscience" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Omniscience" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 15, 14 and 18 knowledge · Replaces Insight, Keen Eye and Sixth Sense
 
 One action bar line, refreshed every half second, shows what is around you. Each part appears only when it has something to show.
 
@@ -55,7 +60,12 @@ Craft it from a book, an empty map and a compass (shapeless). Right-click it to 
 
 ### Unity Prime (`upgraded-discovery-unity-prime`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Experimental Unity and Polymath
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unity Prime" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unity Prime" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Experimental Unity and Polymath
 
 Each vanilla XP pickup also feeds your lowest skills, ordered by level and then by XP. Your lowest 1, 2 or 3 skills at levels 1, 2 and 3 each get 4, 8 or 12 skill XP per vanilla XP point, counting at most 5 points per pickup.
 
@@ -75,7 +85,12 @@ At every level it also runs World Armor at level 3 and Better Mending at level 6
 
 ### Explorer's Luck (`upgraded-discovery-explorers-luck`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Trailblazer, Field Notes and Relic Appraiser
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Explorer&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Explorer&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Trailblazer, Field Notes and Relic Appraiser
 
 Three kinds of discovery pay Discovery XP:
 

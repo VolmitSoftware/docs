@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Stealth"
 description: "The abilities of every mutation Stealth leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Stealth leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Stealth is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Stealth leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Stealth is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/stealth/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/stealth/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/stealth/adapt/<partner
 Stealth leading Agility makes the Fleet Shade.
 
 ### Clinging Shadow
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Clinging Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/1-clinging-shadow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
@@ -31,6 +35,10 @@ While you cling to a wall sneaking, mobs past close range cannot target you, whi
 
 ### Running Snatch
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Running Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/2-running-snatch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Item Snatch works while you sprint at full Wind Up, pulling drops along your path into your inventory without stopping to sneak.
@@ -44,6 +52,10 @@ Item Snatch works while you sprint at full Wind Up, pulling drops along your pat
 | `pulseMillis` | `250` | Time between two pulls while you sprint, in milliseconds. |
 
 ### Pounce Strike
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pounce Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/3-pounce-strike.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
 
@@ -62,6 +74,10 @@ Stealth leading Architect makes the Stonewrought Shade.
 
 ### Smoke Blind
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Smoke Blind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/1-smoke-blind.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Smoke Pellet cloud also raises a ring of tinted glass where it lands. Mobs outside cannot see in, and the glass drops nothing.
@@ -75,6 +91,10 @@ A Smoke Pellet cloud also raises a ring of tinted glass where it lands. Mobs out
 
 ### Lifted Traps
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lifted Traps" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/2-lifted-traps.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Traps Trap Sense outlines can be taken apart while you sneak, as Mason's Eraser takes back what you placed: the item comes back to you, with no sound.
@@ -85,6 +105,10 @@ Traps Trap Sense outlines can be taken apart while you sneak, as Mason's Eraser 
 | `trapsPerSneakByLevel` | `2, 4, 6` | Traps you can lift per sneak at levels 1, 2 and 3. |
 
 ### Safe House
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Safe House" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/3-safe-house.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -102,6 +126,10 @@ Stealth leading Axes makes the Cleaving Shade.
 
 ### Ambush Cleave
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ambush Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/1-ambush-cleave.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 An unseen axe hit spreads its Assassinate damage to the creatures in the Cleave cone in front of you, not only the one you struck.
@@ -115,6 +143,10 @@ An unseen axe hit spreads its Assassinate damage to the creatures in the Cleave 
 | `coneDot` | `0.3` | How wide the cone is, as the lowest facing dot a creature may sit at; 0 is a half circle. |
 
 ### Armed Decoy
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Armed Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-armed-decoy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 2 s, 1.5 s, 1 s at levels 1, 2 and 3.
 
@@ -130,6 +162,10 @@ While you hold an axe, hunters that strike your Shadow Decoy take a Cleave hit b
 | `sunderTicks` | `120` | How long the Sunder stacks last, in ticks. |
 
 ### Quiet Woodcutter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quiet Woodcutter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-quiet-woodcutter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -147,6 +183,10 @@ Stealth leading Blocking makes the Shielded Shade.
 
 ### Shielded Decoy
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shielded Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/1-shielded-decoy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your Shadow Decoy raises your shield. Arrows that hit it fly back at their shooters, and melee hits it takes build counter stacks that your next melee hit spends as extra damage.
@@ -163,6 +203,10 @@ Your Shadow Decoy raises your shield. Arrows that hit it fly back at their shoot
 
 ### Smoke Wall
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Smoke Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-smoke-wall.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Smoke Pellet cloud you throw works as a Shield Wall for anyone behind it. Arrows that pass through the smoke lose most of their bite.
@@ -174,6 +218,10 @@ A Smoke Pellet cloud you throw works as a Shield Wall for anyone behind it. Arro
 | `maxWalls` | `64` | Most smoke walls standing at once across the server. |
 
 ### Vanish Guard
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Vanish Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/3-vanish-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
@@ -190,6 +238,10 @@ Stealth leading Brewing makes the Distilled Shade.
 
 ### Coated Ambush
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Coated Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/1-coated-ambush.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
 An unseen hit uses one harmful potion from your off hand on the target, at a longer duration. Poison, Weakness, Slowness and the Bottled brews all work.
@@ -200,6 +252,10 @@ An unseen hit uses one harmful potion from your off hand on the target, at a lon
 | `durationScaleByLevel` | `1.5, 2, 3` | How many times the potion's duration the target gets at levels 1, 2 and 3. |
 
 ### Laced Smoke
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Laced Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-laced-smoke.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -212,6 +268,10 @@ A Smoke Pellet thrown with a lingering potion in your other hand mixes the potio
 | `maxTargets` | `32` | Most creatures dosed on each pulse. |
 
 ### Umbral Refill
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Umbral Refill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-umbral-refill.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -227,6 +287,10 @@ A crouched kill tops up the good potion effects you have active, up to the time 
 Stealth leading Chronos makes the Timeless Shade.
 
 ### Still Shadows
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Still Shadows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/1-still-shadows.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -245,6 +309,10 @@ While Shadowmeld hides you, mobs near you move slower. At level 3 projectiles ne
 
 ### Retracing Decoy
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Retracing Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/2-retracing-decoy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Your Shadow Decoy walks back along the path you took in the last few seconds, as Rewind would replay it, so the hunters follow it away from you.
@@ -257,6 +325,10 @@ Your Shadow Decoy walks back along the path you took in the last few seconds, as
 | `stepTicks` | `5` | Ticks the decoy spends on each recorded point. |
 
 ### Felt Before
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Felt Before" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -274,6 +346,10 @@ Stealth leading Crafting makes the Forged Shade.
 
 ### Quiet Disassembly
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quiet Disassembly" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/1-quiet-disassembly.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 An unseen hit can take apart the mob's held crossbow, axe or sword: part of its materials falls into your inventory, and the mob fights barehanded.
@@ -285,6 +361,10 @@ An unseen hit can take apart the mob's held crossbow, axe or sword: part of its 
 | `yieldByLevel` | `0.25, 0.4, 0.5` | Share of the weapon's materials you get at levels 1, 2 and 3. |
 
 ### Snatch and Pack
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Snatch and Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/2-snatch-and-pack.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -298,6 +378,10 @@ Item Snatch packs what it pulls in: when it brings your count of a compactable i
 | `pulseMillis` | `500` | Time between two packing checks while you sneak, in milliseconds. |
 
 ### Stolen Pattern
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stolen Pattern" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/3-stolen-pattern.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -315,6 +399,10 @@ Stealth leading Discovery makes the Wayfaring Shade.
 
 ### Shadow Survey
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shadow Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-discovery/1-shadow-survey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While Shadowmeld hides you, chests and spawners around you glow for you through walls, and from level 2 creatures do too.
@@ -330,6 +418,10 @@ While Shadowmeld hides you, chests and spawners around you glow for you through 
 
 ### Relic Pilfer
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Relic Pilfer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-discovery/2-relic-pilfer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 An unseen hit can lift a relic from the mob: a head, a pottery sherd or a trim template, worth Discovery XP through Relic Appraiser when you look it over. Once per mob.
@@ -340,6 +432,10 @@ An unseen hit can lift a relic from the mob: a head, a pottery sherd or a trim t
 | `chanceByLevel` | `0.05, 0.1, 0.15` | Chance an unseen hit lifts a relic at levels 1, 2 and 3. |
 
 ### Stone Ghost
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stone Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-discovery/3-stone-ghost.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -358,6 +454,10 @@ Stealth leading Enchanting makes the Runic Shade.
 
 ### Lifted Enchant
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lifted Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/1-lifted-enchant.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 An unseen hit on a mob wearing or holding enchanted gear lifts its highest enchantment onto a book in your inventory, and the mob's item loses it. Once per mob.
@@ -368,6 +468,10 @@ An unseen hit on a mob wearing or holding enchanted gear lifts its highest encha
 | `levelsLostByLevel` | `1, 0, 0` | Enchantment levels lost on the way to the book at levels 1, 2 and 3. |
 
 ### Thorny Double
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Thorny Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/2-thorny-double.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 0.5 s.
 
@@ -383,6 +487,10 @@ Mobs that strike your Shadow Decoy take the Thorns on your armor, and from level
 | `fireTicksPerLevel` | `80` | Burn time per Fire Aspect level, in ticks. |
 
 ### Enchanted Snatch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Enchanted Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/3-enchanted-snatch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -402,6 +510,10 @@ Stealth leading Excavation makes the Earthen Shade.
 
 ### Dust Cloud
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Dust Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-excavation/1-dust-cloud.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Sneak with dirt, sand, gravel or other soft ground in hand and no gunpowder to throw it as a Smoke Pellet. The cloud is smaller but blinds longer.
@@ -415,6 +527,10 @@ Sneak with dirt, sand, gravel or other soft ground in hand and no gunpowder to t
 
 ### Mound Decoy
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mound Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-excavation/2-mound-decoy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Leave a Shadow Decoy with dirt, sand, gravel or other soft ground in your main hand and the decoy is packed from it, standing longer. The block is used up.
@@ -425,6 +541,10 @@ Leave a Shadow Decoy with dirt, sand, gravel or other soft ground in your main h
 | `lifetimeByLevel` | `1.5, 2, 2.5` | How many times Phantom Decoy's lifetime a packed decoy stands, at levels 1, 2 and 3. |
 
 ### Sounding Steps
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sounding Steps" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-excavation/3-sounding-steps.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -443,6 +563,10 @@ While you sneak, Trap Sense also outlines the ore around you that Seismic Ping w
 Stealth leading Golemancy makes the Clockwork Shade.
 
 ### Golem Double
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/1-golem-double.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -472,6 +596,10 @@ When your inventory is full, Item Snatch sends what it grabs to your nearest Gat
 
 ### Flanking Assassin
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Flanking Assassin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/3-flanking-assassin.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 A creature busy fighting your golem stops watching you. After a moment it counts as unaware for Death Mark.
@@ -489,6 +617,10 @@ Stealth leading Herbalism makes the Verdant Shade.
 
 ### Hedge Hide
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hedge Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/1-hedge-hide.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While you sneak in tall grass, crops or flowers, creatures that are not close cannot target you, even when they watch. From level 2 the cover also pulls crop drops to you and sows their seeds on empty farmland.
@@ -505,6 +637,10 @@ While you sneak in tall grass, crops or flowers, creatures that are not close ca
 
 ### Scarecrow Decoy
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scarecrow Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-scarecrow-decoy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Shadow Decoy left on farmland stands longer and pulses growth on the crops around it.
@@ -518,6 +654,10 @@ A Shadow Decoy left on farmland stands longer and pulses growth on the crops aro
 | `growChance` | `0.2` | Chance that each crop in range grows one stage on a pulse. |
 
 ### Hidden Forage
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hidden Forage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-hidden-forage.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -534,6 +674,10 @@ Stealth leading Hunter makes the Feral Shade.
 
 ### Stalker's Ramp
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stalker&#x27;s Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/1-stalkers-ramp.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 An unseen hit starts a Predator Focus ramp on the target part way up and opens a Blood Trail on it, so the chase after an ambush hits hard from the first swing.
@@ -549,6 +693,10 @@ An unseen hit starts a Predator Focus ramp on the target part way up and opens a
 
 ### Decoy Instinct
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Decoy Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-decoy-instinct.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 When a mob attacks your Shadow Decoy, you get Hunter's Strength as if the hit were yours, once per decoy.
@@ -561,6 +709,10 @@ When a mob attacks your Shadow Decoy, you get Hunter's Strength as if the hit we
 | `maxRememberedDecoys` | `1024` | Decoys remembered as already struck before the record is cleared. |
 
 ### Snare Ambush
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Snare Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/3-snare-ambush.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -579,6 +731,10 @@ Stealth leading Kinetics makes the Kinetic Shade.
 
 ### Low Glide
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Low Glide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/1-low-glide.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Dropping into a crouch out of a Surface Skate sprint keeps you sliding instead of braking. From level 2 mobs cannot target you while you slide crouched.
@@ -593,6 +749,10 @@ Dropping into a crouch out of a Surface Skate sprint keeps you sliding instead o
 
 ### Pinned Pockets
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pinned Pockets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/2-pinned-pockets.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A mob held by your Impale Pin can have its pockets picked as Cutpurse does, even if it has seen you. Once per mob.
@@ -606,6 +766,10 @@ A mob held by your Impale Pin can have its pockets picked as Cutpurse does, even
 | `lootQuality` | `1` | Loot luck used when rolling stolen loot. |
 
 ### Grounded Ghost
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grounded Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/3-grounded-ghost.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -623,6 +787,10 @@ Stealth leading Nether makes the Infernal Shade.
 
 ### Ember Pellet
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ember Pellet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-nether/1-ember-pellet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Smoke Pellet clouds in the Nether or near fire burn: mobs inside catch fire and go blind, and you get Fire Resistance while inside.
@@ -637,6 +805,10 @@ Smoke Pellet clouds in the Nether or near fire burn: mobs inside catch fire and 
 
 ### Lava Snatch
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lava Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-nether/2-lava-snatch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While you sneak, Item Snatch pulls drops out of lava and fire before they burn.
@@ -649,6 +821,10 @@ While you sneak, Item Snatch pulls drops out of lava and fire before they burn.
 | `pulseMillis` | `150` | Time between two pulls while you sneak, in milliseconds. |
 
 ### Crouched Ember
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Crouched Ember" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-nether/3-crouched-ember.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -665,6 +841,10 @@ Stealth leading Pickaxes makes the Deep Shade.
 
 ### Burglar's Pick
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Burglar&#x27;s Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-pickaxe/1-burglars-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Mine a trap that Trap Sense shows you, sneaking with a pickaxe, and it drops as an item without going off: tripwires and pressure plates, then empty trapped chests, then sculk sensors and shriekers.
@@ -677,6 +857,10 @@ Mine a trap that Trap Sense shows you, sneaking with a pickaxe, and it drops as 
 
 ### Sneak Rations
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sneak Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-pickaxe/2-sneak-rations.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Each ore you mine while crouched gives back a little hunger, as a crouched kill would.
@@ -687,6 +871,10 @@ Each ore you mine while crouched gives back a little hunger, as a crouched kill 
 | `foodPerOreByLevel` | `0.5, 1, 1.5` | Hunger points given back per ore mined crouched at levels 1, 2 and 3; halves add up. |
 
 ### Hidey Hole
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hidey Hole" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-pickaxe/3-hidey-hole.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 40 s, 30 s, 20 s at levels 1, 2 and 3.
 
@@ -706,6 +894,10 @@ Stealth leading Ranged makes the Far-Sighted Shade.
 
 ### Decoy Archer
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Decoy Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/1-decoy-archer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your Shadow Decoy shoots arrows from your inventory at the mobs it draws, as your own shots. Arrows it misses come back to you.
@@ -719,6 +911,10 @@ Your Shadow Decoy shoots arrows from your inventory at the mobs it draws, as you
 | `arrowSpeed` | `2.5` | Arrow speed in blocks per tick. |
 
 ### Smoke Arrow
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Smoke Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/2-smoke-arrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -763,6 +959,10 @@ Soon after a blink, right-click a creature that cannot see you with an empty han
 
 ### Pearl Decoy
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pearl Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/2-pearl-decoy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Throw a plain pearl while your Shadow Decoy stands and the decoy goes where the pearl lands instead of you, as Ender Taglock sends a tagged mob. The hunters follow it. Once per decoy.
@@ -775,6 +975,10 @@ Throw a plain pearl while your Shadow Decoy stands and the decoy goes where the 
 | `maxRememberedDecoys` | `1024` | Decoys remembered as already sent before the record is cleared. |
 
 ### Quiet Spoils
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quiet Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/3-quiet-spoils.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -793,6 +997,10 @@ Stealth leading Seaborne makes the Tidal Shade.
 
 ### Below the Surface
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Below the Surface" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/1-below-the-surface.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Sneaking in water hides you even from mobs looking at you. At level 3 guardians and drowned cannot target you at all while you stay down.
@@ -807,6 +1015,10 @@ Sneaking in water hides you even from mobs looking at you. At level 3 guardians 
 
 ### Held Breath
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Held Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/2-held-breath.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A kill you make while crouched underwater gives back air as well as hunger.
@@ -817,6 +1029,10 @@ A kill you make while crouched underwater gives back air as well as hunger.
 | `bubblesByLevel` | `3, 5, 8` | Air bubbles given back per crouched kill underwater at levels 1, 2 and 3; a full bar is 10. |
 
 ### Bait Decoy
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bait Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/3-bait-decoy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -848,6 +1064,10 @@ While you sneak and no other mob hunts you, a melee hit you take is partly parri
 
 ### Decoy Blade
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Decoy Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/2-decoy-blade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While you hold a sword, mobs that swing at your Shadow Decoy are cut back with a Bloody Blade bleed.
@@ -860,6 +1080,10 @@ While you hold a sword, mobs that swing at your Shadow Decoy are cut back with a
 | `bleedMillis` | `3000` | How long the bleed lasts, in milliseconds. |
 
 ### Silent Lunge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Silent Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/3-silent-lunge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -879,6 +1103,10 @@ Stealth leading Taming makes the Wild Shade.
 
 ### Silent Pack
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Silent Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/1-silent-pack.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While you are invisible or sneaking unseen, your pets near you cannot be targeted either, and a pet's first bite on a mob that was not after it deals Assassinate damage.
@@ -893,6 +1121,10 @@ While you are invisible or sneaking unseen, your pets near you cannot be targete
 
 ### Pack Swap
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/2-pack-swap.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 1 s.
 
 With no decoy standing, press the swap hands key while sneaking to trade places with your nearest pet, as Decoy Swap does with a decoy.
@@ -903,6 +1135,10 @@ With no decoy standing, press the swap hands key while sneaking to trade places 
 | `rangeByLevel` | `16, 24, 32` | Reach in blocks of the pet you can swap with at levels 1, 2 and 3. |
 
 ### Den Meal
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Den Meal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/3-den-meal.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -921,6 +1157,10 @@ Stealth leading TragOul makes the Sanguine Shade.
 
 ### Silent Harvest
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Silent Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/1-silent-harvest.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A mob you kill with an unseen hit rises as a Skeletal Servant for a short time, no bones needed.
@@ -935,6 +1175,10 @@ A mob you kill with an unseen hit rises as a Skeletal Servant for a short time, 
 
 ### Umbral Blood
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Umbral Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/2-umbral-blood.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A crouched kill also puts blood into your Crimson Tide reservoir.
@@ -945,6 +1189,10 @@ A crouched kill also puts blood into your Crimson Tide reservoir.
 | `heartsByLevel` | `1, 1.5, 2` | Hearts of blood stored per crouched kill at levels 1, 2 and 3. |
 
 ### Plague Smoke
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Plague Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/3-plague-smoke.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -962,6 +1210,10 @@ Stealth leading Unarmed makes the Iron-Fisted Shade.
 
 ### Silent Chokehold
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Silent Chokehold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/1-silent-chokehold.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 An unseen bare hand hit is a chokehold: it strikes with Assassinate's multiplier on your Unarmed fist damage, and makes no sound, so Shadowmeld holds.
@@ -974,6 +1226,10 @@ An unseen bare hand hit is a chokehold: it strikes with Assassinate's multiplier
 
 ### Swinging Decoy
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Swinging Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/2-swinging-decoy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 2 s.
 
 While your hands are free, hunters that strike your Shadow Decoy take a share of your fist damage.
@@ -984,6 +1240,10 @@ While your hands are free, hunters that strike your Shadow Decoy take a share of
 | `fistShareByLevel` | `0.25, 0.4, 0.5` | Share of your fist damage dealt back at levels 1, 2 and 3. |
 
 ### Quiet Recovery
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quiet Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/3-quiet-recovery.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

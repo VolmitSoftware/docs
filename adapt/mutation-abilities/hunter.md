@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Hunter"
 description: "The abilities of every mutation Hunter leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Hunter leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Hunter is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Hunter leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Hunter is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/hunter/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/hunter/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/hunter/adapt/<partner>
 Hunter leading Agility makes the Fleet Predator.
 
 ### Startle Leap
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Startle Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/1-startle-leap.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -43,6 +47,10 @@ A kill made at Slipstream's top running speed counts as a clean trophy kill, and
 
 ### Ghost Slide
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ghost Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/3-ghost-slide.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
 While Vanishing Step keeps you invisible, a Slipstream slide carries you further, and every mob you slide past loses track of you.
@@ -60,6 +68,10 @@ Hunter leading Architect makes the Stonewrought Predator.
 
 ### Sudden Blind
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sudden Blind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/1-sudden-blind.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
 When a mob hits you, a short wall of tinted glass rises between you and fades after a few seconds. Killing that mob while the wall stands counts as a clean trophy kill.
@@ -71,6 +83,10 @@ When a mob hits you, a short wall of tinted glass rises between you and fades af
 | `lastsTicksByLevel` | `60, 80, 100` | How long the wall stands at levels 1, 2 and 3, in ticks. |
 
 ### Chalked Trail
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Chalked Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-chalked-trail.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -84,6 +100,10 @@ Your blood trail is chalked on the ground as marks only you see, so it stays rea
 | `maxMarks` | `48` | Most chalk marks one player has down at once. |
 
 ### Home Ground
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Home Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/3-home-ground.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -102,6 +122,10 @@ Hunter leading Axes makes the Cleaving Predator.
 
 ### Wounded Swing
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wounded Swing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/1-wounded-swing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While you are hurt, Blood Frenzy's low-health boost reaches Sundering Cleave's side hits, and its cone widens as your health falls.
@@ -115,6 +139,10 @@ While you are hurt, Blood Frenzy's low-health boost reaches Sundering Cleave's s
 
 ### Bark Mend
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bark Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/2-bark-mend.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 Taking a hit spends one Bark Hide layer to make Blood Frenzy's regeneration run longer.
@@ -125,6 +153,10 @@ Taking a hit spends one Bark Hide layer to make Blood Frenzy's regeneration run 
 | `extraTicksByLevel` | `20, 40, 60` | Regeneration ticks added per spent layer at levels 1, 2 and 3. |
 
 ### Big Game Sunder
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Big Game Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/3-big-game-sunder.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -141,6 +173,10 @@ Hunter leading Blocking makes the Shielded Predator.
 
 ### Cornered Quarry
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cornered Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/1-cornered-quarry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 When a mob on your blood trail turns to fight, some of its melee hits from the front are stopped by the shield in your off hand without raising it. Each one stopped adds an Apex Predator stack on that mob.
@@ -151,6 +187,10 @@ When a mob on your blood trail turns to fight, some of its melee hits from the f
 | `stopChanceByLevel` | `0.333, 0.5, 0.667` | Chance a front melee hit from a trailed mob is stopped at levels 1, 2 and 3. |
 
 ### Tusk Guard
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tusk Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/2-tusk-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -163,6 +203,10 @@ With Apex Predator, blocking a ravager, warden, iron golem or other big game tak
 | `windowMillis` | `250` | How long after the blocked hit knockback and wear are cut, in milliseconds. |
 
 ### Trail Return
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trail Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-trail-return.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -180,6 +224,10 @@ Hunter leading Brewing makes the Distilled Predator.
 
 ### Trophy Reagents
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trophy Reagents" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/1-trophy-reagents.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Clean trophy kills can drop that species' brewing ingredient: spider eyes, blaze powder, ghast tears, rabbit feet, phantom membranes, magma cream. At the top level, big game drops two.
@@ -192,6 +240,10 @@ Clean trophy kills can drop that species' brewing ingredient: spider eyes, blaze
 
 ### Reflex Swig
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Reflex Swig" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/2-reflex-swig.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
 A hit that drops you below half health makes you drink the first healing or regeneration potion in your hotbar, without stopping to do it.
@@ -202,6 +254,10 @@ A hit that drops you below half health makes you drink the first healing or rege
 | `healthFraction` | `0.5` | Share of your health a hit must drop you below. |
 
 ### Blooded Vial
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blooded Vial" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/3-blooded-vial.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -219,6 +275,10 @@ Hunter leading Chronos makes the Timeless Predator.
 
 ### Patient Predator
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Patient Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/1-patient-predator.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Apex Predator's ramp no longer resets when you break off or switch targets: each mob keeps its own stacks for a while, so you can back away, heal and return to the same ramp.
@@ -231,6 +291,10 @@ Apex Predator's ramp no longer resets when you break off or switch targets: each
 
 ### Hunted Mark
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hunted Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/2-hunted-mark.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 90 s, 70 s, 50 s at levels 1, 2 and 3.
 
 A hit that drops you below half health marks where you stood just before it, so your next Second Chance rewind takes you back there with the health you had.
@@ -242,6 +306,10 @@ A hit that drops you below half health marks where you stood just before it, so 
 | `markMillis` | `30000` | How long the mark waits for your rewind, in milliseconds. |
 
 ### Clean Hour
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Clean Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/3-clean-hour.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -258,6 +326,10 @@ Every clean trophy kill adds stored time to the Time Lord bottle you carry; big 
 Hunter leading Crafting makes the Forged Predator.
 
 ### Field Dressing
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Field Dressing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/1-field-dressing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -282,6 +354,10 @@ Hunter's Luck from a hit also raises your Masterwork rolls for a while: gear you
 
 ### Honed Focus
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Honed Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/3-honed-focus.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Apex Predator's ramp climbs past its cap with a Masterwork weapon in your hand, one step for each share of Masterwork durability it carries.
@@ -297,6 +373,10 @@ Apex Predator's ramp climbs past its cap with a Masterwork weapon in your hand, 
 Hunter leading Discovery makes the Wayfaring Predator.
 
 ### Big Game Compass
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Big Game Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -322,6 +402,10 @@ The first kill of each species you note with Explorer's Luck counts as a clean S
 
 ### Snare Alarm
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Snare Alarm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/3-snare-alarm.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 When one of your snares catches a mob, Omniscience shows its direction and distance for a while.
@@ -338,6 +422,10 @@ Hunter leading Enchanting makes the Runic Predator.
 
 ### Enchanted Quarry
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Enchanted Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/1-enchanted-quarry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Killing a mob on your blood trail that wears enchanted gear can drop one of its enchantments as a book, as Arcane Siphon does.
@@ -349,6 +437,10 @@ Killing a mob on your blood trail that wears enchanted gear can drop one of its 
 
 ### Trophy Tome
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trophy Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/2-trophy-tome.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A clean kill of big game can leave an enchanted book made for that kind of quarry: Smite for the undead, Bane of Arthropods for spiders, Impaling for sea beasts, Sharpness for the rest.
@@ -359,6 +451,10 @@ A clean kill of big game can leave an enchanted book made for that kind of quarr
 | `chanceByLevel` | `0.2, 0.35, 0.5` | Chance of the book at levels 1, 2 and 3. |
 
 ### Rune Trail
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rune Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/3-rune-trail.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -376,6 +472,10 @@ Hunter leading Excavation makes the Earthen Predator.
 
 ### Go to Ground
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Go to Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/1-go-to-ground.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 25 s, 20 s, 15 s at levels 1, 2 and 3.
 
 A hit you take on dirt, sand or gravel sinks you 2 blocks into the earth, which closes over you for a moment. Mobs lose you, and Blood Frenzy's regeneration runs faster while you are under.
@@ -388,6 +488,10 @@ A hit you take on dirt, sand or gravel sinks you 2 blocks into the earth, which 
 
 ### Ambush Shaft
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ambush Shaft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-ambush-shaft.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Hits you make from a shaft, with your head below the ground, land several Apex Predator stacks at once, and kills from there count as clean trophy kills.
@@ -399,6 +503,10 @@ Hits you make from a shaft, with your head below the ground, land several Apex P
 | `coverDepth` | `3` | How far above your head ground counts as cover, in blocks. |
 
 ### Lucky Sifting
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lucky Sifting" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-lucky-sifting.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -417,6 +525,10 @@ Hunter leading Golemancy makes the Clockwork Predator.
 
 ### Shared Instinct
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shared Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/1-shared-instinct.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 When a hit sets off Blood Frenzy or Hunter's Resistance, your golems nearby get strength, speed or resistance for part of the time.
@@ -430,6 +542,10 @@ When a hit sets off Blood Frenzy or Hunter's Resistance, your golems nearby get 
 
 ### Gatherer Spoils
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Gatherer Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/2-gatherer-spoils.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Kill drops that Items Drop to Inventory cannot fit land at your nearest Gatherer golem instead, which gathers them and carries them home.
@@ -440,6 +556,10 @@ Kill drops that Items Drop to Inventory cannot fit land at your nearest Gatherer
 | `reachByLevel` | `16, 24, 32` | How far your Gatherer golem may be at levels 1, 2 and 3, in blocks. |
 
 ### Iron Adrenaline
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Iron Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/3-iron-adrenaline.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -457,6 +577,10 @@ Hunter leading Herbalism makes the Verdant Predator.
 
 ### Swarm Call
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Swarm Call" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/1-swarm-call.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 With Wildgrowth, taking a hit while you hold a flower sends nearby bees at the attacker.
@@ -469,6 +593,10 @@ With Wildgrowth, taking a hit while you hold a flower sends nearby bees at the a
 | `flowers` | `"minecraft:dandelion", "minecraft:poppy", "minecraft:blue_orchid", "minecraft:allium", "minecraft:azure_bluet", "minecraft:red_tulip", "minecraft:orange_tulip", "minecraft:white_tulip", "minecraft:pink_tulip", "minecraft:oxeye_daisy", "minecraft:cornflower", "minecraft:lily_of_the_valley", "minecraft:torchflower", "minecraft:sunflower", "minecraft:lilac", "minecraft:rose_bush", "minecraft:peony", "minecraft:pink_petals", "minecraft:wither_rose"` | Items that count as a flower in hand. |
 
 ### Baited Snare
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Baited Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-baited-snare.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -487,6 +615,10 @@ Set a snare with wheat, seeds or carrots in your off hand and it takes one as ba
 
 ### Rooted Stand
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rooted Stand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/3-rooted-stand.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Taking a hit while you stand on farmland, grass or moss gives Hunter's Resistance one level higher and longer.
@@ -502,6 +634,10 @@ Hunter leading Kinetics makes the Kinetic Predator.
 
 ### Wounded Charge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wounded Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/1-wounded-charge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 The speed burst Blood Frenzy gives you after a hit counts as a charge: your next spear hit within 3 seconds deals part of Lancer's full charge damage.
@@ -514,6 +650,10 @@ The speed burst Blood Frenzy gives you after a hit counts as a charge: your next
 
 ### Big Game Breach
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Big Game Breach" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/2-big-game-breach.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 With Apex Predator, Comet's smash strips more armor from ravagers, wardens and other big game.
@@ -524,6 +664,10 @@ With Apex Predator, Comet's smash strips more armor from ravagers, wardens and o
 | `stripByLevel` | `1.25, 1.5, 2` | How many times Comet's armor strip big game takes at levels 1, 2 and 3. |
 
 ### Trail Lunge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trail Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/3-trail-lunge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -555,6 +699,10 @@ Lava and magma damage count as a hit for Blood Frenzy, so standing in flame keep
 
 ### Nether Trophies
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Nether Trophies" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/2-nether-trophies.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Clean kills of blazes, ghasts and wither skeletons can drop a blaze rod, ghast tear or wither skeleton skull.
@@ -565,6 +713,10 @@ Clean kills of blazes, ghasts and wither skeletons can drop a blaze rod, ghast t
 | `chanceByLevel` | `0.1, 0.2, 0.3` | Chance of the extra rare drop at levels 1, 2 and 3. |
 
 ### Ember Snare
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ember Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/3-ember-snare.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -581,6 +733,10 @@ Hunter leading Pickaxes makes the Deep Predator.
 
 ### Spawner Hunt
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spawner Hunt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/1-spawner-hunt.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Kill enough mobs from one spawner and your next pickaxe break on it drops the spawner, as Silk-Spawner does, with no Silk Touch or sneak needed.
@@ -594,6 +750,10 @@ Kill enough mobs from one spawner and your next pickaxe break on it drops the sp
 
 ### Stone Trail
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stone Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/2-stone-trail.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A wounded mob on your blood trail that hides behind rock glows for you through it, so it can still be followed.
@@ -605,6 +765,10 @@ A wounded mob on your blood trail that hides behind rock glows for you through i
 | `maxDistance` | `48` | Farthest prey that can glow through rock, in blocks. |
 
 ### Hard Hide
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hard Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
@@ -644,6 +808,10 @@ The nearest wild creature of your Tracker's Compass species glows for you far pa
 
 ### Spooked Draw
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spooked Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/2-spooked-draw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
 A hit you take puts your next arrow on edge. Shot within a few seconds, it flies faster and pins whatever it strikes.
@@ -658,6 +826,10 @@ A hit you take puts your next arrow on edge. Shot within a few seconds, it flies
 | `maxArrows` | `256` | Edged arrows in flight at once on the server. |
 
 ### Long Game
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Long Game" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/3-long-game.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -675,6 +847,10 @@ Hunter leading Rift makes the Rifted Predator.
 
 ### Pearl Yank
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pearl Yank" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/1-pearl-yank.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 A mob you wound into a blood trail is tagged while the trail lasts. Throw a plain ender pearl and it is pulled to where the pearl lands.
@@ -686,6 +862,10 @@ A mob you wound into a blood trail is tagged while the trail lasts. Throw a plai
 
 ### Hunted Blink
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hunted Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/2-hunted-blink.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A hit that sets off Blood Frenzy's speed burst also makes Phase Step's blink ready again, so the burst can end in a blink away.
@@ -696,6 +876,10 @@ A hit that sets off Blood Frenzy's speed burst also makes Phase Step's blink rea
 | `intervalMillisByLevel` | `12000, 9000, 6000` | Shortest time between two rearms at levels 1, 2 and 3, in milliseconds. |
 
 ### Pearl Snare
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pearl Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/3-pearl-snare.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -712,6 +896,10 @@ Hunter leading Seaborne makes the Tidal Predator.
 
 ### Blood in the Water
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood in the Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/1-blood-in-the-water.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 2 s.
 
 A wounded mob leaving a blood trail in water draws the sea on it: nearby dolphins and axolotls hunt it down, and it can no longer outswim you.
@@ -726,6 +914,10 @@ A wounded mob leaving a blood trail in water draws the sea on it: nearby dolphin
 
 ### Shark Burst
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shark Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/2-shark-burst.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 2 s.
 
 A hit taken while swimming throws you forward in a burst of swim speed.
@@ -738,6 +930,10 @@ A hit taken while swimming throws you forward in a burst of swim speed.
 | `burstTicks` | `40` | How long the burst keeps you gliding through water, in ticks. |
 
 ### Sea Trophies
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sea Trophies" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/3-sea-trophies.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -755,6 +951,10 @@ Hunter leading Stealth makes the Silent Predator.
 
 ### Ambush Instinct
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ambush Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 When a hit turns you invisible with Vanishing Step, mobs hunting you drop you and new ones cannot pick you up for a moment.
@@ -766,6 +966,10 @@ When a hit turns you invisible with Vanishing Step, mobs hunting you drop you an
 | `dropRadius` | `24` | How far around you hunting mobs drop you, in blocks. |
 
 ### Smoke Flight
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Smoke Flight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/2-smoke-flight.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
 
@@ -779,6 +983,10 @@ The speed burst Blood Frenzy gives you after a hit leaves a smoke cloud behind y
 | `maxClouds` | `32` | Smoke clouds on the server at once. |
 
 ### Shadow Mend
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shadow Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/3-shadow-mend.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -795,6 +1003,10 @@ Hunter leading Swords makes the Bladed Predator.
 
 ### Patient Kill
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Patient Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/1-patient-kill.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 With Duelist's Verdict, each Apex Predator stack on a target raises a finishing threshold: a sword hit that leaves it below that share of its health finishes it.
@@ -807,6 +1019,10 @@ With Duelist's Verdict, each Apex Predator stack on a target raises a finishing 
 
 ### Trail Closer
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trail Closer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/2-trail-closer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 2 s.
 
 A sprinting Lunge Strike at a creature on your blood trail lunges further and closes the gap.
@@ -818,6 +1034,10 @@ A sprinting Lunge Strike at a creature on your blood trail lunges further and cl
 | `surgePerBlock` | `0.3` | Push given per block of extra lunge. |
 
 ### Desperate Bleed
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Desperate Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/3-desperate-bleed.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -852,6 +1072,10 @@ Your pets take up your blood trail or your Tracker's Compass species on their ow
 
 ### Pack Adrenaline
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/2-pack-adrenaline.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 When a hit sets off Blood Frenzy, pets near you get speed and strength at half its length.
@@ -863,6 +1087,10 @@ When a hit sets off Blood Frenzy, pets near you get speed and strength at half i
 | `frenzyTicks` | `100` | Full length of Blood Frenzy's speed and strength for pets, in ticks; pets get half. |
 
 ### Trophy Treats
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trophy Treats" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/3-trophy-treats.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -881,6 +1109,10 @@ Hunter leading TragOul makes the Sanguine Predator.
 
 ### Bleeding Kin
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bleeding Kin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/1-bleeding-kin.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While a mob carries your blood trail, each melee hit on it also strikes the nearest mob of its kind for part of the hit.
@@ -893,6 +1125,10 @@ While a mob carries your blood trail, each melee hit on it also strikes the near
 
 ### Bleeding Snare
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bleeding Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/2-bleeding-snare.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A mob caught in your snare bleeds each second while it is held, and you heal for what it loses.
@@ -904,6 +1140,10 @@ A mob caught in your snare bleeds each second while it is held, and you heal for
 | `drains` | `4` | Seconds the snared mob bleeds, about as long as a snare holds it. |
 
 ### Trophy Bones
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trophy Bones" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/3-trophy-bones.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -920,6 +1160,10 @@ Hunter leading Unarmed makes the Iron-Fisted Predator.
 
 ### Cornered Brawler
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cornered Brawler" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/1-cornered-brawler.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Blood Frenzy's low-health boost drives your bare-hand hits, and a hit that sets off Blood Frenzy adds Unbroken Combo stacks.
@@ -932,6 +1176,10 @@ Blood Frenzy's low-health boost drives your bare-hand hits, and a hit that sets 
 
 ### Trail Pounce
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trail Pounce" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/2-trail-pounce.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A sprinting punch on a mob on your blood trail lands harder and keeps the trail going.
@@ -942,6 +1190,10 @@ A sprinting punch on a mob on your blood trail lands harder and keeps the trail 
 | `bonusByLevel` | `0.2, 0.35, 0.5` | Extra punch damage at levels 1, 2 and 3. 0.2 is 20%. |
 
 ### Clean Fist
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Clean Fist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/3-clean-fist.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

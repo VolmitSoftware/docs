@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Adapt command syntax, effects, and permission nodes"
 published: true
-date: 2026-11-28T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -28,6 +28,7 @@ Commands name skills and adaptations by id: `swords`, `rift`, `herbalism/luck`, 
 | `/adapt effects [enabled=toggle]` | `adapt.effects` | Turns the aesthetic particles and sounds of your own abilities on or off. `true`, `on`, `false` or `off` set it; omitted, it toggles. Refused while the server sets the preference |
 | `/adapt theme [tone=toggle]` | `adapt.theme` | Shows the Adapt book on light or dark paper. `light` or `dark` sets it; omitted, it switches. Refused while the server sets the preference |
 | `/adapt configure` | `adapt.configurator` | Open the configuration menu |
+| `/adapt reload` | `adapt.configurator` | Apply config and language files edited on disk. Needed when `hotload` is `false` |
 | `/adapt boost [seconds=10] [multiplier=10] [player]` | `adapt.boost` | Add a temporary player XP multiplier |
 | `/adapt global-boost [seconds=10] [multiplier=10]` | `adapt.boost.global` | Add a temporary server XP multiplier |
 | `/adapt experience <skill> [amount=10] [player]` | `adapt.cheatitem` | Give an XP orb item |
@@ -122,7 +123,7 @@ Most command permissions default to operators. `adapt.effects`, `adapt.theme`, `
 | `adapt.language.self` | Choose or reset your Adapt language; also requires `volmit.language.self` |
 | `volmit.language.self` | Shared requirement for personal language selection |
 | `adapt.gui` | Open menus by command |
-| `adapt.configurator` | Edit or restore configs, change the server language, edit language messages, and run `/adapt language update` |
+| `adapt.configurator` | Edit, reload, or restore configs, change the server language, edit language messages, and run `/adapt language update` |
 | `adapt.boost` / `adapt.boost.global` | Apply XP boosts |
 | `adapt.cheatitem` | Give XP and knowledge orbs |
 | `adapt.determine` | Set skills and adaptations |

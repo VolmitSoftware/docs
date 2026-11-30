@@ -2,7 +2,7 @@
 title: "Upgrades - Crafting"
 description: "Crafting upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,6 +14,11 @@ These upgrades are available only after you mutate Crafting (see [Mutations](/ad
 Grand Artisan and Field Workshop work through the originals they fuse, and Unmaker does for two of its three. While you hold the upgrade, each of those originals works for you at its own top level when the upgrade is at level 3, one level lower for each upgrade level below 3, and never below level 1. The originals keep their own personal controls and config keys, and any recipe a fused original unlocks stays available to you.
 
 ### Grand Artisan (`upgraded-crafting-grand-artisan`)
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grand Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-grand_artisan.ccad0e1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grand Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-grand_artisan.ccad0e1-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 3 levels · 13, 13 and 16 knowledge · Fuses Masterwork, Tinkerer and Thrifty Hands
 
@@ -37,7 +42,12 @@ Personal controls: enable switch; `reforge-lock` keeps nothing, the durability b
 
 ### Unmaker (`upgraded-crafting-unmaker`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Deconstruction, Ore Reconstruction and Compactor
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unmaker" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-unmaker.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unmaker" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-unmaker.23c3bb1-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Compactor · Fuses Deconstruction and Ore Reconstruction
 
 While you hold Unmaker, [Deconstruction](/adapt/17-skill-crafting#deconstruction-crafting-deconstruction) and [Ore Reconstruction](/adapt/17-skill-crafting#ore-reconstruction-crafting-reconstruction) work for you at all three upgrade levels. Deconstruction salvages half of a dropped item's main ingredient when you sneak-right-click it with shears. Ore Reconstruction's recipes turn eight drops and a host block back into an ore.
 
@@ -51,6 +61,11 @@ Personal controls: enable switch; `materials` limits compacting to all, minerals
 | `cooldownMillisPerLevel` | `1000` | Cooldown removed per level, in milliseconds. |
 
 ### Field Workshop (`upgraded-crafting-field-workshop`)
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Field Workshop" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-field_workshop.ccad0e1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Field Workshop" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-field_workshop.ccad0e1-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 3 levels · 15, 14 and 18 knowledge · Fuses Portable Tables, A Boutilier's Backpacks and Bulk Artisan
 

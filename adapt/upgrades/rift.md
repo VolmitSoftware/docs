@@ -2,7 +2,7 @@
 title: "Upgrades - Rift"
 description: "Rift upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -13,7 +13,12 @@ These upgrades are available only after you merge Rift into a mutated skill ([Mu
 
 ### Phase Step (`upgraded-rift-phase-step`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Rift Blink, Pearl Rebound and Rift Resistance
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Phase Step" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-phase_step.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Phase Step" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-phase_step.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Rift Blink, Pearl Rebound and Rift Resistance
 
 In Survival, pressing jump a second time in mid-air blinks you up to 36, 42 or 48 blocks along your look direction at levels 1, 2 and 3. The blink always passes through walls, snaps onto solid ground up to 5 blocks below the aimed point, and needs at least 2 blocks of travel. Each blink spends one plain ender pearl from anywhere in your inventory, or half a heart when you carry none; with half a heart or less left and no pearl, the blink fizzles. Blinks pay no Rift XP. A blink resets your fall distance and carries you forward on arrival. On arrival you gain Resistance III for 3, 4 or 5 seconds. Blinks recharge in 2.5 seconds. If no safe landing exists, the blink fizzles. Phase Step blinks set off the Rift Trigger of your mutated adaptations at most once every 4 seconds.
 
@@ -41,7 +46,12 @@ A plain ender pearl you throw bounces once off the first block it hits, steered 
 
 ### Pocket Realm (`upgraded-rift-pocket-realm`)
 
-3 levels · 15, 14 and 18 knowledge · Fuses Inflated Pocket Dimension, Void Magnet and Easy Enderchest
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pocket Realm" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-pocket_realm.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pocket Realm" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-pocket_realm.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 15, 14 and 18 knowledge · Replaces Inflated Pocket Dimension, Void Magnet and Easy Enderchest
 
 Sneak and left-click air with an empty main hand to open your ender chest anywhere, at most once per second.
 
@@ -90,7 +100,12 @@ Personal controls: Collection control (While sneaking/Automatic collection).
 
 ### Voidborn (`upgraded-rift-voidborn`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Void Skin, Rift Visage and Anti-Levitation
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Voidborn" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-voidborn.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Voidborn" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-voidborn.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Void Skin, Rift Visage and Anti-Levitation
 
 A hit that would kill you is cancelled, one plain ender pearl is spent, and you blink to a safe spot 4 to 12 blocks away, or to the world spawn if none exists. You then gain Resistance IV for 4.5, 6 or 7.5 seconds at levels 1, 2 and 3. The escape recharges in 85, 70 or 55 seconds and shares its cooldown with Void Skin. With no plain pearl or the cooldown running, the hit lands.
 

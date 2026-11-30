@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Rift"
 description: "The abilities of every mutation Rift leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Rift leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Rift is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Rift leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Rift is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/rift/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/rift/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/rift/adapt/<partner>/s
 Rift leading Agility makes the Fleet Voidwalker.
 
 ### Running Blink
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Running Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -29,6 +33,10 @@ A blink keeps your running speed instead of stopping you, and you arrive with yo
 
 ### Gate Sprint
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Gate Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-gate-sprint.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Start a Rift Gate channel at full Wind Up, after an unbroken sprint, and the channel and its Blindness end sooner.
@@ -40,6 +48,10 @@ Start a Rift Gate channel at full Wind Up, after an unbroken sprint, and the cha
 | `windUpMillis` | `3000` | Unbroken sprint that counts as full Wind Up, in milliseconds. |
 
 ### Void Kip
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Void Kip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-void-kip.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -58,6 +70,10 @@ Escaping a killing hit through Void Skin turns your next jump into a stronger Ki
 Rift leading Architect makes the Stonewrought Voidwalker.
 
 ### Landing Pad
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Landing Pad" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-landing-pad.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 5 s, 5 s, 0 s at levels 1, 2 and 3.
 
@@ -83,6 +99,10 @@ The Rift Conduit container you last closed feeds your Supply Line from anywhere 
 
 ### Panic Room
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Panic Room" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-panic-room.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 When Void Skin blinks you away from a killing hit, tinted glass walls you in where you land, giving you a few seconds to drink or eat.
@@ -97,6 +117,10 @@ When Void Skin blinks you away from a killing hit, tinted glass walls you in whe
 Rift leading Axes makes the Cleaving Voidwalker.
 
 ### Splitting Arrival
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splitting Arrival" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/1-splitting-arrival.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -116,6 +140,10 @@ With an axe in your main hand, an ender pearl or blink landing hits like Axe Gro
 
 ### Axe Anchor
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Axe Anchor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-axe-anchor.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A blink while your thrown axe is still in flight within range takes you to it and brings it back to your hand.
@@ -126,6 +154,10 @@ A blink while your thrown axe is still in flight within range takes you to it an
 | `rangeByLevel` | `12, 16, 20` | How near your thrown axe must be for the blink to go to it at levels 1, 2 and 3, in blocks. |
 
 ### Tree Taglock
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tree Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-tree-taglock.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
@@ -145,6 +177,10 @@ Rift leading Blocking makes the Shielded Voidwalker.
 
 ### Blink Bulwark
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blink Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/1-blink-bulwark.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 For a moment after a Rift Blink you block from every side, and projectiles that hit you go back to their shooters.
@@ -158,6 +194,10 @@ For a moment after a Rift Blink you block from every side, and projectiles that 
 
 ### Shield Locker
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shield Locker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-shield-locker.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 1 min, 40 s, 20 s at levels 1, 2 and 3.
 
 When your shield breaks, the next shield in your ender chest moves straight to your off hand.
@@ -167,6 +207,10 @@ When your shield breaks, the next shield in your ender chest moves straight to y
 | `cooldownMillisByLevel` | `60000, 40000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 
 ### Arrow Hoard
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Arrow Hoard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-arrow-hoard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -185,6 +229,10 @@ Rift leading Brewing makes the Distilled Voidwalker.
 
 ### Arrival Splash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Arrival Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-arrival-splash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
 With a potion in your off hand, an ender pearl landing breaks it over the arrival. Helpful effects land on you and your allies, harmful ones on the mobs around you.
@@ -195,6 +243,10 @@ With a potion in your off hand, an ender pearl landing breaks it over the arriva
 | `radiusByLevel` | `2, 3, 4` | Splash radius in blocks at levels 1, 2 and 3. |
 
 ### Void Refill
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Void Refill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-void-refill.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
@@ -221,6 +273,10 @@ Rift leading Chronos makes the Timeless Voidwalker.
 
 ### Blink Wake
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blink Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
 Each Rift Blink or pearl landing leaves a Stasis bubble where you left, freezing projectiles aimed at you and pinning the mobs that chased you.
@@ -235,6 +291,10 @@ Each Rift Blink or pearl landing leaves a Stasis bubble where you left, freezing
 
 ### Quick Gate
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quick Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-quick-gate.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Your Rift Gate channels finish sooner, as if Accelerate were running on them, so you spend less time standing exposed.
@@ -245,6 +305,10 @@ Your Rift Gate channels finish sooner, as if Accelerate were running on them, so
 | `channelShareByLevel` | `0.75, 0.6, 0.5` | Share of the Rift Gate channel kept at levels 1, 2 and 3. |
 
 ### Frozen Arrival
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Frozen Arrival" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-frozen-arrival.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -261,6 +325,10 @@ A mob you send away with Ender Taglock arrives held in time, pinned in place and
 Rift leading Crafting makes the Forged Voidwalker.
 
 ### Void Compactor
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Void Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/1-void-compactor.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 1 min, 30 s, 10 s at levels 1, 2 and 3.
 
@@ -285,6 +353,10 @@ Crafters touching the far end of a Rift Conduit craft what you send. A crafter l
 | `maxRounds` | `64` | Most one-second rounds of crafting after one delivery. |
 
 ### Void Return
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Void Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/3-void-return.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -311,6 +383,10 @@ Make a structure in your Atlas a waystone: a Rift Anchor without a block, counte
 
 ### Tagged Study
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tagged Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-tagged-study.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A creature you tag with Ender Taglock shows you its Insight readout and stays outlined for you through walls.
@@ -336,9 +412,26 @@ Your Void Magnet reaches farther inside the kinds of structures you have found.
 
 Rift leading Enchanting makes the Runic Voidwalker.
 
-No ability fills the first slot.
+### Lapis Rift
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lapis Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/1-lapis-rift.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+First slot. No cooldown.
+
+An enchanting table you use tops its lapis slot up from your ender chest through Inflated Pocket Dimension, enough for the cheapest offer at level 1 and for any offer at level 3. Lapis the table still holds when you close it comes back to your inventory, as it always does.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lapisByLevel` | `1, 2, 3` | Lapis the table is topped up to at levels 1, 2 and 3. 3 covers every offer. |
 
 ### Orb Rift
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Orb Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/2-orb-rift.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -351,6 +444,10 @@ Experience orbs near where you leave come through the rift with you when you pea
 | `maxOrbs` | `32` | Most orb entities moved by one teleport, at most 32. |
 
 ### Void Grind
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Void Grind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/3-void-grind.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -368,6 +465,10 @@ Enchanted tools and armor your armed Void Magnet reaches are ground down to expe
 Rift leading Excavation makes the Earthen Voidwalker.
 
 ### Crater Landing
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Crater Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/1-crater-landing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -395,6 +496,10 @@ A blink aimed down into soft ground digs a Burrow shaft and drops you to its bot
 | `safeFloorMargin` | `16` | Blocks above the bottom of the world the shaft always stops at. |
 
 ### Earthbound Pearl
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Earthbound Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/3-earthbound-pearl.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -434,6 +539,10 @@ Ender Taglock works on your own golems. Sneak-hit one with a plain ender pearl t
 
 ### Remote Cargo
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Remote Cargo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/3-remote-cargo.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Sneak and right-click one of your golems with a Reliquary Portkey to bind it, then use the Portkey anywhere in its world to open its cargo and take what it carries.
@@ -466,6 +575,10 @@ Each mature crop you harvest grows the chorus flowers near it one step, as force
 
 ### Seed Supply
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seed Supply" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/2-seed-supply.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 When Seed Sower runs out of seeds in a hotbar slot, Inflated Pocket Dimension refills it from your ender chest and the sowing keeps going.
@@ -476,6 +589,10 @@ When Seed Sower runs out of seeds in a hotbar slot, Inflated Pocket Dimension re
 | `seedsByLevel` | `16, 32, 64` | Most seeds one refill takes from the ender chest at levels 1, 2 and 3. |
 
 ### Chorus Escape
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Chorus Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/3-chorus-escape.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -492,6 +609,10 @@ Rift leading Hunter makes the Feral Voidwalker.
 
 ### Predator Blink
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Predator Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/1-predator-blink.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 After a blink, your next melee hit starts your Apex Predator ramp partway up. From level 2 it also starts a blood trail on that target whatever its health.
@@ -506,6 +627,10 @@ After a blink, your next melee hit starts your Apex Predator ramp partway up. Fr
 
 ### Trail Pearl
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trail Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/2-trail-pearl.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
 A pearl thrown while one of your blood trails shows lands you at the newest point of the trail instead of where it falls.
@@ -516,6 +641,10 @@ A pearl thrown while one of your blood trails shows lands you at the newest poin
 | `rangeByLevel` | `24, 32, 48` | Farthest the trail's newest point can be from where you threw, in blocks, at levels 1, 2 and 3. |
 
 ### Cornered Void
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cornered Void" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/3-cornered-void.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -534,6 +663,10 @@ Rift leading Kinetics makes the Kinetic Voidwalker.
 
 ### Arrival Shock
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Arrival Shock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/1-arrival-shock.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
 Landing from an ender pearl throws the mobs around you as Windburst does and braces you as Quake Guard does for a few seconds.
@@ -550,6 +683,10 @@ Landing from an ender pearl throws the mobs around you as Windburst does and bra
 
 ### Slingshot Blink
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Slingshot Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/2-slingshot-blink.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A blink adds your running speed to the blink's length, and you keep that speed when you come out.
@@ -563,6 +700,10 @@ A blink adds your running speed to the blink's length, and you keep that speed w
 | `maxCarriedSpeed` | `1.2` | Most level speed, in blocks per tick, kept after the blink. |
 
 ### Anchor Rift
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Anchor Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/3-anchor-rift.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -586,6 +727,10 @@ Rift leading Nether makes the Infernal Voidwalker.
 
 ### Shortcut Through Hell
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shortcut Through Hell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/1-shortcut-through-hell.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Rift Gate channel you start in the Nether takes less time, and at the top level leaves no Blindness when you arrive.
@@ -597,6 +742,10 @@ A Rift Gate channel you start in the Nether takes less time, and at the top leve
 | `noBlindnessLevel` | `3` | Level from which a Nether channel leaves no Blindness after arrival. |
 
 ### Lava Catch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lava Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/2-lava-catch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -626,6 +775,10 @@ Rift leading Pickaxes makes the Deep Voidwalker.
 
 ### Burrowing Pearl
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Burrowing Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 An ender pearl that lands on stone bores a plug into it and you arrive inside. The stone goes to your inventory.
@@ -639,6 +792,10 @@ An ender pearl that lands on stone bores a plug into it and you arrive inside. T
 
 ### Ore Taglock
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ore Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/2-ore-taglock.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 30 s, 20 s, 10 s at levels 1, 2 and 3.
 
 Sneak-hit an ore with a plain ender pearl to tag it. Throwing the pearl mines the ore with your pickaxe from afar and pulls its drops into your inventory, smelted when Autosmelt works for you.
@@ -649,6 +806,10 @@ Sneak-hit an ore with a plain ender pearl to tag it. Throwing the pearl mines th
 | `rangeByLevel` | `16, 24, 32` | Farthest a tagged ore can be when you throw the pearl, at levels 1, 2 and 3, in blocks. |
 
 ### Petrified Escape
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Petrified Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/3-petrified-escape.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -666,6 +827,10 @@ Rift leading Ranged makes the Far-Sighted Voidwalker.
 
 ### Quiver Rift
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quiver Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/1-quiver-rift.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While your Void Magnet is armed it also pulls your stuck and dropped arrows to you. Drawing a bow with no arrows on you takes some from your ender chest.
@@ -678,6 +843,10 @@ While your Void Magnet is armed it also pulls your stuck and dropped arrows to y
 | `arrowsFromEnderChest` | `16` | Arrows taken from the ender chest when you draw with none on you. |
 
 ### Blink Draw
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blink Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/2-blink-draw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -720,6 +889,10 @@ A blink underwater goes further and refills part of your air bar, and a pearl th
 
 ### Salvage Portkey
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Salvage Portkey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/2-salvage-portkey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Sneak and left-click the water with a Reliquary Portkey to bind the sunken chest or barrel you are looking at, then open it from the surface.
@@ -746,6 +919,10 @@ Rift leading Stealth makes the Silent Voidwalker.
 
 ### Ghost Wake
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ghost Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 16 s, 12 s, 8 s at levels 1, 2 and 3.
 
 A Phase Step blink leaves a Phantom Decoy where you stood, with no Smoke Pellet, and the mobs hunting you turn on it while you land somewhere else.
@@ -757,6 +934,10 @@ A Phase Step blink leaves a Phantom Decoy where you stood, with no Smoke Pellet,
 | `aggroRadius` | `12` | Reach of the decoy's pull on mobs, in blocks. |
 
 ### Hushed Magnet
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hushed Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -770,6 +951,10 @@ While your Void Magnet is armed, a silent pulse reaching a little past it pulls 
 | `maxDropsPerPulse` | `16` | Most drops one pulse pulls. |
 
 ### Void Fade
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Void Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -786,6 +971,10 @@ Rift leading Swords makes the Bladed Voidwalker.
 
 ### Through Cut
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Through Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/1-through-cut.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
 A blink that passes through creatures cuts each one with your held sword and starts a bleed.
@@ -801,6 +990,10 @@ A blink that passes through creatures cuts each one with your held sword and sta
 
 ### Parting Cut
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Parting Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/2-parting-cut.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Void Skin's escape blink leaves an after image where you stood, and it cuts the attacker once with your sword.
@@ -812,6 +1005,10 @@ Void Skin's escape blink leaves an after image where you stood, and it cuts the 
 | `reach` | `8` | Farthest the attacker can be from where you stood for the cut to reach, in blocks. |
 
 ### Bleeding Pull
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bleeding Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/3-bleeding-pull.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -830,6 +1027,10 @@ Rift leading Taming makes the Wild Voidwalker.
 
 ### Pack Step
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/1-pack-step.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A thrown ender pearl or a Rift Blink brings your nearest pets along, landing beside you.
@@ -841,9 +1042,26 @@ A thrown ender pearl or a Rift Blink brings your nearest pets along, landing bes
 | `reachByLevel` | `8, 10, 12` | Blocks from where you left within which a pet is brought, at levels 1, 2 and 3. |
 | `alreadyNearBlocks` | `4` | Blocks from your arrival within which a pet already counts as beside you and stays put. |
 
-No ability fills the second slot.
+### Void Rations
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Void Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/2-void-rations.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown.
+
+Sneak right-click one of your hurt pets with an empty hand and Inflated Pocket Dimension pulls a food it likes out of your ender chest and feeds it, healing it as Tame Regeneration does.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `healByLevel` | `4, 6, 8` | Health one bite heals at levels 1, 2 and 3. |
 
 ### Pet Anchor
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pet Anchor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -860,6 +1078,10 @@ Rift leading TragOul makes the Sanguine Voidwalker.
 
 ### Servant Gate
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Servant Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/1-servant-gate.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 When you Rift Blink or land an ender pearl, your Skeletal Servants nearby come with you and arrive around you.
@@ -872,6 +1094,10 @@ When you Rift Blink or land an ender pearl, your Skeletal Servants nearby come w
 
 ### Void Ossuary
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Void Ossuary" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 2.5 s.
 
 With no bones in your inventory, Marrow Armor reaches into your ender chest for one.
@@ -883,6 +1109,10 @@ With no bones in your inventory, Marrow Armor reaches into your ender chest for 
 | `minDamage` | `2` | Smallest hit, after armor, that spends a bone from the ender chest. |
 
 ### Banked Globes
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Banked Globes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -899,6 +1129,10 @@ Rift leading Unarmed makes the Iron-Fisted Voidwalker.
 
 ### Blink Jab
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blink Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/1-blink-jab.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
 A blink toward a mob close by ends right behind it, and your next punch within a second counts as a Sucker Punch.
@@ -913,6 +1147,10 @@ A blink toward a mob close by ends right behind it, and your next punch within a
 
 ### Phase Dodge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Phase Dodge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/2-phase-dodge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 8 s.
 
 With empty hands, a melee hit can pass through you as you phase a step aside.
@@ -924,6 +1162,10 @@ With empty hands, a melee hit can pass through you as you phase a step aside.
 | `stepBlocks` | `1.5` | How far the dodge moves you to the side, in blocks. |
 
 ### Knuckle Stash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Knuckle Stash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/3-knuckle-stash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

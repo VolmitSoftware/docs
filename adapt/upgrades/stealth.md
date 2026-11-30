@@ -2,18 +2,23 @@
 title: "Upgrades - Stealth"
 description: "Stealth upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
-These upgrades are available only after you [mutate](/adapt/35-mutations) Stealth, and they replace the original [Stealth](/adapt/29-skill-stealth) adaptations they fuse. Every Stealth mutation keeps base Stealth concealment at its top level for free, and Umbral Form builds on it. Unseen follows the Stealth detection rules: you are sneaking and the creature is not looking at you, or you are invisible, covered by an active decoy, or inside a smoke cloud.
+These upgrades are available only after you [mutate](/adapt/35-mutations) Stealth, and they replace the original [Stealth](/adapt/29-skill-stealth) adaptations listed under each one. Every Stealth mutation keeps base Stealth concealment at its top level for free, and Umbral Form builds on it. Unseen follows the Stealth detection rules: you are sneaking and the creature is not looking at you, or you are invisible, covered by an active decoy, or inside a smoke cloud.
 
 ## Upgrades
 
 ### Umbral Form (`upgraded-stealth-umbral-form`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Shadowmeld, Ghost's Armor and Sneak Speed
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Umbral Form" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Umbral Form" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Shadowmeld, Ghost's Armor and Sneak Speed
 
 While you sneak and no living creature within 16 blocks can see you, you turn invisible and sneak at full walking speed. The check runs every 250 ms, and each unseen check also adds 1, 1.5 and 2 armor points to a layer that holds up to 8, 12 and 16 points at levels 1, 2 and 3. Standing up, being seen, attacking or taking damage ends the invisibility and speed. The armor layer stays after that and builds again on your next unseen sneak. The next damage you take that armor can reduce breaks the whole layer.
 
@@ -27,7 +32,12 @@ While you sneak and no living creature within 16 blocks can see you, you turn in
 
 ### Death Mark (`upgraded-stealth-death-mark`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Assassinate and Cutpurse
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Death Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Death Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Assassinate and Cutpurse
 
 A melee hit on a mob that cannot see you kills it outright when its maximum health is 45, 60 or 75 or less at levels 1, 2 and 3. The killing blow ignores armor and every other reduction, and outright kills have a cooldown of 16, 12 and 8 seconds. Players, bosses and wardens are never killed or robbed.
 
@@ -49,7 +59,12 @@ After a Shadow Step from Phantom Decoy, your first hit within 2 seconds on the c
 
 ### Phantom Decoy (`upgraded-stealth-phantom-decoy`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Shadow Decoy, Decoy Swap and Smoke Pellet
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Phantom Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Phantom Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Shadow Decoy, Decoy Swap and Smoke Pellet
 
 Both abilities spend a Smoke Pellet. Craft 4 from a gunpowder and an ink sac; the recipe unlocks at level 1. A pellet is a firework star that does nothing for anyone without this upgrade.
 

@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Blocking"
 description: "The abilities of every mutation Blocking leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Blocking leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Blocking is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Blocking leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Blocking is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/blocking/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/blocking/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/blocking/adapt/<partne
 Blocking leading Agility makes the Fleet Bulwark.
 
 ### Shield Hop
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shield Hop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/1-shield-hop.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
@@ -33,6 +37,10 @@ A hit your raised shield stops springs you back, the way Kip-Up does after a hit
 
 ### Guarded Stride
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Guarded Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/2-guarded-stride.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A raised shield no longer slows you to a crawl. You walk at a steady pace behind it and still step up single blocks the way Vault clears fences.
@@ -44,6 +52,10 @@ A raised shield no longer slows you to a crawl. You walk at a steady pace behind
 | `extraStep` | `0.45` | Extra step height while blocking, in blocks. |
 
 ### Rush to Cover
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rush to Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/3-rush-to-cover.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 20 s, 15 s, 12 s at levels 1, 2 and 3.
 
@@ -65,6 +77,10 @@ Blocking leading Architect makes the Stonewrought Bulwark.
 
 ### Field Parapet
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Field Parapet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/1-field-parapet.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Hold Bastion Stance with a block stack in your main hand and a wall of that block rises in front of you, stopping shots and mobs. It folds back into your stack when the stance drops.
@@ -79,6 +95,10 @@ Hold Bastion Stance with a block stack in your main hand and a wall of that bloc
 
 ### Wall Slam
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wall Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/2-wall-slam.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Bulwark Bash that drives a mob into a block you placed pins it against the wall, stunned, and deals extra damage.
@@ -90,6 +110,10 @@ A Bulwark Bash that drives a mob into a block you placed pins it against the wal
 | `damageByLevel` | `2, 3, 4` | Extra bash damage against the wall at levels 1, 2 and 3. |
 
 ### Rampart Counter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rampart Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/3-rampart-counter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -108,6 +132,10 @@ Blocking leading Axes makes the Cleaving Bulwark.
 
 ### Splitting Guard
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splitting Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/1-splitting-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A hit you block while holding an axe strips armor from the attacker as a Sunder stack. A Perfect Guard parry with an axe in hand also knocks the attacker's shield out for a few seconds.
@@ -123,6 +151,10 @@ A hit you block while holding an axe strips armor from the attacker as a Sunder 
 
 ### Splitting Bash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splitting Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/2-splitting-bash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Bulwark Bash with an axe in your main hand carries through in Cleave's cone, so the creatures beside your target take part of the bash too.
@@ -136,6 +168,10 @@ Bulwark Bash with an axe in your main hand carries through in Cleave's cone, so 
 | `halfArcDegrees` | `60` | Half the cone's width in degrees, from your look. |
 
 ### Heartwood Stance
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Heartwood Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/3-heartwood-stance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -152,6 +188,10 @@ Hits you take in Bastion Stance with an axe in hand harden into Bark Hide stacks
 Blocking leading Brewing makes the Distilled Bulwark.
 
 ### Splash Catch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splash Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/1-splash-catch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 12 s, 9 s, 6 s at levels 1, 2 and 3.
 
@@ -176,6 +216,10 @@ A Perfect Guard parry gives you a short dose of the last helpful potion you dran
 
 ### Shared Draught
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shared Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/3-shared-draught.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Interposing for an ally also shares your helpful potion effects with them for a while.
@@ -192,6 +236,10 @@ Blocking leading Chronos makes the Timeless Bulwark.
 
 ### Held Volley
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Held Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/1-held-volley.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Projectiles your shield blocks stop and hang frozen in front of it. Lowering the shield releases them all back the way they came.
@@ -204,6 +252,10 @@ Projectiles your shield blocks stop and hang frozen in front of it. Lowering the
 | `holdMillis` | `10000` | Longest a volley is held before it returns on its own, in milliseconds. |
 
 ### Slowed Parry
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Slowed Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-slowed-parry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -223,6 +275,10 @@ A Perfect Guard parry on a melee hit lays Aberrant Touch on the attacker. Parry 
 
 ### Familiar Blows
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Familiar Blows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-familiar-blows.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 While you hold Bastion Stance, Deja Vu remembers the hits you block as well as the ones you take, so an attacker that breaks through deals less each time.
@@ -241,6 +297,10 @@ Blocking leading Crafting makes the Forged Bulwark.
 
 ### Riveted Guard
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Riveted Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/1-riveted-guard.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 When a blocked hit would cost your shield durability, a plank, iron nugget or ingot from your inventory can be spent instead, like a crafting repair. On a Masterwork shield each spent item also restores some durability.
@@ -253,6 +313,10 @@ When a blocked hit would cost your shield durability, a plank, iron nugget or in
 
 ### Arrow Catcher
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Arrow Catcher" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/2-arrow-catcher.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Arrows your raised shield stops are kept: they drop into your inventory instead of breaking.
@@ -263,6 +327,10 @@ Arrows your raised shield stops are kept: they drop into your inventory instead 
 | `keepChanceByLevel` | `0.333, 0.5, 1` | Chance a blocked arrow is kept at levels 1, 2 and 3. |
 
 ### Chain Fitter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Chain Fitter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/3-chain-fitter.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -279,6 +347,10 @@ Blocking leading Discovery makes the Wayfaring Bulwark.
 
 ### Known Foe
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Known Foe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/1-known-foe.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Blocking a species you have studied in Field Notes grants two Counter Guard stacks a block instead of one. Against a species at its Field Notes cap, Perfect Guard's window is longer.
@@ -293,6 +365,10 @@ Blocking a species you have studied in Field Notes grants two Counter Guard stac
 
 ### Studied Parry
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Studied Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/2-studied-parry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Each Perfect Guard parry teaches you about the species that swung. It counts toward that species' Field Notes bank as if you had killed one.
@@ -306,6 +382,10 @@ Each Perfect Guard parry teaches you about the species that swung. It counts tow
 | `fieldNotesCap` | `1.75` | Most a species bank grows from parries, Field Notes' cap at its middle level. |
 
 ### Bedrock Stance
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bedrock Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/3-bedrock-stance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -322,6 +402,10 @@ Blocking leading Enchanting makes the Runic Bulwark.
 
 ### Turned Enchant
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Turned Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/1-turned-enchant.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 When Counter Guard strikes back, it uses the attacker's own weapon enchantments: Fire Aspect burns it, Knockback throws it, and Sharpness or Power adds to the counter damage.
@@ -336,6 +420,10 @@ When Counter Guard strikes back, it uses the attacker's own weapon enchantments:
 
 ### Unbreaking Temper
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unbreaking Temper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-unbreaking-temper.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Each Unbreaking level on your shield gives blocked hits a chance to mend it.
@@ -347,6 +435,10 @@ Each Unbreaking level on your shield gives blocked hits a chance to mend it.
 | `repair` | `5` | Durability each repair mends, Tempered Guard's middle-level amount. |
 
 ### Rune Bash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rune Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/3-rune-bash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -364,6 +456,10 @@ Blocking leading Excavation makes the Earthen Bulwark.
 
 ### Earthen Rampart
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Earthen Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/1-earthen-rampart.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
 Raising your shield while standing on dirt, sand or gravel heaps up a wall of that ground in front of you. It stops shots for a few seconds, then crumbles to nothing.
@@ -377,6 +473,10 @@ Raising your shield while standing on dirt, sand or gravel heaps up a wall of th
 
 ### Sand Bash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sand Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/2-sand-bash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Bulwark Bash that lands on sand or gravel throws up a cloud of it, blinding the creatures it struck.
@@ -389,6 +489,10 @@ A Bulwark Bash that lands on sand or gravel throws up a cloud of it, blinding th
 | `maxBlinded` | `12` | Most creatures besides the target one cloud blinds. |
 
 ### Kicked Clod
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Kicked Clod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/3-kicked-clod.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 4 s.
 
@@ -405,6 +509,10 @@ Blocking leading Golemancy makes the Clockwork Bulwark.
 
 ### Iron Counter
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Iron Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/1-iron-counter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 When a parry spends your Counter Guard stacks, your nearest golem punches the attacker too, harder for each stack spent.
@@ -418,6 +526,10 @@ When a parry spends your Counter Guard stacks, your nearest golem punches the at
 
 ### Shielded Golems
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shielded Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/2-shielded-golems.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Interpose also covers your bound golems: while you block, part of the damage they take near you lands on your shield instead.
@@ -429,6 +541,10 @@ Interpose also covers your bound golems: while you block, part of the damage the
 | `rangeByLevel` | `6, 8, 10` | Blocks from you a golem is covered at levels 1, 2 and 3. |
 
 ### Hammer and Anvil
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hammer and Anvil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-hammer-and-anvil.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
 
@@ -447,6 +563,10 @@ Blocking leading Herbalism makes the Verdant Bulwark.
 
 ### Hive Guard
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hive Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/1-hive-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 6 s, 4 s, 3 s at levels 1, 2 and 3.
 
 Melee hits you block send bees from nearby at the attacker. They sting once and fly home without dying.
@@ -464,6 +584,10 @@ Melee hits you block send bees from nearby at the attacker. They sting once and 
 
 ### Sap Mending
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sap Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/2-sap-mending.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Blocked hits can mend your shield from the farm: when the repair rolls, it eats bone meal or seeds from your inventory and repairs more.
@@ -476,6 +600,10 @@ Blocked hits can mend your shield from the farm: when the repair rolls, it eats 
 | `seedRepairByLevel` | `2, 3, 4` | Durability one seed mends at levels 1, 2 and 3. |
 
 ### Shared Larder
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shared Larder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/3-shared-larder.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -494,6 +622,10 @@ Blocking leading Hunter makes the Feral Bulwark.
 
 ### Guarded Instinct
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Guarded Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/1-guarded-instinct.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
 Hits your shield stops count as hits taken for Hunter's Regen, Speed, Strength and Resistance, at reduced duration. The attacker also goes on your Blood Trail.
@@ -507,6 +639,10 @@ Hits your shield stops count as hits taken for Hunter's Regen, Speed, Strength a
 
 ### Snare Bash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Snare Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/2-snare-bash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Bulwark Bash pins the mob it strikes as if it had stepped in your Snare Line. It cannot move for a moment, and the mobs around it are still pushed back.
@@ -518,6 +654,10 @@ A Bulwark Bash pins the mob it strikes as if it had stepped in your Snare Line. 
 | `rootAmplifier` | `6` | Root strength as Snare Line's amplifier; 6 or more stops it entirely. |
 
 ### Hide Stance
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hide Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-hide-stance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
@@ -536,6 +676,10 @@ Hold Bastion Stance for 2 seconds and mobs that are not close lose track of you,
 Blocking leading Kinetics makes the Kinetic Bulwark.
 
 ### Spring Shield
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spring Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/1-spring-shield.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -564,6 +708,10 @@ Bulwark Bash gains weight from the drop, as a mace smash does. The further you f
 
 ### Catch the Fall
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Catch the Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/3-catch-the-fall.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Interpose also covers falls: a nearby ally who lands hard while you block has part of the fall taken on your shield.
@@ -580,6 +728,10 @@ Blocking leading Nether makes the Infernal Bulwark.
 
 ### Ember Guard
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ember Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/1-ember-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Ghast fireballs, blaze shots and wither skulls you block can go back at their shooter. While you burn, melee hits you block set the attacker on fire.
@@ -591,6 +743,10 @@ Ghast fireballs, blaze shots and wither skulls you block can go back at their sh
 | `burnTicksByLevel` | `40, 60, 80` | Ticks a melee attacker burns when you block it while on fire, at levels 1, 2 and 3. |
 
 ### Ash Stance
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ash Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/2-ash-stance.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -604,6 +760,10 @@ While you hold Bastion Stance, fire and lava hurt you less, and from level 2 you
 | `extraBurnTicksSpent` | `20` | Extra burn ticks spent each time burning hurts you in the stance; vanilla burns once a second. |
 
 ### Withering Bash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Withering Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/3-withering-bash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -619,6 +779,10 @@ A Bulwark Bash while you wear netherite gives the target Wither, longer for each
 Blocking leading Pickaxes makes the Deep Bulwark.
 
 ### Cobble Patch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cobble Patch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/1-cobble-patch.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -642,8 +806,13 @@ A Bulwark Bash into a stone wall instead of a creature breaks a face of stone ah
 | `faceWidthByLevel` | `1, 2, 3` | Width of the face broken at levels 1, 2 and 3. |
 | `faceHeightByLevel` | `2, 2, 3` | Height of the face broken at levels 1, 2 and 3. |
 | `shieldCooldownTicks` | `160` | Ticks the shield waits after a breach, as after a Bulwark Bash. |
+| `recentSprintMillis` | `900` | How long after sprinting a breach still counts as a sprinting one, in milliseconds. |
 
 ### Splinter Guard
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splinter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/3-splinter-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 5 s.
 
@@ -660,6 +829,10 @@ Blocking leading Ranged makes the Far-Sighted Bulwark.
 
 ### Caught Volley
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Caught Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/1-caught-volley.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Arrows your shield blocks can go into your inventory with their tipped effects kept. Your next arrow soon after a block flies as a full draw critical hit.
@@ -671,6 +844,10 @@ Arrows your shield blocks can go into your inventory with their tipped effects k
 | `critWindowMillisByLevel` | `2000, 3000, 4000` | Time after a blocked arrow your next shot is a critical hit, at levels 1, 2 and 3, in milliseconds. |
 
 ### Ricochet Mirror
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ricochet Mirror" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/2-ricochet-mirror.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -685,6 +862,10 @@ Shots you parry fly back at their shooter, pin what they hit as Pinning Shot doe
 | `pinTicks` | `30` | Ticks a struck enemy is pinned in place. |
 
 ### Read the Arc
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Read the Arc" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/3-read-the-arc.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -702,6 +883,10 @@ Blocking leading Rift makes the Rifted Bulwark.
 
 ### Rift Parry
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rift Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/1-rift-parry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 A Perfect Guard parry on a projectile blinks you to the shooter's side, facing it.
@@ -713,6 +898,10 @@ A Perfect Guard parry on a projectile blinks you to the shooter's side, facing i
 
 ### Far Interpose
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Far Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/2-far-interpose.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Interpose reaches allies through the rift. You can take a share of a hit for a wounded ally you can see well beyond the normal range.
@@ -723,6 +912,10 @@ Interpose reaches allies through the rift. You can take a share of a hit for a w
 | `extraRangeByLevel` | `4, 8, 12` | Extra blocks of Interpose reach at levels 1, 2 and 3. |
 
 ### Pearl Bulwark
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pearl Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-pearl-bulwark.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 2 min.
 
@@ -739,6 +932,10 @@ Blocking leading Seaborne makes the Tidal Bulwark.
 
 ### Breakwater
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Breakwater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/1-breakwater.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While you are wet, your raised shield sends tridents back, Drowned throws included. Hits blocked while wet add Tidal Ward absorption.
@@ -750,6 +947,10 @@ While you are wet, your raised shield sends tridents back, Drowned throws includ
 | `mostWardByLevel` | `4, 6, 8` | Most absorption gathered this way at levels 1, 2 and 3; it resets once your absorption is gone. |
 
 ### Ink Parry
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ink Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/2-ink-parry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -763,6 +964,10 @@ A Perfect Guard parry while you are wet bursts ink in the attacker's face, blind
 | `maxInked` | `12` | Most monsters besides the attacker one burst can blind. |
 
 ### Drenched Shield
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Drenched Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/3-drenched-shield.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -780,6 +985,10 @@ Blocking leading Stealth makes the Silent Bulwark.
 
 ### Hunkered Down
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hunkered Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/1-hunkered-down.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While you hold Bastion Stance, mobs that are not already hitting you lose track of you as with Silent Step, and arrows from behind can miss.
@@ -795,6 +1004,10 @@ While you hold Bastion Stance, mobs that are not already hitting you lose track 
 
 ### Parry Fade
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Parry Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/2-parry-fade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
 A Perfect Guard parry leaves a shadow where you stood and slips you a step aside. The attacker goes for the shadow instead of you.
@@ -806,6 +1019,10 @@ A Perfect Guard parry leaves a shadow where you stood and slips you a step aside
 | `decoyTicksByLevel` | `40, 60, 80` | Ticks the shadow holds the attacker at levels 1, 2 and 3. |
 
 ### Ghost Board
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ghost Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/3-ghost-board.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -824,6 +1041,10 @@ Blocking leading Swords makes the Bladed Bulwark.
 
 ### Parry Cut
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Parry Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/1-parry-cut.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
 A Perfect Guard parry with a sword in your main hand cuts the attacker at once and makes it bleed, without a swing. From level 3 the cut also hamstrings.
@@ -841,6 +1062,10 @@ A Perfect Guard parry with a sword in your main hand cuts the attacker at once a
 
 ### Interposed Mark
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Interposed Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/2-interposed-mark.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 When Interpose takes a hit for an ally, you mark the attacker. Your sword hits on it deal more for a few seconds.
@@ -852,6 +1077,10 @@ When Interpose takes a hit for an ally, you mark the attacker. Your sword hits o
 | `markMillis` | `5000` | How long a mark lasts, in milliseconds. |
 
 ### Steady Flow
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Steady Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/3-steady-flow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -886,6 +1115,10 @@ Your own pets behind your raised shield or your Planted Bulwark take no projecti
 
 ### Pet Interpose
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pet Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/2-pet-interpose.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Interpose covers your pets too: sneak while blocking and part of the damage your nearby pets take lands on your shield instead.
@@ -897,6 +1130,10 @@ Interpose covers your pets too: sneak while blocking and part of the damage your
 | `rangeByLevel` | `8, 8, 8` | Blocks from you a pet is covered at levels 1, 2 and 3. |
 
 ### Pack Counter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/3-pack-counter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -913,6 +1150,10 @@ Blocking leading TragOul makes the Sanguine Bulwark.
 
 ### Leeching Guard
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Leeching Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/1-leeching-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
 Each hit your shield blocks drains the attacker for part of Will of Pain's amount and heals you for it. Counter Guard's strikes also heal you for a share of what they deal.
@@ -926,6 +1167,10 @@ Each hit your shield blocks drains the attacker for part of Will of Pain's amoun
 
 ### Marrow Rim
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Marrow Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/2-marrow-rim.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 When a blocked hit would wear your shield, a bone from your inventory can take the wear instead, as Marrow Armor spends bones.
@@ -936,6 +1181,10 @@ When a blocked hit would wear your shield, a bone from your inventory can take t
 | `chanceByLevel` | `0.333, 0.5, 1` | Chance a bone takes the wear at levels 1, 2 and 3. |
 
 ### Final Parry
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Final Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/3-final-parry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
@@ -958,6 +1207,10 @@ Blocking leading Unarmed makes the Iron-Fisted Bulwark.
 
 ### Catch and Throw
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Catch and Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/1-catch-and-throw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Perfect Guard parry against a melee attacker grabs it with your free hand, as Grapple does. Punch or release sneak to throw it along your look, and a thrown mob that hits a wall takes your Counter Guard stacks as damage.
@@ -975,6 +1228,10 @@ A Perfect Guard parry against a melee attacker grabs it with your free hand, as 
 
 ### Bash Combo
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bash Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/2-bash-combo.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Bulwark Bash with your main hand empty opens a Combo Chain on the struck creature, so the punches after it start strong.
@@ -988,6 +1245,10 @@ A Bulwark Bash with your main hand empty opens a Combo Chain on the struck creat
 | `windowMillis` | `2000` | Time to land the next punch before the chain breaks, in milliseconds. |
 
 ### Pressure Counter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pressure Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/3-pressure-counter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

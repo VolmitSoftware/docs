@@ -2,7 +2,7 @@
 title: "Skill - Unarmed"
 description: "Unarmed XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -43,8 +43,8 @@ Sucker Punch, Unarmed Power and Glass Cannon each add a share of your bare fist,
 ### Sucker Punch (`unarmed-sucker-punch`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sucker Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-sucker-punch-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Sucker Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-sucker-punch-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Sucker Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Sucker Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 4 knowledge, then 2 per level
@@ -59,8 +59,8 @@ A sprinting punch with the main hand exactly `AIR` adds `baseDamage + levelPerce
 ### Unarmed Power (`unarmed-power`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unarmed Power" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-power-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Unarmed Power" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-power-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Unarmed Power" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/power.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Unarmed Power" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/power.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 7 levels · 6 knowledge, then 3 per level
@@ -74,8 +74,8 @@ While neither hand holds a melee tool, attack damage gains a `MULTIPLY_SCALAR_1`
 ### Glass Cannon (`unarmed-glass-cannon`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Glass Cannon" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-glass-cannon-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Glass Cannon" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-glass-cannon-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Glass Cannon" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/glass_cannon.790a1fb-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Glass Cannon" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/glass_cannon.790a1fb-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 7 levels · 6 knowledge, then 3 per level
@@ -91,8 +91,8 @@ With no armor, your fist becomes `fist * (maxDamageFactor + level * maxDamagePer
 ### Battering Charge (`unarmed-battering-charge`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Battering Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-battering-charge-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Battering Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-battering-charge-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Battering Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/battering_charge.23c3bb1-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Battering Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/battering_charge.23c3bb1-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -114,8 +114,8 @@ A sprinting hit with empty hands, or with a shield in either hand, adds flat dam
 ### Combo Chain (`unarmed-combo-chain`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Combo Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-combo-chain-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Combo Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-combo-chain-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Combo Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/combo_chain.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Combo Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/combo_chain.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 6 levels · 4 knowledge, then 3 per level
@@ -136,8 +136,8 @@ Only the main hand is checked: consecutive punches add stacks of bonus damage, a
 ### Disarm (`unarmed-disarm`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Disarm" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-disarm-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Disarm" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-disarm-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Disarm" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/disarm.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Disarm" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/disarm.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 5 knowledge, then 4 per level
@@ -157,8 +157,8 @@ A bare-hand hit can knock the target's main-hand item to the ground, or an off-h
 ### Pressure Point (`unarmed-pressure-point`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pressure Point" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-pressure-point-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Pressure Point" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-pressure-point-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Pressure Point" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/pressure_point.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Pressure Point" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/pressure_point.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 4 knowledge, then 3 per level
@@ -178,8 +178,8 @@ Bare-hand hits apply Slowness, and Weakness once it is unlocked, raising the cur
 ### Shockwave Clap (`unarmed-shockwave-clap`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shockwave Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-shockwave-clap-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Shockwave Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-shockwave-clap-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Shockwave Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/shockwave_clap.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Shockwave Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/shockwave_clap.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 6 knowledge, then 5 per level
@@ -206,8 +206,8 @@ With both hands free of tools, sneak and left-click air or a block to shove enti
 ### Iron Fists (`unarmed-iron-fists`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-iron-fists-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Iron Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-iron-fists-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Iron Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/iron_fists.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Iron Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/iron_fists.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 4 knowledge, then 3 per level
@@ -226,8 +226,8 @@ Bare-hand hits deal flat bonus damage. Punching dirt, sand, leaves, or any block
 ### Grapple (`unarmed-grapple`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grapple" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-grapple-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Grapple" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-grapple-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Grapple" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/grapple.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Grapple" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/grapple.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 6 knowledge, then 5 per level
@@ -250,8 +250,8 @@ With both hands free of tools, sneak-punch to grab a target, then punch again or
 ### Second Wind (`unarmed-second-wind`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-second-wind-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-second-wind-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/second_wind.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/second_wind.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 4 knowledge, then 3 per level
@@ -272,8 +272,8 @@ A direct bare-hand kill on a non-player mob restores hunger and saturation and s
 ### Meditation (`unarmed-meditation`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Meditation" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-meditation-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Meditation" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/unarmed-meditation-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Meditation" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/meditation.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Meditation" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/meditation.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 5 knowledge, then 4 per level

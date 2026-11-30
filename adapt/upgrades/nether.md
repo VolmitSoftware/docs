@@ -2,18 +2,23 @@
 title: "Upgrades - Nether"
 description: "Nether upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
-These upgrades are available only after you mutate Nether (see [Mutations](/adapt/35-mutations)), and they replace the [Nether](/adapt/24-skill-nether) adaptations they fuse.
+These upgrades are available only after you mutate Nether (see [Mutations](/adapt/35-mutations)), and they replace the [Nether](/adapt/24-skill-nether) adaptations listed under each one.
 
 ## Upgrades
 
 ### Hellwalker (`upgraded-nether-hellwalker`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Lava Walker, Fire Resistance, Ashwalker and Soul Strider
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hellwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Lava Walker, Fire Resistance, Ashwalker and Soul Strider
 
 - **Lava strides:** in a Nether world, standing on lava or in it up to your waist pushes you the way you face, ignoring whether you look up or down, with strength 0.6, 0.75 or 0.9 at levels 1, 2 and 3, once every 400, 300 or 200 ms. Each stride costs 1 food point and grants Fire Resistance for 5 seconds. Strides stop when your food is empty, and while you fly, glide or ride. The lava stays liquid: strides carry you across it, so stop striding and you sink.
 - **Fire:** fire and burning damage is cancelled, and magma block and campfire damage is negated and puts you out.
@@ -40,7 +45,12 @@ These upgrades are available only after you mutate Nether (see [Mutations](/adap
 
 ### Wither King (`upgraded-nether-wither-king`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Wither Skull Throw, Wither Resistance and Wither Harvest
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wither King" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-wither_king.750fa26-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wither King" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-wither_king.750fa26-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Wither Skull Throw, Wither Resistance and Wither Harvest
 
 - **Skull throw:** right-click with a wither skeleton skull in your main hand to throw a wither skull. Each throw uses one skull, pays 60 skill XP and starts a cooldown of 9, 6 or 3 seconds at levels 1, 2 and 3.
 - **Wither resistance:** each tick of Wither damage has a 60%, 80% or 100% chance to be cancelled, plus 5% for each piece of netherite armor you wear.
@@ -68,7 +78,12 @@ Personal controls: Require sneak to throw (on/off).
 
 ### Brimstone (`upgraded-nether-brimstone`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Magma Skin, Blaze Leech and Ghast Ward
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brimstone" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-brimstone.750fa26-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brimstone" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-brimstone.750fa26-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Magma Skin, Blaze Leech and Ghast Ward
 
 - **Ignite:** a creature that hits you in melee is set on fire for 4.5, 6 or 7.5 seconds at levels 1, 2 and 3, whether or not you are burning. Each ignite pays 5 skill XP when the attacker is a natural mob or a player.
 - **Fire feeding:** taking fire, burning, lava or magma block damage restores 2, 3 or 4 food points and 1 saturation and gives Regeneration I for 3, 4 or 5 seconds, or Regeneration II at level 3. Feeding happens at most once every 2, 1.6 or 1.2 seconds.

@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Axes"
 description: "The abilities of every mutation Axes leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Axes leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Axes is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Axes leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Axes is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/axes/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/axes/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/axes/adapt/<partner>/s
 Axes leading Agility makes the Fleet Reaver.
 
 ### Momentum Smash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Momentum Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/1-momentum-smash.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -33,6 +37,10 @@ Axe Ground Smash takes in the speed you brought to it. A smash landed out of a s
 
 ### Hatchet Tether
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hatchet Tether" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 14 s, 11 s, 8 s at levels 1, 2 and 3.
 
 A Throwing Axe that sticks in a block pulls you to it like an Air Dash and spends one dash charge in the air. You land with the axe back in your hand.
@@ -46,6 +54,10 @@ A Throwing Axe that sticks in a block pulls you to it like an Air Dash and spend
 | `lift` | `0.3` | Upward speed added to the pull. |
 
 ### Chase Down
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Chase Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-chase-down.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
 
@@ -78,6 +90,10 @@ Logs felled by Timberfall drop stripped; from level 2 your felled-logs choice cu
 
 ### Wrecking Throw
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wrecking Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-wrecking-throw.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Throw an axe into one of your own recent placements and it breaks that block and the matching blocks touching it, handing them back as Mason's Eraser does.
@@ -88,6 +104,10 @@ Throw an axe into one of your own recent placements and it breaks that block and
 | `extraBlocksByLevel` | `2, 4, 6` | Matching placements broken past the one hit, at levels 1, 2 and 3. |
 
 ### Felled Bridge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Felled Bridge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/3-felled-bridge.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -105,6 +125,10 @@ Axes leading Blocking makes the Shielded Reaver.
 
 ### Axe and Board
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Axe and Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/1-axe-and-board.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 With a shield in your off hand, every axe hit adds a Counter Guard stack. A Ground Smash spends all your stacks and adds damage per stack to each creature it launches.
@@ -116,6 +140,10 @@ With a shield in your off hand, every axe hit adds a Counter Guard stack. A Grou
 | `damagePerStackByLevel` | `1, 1.5, 2` | Damage each spent stack adds to every launched creature at levels 1, 2 and 3. |
 
 ### Bark Board
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bark Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/2-bark-board.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -147,6 +175,10 @@ Axes leading Brewing makes the Distilled Reaver.
 
 ### Flask Axe
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Flask Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/1-flask-axe.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Throwing Axe thrown with a splash or lingering potion in your off hand carries it and breaks it where the axe hits. One potion per throw.
@@ -160,6 +192,10 @@ A Throwing Axe thrown with a splash or lingering potion in your off hand carries
 
 ### Sap Bottling
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sap Bottling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/2-sap-bottling.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Chop logs with an empty glass bottle in your off hand and the bottle slowly fills with sap. When it is full it becomes a Bottled Absorption potion.
@@ -171,6 +207,10 @@ Chop logs with an empty glass bottle in your off hand and the bottle slowly fill
 | `absorptionTicks` | `1200` | Ticks of Absorption the sap potion gives, as Bottled Absorption does. |
 
 ### Sundered Brew
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sundered Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -188,6 +228,10 @@ Axes leading Chronos makes the Timeless Reaver.
 
 ### Hanging Moment
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hanging Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 14 s, 12 s, 10 s at levels 1, 2 and 3.
 
 Everything Axe Ground Smash launches hangs frozen at the top of its arc, as if caught in a Stasis Field, so you can cleave it before it falls.
@@ -199,6 +243,10 @@ Everything Axe Ground Smash launches hangs frozen at the top of its arc, as if c
 | `apexTicks` | `6` | Ticks after the smash the creatures reach the top of the arc. |
 
 ### Slowing Hatchet
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Slowing Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -216,6 +264,10 @@ A thrown axe lands several Aberrant Touch stacks at once, enough to root a targe
 
 ### Growth Rings
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Growth Rings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/3-growth-rings.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. Cooldown: 20 s.
 
 A hit that breaks your last Bark Hide stack defers part of the rest of that hit as Borrowed Time debt, paid back slowly.
@@ -232,6 +284,10 @@ Axes leading Crafting makes the Forged Reaver.
 
 ### Salvage Sunder
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Salvage Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Once Sunder is at its cap on an armored mob, your axe hits can knock a piece of armor off and split it into materials on the ground. Players never lose armor this way.
@@ -242,6 +298,10 @@ Once Sunder is at its cap on an armored mob, your axe hits can knock a piece of 
 | `chanceByLevel` | `0.25, 0.4, 0.55` | Chance a hit at the Sunder cap knocks a piece off, at levels 1, 2 and 3. |
 
 ### Mill Cut
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mill Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/2-mill-cut.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -255,6 +315,10 @@ Logs a Timberfall swing fells go into your inventory as planks, four to a log, a
 | `sticksPerRoll` | `2` | Sticks a lucky log adds. |
 
 ### Tinkered Edge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tinkered Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-tinkered-edge.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -272,6 +336,10 @@ Axes leading Discovery makes the Wayfaring Reaver.
 
 ### Clearing Sight
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Clearing Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/1-clearing-sight.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 30 s, 20 s, 15 s at levels 1, 2 and 3.
 
 Felling a tree with Timberfall opens the view: chests and spawners near the stump glow for you for a few seconds.
@@ -285,6 +353,10 @@ Felling a tree with Timberfall opens the view: chests and spawners near the stum
 
 ### Scout's Hatchet
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scout&#x27;s Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/2-scouts-hatchet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Throwing Axe that hits a creature reads it for you: its health, armor and where it is stay on your screen after you look away.
@@ -297,6 +369,10 @@ A Throwing Axe that hits a creature reads it for you: its health, armor and wher
 | `refreshTicks` | `10` | Ticks between readout refreshes. |
 
 ### Forest Armor
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Forest Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/3-forest-armor.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -316,6 +392,10 @@ Axes leading Enchanting makes the Runic Reaver.
 
 ### Borrowed Edge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Borrowed Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/1-borrowed-edge.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 Throw your axe with an enchanted book in your off hand and that throw carries the book's weapon enchantments, such as Fire Aspect, Knockback or Looting. The book is not used up but needs a rest between throws.
@@ -328,6 +408,10 @@ Throw your axe with an enchanted book in your off hand and that throw carries th
 
 ### Unwritten Armor
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unwritten Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/2-unwritten-armor.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Each Sunder stack you put on a target also weakens the Protection on its armor by one level while the stack lasts. Enchanted gear stops being a wall against your axe.
@@ -339,6 +423,10 @@ Each Sunder stack you put on a target also weakens the Protection on its armor b
 | `protectionCap` | `20` | Protection levels that count at most, as vanilla caps the reduction. |
 
 ### Linked Throw
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Linked Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/3-linked-throw.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -355,6 +443,10 @@ Axes leading Excavation makes the Earthen Reaver.
 
 ### Stump Puller
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stump Puller" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/1-stump-puller.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Felling a tree with Timberfall tears up the dirt and roots under the stump into your inventory. Each felled tree rolls Treasure Hunter once on the soil it lifted.
@@ -367,6 +459,10 @@ Felling a tree with Timberfall tears up the dirt and roots under the stump into 
 | `treasureChance` | `0.1` | Treasure chance used when Treasure Hunter is not registered. |
 
 ### Rooting Smash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rooting Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/2-rooting-smash.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -381,6 +477,10 @@ A Ground Smash that lands on dirt, grass, sand or mud sinks the creatures it hit
 | `sink` | `0.6` | Downward speed that drives struck creatures into the ground. |
 
 ### Spade Haft
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spade Haft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/3-spade-haft.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -399,6 +499,10 @@ Axes leading Golemancy makes the Clockwork Reaver.
 
 ### Iron Echo Slam
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Iron Echo Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/1-iron-echo-slam.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 An Axe Ground Smash makes your golems nearby slam the ground with you, damaging and launching the mobs around each of them for part of your smash's damage.
@@ -413,6 +517,10 @@ An Axe Ground Smash makes your golems nearby slam the ground with you, damaging 
 
 ### Overflow Cart
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Overflow Cart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/2-overflow-cart.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Logs and leaves that do not fit in your inventory go to your nearest Gatherer golem instead of the ground, and it carries them home.
@@ -423,6 +531,10 @@ Logs and leaves that do not fit in your inventory go to your nearest Gatherer go
 | `rangeByLevel` | `8, 12, 16` | Blocks around you the Gatherer golem is found in at levels 1, 2 and 3. |
 
 ### Bark Plating
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bark Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/3-bark-plating.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -458,6 +570,10 @@ Every natural tree Timberfall fells replants itself from a sapling you carry, an
 
 ### Leaf Litter
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Leaf Litter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/2-leaf-litter.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Leaves your axe chains through are composted on the spot into bone meal for you.
@@ -468,6 +584,10 @@ Leaves your axe chains through are composted on the spot into bone meal for you.
 | `leavesPerMealByLevel` | `16, 12, 8` | Leaves per bone meal at levels 1, 2 and 3. |
 
 ### Pollard Cut
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pollard Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/3-pollard-cut.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -486,6 +606,10 @@ Axes leading Hunter makes the Feral Reaver.
 
 ### Tracking Throw
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tracking Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/1-tracking-throw.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Throwing Axe hit starts Blood Trail on the mob at any health, and your next axe hit on it soon after lands with Predator Focus ramped up.
@@ -499,6 +623,10 @@ A Throwing Axe hit starts Blood Trail on the mob at any health, and your next ax
 
 ### Rebound Slam
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rebound Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/2-rebound-slam.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 An Axe Ground Smash landed while Hunter's Heights is on you reaches wider and hits harder.
@@ -510,6 +638,10 @@ An Axe Ground Smash landed while Hunter's Heights is on you reaches wider and hi
 | `damageByLevel` | `2, 3, 4` | Damage added to the smash at levels 1, 2 and 3. |
 
 ### Spreading Wounds
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spreading Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-spreading-wounds.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -526,6 +658,10 @@ Axes leading Kinetics makes the Kinetic Reaver.
 
 ### Bouncing Hatchet
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bouncing Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/1-bouncing-hatchet.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Throwing Axe that hits a block bounces once toward the nearest creature, and that hit throws it as Windburst does.
@@ -540,6 +676,10 @@ A Throwing Axe that hits a block bounces once toward the nearest creature, and t
 | `lift` | `0.5` | Upward part of the throw, as a share of its strength. |
 
 ### Felling Dive
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Felling Dive" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/2-felling-dive.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -556,6 +696,10 @@ With an axe in hand, holding sneak while falling dives like Meteor Cadence, and 
 | `terminalSpeed` | `3` | Fastest dive, in blocks per tick. |
 
 ### Barked Footing
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Barked Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/3-barked-footing.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -574,6 +718,10 @@ Axes leading Nether makes the Infernal Reaver.
 
 ### Stem Feller
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stem Feller" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/1-stem-feller.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A sneaking Timberfall swing at a crimson or warped stem fells the whole fungus: stems, wart blocks, shroomlights and vines. Stems add Bark Hide absorption and stack Fire Resistance up to a cap.
@@ -588,6 +736,10 @@ A sneaking Timberfall swing at a crimson or warped stem fells the whole fungus: 
 
 ### Ash Smash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ash Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/2-ash-smash.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Ground Smash on netherrack, soul sand or basalt throws up ash and embers. Mobs it launches catch fire, and off soul sand they are slowed when they land.
@@ -601,6 +753,10 @@ A Ground Smash on netherrack, soul sand or basalt throws up ash and embers. Mobs
 | `slowAmplifier` | `1` | Slowness amplifier; 0 is Slowness I. |
 
 ### Charred Bark
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Charred Bark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/3-charred-bark.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -619,6 +775,10 @@ Axes leading Pickaxes makes the Deep Reaver.
 
 ### Floor Breaker
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Floor Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/1-floor-breaker.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Ground Smash that lands on stone, deepslate or ore cracks the floor around you into your inventory, ore smelted as Autosmelt does. Each block it breaks adds a little damage to the launch.
@@ -632,6 +792,10 @@ A Ground Smash that lands on stone, deepslate or ore cracks the floor around you
 
 ### Ore Hatchet
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ore Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/2-ore-hatchet.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A thrown axe that strikes an ore block splits it out of the wall into your inventory, smelted as Autosmelt does, and from level 2 it follows the vein a short way.
@@ -642,6 +806,10 @@ A thrown axe that strikes an ore block splits it out of the wall into your inven
 | `blocksByLevel` | `1, 3, 6` | Ore blocks split per throw at levels 1, 2 and 3. |
 
 ### Quarry Swing
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quarry Swing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/3-quarry-swing.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -662,6 +830,10 @@ Axes leading Ranged makes the Far-Sighted Reaver.
 
 ### Ranger's Hatchet
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ranger&#x27;s Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/1-rangers-hatchet.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Throwing Axe flies at your Force Shot speed, and Arrow Recovery puts it back in your hand when it hits. From level 2 it pierces like your arrows, and at level 3 it bounces once off a block like Ricochet Bolt.
@@ -679,6 +851,10 @@ A Throwing Axe flies at your Force Shot speed, and Arrow Recovery puts it back i
 
 ### Recoil Throw
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Recoil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/2-recoil-throw.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Throwing an axe in midair pushes you backward as Lunge Shot does, so a jump and throw doubles as a retreat.
@@ -690,6 +866,10 @@ Throwing an axe in midair pushes you backward as Lunge Shot does, so a jump and 
 | `push` | `1` | Push in blocks per tick when Lunge Shot is not registered. |
 
 ### Felling Blow
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Felling Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/3-felling-blow.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -708,6 +888,10 @@ Axes leading Rift makes the Rifted Reaver.
 
 ### Homing Hatchet
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Homing Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/1-homing-hatchet.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A thrown axe comes back to your hand through the void when it hits, and a creature it struck is dragged toward you.
@@ -722,6 +906,10 @@ A thrown axe comes back to your hand through the void when it hits, and a creatu
 
 ### Long Chop
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Long Chop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/2-long-chop.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 2 s, 1.5 s, 1 s at levels 1, 2 and 3.
 
 Axe Chop reaches through the void: right click a log column you are looking at from a distance and its top log comes off and lands in your inventory.
@@ -733,6 +921,10 @@ Axe Chop reaches through the void: right click a log column you are looking at f
 | `columnHeight` | `32` | Most logs climbed to find the top of a column. |
 
 ### Splitting Blink
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splitting Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/3-splitting-blink.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
@@ -748,6 +940,10 @@ A Shield Splitter hit on a blocking enemy blinks it backward through the void, b
 Axes leading Seaborne makes the Tidal Reaver.
 
 ### Tidebound Axe
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tidebound Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/1-tidebound-axe.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -778,6 +974,10 @@ A Hydro Jet with an axe in hand makes your next axe hit cleave all the way aroun
 
 ### Driftwood Hide
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Driftwood Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/3-driftwood-hide.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Logs you chop in the rain or standing in water feed Tidal Ward, even during its pause after a hit, up to the ward's cap.
@@ -793,6 +993,10 @@ Axes leading Stealth makes the Silent Reaver.
 
 ### Silent Hatchet
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Silent Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/1-silent-hatchet.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Throwing Axe that hits a creature that cannot see you lands Assassinate damage. From level 2, if it kills, the axe comes straight back to your hand with its throw cooldown cleared.
@@ -807,6 +1011,10 @@ A Throwing Axe that hits a creature that cannot see you lands Assassinate damage
 
 ### Leaf Curtain
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Leaf Curtain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/2-leaf-curtain.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 20 s, 15 s, 12 s at levels 1, 2 and 3.
 
 Sneak-breaking leaves with an axe drops a curtain of leaves around you. You are hidden as inside a Smoke Pellet cloud, with no gunpowder spent.
@@ -817,6 +1025,10 @@ Sneak-breaking leaves with an axe drops a curtain of leaves around you. You are 
 | `hiddenMillisByLevel` | `2000, 3000, 4000` | How long you stay hidden at levels 1, 2 and 3, in milliseconds. |
 
 ### Blinding Splinter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blinding Splinter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/3-blinding-splinter.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
 
@@ -836,6 +1048,10 @@ Axes leading Swords makes the Bladed Reaver.
 
 ### Red Arc
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Red Arc" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/1-red-arc.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Mobs caught in your axe's Cleave cone start a Bloody Blade bleed, so one wide swing opens up a group. The extra bleeds are weaker than a sword's own.
@@ -850,6 +1066,10 @@ Mobs caught in your axe's Cleave cone start a Bloody Blade bleed, so one wide sw
 
 ### Axe Riposte
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Axe Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/2-axe-riposte.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Riposte Window arms for your axe as well as your sword. The first axe hit inside the window gets the riposte bonus and puts Sunder stacks on the target.
@@ -860,6 +1080,10 @@ Riposte Window arms for your axe as well as your sword. The first axe hit inside
 | `stacksByLevel` | `1, 2, 3` | Sunder stacks the riposte puts on at levels 1, 2 and 3. |
 
 ### Flowing Axe
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Flowing Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/3-flowing-axe.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -878,6 +1102,10 @@ Axes leading Taming makes the Wild Reaver.
 
 ### Fetch the Hatchet
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fetch the Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/1-fetch-the-hatchet.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your nearest idle wolf runs to a thrown axe and brings it back to you. A creature the axe hit is marked for your pets as with Alpha's Command, with no bone spent.
@@ -892,6 +1120,10 @@ Your nearest idle wolf runs to a thrown axe and brings it back to you. A creatur
 | `maxFetchTicks` | `100` | Longest a fetch may take, in ticks. |
 
 ### Launch and Snap
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Launch and Snap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/2-launch-and-snap.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -908,6 +1140,10 @@ Creatures your Ground Smash launches are fair game: pets within reach leap and b
 | `biteDelayTicks` | `4` | Ticks between the leap and the bite. |
 
 ### Bark Coat
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bark Coat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/3-bark-coat.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -927,6 +1163,10 @@ Axes leading TragOul makes the Sanguine Reaver.
 
 ### Blood Cleave
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/1-blood-cleave.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Each extra mob a Cleave swing hits heals you a little. A Cleave kill can fire a Corpse Lance from that body without waiting on the lance cooldown.
@@ -944,6 +1184,10 @@ Each extra mob a Cleave swing hits heals you a little. A Cleave kill can fire a 
 
 ### Grave Hatchet
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grave Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/2-grave-hatchet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Kill with a Throwing Axe and it bounces off the corpse at the nearest other hostile mob for half damage.
@@ -958,6 +1202,10 @@ Kill with a Throwing Axe and it bounces off the corpse at the nearest other host
 | `maxTracked` | `256` | Most struck mobs remembered at once. |
 
 ### Bone Bark
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bone Bark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/3-bone-bark.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -975,6 +1223,10 @@ Axes leading Unarmed makes the Iron-Fisted Reaver.
 
 ### Haft Shove
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Haft Shove" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/1-haft-shove.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Cleave's side hits shove each creature back and up the way Shockwave Clap does, and the main target can lose its weapon as from Disarm.
@@ -989,6 +1241,10 @@ Cleave's side hits shove each creature back and up the way Shockwave Clap does, 
 
 ### Empty Handed
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Empty Handed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/2-empty-handed.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 For a few seconds after you throw your axe, your bare hand hits add Sunder stacks as axe hits do.
@@ -999,6 +1255,10 @@ For a few seconds after you throw your axe, your bare hand hits add Sunder stack
 | `windowMillisByLevel` | `3000, 4000, 5000` | How long after a throw bare hand hits Sunder, at levels 1, 2 and 3, in milliseconds. |
 
 ### Bark Knuckles
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bark Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/3-bark-knuckles.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

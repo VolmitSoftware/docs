@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Ranged"
 description: "The abilities of every mutation Ranged leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Ranged leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Ranged is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Ranged leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Ranged is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/ranged/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/ranged/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -31,6 +31,10 @@ Drawing a bow in the air slows your fall, an arrow loosed in the air from at lea
 
 ### Kick Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Kick Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/2-kick-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Loose an arrow while clinging to a wall and Lunge Shot's recoil kicks you off it, away from where you aimed.
@@ -44,6 +48,10 @@ Loose an arrow while clinging to a wall and Lunge Shot's recoil kicks you off it
 | `lift` | `0.25` | Least upward speed of a kick, in blocks per tick. |
 
 ### Running Release
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Running Release" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/3-running-release.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -62,6 +70,10 @@ Ranged leading Architect makes the Stonewrought Marksman.
 
 ### Bank Shot Walls
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bank Shot Walls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/1-bank-shot-walls.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your arrows bounce off blocks you placed without losing speed, and gain damage on each bounce. A wall you built becomes a backboard for shots around corners.
@@ -74,6 +86,10 @@ Your arrows bounce off blocks you placed without losing speed, and gain damage o
 
 ### Nailed Down
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Nailed Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/2-nailed-down.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Pinning Shot hit on a creature standing against a block you placed nails it to the wall. It cannot move at all for a moment.
@@ -85,6 +101,10 @@ A Pinning Shot hit on a creature standing against a block you placed nails it to
 | `perTargetTicksByLevel` | `200, 160, 120` | Ticks before the same creature can be nailed again at levels 1, 2 and 3. |
 
 ### Ladder Arrow
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ladder Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-ladder-arrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -101,6 +121,10 @@ Ranged leading Axes makes the Cleaving Marksman.
 
 ### Splitting Arrows
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splitting Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/1-splitting-arrows.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your arrows strip armor like Sunder, and an arrow into a raised shield disables it as Shield Splitter does.
@@ -116,6 +140,10 @@ Your arrows strip armor like Sunder, and an arrow into a raised shield disables 
 
 ### Cleaving Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cleaving Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/2-cleaving-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A fully drawn arrow that hits a mob splits on impact: the mobs just behind it take a share of the hit, as Cleave does for a swing.
@@ -129,6 +157,10 @@ A fully drawn arrow that hits a mob splits on impact: the mobs just behind it ta
 | `coneCosine` | `0.5` | How tightly behind the target a mob must stand, as the cosine of the cone. |
 
 ### Felling Arrow
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Felling Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/3-felling-arrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
@@ -146,6 +178,10 @@ Ranged leading Blocking makes the Shielded Marksman.
 
 ### Pavise Archer
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pavise Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/1-pavise-archer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Sneak still with a shield in your off hand and Bastion Stance keeps covering you while you draw. Arrows from the stance gain part of Heavy Draw's damage bonus without its speed loss.
@@ -157,6 +193,10 @@ Sneak still with a shield in your off hand and Bastion Stance keeps covering you
 | `stillSpeedSquared` | `0.0025` | Largest squared horizontal speed, in blocks per tick, that still counts as standing still. |
 
 ### Bash Shot
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bash Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/2-bash-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -170,6 +210,10 @@ An arrow loosed soon after a Bulwark Bash flies as a full draw shot, and Floater
 | `fullDrawSpeed` | `3` | Speed of a fully drawn arrow, in blocks per tick. |
 
 ### Grudge Seeker
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grudge Seeker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/3-grudge-seeker.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -189,6 +233,10 @@ Ranged leading Brewing makes the Distilled Marksman.
 
 ### Vial Arrow
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Vial Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/1-vial-arrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 With a splash or lingering potion in your off hand, fully drawn arrows carry it and break it where they land. One potion lasts a few shots.
@@ -201,6 +249,10 @@ With a splash or lingering potion in your off hand, fully drawn arrows carry it 
 | `splashRadius` | `4` | Radius of an arrow's splash, in blocks. |
 
 ### Shattering Shot
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shattering Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/2-shattering-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -215,6 +267,10 @@ Shoot a splash potion out of the air, yours or a witch's, and it bursts at that 
 | `flightTicks` | `60` | Ticks an arrow is watched for potions after it leaves the bow. |
 
 ### Lofted Dose
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lofted Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/3-lofted-dose.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -246,6 +302,10 @@ A fully drawn bow shot fires again 1.5 s later from where it left, on the same p
 
 ### Unspent Quiver
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unspent Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/2-unspent-quiver.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Rewind, Instant Recall or Second Chance returns to your quiver the arrows you shot in the seconds it took you back through.
@@ -257,6 +317,10 @@ A Rewind, Instant Recall or Second Chance returns to your quiver the arrows you 
 | `rewindWindowTicks` | `200` | Ticks of shots a rewind takes back, matching the few seconds Rewind and Second Chance rewind. |
 
 ### Slowing Pin
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Slowing Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/3-slowing-pin.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -279,6 +343,10 @@ Ranged leading Crafting makes the Forged Marksman.
 
 ### Quiver Craft
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quiver Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/1-quiver-craft.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Out of arrows, drawing your bow crafts a few from flint, sticks and feathers in your inventory. With Bulk Artisan one draw crafts more.
@@ -292,6 +360,10 @@ Out of arrows, drawing your bow crafts a few from flint, sticks and feathers in 
 
 ### Kept Tips
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Kept Tips" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/2-kept-tips.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Tipped arrows that hit a creature while you know Arrow Recovery can come back with their tip at its full length.
@@ -302,6 +374,10 @@ Tipped arrows that hit a creature while you know Arrow Recovery can come back wi
 | `keepEveryByLevel` | `4, 3, 2` | One in this many tipped arrow hits comes back with its tip, at levels 1, 2 and 3. |
 
 ### Bundled Volley
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bundled Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/3-bundled-volley.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
@@ -320,6 +396,10 @@ Ranged leading Discovery makes the Wayfaring Marksman.
 
 ### Scout Arrow
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scout Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-discovery/1-scout-arrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 1.5 s.
 
 An arrow that sticks in a block outlines chests and spawners near it for you. At level 3 it shows ores as well.
@@ -334,6 +414,10 @@ An arrow that sticks in a block outlines chests and spawners near it for you. At
 
 ### Weak Spot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Weak Spot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-discovery/2-weak-spot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Arrows hit creatures you have looked over with a drawn bow, as Insight reads them, where their armor is thin, ignoring part of it.
@@ -346,6 +430,10 @@ Arrows hit creatures you have looked over with a drawn bow, as Insight reads the
 | `lookRange` | `48` | Blocks a drawn bow reads a creature from. |
 
 ### Brush Shot
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brush Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-discovery/3-brush-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 10 s, 7 s, 4 s at levels 1, 2 and 3.
 
@@ -362,6 +450,10 @@ Ranged leading Enchanting makes the Runic Marksman.
 
 ### Disenchanting Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Disenchanting Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/1-disenchanting-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A bow kill on a mob wearing enchanted gear can knock one of its enchantments loose as a book. Kills from 20 blocks or more drop books far more often.
@@ -375,6 +467,10 @@ A bow kill on a mob wearing enchanted gear can knock one of its enchantments loo
 
 ### Ward Breaker
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ward Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/2-ward-breaker.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Piercing arrows pass through Protection as if the armor were bare. Each Protection level the target wears adds damage instead of taking it away.
@@ -385,6 +481,10 @@ Piercing arrows pass through Protection as if the armor were bare. Each Protecti
 | `damagePerLevelByLevel` | `0.5, 0.75, 1` | Damage each worn Protection level adds at levels 1, 2 and 3. |
 
 ### Reroll Shot
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Reroll Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/3-reroll-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 30 s, 20 s, 10 s at levels 1, 2 and 3.
 
@@ -403,6 +503,10 @@ Ranged leading Excavation makes the Earthen Marksman.
 
 ### Digging Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Digging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/1-digging-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 1 s, 0.5 s, 0.25 s at levels 1, 2 and 3.
 
 An arrow that hits dirt, sand, gravel or clay breaks that block into your inventory, and from level 2 some of Tunneler's neighbors too, so you can dig out a bank from a distance.
@@ -415,6 +519,10 @@ An arrow that hits dirt, sand, gravel or clay breaks that block into your invent
 
 ### Soft Landing Recovery
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Soft Landing Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/2-soft-landing-recovery.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Arrows that stick in dirt, sand, gravel or mud always come back to you, dug out and dropped in your inventory.
@@ -425,6 +533,10 @@ Arrows that stick in dirt, sand, gravel or mud always come back to you, dug out 
 | `rangeByLevel` | `16, 32, 48` | Farthest a stuck arrow may be from you, in blocks, at levels 1, 2 and 3. |
 
 ### Spray Ricochet
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spray Ricochet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/3-spray-ricochet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -445,6 +557,10 @@ Ranged leading Golemancy makes the Clockwork Marksman.
 
 ### Spotter Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spotter Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/1-spotter-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your arrows seek the mob your nearest golem is fighting, as Heartseeker does, with no lock needed. Your arrows never hit your golems.
@@ -460,6 +576,10 @@ Your arrows seek the mob your nearest golem is fighting, as Heartseeker does, wi
 
 ### Golem Ricochet
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Ricochet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/2-golem-ricochet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Your arrow can bounce off one of your iron golems toward the mob it is fighting, as Ricochet Bolt bounces, with a bounce bonus.
@@ -472,6 +592,10 @@ Your arrow can bounce off one of your iron golems toward the mob it is fighting,
 | `leastSpeed` | `1.5` | Least speed of a bounced arrow, in blocks per tick. |
 
 ### Avenging Shot
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Avenging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/3-avenging-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -489,6 +613,10 @@ Ranged leading Herbalism makes the Verdant Marksman.
 
 ### Bramble Arrow
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bramble Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/1-bramble-arrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 An arrow that sticks in grass, dirt or farmland plants a sweet berry bush there, using one sweet berry from your inventory. Mobs caught in it are slowed and hurt as by any bush.
@@ -499,6 +627,10 @@ An arrow that sticks in grass, dirt or farmland plants a sweet berry bush there,
 | `bushAgeByLevel` | `1, 2, 3` | Age the bush is planted at, at levels 1, 2 and 3. |
 
 ### Pollen Arrow
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pollen Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-pollen-arrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
@@ -511,6 +643,10 @@ An arrow fired with a flower in your off hand bursts in pollen where it lands, g
 | `stages` | `1` | Growth stages each crop gains. |
 
 ### Scarecrow Stance
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scarecrow Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/3-scarecrow-stance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -526,6 +662,10 @@ Arrows you shoot while standing on farmland fly faster, so you can guard your ow
 Ranged leading Hunter makes the Feral Marksman.
 
 ### Blood Fletching
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/1-blood-fletching.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -544,6 +684,10 @@ An arrow hit that leaves a mob badly wounded starts a Stalker's Trail blood trai
 
 ### Snare Bolt
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Snare Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/2-snare-bolt.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 With a Snare Line snare in your off hand, a fully drawn arrow carries it. A mob it hits is snared in place, and a miss sets the snare where the arrow lands.
@@ -556,6 +700,10 @@ With a Snare Line snare in your off hand, a fully drawn arrow carries it. A mob 
 | `triggerRadius` | `1` | Blocks from an armed snare within which a hostile mob sets it off. |
 
 ### Steady Aim
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Steady Aim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/3-steady-aim.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -574,6 +722,10 @@ Ranged leading Kinetics makes the Kinetic Marksman.
 
 ### Plunging Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Plunging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/1-plunging-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 An arrow fired from well above its target lands like a mace smash: damage rises with the drop, and at higher levels it throws nearby mobs as Windburst does.
@@ -590,6 +742,10 @@ An arrow fired from well above its target lands like a mace smash: damage rises 
 | `maxThrown` | `8` | Most mobs one smash throws. |
 
 ### Recoil Hop
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Recoil Hop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/2-recoil-hop.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
@@ -621,6 +777,10 @@ Ranged leading Nether makes the Infernal Marksman.
 
 ### Skull Arrow
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skull Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-nether/1-skull-arrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
 With a wither skeleton skull in your off hand, a fully drawn arrow carries it and bursts as a Wither Skull Throw skull where it hits, using up the skull.
@@ -636,6 +796,10 @@ With a wither skeleton skull in your off hand, a fully drawn arrow carries it an
 
 ### Hot Ricochet
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hot Ricochet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-nether/2-hot-ricochet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Arrows bounce off netherrack, magma or basalt as Ricochet Bolt bounces, and come off the bounce burning.
@@ -647,6 +811,10 @@ Arrows bounce off netherrack, magma or basalt as Ricochet Bolt bounces, and come
 | `speedKept` | `0.8` | Share of its speed the arrow keeps off the bounce. |
 
 ### Golden Shot
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golden Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-nether/3-golden-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 10 s, 7 s, 4 s at levels 1, 2 and 3.
 
@@ -664,6 +832,10 @@ Ranged leading Pickaxes makes the Deep Marksman.
 
 ### Mining Arrow
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mining Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/1-mining-arrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 An arrow that hits stone, deepslate or ore breaks that block with the best pickaxe in your hotbar, its enchantments and Autosmelt included, once per arrow. At the top level Ricochet Bolt bounces carry it to the next block.
@@ -676,6 +848,10 @@ An arrow that hits stone, deepslate or ore breaks that block with the best picka
 
 ### Stone Recovery
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stone Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/2-stone-recovery.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Arrows that hit stone, deepslate or ore come back to you, as Arrow Recovery returns them, instead of breaking or sticking.
@@ -686,6 +862,10 @@ Arrows that hit stone, deepslate or ore come back to you, as Arrow Recovery retu
 | `returnEveryByLevel` | `3, 2, 1` | One in this many arrows that hit stone come back, at levels 1, 2 and 3. |
 
 ### Sighted Ore
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sighted Ore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/3-sighted-ore.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 1 s.
 
@@ -704,6 +884,10 @@ Ranged leading Rift makes the Rifted Marksman.
 
 ### Arrow Pearl
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Arrow Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/1-arrow-pearl.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3.
 
 Shoot a bow with an ender pearl in your off hand and the pearl rides the arrow: you teleport to where it lands and the pearl is spent. Force Shot carries you farther than a throw.
@@ -714,6 +898,10 @@ Shoot a bow with an ender pearl in your off hand and the pearl rides the arrow: 
 | `rangeByLevel` | `30, 45, 60` | Farthest landing, in blocks from where you shot, at levels 1, 2 and 3. |
 
 ### Rift Fetch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rift Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/2-rift-fetch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -727,6 +915,10 @@ When your inventory is full, what Fetch Shot gathers goes into your ender chest 
 | `afterFetchTicks` | `3` | Ticks after the impact before the leftovers go to the ender chest, so Fetch Shot takes its share first. |
 
 ### Anchor Shot
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Anchor Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/3-anchor-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -744,6 +936,10 @@ Ranged leading Seaborne makes the Tidal Marksman.
 
 ### Wet Fletching
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wet Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/1-wet-fletching.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Arrows you loose while wet keep more of their speed underwater. From level 2, every one that hits counts toward Storm Strike's lightning.
@@ -759,6 +955,10 @@ Arrows you loose while wet keep more of their speed underwater. From level 2, ev
 
 ### Sinker Arrows
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sinker Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/2-sinker-arrows.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Floaters works the other way underwater: a mob your arrow hits in water is dragged down instead of lifted, and cannot swim back up for a moment.
@@ -771,6 +971,10 @@ Floaters works the other way underwater: a mob your arrow hits in water is dragg
 | `dragSpeedPerRootBlock` | `0.35` | Downward speed per square root block of drag, in blocks per tick. |
 
 ### Skipping Shot
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skipping Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/3-skipping-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -791,6 +995,10 @@ Ranged leading Stealth makes the Silent Marksman.
 
 ### Silent Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Silent Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/1-silent-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 An arrow you loose while hidden hits with part of Assassinate's multiplier and does not give you away: the target and the mobs around it never learn where it came from.
@@ -806,6 +1014,10 @@ An arrow you loose while hidden hits with part of Assassinate's multiplier and d
 
 ### Trip Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trip Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/2-trip-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 An arrow into a tripwire, pressure plate or sculk sensor, the traps Trap Sense outlines, sets it off from where you stand, or from level 2 breaks it with no sound.
@@ -817,6 +1029,10 @@ An arrow into a tripwire, pressure plate or sculk sensor, the traps Trap Sense o
 | `silentBreakLevel` | `2` | Level from which the arrow breaks traps silently instead of setting them off. |
 
 ### Spotted Pin
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spotted Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
 
@@ -836,6 +1052,10 @@ Ranged leading Swords makes the Bladed Marksman.
 
 ### Barbed Arrows
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Barbed Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/1-barbed-arrows.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your arrows bleed what they hit as Bloody Blade does, and arrows on a target under Executioner's Edge's health threshold get part of its bonus damage.
@@ -850,6 +1070,10 @@ Your arrows bleed what they hit as Bloody Blade does, and arrows on a target und
 | `executeBonus` | `0.5` | Executioner's Edge's bonus damage the share applies to. |
 
 ### Hamstring Shot
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hamstring Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/2-hamstring-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -880,6 +1104,10 @@ Ranged leading Taming makes the Wild Marksman.
 
 ### Marking Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Marking Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/1-marking-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 10 s.
 
 An arrow hit marks its target as Alpha's Command does, without a bone. Your wolves, cats and llamas nearby chase it for a few seconds with extra attack damage.
@@ -908,6 +1136,10 @@ Arrows shot while your own horse gallops take some of its speed, hitting harder 
 
 ### Spotter Parrot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spotter Parrot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/3-spotter-parrot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 With your parrot close by, hostiles you cannot see are outlined while you draw your bow.
@@ -925,6 +1157,10 @@ Ranged leading TragOul makes the Sanguine Marksman.
 
 ### Marrow Arrows
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Marrow Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/1-marrow-arrows.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 With no arrows left, your bow fires bones from your inventory. A bone that hits drains health from the target to you.
@@ -939,6 +1175,10 @@ With no arrows left, your bow fires bones from your inventory. A bone that hits 
 | `looseIntervalTicks` | `20` | Least ticks between two bones. |
 
 ### Wound Seeker
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wound Seeker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/2-wound-seeker.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -955,6 +1195,10 @@ Your arrows seek creatures Death Sense would show as badly wounded, and lock on 
 | `seekTicks` | `60` | Ticks the arrow keeps seeking after it leaves the bow. |
 
 ### Frail Shot
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Frail Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/3-frail-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -973,6 +1217,10 @@ Ranged leading Unarmed makes the Iron-Fisted Marksman.
 
 ### Softening Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Softening Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/1-softening-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your arrow hits apply Pressure Point's slowness and weakness as a punch would. A punch soon after your arrow hit opens with Combo Chain stacks already on it.
@@ -990,6 +1238,10 @@ Your arrow hits apply Pressure Point's slowness and weakness as a punch would. A
 
 ### Disarming Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Disarming Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/2-disarming-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Pinning Shot hit can knock the weapon out of a mob's hand, as Disarm does with a punch.
@@ -1001,6 +1253,10 @@ A Pinning Shot hit can knock the weapon out of a mob's hand, as Disarm does with
 | `pickupDelayTicks` | `40` | Ticks before a knocked weapon can be picked up. |
 
 ### Bare Draw
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bare Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/3-bare-draw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

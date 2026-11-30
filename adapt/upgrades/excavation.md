@@ -2,7 +2,7 @@
 title: "Upgrades - Excavation"
 description: "Excavation upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -13,7 +13,12 @@ These upgrades are available only after you mutate Excavation (see [Mutations](/
 
 ### Landshaper (`upgraded-excavation-landshaper`)
 
-3 levels · 15, 14 and 18 knowledge · Fuses Tunneler, Burrow and Hasty Excavator
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Landshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Landshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 15, 14 and 18 knowledge · Replaces Tunneler, Burrow and Hasty Excavator
 
 Digging a soft block with a shovel also breaks soft blocks from the 3 by 3 plane around it: 4 of the 8 at level 1, 6 at level 2 and all 8 at level 3. The plane stands upright across your view, or lies flat when you look 50 degrees or more up or down. Soft blocks are dirt, coarse dirt, rooted dirt, farmland, grass, dirt path, mycelium, podzol, sand, red sand, gravel, clay, mud, muddy mangrove roots, soul sand, soul soil, snow and snow blocks.
 
@@ -62,7 +67,12 @@ In each column, soft ground above the plane is dug, up to 3 blocks at level 1, 5
 
 ### Deep Sight (`upgraded-excavation-deep-sight`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Super-Seeing Spelunker and Seismic Ping
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Deep Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deep Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Super-Seeing Spelunker and Seismic Ping
 
 Breaking any block with a shovel or pickaxe scans the ground around it and outlines the nearest ores through the blocks, nearest first, for 5 seconds. No glow berries or ore in hand are needed. Only you see the outlines, colored by ore type, and ancient debris counts as an ore. On servers with a hidden-ore plugin, the nearest hidden vein in range is outlined as well.
 
@@ -88,7 +98,12 @@ Breaking any block with a shovel or pickaxe scans the ground around it and outli
 
 ### Gravekeeper (`upgraded-excavation-gravekeeper`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Treasure Hunter, Grave Digger and Mudlark
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Gravekeeper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gravekeeper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Treasure Hunter, Grave Digger and Mudlark
 
 Digging with a shovel rolls up to three separate finds, depending on the block:
 

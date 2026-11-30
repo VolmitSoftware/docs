@@ -2,7 +2,7 @@
 title: "Upgrades - Chronos"
 description: "Chronos upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -13,7 +13,12 @@ These upgrades are available only after you merge Chronos into a mutated skill (
 
 ### Second Chance (`upgraded-chronos-second-chance`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Rewind, Instant Recall and Hourglass Guard
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Second Chance" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-second_chance.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Second Chance" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-second_chance.23c3bb1-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Rewind, Instant Recall and Hourglass Guard
 
 Your position, health and hunger are recorded as you move. Sneak and press swap-hands (F by default) to rewind to where you stood 4, 5 or 6 seconds ago at levels 1, 2 and 3, with the health, hunger and fire you had then. No clock is needed. Inventory is not restored.
 
@@ -45,7 +50,12 @@ Personal controls: Death-save priority (First/Normal/Last); Clock sounds (on/off
 
 ### Time Lord (`upgraded-chronos-time-lord`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Time in a Bottle, Accelerate and Overtime
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Time Lord" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-time_lord.3fe5048-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Time Lord" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-time_lord.3fe5048-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Time in a Bottle, Accelerate and Overtime
 
 Chrono bottles you carry work as they do with Time in a Bottle but hold 3 times as much time and charge twice as fast. With Time in a Bottle's default settings that is 54, 63 or 72 minutes of storage at levels 1, 2 and 3, gaining 0.24, 0.28 or 0.32 seconds per second. Time in a Bottle's bottle recipe stays craftable while you hold this upgrade.
 
@@ -86,7 +96,12 @@ Restoration: sneak and right-click a block with a clock to bring back what explo
 
 ### Frozen Moment (`upgraded-chronos-frozen-moment`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Stasis Field, Time Bomb and Aberrant Touch
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Frozen Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-frozen_moment.3fe5048-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Frozen Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-frozen_moment.3fe5048-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Stasis Field and Aberrant Touch · Fuses Time Bomb
 
 Sneak and right-click with an amethyst shard to throw it, spending one shard. Where it lands, a stasis field opens for 5, 6 or 7 seconds with a radius of 4.25, 5 or 5.75 blocks at levels 1, 2 and 3. Mobs inside get Slowness V and cannot jump, and projectiles inside hang frozen until the field ends, then fall. Players, your pets and mobs protected as friendly are not affected. Throws recharge in 15 seconds; if the landing spot is protected, no field opens and the recharge is cleared.
 

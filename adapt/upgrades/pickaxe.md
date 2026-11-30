@@ -2,7 +2,7 @@
 title: "Upgrades - Pickaxes"
 description: "Pickaxes upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -13,7 +13,12 @@ These upgrades are available only after you mutate Pickaxes (see [Mutations](/ad
 
 ### Motherlode (`upgraded-pickaxe-motherlode`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Veinminer, Autosmelt and Ore Chisel
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Motherlode" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Motherlode" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Veinminer, Autosmelt and Ore Chisel
 
 Breaking an ore, obsidian or ancient debris with a pickaxe also breaks the connected blocks of the same vein, with no sneak or gesture needed. Stone and deepslate variants of an ore count as one vein. The vein reaches 4 blocks from the first block at level 1, 5 at level 2 and 6 at level 3, up to 64 blocks, and skips any block you are not allowed to break. A vein of 3 or more natural ores, the first block included, drops one bonus item at the first block: an ingot for iron, gold or copper ore, the ore's usual drop for coal, diamond, emerald, lapis, redstone, quartz and Nether gold ore, and nothing for obsidian or ancient debris. Ores you placed yourself do not count toward the 3, and a pickaxe with Silk Touch never drops the bonus. You earn 2 skill XP per extra natural block.
 
@@ -34,7 +39,12 @@ From level 2, a spawner mined while sneaking with a pickaxe without Silk Touch d
 
 ### Earthshaker (`upgraded-pickaxe-earthshaker`)
 
-3 levels · 15, 14 and 18 knowledge · Fuses Tunnel Bore, Deep Core and Obsidian Rush
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Earthshaker" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-earthshaker.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Earthshaker" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-earthshaker.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 15, 14 and 18 knowledge · Replaces Tunnel Bore, Deep Core and Obsidian Rush
 
 Breaking stone, cobblestone, mossy cobblestone, tuff, calcite, andesite, diorite, granite, any deepslate block or deepslate ore with a pickaxe also breaks the 3 by 3 face around it, at every level. Obsidian and crying obsidian join that list when you hold a diamond or netherite pickaxe. The face is upright in front of you, or flat when you look more than 60 degrees up or down. Only the listed blocks in the face break, each extra block costs 1 more durability, and each natural one pays 0.5 skill XP.
 
@@ -56,7 +66,12 @@ Earthshaker also unlocks Prospector's Charges, crafted shapeless from gunpowder,
 
 ### Eternal Pick (`upgraded-pickaxe-eternal-pick`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Unbreakable Pact, Repair Rhythm and Stone Skin
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Eternal Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-eternal_pick.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Eternal Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-eternal_pick.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Unbreakable Pact, Repair Rhythm and Stone Skin
 
 Your pickaxe never breaks: damage that would break it leaves it at 1 durability instead. Each block you mine with the right pickaxe has a 40% chance at level 1, 55% at level 2 and 70% at level 3 to restore 2 durability. Only the block you swing at counts: blocks you placed yourself and the extra blocks a vein or Earthshaker breaks restore nothing and add no stacks.
 

@@ -2,13 +2,13 @@
 title: "Cross-Server SQL & Redis"
 description: "Fenced SQL storage and Redis handoff across backend servers"
 published: true
-date: 2026-09-28T18:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 
-SQL is the authority for shared player data. Redis carries a request-correlated snapshot of the SQL owner being replaced. There is no proxy plugin. This path runs only when `sql.enabled` and `redis.enabled` are both true. Every backend that shares players uses the same schema, the same Redis service, and the same Adapt jar. `Adapt:data:v2` has no mixed-version decoder.
+SQL is the authority for shared player data. Redis carries a request-correlated snapshot of the SQL owner being replaced. There is no proxy plugin. This path runs only when `sql.enabled` and `redis.enabled` are both true. Every backend that shares players uses the same schema, the same Redis service, and the same Adapt jar. An SQLite file can be shared only by backends on the same machine; backends on different machines use MySQL. `Adapt:data:v2` has no mixed-version decoder.
 
 A backend with Redis disabled reads committed SQL only. It cannot recover an uncommitted in-memory snapshot from another backend.
 

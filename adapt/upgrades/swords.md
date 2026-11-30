@@ -2,18 +2,23 @@
 title: "Upgrades - Swords"
 description: "Swords upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
-These upgrades are available only after you [mutate](/adapt/35-mutations) Swords, and they replace the original [Swords](/adapt/30-skill-swords) adaptations they fuse. Each one needs a sword in the main hand.
+These upgrades are available only after you [mutate](/adapt/35-mutations) Swords, and they replace the original [Swords](/adapt/30-skill-swords) adaptations listed under each one. Each one needs a sword in the main hand.
 
 ## Upgrades
 
 ### Witherblade (`upgraded-swords-witherblade`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Poisoned Blade and Bloody Blade
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Witherblade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-witherblade.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Witherblade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-witherblade.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Poisoned Blade and Bloody Blade
 
 A sword hit on an eligible target applies Wither, starts a bleed and stops the target from regaining health from any source until the effect ends. The effect lasts 3, 4 and 5 seconds at levels 1, 2 and 3. Wither is level I at levels 1 and 2 and level II at level 3. The bleed deals 0.5, 0.75 and 1 magic damage every 5 ticks for the same duration, ignores armor, never hits your own tamed pets, and stops if the target becomes protected or you lose the upgrade. The cooldown between applications is 3.5, 2.5 and 1.5 seconds.
 
@@ -34,7 +39,12 @@ Personal controls: Eligible targets (All permitted/Hostile mobs/Non-player targe
 
 ### Tempest Flow (`upgraded-swords-tempest-flow`)
 
-3 levels · 15, 14 and 18 knowledge · Fuses Blade Flow and Crimson Cyclone
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tempest Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-tempest_flow.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tempest Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-tempest_flow.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 15, 14 and 18 knowledge · Replaces Blade Flow and Crimson Cyclone
 
 Each sword hit adds a flow stack and gives 10% attack speed per stack. Stacks cap at 3, 4 and 5 at levels 1, 2 and 3, and the flow lapses 4.5 seconds after your last hit. Taking any damage ends the flow at once.
 
@@ -82,7 +92,12 @@ Personal controls: Ignore passive mobs (on/off); Bleed particles (on/off).
 
 ### Duelist's Verdict (`upgraded-swords-duelists-verdict`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Duelist's Focus and Executioner's Edge
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Duelist&#x27;s Verdict" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-duelists_verdict.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Duelist&#x27;s Verdict" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-duelists_verdict.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Duelist's Focus and Executioner's Edge
 
 You are in a duel when exactly one monster or other player is within 7 blocks of you. In a duel, your sword hits deal 25%, 35% and 45% more damage at levels 1, 2 and 3. A hit on a target at or under 30% of its maximum health adds a further 35%, 50% and 65%. While you hold a sword in a duel, damage you take from any entity is reduced by 17%, 24% and 31%, capped at 40%.
 

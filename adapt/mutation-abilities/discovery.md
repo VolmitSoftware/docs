@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Discovery"
 description: "The abilities of every mutation Discovery leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Discovery leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Discovery is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Discovery leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Discovery is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/discovery/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/discovery/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/discovery/adapt/<partn
 Discovery leading Agility makes the Fleet Seeker.
 
 ### Lookout Pulse
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lookout Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-lookout-pulse.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 20 s.
 
@@ -33,6 +37,10 @@ A Cartographer Pulse sent while you are 10 or more blocks above the ground, from
 
 ### Perched Eye
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Perched Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-perched-eye.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While you hang on a wall latch, Keen Eye outlines chests and spawners all around you, through the wall you cling to.
@@ -45,6 +53,10 @@ While you hang on a wall latch, Keen Eye outlines chests and spawners all around
 | `outlineTicks` | `30` | How long each outline shows, in ticks. |
 
 ### Calculated Fall
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Calculated Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-calculated-fall.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
@@ -64,6 +76,10 @@ Discovery leading Architect makes the Stonewrought Seeker.
 
 ### Pulse Chalk Line
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pulse Chalk Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/1-pulse-chalk-line.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Cartographer Pulse also draws a Chalk Line guide along the ground toward the structure it finds. From level 2, a block placed on the guide lays a road along it.
@@ -79,6 +95,10 @@ A Cartographer Pulse also draws a Chalk Line guide along the ground toward the s
 
 ### Rubble Payment
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rubble Payment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-rubble-payment.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Experimental Resistance can take building blocks from your inventory in place of levels when it saves you.
@@ -89,6 +109,10 @@ Experimental Resistance can take building blocks from your inventory in place of
 | `blocksPerLevelByLevel` | `16, 12, 8` | Building blocks taken for each level the save costs, at levels 1, 2 and 3. |
 
 ### Overlook Platform
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Overlook Platform" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/3-overlook-platform.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 2 min, 90 s, 1 min at levels 1, 2 and 3.
 
@@ -104,6 +128,10 @@ Finding a new biome or structure refills Magic Foundation's block budget and cle
 Discovery leading Axes makes the Cleaving Seeker.
 
 ### Timber Survey
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Timber Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-timber-survey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -122,6 +150,10 @@ Sixth Sense also points at the nearest wood you have never felled. The first log
 
 ### Keen Felling
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Keen Felling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/2-keen-felling.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 Keen Eye picks out the heart log of a tree you look at. Break that log with an axe and the whole tree comes down, without Timberfall.
@@ -135,6 +167,10 @@ Keen Eye picks out the heart log of a tree you look at. Break that log with an a
 | `lookReach` | `8` | How far you can look at a log to mark its heart, in blocks. |
 
 ### Heartwood Ward
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Heartwood Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/3-heartwood-ward.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -151,6 +187,10 @@ Discovery leading Blocking makes the Shielded Seeker.
 
 ### Read the Strike
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Read the Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/1-read-the-strike.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While Insight is on a creature, its next attack on you is parried as a Perfect Guard if you hold a shield, raised or not. Each parry pays experience.
@@ -166,6 +206,10 @@ While Insight is on a creature, its next attack on you is parried as a Perfect G
 
 ### Aimed Warning
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Aimed Warning" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/2-aimed-warning.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Skeletons, pillagers and other shooters drawing on you glow through walls. Raise your shield within a moment of the glow and their first arrow is turned back as Mirror Block would.
@@ -179,6 +223,10 @@ Skeletons, pillagers and other shooters drawing on you glow through walls. Raise
 | `maxShooters` | `8` | Most new shooters marked per scan. |
 
 ### Lesson Learned
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lesson Learned" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/3-lesson-learned.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -195,6 +243,10 @@ Discovery leading Brewing makes the Distilled Seeker.
 
 ### Local Remedy
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Local Remedy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-local-remedy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your first visit to a biome brews a potion suited to it into an empty bottle you carry: Fire Resistance in the Nether, Water Breathing at sea, Night Vision in deep caves, Swiftness on plains.
@@ -207,6 +259,10 @@ Your first visit to a biome brews a potion suited to it into an empty bottle you
 
 ### Potion Pawn
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Potion Pawn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/2-potion-pawn.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Experimental Resistance drinks a healing or regeneration potion from your inventory when it saves you, and takes fewer levels for it.
@@ -217,6 +273,10 @@ Experimental Resistance drinks a healing or regeneration potion from your invent
 | `fewerLevelsByLevel` | `1, 2, 3` | Levels taken off the save's price for the potion, at levels 1, 2 and 3. |
 
 ### Specimen Jar
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Specimen Jar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-specimen-jar.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -233,6 +293,10 @@ Discovery leading Chronos makes the Timeless Seeker.
 
 ### First Sight Mark
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of First Sight Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/1-first-sight-mark.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 The first visit to a biome or structure marks the spot. For a while, a clock click returns you there.
@@ -244,6 +308,10 @@ The first visit to a biome or structure marks the spot. For a while, a clock cli
 | `reachByLevel` | `128, 256, 512` | Farthest you can be from the mark and return, at levels 1, 2 and 3, in blocks. |
 
 ### Timeworn Relics
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Timeworn Relics" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-timeworn-relics.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -260,6 +328,10 @@ Relic Appraiser also stores time in the Time in a Bottle you carry, more for rar
 
 ### Stalled Spawner
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stalled Spawner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-stalled-spawner.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. Cooldown: 2 min, 90 s, 1 min at levels 1, 2 and 3.
 
 Click a clock while looking at a spawner and it stops spawning for a while.
@@ -275,6 +347,10 @@ Click a clock while looking at a spawner and it stops spawning for a while.
 Discovery leading Crafting makes the Forged Seeker.
 
 ### Novel Craft
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Novel Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/1-novel-craft.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -301,6 +377,10 @@ A brush you crafted yourself works Archaeologist better: a finished suspicious b
 | `rareChanceWithoutArchaeologist` | `0.04` | Rare reward chance used when you have not learned Archaeologist. |
 
 ### Appraised Salvage
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Appraised Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/3-appraised-salvage.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -342,6 +422,10 @@ Brushing suspicious sand or gravel can uncover an enchanted book alongside Archa
 
 ### Rune Insight
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rune Insight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-rune-insight.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 An Insight look on a creature or player also lists the enchantments on its gear. You know what that armor is worth before you swing.
@@ -356,6 +440,10 @@ An Insight look on a creature or player also lists the enchantments on its gear.
 Discovery leading Excavation makes the Earthen Seeker.
 
 ### Buried Lead
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Buried Lead" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-buried-lead.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -381,6 +469,10 @@ Brushing a suspicious block to the end also rolls Treasure Hunter's loot table, 
 | `treasureChance` | `0.2` | Treasure chance used when you have not learned Gravekeeper. |
 
 ### Earthen Armor
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Earthen Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/3-earthen-armor.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -450,6 +542,10 @@ Discovery leading Herbalism makes the Verdant Seeker.
 
 ### Botanist's Atlas
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Botanist&#x27;s Atlas" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-botanists-atlas.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your first visit to a biome hands you one of its native plants: a sapling, seeds or a flower. Keen Eye also outlines rare plants nearby: glow berries, cocoa, pitcher plants and spore blossoms.
@@ -475,6 +571,10 @@ Brushing suspicious sand or gravel can turn up an old seed: torchflower seeds, a
 
 ### Native Ground
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Native Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-ground.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. Cooldown: 20 s.
 
 A Cartographer Pulse with a sapling or seeds in your off hand points your compass to the nearest land around you where that plant grows wild.
@@ -491,6 +591,10 @@ A Cartographer Pulse with a sapling or seeds in your off hand points your compas
 Discovery leading Hunter makes the Feral Seeker.
 
 ### Studied Prey
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Studied Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-studied-prey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -536,6 +640,10 @@ Discovery leading Kinetics makes the Kinetic Seeker.
 
 ### Pulse Leap
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pulse Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/1-pulse-leap.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
 A Cartographer Pulse also launches you toward the structure it found, in a drifting hang like Terminal Toggle's until you land.
@@ -551,6 +659,10 @@ A Cartographer Pulse also launches you toward the structure it found, in a drift
 
 ### Summit Survey
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Summit Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/2-summit-survey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 10 s.
 
 At the top of a Moon Jump or Featherweight hop, Sixth Sense lists several structures around you for a few seconds, not only the nearest one.
@@ -564,6 +676,10 @@ At the top of a Moon Jump or Featherweight hop, Sixth Sense lists several struct
 | `listTicks` | `100` | How long the list shows, in ticks. |
 
 ### First Footfall
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of First Footfall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -583,6 +699,10 @@ Discovery leading Nether makes the Infernal Seeker.
 
 ### Ember Eye
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ember Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 In the Nether, Keen Eye also outlines ancient debris, gilded blackstone and chests through the rock around you, on a slow pulse.
@@ -595,6 +715,10 @@ In the Nether, Keen Eye also outlines ancient debris, gilded blackstone and ches
 | `maxOutlines` | `12` | Most blocks of each kind outlined per pulse. |
 
 ### Basalt Armor
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Basalt Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/2-basalt-armor.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -609,6 +733,10 @@ World Armor counts basalt, blackstone and nether bricks as extra hard rock. Fort
 | `deepslateShareByLevel` | `0.25, 0.5, 0.75` | Extra weight of each nether rock block at levels 1, 2 and 3, as a share of deepslate's World Armor weight. |
 
 ### Lava Reading
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lava Reading" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/3-lava-reading.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -629,6 +757,10 @@ Discovery leading Pickaxes makes the Deep Seeker.
 
 ### Prospector's Eye
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Prospector&#x27;s Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/1-prospectors-eye.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Keen Eye's forward view outlines ore near you, one kind of ore for each amount of that ore you have mined.
@@ -644,6 +776,10 @@ Keen Eye's forward view outlines ore near you, one kind of ore for each amount o
 
 ### Lode Compass
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lode Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/2-lode-compass.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
 A Cartographer Pulse with ore, a raw drop or an ingot in your off hand points your compass at the nearest vein of that ore instead of a structure.
@@ -656,6 +792,10 @@ A Cartographer Pulse with ore, a raw drop or an ingot in your off hand points yo
 | `lineTicks` | `80` | How long the direction line shows, in ticks. |
 
 ### Stone Bound
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stone Bound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/3-stone-bound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -676,6 +816,10 @@ Discovery leading Ranged makes the Far-Sighted Seeker.
 
 ### Studied Target
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Studied Target" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/1-studied-target.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Look at a creature through Insight and it stays locked for a while. Your next arrow seeks it as a Heartseeker arrow does, with no draw lock, and at level 3 even behind cover.
@@ -691,6 +835,10 @@ Look at a creature through Insight and it stays locked for a while. Your next ar
 
 ### Pulse Flare
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pulse Flare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/2-pulse-flare.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Cartographer Pulse with a bow in your off hand also fires a burning flare arrow toward the structure and leaves a marker line pointing at it. It uses one arrow.
@@ -703,6 +851,10 @@ A Cartographer Pulse with a bow in your off hand also fires a burning flare arro
 | `lineBlocks` | `24` | Length of the marker line, in blocks. |
 
 ### Distant Lessons
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Distant Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -719,6 +871,10 @@ Discovery leading Rift makes the Rifted Seeker.
 
 ### Seeker's Eye
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seeker&#x27;s Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/1-seekers-eye.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Pick a structure kind with a sneaking left click of an ender eye, then throw the eye: it is used up and sets off toward the nearest structure of that kind.
@@ -730,6 +886,10 @@ Pick a structure kind with a sneaking left click of an ender eye, then throw the
 | `flightBlocks` | `12` | How far the eye's trail reaches, in blocks. |
 
 ### Survey Pearl
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Survey Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/2-survey-pearl.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -743,6 +903,10 @@ An ender pearl you throw maps where it lands: chests and spawners near the landi
 | `maxOutlines` | `12` | Most blocks outlined per landing. |
 
 ### Atlas Recall
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Atlas Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -759,6 +923,10 @@ When Void Skin finds no safe spot nearby, it blinks you to the nearest structure
 Discovery leading Seaborne makes the Tidal Seeker.
 
 ### Seafloor Survey
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seafloor Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/1-seafloor-survey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -790,6 +958,10 @@ Suspicious sand or gravel brushed while you are wet yields as if you brushed fas
 
 ### Brine Mending
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brine Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Better Mending repairs more per experience point while you are wet.
@@ -805,6 +977,10 @@ Discovery leading Stealth makes the Silent Seeker.
 
 ### Unseen Study
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unseen Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 An Insight look tells you whether a creature can see you. Study one while sneaking and it loses track of you.
@@ -819,6 +995,10 @@ An Insight look tells you whether a creature can see you. Study one while sneaki
 
 ### Blindside Notes
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blindside Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Your Field Notes damage bonus for a species counts for more on hits that creature never saw coming.
@@ -829,6 +1009,10 @@ Your Field Notes damage bonus for a species counts for more on hits that creatur
 | `multiplierByLevel` | `1.25, 1.5, 2` | Field Notes bonus multiplier on unseen hits at levels 1, 2 and 3. |
 
 ### Vanishing Lesson
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Vanishing Lesson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -846,6 +1030,10 @@ Discovery leading Swords makes the Bladed Seeker.
 
 ### Studied Strike
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Studied Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/1-studied-strike.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 Study a creature with Insight and your next sword hit on it lands as an Executioner's Edge finishing blow, whatever its health.
@@ -858,6 +1046,10 @@ Study a creature with Insight and your next sword hit on it lands as an Executio
 | `gazeRange` | `16` | Farthest a creature can be studied from, in blocks. |
 
 ### Last Lesson
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Last Lesson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/2-last-lesson.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -889,6 +1081,10 @@ World Armor's bonus counts for more while you fight one foe alone. In a stone co
 Discovery leading Taming makes the Wild Seeker.
 
 ### Pack Scouts
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Scouts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -937,6 +1133,10 @@ Discovery leading TragOul makes the Sanguine Seeker.
 
 ### Blood Ledger
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood Ledger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/1-blood-ledger.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 When Experimental Resistance saves you, it pays from your Crimson Tide blood first. From level 2 it then takes bones, before any levels.
@@ -950,6 +1150,10 @@ When Experimental Resistance saves you, it pays from your Crimson Tide blood fir
 
 ### Learned Bleeding
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Learned Bleeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/2-learned-bleeding.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Against species you have a Field Notes bonus on, Soul Siphon heals you more.
@@ -961,6 +1165,10 @@ Against species you have a Field Notes bonus on, Soul Siphon heals you more.
 | `healCapPerSecond` | `2` | Most extra health healed per second. |
 
 ### Pilgrim's Servant
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pilgrim&#x27;s Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -989,6 +1197,10 @@ World Armor's bonus also hardens your fists: each point of armor it gives adds b
 
 ### Weak Point
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Weak Point" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/2-weak-point.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Your first bare hand hit on a species you have never killed finds its weak point: Pressure Point lands two steps at once.
@@ -1001,6 +1213,10 @@ Your first bare hand hit on a species you have never killed finds its weak point
 | `rememberedCreatures` | `512` | Creatures remembered as already struck before the memory resets. |
 
 ### Bare Brushing
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bare Brushing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/3-bare-brushing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

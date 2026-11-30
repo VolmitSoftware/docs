@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Herbalism"
 description: "The abilities of every mutation Herbalism leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Herbalism leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Herbalism is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Herbalism leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Herbalism is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/herbalism/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/herbalism/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/herbalism/adapt/<partn
 Herbalism leading Agility makes the Fleet Warden.
 
 ### Second Breakfast
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Second Breakfast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/1-second-breakfast.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
@@ -30,6 +34,10 @@ Food eaten with Herbalist's Hippo puts you near top running speed at once, and y
 
 ### Hungry Sidestep
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hungry Sidestep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/2-hungry-sidestep.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
 When Hungry Shield moves a melee hit into your food, the blow also knocks you a step to the side, out of the attacker's reach, as Cat Reflexes does.
@@ -41,6 +49,10 @@ When Hungry Shield moves a melee hit into your food, the blow also knocks you a 
 | `velocityPerBlock` | `0.35` | Velocity given per block of sidestep. |
 
 ### Grown Footholds
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grown Footholds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/3-grown-footholds.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -58,6 +70,10 @@ While you cling to a wall, the growth aura grows vines down the wall below you, 
 Herbalism leading Architect makes the Stonewrought Warden.
 
 ### Overgrowth Pass
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Overgrowth Pass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/1-overgrowth-pass.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -83,6 +99,10 @@ Sneak-sowing seeds plants them along the guide of the chalk wand you carry inste
 | `cooldownTicks` | `20` | Seed cooldown after a row is sown, in ticks. |
 
 ### Planter Boxes
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Planter Boxes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/3-planter-boxes.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -114,6 +134,10 @@ A Harvest Moon sweep also shakes the trees in its reach: their leaves drop apple
 
 ### Grove Aura
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grove Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/2-grove-aura.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While Wildgrowth is around you, saplings near you grow one stage at a time.
@@ -143,6 +167,10 @@ Herbalism leading Blocking makes the Shielded Warden.
 
 ### Well-Fed Guard
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Well-Fed Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/1-well-fed-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 For a few seconds after you eat, blocked hits cost your shield no durability and return the meal's saturation as absorption.
@@ -156,6 +184,10 @@ For a few seconds after you eat, blocked hits cost your shield no durability and
 
 ### Mushroom Wall
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mushroom Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/2-mushroom-wall.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 10 s, 15 s, 20 s at levels 1, 2 and 3.
 
 Sneak-placing a mushroom with a shield in your other hand grows a mushroom wall in front of you instead of a carpet underfoot.
@@ -167,6 +199,10 @@ Sneak-placing a mushroom with a shield in your other hand grows a mushroom wall 
 | `lastsMillisByLevel` | `10000, 15000, 20000` | How long the wall stands at levels 1, 2 and 3, in milliseconds; also the least time before the next wall. |
 
 ### Rooted Shield
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rooted Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/3-rooted-shield.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -182,6 +218,10 @@ On farmland, grass or moss, your raised shield cannot be pushed back and guards 
 Herbalism leading Brewing makes the Distilled Warden.
 
 ### Steeped Meal
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Steeped Meal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -206,6 +246,10 @@ Herbalist's Luck can also roll brewing ingredients: spider eyes from grass, glis
 
 ### Spore Cloud
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spore Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/3-spore-cloud.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 A Spore Bloom made with a lingering potion in your off hand leaves that potion's cloud hanging over the bloomed ground. The bottle is used up.
@@ -222,6 +266,10 @@ Herbalism leading Chronos makes the Timeless Warden.
 
 ### Head Start
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Head Start" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-head-start.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Crops you replant with Harvest & Replant or Compost Cascade come back a few stages grown, so a field you work crops faster.
@@ -233,6 +281,10 @@ Crops you replant with Harvest & Replant or Compost Cascade come back a few stag
 | `compostScanBudget` | `24576` | Most blocks looked at around a composter when it replants. |
 
 ### Echo Harvest
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Echo Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-echo-harvest.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -246,6 +298,10 @@ Harvest & Replant on a crop repeats a moment later on the next ripe crop down th
 | `rowReach` | `16` | Most blocks down the row the echo looks for its next ripe crop. |
 
 ### Dandelion Drift
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Dandelion Drift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/3-dandelion-drift.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -262,6 +318,10 @@ Herbalism leading Crafting makes the Forged Warden.
 
 ### Field Baker
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Field Baker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/1-field-baker.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Harvest Moon sweep with a crafting table in your off hand bakes the harvest on the spot: wheat into bread, potatoes into baked potatoes and beetroots into soup. From level 2, Provisioner adds a portion.
@@ -275,6 +335,10 @@ A Harvest Moon sweep with a crafting table in your off hand bakes the harvest on
 
 ### Hand-Baked Meals
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hand-Baked Meals" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/2-hand-baked-meals.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Food you crafted yourself fills you more when you eat it.
@@ -285,6 +349,10 @@ Food you crafted yourself fills you more when you eat it.
 | `bonusByLevel` | `1, 2, 3` | Extra food and saturation each meal gives at levels 1, 2 and 3. |
 
 ### Baling Composter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Baling Composter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/3-baling-composter.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -314,6 +382,10 @@ Every 64 of a crop you sweep with Harvest Moon banks a little more yield for tha
 
 ### Field Survey
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Field Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/2-field-survey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While Wildgrowth is around you, the ripe crops, bee nests and wild berries nearby glow for you, as Keen Eye outlines chests.
@@ -327,6 +399,10 @@ While Wildgrowth is around you, the ripe crops, bee nests and wild berries nearb
 | `glowTicks` | `60` | How long each outline glows, in ticks. |
 
 ### Tasting Notes
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tasting Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/3-tasting-notes.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -344,6 +420,10 @@ Herbalism leading Enchanting makes the Runic Warden.
 
 ### Harvest Lore
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Harvest Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/1-harvest-lore.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Crops picked with Harvest & Replant drop a little experience. With an enchanted book in hand, it charges Echo of Knowledge faster instead.
@@ -357,6 +437,10 @@ Crops picked with Harvest & Replant drop a little experience. With an enchanted 
 
 ### Lore Compost
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lore Compost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/2-lore-compost.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Compost Cascade takes the enchanted gear in your off hand. Each piece gives its enchantments back as experience, as Grindstone Recovery pays.
@@ -367,6 +451,10 @@ Compost Cascade takes the enchanted gear in your off hand. Each piece gives its 
 | `shareByLevel` | `0.5, 0.75, 1` | Share of Grindstone Recovery's bonus paid per enchantment level at levels 1, 2 and 3, from 0 to 1. |
 
 ### Blue Petals
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blue Petals" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/3-blue-petals.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -396,6 +484,10 @@ Potatoes, carrots and beetroots taken with Harvest & Replant roll Treasure Hunte
 
 ### Shovel Sowing
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shovel Sowing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/2-shovel-sowing.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Sneak-sowing seeds on dirt or grass tills it first with the shovel on your hotbar, which pays the durability, and plants the seeds.
@@ -407,6 +499,10 @@ Sneak-sowing seeds on dirt or grass tills it first with the shovel on your hotba
 | `cooldownTicks` | `10` | Seed cooldown after a patch is sown, in ticks. |
 
 ### Soft Ground Footing
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Soft Ground Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/3-soft-ground-footing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -469,6 +565,10 @@ Herbalism leading Hunter makes the Feral Warden.
 
 ### Forager's Edge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Forager&#x27;s Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-foragers-edge.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 1 min.
 
 Food you grew and harvested yourself grants Strength and Speed for a short time when you eat it.
@@ -481,6 +581,10 @@ Food you grew and harvested yourself grants Strength and Speed for a short time 
 | `speedAmplifier` | `0` | Speed amplifier, 0 for Speed I. |
 
 ### Thorn Hedge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Thorn Hedge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/2-thorn-hedge.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -497,6 +601,10 @@ Sweet berry bushes you planted hurt and slow mobs twice as much, and a mob caugh
 | `trailRange` | `48` | How far from the mob you still see its trail, in blocks. |
 
 ### Blood Meal
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood Meal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/3-blood-meal.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 10 s.
 
@@ -515,6 +623,10 @@ Herbalism leading Kinetics makes the Kinetic Warden.
 
 ### Stomp Harvest
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stomp Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/1-stomp-harvest.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Landing on farmland from a height harvests and replants the ripe crops around you, as Harvest Moon does.
@@ -528,6 +640,10 @@ Landing on farmland from a height harvests and replants the ripe crops around yo
 
 ### Fed Spring
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fed Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/2-fed-spring.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A meal puts spring in your legs: you jump higher for a while after you eat.
@@ -539,6 +655,10 @@ A meal puts spring in your legs: you jump higher for a while after you eat.
 | `lastsMillisByLevel` | `20000, 30000, 40000` | How long the spring lasts at levels 1, 2 and 3, in milliseconds. |
 
 ### Skating Bloom
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skating Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/3-skating-bloom.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -571,6 +691,10 @@ Wildgrowth grows crimson and warped fungus on matching nylium into huge fungi, a
 
 ### Nylium Bloom
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Nylium Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/2-nylium-bloom.566b21e-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 10 s.
 
 Sneak-use a crimson or warped fungus on netherrack and nylium blooms outward, the way Spore Bloom spreads mycelium on dirt.
@@ -582,6 +706,10 @@ Sneak-use a crimson or warped fungus on netherrack and nylium blooms outward, th
 | `maxBlocks` | `160` | Most netherrack blocks one bloom turns. |
 
 ### Rooted in Ash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rooted in Ash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/3-rooted-in-ash.566b21e-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -599,6 +727,10 @@ Herbalism leading Pickaxes makes the Deep Warden.
 
 ### Cave Garden
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cave Garden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Underground, the growth aura also ripens glow berries, spreads moss over stone and lengthens pointed dripstone around you, and from level 3 grows amethyst buds.
@@ -613,6 +745,10 @@ Underground, the growth aura also ripens glow berries, spreads moss over stone a
 
 ### Moss Bloom
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Moss Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/2-moss-bloom.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 Sneak-place moss on stone or deepslate and it blooms out like Spore Bloom's mushrooms, turning the stone around it to moss and cobble to mossy cobble.
@@ -624,6 +760,10 @@ Sneak-place moss on stone or deepslate and it blooms out like Spore Bloom's mush
 | `maxBlocks` | `96` | Most blocks one bloom turns. |
 
 ### Miner's Lunch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Miner&#x27;s Lunch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -641,6 +781,10 @@ Herbalism leading Ranged makes the Far-Sighted Warden.
 
 ### Hive Mark
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hive Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/1-hive-mark.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 4 s, 6 s, 8 s at levels 1, 2 and 3.
 
 While you hold a flower, the bees around you attack the mob you just shot, and come back to you after.
@@ -654,6 +798,10 @@ While you hold a flower, the bees around you attack the mob you just shot, and c
 | `stingDamage` | `1` | Damage one sting deals. |
 
 ### Seeded Arrows
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seeded Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/2-seeded-arrows.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -669,6 +817,10 @@ Your arrows stuck in farmland pulse growth around them for a while, paid from yo
 | `foodFloor` | `10` | Food level the cost never takes you under. |
 
 ### Fed Quiver
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fed Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/3-fed-quiver.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -697,6 +849,10 @@ The produce of each Harvest Moon sweep goes into the containers beside your chos
 
 ### Void Compost
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Void Compost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/2-void-compost.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Compost Cascade also draws compostable items from your ender chest.
@@ -709,6 +865,10 @@ Compost Cascade also draws compostable items from your ender chest.
 | `levelsPerBoneMeal` | `7` | Levels past full for each bone meal paid out. |
 
 ### Chorus Luck
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Chorus Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/3-chorus-luck.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -724,6 +884,10 @@ Herbalist's Luck works on chorus plants: breaking one can drop an ender pearl.
 Herbalism leading Seaborne makes the Tidal Warden.
 
 ### Monsoon Fields
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Monsoon Fields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/1-monsoon-fields.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -741,6 +905,10 @@ While you are wet, Growth Aura reaches farther, and at the top level grows one m
 
 ### Fish Fertilizer
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fish Fertilizer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/2-fish-fertilizer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Compost Cascade takes raw fish and seagrass from your inventory, and each fish fills several layers.
@@ -752,6 +920,10 @@ Compost Cascade takes raw fish and seagrass from your inventory, and each fish f
 | `layersPerSeagrass` | `1` | Composter layers each seagrass fills. |
 
 ### Rain Shield
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rain Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/3-rain-shield.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3.
 
@@ -769,6 +941,10 @@ Herbalism leading Stealth makes the Silent Warden.
 
 ### Swarm Cover
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Swarm Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/1-swarm-cover.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 While you hold a flower, the bees around you swarm a mob that targets you, blinding it so it loses you.
@@ -782,6 +958,10 @@ While you hold a flower, the bees around you swarm a mob that targets you, blind
 
 ### Quiet Harvest
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quiet Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/2-quiet-harvest.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While hidden by Shadowmeld or Umbral Form, a hoe harvests and replants crops silently without breaking your cover.
@@ -792,6 +972,10 @@ While hidden by Shadowmeld or Umbral Form, a hoe harvests and replants crops sil
 | `cropsByLevel` | `4, 8, 16` | Crops you may pick silently each time you hide at levels 1, 2 and 3. |
 
 ### Night Snack
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Night Snack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
@@ -807,6 +991,10 @@ Eating a golden carrot or glow berries while sneaking turns you invisible at onc
 Herbalism leading Swords makes the Bladed Warden.
 
 ### Swarm Blade
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Swarm Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/1-swarm-blade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 5 s.
 
@@ -824,6 +1012,10 @@ With a flower in your off hand, the bees around you follow your sword's target a
 
 ### Tangling Pulse
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tangling Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/2-tangling-pulse.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 10 s.
 
 While you hold a sword, the growth pulse around you catches hostile mobs standing on grass or crops in roots and slows them, as Hamstring slows.
@@ -837,6 +1029,10 @@ While you hold a sword, the growth pulse around you catches hostile mobs standin
 | `maxMobs` | `12` | Most mobs one pulse roots. |
 
 ### Rooted Stance
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rooted Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/3-rooted-stance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -870,6 +1066,10 @@ Harvesting a crop that grew on its own feeds your pets and the animals you fed i
 
 ### Shared Supper
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shared Supper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/2-shared-supper.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 When you eat, your pets nearby eat with you and heal for part of what the food gave you.
@@ -881,6 +1081,10 @@ When you eat, your pets nearby eat with you and heal for part of what the food g
 | `shareByLevel` | `0.25, 0.4, 0.5` | Health each pet regains per food point the meal gave you at levels 1, 2 and 3. |
 
 ### Flower Lure
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Flower Lure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/3-flower-lure.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -898,6 +1102,10 @@ Holding a flower, wild animals nearby follow you, and with a flower in your off 
 Herbalism leading TragOul makes the Sanguine Warden.
 
 ### Grave Compost
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grave Compost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/1-grave-compost.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -927,6 +1135,10 @@ When your food is too low for Wildgrowth to pay, its growth goes on paid with bl
 
 ### Hungry Reservoir
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hungry Reservoir" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/3-hungry-reservoir.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Hungry Shield no longer stops at your last 6 food: past that point it absorbs from your blood reservoir.
@@ -942,6 +1154,10 @@ Herbalism leading Unarmed makes the Iron-Fisted Warden.
 
 ### Well Fed Fists
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Well Fed Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/1-well-fed-fists.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Food you eat past full with Herbalist's Hippo turns into strength in your hands: each extra point adds bare hand damage for a short time.
@@ -955,6 +1171,10 @@ Food you eat past full with Herbalist's Hippo turns into strength in your hands:
 
 ### Grounded Breath
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grounded Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/2-grounded-breath.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While you Meditate, Hungry Shield refills: the meditation pulses also put food back.
@@ -966,6 +1186,10 @@ While you Meditate, Hungry Shield refills: the meditation pulses also put food b
 | `foodPerRefill` | `1` | Food each refill puts back. |
 
 ### Planted Feet
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Planted Feet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/3-planted-feet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

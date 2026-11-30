@@ -2,18 +2,23 @@
 title: "Upgrades - Golemancy"
 description: "Golemancy upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
-These upgrades are available only after you mutate Golemancy (see [Mutations](/adapt/35-mutations)), and they replace the [Golemancy](/adapt/34-skill-golemancy) adaptations they fuse.
+These upgrades are available only after you mutate Golemancy (see [Mutations](/adapt/35-mutations)), and they replace the [Golemancy](/adapt/34-skill-golemancy) adaptations listed under each one.
 
 Each Golemancy upgrade works by giving you its fused adaptations back. While you hold the upgrade, each fused adaptation works, unless its section says otherwise, for you at its own top level when the upgrade is at level 3, one level lower for each upgrade level short of 3, and never below level 1. With default settings, a 5-level adaptation works at level 3, 4 and 5 at upgrade levels 1, 2 and 3, and a 3-level adaptation works at level 1, 2 and 3. Each fused adaptation keeps its own controls, personal settings and config file, as described on the [Golemancy](/adapt/34-skill-golemancy) page. Recipes and infusions those levels unlock are available to you.
 
 ## Upgrades
 
 ### Grand Overseer (`upgraded-golemancy-grand-overseer`)
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grand Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grand Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 3 levels · 13, 13 and 16 knowledge · Fuses Overseer, Golem Mending and Stasis
 
@@ -25,6 +30,11 @@ Gives you Overseer, Golem Mending and Stasis at the levels above, and extends th
 | `reachBonusPerLevel` | `0.25` | Fraction added to the reach per level. |
 
 ### Forgemaster (`upgraded-golemancy-forgemaster`)
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Forgemaster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Forgemaster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 3 levels · 15, 14 and 18 knowledge · Fuses Animus Binding, Node Weaving, Guardian Core, Gatherer Core, Harvester Core, Lumber Core, Breaker Core, Rancher Core, Sorter Core, Angler Core, Frost Frame, Copper Frame, Iron Frame and Bone Frame
 

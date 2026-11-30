@@ -2,7 +2,7 @@
 title: "Upgrades - Enchanting"
 description: "Enchanting upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -13,7 +13,12 @@ These upgrades are available only after you mutate Enchanting (see [Mutations](/
 
 ### Arcane Hand (`upgraded-enchanting-arcane-hand`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Quick-Click Enchant, Infusion Transfer and Tome Rebinding
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Arcane Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Arcane Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Quick-Click Enchant, Infusion Transfer and Tome Rebinding
 
 Everything happens in your inventory, with no anvil.
 
@@ -40,7 +45,12 @@ Take a result from a grindstone to pull one enchantment of the ground item onto 
 
 ### Fate Weaver (`upgraded-enchanting-fate-weaver`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Offer Reroll, Rune Sight and Bookshelf Attunement
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fate Weaver" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fate Weaver" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Offer Reroll, Rune Sight and Bookshelf Attunement
 
 Every enchanting table offer you see is raised as if extra bookshelves stood around the table: 9 power at level 1, 12 at level 2 and 15 at level 3. Each offer's level cost rises by that power, up to 30, and its enchantment rises by a third of that power (3, 4 or 5 levels), up to the enchantment's maximum. All offers, with their enchantment, level and cost, show on your action bar.
 
@@ -59,7 +69,12 @@ Sneak and right-click an enchanting table, or right-click while sneaking and loo
 
 ### Soulforged (`upgraded-enchanting-soulforged`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Soul Link, Echo of Knowledge and Curse Cleansing
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Soulforged" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soulforged" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Soul Link, Echo of Knowledge and Curse Cleansing
 
 Sneak and right-click an anvil with an enchanted item or enchanted book in your main hand to link it. You have one linked item at a time, and linking another replaces it. After a link you wait 22 seconds at level 1, 14 at level 2 and 6 at level 3 before linking again. Linking removes Curse of Binding and Curse of Vanishing from the item.
 

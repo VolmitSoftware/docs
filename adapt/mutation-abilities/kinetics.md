@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Kinetics"
 description: "The abilities of every mutation Kinetics leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Kinetics leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Kinetics is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Kinetics leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Kinetics is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/kinetics/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/kinetics/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -47,6 +47,10 @@ A mace smash started from a Wall Jump release adds the height you were latched a
 
 ### Braced Sprint
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Braced Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-agility/3-braced-sprint.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Armor-Up's armor steadies you while a mace or spear is in your hand: each point of it adds knockback resistance.
@@ -63,6 +67,10 @@ Kinetics leading Architect makes the Stonewrought Meteor.
 
 ### Shrapnel Smash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shrapnel Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-architect/1-shrapnel-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A mace smash past Windburst's height throws blocks from your off hand stack at the mobs around you as Brickbats, each hitting harder the farther you fell.
@@ -78,6 +86,10 @@ A mace smash past Windburst's height throws blocks from your off hand stack at t
 
 ### Stepping Hop
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stepping Hop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-architect/2-stepping-hop.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 At the top of a Moon Jump sneak hop, a Scaffolder block appears under your feet from the stack you hold, so you can climb a few hops into the air. The blocks expire and come back as scaffolds do.
@@ -90,6 +102,10 @@ At the top of a Moon Jump sneak hop, a Scaffolder block appears under your feet 
 | `lifeTicks` | `100` | Ticks a stepping block lasts before it comes back to you. |
 
 ### Wall Shove
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wall Shove" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-architect/3-wall-shove.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 3 s.
 
@@ -106,6 +122,10 @@ A Dead Zone shove that drives an attacker into a wall you built makes it hit the
 Kinetics leading Axes makes the Cleaving Meteor.
 
 ### Splitting Smash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splitting Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-axes/1-splitting-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -126,6 +146,10 @@ A mace smash with an axe in your off hand throws targets along your facing inste
 
 ### Timber Quake
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Timber Quake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-axes/2-timber-quake.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 30 s, 20 s, 15 s at levels 1, 2 and 3.
 
 Smashing down beside a tree with a mace shakes it apart. Logs break as if chopped and fall into your inventory, and loose leaves come down with them.
@@ -137,6 +161,10 @@ Smashing down beside a tree with a mace shakes it apart. Logs break as if choppe
 | `leavesPerLog` | `2` | Most leaves brought down per log felled. |
 
 ### Pinning Sunder
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pinning Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-axes/3-pinning-sunder.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -156,6 +184,10 @@ Kinetics leading Blocking makes the Shielded Meteor.
 
 ### Shield Comet
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shield Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-blocking/1-shield-comet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Dive with Meteor Cadence holding a shield and you land shield first: the smash target takes part of a Bulwark Bash and everything around you is slowed. That landing hurts you less.
@@ -174,7 +206,7 @@ Dive with Meteor Cadence holding a shield and you land shield first: the smash t
 
 Second slot. No cooldown.
 
-Running at a target with a spear and your shield raised no longer costs you Charge Lance's speed. From level 2, arrows from the front glance off while you charge.
+Running at a target with a spear behind a shield, raised or held in your off hand while you charge the spear, no longer costs you Charge Lance's speed. From level 2, arrows from the front glance off while you charge.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -188,6 +220,10 @@ Running at a target with a spear and your shield raised no longer costs you Char
 | `frontCone` | `0.5` | How squarely an arrow must come from the front to glance off, from 0 to 1. |
 
 ### Dead Zone Guard
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Dead Zone Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-blocking/3-dead-zone-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -206,6 +242,10 @@ Kinetics leading Brewing makes the Distilled Meteor.
 
 ### Brewed Impact
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brewed Impact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-brewing/1-brewed-impact.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Speed from a Swiftness potion counts toward Charge Lance's spear bonus, and Jump Boost adds height to your mace smashes.
@@ -222,6 +262,10 @@ Speed from a Swiftness potion counts toward Charge Lance's spear bonus, and Jump
 
 ### Tipped Spear
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tipped Spear" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-brewing/2-tipped-spear.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
 A spear hit inside Impale Pin's band applies the effect of a tipped arrow from your inventory, using up the arrow.
@@ -232,6 +276,10 @@ A spear hit inside Impale Pin's band applies the effect of a tipped arrow from y
 | `effectTicksByLevel` | `60, 100, 160` | Effect length at levels 1, 2 and 3, in ticks. |
 
 ### Driven In
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Driven In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-brewing/3-driven-in.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 4 s.
 
@@ -248,6 +296,10 @@ Kinetics leading Chronos makes the Timeless Meteor.
 
 ### Pinned in Time
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pinned in Time" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-chronos/1-pinned-in-time.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
 An Impale Pin spear hit freezes the target. Damage it takes while frozen is held back and lands all at once when it thaws.
@@ -259,6 +311,10 @@ An Impale Pin spear hit freezes the target. Damage it takes while frozen is held
 | `releaseBonusByLevel` | `0, 0.1, 0.2` | Extra share of the held damage dealt on release at levels 1, 2 and 3. |
 
 ### Braced Debt
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Braced Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-chronos/2-braced-debt.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -273,6 +329,10 @@ While Heavy Frame braces you, Borrowed Time pushes more of each hit into later p
 | `pulseTicks` | `20` | Ticks between payments. |
 
 ### Recoiled Charge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Recoiled Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-chronos/3-recoiled-charge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
@@ -290,6 +350,10 @@ Kinetics leading Crafting makes the Forged Meteor.
 
 ### Scrap Smash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scrap Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/1-scrap-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 When Breachwright strips armor from a mob that wears it, a piece can break off and fall apart into part of its materials, as Deconstruction would give.
@@ -301,6 +365,10 @@ When Breachwright strips armor from a mob that wears it, a piece can break off a
 | `yieldByLevel` | `0.25, 0.4, 0.5` | Share of the piece's materials dropped at levels 1, 2 and 3. |
 
 ### Sweep Lunge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sweep Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/2-sweep-lunge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -329,6 +397,10 @@ Kinetics leading Discovery makes the Wayfaring Meteor.
 
 ### Seismic Survey
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seismic Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/1-seismic-survey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A mace smash on the ground shows you the ores, chests and spawners buried below the impact.
@@ -355,6 +427,10 @@ In Mass Shift's Pocket form, you brush suspicious sand and gravel faster and Arc
 
 ### Mapped Ground
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mapped Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/3-mapped-ground.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Surface Skate glides faster in biomes your Trailblazer has already logged.
@@ -370,6 +446,10 @@ Kinetics leading Enchanting makes the Runic Meteor.
 
 ### Enchant Breaker
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Enchant Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-enchanting/1-enchant-breaker.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A landed mace smash shuts off the highest enchantment on each piece of a mob's armor for a while. At level 3, a kill in that time can drop one of them as a book.
@@ -382,6 +462,10 @@ A landed mace smash shuts off the highest enchantment on each piece of a mob's a
 
 ### Long Arm Study
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Long Arm Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-enchanting/2-long-arm-study.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 With a spear in your main hand, Phalanx Reach lets you use enchanting tables and anvils from farther away.
@@ -392,6 +476,10 @@ With a spear in your main hand, Phalanx Reach lets you use enchanting tables and
 | `reachByLevel` | `6, 8, 10` | Reach to the table or anvil at levels 1, 2 and 3, in blocks. |
 
 ### Running Edge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Running Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-enchanting/3-running-edge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -409,6 +497,10 @@ Kinetics leading Excavation makes the Earthen Meteor.
 
 ### Crater Smash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Crater Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-excavation/1-crater-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 4 s.
 
 A mace smash on dirt, sand, gravel, clay or mud blows out a crater, and the blocks fly as clods at nearby mobs.
@@ -423,6 +515,10 @@ A mace smash on dirt, sand, gravel, clay or mud blows out a crater, and the bloc
 
 ### Kicked Dust
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Kicked Dust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-excavation/2-kicked-dust.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Windburst on dirt, sand or gravel throws up dust that blinds the mobs it throws.
@@ -435,6 +531,10 @@ A Windburst on dirt, sand or gravel throws up dust that blinds the mobs it throw
 | `minFallDistance` | `3` | Least fall distance for the smash to throw dust, in blocks. |
 
 ### Sandbag Brace
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sandbag Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-excavation/3-sandbag-brace.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -450,6 +550,10 @@ Quake Guard's brace after a smash on soft ground lasts longer, and while it hold
 Kinetics leading Golemancy makes the Clockwork Meteor.
 
 ### Lance Rally
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lance Rally" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-golemancy/1-lance-rally.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 6 s.
 
@@ -502,6 +606,10 @@ Kinetics leading Herbalism makes the Verdant Meteor.
 
 ### Seeding Smash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seeding Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-herbalism/1-seeding-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 8 s.
 
 A mace smash on grass, dirt or farmland blooms out: crops nearby grow, and seeds you carry plant the empty farmland in that ring.
@@ -514,6 +622,10 @@ A mace smash on grass, dirt or farmland blooms out: crops nearby grow, and seeds
 
 ### Aerial Sowing
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Aerial Sowing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-herbalism/2-aerial-sowing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While you hang with Terminal Toggle over farmland, seeds from your inventory fall and plant beneath you.
@@ -524,6 +636,10 @@ While you hang with Terminal Toggle over farmland, seeds from your inventory fal
 | `seedsPerSecondByLevel` | `1, 2, 3` | Seeds planted each second at levels 1, 2 and 3. |
 
 ### Bramble Shove
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bramble Shove" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-herbalism/3-bramble-shove.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 3 s.
 
@@ -542,6 +658,10 @@ Kinetics leading Hunter makes the Feral Meteor.
 
 ### Hunting Smash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hunting Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/1-hunting-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Every mob a mace smash or Comet's wave hits is marked as prey, and your next melee hit on it counts extra Predator Focus stacks.
@@ -556,6 +676,10 @@ Every mob a mace smash or Comet's wave hits is marked as prey, and your next mel
 
 ### Desperate Zone
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Desperate Zone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/2-desperate-zone.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 3 s.
 
 Dead Zone's reach grows as your health falls, as Adrenaline grows your damage.
@@ -566,6 +690,10 @@ Dead Zone's reach grows as your health falls, as Adrenaline grows your damage.
 | `extraRangeByLevel` | `1, 1.5, 2` | Extra Dead Zone reach at levels 1, 2 and 3 when you are nearly dead, in blocks. |
 
 ### Coiled Frame
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Coiled Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/3-coiled-frame.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -583,6 +711,10 @@ Kinetics leading Nether makes the Infernal Meteor.
 
 ### Hot Landing
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hot Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/1-hot-landing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A mace smash on netherrack, basalt or magma throws a ring of fire around the impact, and everything Windburst throws burns. Ashwalker keeps the fire off you.
@@ -596,6 +728,10 @@ A mace smash on netherrack, basalt or magma throws a ring of fire around the imp
 
 ### Burning Lance
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Burning Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/2-burning-lance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Charge Lance hit at speed while you are on fire passes your flames to the target, and the hit gets Magma Skin's bonus.
@@ -608,6 +744,10 @@ A Charge Lance hit at speed while you are on fire passes your flames to the targ
 | `minSpeed` | `0.18` | Least run speed for the hit, in blocks per tick; as Charge Lance counts it. |
 
 ### Quake Shelter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quake Shelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/3-quake-shelter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -624,6 +764,10 @@ Kinetics leading Pickaxes makes the Deep Meteor.
 
 ### Lunge Bore
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lunge Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/1-lunge-bore.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A spear lunge into stone, deepslate or ore cuts a 1 by 2 tunnel along the dash at your hotbar pickaxe's tier. Ore it cuts drops as if mined.
@@ -636,6 +780,10 @@ A spear lunge into stone, deepslate or ore cuts a 1 by 2 tunnel along the dash a
 
 ### Stone Frame
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stone Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/2-stone-frame.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Bracing in Heavy Frame holds your Stone Skin stacks so they do not fade, and keeps their Resistance on you.
@@ -646,6 +794,10 @@ Bracing in Heavy Frame holds your Stone Skin stacks so they do not fade, and kee
 | `holdTicksByLevel` | `200, 400, 600` | Longest the Resistance is held while braced at levels 1, 2 and 3, in ticks. |
 
 ### Spear Chisel
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spear Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/3-spear-chisel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 1 s.
 
@@ -664,6 +816,10 @@ Kinetics leading Ranged makes the Far-Sighted Meteor.
 
 ### Quiver Quake
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quiver Quake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-ranged/1-quiver-quake.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A mace smash throws arrows stuck in the ground around you back out as live arrows at the nearest mobs.
@@ -679,6 +835,10 @@ A mace smash throws arrows stuck in the ground around you back out as live arrow
 
 ### Driven Shafts
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Driven Shafts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-ranged/2-driven-shafts.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A spear hit that pins with Impale Pin drives your arrows stuck in that creature deeper.
@@ -691,6 +851,10 @@ A spear hit that pins with Impale Pin drives your arrows stuck in that creature 
 | `stuckMillis` | `30000` | Time a hit arrow still counts as stuck, in milliseconds. |
 
 ### Braced Draw
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Braced Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-ranged/3-braced-draw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -708,6 +872,10 @@ Kinetics leading Rift makes the Rifted Meteor.
 
 ### Carried Fall
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Carried Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/1-carried-fall.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your fall distance carries through an ender pearl or Rift Blink, so a pearl thrown straight up and a mace smash on the way down hits as if you fell the whole way.
@@ -721,6 +889,10 @@ Your fall distance carries through an ender pearl or Rift Blink, so a pearl thro
 
 ### Soft Pearl
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Soft Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/2-soft-pearl.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Pearl landings take Soft Catch's cut on any block you land on, so a pearl hurts you less than it should.
@@ -731,6 +903,10 @@ Pearl landings take Soft Catch's cut on any block you land on, so a pearl hurts 
 | `cutByLevel` | `0.4, 0.6, 0.8` | Share of ender pearl damage cut at levels 1, 2 and 3. |
 
 ### Phase Lunge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Phase Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/3-phase-lunge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 14 s, 11 s, 8 s at levels 1, 2 and 3.
 
@@ -767,6 +943,10 @@ Meteor Cadence dives through water at full speed, and a smash that lands underwa
 
 ### Water Skim
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Water Skim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/2-water-skim.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 15 s, 12 s, 8 s at levels 1, 2 and 3.
 
 Sprinting onto water with Surface Skate carries you across the surface for a short distance before you sink, like a stone skipped over a pond.
@@ -778,6 +958,10 @@ Sprinting onto water with Surface Skate carries you across the surface for a sho
 | `glide` | `1.02` | Share of your speed kept each step while skimming. |
 
 ### Thunder Smash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Thunder Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/3-thunder-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 30 s, 20 s, 15 s at levels 1, 2 and 3.
 
@@ -793,6 +977,10 @@ A mace smash in rain or water calls Storm Strike's lightning down on the target.
 Kinetics leading Stealth makes the Silent Meteor.
 
 ### Shadow Drop
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shadow Drop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/1-shadow-drop.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -818,6 +1006,10 @@ A spear lunge leaves a shadow where it started, so the mobs you lunged past turn
 
 ### Pocket Hush
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pocket Hush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 In Mass Shift's Pocket form, mobs notice you from a shorter distance.
@@ -832,6 +1024,10 @@ In Mass Shift's Pocket form, mobs notice you from a shorter distance.
 Kinetics leading Swords makes the Bladed Meteor.
 
 ### Running Wound
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Running Wound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-swords/1-running-wound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -848,6 +1044,10 @@ A Charge Lance hit at speed opens a bleed like Bloody Blade's that ignores armor
 
 ### Anvil to Blade
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Anvil to Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-swords/2-anvil-to-blade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 8 s.
 
 Right after a mace smash lands, your next sword hit gets Executioner's Edge's bonus whatever the target's health.
@@ -859,6 +1059,10 @@ Right after a mace smash lands, your next sword hit gets Executioner's Edge's bo
 | `bonus` | `0.3` | Executioner's Edge bonus the hit gets, as a share of its damage. |
 
 ### Pinned Stride
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pinned Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-swords/3-pinned-stride.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -875,6 +1079,10 @@ A target hit by Impale Pin is also hamstrung: it cannot sprint for a while.
 Kinetics leading Taming makes the Wild Meteor.
 
 ### Pack Launch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-taming/1-pack-launch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
@@ -904,6 +1112,10 @@ A spear lunge while riding your own horse carries the horse with you, and the hi
 | `dashBlocksByLevel` | `4, 6, 8` | Dash length at levels 1, 2 and 3, in blocks. |
 
 ### Pack Brace
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-taming/3-pack-brace.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -937,6 +1149,10 @@ Mobs a mace smash damages can drop a bone globe. A smash from 8 blocks or more a
 
 ### Lance Drain
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lance Drain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-tragoul/2-lance-drain.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 3 s.
 
 A running Charge Lance hit drains health back to you as Will of Pain does. The faster you ran, the more it takes.
@@ -949,6 +1165,10 @@ A running Charge Lance hit drains health back to you as Will of Pain does. The f
 | `fullSpeed` | `0.3` | Run speed that drains the full amount, in blocks per tick. |
 
 ### Braced Marrow
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Braced Marrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-tragoul/3-braced-marrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -965,6 +1185,10 @@ Kinetics leading Unarmed makes the Iron-Fisted Meteor.
 
 ### Titan Grip
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Titan Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-unarmed/1-titan-grip.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 In Mass Shift's Titan form, Grapple's hurl flies farther.
@@ -976,6 +1200,10 @@ In Mass Shift's Titan form, Grapple's hurl flies farther.
 
 ### Small Fists
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Small Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-unarmed/2-small-fists.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 In Mass Shift's Pocket form, your combo's grace window is longer, so a small fighter can dart in and out without losing the chain.
@@ -986,6 +1214,10 @@ In Mass Shift's Pocket form, your combo's grace window is longer, so a small fig
 | `graceByLevel` | `1.5, 1.75, 2` | How many times as long the combo grace lasts at levels 1, 2 and 3. |
 
 ### Air Catch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Air Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-unarmed/3-air-catch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

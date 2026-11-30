@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Taming"
 description: "The abilities of every mutation Taming leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Taming leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Taming is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Taming leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Taming is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/taming/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/taming/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -42,12 +42,16 @@ Mounts you own use Vault and Featherfoot: a fence in their path is cleared in a 
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `vaultHeightByLevel` | `1, 1, 2` | Tallest fence or wall the mount hops at levels 1, 2 and 3, in blocks. |
 | `lookAhead` | `1.2` | Blocks ahead of the mount checked for a fence. |
-| `minSpeed` | `0.08` | Slowest the mount must move to hop, in blocks per tick. |
+| `minSpeed` | `0.08` | Slowest the server must move the mount to hop, in blocks per tick; a ridden mount hops while its rider holds forward. |
 | `forward` | `0.35` | Forward push of the hop. |
 | `hopOne` | `0.55` | Upward speed of a hop over a one block wall. |
 | `hopTwo` | `0.8` | Upward speed of a hop over a two block wall. |
 
 ### Kill Rush
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Kill Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/3-kill-rush.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
@@ -67,6 +71,10 @@ Taming leading Architect makes the Stonewrought Packmaster.
 
 ### Safe Footing
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Safe Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/1-safe-footing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 When your pet would fall far or step into lava, a tinted glass block forms under it for 10 seconds. Wolves following you along a cliff stop dying at the edge.
@@ -81,6 +89,10 @@ When your pet would fall far or step into lava, a tinted glass block forms under
 
 ### Pen Breeding
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pen Breeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/2-pen-breeding.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Animals you tame or breed inside a fenced pen you built get a stronger Stable Hand bias.
@@ -93,6 +105,10 @@ Animals you tame or breed inside a fenced pen you built get a stronger Stable Ha
 | `sidesNeeded` | `3` | Sides out of four that must meet a placed fence. |
 
 ### Tidy Hounds
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tidy Hounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/3-tidy-hounds.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -113,6 +129,10 @@ Taming leading Axes makes the Cleaving Packmaster.
 
 ### Sundering Bite
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sundering Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/1-sundering-bite.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your pets' bites strip armor as Sunder stacks, up to part of its cap. A bite on a target holding up a shield knocks the shield out for a few seconds.
@@ -128,6 +148,10 @@ Your pets' bites strip armor as Sunder stacks, up to part of its cap. A bite on 
 
 ### Pack Edge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-pack-edge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 When one of your pets lands a kill, your next axe hit cleaves one more creature beside the one you strike.
@@ -140,6 +164,10 @@ When one of your pets lands a kill, your next axe hit cleaves one more creature 
 | `cleaveReach` | `3` | Farthest the extra creature stands from the one you hit, in blocks. |
 
 ### Bark Shared Pain
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bark Shared Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/3-bark-shared-pain.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -156,6 +184,10 @@ Taming leading Blocking makes the Shielded Packmaster.
 
 ### Living Shields
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Living Shields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/1-living-shields.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A pet that takes a projectile for you sends it back at the shooter, as Mirror Guard returns a shot, and each save puts durability back on your shield.
@@ -167,6 +199,10 @@ A pet that takes a projectile for you sends it back at the shooter, as Mirror Gu
 | `durabilityByLevel` | `2, 3, 4` | Shield durability put back per save at levels 1, 2 and 3. |
 
 ### Shield Hound
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shield Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/2-shield-hound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -180,6 +216,10 @@ Wolves wearing wolf armor hold their ground like Bastion Stance: hits from the f
 | `braceMillis` | `250` | How long after a guarded hit knockback is cancelled, in milliseconds. |
 
 ### Behind the Line
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Behind the Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-behind-the-line.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -198,6 +238,10 @@ Taming leading Brewing makes the Distilled Packmaster.
 
 ### Dosed Bite
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Dosed Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/1-dosed-bite.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Use a potion on your pet to feed it. A harmful potion rides its next bites onto what it attacks, and a helpful one stays on the pet for a few minutes.
@@ -211,6 +255,10 @@ Use a potion on your pet to feed it. A harmful potion rides its next bites onto 
 
 ### Pain Draught
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pain Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-pain-draught.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Shared Pain hurts a pet less while it carries a helpful effect.
@@ -221,6 +269,10 @@ Shared Pain hurts a pet less while it carries a helpful effect.
 | `cutByLevel` | `0.2, 0.35, 0.5` | Share of the shared damage taken off a helped pet at levels 1, 2 and 3. |
 
 ### Splash Guard Pet
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splash Guard Pet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/3-splash-guard-pet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -239,6 +291,10 @@ Taming leading Chronos makes the Timeless Packmaster.
 
 ### Pack Debt
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/1-pack-debt.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 The share of your damage that Shared Pain puts on your pets is taken as Borrowed Time debt, paid back at 1 health a second instead of all at once. Healing pays the debt first.
@@ -250,6 +306,10 @@ The share of your damage that Shared Pain puts on your pets is taken as Borrowed
 | `paybackPerSecond` | `1` | Health a pet pays back each second. |
 
 ### Frozen Quarry
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Frozen Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/2-frozen-quarry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -264,6 +324,10 @@ The creature you send your pack at with the whistle is rooted, as Aberrant Touch
 | `markRange` | `32` | Farthest creature the whistle marks by looking at it, in blocks. |
 
 ### Lingering Aura
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lingering Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/3-lingering-aura.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -296,6 +360,10 @@ Click a wolf, llama or horse you own with an empty Boutilier backpack to strap i
 
 ### Hunting Spoils
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hunting Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/2-hunting-spoils.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Animals your pets kill drop cooked meat, and hide animals now and then drop extra leather, with Craftable Leather.
@@ -307,6 +375,10 @@ Animals your pets kill drop cooked meat, and hide animals now and then drop extr
 | `leatherChanceByLevel` | `0.25, 0.5, 0.75` | Chance a hide animal drops one extra leather, at levels 1, 2 and 3. |
 
 ### Armored Interception
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Armored Interception" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/3-armored-interception.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -323,6 +395,10 @@ Taming leading Discovery makes the Wayfaring Packmaster.
 
 ### Pedigree Breeding
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pedigree Breeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/1-pedigree-breeding.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 When you breed animals, the young take after the best speed, jump and health of either parent, as Insight would show them, before Stable Hand's bias is added.
@@ -333,6 +409,10 @@ When you breed animals, the young take after the best speed, jump and health of 
 | `gapShareByLevel` | `0.5, 0.75, 1` | Share of the gap to the better parent the young close, at levels 1, 2 and 3. |
 
 ### Relic Hound
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Relic Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/2-relic-hound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -350,6 +430,10 @@ An idle wolf of yours sniffs out suspicious sand and gravel nearby, digs it up, 
 
 ### Scout Mount
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scout Mount" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Riding one of your mounts, Trailblazer's speed reward goes to the mount as well.
@@ -366,6 +450,10 @@ Taming leading Enchanting makes the Runic Packmaster.
 
 ### Pet Siphon
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pet Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/1-pet-siphon.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Creatures in enchanted gear your pets kill drop part of Arcane Siphon's experience as orbs and can drop one of their enchantments as a book.
@@ -378,6 +466,10 @@ Creatures in enchanted gear your pets kill drop part of Arcane Siphon's experien
 | `bookOneInByLevel` | `20, 15, 10` | One kill in this many drops an enchanted book, at levels 1, 2 and 3. |
 
 ### Orb Fetch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Orb Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/2-orb-fetch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -410,6 +502,10 @@ Taming leading Excavation makes the Earthen Packmaster.
 
 ### Truffle Hound
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Truffle Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/1-truffle-hound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Now and then an idle wolf near you paws up a dirt, sand or gravel block, rolls your Treasure Hunter loot and fetches it to you.
@@ -425,6 +521,10 @@ Now and then an idle wolf near you paws up a dirt, sand or gravel block, rolls y
 
 ### Pack Mule
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Mule" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/2-pack-mule.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A donkey, mule or llama you own near you catches what Shovel Drop to Inventory cannot fit and carries it. Sneak-click it with an empty hand to take it all.
@@ -437,6 +537,10 @@ A donkey, mule or llama you own near you catches what Shovel Drop to Inventory c
 | `digMillis` | `1000` | How long after a shovel break its spilled drops are caught, in milliseconds. |
 
 ### Dirt Shield
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Dirt Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/3-dirt-shield.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -489,6 +593,10 @@ Click one of your iron golems with a saddle to ride it. It walks where you look,
 
 ### Last Breath Home
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Last Breath Home" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/3-last-breath-home.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 When Last Breath saves one of your pets, it is sent to your nearest golem's home instead of beside you, and Golem Mending heals it there.
@@ -506,6 +614,10 @@ Taming leading Herbalism makes the Verdant Packmaster.
 
 ### Pasture Watch
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pasture Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/1-pasture-watch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Each of your sitting pets runs a small Wildgrowth pulse of its own around it, and no pet of yours tramples farmland. Sit a wolf in each field to keep it growing.
@@ -521,6 +633,10 @@ Each of your sitting pets runs a small Wildgrowth pulse of its own around it, an
 
 ### Reaping Ride
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Reaping Ride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/2-reaping-ride.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Riding one of your mounts across ripe crops harvests and replants them as you pass, with Harvest & Replant doing the work from the saddle. From level 2 the harvest goes into your inventory with Hoe Drop to Inventory.
@@ -532,6 +648,10 @@ Riding one of your mounts across ripe crops harvests and replants them as you pa
 | `inventoryLevel` | `2` | Ability level from which the harvest goes into your inventory with Hoe Drop to Inventory. |
 
 ### Pet Rations
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pet Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/3-pet-rations.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -548,6 +668,10 @@ A pet of yours that gets hurt eats a crop from your inventory, and Tame Regenera
 Taming leading Hunter makes the Feral Packmaster.
 
 ### Hound's Quarry
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hound&#x27;s Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/1-hounds-quarry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -576,6 +700,10 @@ Fetch wolves also go after the drops of mobs you killed far away, such as with a
 
 ### Wounded Pack
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wounded Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 When Last Breath saves one of your pets, Adrenaline fires for you as if you were at half health.
@@ -592,6 +720,10 @@ Taming leading Kinetics makes the Kinetic Packmaster.
 
 ### Bouncing Pack
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bouncing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/1-bouncing-pack.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your pets bounce like Rubber Soul and take less fall damage. A pet that pounces from 3 or more blocks up hits like a small mace smash.
@@ -606,6 +738,10 @@ Your pets bounce like Rubber Soul and take less fall damage. A pet that pounces 
 | `bounce` | `0.35` | Upward speed a pet bounces with after a fall. |
 
 ### Catapult Recall
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Catapult Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/2-catapult-recall.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -623,6 +759,10 @@ Beast Recall reaches farther, and the pet lands beside you with a small Windburs
 
 ### Lunging Guard
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lunging Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/3-lunging-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Your pets intercept shots with Guardian Instinct from farther away, dashing in as Lunge Conductor dashes.
@@ -639,6 +779,10 @@ Your pets intercept shots with Guardian Instinct from farther away, dashing in a
 Taming leading Nether makes the Infernal Packmaster.
 
 ### Hoglin Tamer
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hoglin Tamer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-nether/1-hoglin-tamer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -702,6 +846,10 @@ Tame Regeneration heals your pets more while they stand on stone or deepslate. A
 
 ### Cave Warning
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cave Warning" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-pickaxe/2-cave-warning.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While you mine, your nearest wolf growls when a creeper comes close, and the creeper glows for you.
@@ -752,6 +900,10 @@ Your llamas spit at whatever you shoot or whatever hurts you. The spit carries y
 
 ### Arrow Hounds
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Arrow Hounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Idle wolves fetch your arrows that missed and bring them back.
@@ -791,12 +943,16 @@ Your pets blink to reach a target or catch up with you, and arrive with Rift Res
 | `blinkByLevel` | `6, 8, 10` | Longest blink at levels 1, 2 and 3, in blocks. |
 | `petGapMillisByLevel` | `10000, 7000, 5000` | Time between two blinks of the same pet at levels 1, 2 and 3, in milliseconds. |
 | `targetGap` | `6` | Distance from its target past which a pet blinks toward it, in blocks. |
-| `lagGap` | `12` | Distance from you past which a pet blinks after you, in blocks. |
+| `lagGap` | `8` | Distance from you past which a pet blinks after you, in blocks. Keep it under 12, where the game already teleports a following pet to you. |
 | `stopShort` | `2` | Blocks a blink stops short of its goal. |
 | `watchRadius` | `48` | Radius around you in which pets are watched, in blocks. |
 | `resistanceTicks` | `40` | Ticks of Resistance a pet arrives with. |
 
 ### Void Fetch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Void Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/2-void-fetch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -814,6 +970,10 @@ Drops near you that your wolves fetch go straight into your ender chest instead 
 
 ### Gate Home
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Gate Home" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/3-gate-home.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 A pet Last Breath saves is sent to the spot your bound Rift Gate eye points at instead of beside you, out of the fight.
@@ -829,6 +989,10 @@ A pet Last Breath saves is sent to the spot your bound Rift Gate eye points at i
 Taming leading Seaborne makes the Tidal Packmaster.
 
 ### Sea Legs
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sea Legs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/1-sea-legs.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -847,6 +1011,10 @@ Your horse type mounts swim well and never throw you in deep water. From level 2
 
 ### Tide Empathy
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tide Empathy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/2-tide-empathy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Wild Empathy also bonds axolotls with a bucket of tropical fish and turtles with seagrass. They follow you in water.
@@ -860,6 +1028,10 @@ Wild Empathy also bonds axolotls with a bucket of tropical fish and turtles with
 | `followSpeed` | `1.2` | Walking speed of a following creature. |
 
 ### Drowned Glory
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Drowned Glory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/3-drowned-glory.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -876,6 +1048,10 @@ Taming leading Stealth makes the Silent Packmaster.
 
 ### Flanking Pack
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Flanking Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/1-flanking-pack.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A mob your pet bites loses you for a moment, so your next hit on it lands as an Assassinate opening.
@@ -887,6 +1063,10 @@ A mob your pet bites loses you for a moment, so your next hit on it lands as an 
 | `targetGapMillisByLevel` | `8000, 6000, 4000` | Time before the same mob can be flanked again, at levels 1, 2 and 3, in milliseconds. |
 
 ### Cutpurse Hound
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cutpurse Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/2-cutpurse-hound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -901,6 +1081,10 @@ A pet's first bite on a pillager, vindicator or piglin can roll Cutpurse's steal
 | `tripMillis` | `20000` | Longest one trip may take before it is given up, in milliseconds. |
 
 ### Covering Smoke
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Covering Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/3-covering-smoke.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
@@ -918,6 +1102,10 @@ Taming leading Swords makes the Bladed Packmaster.
 
 ### Blade Pack
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blade Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/1-blade-pack.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your pets' bites carry Hamstring and Executioner's Edge: fleeing targets are slowed and wounded ones take extra damage.
@@ -934,6 +1122,10 @@ Your pets' bites carry Hamstring and Executioner's Edge: fleeing targets are slo
 
 ### Flowing Pack
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Flowing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/2-flowing-pack.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Your Blade Flow stacks also flow into your pets nearby: each stack makes their bites hit harder.
@@ -946,6 +1138,10 @@ Your Blade Flow stacks also flow into your pets nearby: each stack makes their b
 | `bonusPerStack` | `0.06` | Extra bite damage per shared stack. 0.06 is 6%. |
 
 ### Whetted Fangs
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Whetted Fangs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/3-whetted-fangs.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -977,6 +1173,10 @@ A kill by one of your pets sets off Corpse Explosion at the corpse, and the pet 
 
 ### Bone Collar
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bone Collar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/2-bone-collar.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A pet that dies with Last Breath spent rises as one of your Skeletal Servants for a short while, still fighting at your side.
@@ -988,6 +1188,10 @@ A pet that dies with Last Breath spent rises as one of your Skeletal Servants fo
 | `petGapMillis` | `600000` | Time before the same pet can rise again, in milliseconds. |
 
 ### Frailty Bite
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Frailty Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/3-frailty-bite.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -1004,6 +1208,10 @@ Your pets' bites carry Curse of Frailty, so what they bite is weakened just as a
 Taming leading Unarmed makes the Iron-Fisted Packmaster.
 
 ### Brawling Pack
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brawling Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/1-brawling-pack.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -1024,6 +1232,10 @@ Your pets' bites can disarm what they bite. From level 2 they press a Pressure P
 
 ### Shared Stillness
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shared Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/2-shared-stillness.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While you meditate, your pets nearby gain absorption with you.
@@ -1036,6 +1248,10 @@ While you meditate, your pets nearby gain absorption with you.
 | `holdTicks` | `60` | Ticks each refresh of the pets' absorption lasts. |
 
 ### Avenged Pet
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Avenged Pet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/3-avenged-pet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

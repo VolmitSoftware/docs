@@ -2,7 +2,7 @@
 title: "Skill - Architect"
 description: "Architect XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -22,8 +22,8 @@ Placements and breaks re-check `adapt.use` on every block.
 ### Silk-Touch Glass (`architect-glass`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Silk-Touch Glass" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-glass-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Silk-Touch Glass" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-glass-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Silk-Touch Glass" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/glass.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Silk-Touch Glass" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/glass.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 0 knowledge
@@ -35,8 +35,8 @@ Personal controls: Glass selection (All eligible glass/Clear glass and panes/Sta
 ### Magic Foundation (`architect-foundation`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Magic Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-foundation-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Magic Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-foundation-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Magic Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/foundation.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Magic Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/foundation.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 1 knowledge, then 5 per level
@@ -55,8 +55,8 @@ Personal controls: Foundation control (Hold sneak/Tap sneak to start or stop); R
 ### Builder's Wand (`architect-placement`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Builder's Wand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-placement-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Builder's Wand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-placement-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Builder's Wand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/placement.bf8fe36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Builder's Wand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/placement.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 4 knowledge
@@ -74,8 +74,8 @@ Personal controls: Building control (Sneak to build/All eligible placements); Pl
 ### Redstone Remote (`architect-wireless-redstone`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Redstone Remote" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-wireless-redstone-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Redstone Remote" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-wireless-redstone-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Redstone Remote" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/wireless_redstone.fe5782f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Redstone Remote" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/wireless_redstone.fe5782f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 0 knowledge
@@ -91,8 +91,8 @@ Personal controls: Require sneak to activate (on/off).
 ### Elevator (`architect-elevator`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-elevator-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-elevator-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/elevator.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/elevator.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 1 knowledge
@@ -109,8 +109,8 @@ Personal controls: Upward travel (on/off); Downward travel (on/off); Require sne
 ### Smart Shape (`architect-smart-shape`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smart Shape" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-smart-shape-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Smart Shape" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-smart-shape-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smart Shape" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/smart_shape.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smart Shape" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/smart_shape.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 3 knowledge
@@ -127,8 +127,8 @@ Personal controls: Block families (All eligible orientations/Facing blocks/Signs
 ### Scaffolder (`architect-scaffolder`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Scaffolder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-scaffolder-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Scaffolder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-scaffolder-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Scaffolder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/scaffolder.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Scaffolder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/scaffolder.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 2 knowledge, then 4 per level
@@ -149,8 +149,8 @@ Personal controls: Scaffold control (Sneak-place/All eligible placements); Block
 ### Supply Line (`architect-supply-line`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Supply Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-supply-line-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Supply Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-supply-line-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Supply Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/supply_line.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Supply Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/supply_line.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 2 knowledge, then 5 per level
@@ -168,8 +168,8 @@ Personal controls: Loose inventory (on/off); Bundles (on/off); Shulker boxes (on
 ### Steady Hands (`architect-steady-hands`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Steady Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-steady-hands-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Steady Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-steady-hands-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Steady Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/steady_hands.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steady Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/steady_hands.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 2 knowledge, then 4 per level
@@ -189,8 +189,8 @@ Personal controls: Knockback protection (on/off); Fall protection (on/off).
 ### Chalk Line (`architect-chalk-line`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chalk Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-chalk-line-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Chalk Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-chalk-line-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chalk Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/chalk_line.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Chalk Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/chalk_line.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 1 knowledge, then 3 per level
@@ -219,8 +219,8 @@ Personal controls: Guide color (Shape color/Aqua/Gold/Purple); Guide density (fu
 ### Mason's Eraser (`architect-demolition`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mason&#x27;s Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-demolition-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mason&#x27;s Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-demolition-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mason&#x27;s Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/demolition.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mason&#x27;s Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/demolition.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 2 knowledge, then 4 per level
@@ -239,8 +239,8 @@ Personal controls: Require sneaking (on/off); Block selection (All eligible bloc
 ### Stonecutter Savant (`architect-stonecutter-savant`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stonecutter Savant" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-stonecutter-savant-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stonecutter Savant" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/architect-stonecutter-savant-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stonecutter Savant" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/stonecutter_savant.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stonecutter Savant" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/stonecutter_savant.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 2 knowledge
@@ -255,6 +255,11 @@ Personal controls: Require stonecutter in offhand (on/off).
 | `xpPerUse` | `2` | Skill XP paid per stonecutter opened. |
 
 ### Brickbat (`architect-brickbat`)
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brickbat" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/brickbat.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brickbat" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/brickbat.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 5 levels · 6 knowledge for level 1, 42 in all
 
@@ -279,7 +284,7 @@ Range is 9 blocks at level 1 and 28 at level 5. Each hit on a natural mob pays `
 
 The flying block is a snowball carrying the item with a half-size block display riding it. Neither is ever saved: a quit, chunk unload or server stop returns the block to your inventory, a throw that flies out its time drops where it ended, and the block is written into your player data until it lands, so a crash returns it on your next join. Tagged leftovers are removed when their chunk loads.
 
-No upgrade fuses Brickbat: a player who mutates Architect keeps it at level 1, free and without a power slot.
+No upgrade replaces Brickbat: a player who mutates Architect keeps it at level 1, free and without a power slot.
 
 Personal controls: Throw at aimed targets (on/off).
 

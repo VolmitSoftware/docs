@@ -2,18 +2,23 @@
 title: "Upgrades - Axes"
 description: "Axes upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
-These upgrades are available only after you [mutate](/adapt/35-mutations) Axes, and they replace the original [Axes](/adapt/13-skill-axes) adaptations they fuse. Each one needs an axe in the main hand.
+These upgrades are available only after you [mutate](/adapt/35-mutations) Axes, and they replace the original [Axes](/adapt/13-skill-axes) adaptations listed under each one. Each one needs an axe in the main hand.
 
 ## Upgrades
 
 ### Timberfall (`upgraded-axes-timberfall`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Axe Chop, Wood-Miner and Leaf-Miner
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Timberfall" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Timberfall" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Axe Chop, Wood-Miner and Leaf-Miner
 
 Break a log, wood, stem, mushroom block or mangrove root block with an axe, by default while sneaking, to fell the tree. Timberfall follows the trunk up to 32 blocks and breaks blocks of the same type within 5, 6 and 7 blocks of the broken block and of the trunk top, up to 80, 112 and 144 blocks at levels 1, 2 and 3. It then finds the first leaf block within 2 blocks of the trunk top and clears touching leaves of that type within 7 blocks, up to 192, 256 and 320 blocks. Blocks you are not allowed to break stay in place.
 
@@ -35,7 +40,12 @@ Personal controls: Activation gesture (While sneaking/While not sneaking/Always)
 
 ### Sundering Cleave (`upgraded-axes-sundering-cleave`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Sunder and Cleave
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sundering Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sundering Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave.23c3bb1-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Sunder and Cleave
 
 Every axe hit adds a shred stack to the struck target. Each stack removes 2.25, 3 and 3.75 armor points at levels 1, 2 and 3, plus half that much armor toughness. A target holds up to 3, 4 and 5 stacks, and the shred wears off 6 seconds after the last stack lands.
 
@@ -62,7 +72,12 @@ Personal controls: Ignore passive mobs (on/off); Affect players (on/off).
 
 ### Worldsplitter (`upgraded-axes-worldsplitter`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Axe Ground Smash and Throwing Axe
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Worldsplitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-worldsplitter.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Worldsplitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-worldsplitter.23c3bb1-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Axe Ground Smash and Throwing Axe
 
 Left-click air with an axe to throw it. The axe leaves your hand, costs 3 durability and flies at 2 blocks per tick. A living entity it hits takes the axe's melee damage times 1.1, 1.3 and 1.5 at levels 1, 2 and 3, using 10 for netherite, 9 for diamond, iron and stone, and 7 for wooden and golden axes. The throw cooldown is 2, 1.5 and 1 seconds and also puts that axe type on an item cooldown. The swing that breaks a block never throws.
 

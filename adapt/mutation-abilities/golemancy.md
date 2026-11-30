@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Golemancy"
 description: "The abilities of every mutation Golemancy leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Golemancy leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Golemancy is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Golemancy leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Golemancy is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/golemancy/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/golemancy/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/golemancy/adapt/<partn
 Golemancy leading Agility makes the Fleet Artificer.
 
 ### Running Frames
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Running Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/1-running-frames.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -30,6 +34,10 @@ Golems following you match part of your sprint speed and hop fences and one bloc
 | `hop` | `0.5` | Upward speed of a golem's hop over a fence or wall. |
 
 ### Sidestep Frames
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sidestep Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/2-sidestep-frames.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -96,6 +104,10 @@ Sneak and right click your Breaker golem with an empty hand to have it take down
 
 ### Runner Golem
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Runner Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-runner-golem.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. Cooldown: 20 s, 12 s, 6 s at levels 1, 2 and 3.
 
 When the stack in your hand runs out while you build, a nearby Gatherer golem brings a matching stack from its home chest.
@@ -129,6 +141,10 @@ Lumber golems fell the whole tree at once, as Wood-Miner does. From level 2 they
 
 ### Golem Cleave
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/2-golem-cleave.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Iron golem punches leave Sunder on what they hit and, with your Cleave, sweep through a share of your Cleave cone.
@@ -143,6 +159,10 @@ Iron golem punches leave Sunder on what they hit and, with your Cleave, sweep th
 | `sunderTicks` | `120` | Ticks the golem's Sunder stacks last. |
 
 ### Timber Mending
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Timber Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/3-timber-mending.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -161,6 +181,10 @@ Golemancy leading Blocking makes the Shielded Artificer.
 
 ### Shieldbearing Golems
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shieldbearing Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/1-shieldbearing-golems.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Guardian golem with a shield in its home chest catches shots aimed at you near it and sends them back at the shooter, as Mirror Block does. Each one wears the shield.
@@ -175,6 +199,10 @@ A Guardian golem with a shield in its home chest catches shots aimed at you near
 
 ### Formation Wall
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Formation Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/2-formation-wall.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Golems following you cut the damage of shots that pass them on the way to you, as Shield Wall does for players behind a shield.
@@ -188,6 +216,10 @@ Golems following you cut the damage of shots that pass them on the way to you, a
 | `wallHeight` | `2.5` | Height distance from a shot's path within which a golem blocks it, in blocks. |
 
 ### Bastion Rally
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bastion Rally" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/3-bastion-rally.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -206,6 +238,10 @@ Golemancy leading Brewing makes the Distilled Artificer.
 
 ### Alchemist Golem
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Alchemist Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/1-alchemist-golem.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Sorter golem beside a brewing stand keeps it running from its home chest: it adds blaze powder, water bottles and nether wart, and carries finished potions home.
@@ -218,6 +254,10 @@ A Sorter golem beside a brewing stand keeps it running from its home chest: it a
 | `radius` | `96` | Blocks from you within which Sorters tend stands. |
 
 ### Medic Golem
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Medic Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/2-medic-golem.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
@@ -235,6 +275,10 @@ A Guardian golem with splash potions in its home chest throws healing at you whe
 | `effectTicks` | `400` | Ticks a thrown lasting effect such as Poison or Regeneration lasts. |
 
 ### Brewed Rune
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brewed Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/3-brewed-rune.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -282,6 +326,10 @@ Each Dormant Golem you carry banks the time it sleeps into the Time in a Bottle 
 | `capMillisByLevel` | `300000, 600000, 900000` | Most time the bottle fills to from sleeping golems at levels 1, 2 and 3, in milliseconds. |
 
 ### Golem Collateral
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Collateral" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/3-golem-collateral.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -340,6 +388,10 @@ Golemancy leading Discovery makes the Wayfaring Artificer.
 
 ### Scout Golem
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scout Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/1-scout-golem.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A golem following you outlines chests and spawners all around itself, as Keen Eye does. At level 3 it waits at the first chest it finds until you catch up.
@@ -369,6 +421,10 @@ A Breaker golem with a brush in its home chest works the suspicious sand and gra
 
 ### Stoneset Golems
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stoneset Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/3-stoneset-golems.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Golems standing among stone and deepslate gain World Armor from the blocks around them, as you do.
@@ -386,6 +442,10 @@ Golemancy leading Enchanting makes the Runic Artificer.
 
 ### Essence Shelves
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Essence Shelves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/1-essence-shelves.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Gatherer golem holding essence near your enchanting table counts as bookshelves.
@@ -398,6 +458,10 @@ A Gatherer golem holding essence near your enchanting table counts as bookshelve
 | `radius` | `8` | Blocks from the table within which Gatherers count. |
 
 ### Bookbound Runes
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bookbound Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/2-bookbound-runes.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -441,6 +505,10 @@ A Breaker golem with a shovel in its home chest digs the soft ground around each
 
 ### Golem Stomp
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Stomp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/2-golem-stomp.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 When your iron golems slam a mob, the ground heaves like an Earth Mover: the mob is thrown up and slowed.
@@ -454,6 +522,10 @@ When your iron golems slam a mob, the ground heaves like an Earth Mover: the mob
 | `slowAmplifier` | `1` | Slowness amplifier; 0 is Slowness I. |
 
 ### Sinkhole Retreat
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sinkhole Retreat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/3-sinkhole-retreat.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -473,6 +545,10 @@ A golem of yours that drops low on health on soft ground burrows in, heals there
 Golemancy leading Herbalism makes the Verdant Artificer.
 
 ### Green Hands
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Green Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/1-green-hands.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -522,6 +598,10 @@ Golemancy leading Hunter makes the Feral Artificer.
 
 ### Trail Golems
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trail Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/1-trail-golems.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A mob you wound into a Blood Trail is chased by your Guardian golems nearby until the trail ends or the mob dies.
@@ -546,6 +626,10 @@ Animals your Rancher golems cull count as clean Trophy Skinner kills, so a pen p
 | `shareByLevel` | `0.5, 0.75, 1` | Share of your Trophy Skinner chances a cull rolls at levels 1, 2 and 3. |
 
 ### Giant Killers
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Giant Killers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/3-giant-killers.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -581,6 +665,10 @@ Your own golem counts as a slime block for you: land on it to bounce back up wit
 | `edgeMargin` | `0.4` | How far past the golem's edge you may land, in blocks. |
 
 ### Ground Pound
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ground Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/2-golem-ground-pound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -638,6 +726,10 @@ Your Breaker golems break basalt, blackstone and netherrack faster in the Nether
 | `fasterByLevel` | `0.25, 0.5, 0.75` | How much faster Breakers work in the Nether at levels 1, 2 and 3. 0.25 is 25% faster. |
 
 ### Ghast Guard
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ghast Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/3-ghast-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -702,6 +794,10 @@ Golemancy leading Ranged makes the Far-Sighted Artificer.
 
 ### Archer Golems
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Archer Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/1-archer-golems.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your Guardian and iron golems shoot arrows from your inventory at hostile mobs, with your Force Shot and Arrow Piercing. Arrow Recovery sends some spent arrows back to you.
@@ -722,6 +818,10 @@ Your Guardian and iron golems shoot arrows from your inventory at hostile mobs, 
 
 ### Pinning Snow
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pinning Snow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/2-pinning-snow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Your frost golems' snowballs carry your Pinning Shot slow.
@@ -733,6 +833,10 @@ Your frost golems' snowballs carry your Pinning Shot slow.
 | `reapplyMillis` | `1000` | Time before snowballs can pin the same target again, in milliseconds. |
 
 ### Returned Fire
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Returned Fire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/3-returned-fire.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -761,6 +865,10 @@ A golem whose home chest is an ender chest delivers what it carries into your ow
 
 ### Pocket Stasis
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pocket Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/2-pocket-stasis.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A golem you pack with Stasis goes straight into your ender chest. Take its Dormant Golem out anywhere and wake it there.
@@ -771,6 +879,10 @@ A golem you pack with Stasis goes straight into your ender chest. Take its Dorma
 | `heldByLevel` | `1, 2, 3` | Most Dormant Golems your ender chest holds this way at levels 1, 2 and 3. |
 
 ### Magnet Gatherers
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Magnet Gatherers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/3-magnet-gatherers.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -805,6 +917,10 @@ Angler golems roll Fisher's Fantasy on their catches at part of your chance, and
 
 ### Swimming Gatherers
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Swimming Gatherers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/2-swimming-gatherers.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Gatherer golems wade out for drops floating in water or sunk on the bottom near them, moving as Dolphin's Grace moves you.
@@ -820,6 +936,10 @@ Gatherer golems wade out for drops floating in water or sunk on the bottom near 
 | `radius` | `96` | Blocks from you within which Gatherers wade. |
 
 ### Brine Golems
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brine Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/3-brine-golems.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -840,6 +960,10 @@ Golemancy leading Stealth makes the Silent Artificer.
 
 ### Silent Sentry
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Silent Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/1-silent-sentry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Guardian golems stay invisible and silent until a mob targets you. Then one appears behind it, and its first hit lands with part of your Assassinate.
@@ -856,6 +980,10 @@ Guardian golems stay invisible and silent until a mob targets you. Then one appe
 | `commandMillis` | `10000` | How long the Guardian stays on the ambushed mob, in milliseconds. |
 
 ### Smoking Frame
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Smoking Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/2-smoking-frame.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -906,6 +1034,10 @@ Bone golems that hold a sword fight with your sword skills: Bloody Blade bleeds,
 
 ### Golem Riposte
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/2-golem-riposte.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
 When a Guardian golem near you takes a hit, your Riposte Window opens on the attacker as if you had blocked it.
@@ -916,6 +1048,10 @@ When a Guardian golem near you takes a hit, your Riposte Window opens on the att
 | `coverRadius` | `8` | Blocks from you within which a Guardian's hit counts as meant for you. |
 
 ### Golem Whetstone
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Whetstone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/3-golem-whetstone.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -955,6 +1091,10 @@ Your Rancher golems become keepers: each round they heal your pets and the anima
 
 ### Pet Warden
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pet Warden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/2-pet-warden.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Guardian golems watch over your pets too. A mob that hurts one of your pets near a Guardian becomes that golem's target.
@@ -965,7 +1105,20 @@ Guardian golems watch over your pets too. A mob that hurts one of your pets near
 | `radiusByLevel` | `16, 20, 24` | Blocks from the hurt pet within which a Guardian takes up its defence at levels 1, 2 and 3. |
 | `commandMillis` | `15000` | How long the Guardian stays on the attacker before it returns, in milliseconds. |
 
-No ability fills the third slot.
+### Stasis Kennel
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stasis Kennel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/3-stasis-kennel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Third slot. No cooldown.
+
+Right-click one of your pets with the Artificer's Crook to hold it in stasis where it stands, the way Stasis holds a golem: it cannot move, be hurt or wander off until you wake it the same way.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `petsByLevel` | `1, 2, 3` | Pets held in stasis at once at levels 1, 2 and 3. |
 
 ## TragOul
 
@@ -986,9 +1139,23 @@ Hand a golem core to one of your skeletal servants and it works as a bone golem.
 | `surveyMillis` | `10000` | Time between searches for legionnaires loaded from disk, in milliseconds. |
 | `cooldownMillis` | `0` | Cooldown between two enlistments, in milliseconds. |
 
-No ability fills the second slot.
+### Bone Shift
+
+Second slot. No cooldown.
+
+When one of your golems falls, a skeletal servant climbs out of the wreck and takes over its shift, fighting there for a while. It counts toward your servant cap.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shiftTicksByLevel` | `200, 400, 600` | How long the servant fights at levels 1, 2 and 3, in ticks. |
+| `ownerReach` | `64` | Farthest you can be from the fallen golem for a servant to rise, in blocks. |
 
 ### Painful Guard
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Painful Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/3-painful-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -1005,6 +1172,10 @@ Golemancy leading Unarmed makes the Iron-Fisted Artificer.
 
 ### Brawler Frame
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brawler Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your iron golems build a combo of their own punches, and the last punch of a run hurls the target as Grapple does.
@@ -1018,6 +1189,10 @@ Your iron golems build a combo of their own punches, and the last punch of a run
 | `hurlLift` | `0.5` | Upward speed of the hurl. |
 
 ### Golem Clap
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/2-golem-clap.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -1034,6 +1209,10 @@ When three or more hostiles close in on you, a Guardian golem near you claps the
 | `maxPushed` | `12` | Most hostiles one clap pushes. |
 
 ### Opening Bell
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Opening Bell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/3-opening-bell.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 

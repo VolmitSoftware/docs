@@ -2,7 +2,7 @@
 title: "Skill - Seaborne"
 description: "Seaborne XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -18,8 +18,8 @@ Every adaptation has an Enabled control at the bottom of its level screen. Perso
 ### Organic Oxygen Tank (`seaborne-oxygen`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Organic Oxygen Tank" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-oxygen-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Organic Oxygen Tank" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-oxygen-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Organic Oxygen Tank" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/oxygen.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Organic Oxygen Tank" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/oxygen.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4, 4, 5, 6, 7 knowledge
@@ -34,8 +34,8 @@ Passive oxygen bonus is `level * airPerLevelTics / 75`, clamped to 1, and 1 is a
 ### Dolphin's Grace (`seaborne-speed`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dolphin&#x27;s Grace" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-speed-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Dolphin&#x27;s Grace" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-speed-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dolphin&#x27;s Grace" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/speed.bf8fe36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Dolphin&#x27;s Grace" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/speed.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 7 levels · 2 knowledge, then 3 per level
@@ -45,8 +45,8 @@ Water movement efficiency is `level / maxLevel`, capped at 1, and sprint-swimmin
 ### Fisher's Fantasy (`seaborne-fishers-fantasy`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fisher&#x27;s Fantasy" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-fishers-fantasy-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fisher&#x27;s Fantasy" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-fishers-fantasy-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fisher&#x27;s Fantasy" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fishers_fantasy.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fisher&#x27;s Fantasy" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fishers_fantasy.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 7 levels · 2 knowledge, then 5 per level
@@ -66,8 +66,8 @@ Each committed fish catch makes one roll, with chance interpolated from `bonusCh
 ### Turtle Miner (`seaborne-turtles-mining-speed`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Turtle Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-turtles-mining-speed-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Turtle Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-turtles-mining-speed-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Turtle Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/turtles_mining_speed.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Turtle Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/turtles_mining_speed.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 3 knowledge
@@ -90,8 +90,8 @@ Personal controls: Compensate floating penalty (on/off).
 ### Tidecaller (`seaborne-tidecaller`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tidecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-tidecaller-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tidecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-tidecaller-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tidecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/tidecaller.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tidecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/tidecaller.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -131,6 +131,11 @@ Personal controls: Sneak trigger (on/off); Attack trigger (on/off); Sneak requir
 
 ### Tidal Ward (`seaborne-pressure-diver`)
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tidal Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/pressure_diver.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tidal Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/pressure_diver.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 5 levels · 6, 6, 8, 10, 12 knowledge
 
 While the player is wet (in water, swimming, or in rain that falls on them), the ward gains absorption health each second up to its cap. Any damage stops it from gaining for the pause time, so it cannot keep refilling during a fight, and drowning damage counts. After the player dries off, the ward keeps its hearts for the linger time and then drains them. The ward holds only its own points: it raises the absorption limit by what it holds, never refills absorption from a golden apple or another adaptation, and absorption it lost to damage only comes back at the normal gain rate. Leaving and re-entering water refills nothing. The id is still `seaborne-pressure-diver`, so players who had Pressure Diver keep their levels. Pressure Diver's Mining Fatigue counter moved to Turtle Miner.
@@ -150,8 +155,8 @@ While the player is wet (in water, swimming, or in rain that falls on them), the
 ### Coral Gardener (`seaborne-coral-gardener`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Coral Gardener" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-coral-gardener-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Coral Gardener" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-coral-gardener-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Coral Gardener" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/coral_gardener.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Coral Gardener" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/coral_gardener.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 4 per level
@@ -172,8 +177,8 @@ Personal controls: Preserve placed coral (on/off); Bonemeal coral growth (on/off
 ### Deep Salvager (`seaborne-deep-salvager`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Salvager" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-deep-salvager-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Deep Salvager" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-deep-salvager-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Salvager" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/deep_salvager.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deep Salvager" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/deep_salvager.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 4 knowledge
@@ -195,8 +200,8 @@ Personal controls: Container outlines (on/off); Outlined containers (All treasur
 ### Ink Veil (`seaborne-ink-veil`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ink Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-ink-veil-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ink Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-ink-veil-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ink Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/ink_veil.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ink Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/ink_veil.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -222,8 +227,8 @@ Personal controls: Own ink density (full/half/quarter). Own ink density changes 
 ### Trident Mastery (`seaborne-trident-mastery`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trident Mastery" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-trident-mastery-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Trident Mastery" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-trident-mastery-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trident Mastery" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/trident_mastery.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Trident Mastery" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/trident_mastery.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge, then 5 per level
@@ -246,8 +251,8 @@ Personal controls: Trident recall (on/off).
 ### Fish Whisperer (`seaborne-fish-whisperer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fish Whisperer" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-fish-whisperer-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fish Whisperer" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-fish-whisperer-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fish Whisperer" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fish_whisperer.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fish Whisperer" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fish_whisperer.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 4 per level
@@ -269,8 +274,8 @@ Personal controls: Attract fish (on/off); Animal combat assistance (on/off); Fis
 ### Hydro Jet (`seaborne-hydro-jet`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hydro Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-hydro-jet-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hydro Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-hydro-jet-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hydro Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/hydro_jet.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hydro Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/hydro_jet.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 4 per level
@@ -292,8 +297,8 @@ Personal controls: Jet gesture (Single sneak/Double sneak); Food reserve (No res
 ### Brine Skin (`seaborne-brine-skin`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brine Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-brine-skin-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Brine Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/seaborne-brine-skin-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brine Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/brine_skin.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brine Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/brine_skin.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge
@@ -309,6 +314,11 @@ In water, while swimming, or with rain falling on the player, Regeneration is ap
 | `lingerSecondsFactor` | `4` | Extra linger seconds gained at max level. |
 
 ### Storm Strike (`seaborne-storm-strike`)
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Storm Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/storm_strike.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Storm Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/storm_strike.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 5 levels · 11, 11, 14, 17, 20 knowledge
 
@@ -333,6 +343,11 @@ Each strike is a real lightning bolt on the target, seen and heard like weather 
 | `strikePlayers` | `false` | Whether strikes land on other players where PvP is allowed. |
 
 ### Rain-Fed (`seaborne-rain-fed`)
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rain-Fed" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/rain_fed.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rain-Fed" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/rain_fed.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 5 levels · 6, 6, 8, 10, 12 knowledge
 

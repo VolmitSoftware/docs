@@ -2,7 +2,7 @@
 title: "Upgrades - TragOul"
 description: "TragOul upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -13,7 +13,12 @@ These upgrades are available only after you merge TragOul into a mutated skill (
 
 ### Crimson Tide (`upgraded-tragoul-crimson-tide`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Soul Siphon, Will of Pain and Thorns
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Crimson Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Crimson Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Soul Siphon, Will of Pain and Thorns
 
 Damage you are credited for heals you for 25, 35 or 45 percent of it at levels 1, 2 and 3. This counts the same sources as Soul Siphon, including melee, arrows, TNT you lit and lingering clouds you threw. Siphon healing is capped at 5, 7 or 9 health per second and by your missing health.
 
@@ -43,7 +48,12 @@ Personal controls: Ignore passive mobs (on/off), which keeps thorns off passive 
 
 ### Plague Nova (`upgraded-tragoul-plague-nova`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Corpse Explosion, Plague Bearer and Corpse Lances
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Plague Nova" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Plague Nova" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Corpse Explosion, Plague Bearer and Corpse Lances
 
 Every mob you kill bursts in a blood nova that hits up to 12 hostile mobs within 5.5, 7 or 8.5 blocks at levels 1, 2 and 3. Each takes 3 damage plus 25, 35 or 45 percent of the dead mob's maximum health, at most 24. A mob struck by a nova cannot burst again for 5 seconds.
 
@@ -80,7 +90,12 @@ Personal controls: Ignore passive mobs (on/off); Eligible target types (All perm
 
 ### Deathless (`upgraded-tragoul-deathless`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Last Rites and Marrow Armor
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Deathless" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deathless" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Last Rites and Marrow Armor
 
 Lich's Bargain. A hit of at least 2 damage after armor spends one bone from your inventory and absorbs 35, 45 or 55 percent of it at levels 1, 2 and 3. Bones absorb at most one hit every 2.5 seconds. With no bones, the hit lands in full.
 

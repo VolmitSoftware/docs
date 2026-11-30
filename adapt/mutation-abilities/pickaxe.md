@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Pickaxes"
 description: "The abilities of every mutation Pickaxes leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Pickaxes leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Pickaxes is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Pickaxes leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Pickaxes is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/pickaxe/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/pickaxe/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/pickaxe/adapt/<partner
 Pickaxes leading Agility makes the Fleet Delver.
 
 ### Chimney Climb
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Chimney Climb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-chimney-climb.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -28,6 +32,10 @@ Mine the block above you while clinging to the shaft wall with Wall Jump and you
 | `lift` | `0.42` | Upward speed of each lift. |
 
 ### Ore Rush
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ore Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/2-ore-rush.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -43,6 +51,10 @@ Each ore Veinminer breaks banks Wind Up steps. Start sprinting within 5 seconds 
 | `ticksPerStep` | `10` | Ticks of speed each step lasts. |
 
 ### Seam Leap
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seam Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-leap.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
@@ -92,6 +104,10 @@ Sneak-mine stone on one of your Chalk Line guides and Tunnel Bore runs along the
 
 ### Backfill Vein
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Backfill Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/3-backfill-vein.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 After Veinminer clears a vein, the holes it left are filled with cobblestone or cobbled deepslate from your inventory.
@@ -108,6 +124,10 @@ Pickaxes leading Axes makes the Cleaving Delver.
 
 ### Bark Chisel
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bark Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-bark-chisel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Ore Chisel works on logs: right-click a log with your pickaxe to chip off a plank and a stick while the log stays put, until its chips are spent. With Bark Hide, chips harden your skin.
@@ -123,6 +143,10 @@ Ore Chisel works on logs: right-click a log with your pickaxe to chip off a plan
 
 ### Mineshaft Bore
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mineshaft Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/2-mineshaft-bore.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Tunnel Bore clears planks and fences, then rails and cobwebs, so an old mineshaft opens up as you bore through it. The wood comes to your inventory and chests are left standing.
@@ -133,6 +157,10 @@ Tunnel Bore clears planks and fences, then rails and cobwebs, so an old mineshaf
 | `railsLevel` | `2` | Level from which rails and cobwebs are cleared too. |
 
 ### Hafted Pick
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hafted Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/3-hafted-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -151,6 +179,10 @@ Your pickaxe swings like an axe at cave pests: a hit on a silverfish, cave spide
 Pickaxes leading Blocking makes the Shielded Delver.
 
 ### Miner's Bulwark
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Miner&#x27;s Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/1-miners-bulwark.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -176,6 +208,10 @@ Gravel and sand that fall onto you while you mine land on the shield in your off
 
 ### Stone Steady
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stone Steady" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/3-stone-steady.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 While you have 2 or more Stone Skin stacks, an axe hit that disables your shield takes it out for less time.
@@ -192,6 +228,10 @@ Pickaxes leading Brewing makes the Distilled Delver.
 
 ### Bottled Vein
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bottled Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/1-bottled-vein.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Each ore Veinminer breaks adds time to the helpful potion effects on you, up to the length they had when first seen.
@@ -203,6 +243,10 @@ Each ore Veinminer breaks adds time to the helpful potion effects on you, up to 
 
 ### Tempered Draught
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tempered Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-tempered-draught.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 1 min.
 
 Drink a potion with a pickaxe in your other hand and Repair Rhythm restores the pickaxe by a set amount.
@@ -213,6 +257,10 @@ Drink a potion with a pickaxe in your other hand and Repair Rhythm restores the 
 | `repairByLevel` | `20, 35, 50` | Durability restored per drink at levels 1, 2 and 3. |
 
 ### Blazing Smelt
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blazing Smelt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/3-blazing-smelt.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -230,6 +278,10 @@ Pickaxes leading Chronos makes the Timeless Delver.
 
 ### Rewound Pick
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rewound Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 min, 15 min, 10 min at levels 1, 2 and 3.
 
 When Unbreakable Pact catches your pickaxe at 1 durability, time winds it back and restores the wear it took recently.
@@ -240,6 +292,10 @@ When Unbreakable Pact catches your pickaxe at 1 durability, time winds it back a
 | `windowMillisByLevel` | `30000, 60000, 120000` | How far back the wound back wear reaches at levels 1, 2 and 3, in milliseconds. |
 
 ### Stone Debt
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stone Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/2-stone-debt.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -253,6 +309,10 @@ While Stone Skin stacks are up, Borrowed Time defers more of each hit you take a
 | `minimumDamage` | `1` | Smallest hit that is deferred. |
 
 ### Lasting Survey
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lasting Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/3-lasting-survey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -274,6 +334,10 @@ Pickaxes leading Crafting makes the Forged Delver.
 
 ### Vein to Block
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Vein to Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/1-vein-to-block.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Ore a Veinminer run brings in arrives compacted: every 9 ingots, gems or dust become a storage block in your inventory, and each block pays experience.
@@ -285,6 +349,10 @@ Ore a Veinminer run brings in arrives compacted: every 9 ingots, gems or dust be
 
 ### Maker Mending
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Maker Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Repair Rhythm procs also mend the tool or armor piece held in your off hand.
@@ -295,6 +363,10 @@ Repair Rhythm procs also mend the tool or armor piece held in your off hand.
 | `repairByLevel` | `2, 3, 4` | Durability restored to the off-hand item per repair at levels 1, 2 and 3. |
 
 ### Field Mend
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Field Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/3-field-mend.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -310,6 +382,10 @@ When Unbreakable Pact stops your pickaxe at 1 durability, it patches itself with
 Pickaxes leading Discovery makes the Wayfaring Delver.
 
 ### Seam Survey
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seam Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/1-seam-survey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -327,6 +403,10 @@ A Quarry Sense scan also outlines geodes, then mineshafts and dungeons, then oth
 
 ### Polished Relic
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Polished Relic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/2-polished-relic.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Heads and skulls you break free with Trophy Polish come out appraised and pay a Relic Appraiser's worth of experience at once.
@@ -338,6 +418,10 @@ Heads and skulls you break free with Trophy Polish come out appraised and pay a 
 | `multiplierByLevel` | `1.5, 2, 2.5` | Times an appraisal's experience paid at levels 1, 2 and 3. |
 
 ### Assay Chisel
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Assay Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/3-assay-chisel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 3 s.
 
@@ -355,6 +439,10 @@ Pickaxes leading Enchanting makes the Runic Delver.
 
 ### Book Bound Pick
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Book Bound Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/1-book-bound-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Carry an enchanted book of Fortune or Silk Touch and your pickaxe uses it on ore: Silk Touch while you sneak, Fortune otherwise. The book is kept.
@@ -365,6 +453,10 @@ Carry an enchanted book of Fortune or Silk Touch and your pickaxe uses it on ore
 | `fortuneCapByLevel` | `1, 2, 3` | Highest Fortune level a book lends at levels 1, 2 and 3. |
 
 ### Mending Pact
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mending Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -377,6 +469,10 @@ When Unbreakable Pact holds a Mending pickaxe at 1 durability, experience orbs n
 | `maxOrbs` | `32` | Most orbs pulled at once. |
 
 ### Vein Experience
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Vein Experience" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/3-vein-experience.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -393,6 +489,10 @@ Pickaxes leading Excavation makes the Earthen Delver.
 
 ### Pick and Sieve
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pick and Sieve" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your pickaxe digs dirt, sand, gravel and clay near shovel speed, and with Gravekeeper those digs still turn up bones, treasure and bonus drops.
@@ -407,6 +507,10 @@ Your pickaxe digs dirt, sand, gravel and clay near shovel speed, and with Gravek
 
 ### Clay Vein
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Clay Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/2-clay-vein.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Sneak-mine clay or gravel and Veinminer chains through the connected blocks, sending them to your inventory.
@@ -417,6 +521,10 @@ Sneak-mine clay or gravel and Veinminer chains through the connected blocks, sen
 | `blocksByLevel` | `8, 16, 24` | Most blocks one chain breaks at levels 1, 2 and 3. |
 
 ### Shared Rhythm
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shared Rhythm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -474,6 +582,10 @@ Pickaxes leading Herbalism makes the Verdant Delver.
 
 ### Geode Picking
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Geode Picking" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/1-geode-picking.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Mining an amethyst cluster, glow lichen or cave vines with a pickaxe can replant it like Harvest and Replant, so cave crops regrow where you mined them.
@@ -484,6 +596,10 @@ Mining an amethyst cluster, glow lichen or cave vines with a pickaxe can replant
 | `replantChanceByLevel` | `0.5, 0.75, 1` | Chance each cave plant replants at levels 1, 2 and 3. |
 
 ### Lush Sense
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lush Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/2-lush-sense.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -498,6 +614,10 @@ A Quarry Sense scan also outlines azalea, rooted dirt and spore blossoms, so you
 | `glowTicks` | `200` | Ticks the outlines last. |
 
 ### Fungus Vein
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fungus Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/3-fungus-vein.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -514,6 +634,10 @@ Pickaxes leading Hunter makes the Feral Delver.
 
 ### Stone Listener
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stone Listener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 10 s.
 
 Tunnel Bore and Veinminer breaks show you the hostile mobs near you through the rock for a moment, outlined like a Blood Trail mark.
@@ -527,6 +651,10 @@ Tunnel Bore and Veinminer breaks show you the hostile mobs near you through the 
 
 ### Spawner Trophy
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spawner Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A spawner you break with a pickaxe also drops its mob's Trophy Skinner materials.
@@ -538,6 +666,10 @@ A spawner you break with a pickaxe also drops its mob's Trophy Skinner materials
 | `maxPerRoll` | `3` | Most items one roll drops. |
 
 ### Pit Trap
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pit Trap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/3-pit-trap.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -557,6 +689,10 @@ Pickaxes leading Kinetics makes the Kinetic Delver.
 
 ### Drop Shaft
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Drop Shaft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/1-drop-shaft.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Break the block under your feet with a pickaxe and keep falling: each next block breaks as you reach it, and the landing is soft as hay.
@@ -571,6 +707,10 @@ Break the block under your feet with a pickaxe and keep falling: each next block
 
 ### Quarry Quake
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quarry Quake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/2-quarry-quake.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Each Stone Skin stack adds armor toughness to Quake Guard's brace after a smash.
@@ -582,6 +722,10 @@ Each Stone Skin stack adds armor toughness to Quake Guard's brace after a smash.
 | `braceTicks` | `60` | Ticks the extra toughness lasts after the smash. |
 
 ### Vein Burst
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Vein Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-vein-burst.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
@@ -599,6 +743,10 @@ The last ore of a Veinminer chain bursts out like a small Windburst, throwing ne
 Pickaxes leading Nether makes the Infernal Delver.
 
 ### Molten Bore
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Molten Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-molten-bore.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -624,6 +772,10 @@ Mining nether gold ore, then gilded blackstone, then gold blocks does not anger 
 
 ### Lava Seal
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lava Seal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-lava-seal.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. Cooldown: 45 s, 35 s, 25 s at levels 1, 2 and 3.
 
 When a block you mine lets lava out next to you, Fire Resistance holds off the burn completely for a few seconds and Lava Walker carries you out of the flow.
@@ -641,6 +793,10 @@ Pickaxes leading Ranged makes the Far-Sighted Delver.
 
 ### Stone Splinters
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stone Splinters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/1-stone-splinters.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Blocks Tunnel Bore breaks can fire a stone shard at the nearest hostile. Shards carry your Arrow Piercing and Pinning Shot.
@@ -656,6 +812,10 @@ Blocks Tunnel Bore breaks can fire a stone shard at the nearest hostile. Shards 
 
 ### Chisel Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Chisel Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/2-chisel-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
 Ore Chisel's air click reaches much farther: a stone chip flies out to the ore and chisels it where it sits.
@@ -668,6 +828,10 @@ Ore Chisel's air click reaches much farther: a stone chip flies out to the ore a
 | `durability` | `2` | Pickaxe durability spent per far chisel. |
 
 ### Quarry Archer
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quarry Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -684,6 +848,10 @@ Pickaxes leading Rift makes the Rifted Delver.
 
 ### Deep Pocket Pick
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Deep Pocket Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/1-deep-pocket-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 With a full inventory, pickaxe drops go to your ender chest. Veinminer chains also pull loose drops near the vein into it.
@@ -695,6 +863,10 @@ With a full inventory, pickaxe drops go to your ender chest. Veinminer chains al
 
 ### Spare Pick Pull
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spare Pick Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/2-spare-pick-pull.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 2 min, 1 min, 30 s at levels 1, 2 and 3.
 
 When Unbreakable Pact stops your pickaxe at 1 durability, the worn pick goes into your ender chest and the best spare pickaxe there comes to your hand.
@@ -705,6 +877,10 @@ When Unbreakable Pact stops your pickaxe at 1 durability, the worn pick goes int
 | `minimumDurability` | `16` | Durability a spare pickaxe needs left to be brought to your hand. |
 
 ### End Stone Rush
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of End Stone Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -722,6 +898,10 @@ Pickaxes leading Seaborne makes the Tidal Delver.
 
 ### Dry Bore
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Dry Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/1-dry-bore.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Tunnel Bore under water pushes the water out of each face it cuts and holds an air pocket there for a while, so you can cut a sea floor tunnel and breathe in it.
@@ -732,6 +912,10 @@ Tunnel Bore under water pushes the water out of each face it cuts and holds an a
 | `holdTicksByLevel` | `200, 400, 600` | Ticks each cut face is kept clear of water at levels 1, 2 and 3. |
 
 ### Salvage Scan
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Salvage Scan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/2-salvage-scan.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -745,6 +929,10 @@ Quarry Sense under water also outlines sunken chests and barrels, the ones Deep 
 | `glowTicks` | `200` | Ticks the container outlines last. |
 
 ### Quench Strike
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quench Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/3-quench-strike.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -761,6 +949,10 @@ Pickaxes leading Stealth makes the Silent Delver.
 
 ### Muffled Pick
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Muffled Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Sculk sensors and shriekers do not hear most of your sneaking mining, and at level 3 none of it, so you can mine an ancient city without waking the Warden.
@@ -771,6 +963,10 @@ Sculk sensors and shriekers do not hear most of your sneaking mining, and at lev
 | `ignoreChanceByLevel` | `0.5, 0.75, 1` | Share of sneaking mining sculk ignores at levels 1, 2 and 3. |
 
 ### Cave Ambush
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cave Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/2-cave-ambush.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 3 s.
 
@@ -785,6 +981,10 @@ A sneaking pickaxe hit on a mob that has not noticed you lands as an Assassinate
 | `maxPierceShare` | `0.5` | Largest share the pierce can add. |
 
 ### Rock Skin Ghost
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rock Skin Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -801,6 +1001,10 @@ Pickaxes leading Swords makes the Bladed Delver.
 
 ### Whetstone Vein
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Whetstone Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Ore broken by Veinminer slowly hones your edge by Whetstone Ritual steps while a sword rides your hotbar, up to a cap, at no level cost.
@@ -815,6 +1019,10 @@ Ore broken by Veinminer slowly hones your edge by Whetstone Ritual steps while a
 
 ### Shared Pact
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shared Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/2-shared-pact.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Unbreakable Pact also guards your sword: a hit that would break it can stop at 1 durability.
@@ -825,6 +1033,10 @@ Unbreakable Pact also guards your sword: a hit that would break it can stop at 1
 | `chanceByLevel` | `0.5, 0.75, 1` | Chance the pact holds the sword at levels 1, 2 and 3. |
 
 ### Trophy Notch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trophy Notch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/3-trophy-notch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -841,6 +1053,10 @@ Pickaxes leading Taming makes the Wild Delver.
 
 ### Ore Hound
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ore Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/1-ore-hound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 Breaking an ore sends your nearest wolf to the next block of that ore nearby. It sits beside it and the ore glows for you for 5 seconds.
@@ -856,6 +1072,10 @@ Breaking an ore sends your nearest wolf to the next block of that ore nearby. It
 
 ### Pack Llama
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Llama" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-llama.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Mining drops that do not fit your inventory are carried to your llama nearby and kept at its side for you.
@@ -866,6 +1086,10 @@ Mining drops that do not fit your inventory are carried to your llama nearby and
 | `radiusByLevel` | `8, 12, 16` | Blocks to your llama at levels 1, 2 and 3. |
 
 ### Rhythm Mend
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rhythm Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -883,6 +1107,10 @@ Pickaxes leading TragOul makes the Sanguine Delver.
 
 ### Blooded Pick
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blooded Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/1-blooded-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While you are above half health, a damaged pickaxe drinks 1 health from you every so many blocks and restores durability.
@@ -896,6 +1124,10 @@ While you are above half health, a damaged pickaxe drinks 1 health from you ever
 
 ### Fossil Raise
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fossil Raise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/2-fossil-raise.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Breaking a bone block with a pickaxe raises a Skeletal Servant from it at no bone cost, one at a time, for a limited time.
@@ -906,6 +1138,10 @@ Breaking a bone block with a pickaxe raises a Skeletal Servant from it at no bon
 | `lifetimeTicksByLevel` | `600, 1200, 1800` | Ticks the raised servant lasts at levels 1, 2 and 3. |
 
 ### Grave Robber
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grave Robber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -922,6 +1158,10 @@ Pickaxes leading Unarmed makes the Iron-Fisted Delver.
 
 ### Quarry Knuckles
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quarry Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/1-quarry-knuckles.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Each stone block you mine stores fist damage for 10 seconds. Switch to an empty hand and your next punch spends it.
@@ -935,6 +1175,10 @@ Each stone block you mine stores fist damage for 10 seconds. Switch to an empty 
 
 ### Last Swing Hands
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Last Swing Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/2-last-swing-hands.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 When Unbreakable Pact stops your pickaxe at 1 durability, your hands take over: Iron Fists mine stone close to pickaxe speed for a while.
@@ -946,6 +1190,10 @@ When Unbreakable Pact stops your pickaxe at 1 durability, your hands take over: 
 | `speedShareByLevel` | `0.5, 0.75, 1` | Share of the pickaxe's speed your hands reach at levels 1, 2 and 3. |
 
 ### Rockslide Charge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rockslide Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/3-rockslide-charge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

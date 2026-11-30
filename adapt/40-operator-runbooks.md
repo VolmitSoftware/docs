@@ -2,19 +2,19 @@
 title: "Updates"
 description: "Replace Adapt and reload configuration"
 published: true
-date: 2026-11-26T00:00:00.000Z
+date: 2026-11-29T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-12T00:00:00.000Z
 ---
 
-Back up `plugins/Adapt/` before replacing the jar. Back up the database when `sql.enabled` is true. Stop every backend that shares that data, then start them on the same jar. `Adapt:data:v2` has no mixed-version decoder.
+Back up `plugins/Adapt/` before replacing the jar. Back up the MySQL schema or the SQLite file when `sql.enabled` is true. Stop every backend that shares that data, then start them on the same jar. `Adapt:data:v2` has no mixed-version decoder.
 
 | Change | Action |
 |---|---|
-| Gameplay settings in `adapt.toml` | Save, or use `/adapt configure` |
-| Skill or adaptation TOML | Save |
-| `models.toml`, locale overrides | Save |
+| Gameplay settings in `adapt.toml` | Save, or use `/adapt configure`. With `hotload = false`, save and run `/adapt reload` |
+| Skill or adaptation TOML | Save (`/adapt reload` with `hotload = false`) |
+| `models.toml`, locale overrides | Save (`/adapt reload` with `hotload = false`) |
 | SQL, Redis, metrics | Restart |
 | Install, remove, enable, or disable an integration | Restart |
 

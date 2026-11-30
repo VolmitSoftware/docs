@@ -2,18 +2,23 @@
 title: "Upgrades - Ranged"
 description: "Ranged upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
-These upgrades are available only after you [mutate](/adapt/35-mutations) Ranged, and they replace the original [Ranged](/adapt/26-skill-ranged) adaptations they fuse.
+These upgrades are available only after you [mutate](/adapt/35-mutations) Ranged, and they replace the original [Ranged](/adapt/26-skill-ranged) adaptations listed under each one.
 
 ## Upgrades
 
 ### Stormshot (`upgraded-ranged-stormshot`)
 
-3 levels · 15, 14 and 18 knowledge · Fuses Force Shot, Heavy Draw and Arrow Piercing
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stormshot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-stormshot.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stormshot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-stormshot.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 15, 14 and 18 knowledge · Replaces Force Shot, Heavy Draw and Arrow Piercing
 
 Arrows, spectral arrows and thrown tridents you launch leave 65%, 90% and 115% faster at levels 1, 2 and 3 and pierce 1, 2 and 3 extra targets. Every entity they hit takes 60%, 90% and 120% more damage, except protected targets. Stormshot applies no slowness or other drawback while you shoot.
 
@@ -35,7 +40,12 @@ Personal controls: Eligible projectiles (All permitted/Bow arrows/Crossbow arrow
 
 ### Hunter's Web (`upgraded-ranged-hunters-web`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Web Snare, Pinning Shot and Floaters
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hunter&#x27;s Web" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-hunters_web.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hunter&#x27;s Web" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-hunters_web.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Pinning Shot and Floaters · Fuses Web Snare
 
 Hunter's Web lets you craft four Snare Arrows from four arrows and a cobweb. A Snare Arrow you shoot from a bow or crossbow cages the living entity it hits for 2.5, 3.5 and 4.5 seconds at levels 1, 2 and 3. The cage fills the empty blocks at the target's body height, the blocks above and below it, and the four blocks beside it with cobwebs where you are allowed to place blocks. While caged, the target loses 75% of its movement speed, keeps only 15% of its sideways momentum, and floats with Levitation I. The cobwebs disappear when the cage ends and cannot be broken, pushed by pistons or destroyed by explosions before then. The same target cannot be caged again for 4 seconds. You, your own tamed pets and protected targets are never caged. Plain arrows, tridents, snowballs and eggs cage nothing, and neither does a Snare Arrow the shot did not spend, such as one shot with Infinity or in creative mode. Anyone without Hunter's Web shoots a Snare Arrow as a plain arrow.
 
@@ -51,7 +61,12 @@ Hunter's Web lets you craft four Snare Arrows from four arrows and a cobweb. A S
 
 ### Trueflight (`upgraded-ranged-trueflight`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Heartseeker, Ricochet Bolt and Trajectory Sight
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trueflight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Trueflight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Heartseeker, Ricochet Bolt and Trajectory Sight
 
 Start drawing a bow while looking at a living creature within 32, 40 and 48 blocks at levels 1, 2 and 3 to lock it for 4 seconds. Invisible creatures, protected targets and passive or neutral mobs cannot be locked. While you draw, the curved path to the target is drawn in particles. An arrow fired from that bow while the lock holds curves onto the target for up to 6 seconds of flight.
 

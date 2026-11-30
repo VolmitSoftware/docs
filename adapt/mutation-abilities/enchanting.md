@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Enchanting"
 description: "The abilities of every mutation Enchanting leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Enchanting leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Enchanting is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Enchanting leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Enchanting is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/enchanting/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/enchanting/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/enchanting/adapt/<part
 Enchanting leading Agility makes the Fleet Runesmith.
 
 ### Sprinter's Offer
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sprinter&#x27;s Offer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/1-sprinters-offer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -28,6 +32,10 @@ Enchanting boots or leggings can stamp a landing roll on them. While worn, the s
 | `fallCutByLevel` | `0.15, 0.25, 0.35` | Share of fall damage a stamped piece takes, by the level it was stamped at. |
 
 ### Grindstone Spring
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grindstone Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/2-grindstone-spring.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -42,6 +50,10 @@ Grinding the enchantments off boots banks them as air dashes, one per level remo
 | `dashLift` | `0.25` | Upward speed of a banked dash. |
 
 ### Lightfoot Blessing
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lightfoot Blessing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/3-lightfoot-blessing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -61,6 +73,10 @@ Enchanting leading Architect makes the Stonewrought Runesmith.
 
 ### Warded Masonry
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Warded Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/1-warded-masonry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Click a Blast Protection or Unbreaking book onto a stack of building blocks. Blast Protection makes the placed blocks immune to explosions, and Unbreaking makes them slower for anyone else to mine.
@@ -73,6 +89,10 @@ Click a Blast Protection or Unbreaking book onto a stack of building blocks. Bla
 | `fatigueAmplifier` | `0` | Mining Fatigue amplifier an Unbreaking ward gives; 0 is Mining Fatigue I, about three times slower. |
 
 ### Builder's Echo
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Builder&#x27;s Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/2-builders-echo.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -102,6 +122,10 @@ Enchanting leading Axes makes the Cleaving Runesmith.
 
 ### Heartwood Tome
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Heartwood Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/1-heartwood-tome.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Every log you chop charges the enchanted book in your off hand, as Echo of Knowledge does with experience.
@@ -112,6 +136,10 @@ Every log you chop charges the enchanted book in your off hand, as Echo of Knowl
 | `chargePerLogByLevel` | `2, 3, 4` | Charge each log adds to the off hand book at levels 1, 2 and 3; 120 charge raises one enchantment a level. |
 
 ### Timber Reroll
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Timber Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/2-timber-reroll.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -124,6 +152,10 @@ Sneak right-click an enchanting table to reroll its offers for logs when you are
 | `tableCooldownTicks` | `100` | Ticks the enchanting table waits after a reroll, shared with Offer Reroll. |
 
 ### Chopping Block
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Chopping Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/3-chopping-block.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -139,6 +171,10 @@ With a book of two or more enchantments in your off hand, chopping a log with yo
 Enchanting leading Blocking makes the Shielded Runesmith.
 
 ### Rune Shield
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rune Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/1-rune-shield.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -156,6 +192,10 @@ Click Protection, Thorns and Sharpness books onto a shield. Protection and Thorn
 
 ### Held Knowledge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Held Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/2-held-knowledge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Hits you block with a shield while an enchanted book is in your main hand charge that book, as if you had picked up experience.
@@ -167,6 +207,10 @@ Hits you block with a shield while an enchanted book is in your main hand charge
 | `chargePerExperience` | `2` | Charge each point of that experience gives; 120 charge raises one enchantment a level. |
 
 ### Warding Tome
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Warding Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/3-warding-tome.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
@@ -185,6 +229,10 @@ Enchanting leading Brewing makes the Distilled Runesmith.
 
 ### Steeped Enchant
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Steeped Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/1-steeped-enchant.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Enchant an item with a potion in your off hand and the potion soaks into it. While you wear or hold the item you have that effect at level I, for a set time of use in total.
@@ -195,6 +243,10 @@ Enchant an item with a potion in your off hand and the potion soaks into it. Whi
 | `useMillisByLevel` | `300000, 600000, 1200000` | Milliseconds of use the soaked effect lasts at levels 1, 2 and 3. |
 
 ### Brewed Insight
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brewed Insight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/2-brewed-insight.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -207,6 +259,10 @@ Drinking a potion while an enchanted book is in your other hand charges the book
 | `echoPerCharge` | `5` | Echo of Knowledge points in one charge; 120 points raise one enchantment a level. |
 
 ### Witch Siphon
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Witch Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/3-witch-siphon.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -237,6 +293,10 @@ Enchanted books you carry age like wine: time in your inventory slowly adds Echo
 
 ### Fate Glimpse
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fate Glimpse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/2-fate-glimpse.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Sneak right-click an enchanting table with a Time in a Bottle in your off hand to roll new offers for bottled time.
@@ -248,6 +308,10 @@ Sneak right-click an enchanting table with a Time in a Bottle in your off hand t
 | `tableCooldownTicks` | `20` | Ticks the enchanting table waits after a reroll, shared with Offer Reroll. |
 
 ### Spent Hours
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spent Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/3-spent-hours.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -288,6 +352,10 @@ Enchanting table offers on Masterwork gear gain extra bookshelf power.
 
 ### Donor Salvage
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Donor Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/3-donor-salvage.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Sneak while a transfer moves the last enchantment off a donor, and the bare donor breaks down into part of its main crafting ingredient, as Deconstruction returns it.
@@ -315,6 +383,10 @@ An enchanting table near a structure can offer its treasure enchantment: Swift S
 
 ### Relic Grind
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Relic Grind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/2-relic-grind.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Gear you find in a structure chest always gives up its enchantments as books at the grindstone.
@@ -326,6 +398,10 @@ Gear you find in a structure chest always gives up its enchantments as books at 
 | `highestFirstLevel` | `3` | Level from which the highest enchantments come first. |
 
 ### Seeking Tome
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seeking Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/3-seeking-tome.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -368,6 +444,10 @@ Clicking an enchanted book onto an OMNI tool enchants the tools inside it too, n
 
 ### Earthen Reroll
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Earthen Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/3-earthen-reroll.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Sneak right-click an enchanting table to reroll its offers for clay balls or mud instead of lapis.
@@ -399,6 +479,10 @@ Use an enchanted book on your golem to write it onto the golem. Sharpness adds a
 | `workSpeedPerLevel` | `0.1` | Extra work speed each Efficiency level gives. |
 
 ### Siphoning Golems
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Siphoning Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/2-siphoning-golems.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -442,6 +526,10 @@ Flowers, azaleas and spore blossoms close to your enchanting table count as book
 
 ### Fortune Seeds
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fortune Seeds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/2-fortune-seeds.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Click a Fortune book onto a stack of seeds and the crops grown from them drop as if harvested with Fortune. The book is used up.
@@ -453,6 +541,10 @@ Click a Fortune book onto a stack of seeds and the crops grown from them drop as
 | `seedsPerBookByLevel` | `16, 32, 64` | Most seeds one book covers at levels 1, 2 and 3. |
 
 ### Rooted Runes
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rooted Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/3-rooted-runes.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -471,6 +563,10 @@ Enchanting leading Hunter makes the Feral Runesmith.
 
 ### Bane of the Trophy
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bane of the Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/1-bane-of-the-trophy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Enchant a weapon with a Trophy Skinner head in your off hand and it keeps a bane for that kind of mob: extra damage to it from then on. The head is used up, and a weapon holds one bane.
@@ -481,6 +577,10 @@ Enchant a weapon with a Trophy Skinner head in your off hand and it keeps a bane
 | `bonusByLevel` | `0.1, 0.2, 0.3` | Extra damage the bane deals to its kind of mob, by the level it was made at. |
 
 ### Trophy Reroll
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trophy Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/2-trophy-reroll.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -493,6 +593,10 @@ Sneak right-click an enchanting table to reroll its offers for Trophy Skinner ma
 | `tableCooldownTicks` | `100` | Ticks the enchanting table waits after a reroll, shared with Offer Reroll. |
 
 ### Siphon Focus
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Siphon Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/3-siphon-focus.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -510,6 +614,10 @@ Each hit you land in a row on a mob in enchanted gear raises the chance its deat
 Enchanting leading Kinetics makes the Kinetic Runesmith.
 
 ### Weighted Books
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Weighted Books" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/1-weighted-books.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -534,6 +642,10 @@ Experience from mobs your mace smash kills charges the enchanted book in your of
 | `windowMillis` | `2000` | Milliseconds after a smash in which the kill still counts. |
 
 ### Featherbound Boots
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Featherbound Boots" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/3-featherbound-boots.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -567,6 +679,10 @@ Nether bricks and blackstone around your enchanting table power it like bookshel
 
 ### Fireproof Bond
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fireproof Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/2-fireproof-bond.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Items you have Soul Linked that drop near you never burn in lava or fire.
@@ -578,6 +694,10 @@ Items you have Soul Linked that drop near you never burn in lava or fire.
 | `ownerRadius` | `16` | Blocks from a dropped linked item that its owner may stand. |
 
 ### Hellfire Study
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hellfire Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/3-hellfire-study.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -594,6 +714,10 @@ Experience you gain in the Nether charges the enchanted book in your main hand, 
 Enchanting leading Pickaxes makes the Deep Runesmith.
 
 ### Ore Fed Echo
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ore Fed Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/1-ore-fed-echo.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -634,6 +758,10 @@ Enchanting leading Ranged makes the Far-Sighted Runesmith.
 
 ### Book Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Book Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/1-book-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 The enchanted book in your off hand lends its enchantments to your bow shots: Sharpness as Power, Fire Aspect as Flame, Knockback as Punch, and Looting adds drops.
@@ -662,6 +790,10 @@ Experience from a long range bow kill goes to your bow's Mending first and repai
 | `rangeByLevel` | `20, 16, 12` | Blocks a kill must be from you at levels 1, 2 and 3. |
 
 ### Orb Charged Draw
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Orb Charged Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/3-orb-charged-draw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -702,6 +834,10 @@ Items you marked with Soul Link go into your ender chest when you die instead of
 | `itemsByLevel` | `1, 2, 3` | Linked items saved per death at levels 1, 2 and 3. |
 
 ### Inked Pearls
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Inked Pearls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/3-inked-pearls.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -747,6 +883,10 @@ Experience from fishing charges the enchanted book in your hand more than other 
 
 ### Tide Binding
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tide Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/3-tide-binding.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Under water, right-clicking a trident in an anvil can put Riptide and Loyalty on it together, or Riptide and Channeling from the second level, at a higher cost.
@@ -754,7 +894,7 @@ Under water, right-clicking a trident in an anvil can put Riptide and Loyalty on
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `baseCost` | `5` | Levels a tide pairing always costs. |
+| `levelCost` | `5` | Levels a tide pairing always costs. |
 | `extraCostByLevel` | `2, 1, 0` | Extra levels on top of the base cost at levels 1, 2 and 3. |
 | `channelingLevel` | `2` | Level from which Riptide and Channeling may pair. |
 
@@ -777,7 +917,7 @@ Enchanting leggings while sneaking always offers Swift Sneak. Each Swift Sneak l
 
 Second slot. No cooldown.
 
-Experience you collect while Shadowmeld hides you charges the enchanted book in your off hand at a higher rate.
+Experience you collect while Shadowmeld or Umbral Form's veil hides you charges the enchanted book in your off hand at a higher rate.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -804,6 +944,10 @@ Enchanting leading Swords makes the Bladed Runesmith.
 
 ### Blood Ink
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/1-blood-ink.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Sword kills charge the enchanted book in your off hand, as Echo of Knowledge does, by the victim's maximum health.
@@ -826,6 +970,10 @@ Anvil work on a sword with Heirloom Edge costs fewer levels.
 
 ### Rune Reader
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rune Reader" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/3-rune-reader.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Fighting a single enemy, you read the enchantments on its gear, and your sword ignores some of its Protection.
@@ -843,6 +991,10 @@ Fighting a single enemy, you read the enchantments on its gear, and your sword i
 Enchanting leading Taming makes the Wild Runesmith.
 
 ### Collar Binding
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Collar Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/1-collar-binding.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -871,6 +1023,10 @@ Your cat sitting within 3 blocks of an enchanting table adds bookshelf power to 
 
 ### Bred Knowledge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bred Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/3-bred-knowledge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Experience from breeding your animals charges the enchanted book in your hand at a higher rate.
@@ -887,6 +1043,10 @@ Enchanting leading TragOul makes the Sanguine Runesmith.
 
 ### Blood Offer
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood Offer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/1-blood-offer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 The levels an enchant takes are paid in health instead, never leaving you below one heart.
@@ -900,6 +1060,10 @@ The levels an enchant takes are paid in health instead, never leaving you below 
 
 ### Pained Echo
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pained Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/2-pained-echo.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 The health Will of Pain drains charges the enchanted book in your main hand.
@@ -911,6 +1075,10 @@ The health Will of Pain drains charges the enchanted book in your main hand.
 | `echoPerCharge` | `5` | Echo of Knowledge points in one charge; 120 points raise one enchantment a level. |
 
 ### Thorn Binding
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Thorn Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/3-thorn-binding.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -928,6 +1096,10 @@ Enchanting leading Unarmed makes the Iron-Fisted Runesmith.
 
 ### Knuckle Script
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Knuckle Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/1-knuckle-script.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Sneak and use a weapon book to ink your fists for a while: bare hand punches use its Sharpness, Smite, Fire Aspect, Knockback or Looting. The book is used up.
@@ -940,6 +1112,10 @@ Sneak and use a weapon book to ink your fists for a while: bare hand punches use
 
 ### Thorny Knuckles
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Thorny Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/2-thorny-knuckles.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 The Thorns on your armor also bites what you punch with a bare hand, at a lower level.
@@ -951,6 +1127,10 @@ The Thorns on your armor also bites what you punch with a bare hand, at a lower 
 | `damagePerLevel` | `1` | Damage each Thorns level adds to a punch. |
 
 ### Hex Punch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hex Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/3-hex-punch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

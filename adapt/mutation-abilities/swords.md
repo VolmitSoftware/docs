@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Swords"
 description: "The abilities of every mutation Swords leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Swords leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Swords is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Swords leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Swords is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/swords/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/swords/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/swords/adapt/<partner>
 Swords leading Agility makes the Fleet Duelist.
 
 ### Sky Duel
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sky Duel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/1-sky-duel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -29,6 +33,10 @@ Sword hits while airborne stop your fall for a moment. A sword kill in the air r
 
 ### Rising Lunge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rising Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/2-rising-lunge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 14 s, 11 s, 8 s at levels 1, 2 and 3.
 
 A Lunge Strike landed in the air while you have Super Jump goes up as well as forward, and the creature you hit is lifted with you for a follow-up.
@@ -39,6 +47,10 @@ A Lunge Strike landed in the air while you have Super Jump goes up as well as fo
 | `liftBlocksByLevel` | `2, 3, 4` | Blocks you and the target rise at levels 1, 2 and 3. |
 
 ### Focused Plating
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Focused Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/3-focused-plating.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -56,6 +68,10 @@ Swords leading Architect makes the Stonewrought Duelist.
 
 ### Clearing Cut
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Clearing Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-clearing-cut.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 1 s, 0.75 s, 0.5 s at levels 1, 2 and 3.
 
 Machete's swing also cuts down your own recent placements in its reach, scaffolding and glass included, and gives them back.
@@ -69,6 +85,10 @@ Machete's swing also cuts down your own recent placements in its reach, scaffold
 
 ### Brick Parry
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brick Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-brick-parry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3.
 
 Placing a block between you and an attacker just as it swings takes the hit as a block and arms your Riposte Window.
@@ -79,6 +99,10 @@ Placing a block between you and an attacker just as it swings takes the hit as a
 | `windowMillisByLevel` | `300, 400, 500` | Milliseconds before a swing lands in which the placement counts, at levels 1, 2 and 3. |
 
 ### Stonecutter Hone
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stonecutter Hone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-stonecutter-hone.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -99,6 +123,10 @@ Swords leading Axes makes the Cleaving Duelist.
 
 ### Guardbreaker
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Guardbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/1-guardbreaker-lunge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 16 s, 12 s, 10 s at levels 1, 2 and 3.
 
 A Lunge Strike into a raised shield splits it as an axe would, disabling it, and your Riposte Window opens at once for the follow-up.
@@ -109,6 +137,10 @@ A Lunge Strike into a raised shield splits it as an axe would, disabling it, and
 | `disableMillisByLevel` | `3000, 4000, 5000` | How long a split shield stays disabled at levels 1, 2 and 3, in milliseconds. |
 
 ### Jungle Path
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Jungle Path" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/2-jungle-path.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
@@ -121,6 +153,10 @@ Machete swings chain through connected leaves and put them in your inventory, so
 | `reach` | `8` | Farthest a chained leaf may be from you, in blocks. |
 
 ### Hewn Guard
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hewn Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-hewn-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -136,6 +172,10 @@ Sword kills add a Bark Hide stack, as if you had chopped a log. A fight against 
 Swords leading Blocking makes the Shielded Duelist.
 
 ### Deflecting Edge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Deflecting Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/1-deflecting-edge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
@@ -153,6 +193,10 @@ Swing a sword at an arrow as it reaches you and the blade sends it back at the s
 
 ### Riposte Bash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Riposte Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/2-riposte-bash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 The sword hit that spends a Riposte Window also throws back the other mobs around you, as Bulwark Bash does.
@@ -167,6 +211,10 @@ The sword hit that spends a Riposte Window also throws back the other mobs aroun
 | `maxTargets` | `8` | Most mobs one shove throws back. |
 
 ### Crescent Mend
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Crescent Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/3-crescent-mend.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -184,6 +232,10 @@ Swords leading Brewing makes the Distilled Duelist.
 
 ### Coated Edge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Coated Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 With a harmful potion in your off hand, each sword hit lands part of its effects on the target. The potion is used up after a few hits.
@@ -197,6 +249,10 @@ With a harmful potion in your off hand, each sword hit lands part of its effects
 
 ### Duelist's Draught
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Duelist&#x27;s Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-duelists-draught.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While Duelist's Focus holds, your beneficial potion effects stop running down.
@@ -208,6 +264,10 @@ While Duelist's Focus holds, your beneficial potion effects stop running down.
 | `checkTicks` | `20` | Ticks between the checks that give held effects their time back. |
 
 ### Herb Cutter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Herb Cutter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/3-herb-cutter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
@@ -225,6 +285,10 @@ Swords leading Chronos makes the Timeless Duelist.
 
 ### Stolen Second
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stolen Second" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/1-stolen-second.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 6 s, 4.5 s, 3 s at levels 1, 2 and 3.
 
 A critical sword hit spends stored time from a chrono bottle you carry and winds your next swing up at once, so it lands fully charged.
@@ -237,6 +301,10 @@ A critical sword hit spends stored time from a chrono bottle you carry and winds
 | `surgeTicks` | `60` | Most ticks the swing surge waits for your next sword hit. |
 
 ### Rooting Hamstring
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rooting Hamstring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/2-rooting-hamstring.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -252,6 +320,10 @@ Hamstring slows stack up on one target. Enough of them root it in place.
 | `maxTracked` | `128` | Most targets carrying stacks at once across all players. |
 
 ### Read the Duel
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Read the Duel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/3-read-the-duel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -270,6 +342,10 @@ Swords leading Crafting makes the Forged Duelist.
 
 ### Strip the Fallen
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Strip the Fallen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-crafting/1-strip-the-fallen.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A sword kill on a mob in armor can break one of its pieces down into your inventory, at Deconstruction's half return.
@@ -280,6 +356,10 @@ A sword kill on a mob in armor can break one of its pieces down into your invent
 | `chanceByLevel` | `0.15, 0.3, 0.5` | Chance a sword kill on an armored mob breaks a piece down, at levels 1, 2 and 3. |
 
 ### Weaver's Machete
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Weaver&#x27;s Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-crafting/2-weavers-machete.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
@@ -292,6 +372,10 @@ Plants you cut with Machete add up to crafting stock: sticks from bushes and sap
 | `maxPlantsPerSwing` | `16` | Most plants one swing cuts. |
 
 ### Headsman's Due
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Headsman&#x27;s Due" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-crafting/3-headsmans-due.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -307,6 +391,10 @@ An Executioner's Edge kill on a skeleton, zombie or creeper can drop its head.
 Swords leading Discovery makes the Wayfaring Duelist.
 
 ### Storied Blade
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Storied Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-storied-blade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -331,6 +419,10 @@ Whetstone Ritual at a grindstone inside a generated structure sharpens one step 
 
 ### Duel Notes
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Duel Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/3-duel-notes.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 In a duel your sword hits show the foe's health, and after a few hits on it your sword ignores part of its armor.
@@ -348,6 +440,10 @@ Swords leading Enchanting makes the Runic Duelist.
 
 ### Stolen Runes
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stolen Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/1-stolen-runes.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A sword hit on a creature in enchanted gear strips one level from its best enchantment for a while and lends that level to your sword.
@@ -359,6 +455,10 @@ A sword hit on a creature in enchanted gear strips one level from its best encha
 | `targetCooldownMillisByLevel` | `12000, 10000, 8000` | Time before the same creature can be robbed again at levels 1, 2 and 3, in milliseconds. |
 
 ### Lapis Hone
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lapis Hone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/2-lapis-hone.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -373,6 +473,10 @@ With lapis lazuli in your off hand, Whetstone Ritual is paid in lapis instead of
 | `ritualCooldownMillis` | `60000` | Time before the next sharpening of any kind, in milliseconds; Whetstone Ritual's default delay. |
 
 ### Flowing Script
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Flowing Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/3-flowing-script.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -391,6 +495,10 @@ Swords leading Excavation makes the Earthen Duelist.
 
 ### Trench Machete
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trench Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/1-trench-machete.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
 Machete's sweep also digs grass, dirt, sand and gravel in its reach, and the blocks go to your inventory.
@@ -401,6 +509,10 @@ Machete's sweep also digs grass, dirt, sand and gravel in its reach, and the blo
 | `blocksByLevel` | `4, 8, 12` | Most soft blocks one swing digs at levels 1, 2 and 3. |
 
 ### Graveside Kill
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Graveside Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/2-graveside-kill.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -413,6 +525,10 @@ A sword kill on dirt, sand or gravel can open a small grave where the body fell.
 | `graveMillis` | `30000` | How long a grave stays open for your shovel, in milliseconds. |
 
 ### Ground Riposte
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ground Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/3-ground-riposte.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -433,6 +549,10 @@ Swords leading Golemancy makes the Clockwork Duelist.
 
 ### Second Duel
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Second Duel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/1-second-duel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Mobs fighting one of your golems close by do not count against Duelist's Focus, so your golems hold the crowd while you take one enemy at a time.
@@ -445,6 +565,10 @@ Mobs fighting one of your golems close by do not count against Duelist's Focus, 
 
 ### Shared Crescent
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shared Crescent" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/2-shared-crescent.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A sword kill gives your nearest golem a share of the Crescent Guard absorption you get.
@@ -456,6 +580,10 @@ A sword kill gives your nearest golem a share of the Crescent Guard absorption y
 | `radius` | `12` | How far from you a golem may stand to get the share, in blocks. |
 
 ### Paired Lunge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Paired Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/3-paired-lunge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -474,6 +602,10 @@ Swords leading Herbalism makes the Verdant Duelist.
 
 ### Reaping Machete
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Reaping Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/1-reaping-machete.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
 Machete swings also reap fully grown crops in their reach and replant them. The harvest goes to your inventory.
@@ -486,6 +618,10 @@ Machete swings also reap fully grown crops in their reach and replant them. The 
 
 ### Flower Oil
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Flower Oil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/2-flower-oil.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Whetstone Ritual with a flower in your off hand oils the edge: a wither rose adds Wither and lily of the valley Poison to your hits, and an oxeye daisy gives you Regeneration on kills.
@@ -497,6 +633,10 @@ Whetstone Ritual with a flower in your off hand oils the edge: a wither rose add
 | `oilMillisByLevel` | `300000, 600000, 900000` | How long the oil stays on the sword at levels 1, 2 and 3, in milliseconds. |
 
 ### Fed Furrows
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fed Furrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/3-fed-furrows.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -513,6 +653,10 @@ A sword kill on grass or farmland feeds the ground: crops around the body grow a
 Swords leading Hunter makes the Feral Duelist.
 
 ### Bleeding Track
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bleeding Track" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/1-bleeding-track.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -543,6 +687,10 @@ A sword kill on a creature carrying enough Predator Focus stacks counts as clean
 
 ### Riposte Focus
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Riposte Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/3-riposte-focus.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 A riposte fills your Predator Focus on that attacker at once.
@@ -558,6 +706,10 @@ Swords leading Kinetics makes the Kinetic Duelist.
 
 ### Plunging Cut
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Plunging Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/1-plunging-cut.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Crimson Cyclone slash at the end of a Moon Jump or a Terminal Toggle dive adds the distance you fell to its damage, as a mace smash does.
@@ -570,6 +722,10 @@ A Crimson Cyclone slash at the end of a Moon Jump or a Terminal Toggle dive adds
 | `minFallBlocks` | `1.5` | Shortest fall in blocks that counts. |
 
 ### Duelist's Space
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Duelist&#x27;s Space" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/2-duelists-space.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
@@ -584,6 +740,10 @@ In a duel, a foe that strikes you from within 2 blocks is shoved back out, and y
 | `bonusWindowMillis` | `3000` | Milliseconds after the shove in which your next sword hit gets the bonus. |
 
 ### Wind Cutter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wind Cutter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/3-wind-cutter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 8 s.
 
@@ -605,6 +765,10 @@ Swords leading Nether makes the Infernal Duelist.
 
 ### Cinder Cyclone
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cinder Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/1-cinder-cyclone.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 The Crimson Cyclone slash leaves the ground around its target burning for a moment. Your own cinders never burn you.
@@ -617,6 +781,10 @@ The Crimson Cyclone slash leaves the ground around its target burning for a mome
 
 ### Blaze Heirloom
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blaze Heirloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/2-blaze-heirloom.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 An Heirloom Edge sword that has killed enough blazes takes on their fire, and its hits set targets alight.
@@ -628,6 +796,10 @@ An Heirloom Edge sword that has killed enough blazes takes on their fire, and it
 | `igniteTicksByLevel` | `40, 60, 80` | How long a hit sets the target burning, in ticks, at levels 1, 2 and 3. |
 
 ### Lava Lunge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lava Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/3-lava-lunge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -650,6 +822,10 @@ Swords leading Pickaxes makes the Deep Duelist.
 
 ### Stone Splitter
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stone Splitter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/1-stone-splitter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
 A sprinting sword swing into natural stone breaks a 1 by 2 hole with the pickaxe on your hotbar, and you lunge through it. The pickaxe pays the durability.
@@ -662,6 +838,10 @@ A sprinting sword swing into natural stone breaks a 1 by 2 hole with the pickaxe
 | `throughSurge` | `0.8` | Forward push through the hole. |
 
 ### Deep Kill
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Deep Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/2-deep-kill.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -677,6 +857,10 @@ Killing with a sword below sea level adds Stone Skin stacks, as stone breaks do.
 | `maxTier` | `4` | Highest resistance tier the stacks reach; your Stone Skin level caps it too. |
 
 ### Whetted Pick
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Whetted Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/3-whetted-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -696,6 +880,10 @@ Swords leading Ranged makes the Far-Sighted Duelist.
 
 ### Marked Cut
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Marked Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/1-marked-cut.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
 A sword hit locks the creature as Heartseeker's target, so your next arrows seek it without drawing on it first.
@@ -707,6 +895,10 @@ A sword hit locks the creature as Heartseeker's target, so your next arrows seek
 
 ### Arrow Riposte
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Arrow Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/2-arrow-riposte.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Blocking a shot with your shield arms a riposte you spend with your bow: the next arrow you land gets Riposte Window's bonus.
@@ -717,6 +909,10 @@ Blocking a shot with your shield arms a riposte you spend with your bow: the nex
 | `windowMillisByLevel` | `2000, 3000, 4000` | How long the bow riposte stays armed at levels 1, 2 and 3, in milliseconds. |
 
 ### Pulled Shafts
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pulled Shafts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/3-pulled-shafts.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -734,6 +930,10 @@ Swords leading Rift makes the Rifted Duelist.
 
 ### Rift Lunge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rift Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/1-rift-lunge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
 A sprinting sword swing at a creature beyond your reach blinks you the rest of the way to it, and the swing lands on arrival.
@@ -747,6 +947,10 @@ A sprinting sword swing at a creature beyond your reach blinks you the rest of t
 
 ### Killing Step
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Killing Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/2-killing-step.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 10 s.
 
 A sword kill readies a free blink for a few seconds. Sneak to blink the way you look, ready for the next target.
@@ -759,6 +963,10 @@ A sword kill readies a free blink for a few seconds. Sneak to blink the way you 
 | `minDistance` | `2` | Shortest blink worth taking, in blocks. |
 
 ### Behind You
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Behind You" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/3-behind-you.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 8 s.
 
@@ -793,6 +1001,10 @@ A Crimson Cyclone slash in water or rain drags nearby creatures in to you, and i
 
 ### Kelp Machete
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Kelp Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/2-kelp-machete.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
 Machete cuts kelp and seagrass underwater at a longer reach, and the kelp goes to your inventory.
@@ -804,6 +1016,10 @@ Machete cuts kelp and seagrass underwater at a longer reach, and the kelp goes t
 | `maxPlantsPerSwing` | `24` | Most sea plants one swing cuts. |
 
 ### Brine Riposte
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brine Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/3-brine-riposte.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -836,6 +1052,10 @@ A sword critical hit on a creature that cannot see you stops it healing and blee
 
 ### Hamstring Fade
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hamstring Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/2-hamstring-fade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A mob you have hamstrung loses you once you sneak far enough from it, even if it was hunting you.
@@ -847,6 +1067,10 @@ A mob you have hamstrung loses you once you sneak far enough from it, even if it
 | `maxMarks` | `128` | Most hamstrung mobs remembered at once across all players. |
 
 ### Blind Side
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blind Side" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/3-blind-side.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -864,6 +1088,10 @@ Swords leading Taming makes the Wild Duelist.
 
 ### Blood Scent
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood Scent" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/1-blood-scent.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A sword hit on a target your Witherblade keeps bleeding sends your nearby pets at it. From level 2 each bite of a sent pet refreshes the bleed.
@@ -878,6 +1106,10 @@ A sword hit on a target your Witherblade keeps bleeding sends your nearby pets a
 
 ### Pack Duel
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Duel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/2-pack-duel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Duelist's Focus does not break when the second foe is busy fighting one of your pets.
@@ -888,6 +1120,10 @@ Duelist's Focus does not break when the second foe is busy fighting one of your 
 | `petRadiusByLevel` | `8, 12, 16` | Blocks from you a pet may fight a foe for that foe to be left out of the duel count, at levels 1, 2 and 3. |
 
 ### Pet Riposte
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pet Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/3-pet-riposte.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -918,6 +1154,10 @@ A creature the Crimson Cyclone slash cuts and bleeds that dies soon after rises 
 
 ### Execution Burst
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Execution Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/2-execution-burst.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Executioner's Edge kills burst a second time, raising Corpse Explosion's share of the dead mob's health.
@@ -932,6 +1172,10 @@ Executioner's Edge kills burst a second time, raising Corpse Explosion's share o
 | `maxDamage` | `20` | Most damage the extra burst deals to one creature. |
 
 ### Marrow Flow
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Marrow Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/3-marrow-flow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -950,6 +1194,10 @@ Swords leading Unarmed makes the Iron-Fisted Duelist.
 
 ### Pommel Strike
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pommel Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/1-pommel-strike.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 With your off hand empty, every few sword hits in Blade Flow add a free punch that applies Pressure Point and starts a Combo Chain.
@@ -965,6 +1213,10 @@ With your off hand empty, every few sword hits in Blade Flow add a free punch th
 
 ### Honed Knuckles
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Honed Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/2-honed-knuckles.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Whetstone Ritual also hones your knuckles: Iron Fists hits harder for as long as the sword stays sharp.
@@ -975,6 +1227,10 @@ Whetstone Ritual also hones your knuckles: Iron Fists hits harder for as long as
 | `bonusByLevel` | `1, 2, 3` | Damage added to an Iron Fists hit at levels 1, 2 and 3. |
 
 ### Broken Blade
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Broken Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/3-broken-blade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

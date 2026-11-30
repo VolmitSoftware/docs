@@ -2,7 +2,7 @@
 title: "Skill - Golemancy"
 description: "Golemancy XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-10-17T00:00:00.000Z
@@ -322,8 +322,8 @@ Arrows point from each prerequisite to the adaptations it unlocks; unlabelled ar
 ### Animus Binding (`golem-animus-binding`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Animus Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-animus-binding-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Animus Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-animus-binding-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Animus Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/animus_binding.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Animus Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/animus_binding.23c3bb1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4, 4, 5, 6, 7 knowledge by level
@@ -381,8 +381,8 @@ A Companion golem, bound with a Blank Animus Core, follows you by default. Its G
 ### Node Weaving (`golem-node-weaving`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Node Weaving" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-node-weaving-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Node Weaving" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-node-weaving-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Node Weaving" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/node_weaving.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Node Weaving" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/node_weaving.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 <div class="adapt-demo">
@@ -481,8 +481,8 @@ Nodes are stored with their chunk and appear again with their settings when the 
 ### Frost Frame (`golem-frost-frame`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frost Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-frost-frame-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Frost Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-frost-frame-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Frost Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/frost_frame.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Frost Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/frost_frame.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Animus Binding level 1
@@ -523,8 +523,8 @@ When a snowball from one of your bound frost golems hits the golem's target or a
 ### Copper Frame (`golem-copper-frame`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Copper Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-copper-frame-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Copper Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-copper-frame-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Copper Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/copper_frame.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Copper Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/copper_frame.23c3bb1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Animus Binding level 1
@@ -565,8 +565,8 @@ Bound copper golems never turn into statues as they oxidize. Each oxidation stag
 ### Iron Frame (`golem-iron-frame`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-iron-frame-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Iron Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-iron-frame-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Iron Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/iron_frame.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/iron_frame.23c3bb1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Animus Binding level 1
@@ -606,8 +606,8 @@ While you are online, anyone who repairs one of your bound iron golems with an i
 ### Bone Frame (`golem-bone-frame`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bone Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-bone-frame-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bone Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-bone-frame-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bone Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/bone_frame.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bone Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/bone_frame.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 4, 4, 5 knowledge by level · requires Animus Binding level 1 and TragOul's Skeletal Servant level 1
@@ -651,8 +651,8 @@ A bone golem works like your other bound golems, with these differences:
 ### Guardian Core (`golem-guardian-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Guardian Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-guardian-core-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Guardian Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-guardian-core-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Guardian Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/guardian_core.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Guardian Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/guardian_core.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Animus Binding level 1
@@ -711,8 +711,8 @@ With `guardWhileOwnerOffline` on in the skill configuration, your Guardians stay
 ### Gatherer Core (`golem-gatherer-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gatherer Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-gatherer-core-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Gatherer Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-gatherer-core-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gatherer Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/gatherer_core.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gatherer Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/gatherer_core.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Node Weaving level 1
@@ -772,8 +772,8 @@ Higher levels add these perks:
 ### Harvester Core (`golem-harvester-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Harvester Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-harvester-core-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Harvester Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-harvester-core-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Harvester Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/harvester_core.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Harvester Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/harvester_core.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Node Weaving level 1
@@ -825,8 +825,8 @@ Each harvested crop pays `workXpPerCrop` work XP, as described in Earning XP; ti
 ### Lumber Core (`golem-lumber-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lumber Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-lumber-core-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lumber Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-lumber-core-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lumber Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/lumber_core.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lumber Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/lumber_core.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Node Weaving level 1
@@ -941,8 +941,8 @@ Each broken block pays `workXpPerBlock` work XP, as described in Earning XP. Gol
 ### Rancher Core (`golem-rancher-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rancher Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-rancher-core-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rancher Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-rancher-core-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rancher Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/rancher_core.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rancher Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/rancher_core.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Node Weaving level 1
@@ -1003,8 +1003,8 @@ A Rancher delivers what it carries to a Deposit Node or its home chest like any 
 ### Sorter Core (`golem-sorter-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sorter Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-sorter-core-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sorter Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-sorter-core-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sorter Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/sorter_core.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sorter Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/sorter_core.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Node Weaving level 1
@@ -1083,8 +1083,8 @@ Each stack a Sorter puts away, restocks, or brings you pays `workXpPerStack` wor
 ### Angler Core (`golem-angler-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Angler Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-angler-core-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Angler Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-angler-core-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Angler Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/angler_core.f703ad4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Angler Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/angler_core.f703ad4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Node Weaving level 1
@@ -1276,8 +1276,8 @@ Unbound Skeletal Servants use the separate [Bone Lattice rules](/adapt/34-skill-
 ### Overseer (`golem-overseer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-overseer-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-overseer-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/overseer.70618ed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/overseer.70618ed-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4, 4, 5, 6, 7 knowledge by level · requires Animus Binding level 1
@@ -1329,8 +1329,8 @@ A signal reaches your awake golems within your level's `radiusByLevel` blocks of
 ### Golem Mending (`golem-mending`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-mending-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Golem Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-mending-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/mending.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/mending.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4, 4, 5, 6, 7 knowledge by level · requires Animus Binding level 1
@@ -1393,8 +1393,8 @@ Shift-right-click a shattered golem in the Roster GUI to release it for good. It
 ### Stasis (`golem-stasis`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-stasis-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-stasis-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/stasis.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/stasis.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 6, 6, 8 knowledge by level · requires Animus Binding level 2

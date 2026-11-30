@@ -2,18 +2,23 @@
 title: "Upgrades - Unarmed"
 description: "Unarmed upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
-These upgrades are available only after you [mutate](/adapt/35-mutations) Unarmed, and they replace the original [Unarmed](/adapt/33-skill-unarmed) adaptations they fuse. A bare-hand hit is one made with no axe, pickaxe, hoe, shovel, sword, trident, spear or mace in either hand.
+These upgrades are available only after you [mutate](/adapt/35-mutations) Unarmed, and they replace the original [Unarmed](/adapt/33-skill-unarmed) adaptations listed under each one. A bare-hand hit is one made with no axe, pickaxe, hoe, shovel, sword, trident, spear or mace in either hand.
 
 ## Upgrades
 
 ### Titan Fists (`upgraded-unarmed-titan-fists`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Unarmed Power, Iron Fists, Glass Cannon, Sucker Punch and Battering Charge
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Titan Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Titan Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Unarmed Power, Iron Fists, Glass Cannon, Sucker Punch and Battering Charge
 
 A bare-hand hit takes all three originals at their top levels, with Unarmed Power's and Glass Cannon's bonuses added together on the fist: Unarmed Power adds 2.57 times the fist, Glass Cannon adds what its rule raises the fist by, then Iron Fists adds 3. With no armor worn Glass Cannon's rule multiplies the fist by 3.05 and adds 1.75; with armor worn the fist is cut by your armor value instead, but Glass Cannon never takes damage away. The total is then raised by 10%, 20% and 30% at levels 1, 2 and 3, so a full-strength naked punch deals about 11.4, 12.4 and 13.5, against about 10.4 from the three maxed originals.
 
@@ -43,7 +48,12 @@ Personal controls: Unarmed damage bonus (on/off); Faster soft block breaking (on
 
 ### Unbroken Combo (`upgraded-unarmed-unbroken-combo`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Combo Chain, Pressure Point and Disarm
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unbroken Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unbroken Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Combo Chain, Pressure Point and Disarm
 
 Each hit with no tool or weapon in the main hand adds a combo stack and deals bonus damage equal to the stacks times 0.55, 0.7 and 0.85 at levels 1, 2 and 3. Combos hold up to 6, 8 and 10 stacks and last 2.6, 3 and 3.4 seconds after your last hit. Taking damage restarts that window instead of breaking the combo. A swing that misses more than 280 ms after your last hit, or a hit with a tool or weapon, drops the combo.
 
@@ -72,7 +82,12 @@ A sneaking bare-hand hit at full stacks is a finisher, once every 8 seconds. It 
 
 ### Seismic Throw (`upgraded-unarmed-seismic-throw`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Grapple and Shockwave Clap
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seismic Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-seismic_throw.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Seismic Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-seismic_throw.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Grapple and Shockwave Clap
 
 Sneak and land a bare-hand hit to grab the target. Bosses cannot be grabbed. The grab holds for 5 seconds; your next bare-hand hit, or letting go of sneak, hurls the target the way you face with a force of 1.6, 1.9 and 2.2 at levels 1, 2 and 3 and an upward boost of 0.6. The target must still be within 6 blocks. Each throw costs 2 exhaustion and starts a cooldown of 7.5, 6 and 4.5 seconds.
 

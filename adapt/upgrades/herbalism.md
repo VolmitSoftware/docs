@@ -2,7 +2,7 @@
 title: "Upgrades - Herbalism"
 description: "Herbalism upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -13,7 +13,12 @@ These upgrades are available only after you mutate Herbalism (see [Mutations](/a
 
 ### Wildgrowth (`upgraded-herbalism-wildgrowth`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Growth Aura, Bee Shepherd and Seed Sower
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wildgrowth" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-wildgrowth.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wildgrowth" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-wildgrowth.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Growth Aura, Bee Shepherd and Seed Sower
 
 Every 0.85 seconds a growth pulse checks up to 256 random spots around you and ages the growable blocks it finds. The aura reaches 18 blocks at level 1, 22 at level 2 and 26 at level 3. Each grown block advances 1 stage at level 1, 2 stages at level 2 and 3 stages at level 3. By default only the top block of each column grows, so crops under roofs and in caves are skipped. Every grown block costs 0.1 food, and the aura never takes your food under 10. Each bee within the aura adds 15% more checks, counting up to 5 bees. Blocks on the server growth blacklist never grow. Grown blocks count as bone-mealed, so harvesting them is not a natural harvest.
 
@@ -37,7 +42,12 @@ At most once every 2 seconds the pulse also sows seeds from your hotbar onto emp
 
 ### Harvest Moon (`upgraded-herbalism-harvest-moon`)
 
-3 levels · 15, 14 and 18 knowledge · Fuses Harvest & Replant, Compost Cascade and Herbalist's Luck
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Harvest Moon" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-harvest_moon.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Harvest Moon" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-harvest_moon.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 15, 14 and 18 knowledge · Replaces Harvest & Replant and Herbalist's Luck · Fuses Compost Cascade
 
 Right-clicking a mature crop while holding a hoe harvests every mature crop within 6 blocks at level 1, 8 at level 2 and 10 at level 3. A hoe in the off hand is used first. Each crop is replanted at its first stage when its drops include a seed, which is taken from those drops; otherwise the block is cleared. Each harvested crop has a 10% chance at level 1, 15% at level 2 and 20% at level 3 to drop a potato, carrot, beetroot or apple as well, unless it was grown with bone meal or by another Adapt growth effect.
 
@@ -68,7 +78,12 @@ Personal controls: enable switch; `materials` limits the sweep to all plants or 
 
 ### Iron Stomach (`upgraded-herbalism-iron-stomach`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Hungry Shield and Herbalist's Hippo
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Iron Stomach" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-iron_stomach.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Stomach" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-iron_stomach.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Hungry Shield and Herbalist's Hippo
 
 Your hunger takes part of every hit before your health: 50% at level 1, 65% at level 2 and 80% at level 3, from any damage type. Each point of damage absorbed costs one point of food and saturation, and absorption stops when your food and saturation together would fall below 6. Fire, lava, campfires, magma, poison, wither, drowning and freezing are charged at most once per second, and the hits in between land in full.
 

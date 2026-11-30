@@ -2,12 +2,12 @@
 title: "Mutation Abilities - TragOul"
 description: "The abilities of every mutation TragOul leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) TragOul leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When TragOul is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) TragOul leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When TragOul is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/tragoul/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/tragoul/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/tragoul/adapt/<partner
 TragOul leading Agility makes the Fleet Bloodbinder.
 
 ### Flight Response
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Flight Response" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/1-flight-response.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
@@ -51,6 +55,10 @@ Sprinting fast leaves a trail of your blood. Hostile mobs on it lose health each
 
 ### Pain Plating
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pain Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/3-pain-plating.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. Cooldown: 1 s.
 
 Damage Thorns sends back to an attacker builds your Armor-Up armor, even while you stand still. The armor falls away once the fight stops.
@@ -68,6 +76,10 @@ TragOul leading Architect makes the Stonewrought Bloodbinder.
 
 ### Bone Bulwark
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bone Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-architect/1-bone-bulwark.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 When Marrow Armor spends a bone, a bone block wall rises halfway to the attacker and cuts its line to you until it falls.
@@ -80,6 +92,10 @@ When Marrow Armor spends a bone, a bone block wall rises halfway to the attacker
 | `minimumDistance` | `3` | Closest an attacker can be, in blocks, for the wall to rise; nearer ones are already on you. |
 
 ### Seeping Pain
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seeping Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-architect/2-seeping-pain.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -94,6 +110,10 @@ When Will of Pain drains an attacker, it also drains mobs hunting you from behin
 | `quietTicks` | `60` | Ticks after a drain through a wall in which further drains play no new cue. |
 
 ### Bone Sentinel
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bone Sentinel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-architect/3-bone-sentinel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -111,6 +131,10 @@ TragOul leading Axes makes the Cleaving Bloodbinder.
 
 ### Splintered Bones
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splintered Bones" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-axes/1-splintered-bones.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Corpse Explosion bursts into bone splinters that give each mob caught Sunder stacks. From level 2 they also knock down raised shields.
@@ -126,6 +150,10 @@ Corpse Explosion bursts into bone splinters that give each mob caught Sunder sta
 | `shieldDisableTicks` | `100` | Ticks a knocked down shield cannot be raised. |
 
 ### Hatchet Servants
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hatchet Servants" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-axes/2-hatchet-servants.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -164,6 +192,10 @@ TragOul leading Blocking makes the Shielded Bloodbinder.
 
 ### Spiked Rim
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spiked Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-blocking/1-spiked-rim.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 1.5 s, 1 s, 0.5 s at levels 1, 2 and 3.
 
 Hits you block on a shield are still sent back by Thorns, stronger and with a shorter wait. From level 2 the attacker is also weakened by Curse of Frailty.
@@ -175,6 +207,10 @@ Hits you block on a shield are still sent back by Thorns, stronger and with a sh
 | `frailtyTicksByLevel` | `0, 60, 80` | Curse of Frailty weakness put on the attacker, in ticks, at levels 1, 2 and 3; 0 puts none. |
 
 ### Spread Counter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spread Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-blocking/2-spread-counter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -188,6 +224,10 @@ A hit Mirror Guard sends back also lashes other mobs near the attacker, as Globe
 | `radius` | `4` | Blocks around the attacker in which other mobs are lashed. |
 
 ### Pact Under Shield
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pact Under Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-blocking/3-pact-under-shield.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 18 s, 15 s, 12 s at levels 1, 2 and 3.
 
@@ -205,6 +245,10 @@ TragOul leading Brewing makes the Distilled Bloodbinder.
 
 ### Plague Vintner
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Plague Vintner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/1-plague-vintner.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A mob you kill while it carries a harmful effect other than Poison or Wither passes part of each effect's remaining time to the mobs nearby.
@@ -219,6 +263,10 @@ A mob you kill while it carries a harmful effect other than Poison or Wither pas
 
 ### Shared Sickness
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shared Sickness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/2-shared-sickness.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 1 s.
 
 Thorns carries your sickness. A mob that hits you while you have Poison, Weakness or Slowness catches the same effect.
@@ -229,6 +277,10 @@ Thorns carries your sickness. A mob that hits you while you have Poison, Weaknes
 | `shareByLevel` | `0.3, 0.5, 0.7` | Share of your remaining effect time the attacker catches, at levels 1, 2 and 3. |
 
 ### Globe Bottling
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Globe Bottling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/3-globe-bottling.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -247,6 +299,10 @@ TragOul leading Chronos makes the Timeless Bloodbinder.
 
 ### Stolen Seconds
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stolen Seconds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-chronos/1-stolen-seconds.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Each kill adds time to every beneficial effect on you and pays back some of your Borrowed Time debt.
@@ -259,6 +315,10 @@ Each kill adds time to every beneficial effect on you and pays back some of your
 | `maxDurationTicks` | `12000` | Longest an effect can be stretched to, in ticks. |
 
 ### Unending Servant
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unending Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-chronos/2-unending-servant.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -273,6 +333,10 @@ When a Skeletal Servant falls, it rises again a few seconds later where it stood
 | `fallbackLifetimeTicks` | `600` | Lifetime of a risen servant whose first life never ran out, in ticks. |
 
 ### Dragging Curse
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Dragging Curse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-chronos/3-dragging-curse.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -290,6 +354,10 @@ TragOul leading Crafting makes the Forged Bloodbinder.
 
 ### Scrap Lance
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scrap Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-crafting/1-scrap-lance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 5 s.
 
 A kill on a mob that carried a weapon or armor piece fires that piece as a Corpse Lance, for more damage. From level 2 it breaks into Deconstruction's materials where it lands.
@@ -301,6 +369,10 @@ A kill on a mob that carried a weapon or armor piece fires that piece as a Corps
 | `salvageLevel` | `2` | Lowest level at which the scrap breaks into Deconstruction's materials where it lands. |
 
 ### Bone Block Marrow
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bone Block Marrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-crafting/2-bone-block-marrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 2.5 s.
 
@@ -314,6 +386,10 @@ Out of loose bones, Marrow Armor breaks a bone block into nine charges, and each
 | `minimumDamage` | `2` | Smallest hit, after armor, that spends a charge. |
 
 ### Skull Raised
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skull Raised" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-crafting/3-skull-raised.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -332,6 +408,10 @@ TragOul leading Discovery makes the Wayfaring Bloodbinder.
 
 ### Grave Reading
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grave Reading" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-discovery/1-grave-reading.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 The first kill of a species you have never killed banks a larger Field Notes bounty, and from level 2 always drops a Bone Harvest globe.
@@ -344,6 +424,10 @@ The first kill of a species you have never killed banks a larger Field Notes bou
 | `globeLevel` | `2` | Lowest level at which the first kill always drops a Bone Harvest globe. |
 
 ### Studied Lance
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Studied Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-discovery/2-studied-lance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 5 s.
 
@@ -375,6 +459,10 @@ TragOul leading Enchanting makes the Runic Bloodbinder.
 
 ### Cursed Communion
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cursed Communion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-enchanting/1-cursed-communion.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 1 s.
 
 Each curse on the armor you wear makes Will of Pain drain more and adds Thorns damage. Binding and Vanishing become something you want.
@@ -387,6 +475,10 @@ Each curse on the armor you wear makes Will of Pain drain more and adds Thorns d
 
 ### Marrow Lapis
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Marrow Lapis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-enchanting/2-marrow-lapis.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Every Bone Harvest globe you collect banks marrow that stands in for lapis. When you enchant, it pays the lapis back.
@@ -398,6 +490,10 @@ Every Bone Harvest globe you collect banks marrow that stands in for lapis. When
 | `bankCap` | `64` | Most lapis the marrow bank holds. |
 
 ### Inscribed Servant
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Inscribed Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-enchanting/3-inscribed-servant.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -414,6 +510,10 @@ TragOul leading Excavation makes the Earthen Bloodbinder.
 
 ### Shallow Grave
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shallow Grave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/1-shallow-grave.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A kill on dirt, sand or gravel sinks the corpse into a grave. Dig the grave with a shovel to roll Grave Digger's loot again, and at level 3 gain a Bone Harvest globe.
@@ -427,6 +527,10 @@ A kill on dirt, sand or gravel sinks the corpse into a grave. Dig the grave with
 
 ### Buried Alive
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Buried Alive" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/2-buried-alive.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 When Last Rites saves you on soft ground, you sink into it and the earth closes over you for a moment before you climb back up.
@@ -437,6 +541,10 @@ When Last Rites saves you on soft ground, you sink into it and the earth closes 
 | `buriedTicksByLevel` | `40, 60, 80` | Ticks you stay buried at levels 1, 2 and 3. |
 
 ### Soul Soil Siphon
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Soul Soil Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/3-soul-soil-siphon.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -454,6 +562,10 @@ TragOul leading Golemancy makes the Clockwork Bloodbinder.
 
 ### Blood Mortar
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood Mortar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-golemancy/1-blood-mortar.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Soul Siphon healing past your full health mends your most hurt golem nearby before any reaches your blood reservoir.
@@ -467,6 +579,10 @@ Soul Siphon healing past your full health mends your most hurt golem nearby befo
 
 ### Golem Nova
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Nova" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-golemancy/2-golem-nova.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Mobs your golems kill burst in your Corpse Explosion.
@@ -478,6 +594,10 @@ Mobs your golems kill burst in your Corpse Explosion.
 | `maxTargets` | `12` | Most mobs one burst hits. |
 
 ### Raised by Iron
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Raised by Iron" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-golemancy/3-raised-by-iron.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -494,6 +614,10 @@ Raise a servant with the Crook in your off hand and it rises beside the golem yo
 TragOul leading Herbalism makes the Verdant Bloodbinder.
 
 ### Fertile Death
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fertile Death" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/1-fertile-death.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -521,6 +645,10 @@ Skeletal Servants standing idle on farmland harvest and replant the ripe crops a
 | `windowTicks` | `200` | Ticks the ability stays active after it fires before its cue may play again. |
 
 ### Briar Blood
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Briar Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/3-briar-blood.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 1 s.
 
@@ -580,6 +708,10 @@ TragOul leading Kinetics makes the Kinetic Bloodbinder.
 
 ### Pain Ballast
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pain Ballast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/1-pain-ballast.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Each hit Marrow Armor absorbs adds fall to your next mace smash, so a beating hits back harder from the ground.
@@ -593,6 +725,10 @@ Each hit Marrow Armor absorbs adds fall to your next mace smash, so a beating hi
 
 ### Corpse Shove
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Corpse Shove" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/2-corpse-shove.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Corpse Explosion throws the mobs it hits outward from the corpse, as Windburst does.
@@ -605,6 +741,10 @@ Corpse Explosion throws the mobs it hits outward from the corpse, as Windburst d
 | `lift` | `0.35` | Upward speed given with the throw. |
 
 ### Falling Servant
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Falling Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/3-falling-servant.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
@@ -646,6 +786,10 @@ Every kill spreads Wither I to the hostiles around the corpse, and a wither skel
 
 ### Wither Servants
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wither Servants" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/2-wither-servants.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Raise a servant with a wither skeleton skull in your off hand and it wears the skull, using it up. Its hits wither.
@@ -656,6 +800,10 @@ Raise a servant with a wither skeleton skull in your off hand and it wears the s
 | `witherTicksByLevel` | `40, 60, 80` | Ticks of Wither I each hit leaves at levels 1, 2 and 3. |
 
 ### Fed Flames
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fed Flames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/3-fed-flames.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 1 s.
 
@@ -673,6 +821,10 @@ Will of Pain drains a burning attacker harder, and the flames on it grow.
 TragOul leading Pickaxes makes the Deep Bloodbinder.
 
 ### Bone Diggers
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bone Diggers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/1-bone-diggers.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -699,6 +851,10 @@ Thorns hits back harder for each Stone Skin stack you hold.
 
 ### Cave In
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cave In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/3-cave-in.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 When Last Rites saves you underground, the stone around you closes in for a moment and seals you away from what was hitting you. The rock goes back as it was.
@@ -713,6 +869,10 @@ When Last Rites saves you underground, the stone around you closes in for a mome
 TragOul leading Ranged makes the Far-Sighted Bloodbinder.
 
 ### Corpse Archer
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Corpse Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-ranged/1-corpse-archer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 5 s.
 
@@ -756,6 +916,10 @@ TragOul leading Rift makes the Rifted Bloodbinder.
 
 ### Void Rites
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Void Rites" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-rift/1-void-rites.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 When Last Rites saves you, you blink to a safe spot nearby and every mob that was hunting you is drained by Will of Pain.
@@ -768,6 +932,10 @@ When Last Rites saves you, you blink to a safe spot nearby and every mob that wa
 
 ### Pearl Grave
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pearl Grave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-rift/2-pearl-grave.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
 Raise a Skeletal Servant while your ender pearl is in flight and it rises where the pearl lands instead of at your feet.
@@ -778,6 +946,10 @@ Raise a Skeletal Servant while your ender pearl is in flight and it rises where 
 | `servantsByLevel` | `1, 1, 2` | Servants one pearl carries at levels 1, 2 and 3. |
 
 ### Rift Drained
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rift Drained" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-rift/3-rift-drained.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -795,6 +967,10 @@ TragOul leading Seaborne makes the Tidal Bloodbinder.
 
 ### Drowned Rites
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Drowned Rites" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/1-drowned-rites.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Skeletal Servant raised in or beside water swims fast and breathes water. From level 2 it carries a trident, and at level 3 its hits call Storm Strike lightning in rain.
@@ -810,6 +986,10 @@ A Skeletal Servant raised in or beside water swims fast and breathes water. From
 
 ### Fish Bones
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fish Bones" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/2-fish-bones.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 2.5 s.
 
 Out of bones and in water or rain, Marrow Armor spends raw cod or salmon to soften heavy hits.
@@ -821,6 +1001,10 @@ Out of bones and in water or rain, Marrow Armor spends raw cod or salmon to soft
 | `minimumDamage` | `2` | Smallest hit, after armor, that spends a fish. |
 
 ### Tidal Pain
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tidal Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/3-tidal-pain.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -839,6 +1023,10 @@ TragOul leading Stealth makes the Silent Bloodbinder.
 
 ### False Corpse
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of False Corpse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-stealth/1-false-corpse.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 When Last Rites saves you, a Shadow Decoy falls where you stood and the hunters turn on it, while your invisibility lasts until you strike.
@@ -852,6 +1040,10 @@ When Last Rites saves you, a Shadow Decoy falls where you stood and the hunters 
 
 ### Quiet Servants
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quiet Servants" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-stealth/2-quiet-servants.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Your Skeletal Servants move without a sound, and their first hit on a mob that has not seen them carries part of Assassinate's multiplier.
@@ -863,6 +1055,10 @@ Your Skeletal Servants move without a sound, and their first hit on a mob that h
 | `windowTicks` | `100` | Ticks the ability stays active after it fires before its cue may play again. |
 
 ### Grave Shroud
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grave Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-stealth/3-grave-shroud.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
@@ -881,6 +1077,10 @@ TragOul leading Swords makes the Bladed Bloodbinder.
 
 ### Blood Lance
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-swords/1-blood-lance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 5 s.
 
 While you hold a sword, a kill fires a Corpse Lance carrying your Bloody Blade bleed and Poisoned Blade poison. From level 2 a lance kill banks an Heirloom Edge kill on your sword.
@@ -895,6 +1095,10 @@ While you hold a sword, a kill fires a Corpse Lance carrying your Bloody Blade b
 
 ### Armed Servant
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Armed Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-swords/2-armed-servant.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Skeletal Servant raised while you hold a sword in your off hand carries a copy of it, Whetstone sharp and all, and fights in melee.
@@ -905,6 +1109,10 @@ A Skeletal Servant raised while you hold a sword in your off hand carries a copy
 | `damageShareByLevel` | `0.5, 0.75, 1` | Share of the sword's hit the servant deals at levels 1, 2 and 3. |
 
 ### Shared Wound
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shared Wound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-swords/3-shared-wound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -921,6 +1129,10 @@ TragOul leading Taming makes the Wild Bloodbinder.
 
 ### Shared Siphon
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shared Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/1-shared-siphon.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Healing from Will of Pain and Soul Siphon that you cannot use goes to your most hurt pet nearby.
@@ -934,6 +1146,10 @@ Healing from Will of Pain and Soul Siphon that you cannot use goes to your most 
 
 ### Bone Treats
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bone Treats" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/2-bone-treats.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 When Marrow Armor spends a bone to soften a hit, your nearest hurt wolf gets the bone and heals.
@@ -945,6 +1161,10 @@ When Marrow Armor spends a bone to soften a hit, your nearest hurt wolf gets the
 | `reach` | `16` | Blocks around you a wolf can be to get the bone. |
 
 ### Pain Shared Out
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pain Shared Out" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/3-pain-shared-out.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 1 s.
 
@@ -991,6 +1211,10 @@ A bare hand kill mid combo fires a Corpse Lance that carries your Combo Chain, h
 | `comboWindowMillis` | `3000` | How recent your last combo hit must be for the stacks to count, in milliseconds. |
 
 ### Marrow Jab
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Marrow Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-unarmed/3-marrow-jab.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

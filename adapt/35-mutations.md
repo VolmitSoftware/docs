@@ -39,15 +39,16 @@ The skill you start from leads. The mutated skill takes the partner's adjective,
 
 - One skill in place of two. Everything either parent earns XP for goes to it. When one action pays both parents, it gets the larger award plus a quarter of the smaller one. Its XP allowance is 1.5 times a normal skill's.
 - Six upgrades: the lead's three, then the partner's three. Each has 3 levels for 13, 13 and 16 knowledge and uses one power slot. Upgrades that give you a craftable tool or deployable cost 15, 14 and 18: Master Builder, Skyhook, Wrecking Hand, Pocket Realm, Earthshaker, Landshaper, Field Workshop, Harvest Moon, Leviathan, One Mind, Skyrunner, Omniscience, Forgemaster, Stormshot, Apex Predator, Tempest Flow and Master Distiller.
-- Each upgrade fuses some of its skill's original adaptations. A fused original works only through its upgrade, at the level the upgrade gives, and cannot be raised. Its recipes and custom potions stay available while you hold the upgrade.
+- Each upgrade replaces some of its skill's original adaptations, listed with the upgrade. While you hold the upgrade, a replaced original is off, and its recipes and custom potions stay available.
+- 14 of the 72 upgrades fuse some or all of their originals instead: a fused original keeps working, only through its upgrade, at the level the upgrade gives, and cannot be raised. The upgrade pages list what each upgrade fuses.
 - Every other original adaptation is kept without learning (see below).
-- Up to three abilities made for this pair (see below).
+- Three abilities made for this pair (see below).
 
 Upgrades pay skill XP only for natural blocks, natural mobs and real attackers, at most 600 a minute each. Abilities pay no skill XP.
 
 ## Kept adaptations
 
-An original adaptation that no upgrade fuses keeps working at level 1 without being learned. It costs no knowledge and no power slot. Items and blocks you made with it keep working. If one of its recipes needs a higher level, it is kept at that level. Stealth's base concealment is kept at its top level.
+An original adaptation that no upgrade replaces or fuses keeps working at level 1 without being learned. It costs no knowledge and no power slot. Items and blocks you made with it keep working. If one of its recipes needs a higher level, it is kept at that level. Stealth's base concealment is kept at its top level.
 
 The mutated skill lists these under Kept without learning. You can raise one above its kept level with the mutated skill's knowledge:
 
@@ -66,7 +67,7 @@ Every ordered pair of skills has its own abilities, in a first, second and third
 - Most abilities build on an upgrade or adaptation of a parent, which their description names.
 - Each ability has its own cooldown, from none up to 30 minutes, listed with the ability.
 - An ability that gives items, XP, healing, repairs or growth does nothing on farmed targets: spawner, trial spawner, bred and egg mobs, placed blocks, and crops grown by bone meal or by Adapt.
-- A slot with no ability, or one whose ability needs something this Minecraft version lacks, is not offered. Crafting leading Stealth has one ability, and seven other mutations have two.
+- All 552 mutations have three abilities, 1,656 in all. An ability that needs something this Minecraft version lacks is not offered.
 
 40 mutations have a signature in the first slot: [Mutation signatures](/adapt/56-mutation-signatures) lists them.
 

@@ -2,18 +2,23 @@
 title: "Upgrades - Brewing"
 description: "Brewing upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
-These upgrades are available only after you mutate Brewing (see [Mutations](/adapt/35-mutations)), and they replace the [Brewing](/adapt/15-skill-brewing) adaptations they fuse. While you hold an upgrade, the custom potion recipes of the adaptations it fuses stay available to you.
+These upgrades are available only after you mutate Brewing (see [Mutations](/adapt/35-mutations)), and they replace the [Brewing](/adapt/15-skill-brewing) adaptations listed under each one. While you hold an upgrade, the custom potion recipes of the adaptations it replaces stay available to you.
 
 ## Upgrades
 
 ### Master Distiller (`upgraded-brewing-master-distiller`)
 
-3 levels · 15, 14 and 18 knowledge · Fuses Lingering Brew and Super Heated Brew
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Master Distiller" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller.0c72ea6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Master Distiller" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller.0c72ea6-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 15, 14 and 18 knowledge · Replaces Lingering Brew and Super Heated Brew
 
 Brewing stands you own brew faster and their potions last twice as long. A stand belongs to the player who placed it, or to the first player who opens it if it has no owner, and you must be online for it to work. An idle stand is skipped until a player or hopper puts items in it.
 
@@ -38,7 +43,12 @@ Personal controls: Extended potion lore (on/off).
 
 ### Witch's Shelf (`upgraded-brewing-witchs-shelf`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Bottled Blindness, Bottled Darkness, Bottled Decay, Bottled Fatigue, Bottled Hunger and Bottled Nausea
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Witch&#x27;s Shelf" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf.0c72ea6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Witch&#x27;s Shelf" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf.0c72ea6-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Bottled Blindness, Bottled Darkness, Bottled Decay, Bottled Fatigue, Bottled Hunger and Bottled Nausea
 
 At level 1 you can brew every recipe of the six hostile Bottled adaptations. The recipes are listed on the [Brewing](/adapt/15-skill-brewing) page.
 
@@ -58,7 +68,7 @@ Mixing: put two finished splash potions with only harmful effects and a glowston
 
 ### Apothecary (`upgraded-brewing-apothecary`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Bottled Absorption, Bottled Life, Bottled Resistance and Bottled Saturation
+3 levels · 13, 13 and 16 knowledge · Replaces Bottled Absorption, Bottled Life, Bottled Resistance and Bottled Saturation
 
 At level 1 you can brew every recipe of the four defensive Bottled adaptations, the two Bottled Haste recipes, and the Apothecary elixir.
 

@@ -2,7 +2,7 @@
 title: "Skill - Excavation"
 description: "Excavation XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -43,8 +43,8 @@ Tunneler, Burrow, Clod Hurler and the upgrades that dig soil dig the vanilla soi
 ### Hasty Excavator (`excavation-haste`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hasty Excavator" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-haste-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hasty Excavator" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-haste-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hasty Excavator" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/haste.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hasty Excavator" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/haste.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 3 knowledge, then 2 per level
@@ -58,8 +58,8 @@ Starting to break any block, not only shovel blocks, adds a block-break speed mo
 ### Super-Seeing Spelunker (`excavation-spelunker`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Super-Seeing Spelunker" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-spelunker-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Super-Seeing Spelunker" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-spelunker-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Super-Seeing Spelunker" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/spelunker.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Super-Seeing Spelunker" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/spelunker.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 10 knowledge, then 5 per level
@@ -79,8 +79,8 @@ Sneak with glow berries in the main hand and one ore block in the off hand to ou
 ### OMNI - T.O.O.L. (`excavation-omnitool`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of OMNI - T.O.O.L." src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-omnitool-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of OMNI - T.O.O.L." src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-omnitool-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of OMNI - T.O.O.L." src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/omnitool.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of OMNI - T.O.O.L." src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/omnitool.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 10 per level
@@ -98,8 +98,8 @@ Sneak-drop the combined tool to separate its components, preserving their names,
 ### Shovel Drop to Inventory (`excavation-drop-to-inventory`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shovel Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-drop-to-inventory-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shovel Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-drop-to-inventory-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shovel Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/drop_to_inventory.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shovel Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/drop_to_inventory.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 3 knowledge
@@ -109,8 +109,8 @@ Blocks broken with a shovel send their drops to the inventory and pay 2 skill XP
 ### Seismic Ping (`excavation-seismic-ping`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seismic Ping" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-seismic-ping-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Seismic Ping" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-seismic-ping-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seismic Ping" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/seismic_ping.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Seismic Ping" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/seismic_ping.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -134,8 +134,8 @@ Breaking a block while holding an item whose name ends in `_SHOVEL` or `_PICKAXE
 ### Tunneler (`excavation-tunneler`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tunneler" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-tunneler-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tunneler" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-tunneler-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tunneler" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/tunneler.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tunneler" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/tunneler.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge
@@ -155,8 +155,8 @@ Supported blocks include clay, dirt, coarse dirt, rooted dirt, farmland, grass b
 ### Treasure Hunter (`excavation-treasure-hunter`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Treasure Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-treasure-hunter-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Treasure Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-treasure-hunter-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Treasure Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/treasure_hunter.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Treasure Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/treasure_hunter.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -174,8 +174,8 @@ Breaking `SAND`, `RED_SAND`, `GRAVEL`, `MUD`, or `CLAY` with a shovel can roll t
 ### Soft Fall (`excavation-soft-fall`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soft Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-soft-fall-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Soft Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-soft-fall-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soft Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soft Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge
@@ -192,8 +192,8 @@ Only `FALL` damage is reduced, by `min(maxReduction, reductionBase + levelPercen
 ### Earth Mover (`excavation-earth-mover`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Earth Mover" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-earth-mover-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Earth Mover" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-earth-mover-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Earth Mover" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Earth Mover" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 7 knowledge, then 6 per level
@@ -226,8 +226,8 @@ Sneak-right-click with a shovel, in air or on a block, to damage hostile mobs, l
 ### Burrow (`excavation-burrow`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-burrow-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-burrow-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/burrow.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/burrow.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6 knowledge, then 5 per level
@@ -249,8 +249,8 @@ Sneak-right-click a Tunneler shovel-friendly block with a shovel to dig `max(2, 
 ### Grave Digger (`excavation-grave-digger`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grave Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-grave-digger-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grave Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-grave-digger-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grave Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/grave_digger.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grave Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/grave_digger.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -273,8 +273,8 @@ Digging `DIRT`, `GRASS_BLOCK`, `COARSE_DIRT`, `ROOTED_DIRT`, `PODZOL`, `MYCELIUM
 ### Mudlark (`excavation-mudlark`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mudlark" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-mudlark-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mudlark" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/excavation-mudlark-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mudlark" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/mudlark.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mudlark" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/mudlark.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge
@@ -291,6 +291,11 @@ Breaking `CLAY`, `MUD`, `MUDDY_MANGROVE_ROOTS`, `SOUL_SAND`, or `SOUL_SOIL` with
 | `xpPerBonusDrop` | `3` | Excavation skill XP per bonus drop. |
 
 ### Clod Hurler (`excavation-clod-hurler`)
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Clod Hurler" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/clod_hurler.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Clod Hurler" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/clod_hurler.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 5 levels · 6 knowledge for level 1, 42 in all
 
@@ -322,7 +327,7 @@ Each hit on a natural mob pays `xpPerHit`; spawner, trial spawner, bred and othe
 
 The flying block is a snowball carrying the drop with a half-size block display riding it. Neither is ever saved: a quit, chunk unload, timeout or server stop returns the drop to you, and the drop is written into your player data until it arrives, so a crash returns it on your next join. Tagged leftovers are removed when their chunk loads.
 
-No upgrade fuses Clod Hurler: a player who mutates Excavation keeps it at level 1, free and without a power slot.
+No upgrade replaces Clod Hurler: a player who mutates Excavation keeps it at level 1, free and without a power slot.
 
 Personal controls: Throw when (always, sneak to activate, or sneak to suppress).
 

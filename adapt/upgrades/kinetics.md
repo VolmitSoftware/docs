@@ -2,7 +2,7 @@
 title: "Upgrades - Kinetics"
 description: "Kinetics upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -13,7 +13,12 @@ These upgrades are available only after you merge Kinetics into a mutated skill 
 
 ### Comet (`upgraded-kinetics-comet`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Meteor Cadence, Windburst and Breachwright
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Meteor Cadence, Windburst and Breachwright
 
 Holding sneak while falling with a mace in your main hand starts a dive that lasts until you release sneak or touch the ground. During a dive your gravity rises by 65, 80 or 95 percent at levels 1, 2 and 3, half your air drag is removed, and you gain 0.4, 0.5 or 0.6 blocks per tick of downward speed each tick, up to 4 blocks per tick. The dive needs the gravity attribute and does nothing on server versions without it.
 
@@ -57,7 +62,12 @@ Personal controls: Dive control (While sneaking/Every eligible fall); Hostile ta
 
 ### Lancer (`upgraded-kinetics-lancer`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Charge Lance, Phalanx Reach and Impale Pin
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lancer" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-lancer.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lancer" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-lancer.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Charge Lance, Phalanx Reach and Impale Pin
 
 While you hold a spear in your main hand (a trident on Minecraft 1.21.1), your entity reach grows by 1.5, 2 or 2.5 blocks at levels 1, 2 and 3. It returns to normal when the weapon leaves your hand. Thrown tridents do not count.
 
@@ -80,7 +90,12 @@ A melee spear hit gains bonus damage from your horizontal speed when you move at
 
 ### Featherweight (`upgraded-kinetics-featherweight`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Moon Jump, Rubber Soul and Soft Catch
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Featherweight" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Featherweight" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Moon Jump, Rubber Soul and Soft Catch
 
 Every jump rises 1, 1.5 or 2 blocks higher at levels 1, 2 and 3, and for 1.5 seconds after each jump your gravity is reduced by 30, 40 or 50 percent for a floaty peak. You also gain 0.35, 0.45 or 0.55 bounciness at all times. Landing on slime, honey or a bed adds another 0.65, 0.8 or 0.95 bounciness for 2 seconds.
 

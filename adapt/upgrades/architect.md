@@ -2,7 +2,7 @@
 title: "Upgrades - Architect"
 description: "Architect upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,6 +14,11 @@ These upgrades are available only after you mutate Architect (see [Mutations](/a
 Each Architect upgrade works through the originals it fuses. While you hold the upgrade, each fused original works for you at its own top level when the upgrade is at level 3, one level lower for each upgrade level below 3, and never below level 1. The originals keep their own personal controls and config keys, and any recipe a fused original unlocks stays available to you.
 
 ### Master Builder (`upgraded-architect-master-builder`)
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Master Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder.bf8fe36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Master Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 3 levels · 15, 14 and 18 knowledge · Fuses Builder's Wand, Supply Line and Chalk Line
 
@@ -51,6 +56,11 @@ Personal controls: Chalk fill shape (Outline/Solid disc/Wall), Overcharge (On/Of
 
 ### Skyhook (`upgraded-architect-skyhook`)
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skyhook" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook.bf8fe36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skyhook" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 3 levels · 15, 14 and 18 knowledge · Fuses Magic Foundation, Scaffolder and Steady Hands
 
 While you hold Skyhook, Magic Foundation, Scaffolder and Steady Hands work for you at level 2 at upgrade level 1, level 3 at upgrade level 2 and level 4 at upgrade level 3, one level below the usual loan.
@@ -83,6 +93,11 @@ Personal controls: Gap between repeated stamps (None/1 block/2 blocks/4 blocks),
 | `blocksPerTick` | `8` | Blocks a stamp lays per tick, before the server-wide `buildBlocksPerTick` cap. |
 
 ### Wrecking Hand (`upgraded-architect-wrecking-hand`)
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wrecking Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand.bf8fe36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wrecking Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 3 levels · 15, 14 and 18 knowledge · Fuses Mason's Eraser, Silk-Touch Glass and Smart Shape
 

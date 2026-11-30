@@ -2,18 +2,23 @@
 title: "Upgrades - Seaborne"
 description: "Seaborne upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
-These upgrades are available only after you mutate Seaborne (see [Mutations](/adapt/35-mutations)), and they replace the [Seaborne](/adapt/28-skill-seaborne) adaptations they fuse.
+These upgrades are available only after you mutate Seaborne (see [Mutations](/adapt/35-mutations)), and they replace the [Seaborne](/adapt/28-skill-seaborne) adaptations listed under each one.
 
 ## Upgrades
 
 ### Leviathan (`upgraded-seaborne-leviathan`)
 
-3 levels · 15, 14 and 18 knowledge · Fuses Organic Oxygen Tank, Dolphin's Grace, Tidal Ward, Brine Skin and Rain-Fed
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Leviathan" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Leviathan" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 15, 14 and 18 knowledge · Replaces Organic Oxygen Tank, Dolphin's Grace and Brine Skin · Fuses Tidal Ward and Rain-Fed
 
 Leviathan refreshes once a second and combines these effects:
 
@@ -51,7 +56,12 @@ The effects are yours alone; other players in the water get nothing from your sh
 
 ### Maelstrom (`upgraded-seaborne-maelstrom`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Tidecaller, Hydro Jet, Trident Mastery and Storm Strike
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Maelstrom" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Maelstrom" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Tidecaller, Hydro Jet and Trident Mastery · Fuses Storm Strike
 
 Surge and jet spend charges from one pool of 4, 5 or 6 charges at levels 1, 2 and 3. One charge refills every 2 seconds.
 
@@ -87,7 +97,12 @@ Trident hits, thrown or melee, deal 43%, 57% or 70% more damage, and each hit on
 
 ### Deep Fortune (`upgraded-seaborne-deep-fortune`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Fisher's Fantasy, Fish Whisperer and Deep Salvager
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Deep Fortune" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deep Fortune" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Fisher's Fantasy, Fish Whisperer and Deep Salvager
 
 - **Luck:** you have +2, +3 or +4 Luck at levels 1, 2 and 3, refreshed every 3 seconds.
 - **Bonus catches:** each fish you catch has a 30%, 45% or 60% chance to drop a bonus catch at your feet, at most once every 3 seconds. The bonus is a random fishing item, mostly fish, and comes with 4, 6 or 8 vanilla XP.

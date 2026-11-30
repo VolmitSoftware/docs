@@ -2,7 +2,7 @@
 title: "Upgrades - Hunter"
 description: "Hunter upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -13,7 +13,12 @@ These upgrades are available only after you merge Hunter into a mutated skill ([
 
 ### Blood Frenzy (`upgraded-hunter-blood-frenzy`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Adrenaline, Hunter's Strength, Hunter's Speed and Hunter's Regen
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood Frenzy" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood Frenzy" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Adrenaline, Hunter's Strength, Hunter's Speed and Hunter's Regen
 
 Taking damage grants three buffs at once: extra attack damage, a speed burst, and Regeneration. It fires on the same damage causes as the original Hunter struck buffs. At full health the attack damage bonus is 6, 9 or 12 points at levels 1, 2 and 3 and lasts 2, 4 or 6 seconds; the speed burst lasts 3, 6 or 9 seconds and grows stronger with level; Regeneration has an amplifier equal to the level and lasts 2, 4 or 6 seconds.
 
@@ -44,7 +49,12 @@ Personal controls: Minimum hunger to activate (No extra reserve/At least 5 hunge
 
 ### Apex Predator (`upgraded-hunter-apex-predator`)
 
-3 levels · 15, 14 and 18 knowledge · Fuses Predator Focus and Big Game Hunter
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Apex Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Apex Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 15, 14 and 18 knowledge · Replaces Predator Focus and Big Game Hunter
 
 Consecutive melee hits on the same target build ramp stacks. The first hit sets one stack and adds nothing; each stack after it adds 8, 10 or 12 percent damage at levels 1, 2 and 3, up to a cap of 6, 8 or 10 stacks. At the cap that is +40, +70 or +108 percent damage. Ravagers, iron golems, wardens, withers, ender dragons, elder guardians and any boss mob gain 2 stacks per hit. Hitting a different target, or going 3.5 seconds without a hit, resets the ramp to one stack. Sword sweep hits on nearby mobs neither add stacks nor reset the ramp.
 
@@ -72,7 +82,12 @@ Apex Predator also unlocks the Tracker's Compass, crafted from a compass, a leat
 
 ### Stalker's Trail (`upgraded-hunter-stalkers-trail`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Blood Trail, Snare Line and Trophy Skinner
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stalker&#x27;s Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stalker&#x27;s Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Blood Trail, Snare Line and Trophy Skinner
 
 A melee hit that leaves a mob at or below half its maximum health starts a private blood trail along its path. The trail lasts 15, 20 or 25 seconds at levels 1, 2 and 3 and stays visible while you are within 40, 48 or 56 blocks of the mob.
 

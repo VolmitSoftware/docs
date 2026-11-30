@@ -2,12 +2,12 @@
 title: "Mutation Abilities - Chronos"
 description: "The abilities of every mutation Chronos leads"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Chronos leads, by partner. Each mutation has up to three abilities, in its first, second and third slot, and each has 3 levels. When Chronos is the partner, the abilities are on the lead's page.
+These are the abilities of every [mutation](/adapt/35-mutations) Chronos leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Chronos is the partner, the abilities are on the lead's page.
 
 Each ability's settings are in `adaptations/adapt/mutated/chronos/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/chronos/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/chronos/adapt/<partner
 Chronos leading Agility makes the Fleet Timekeeper.
 
 ### Borrowed Airtime
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Borrowed Airtime" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-agility/1-borrowed-airtime.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -29,6 +33,10 @@ A Pocket Watch pulse that slows your fall rearms a spent Air Dash charge. A dash
 
 ### Rewound Stride
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rewound Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-agility/2-rewound-stride.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Second Chance rewind puts back the Slipstream speed you had built at your mark, so you sprint off at speed, and refills your Skyrunner charges.
@@ -40,6 +48,10 @@ A Second Chance rewind puts back the Slipstream speed you had built at your mark
 | `sampleIntervalMillis` | `250` | How often your Slipstream run-up is sampled while you move, in milliseconds. |
 
 ### Escape Hour
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Escape Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-agility/3-escape-hour.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -74,6 +86,10 @@ Sneak and swap hands with a clock to undo your newest chalk fill, stamp, wand fa
 
 ### Hourglass Shelter
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hourglass Shelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/2-hourglass-shelter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 When Second Chance saves you, the last blocks you placed are pulled back through time into a ring around you. The ring holds for a few seconds, then the blocks return to where they were.
@@ -88,6 +104,10 @@ When Second Chance saves you, the last blocks you placed are pulled back through
 | `reach` | `16` | How far from you a placed block may be and still be pulled, in blocks. |
 
 ### Patina Clock
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Patina Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/3-patina-clock.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -106,6 +126,10 @@ Chronos leading Axes makes the Cleaving Timekeeper.
 
 ### Rewound Throw
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rewound Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/1-rewound-throw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
 Sneak and click a clock to rewind your last thrown axe: its throw cooldown clears, and an axe still lying where it fell comes back to your hand.
@@ -116,6 +140,10 @@ Sneak and click a clock to rewind your last thrown axe: its throw cooldown clear
 | `rangeByLevel` | `16, 32, 48` | How far the fallen axe may be from you, in blocks, at levels 1, 2 and 3. |
 
 ### Echo Throw
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Echo Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/2-echo-throw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -128,6 +156,10 @@ Temporal Echo replays your axe throws: an after image strikes the same mob a sec
 | `delayTicks` | `20` | Ticks between the throw's hit and its echo. |
 
 ### Petrified Bark
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Petrified Bark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/3-petrified-bark.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -150,6 +182,10 @@ Chronos leading Blocking makes the Shielded Timekeeper.
 
 ### Guarded Debt
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Guarded Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/1-guarded-debt.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 While Borrowed Time holds damage over you, each hit you block with a shield erases some of that debt. A long guarded fight can leave you owing nothing.
@@ -161,6 +197,10 @@ While Borrowed Time holds damage over you, each hit you block with a shield eras
 
 ### Unworn Shield
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unworn Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/2-unworn-shield.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Second Chance rewind also undoes the wear your shield took in the rewound window and clears a shield cooldown an axe put on it.
@@ -171,6 +211,10 @@ A Second Chance rewind also undoes the wear your shield took in the rewound wind
 | `restoredByLevel` | `0.5, 0.75, 1` | Share of the shield durability lost in the rewound window that comes back, at levels 1, 2 and 3. |
 
 ### Shield Bubble
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shield Bubble" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/3-shield-bubble.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -201,6 +245,10 @@ Sneak and swap hands with a clock to pause your beneficial potion effects. They 
 
 ### Steeped Bomb
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Steeped Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/2-steeped-bomb.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Throw your Stasis Field with a brewed potion in your off hand and it is steeped in: harmful effects hold on the mobs it pins, helpful ones on you while you stand inside.
@@ -211,6 +259,10 @@ Throw your Stasis Field with a brewed potion in your off hand and it is steeped 
 | `strengthByLevel` | `0.5, 0.75, 1` | Share of the potion's level the field gives at levels 1, 2 and 3; never below level I. |
 
 ### Learned Antidote
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Learned Antidote" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/3-learned-antidote.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -228,6 +280,10 @@ Chronos leading Crafting makes the Forged Timekeeper.
 
 ### Unworn Edge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unworn Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/1-unworn-edge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Use a chrono bottle while a worn tool or armor piece is in your off hand to rewind its wear with stored time.
@@ -239,6 +295,10 @@ Use a chrono bottle while a worn tool or armor piece is in your off hand to rewi
 | `perUseByLevel` | `0.5, 0.75, 1` | Most of full durability one use restores at levels 1, 2 and 3. |
 
 ### Pocket Hours
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pocket Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/2-pocket-hours.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -255,6 +315,10 @@ Furnaces and smokers you opened lately keep cooking faster while you stay near t
 
 ### Mended Moment
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mended Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/3-mended-moment.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 When Second Chance saves you from a killing blow, it also rewinds the wear your armor took in the moments before.
@@ -269,6 +333,10 @@ When Second Chance saves you from a killing blow, it also rewinds the wear your 
 Chronos leading Discovery makes the Wayfaring Timekeeper.
 
 ### Remembered Foe
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Remembered Foe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-discovery/1-remembered-foe.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -298,6 +366,10 @@ A suspicious block you finish brushing inside your time aura may give up a secon
 
 ### Second Look
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Second Look" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-discovery/3-second-look.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 A Second Chance save makes every mob nearby glow through walls, and the one that hit you takes your Field Notes bonus twice while it glows.
@@ -315,6 +387,10 @@ Chronos leading Enchanting makes the Runic Timekeeper.
 
 ### Unworn Gear
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unworn Gear" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/1-unworn-gear.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Second Chance rewind turns back your enchanted gear: durability lost since the mark comes back, and at the top level an enchanted item that broke in that time returns.
@@ -326,6 +402,10 @@ A Second Chance rewind turns back your enchanted gear: durability lost since the
 | `brokenReturnLevel` | `3` | First level at which an enchanted item that broke since the mark comes back. |
 
 ### Unworked Iron
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unworked Iron" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/2-unworked-iron.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -339,6 +419,10 @@ Spend bottled time on an anvil and for a minute your anvil work costs as if the 
 | `freshCostCap` | `5` | Highest level cost an anvil job may show during the wipe, standing in for an unworked item. |
 
 ### Second Thoughts
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Second Thoughts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/3-second-thoughts.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -355,6 +439,10 @@ Chronos leading Excavation makes the Earthen Timekeeper.
 
 ### Echo Clod
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Echo Clod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/1-echo-clod.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Temporal Echo replays Clod Hurler: a clod that hits a mob hits it again a second later, if the mob still stands.
@@ -366,6 +454,10 @@ Temporal Echo replays Clod Hurler: a clod that hits a mob hits it again a second
 | `delayTicks` | `20` | Ticks between the throw's hit and its echo. |
 
 ### Rewound Earth
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rewound Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/2-rewound-earth.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -410,6 +502,10 @@ Sneak and swap hands with a clock near your golems to run them at triple speed, 
 
 ### Recall Roster
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Recall Roster" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/2-recall-roster.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Second Chance rewind takes your nearby golems back with you in time: they return to where they stood and get back health they lost.
@@ -422,6 +518,10 @@ A Second Chance rewind takes your nearby golems back with you in time: they retu
 | `sampleIntervalMillis` | `500` | How often your nearby golems are sampled while you move, in milliseconds. |
 
 ### Golem Hourglass
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Hourglass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/3-golem-hourglass.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -457,6 +557,10 @@ Once per in-game day, sneak and swap hands with a clock to age every crop around
 
 ### Bottled Season
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bottled Season" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-herbalism/2-bottled-season.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A chrono bottle spends stored time on composters, which fill, from level 2 on beehives, which come up full of honey, and from level 3 on saplings, which grow into trees.
@@ -471,6 +575,10 @@ A chrono bottle spends stored time on composters, which fill, from level 2 on be
 | `saplingTries` | `12` | Bone meal tries spent growing one sapling. |
 
 ### Borrowed Harvest
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Borrowed Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-herbalism/3-borrowed-harvest.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -488,6 +596,10 @@ Chronos leading Hunter makes the Feral Timekeeper.
 
 ### Back to the Wound
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Back to the Wound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-hunter/1-back-to-the-wound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
 Click a clock while one of your Stalker's Trail blood trails is live to pull that mob back to where you first struck it, once per trail. Its health stays as it is.
@@ -498,6 +610,10 @@ Click a clock while one of your Stalker's Trail blood trails is live to pull tha
 | `rangeByLevel` | `16, 24, 32` | How far the trailed mob may be from you, in blocks, at levels 1, 2 and 3. |
 
 ### Rooted Prey
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rooted Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-hunter/2-rooted-prey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -515,6 +631,10 @@ Aberrant Touch roots a wounded mob on your Blood Trail with fewer stacks.
 
 ### Overtime Instinct
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Overtime Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-hunter/3-overtime-instinct.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Overtime stretches the buffs your hunter's instincts give you when hit, so the Regeneration and Strength from a hit stay with you through the rest of the fight.
@@ -531,6 +651,10 @@ Chronos leading Kinetics makes the Kinetic Timekeeper.
 
 ### Suspended Smash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Suspended Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-kinetics/1-suspended-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Pocket Watch slowing no longer costs a mace its fall: you keep the height you had, and hovering adds to the smash.
@@ -543,6 +667,10 @@ Pocket Watch slowing no longer costs a mace its fall: you keep the height you ha
 | `maxBonusBlocksByLevel` | `6, 9, 12` | Most extra blocks hovering adds at levels 1, 2 and 3. |
 
 ### Long Touch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Long Touch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-kinetics/2-long-touch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -559,6 +687,10 @@ Spear hits add extra Aberrant Touch stacks, so a spear can root a target before 
 
 ### Shattered Stillness
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shattered Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-kinetics/3-shattered-stillness.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 A mace smash inside your own Stasis Field ends the field at once, and every other mob pinned in it takes part of the smash.
@@ -574,6 +706,10 @@ Chronos leading Nether makes the Infernal Timekeeper.
 
 ### Held Fireballs
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Held Fireballs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/1-held-fireballs.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Your Stasis Field catches ghast fireballs, blaze fireballs and wither skulls. When it ends, they fly back at whoever fired them.
@@ -586,6 +722,10 @@ Your Stasis Field catches ghast fireballs, blaze fireballs and wither skulls. Wh
 
 ### Lava Hover
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lava Hover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Pocket Watch over lava lets you hang in place instead of only slowing your fall, long enough to throw a block or turn back.
@@ -597,6 +737,10 @@ Pocket Watch over lava lets you hang in place instead of only slowing your fall,
 | `lavaDepth` | `6` | How many blocks below you lava may be. |
 
 ### Long Ember
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Long Ember" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/3-long-ember.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -614,6 +758,10 @@ Chronos leading Pickaxes makes the Deep Timekeeper.
 
 ### Fast Hours
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fast Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/1-fast-hours.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Inside your own Stasis Field you mine with Haste. Each block you break inside keeps the field up a little longer.
@@ -627,6 +775,10 @@ Inside your own Stasis Field you mine with Haste. Each block you break inside ke
 
 ### Stilled Flow
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stilled Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/2-stilled-flow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Lava and water near the middle of your Stasis Field stop flowing until it ends, so you can cut through a lava pocket and wall it off.
@@ -637,6 +789,10 @@ Lava and water near the middle of your Stasis Field stop flowing until it ends, 
 | `radiusByLevel` | `3, 4, 5` | Blocks from the field's middle where fluids hold at levels 1, 2 and 3; never past the field. |
 
 ### Ore Furnace
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ore Furnace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/3-ore-furnace.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -655,6 +811,10 @@ Chronos leading Ranged makes the Far-Sighted Timekeeper.
 
 ### Arrow Stop
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Arrow Stop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/1-arrow-stop.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
 Sneak and right click air with a clock to freeze the enemy arrows, tridents and fireballs near you. When they resume they fly back at their shooters as your own shots, with your Stormshot pierce and Hunter's Web snare.
@@ -667,6 +827,10 @@ Sneak and right click air with a clock to freeze the enemy arrows, tridents and 
 | `maxShots` | `24` | Most shots one use freezes. |
 
 ### Hanging Draw
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hanging Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/2-hanging-draw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -713,6 +877,10 @@ Within 3 to 5 s of a pearl, chorus fruit or blink, sneak and swap hands with a c
 
 ### Pearl Stasis
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pearl Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/2-pearl-stasis.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 An ender pearl you throw into your Stasis Field hangs frozen inside it until the bubble ends, then flies on. Throw now and arrive later.
@@ -723,6 +891,10 @@ An ender pearl you throw into your Stasis Field hangs frozen inside it until the
 | `holdTicksByLevel` | `60, 100, 160` | Longest a pearl is held, in ticks, at levels 1, 2 and 3. |
 
 ### Void Watch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Void Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/3-void-watch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 2 min, 90 s, 1 min at levels 1, 2 and 3.
 
@@ -739,6 +911,10 @@ Chronos leading Seaborne makes the Tidal Timekeeper.
 
 ### Stopped Tide
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stopped Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/1-stopped-tide.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Stasis Field in water stops the water: it stops flowing, mobs inside cannot swim or ride its currents, and tridents hang in place while it holds.
@@ -749,6 +925,10 @@ A Stasis Field in water stops the water: it stops flowing, mobs inside cannot sw
 | `heldShareByLevel` | `0.5, 0.75, 1` | Share of the field's time the water is held at levels 1, 2 and 3. |
 
 ### Tide Accelerate
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tide Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/2-tide-accelerate.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -762,6 +942,10 @@ Your time aura also works on the sea: kelp, seagrass and sea pickles grow near y
 | `samples` | `24` | Blocks sampled around you per pulse. |
 
 ### Borrowed Breath
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Borrowed Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/3-borrowed-breath.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -779,6 +963,10 @@ Chronos leading Stealth makes the Silent Timekeeper.
 
 ### Recall Decoy
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Recall Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/1-recall-decoy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Second Chance rewind leaves a Shadow Decoy where you stood. You stay invisible while it lasts and the hunters go for the decoy.
@@ -791,6 +979,10 @@ A Second Chance rewind leaves a Shadow Decoy where you stood. You stay invisible
 
 ### Hidden Debt
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hidden Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/2-hidden-debt.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 While Shadowmeld or Umbral Form hides you, Borrowed Time stops collecting and your debt shrinks every second you stay hidden.
@@ -801,6 +993,10 @@ While Shadowmeld or Umbral Form hides you, Borrowed Time stops collecting and yo
 | `decayShareByLevel` | `0.05, 0.1, 0.15` | Share of the debt that fades each second while hidden at levels 1, 2 and 3. |
 
 ### Frozen Prey
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Frozen Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/3-frozen-prey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -831,6 +1027,10 @@ Every third sword hit strikes again 1 s later as an after-image, which cannot cr
 
 ### Held Bleed
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Held Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/2-held-bleed.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Bleed on a mob pinned in your Stasis Field is held back. Every held tick lands at once when the field lets it go.
@@ -841,6 +1041,10 @@ Bleed on a mob pinned in your Stasis Field is held back. Every held tick lands a
 | `releaseMultiplierByLevel` | `1, 1.25, 1.5` | Multiplier on the held bleed when it lands at levels 1, 2 and 3. |
 
 ### Last Second Parry
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Last Second Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/3-last-second-parry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -871,6 +1075,10 @@ A pet that would die rewinds 4 s instead, back to where it stood with the health
 
 ### Pack in Stasis
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack in Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-taming/2-pack-in-stasis.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Your pets move freely inside your Stasis Field and bite the mobs it pins harder.
@@ -881,6 +1089,10 @@ Your pets move freely inside your Stasis Field and bite the mobs it pins harder.
 | `biteDamageByLevel` | `2, 3, 4` | Damage added to a pet's bite on a pinned mob at levels 1, 2 and 3. |
 
 ### Bottled Recovery
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bottled Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-taming/3-bottled-recovery.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -897,6 +1109,10 @@ Chronos leading TragOul makes the Sanguine Timekeeper.
 
 ### Echoed Deaths
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Echoed Deaths" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/1-echoed-deaths.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 A Second Chance rewind replays the kills you made just before it: each corpse's Corpse Explosion goes off again where it fell, the moment you return.
@@ -909,6 +1125,10 @@ A Second Chance rewind replays the kills you made just before it: each corpse's 
 | `explosionsByLevel` | `3, 5, 8` | Most explosions one recall replays, newest kills first, at levels 1, 2 and 3. |
 
 ### Frozen Tithe
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Frozen Tithe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/2-frozen-tithe.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -938,6 +1158,10 @@ Chronos leading Unarmed makes the Iron-Fisted Timekeeper.
 
 ### Held Combo
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Held Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/1-held-combo.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 20 s.
 
 Sneak and click a clock to stop your Unbroken Combo's clock: the stacks hold with no grace timer, so you can walk to the next mob without losing them.
@@ -949,6 +1173,10 @@ Sneak and click a clock to stop your Unbroken Combo's clock: the stacks hold wit
 
 ### Recall Grip
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Recall Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/2-recall-grip.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 A Second Chance rewind while you hold a mob in Seismic Throw's grab takes the mob back with you. Drag a creeper to where you were a few seconds ago, then throw it.
@@ -959,6 +1187,10 @@ A Second Chance rewind while you hold a mob in Seismic Throw's grab takes the mo
 | `sizeByLevel` | `1, 1.5, 2` | Largest mob that comes along, as a multiple of your height and width, at levels 1, 2 and 3. |
 
 ### Punch Interest
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Punch Interest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/3-punch-interest.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

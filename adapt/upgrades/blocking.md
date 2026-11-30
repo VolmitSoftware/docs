@@ -2,18 +2,23 @@
 title: "Upgrades - Blocking"
 description: "Blocking upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
-These upgrades are available only after you [mutate](/adapt/35-mutations) Blocking, and they replace the original [Blocking](/adapt/14-skill-blocking) adaptations they fuse. Each one needs a vanilla shield in either hand.
+These upgrades are available only after you [mutate](/adapt/35-mutations) Blocking, and they replace the original [Blocking](/adapt/14-skill-blocking) adaptations listed under each one. Each one needs a vanilla shield in either hand.
 
 ## Upgrades
 
 ### Mirror Guard (`upgraded-blocking-mirror-guard`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Perfect Guard, Mirror Block and Counter Guard
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mirror Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-mirror_guard.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mirror Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-mirror_guard.23c3bb1-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Perfect Guard, Mirror Block and Counter Guard
 
 Raise your shield no more than 350, 450 and 550 ms before a hit lands, at levels 1, 2 and 3, while facing its source, to cancel the hit completely. One raise cancels one hit, and the cooldown between cancelled hits is 2.5, 2 and 1.5 seconds.
 
@@ -38,7 +43,12 @@ Personal controls: Affect players (on/off). With it off, hits from players are s
 
 ### Living Wall (`upgraded-blocking-living-wall`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Shield Wall, Interpose and Bastion Stance
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Living Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-living_wall.0c72ea6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Living Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-living_wall.0c72ea6-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Shield Wall, Interpose and Bastion Stance
 
 Sneak without moving for 1 second with your shield raised, then let go of sneak: the shield is planted in front of you as a wall of tinted glass, 3, 3 and 5 blocks wide at levels 1, 2 and 3 and 2 blocks high, that stands for 10, 15 and 20 seconds. Planting costs 20 shield durability and has a cooldown of 40, 30 and 20 seconds. The wall only goes up where you can build, only fills empty space, and if no block of it fits nothing is planted and nothing is spent. Its blocks cannot be broken, pushed or blown up and never drop.
 
@@ -72,7 +82,12 @@ Personal controls: Protected allies (All permitted nearby players/Same scoreboar
 
 ### Tempered Aegis (`upgraded-blocking-tempered-aegis`)
 
-3 levels · 13, 13 and 16 knowledge · Fuses Tempered Guard and Shieldbearer's Resolve
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tempered Aegis" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-tempered_aegis.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tempered Aegis" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-tempered_aegis.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+3 levels · 13, 13 and 16 knowledge · Replaces Tempered Guard and Shieldbearer's Resolve
 
 A hit you block from a natural mob or a player gives durability back: the shield gets up to 4, 6 and 8 at levels 1, 2 and 3, off hand first, and whatever the shield repair left of the hit's wear goes to the first damaged armor piece, boots first, up to 2, 3 and 4. Together they never get back more than the hit took from the shield, so blocking never adds durability. Hits from spawner, bred and other farmed mobs, from dispensers and from anything that is not a mob or a player repair nothing. When an attacker holding an axe hits you while you block and puts your shield on cooldown, that cooldown is cleared 2 ticks later, so you can raise the shield again at once.
 

@@ -10,6 +10,8 @@ dateCreated: 2026-08-09T00:00:00.000Z
 
 Edit the TOML files under `plugins/Adapt/`. A valid save refreshes open menus. Invalid TOML is rejected and the current settings stay. SQL, Redis, metrics, and optional-plugin detection apply on restart.
 
+With `hotload = false`, Adapt does not watch its files. Edits then apply when you run `/adapt reload` or restart. `/adapt reload` applies only the files that changed since Adapt last read them and works with hotload on or off.
+
 Startup fills missing player-preference policies and writes adaptation settings in a stable order. Existing canonical files remain untouched when their settings and generated comments are unchanged.
 
 ## Requirements
@@ -97,7 +99,31 @@ Armor from other mods counts as armor in every adaptation with no setup, found b
 
 ## SQL and Redis
 
-SQL is authoritative when `sql.enabled` is true. Create the schema and grant `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `CREATE TABLE`, and `REFERENCES`. Adapt creates `ADAPT_DATA` and `ADAPT_DATA_FENCE` in that schema. Both tables must use InnoDB before Adapt can use SQL storage:
+SQL is authoritative when `sql.enabled` is true. `sql.type` picks the database: `MYSQL` (the default) or `SQLITE`.
+
+### SQLite
+
+With `sql.type = "SQLITE"`, Adapt keeps `ADAPT_DATA` and `ADAPT_DATA_FENCE` in one local file, `data/adapt.db` by default (`sql.file`). Nothing needs to be created first, and the server settings (`sql.host`, `sql.port`, `sql.database`, `sql.username`, `sql.password`) are ignored. Advancement progress stays in `data/advancements.db`.
+
+Paper, Purpur, Folia, and Spigot already include the SQLite driver. Fabric, Forge, and NeoForge servers do not, so on first start Adapt downloads `sqlite-jdbc-3.49.1.0.jar` from Maven Central into `config/adapt/libraries/` and checks its SHA-256 before loading it. A server without internet access needs that file placed there by hand; the console names the address, the path, and the expected hash when the download fails.
+
+`sql.journalMode` sets how SQLite protects writes:
+
+| Mode | Files beside the database | Use it when |
+|---|---|---|
+| `WAL` (default) | `adapt.db-wal`, `adapt.db-shm` | The file is on a local disk |
+| `DELETE` | `adapt.db-journal` during a write, then removed | The file is on a network share or a container volume where WAL's shared-memory file does not work |
+| `TRUNCATE` | `adapt.db-journal`, emptied after each write | As `DELETE`, on file systems where deleting a file is slow |
+
+WAL is the default because each save touches the disk fewer times and backup tools can read the file while the server writes. Every mode waits for each save to reach the disk before reporting it saved. If SQLite cannot switch to the requested mode, for example because another program holds the file open in WAL mode, Adapt does not start and the console says why. Switching from `WAL` to `DELETE` on a stopped server removes the `-wal` and `-shm` files on the next start.
+
+Back up `adapt.db` with the server stopped, or copy it together with its `-wal` file in WAL mode. Servers on the same machine can share one SQLite file. Servers on different machines need MySQL.
+
+Switching between JSON, MySQL, and SQLite does not copy player data. A player's profile stays in the storage that wrote it.
+
+### MySQL
+
+Create the schema and grant `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `CREATE TABLE`, and `REFERENCES`. Adapt creates `ADAPT_DATA` and `ADAPT_DATA_FENCE` in that schema. Both tables must use InnoDB before Adapt can use SQL storage:
 
 ```sql
 ALTER TABLE ADAPT_DATA ENGINE=InnoDB;
@@ -157,17 +183,20 @@ plugins/Adapt/
   data/server-data.json
   data/value-cache.json
   data/advancements.db
+  data/adapt.db                           # sql.type = SQLITE
+  libraries/sqlite-jdbc-<version>.jar     # SQLite on mod servers
   data/mantle/<namespace>/<world-key>/
 ```
 
 Skill and adaptation files are named after their ids: the skill `adapt:swords` is `skills/adapt/swords.toml`, and the adaptation `adapt:sword/poison_blade` is `adaptations/adapt/sword/poison_blade.toml`. An addon's content uses its own namespace folder, such as `adaptations/alchemist/alchemy/transmute.toml`. `languages/<namespace>/` holds admin overrides of an addon's messages, see [Text and translations](/adapt/45-api-text#admin-overrides).
 
-`data/advancements.db` is the SQLite advancement store used while `sql.enabled` is false. `config-archive` timestamps use `yyyy-MM-dd_HHmmss`.
+`data/advancements.db` is the SQLite advancement store used unless player data is stored in MySQL. `data/adapt.db` holds player data when `sql.type` is `SQLITE`, and `libraries/` holds the downloaded SQLite driver on mod servers. `config-archive` timestamps use `yyyy-MM-dd_HHmmss`.
 
 ### `adapt.toml`, general and progression
 
 | Key | Default | What it does |
 |---|---:|---|
+| `hotload` | `true` | Applies edits to `adapt.toml`, `models.toml`, skill and adaptation files, and language files as soon as they are saved. `false` starts no file watcher; use `/adapt reload` or restart. A change to this key applies like any other edit |
 | `debug` | `false` | Prints Adapt's developer debug lines to the console |
 | `playerSettingsEnabled` | `true` | Allows personal skill/adaptation settings and enable toggles. `false` forces their server defaults and hides the controls; learning, unlearning, personal effects, and language remain available. Hot-reloadable |
 | `verbose` | `false` | Prints gated profile, permission, XP, and per-action diagnostics. `/adapt debug verbose` flips the in-memory value without writing the file |
@@ -306,7 +335,10 @@ Addons can place runtime vetoes on other addons' content, see [Players and conte
 
 | Key | Default | What it does |
 |---|---:|---|
-| `sql.enabled` | `false` | Makes the InnoDB `ADAPT_DATA` and `ADAPT_DATA_FENCE` tables authoritative instead of local JSON |
+| `sql.enabled` | `false` | Makes the `ADAPT_DATA` and `ADAPT_DATA_FENCE` tables authoritative instead of local JSON |
+| `sql.type` | `MYSQL` | `MYSQL` or `SQLITE`. See [SQLite](#sqlite) |
+| `sql.file` | `data/adapt.db` | SQLite database file, relative to the Adapt folder unless absolute. Only read with `SQLITE` |
+| `sql.journalMode` | `WAL` | SQLite journal mode: `WAL`, `DELETE`, or `TRUNCATE`. Only read with `SQLITE` |
 | `sql.host` | `localhost` | MySQL-compatible server hostname |
 | `sql.port` | `3306` | Server port |
 | `sql.database` | `adapt` | Existing schema for player profiles, ownership fences, and advancement tables. Adapt creates tables, never the schema |
@@ -408,13 +440,13 @@ Invalid policy edits keep the last valid live configuration. Save valid policy c
 
 ### Reload matrix
 
-Skill, adaptation, GUI, effects, progression, language, model, and protection settings apply on save. SQL, Redis, metrics, the `pack` keys that build, host and schedule the pack, and installing or removing an optional plugin need a restart; [Book menus](/adapt/54-book-menus) lists which `pack` keys apply on save. See [Updates](/adapt/40-operator-runbooks).
+Skill, adaptation, GUI, effects, progression, language, model, and protection settings apply on save, or on `/adapt reload` when `hotload` is `false`. SQL, Redis, metrics, the `pack` keys that build, host and schedule the pack, and installing or removing an optional plugin need a restart; [Book menus](/adapt/54-book-menus) lists which `pack` keys apply on save. See [Updates](/adapt/40-operator-runbooks).
 
 ## Uninstalling
 
 Removing Adapt deletes every player's skills, knowledge, and learned adaptations. Some items and animals keep changes Adapt made to them, as listed under What remains.
 
-> Back up `plugins/Adapt/` before uninstalling, and back up the SQL schema when `sql.enabled` is `true`. Deleted progression cannot be recovered.
+> Back up `plugins/Adapt/` before uninstalling, and back up the MySQL schema when Adapt stores player data there. Deleted progression cannot be recovered.
 {.is-warning}
 
 ### Before removing the jar
@@ -427,7 +459,7 @@ Removing Adapt deletes every player's skills, knowledge, and learned adaptations
 1. Stop every backend that runs Adapt. With SQL storage, stop every server that shares the schema.
 2. Delete `Adapt v<version> [CraftBukkit] 26.1.2-26.3.jar` from each backend's `plugins/` folder, or the Adapt jar from a mod server's `mods/` folder. Players who installed the client mod can remove it from their own `mods/` folder.
 3. Delete `plugins/Adapt/` (`config/adapt/` on a mod server) on each backend. It holds the configuration, language files and per-player language choices, local player profiles, the advancement store, per-world block data, diagnostic reports, the runtime cache, downloaded libraries, and, where the server offers the pack, the resource pack cache and export.
-4. With `sql.enabled = true`, drop Adapt's tables from the `sql.database` schema:
+4. With `sql.enabled = true` and `sql.type = "MYSQL"`, drop Adapt's tables from the `sql.database` schema. An SQLite file is removed with the folder in step 3:
 
 | Tables | Created when |
 |---|---|
