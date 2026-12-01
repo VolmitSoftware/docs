@@ -107,7 +107,7 @@ Passive: while you sneak, breaking a tripwire, pressure plate, sculk sensor, scu
 ### Safe House
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Safe House" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/3-safe-house.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Safe House" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/3-safe-house.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -434,7 +434,7 @@ Passive: your first melee hit on each mob that cannot see you (you sneak while i
 ### Stone Ghost
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-discovery/3-stone-ghost.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stone Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-discovery/3-stone-ghost.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -581,6 +581,10 @@ Passive: when you leave a decoy with Phantom Decoy while one of your golems is n
 | `aggroRadius` | `12` | Reach in blocks of the hunters sent at the golem. |
 
 ### Overflow Snatch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Overflow Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/2-overflow-snatch.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -928,6 +932,10 @@ Shoot a fully drawn bow with gunpowder in your off hand, and the arrow bursts in
 | `maxTrackedArrows` | `512` | Arrows in flight tracked at once before the record is cleared. |
 
 ### Hunter's Sight Line
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hunter's Sight Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/3-hunters-sight-line.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

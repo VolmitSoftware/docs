@@ -191,7 +191,7 @@ Agility leading Brewing makes the Distilled Runner.
 ### Running Dose
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Running Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/1-running-dose.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Running Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/1-running-dose.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -244,7 +244,7 @@ Agility leading Chronos makes the Timeless Runner.
 ### Wall Stasis
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wall Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/1-wall-stasis.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wall Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/1-wall-stasis.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 16 s, 13 s, 10 s at levels 1, 2 and 3.
@@ -297,6 +297,10 @@ Passive: when Untouchable makes a projectile miss you while you sprint, you reme
 Agility leading Crafting makes the Forged Runner.
 
 ### Tailored Stride
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tailored Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/1-tailored-stride.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -477,6 +481,10 @@ Start Slipstream's slide (sneak while sprinting to slide low along the ground) w
 
 ### Dune Runner
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Dune Runner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/2-dune-runner.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: while you sprint on soft ground such as sand, gravel, dirt, grass or mud, Slipstream's run (your sprint speed builds in steps up to a top speed) gets an extra boost, never past its top speed. Landing on soft ground while you sprint takes part of the fall damage off.
@@ -511,6 +519,10 @@ Agility leading Golemancy makes the Clockwork Runner.
 
 ### Iron Springboard
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Iron Springboard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/1-iron-springboard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 Sprint into one of your golems to vault off it, up and forward the way you look. A Skyrunner wall jump (release sneak while clinging to a wall in the air) made within a few blocks of one of your golems also launches you higher.
@@ -527,6 +539,10 @@ Sprint into one of your golems to vault off it, up and forward the way you look.
 
 ### Fall Back
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fall Back" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/2-fall-back.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 Jump right after a mob or player hits you, and Untouchable's recovery jump (the push onward that jump gives) carries you toward your nearest golem with the Guardian role core instead. That golem then attacks whoever last hit you in melee.
@@ -538,6 +554,10 @@ Jump right after a mob or player hits you, and Untouchable's recovery jump (the 
 | `minSpeed` | `0.6` | Least speed of the jump toward the golem, in blocks per tick. |
 
 ### Golem Catch
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/3-golem-catch.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -587,6 +607,10 @@ Passive: when you land on grass, farmland, hay bales, moss or crops, Untouchable
 | `trampleGuardTicks` | `10` | Ticks after a landing that farmland is kept from trampling. |
 
 ### Well Fed Stride
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Well Fed Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/3-well-fed-stride.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

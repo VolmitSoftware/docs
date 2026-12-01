@@ -110,6 +110,10 @@ Passive: in water you mine prismarine, sea lanterns, sponges and the other ocean
 
 ### Built Pond
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Built Pond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/3-built-pond.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: when you fish in a pond you built, water closed in on every side and below by blocks you placed, each catch has a chance to bring a bonus catch: an extra fishing item, mostly fish, with experience orbs. The pond needs a minimum amount of water, and large open water never counts.
@@ -147,6 +151,10 @@ Passive: each hit of a trident you throw adds a shred stack to the target (each 
 | `shieldTicksByLevel` | `20, 40, 60` | Ticks a struck player's raised shield stays disabled at levels 1, 2 and 3. |
 
 ### Storm Slam
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Storm Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/2-storm-slam.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
@@ -201,6 +209,10 @@ Passive: with a shield in your off hand, Maelstrom's jet (sneak while swimming) 
 | `shieldCooldownTicks` | `20` | Ticks the shield cools down after a ram, as after a bash. |
 
 ### Ward Shell
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ward Shell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-ward-shell.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -291,6 +303,10 @@ Seaborne leading Chronos makes the Timeless Tidecaller.
 
 ### Echo Trident
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Echo Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/1-echo-trident.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: a moment after a trident you throw hits a target, the hit repeats for a share of its damage. From level 2, while you are wet (in water, or with rain falling on you), the repeat also calls lightning for Maelstrom's lightning damage, once every few seconds per target at most.
@@ -304,6 +320,10 @@ Passive: a moment after a trident you throw hits a target, the hit repeats for a
 | `stormGapMillis` | `3000` | Shortest time between two echo bolts on one target, in milliseconds. |
 
 ### Frozen Bolt
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Frozen Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/2-frozen-bolt.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
@@ -385,6 +405,10 @@ Seaborne leading Discovery makes the Wayfaring Tidecaller.
 
 ### Charted Catch
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Charted Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/1-charted-catch.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 1 min.
 
 Passive: a catch you reel in may also bring up a sea chart, a paper with the coordinates of the nearest structure of a kind you have not visited yet. Charts can lead to villages and other jigsaw structures, mineshafts, ocean monuments, strongholds, Nether fortresses and end cities.
@@ -446,6 +470,10 @@ Passive: when you catch something while holding an enchanted fishing rod or trid
 | `extraLevelsByLevel` | `0, 0, 1` | Levels the book holds above your rod's enchantment at levels 1, 2 and 3. |
 
 ### Drowned Siphon
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Drowned Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/2-drowned-siphon.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -529,6 +557,10 @@ Seaborne leading Golemancy makes the Clockwork Tidecaller.
 
 ### Storm Charge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Storm Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/1-storm-charge.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: when Maelstrom's lightning (in water or rain, your hits call it on the first hit on each target and every few hits after) strikes, a few copper golems you have bound near you are charged by a harmless bolt and get Speed for a while.
@@ -543,6 +575,10 @@ Passive: when Maelstrom's lightning (in water or rain, your hits call it on the 
 
 ### Diving Bell
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Diving Bell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/2-diving-bell.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: while you are in water within a few blocks of an iron golem you have bound, your air bar refills a few bubbles every second.
@@ -554,6 +590,10 @@ Passive: while you are in water within a few blocks of an iron golem you have bo
 | `reach` | `3` | Distance to your golem in blocks. |
 
 ### Ward Wall
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ward Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/3-ward-wall.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 6 s.
 
@@ -646,6 +686,10 @@ Passive: a mob hit by a trident you throw is pulled a few blocks toward you a mo
 | `trailTicks` | `200` | Ticks a creature hooked in water glows as a blood trail. |
 
 ### Ink Escape
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ink Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/2-ink-escape.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -793,6 +837,10 @@ Seaborne leading Pickaxes makes the Deep Tidecaller.
 
 ### Deep Line
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Deep Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/1-deep-line.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: when you catch something with your bobber deep underground, in the deepslate layer, you may also get raw iron, copper or gold, lapis lazuli or, rarely, a diamond. With Motherlode the raw metals come up as ingots.
@@ -932,6 +980,10 @@ Throw a trident with an ender pearl in your off hand to spend the pearl and tele
 | `dryLevel` | `2` | Level from which the throw works out of water. |
 
 ### Ender Creel
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ender Creel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/3-ender-creel.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -1141,6 +1193,10 @@ Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its
 | `ticksByLevel` | `60, 80, 100` | Ticks the curse lasts at levels 1, 2 and 3. |
 
 ### Thunder Pyre
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Thunder Pyre" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/3-thunder-pyre.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

@@ -208,6 +208,10 @@ Right-click with both hands empty just before a hit lands, facing the attacker, 
 
 ### Shield Cracker Clap
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shield Cracker Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-shield-cracker-clap.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
 Sneak and punch the air or a block, with no tool in either hand, while a mob or player in front of you holds up a shield. You clap a shockwave that knocks back everything in a cone in front of you, and each player in it with a raised shield has the shield put on cooldown.
@@ -431,6 +435,10 @@ Punch stone, deepslate, andesite, diorite, granite or tuff with an empty main ha
 
 ### Still Compass
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Still Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/2-still-compass.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: when you start to Meditate (sneak and stand still with both hands empty, out of combat), your chat lists every structure within range, each with its direction and distance.
@@ -555,7 +563,7 @@ Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab i
 ### Grave Brawler
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grave Brawler" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-grave-brawler.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grave Brawler" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-grave-brawler.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -610,6 +618,10 @@ Passive: while you Meditate (sneak and stand still with both hands empty, out of
 | `radius` | `6` | Blocks around you golems must be to share the calm. |
 
 ### Golem Toss
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Toss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/3-golem-toss.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
@@ -1114,6 +1126,10 @@ Passive: while you have Unbroken Combo, a punch with no tool in either hand on a
 | `silenceTicks` | `60` | Ticks the mob stays silent. |
 
 ### Smoke Clap
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Smoke Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/3-smoke-clap.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 

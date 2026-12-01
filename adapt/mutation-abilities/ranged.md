@@ -759,6 +759,10 @@ Shoot a fully drawn arrow almost straight down while you are in the air to be ki
 
 ### Dropped Weight
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Dropped Weight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/3-dropped-weight.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: when your arrow hit lifts a mob or player with Levitation, as a Snare Arrow from Hunter's Web does, its cobweb cage is torn away so it rises freely. When it lands, it takes extra fall damage and loses some armor for a few seconds.
@@ -833,7 +837,7 @@ Ranged leading Pickaxes makes the Deep Marksman.
 ### Mining Arrow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mining Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/1-mining-arrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mining Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/1-mining-arrow.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -1087,6 +1091,10 @@ Passive: while you have Stormshot, your arrows slow a running mob or player they
 
 ### Juggling Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Juggling Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/3-juggling-shot.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: when your arrow hit lifts a mob or player with Levitation, as a Snare Arrow from Hunter's Web does, its cobweb cage is torn away. For a few seconds after, your critical sword hits (hits while falling) on it while it floats deal extra damage.
@@ -1120,6 +1128,10 @@ Passive: when your arrow hits a mob or player, your nearest tamed wolves, cats a
 | `petReach` | `16` | Blocks from you within which pets answer the mark. |
 
 ### Horse Archer
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Horse Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/2-horse-archer.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 

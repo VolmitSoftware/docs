@@ -196,6 +196,10 @@ Drink a potion you brewed that has a harmful effect while holding a shield. Its 
 
 ### Planted Cloud
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Planted Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/2-planted-cloud.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Throw a lingering potion you brewed at your feet, then raise your shield and sneak inside the cloud. While you hold that stance, up to a time limit, the cloud keeps giving its effects at full size to every mob or player in it.
@@ -513,6 +517,10 @@ Throw a splash potion you brewed that carries Healing or Regeneration at your go
 
 ### Patina Brew
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Patina Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/3-patina-brew.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Throw a splash potion you brewed that carries Wither or Haste at your copper golems. Wither ages each one a patina stage (more armor under Copper Frame), and Haste scrapes one back a stage (faster). The new stage is waxed in place for a while, then weathering goes on.
@@ -612,6 +620,10 @@ Throw a lingering potion you brewed onto a snare you set with Stalker's Trail: t
 | `widthByLevel` | `2, 3, 4` | Width of the burst at levels 1, 2 and 3, in blocks. |
 
 ### Brewed Instinct
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brewed Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-brewed-instinct.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -763,6 +775,10 @@ Throw a harmful splash potion you brewed at stone, deepslate or ore while a pick
 
 ### Mineral Brew
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mineral Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/3-mineral-brew.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: redstone dust from redstone ore you mine is marked as yours. When you use it to lengthen potions in a brewing stand you placed, they gain extra length on top of the usual increase.
@@ -794,6 +810,10 @@ Sneak and right-click a brewing stand you placed while holding plain arrows. A f
 
 ### Eagle Draught
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Eagle Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/2-eagle-draught.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Brew an Eagle Draught and drink it. While it lasts, a ring marks where each arrow you shoot will land, and starting to draw a bow makes the mob or player you aim at glow for a moment, even from far away.
@@ -806,6 +826,10 @@ Brew an Eagle Draught and drink it. While it lasts, a ring marks where each arro
 | `fallbackLockRange` | `32` | Lock range doubled for spotting when Heartseeker is disabled, in blocks. |
 
 ### Tipped Recovery
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tipped Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/3-tipped-recovery.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -905,6 +929,10 @@ Brew a Brine Draught or a Tide Draught. A Brine Draught makes you regenerate hea
 | `strengthByLevel` | `1, 2, 2` | Strength of Brine Skin's regeneration and Dolphin's Grace at levels 1, 2 and 3. |
 
 ### Ink Bottle
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ink Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/3-ink-bottle.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

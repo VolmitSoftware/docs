@@ -127,6 +127,10 @@ Architect leading Blocking makes the Shielded Mason.
 
 ### Mirrored Masonry
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mirrored Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/1-mirrored-masonry.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: glass and glass panes you placed recently can send back projectiles that hit them. A shot from a mob or another player may turn around and fly straight back at whoever fired it, and the glass takes no harm.
@@ -249,6 +253,10 @@ Passive: blocks you place are remembered for a while. If an explosion, fire or a
 | `blocksPerBlastByLevel` | `16, 32, 64` | Most blocks one blast restores at levels 1, 2 and 3. |
 
 ### Delay Fuse
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Delay Fuse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-delay-fuse.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 2 s.
 
@@ -390,6 +398,10 @@ Architect leading Enchanting makes the Runic Mason.
 
 ### Library Wing
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Library Wing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/1-library-wing.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: bookshelves you placed anywhere near an enchanting table count toward its offers when you use it, not only those in the ring two blocks around it, up to the usual maximum of shelves.
@@ -492,6 +504,10 @@ Architect leading Golemancy makes the Clockwork Mason.
 
 ### Mason's Golem
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mason's Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/1-masons-golem.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Build an iron, snow or copper golem and place its pumpkin head yourself, and it wakes bound to you as Forgemaster's Animus Binding would bind it. Golems you built take less damage, and right-clicking one with its body block (iron, snow or copper block) heals it, using the block.
@@ -504,6 +520,10 @@ Build an iron, snow or copper golem and place its pumpkin head yourself, and it 
 | `buildWindowMillis` | `5000` | How soon after you place the head the golem must form to count as yours, in milliseconds. |
 
 ### Golem Stairwell
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Stairwell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/2-golem-stairwell.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -604,6 +624,10 @@ Passive: scaffolding you place while sneaking is armed, up to a few at once. Whe
 
 ### Snare Fence
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Snare Fence" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-hunter/2-snare-fence.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Sneak and right-click a block with a snare from Stalker's Trail (a crafted trap that roots hostile mobs and catches animals) to set it and lay more in a spaced line ahead of you, each armed as if you set it by hand. The extra snares come from the stack in your hand.
@@ -670,6 +694,10 @@ Passive: a Brickbat (punch a mob with a block in hand to throw it) throw deals e
 | `maxDamageByLevel` | `3, 4, 5` | Most damage speed adds at levels 1, 2 and 3. |
 
 ### Braced Block
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Braced Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/3-braced-block.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -790,6 +818,10 @@ Passive: with Wrecking Hand's quick break, blocks you placed moments ago break a
 Architect leading Ranged makes the Far-Sighted Mason.
 
 ### Masonry Bolt
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Masonry Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-ranged/1-masonry-bolt.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 3 s, 2 s, 1 s at levels 1, 2 and 3.
 
@@ -944,6 +976,10 @@ Architect leading Stealth makes the Silent Mason.
 
 ### Hide Wall
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hide Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/1-hide-wall.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
 
 Sneak and place a block right between you and a mob that is after you, blocking its view of you, and it loses you for a moment. Your first hit on it before it can find you again deals bonus damage. A mob counts as after you while it targets you and for a few seconds after it last tried to, so mobs Silent Step keeps off you while you sneak count too.
@@ -997,7 +1033,7 @@ Architect leading Swords makes the Bladed Mason.
 ### Sharp Masonry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sharp Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/1-sharp-masonry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sharp Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/1-sharp-masonry.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.

@@ -157,6 +157,10 @@ Passive: while you carry Bark Hide stacks, hits you block with a shield cost the
 
 ### Board Catch
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Board Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/3-board-catch.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) hits a target close to you, it flies back to you. Raise your shield as it arrives to catch it for a guard stack, which Axe and Board's smash spends. A catch also cuts the cooldown before your next throw.
@@ -425,7 +429,7 @@ Passive: your axe hits ignore one level of Protection on the target's armor for 
 ### Linked Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Linked Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/3-linked-throw.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Linked Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/3-linked-throw.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -518,7 +522,7 @@ Jump, then sneak in midair with an axe and land still sneaking for an Axe Ground
 ### Overflow Cart
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overflow Cart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/2-overflow-cart.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overflow Cart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/2-overflow-cart.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -624,7 +628,7 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 ### Rebound Slam
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rebound Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/2-rebound-slam.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rebound Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/2-rebound-slam.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -942,7 +946,7 @@ Axes leading Seaborne makes the Tidal Reaver.
 ### Tidebound Axe
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tidebound Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/1-tidebound-axe.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tidebound Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/1-tidebound-axe.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -958,6 +962,10 @@ Passive: an axe you throw with Worldsplitter (left-click the air with an axe) fl
 | `lightningLevel` | `2` | Level from which Storm Strike calls lightning where the axe lands in rain. |
 
 ### Jet Cleave
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Jet Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/2-jet-cleave.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
@@ -994,7 +1002,7 @@ Axes leading Stealth makes the Silent Reaver.
 ### Silent Hatchet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Silent Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/1-silent-hatchet.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Silent Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/1-silent-hatchet.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1242,7 +1250,7 @@ Passive: when your axe hits a target, every side target Sundering Cleave's arc s
 ### Empty Handed
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Empty Handed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/2-empty-handed.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Empty Handed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/2-empty-handed.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.

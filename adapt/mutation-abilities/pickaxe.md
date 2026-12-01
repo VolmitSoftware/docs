@@ -92,6 +92,10 @@ Passive: each time Earthshaker bores a face (mining rock with a pickaxe also bre
 
 ### Chalked Bore
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Chalked Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/2-chalked-bore.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Sneak and mine stone or deepslate that lies on your chalk guide (the markers a Chalk Wand from Master Builder draws), with the wand in your off hand or hotbar. Earthshaker bores along the guide, breaking the rock on it as one passage, curves included. Each block costs pickaxe durability.
@@ -196,6 +200,10 @@ Passive: while Earthshaker bores (mining rock with a pickaxe also breaks the 3 b
 | `guardMillis` | `3000` | Milliseconds after a bored face that the shield keeps guarding your back. |
 
 ### Shield Prop
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shield Prop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/2-shield-prop.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -541,6 +549,10 @@ Pickaxes leading Golemancy makes the Clockwork Delver.
 
 ### Ember Smelter
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ember Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/1-ember-smelter.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: while one of your golems carrying an Ember rune is near, iron, gold and copper ore you mine with a pickaxe is smelted into ingots with a better chance at an extra one, and the ingots go straight to your inventory. Silk Touch turns it off.
@@ -552,6 +564,10 @@ Passive: while one of your golems carrying an Ember rune is near, iron, gold and
 | `extraChanceFactorByLevel` | `1.25, 1.5, 2` | Times Autosmelt's extra ingot chance at levels 1, 2 and 3. |
 
 ### Chisel Feed
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Chisel Feed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 1 s.
 
@@ -565,6 +581,10 @@ While you hold Motherlode, right-click iron or copper ore with a pickaxe while o
 | `durability` | `2` | Pickaxe durability spent per chip. |
 
 ### Spare Pick
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spare Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 5 min, 4 min, 3 min at levels 1, 2 and 3.
 
@@ -761,6 +781,10 @@ Passive: with Netherrack Mason, your pickaxe mines netherrack, basalt and blacks
 
 ### Piglin Pass
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Piglin Pass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-piglin-pass.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: for a few seconds after you mine nether gold ore with a pickaxe, piglins will not target you, so mining gold near them does not start a fight. Gilded blackstone counts from level 2, and gold and raw gold blocks from level 3.
@@ -849,7 +873,7 @@ Pickaxes leading Rift makes the Rifted Delver.
 ### Deep Pocket Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Pocket Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/1-deep-pocket-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Pocket Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/1-deep-pocket-pick.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1073,7 +1097,7 @@ Passive: when you mine an ore with a pickaxe, your nearest tamed wolf runs to th
 ### Pack Llama
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Llama" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-llama.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Llama" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-llama.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1140,7 +1164,7 @@ Break a natural bone block, such as one from a buried fossil, with a pickaxe to 
 ### Grave Robber
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grave Robber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grave Robber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

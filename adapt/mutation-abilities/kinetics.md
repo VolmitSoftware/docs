@@ -35,6 +35,10 @@ Passive: when you jump or stop sprinting while faster than a normal sprint (from
 
 ### Wall Plant Smash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wall Plant Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-agility/2-wall-plant-smash.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
 Passive: when you let go of a Skyrunner wall cling (sneak by a wall in midair, then release), the height you clung at is added to the fall of a mace smash (a mace hit while falling) you land within a few seconds, up to a cap. A short wall then gives a full-strength smash.
@@ -203,6 +207,10 @@ Passive: with Comet and a shield in your off hand, a mace smash (a mace hit whil
 | `slowAmplifier` | `1` | Slowness strength, 0 for Slowness I. |
 
 ### Shielded Charge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shielded Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-blocking/2-shielded-charge.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -382,6 +390,10 @@ Passive: when you jab with a spear enchanted with Lunge, you pick up the dropped
 
 ### Forged Footing
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Forged Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/3-forged-footing.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: armor you craft is marked as made by you. While a mace or spear is in your main hand, each marked piece you wear adds knockback resistance. Only armor crafted while you have this ability counts.
@@ -398,7 +410,7 @@ Kinetics leading Discovery makes the Wayfaring Meteor.
 ### Seismic Survey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seismic Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/1-seismic-survey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seismic Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/1-seismic-survey.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -415,6 +427,10 @@ Passive: a mace smash (a mace hit while falling) scans a narrow column of ground
 
 ### Pocket Brushing
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pocket Brushing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/2-pocket-brushing.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: in Pocket form (sneak and press swap hands while looking down), each brush stroke on suspicious sand or gravel may count twice, so you finish sooner. When one is done, Archaeologist (bonus rewards from brushing) may roll a second reward into your inventory.
@@ -428,7 +444,7 @@ Passive: in Pocket form (sneak and press swap hands while looking down), each br
 ### Mapped Ground
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mapped Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/3-mapped-ground.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mapped Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/3-mapped-ground.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -571,6 +587,10 @@ Passive: with Lancer, a spear hit while you sprint at full speed sends your gole
 
 ### Golem Anchor
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Anchor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-golemancy/2-golem-anchor.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: while you sneak with a mace or spear in your main hand and one of your golems stands right beside you, you take no knockback at all.
@@ -582,6 +602,10 @@ Passive: while you sneak with a mace or spear in your main hand and one of your 
 | `resistance` | `1` | Knockback resistance added while anchored. |
 
 ### Golem Catapult
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Catapult" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-golemancy/3-golem-catapult.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -929,6 +953,10 @@ Kinetics leading Seaborne makes the Tidal Meteor.
 
 ### Depth Charge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Depth Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Sneak while swimming down with a mace to sink fast. A mace hit after sinking a few blocks counts as a smash (a mace hit while falling) with the depth as its fall, and any smash underwater throws every mob and player around you away in a wide burst. Needs Comet.
@@ -960,7 +988,7 @@ Sprint off land onto water to skim across the surface for a few seconds instead 
 ### Thunder Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thunder Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/3-thunder-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thunder Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/3-thunder-smash.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s, 20 s, 15 s at levels 1, 2 and 3.
@@ -993,6 +1021,10 @@ Passive: with Death Mark, a mace smash (a mace hit while falling) on a mob that 
 | `assassinateMultiplier` | `1.7` | Assassinate's damage multiplier this draws on; its first level by default. |
 
 ### Lunge Shade
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lunge Shade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/2-lunge-shade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -1102,6 +1134,10 @@ Passive: a mace smash (a mace hit while falling) throws your pets near you towar
 
 ### Mounted Lunge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mounted Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-taming/2-mounted-lunge.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
 Swing a spear enchanted with Lunge while riding a mount you tamed to dash the mount forward the way you look. Needs a game version with spears.
@@ -1132,6 +1168,10 @@ Passive: each mace smash (a mace hit while falling) also gives your pets near yo
 Kinetics leading TragOul makes the Sanguine Meteor.
 
 ### Grave Smash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grave Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-tragoul/1-grave-smash.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 

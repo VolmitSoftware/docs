@@ -52,6 +52,10 @@ Passive: your golems in Follow mode and your Guardian golems (golems bound with 
 
 ### Climbing Frames
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Climbing Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/3-climbing-frames.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: your golems climb ladders, vines, scaffolding and other climbable blocks on their way somewhere, and they take no damage from short falls. Longer falls hurt them less.
@@ -89,6 +93,10 @@ Right-click a spot with a Mason's Template (Skyhook's build copier) to preview i
 
 ### Demolition Golem
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Demolition Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/2-demolition-golem.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Sneak and right-click one of your Breaker golems with an empty hand to have it take down the player-placed blocks around it, from the top down, a few each second, and put them in its home chest. Natural blocks, chests and other blocks that store items or data are left alone.
@@ -122,6 +130,10 @@ Passive: when you place the last block of a stack, a Gatherer golem (a golem tha
 Golemancy leading Axes makes the Cleaving Artificer.
 
 ### Woodsman Golem
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Woodsman Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/1-woodsman-golem.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -298,6 +310,10 @@ Golemancy leading Chronos makes the Timeless Artificer.
 
 ### Tick Keeper
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tick Keeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/1-tick-keeper.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: your golems near you that are set to Work mode, busy or idle, carry a small version of your time aura, Time Lord's area that speeds things up. Furnaces, smokers, blast furnaces and brewing stands around them run faster, and nearby crops grow, at a share of your aura's rate.
@@ -312,6 +328,10 @@ Passive: your golems near you that are set to Work mode, busy or idle, carry a s
 | `radius` | `64` | Blocks from you within which working golems carry the aura. |
 
 ### Dormant Hours
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Dormant Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/2-dormant-hours.ab8e270-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -346,6 +366,10 @@ Golemancy leading Crafting makes the Forged Artificer.
 
 ### Bench Golem
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bench Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-bench-golem.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: a Sorter golem sorts items into containers. When one finishes a job with a crafting table close by, it compacts full stacks in its home chest into blocks. This covers ingots, gems, raw ores, nuggets, coal, redstone, wheat, slime balls, bone meal and dried kelp.
@@ -358,6 +382,10 @@ Passive: a Sorter golem sorts items into containers. When one finishes a job wit
 
 ### Scrapper Golem
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scrapper Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/2-scrapper-golem.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: a Gatherer golem picks up drops and delivers them. With shears in its home chest, it takes apart the damaged iron, gold, copper, chainmail, diamond and netherite tools and armor it picks up. It puts the materials in its home chest. The more worn an item is, the less comes back.
@@ -369,6 +397,10 @@ Passive: a Gatherer golem picks up drops and delivers them. With shears in its h
 | `returnByLevel` | `0.5, 0.5, 0.75` | Share of the materials left in the item that comes back at levels 1, 2 and 3. |
 
 ### Tinkered Repairs
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tinkered Repairs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/3-tinkered-repairs.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -405,6 +437,10 @@ Passive: your golems in Follow mode scan around themselves, and chests and spawn
 | `followRadius` | `32` | Blocks from you within which following golems scout. |
 
 ### Dig Site Golem
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Dig Site Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/2-dig-site-golem.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -458,7 +494,7 @@ Passive: when you use an enchanting table, the essence (stored experience) your 
 ### Bookbound Runes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bookbound Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/2-bookbound-runes.971daf9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bookbound Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/2-bookbound-runes.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -472,6 +508,10 @@ Hold a single rune in your main hand and an enchanted book in your off hand, the
 | `bookLevelByLevel` | `3, 2, 1` | Lowest enchantment level the book must hold at levels 1, 2 and 3. |
 
 ### Orb Collector
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Orb Collector" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/3-orb-collector.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -490,6 +530,10 @@ Passive: every second, your Gatherer golems (golems that pick up drops and deliv
 Golemancy leading Excavation makes the Earthen Artificer.
 
 ### Digger Golem
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Digger Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/1-digger-golem.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -567,6 +611,10 @@ Passive: with Wildgrowth, your Harvester golems (golems that harvest and replant
 
 ### Sowing Golems
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sowing Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/2-sowing-golems.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: after each job a Harvester golem (a golem that harvests and replants crops) finishes, it plants the empty farmland near that spot with wheat seeds, carrots, potatoes or beetroot seeds from its home chest.
@@ -578,6 +626,10 @@ Passive: after each job a Harvester golem (a golem that harvests and replants cr
 | `reach` | `4` | Blocks around the worked crop searched for empty farmland. |
 
 ### Mossy Frame
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mossy Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/3-mossy-frame.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -614,6 +666,10 @@ Passive: with Stalker's Trail, when your hit leaves a mob badly wounded, your ne
 
 ### Clean Cull
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Clean Cull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/2-clean-cull.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: with Stalker's Trail, animals your Rancher golems (golems that tend animals at a Pasture Node) cull can drop bonus trophy items, leather for most animals, and sometimes a few bones.
@@ -643,6 +699,10 @@ Passive: your golems' hits and shots deal bonus damage to ravagers, iron golems,
 Golemancy leading Kinetics makes the Kinetic Artificer.
 
 ### Golem Springboard
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Springboard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/1-golem-springboard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -684,6 +744,10 @@ Passive: when one of your iron golems punches a mob, that mob and a few mobs rig
 
 ### Pocket Rider
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pocket Rider" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/3-pocket-rider.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 While Mass Shift has you in Pocket form (shrunk: sneak, look down and press swap hands), right-click one of your copper golems to ride it. It keeps working and moves faster while you ride.
@@ -700,6 +764,10 @@ Golemancy leading Nether makes the Infernal Artificer.
 
 ### Golem Barterer
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Barterer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/1-golem-barterer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: each of your golems with gold ingots in its home chest drops one at the feet of a piglin near it now and then. The piglin barters with it as if you had thrown it, so Piglin Broker counts the trade as yours.
@@ -713,6 +781,10 @@ Passive: each of your golems with gold ingots in its home chest drops one at the
 | `radius` | `96` | Blocks from you within which golems barter. |
 
 ### Basalt Breakers
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Basalt Breakers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/2-basalt-breakers.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -747,6 +819,10 @@ Golemancy leading Pickaxes makes the Deep Artificer.
 
 ### Miner's Core
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Miner's Core" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-pickaxe/1-miners-core.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: when a Breaker golem with a pickaxe in its home chest breaks a block, it also mines the ore connected to that block and puts it in its home chest, wearing that pickaxe down. From level 2 iron, gold and copper come out as ingots, and from level 3 the pickaxe never breaks.
@@ -759,6 +835,10 @@ Passive: when a Breaker golem with a pickaxe in its home chest breaks a block, i
 | `durabilityFloorLevel` | `3` | Level from which the golem's pickaxe never drops below 1 durability. |
 
 ### Golem Survey
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-pickaxe/2-golem-survey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -774,6 +854,10 @@ Passive: when a Breaker golem (a golem that mines the blocks a Breaker Node list
 | `maxShown` | `24` | Most ore blocks one scan shows. |
 
 ### Tempered Frames
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tempered Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-pickaxe/3-tempered-frames.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -853,6 +937,10 @@ Golemancy leading Rift makes the Rifted Artificer.
 
 ### Void Deposit
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Void Deposit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/1-void-deposit.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: a golem whose home chest is an ender chest puts everything it carries into your own ender chest each time it finishes a job. Only a few of your golems can deliver this way.
@@ -902,6 +990,10 @@ Passive: every second, your Gatherer golems (golems that pick up drops and deliv
 Golemancy leading Seaborne makes the Tidal Artificer.
 
 ### Fortune Anglers
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fortune Anglers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/1-fortune-anglers.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -1000,6 +1092,10 @@ Passive: when one of your golems takes a heavy hit (one that costs it a large sh
 
 ### Shared Shadow
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shared Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/3-shared-shadow.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: while Umbral Form keeps you invisible (sneaking unseen), your nearest golems in Follow mode turn invisible too and mobs cannot target them. They reappear as soon as your invisibility ends.
@@ -1015,6 +1111,10 @@ Passive: while Umbral Form keeps you invisible (sneaking unseen), your nearest g
 Golemancy leading Swords makes the Bladed Artificer.
 
 ### Drilled Skeletons
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Drilled Skeletons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/1-drilled-skeletons.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -1139,6 +1239,10 @@ Right-click one of your skeletal servants while holding a Blank Animus Core or a
 | `cooldownMillis` | `0` | Cooldown between two enlistments, in milliseconds. |
 
 ### Bone Shift
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bone Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/2-bone-shift.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 

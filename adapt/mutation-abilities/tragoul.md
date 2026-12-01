@@ -18,7 +18,7 @@ TragOul leading Agility makes the Fleet Bloodbinder.
 ### Flight Response
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Flight Response" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/1-flight-response.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Flight Response" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/1-flight-response.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
@@ -39,6 +39,10 @@ Passive: a heavy hit (one big enough for Blood Pact to roll its buffs) gives you
 
 ### Bleeding Path
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bleeding Path" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/2-bleeding-path.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: once Slipstream has built up your sprint speed, sprinting leaves a trail of blood behind you for a few seconds. Hostile mobs standing on it lose health every second, and Crimson Tide heals you for a share of that damage.
@@ -56,7 +60,7 @@ Passive: once Slipstream has built up your sprint speed, sprinting leaves a trai
 ### Pain Plating
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pain Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/3-pain-plating.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pain Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/3-pain-plating.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 1 s.
@@ -112,7 +116,7 @@ Passive: when a mob or player hits you, Crimson Tide's drain (health taken from 
 ### Bone Sentinel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bone Sentinel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-architect/3-bone-sentinel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bone Sentinel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-architect/3-bone-sentinel.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -172,6 +176,10 @@ Passive: skeletal servants you raise by hand carry an axe instead of their usual
 
 ### Death Swing
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Death Swing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-axes/3-death-swing.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: after Deathless saves you from a killing blow (leaving you at half a heart instead of dying), your next melee hit with an axe within a few seconds also strikes the hostile mobs around you for part of its damage. You heal a little for each mob it hits, up to a cap.
@@ -193,7 +201,7 @@ TragOul leading Blocking makes the Shielded Bloodbinder.
 ### Spiked Rim
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spiked Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-blocking/1-spiked-rim.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spiked Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-blocking/1-spiked-rim.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1.5 s, 1 s, 0.5 s at levels 1, 2 and 3.
@@ -209,7 +217,7 @@ Passive: when your shield blocks a hit from a mob or player, it still takes Crim
 ### Spread Counter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spread Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-blocking/2-spread-counter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spread Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-blocking/2-spread-counter.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -264,7 +272,7 @@ Passive: when you kill a mob that has a harmful effect other than Poison or With
 ### Shared Sickness
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Sickness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/2-shared-sickness.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Sickness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/2-shared-sickness.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 1 s.
@@ -279,7 +287,7 @@ Passive: while you have Poison, Weakness or Slowness, Crimson Tide's thorns pass
 ### Globe Bottling
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Globe Bottling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/3-globe-bottling.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Globe Bottling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/3-globe-bottling.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -335,7 +343,7 @@ Passive: when one of your skeletal servants dies, it rises again a few seconds l
 ### Dragging Curse
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dragging Curse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-chronos/3-dragging-curse.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dragging Curse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-chronos/3-dragging-curse.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -443,6 +451,10 @@ Passive: each kill also fires an extra Plague Nova lance (a seeking bolt) from t
 
 ### Fossil Marrow
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fossil Marrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-discovery/3-fossil-marrow.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: each Bone Harvest bone globe (a white orb your kills can drop) you pick up also gives you a few bones for Deathless (which spends one bone to soak up part of a heavy hit). When brushing suspicious sand or gravel gives you bones, you get extra bones for each one.
@@ -460,7 +472,7 @@ TragOul leading Enchanting makes the Runic Bloodbinder.
 ### Cursed Communion
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cursed Communion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-enchanting/1-cursed-communion.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cursed Communion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-enchanting/1-cursed-communion.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1 s.
@@ -633,6 +645,10 @@ Passive: each mob you kill makes the crops around its body grow by one or more s
 
 ### Field Hands
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Field Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/2-field-hands.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: each of your skeletal servants standing idle on farmland harvests a ripe crop near it every couple of seconds. The crop drops its items on the ground and is replanted where it stood.
@@ -647,7 +663,7 @@ Passive: each of your skeletal servants standing idle on farmland harvests a rip
 ### Briar Blood
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Briar Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/3-briar-blood.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Briar Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/3-briar-blood.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 1 s.
@@ -665,6 +681,10 @@ TragOul leading Hunter makes the Feral Bloodbinder.
 
 ### Tracking Lance
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tracking Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-hunter/1-tracking-lance.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 5 s.
 
 Passive: each kill also fires an extra Plague Nova lance (a seeking bolt) from the body at the nearest other target. A target it hurts but does not kill gets a blood trail only you see, and later lances go for that trailed mob first while it is in reach.
@@ -677,6 +697,10 @@ Passive: each kill also fires an extra Plague Nova lance (a seeking bolt) from t
 | `maxTrails` | `64` | Most trails Blood Trail keeps when a lance renews one. |
 
 ### Bone Hounds
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bone Hounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-hunter/2-bone-hounds.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -691,6 +715,10 @@ Passive: your skeletal servants near you go after the mob your Stalker's Trail b
 | `windowTicks` | `100` | Ticks the ability stays active after it fires before its cue may play again. |
 
 ### Marked Attacker
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Marked Attacker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-hunter/3-marked-attacker.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
@@ -802,7 +830,7 @@ Sneak and right-click with bones to raise a skeletal servant while you hold a wi
 ### Fed Flames
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fed Flames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/3-fed-flames.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fed Flames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/3-fed-flames.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 1 s.
@@ -838,6 +866,10 @@ Passive: when you mine stone, deepslate or ore with a pickaxe, a few of your ske
 | `maxServants` | `3` | Most servants that dig beside one block you mine. |
 
 ### Stone Thorns
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stone Thorns" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/2-stone-thorns.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 1 s.
 
@@ -886,6 +918,10 @@ Passive: when you kill a mob while carrying plain arrows, one arrow shoots out o
 
 ### Servant Quiver
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Servant Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-ranged/2-servant-quiver.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: bow shots from your skeletal servants pierce through a target, using one plain arrow from your inventory for every two shots. From level 2 those shots also slow what they hit, and at level 3 they lift it briefly with Levitation. Without arrows, servants shoot plain shots.
@@ -900,6 +936,10 @@ Passive: bow shots from your skeletal servants pierce through a target, using on
 | `windowTicks` | `100` | Ticks the ability stays active after it fires before its cue may play again. |
 
 ### Barbed Return
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Barbed Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-ranged/3-barbed-return.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 1 s.
 
@@ -1111,7 +1151,7 @@ Sneak and right-click with bones to raise a skeletal servant while you hold a sw
 ### Shared Wound
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Wound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-swords/3-shared-wound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Wound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-swords/3-shared-wound.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1163,7 +1203,7 @@ Passive: each time Deathless spends a bone to soak up part of a hit (one bone pe
 ### Pain Shared Out
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pain Shared Out" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/3-pain-shared-out.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pain Shared Out" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/3-pain-shared-out.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 1 s.
@@ -1199,6 +1239,10 @@ Passive: each hit you land without a melee weapon on a hostile mob or player add
 | `finisherCooldownMillis` | `8000` | Time between finisher heals, in milliseconds; Unbroken Combo's finisher cooldown. |
 
 ### Fist Lances
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fist Lances" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-unarmed/2-fist-lances.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 5 s.
 

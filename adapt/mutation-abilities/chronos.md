@@ -18,7 +18,7 @@ Chronos leading Agility makes the Fleet Timekeeper.
 ### Borrowed Airtime
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Borrowed Airtime" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-agility/1-borrowed-airtime.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Borrowed Airtime" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-agility/1-borrowed-airtime.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -213,7 +213,7 @@ Passive: when Second Chance rewinds you to where you stood a few seconds ago, th
 ### Shield Bubble
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shield Bubble" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/3-shield-bubble.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shield Bubble" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/3-shield-bubble.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -246,7 +246,7 @@ Sneak and press swap hands with a clock in either hand to pause your beneficial 
 ### Steeped Bomb
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Steeped Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/2-steeped-bomb.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Steeped Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/2-steeped-bomb.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -353,6 +353,10 @@ Passive: the first hit you take from a kind of mob you have killed enough of, as
 | `maxCut` | `0.85` | Largest share of the hit taken away. |
 
 ### Patient Brush
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Patient Brush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-discovery/2-patient-brush.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -470,6 +474,10 @@ Passive: when Second Chance rewinds you to where you stood a few seconds ago, th
 | `windowMillis` | `10000` | How far back digging is put back, in milliseconds. |
 
 ### Stalled Graves
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stalled Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/3-stalled-graves.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 45 s.
 
@@ -688,7 +696,7 @@ Passive: with Frozen Moment, each hit you land with a spear adds more than one s
 ### Shattered Stillness
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shattered Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-kinetics/3-shattered-stillness.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shattered Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-kinetics/3-shattered-stillness.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -707,7 +715,7 @@ Chronos leading Nether makes the Infernal Timekeeper.
 ### Held Fireballs
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Held Fireballs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/1-held-fireballs.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Held Fireballs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/1-held-fireballs.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -759,7 +767,7 @@ Chronos leading Pickaxes makes the Deep Timekeeper.
 ### Fast Hours
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fast Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/1-fast-hours.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fast Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/1-fast-hours.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -778,7 +786,7 @@ When the field would end, the time it earned opens again on the same spot and ta
 ### Stilled Flow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stilled Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/2-stilled-flow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stilled Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/2-stilled-flow.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -845,6 +853,10 @@ Passive: while Pocket Watch slows your fall (sneak while falling with a clock in
 
 ### Seen This Shot
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seen This Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/3-seen-this-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: once a mob or player has hit you with projectiles more than once, its next shots slow down as they come close to you, more with each repeat hit, so you can step aside. Shooters are forgotten a while after their last hit.
@@ -880,7 +892,7 @@ Sneak and press swap hands with a clock in either hand shortly after you telepor
 ### Pearl Stasis
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pearl Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/2-pearl-stasis.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pearl Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/2-pearl-stasis.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -914,7 +926,7 @@ Chronos leading Seaborne makes the Tidal Timekeeper.
 ### Stopped Tide
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stopped Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/1-stopped-tide.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stopped Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/1-stopped-tide.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -997,7 +1009,7 @@ Passive: while Umbral Form keeps you hidden (sneaking unseen makes you invisible
 ### Frozen Prey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frozen Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/3-frozen-prey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Frozen Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/3-frozen-prey.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1030,7 +1042,7 @@ Passive: every few melee hits with a sword, the last one strikes again a moment 
 ### Held Bleed
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Held Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/2-held-bleed.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Held Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/2-held-bleed.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1078,7 +1090,7 @@ Passive: when one of your pets would die, it rewinds instead: it goes back to wh
 ### Pack in Stasis
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack in Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-taming/2-pack-in-stasis.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack in Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-taming/2-pack-in-stasis.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1129,7 +1141,7 @@ Passive: when Second Chance rewinds you to where you stood a few seconds ago, ea
 ### Frozen Tithe
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frozen Tithe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/2-frozen-tithe.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Frozen Tithe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/2-frozen-tithe.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1143,6 +1155,10 @@ Passive: every second while your Frozen Moment stasis field (thrown with an amet
 | `maxMobsByLevel` | `3, 4, 5` | Most pinned mobs drained at once at levels 1, 2 and 3. |
 
 ### Remembered Death
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Remembered Death" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/3-remembered-death.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 

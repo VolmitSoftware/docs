@@ -88,6 +88,10 @@ Passive: when an ender pearl lands you with open air or lava under your feet, a 
 
 ### Conduit Supply
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Conduit Supply" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/2-conduit-supply.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: the Rift Conduit container (one you linked to another with an ender pearl) you last closed becomes your home supply. When you place the last block of a stack and nothing on you refills it, a matching stack comes from that container, from anywhere in its world. Needs Master Builder.
@@ -258,6 +262,10 @@ Passive: when a potion effect on you runs out, a drinkable potion with that effe
 
 ### Rebound Splash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rebound Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-rebound-splash.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: splash and lingering potions you throw bounce off walls instead of breaking, then break on the next thing they hit, letting you bank one past a corner. Floors and ceilings break them as usual.
@@ -274,7 +282,7 @@ Rift leading Chronos makes the Timeless Voidwalker.
 ### Blink Wake
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blink Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blink Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -307,7 +315,7 @@ Passive: your Rift Gate channel (the wait, blind and floating, before a recall g
 ### Frozen Arrival
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frozen Arrival" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-frozen-arrival.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Frozen Arrival" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-frozen-arrival.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -340,6 +348,10 @@ Passive: Pocket Realm's magnet pulls nearby drops into your ender chest. While y
 | `threshold` | `64` | Units of one material the ender chest must hold before a pass compacts it. |
 
 ### Conduit Crafter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Conduit Crafter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/2-conduit-crafter.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -397,6 +409,10 @@ Passive: when you tag a mob with Ender Taglock (sneak and hit it holding an ende
 | `outlineTicksByLevel` | `200, 400, 600` | How long the tagged creature stays outlined, at levels 1, 2 and 3, in ticks. |
 
 ### Ruin Magnet
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ruin Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-ruin-magnet.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -484,6 +500,10 @@ Passive: when an ender pearl lands you on soft ground (dirt, sand, gravel, clay,
 
 ### Blink Burrow
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blink Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/2-blink-burrow.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
 Passive: when you Phase Step blink (double jump to teleport where you look) while looking steeply down and land on dirt, sand, gravel or other shovel ground, a shaft is dug straight down from there and you drop to its bottom.
@@ -516,6 +536,10 @@ Rift leading Golemancy makes the Clockwork Voidwalker.
 
 ### Retinue Rift
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Retinue Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/1-retinue-rift.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: when you Phase Step blink (double jump to teleport where you look), land an ender pearl, or travel by Rift Gate or a Rift Anchor, your nearest golems set to follow you come along and arrive beside you.
@@ -527,6 +551,10 @@ Passive: when you Phase Step blink (double jump to teleport where you look), lan
 | `reachByLevel` | `8, 12, 16` | Blocks from where you left within which a following golem is brought, at levels 1, 2 and 3. |
 
 ### Taglock Swap
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Taglock Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
@@ -758,6 +786,10 @@ Passive: an item on the ground near you that lava or fire starts to burn goes in
 
 ### Molten Rebound
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Molten Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/3-molten-rebound.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: an ender pearl you throw that lands in lava bounces back up off the surface instead of being lost. Once its bounces are used, its next lava landing sets you down on the nearest safe block nearby.
@@ -776,7 +808,7 @@ Rift leading Pickaxes makes the Deep Voidwalker.
 ### Burrowing Pearl
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Burrowing Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Burrowing Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -861,6 +893,10 @@ Passive: if you Phase Step blink (double jump to teleport where you look) while 
 
 ### Banked Pearl
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Banked Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: ender pearls you throw bounce off blocks a few more times, after Phase Step's own bounce, before they land you, and each bounce keeps the pearl's speed. Needs Trueflight.
@@ -875,6 +911,10 @@ Passive: ender pearls you throw bounce off blocks a few more times, after Phase 
 Rift leading Seaborne makes the Tidal Voidwalker.
 
 ### Deep Blink
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Deep Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/1-deep-blink.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -903,6 +943,10 @@ Sneak and left-click the air with a Reliquary Portkey (Remote Access's key for o
 | `reachByLevel` | `32, 64, 128` | Farthest a sunken container can be bound from at levels 1, 2 and 3, in blocks; never above 128. |
 
 ### Surface Shift
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Surface Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/3-surface-shift.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 90 s, 1 min, 45 s at levels 1, 2 and 3.
 
@@ -1111,7 +1155,7 @@ Passive: when a hit lands and you carry no bones, Deathless spends a bone from y
 ### Banked Globes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Banked Globes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Banked Globes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

@@ -361,6 +361,10 @@ Passive: sand you dig with a shovel drops as sandstone, one for every four sand,
 
 ### Masterwork Merge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Masterwork Merge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/2-masterwork-merge.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: your omni-tool (tools merged into one that swaps to the right tool as you work) holds a few more tools than its level allows. Merge them as usual by holding a tool on your cursor and shift-clicking it onto another.
@@ -446,6 +450,10 @@ Sneak and dig soft ground with a shovel near a structure to sink a Landshaper sh
 Excavation leading Enchanting makes the Runic Dredger.
 
 ### Buried Library
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Buried Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/1-buried-library.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -989,6 +997,10 @@ Excavation leading Stealth makes the Silent Dredger.
 
 ### Shaft Foxhole
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shaft Foxhole" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/1-shaft-foxhole.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Sneak and dig soft ground with a shovel to sink a Landshaper shaft, then stand at its bottom and start sneaking. After a moment you turn invisible, and mobs hunting you lose track of you and cannot target you. Standing up or leaving the shaft ends it.
@@ -1002,6 +1014,10 @@ Sneak and dig soft ground with a shovel to sink a Landshaper shaft, then stand a
 | `shaftMillis` | `300000` | Milliseconds a dug shaft counts as your foxhole. |
 
 ### Quiet Digging
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quiet Digging" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/2-quiet-digging.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -1035,6 +1051,10 @@ Sneak and right-click with a shovel to launch hostile mobs with Earth Mover's wa
 Excavation leading Swords makes the Bladed Dredger.
 
 ### Barrow Blade
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Barrow Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/1-barrow-blade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -1105,6 +1125,10 @@ Passive: when a Clod Hurler clod (a block your shovel digs and flings at a hosti
 
 ### Graveyard Dogs
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Graveyard Dogs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/2-graveyard-dogs.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: digging dirt or grass with a shovel can open a grave, raising a zombie or skeleton that attacks you, and your nearest pets go for it at once. If a pet kills it, it drops bone loot such as bones, bone meal or a skull.
@@ -1139,6 +1163,10 @@ Passive: your pets near you that land on soft ground such as dirt, sand or grave
 Excavation leading TragOul makes the Sanguine Dredger.
 
 ### Risen Graves
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Risen Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/1-risen-graves.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 

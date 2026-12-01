@@ -18,7 +18,7 @@ Nether leading Agility makes the Fleet Ashwalker.
 ### Blaze Stride
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blaze Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/1-blaze-stride.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blaze Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/1-blaze-stride.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -103,6 +103,10 @@ Passive: sprinting on soul sand or soul soil that a player placed gives you a bu
 | `multiplierByLevel` | `1.25, 1.5, 2` | How much your own soul road multiplies that bonus, at levels 1, 2 and 3. |
 
 ### Strider Paver
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Strider Paver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-strider-paver.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -361,6 +365,10 @@ Passive: netherrack you mine drops as a nether brick instead. From level 2, basa
 
 ### Double Barter
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Double Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/2-double-barter.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: when a piglin near you finishes a barter, it can hand over all of its items a second time.
@@ -393,6 +401,10 @@ Nether leading Discovery makes the Wayfaring Ashwalker.
 
 ### Bastion Barter
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bastion Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/1-bastion-barter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: when a piglin near you finishes a barter, it can give one bastion treasure instead of its usual items, such as gold blocks, diamonds, netherite scrap or ancient debris. The chance is higher while you have Explorer's Luck.
@@ -404,6 +416,10 @@ Passive: when a piglin near you finishes a barter, it can give one bastion treas
 | `explorersLuckBoost` | `1.5` | How much Explorer's Luck multiplies the chance when you have learned it. |
 
 ### Rubble Finds
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rubble Finds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/2-rubble-finds.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -539,6 +555,10 @@ Nether leading Golemancy makes the Clockwork Ashwalker.
 
 ### Hellforge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hellforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: while you are on fire, your golems near you take no fire, lava or magma damage, and their hits deal bonus damage and set the target burning.
@@ -549,6 +569,10 @@ Passive: while you are on fire, your golems near you take no fire, lava or magma
 | `rangeByLevel` | `6, 9, 12` | How near your golems must be, in blocks, at levels 1, 2 and 3. |
 
 ### Ember Mending
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ember Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-ember-mending.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -654,6 +678,10 @@ Passive: a wither skull you throw with Wither King (right-click with a wither sk
 | `seekTicks` | `60` | How long the skull keeps seeking, in ticks. |
 
 ### Lucky Barter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lucky Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/2-lucky-barter.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -886,6 +914,10 @@ Eat a warped fungus with Crimson Feast (right-click it) to blink forward the way
 
 ### Strider Gate
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Strider Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/3-strider-gate.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: when a teleport, such as a Rift Gate jump (a gate item that returns you to a bound spot), moves you while you ride a strider, the strider is taken along and you land back in its saddle.
@@ -959,6 +991,10 @@ Nether leading Stealth makes the Silent Ashwalker.
 
 ### Smoldering Veil
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Smoldering Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/1-smoldering-veil.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 6 s, 4 s, 3 s at levels 1, 2 and 3.
 
 Passive: while fire, lava or magma is burning you, you leave a smoke cloud where you stand every few seconds. Mobs inside a cloud lose track of you and cannot target you until it clears.
@@ -986,6 +1022,10 @@ Passive: piglins do not target you while you sneak, and at the top level not at 
 | `extraBrokerRangeByLevel` | `4, 6, 8` | Blocks added to Piglin Broker's range for crediting your barters, at levels 1, 2 and 3. |
 
 ### Ash Cover
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ash Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/3-ash-cover.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 

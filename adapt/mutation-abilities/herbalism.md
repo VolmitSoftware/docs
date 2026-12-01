@@ -88,6 +88,10 @@ Passive: when you start a Spore Bloom (sneak and place a red or brown mushroom o
 
 ### Row Sowing
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Row Sowing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-row-sowing.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Sneak and right-click with seeds while a Chalk Wand (Master Builder's wand) with a drawn guide sits in your off hand or hotbar. The seeds are planted one per spot on the farmland along that guide, or on soul sand for nether wart. Needs Wildgrowth.
@@ -120,6 +124,10 @@ Herbalism leading Axes makes the Cleaving Warden.
 
 ### Orchard Shake
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Orchard Shake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/1-orchard-shake.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: each Harvest Moon sweep (right-click a ripe crop with a hoe) also shakes the trees near the crop you clicked. Their leaves give you what they would drop, such as saplings, sticks and apples, straight into your inventory and stay up. A shaken tree needs a long rest first.
@@ -151,6 +159,10 @@ Passive: while you have Wildgrowth, saplings and mangrove propagules near you ge
 | `saplingsPerPulse` | `6` | Most saplings aged per stage. |
 
 ### Melon Sweep
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Melon Sweep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/3-melon-sweep.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -233,6 +245,10 @@ Passive: each food you eat gives back lost time to the beneficial potion effects
 | `millisPerFoodByLevel` | `4000, 6000, 8000` | Potion time added per food point restored at levels 1, 2 and 3, in milliseconds. |
 
 ### Wild Pantry
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wild Pantry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/2-wild-pantry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -369,6 +385,10 @@ Herbalism leading Discovery makes the Wayfaring Warden.
 
 ### Heirloom Crops
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Heirloom Crops" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/1-heirloom-crops.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: your Harvest Moon sweeps (right-click a ripe crop with a hoe) keep a lifetime count of each kind of produce they gather. The more of one kind you have swept, the more extra of it each sweep gives, up to a cap.
@@ -472,6 +492,10 @@ Herbalism leading Excavation makes the Earthen Warden.
 
 ### Root Hunter
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Root Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/1-root-hunter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: each ripe potato, carrot or beetroot crop your Harvest Moon sweep harvests (right-click a ripe crop with a hoe) can turn up a buried treasure from the soil. The farmland stays in place, and one sweep finds only a few. Needs Gravekeeper.
@@ -520,6 +544,10 @@ Herbalism leading Golemancy makes the Clockwork Warden.
 
 ### Harvest Crew
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Harvest Crew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/1-harvest-crew.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: when you do a Harvest Moon sweep (right-click a ripe crop with a hoe) while one of your Harvester golems is nearby, your Harvesters walk to the field. The produce goes straight into your nearest Deposit Node (the container your golems deliver to).
@@ -532,6 +560,10 @@ Passive: when you do a Harvest Moon sweep (right-click a ripe crop with a hoe) w
 | `maxGolems` | `8` | Most golems that come to one sweep. |
 
 ### Shared Compost
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shared Compost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/2-shared-compost.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -549,6 +581,10 @@ Passive: when you sneak and right-click a composter right next to one of your De
 | `itemsPerBoneMeal` | `4` | Items composted for each bone meal paid out, at most. |
 
 ### Homegrown Heads
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Homegrown Heads" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/3-homegrown-heads.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -678,6 +714,10 @@ Herbalism leading Nether makes the Infernal Warden.
 
 ### Hellgarden
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hellgarden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/1-hellgarden.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: while you have Wildgrowth (an aura that grows crops around you), a crimson fungus on crimson nylium or a warped fungus on warped nylium within its reach grows into a huge fungus. Only a few grow in each stretch of time.
@@ -708,7 +748,7 @@ Sneak and right-click netherrack with a crimson or warped fungus to use the fung
 ### Rooted in Ash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rooted in Ash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/3-rooted-in-ash.566b21e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rooted in Ash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/3-rooted-in-ash.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1121,6 +1161,10 @@ Passive: when you sneak and right-click a composter to run Harvest Moon's compos
 | `maxCropsPerCascade` | `96` | Most crops one cascade grows from globes. |
 
 ### Blood Fertilizer
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood Fertilizer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/2-blood-fertilizer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 

@@ -106,6 +106,10 @@ Passive: while an enchanted book is in your off hand, every few blocks you place
 
 ### Swift Lift
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Swift Lift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/3-swift-lift.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Right-click an Elevator block while holding an enchanted book to use up the book. Efficiency links the elevator to another one farther above or below than it normally reaches, and Feather Falling removes the fall damage after you ride it down.
@@ -281,6 +285,10 @@ Enchanting leading Chronos makes the Timeless Runesmith.
 
 ### Aged Tomes
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Aged Tomes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/1-aged-tomes.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: every so often, each enchanted book in your inventory gains a little charge. When a book's charge fills, one of its enchantments rises a level, up to the vanilla maximum.
@@ -341,6 +349,10 @@ Craft the Runed Book, hold it in your main hand with masterwork gear from Grand 
 
 ### Masterwork Offers
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Masterwork Offers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/2-masterwork-offers.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: when you enchant gear that has a masterwork bonus (rolled by Grand Artisan when you craft it), the enchanting table's offers come out as if more bookshelves stood around it, higher in level and in cost.
@@ -370,6 +382,10 @@ Sneak while using Arcane Hand to move the last enchantment off a piece of gear (
 Enchanting leading Discovery makes the Wayfaring Runesmith.
 
 ### Ruin Table
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ruin Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/1-ruin-table.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -419,6 +435,10 @@ Enchanting leading Excavation makes the Earthen Runesmith.
 
 ### Haunted Graves
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Haunted Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/1-haunted-graves.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: digging dirt, grass, podzol or similar soil with a shovel can open a grave that raises a zombie or skeleton against you, at most once every few seconds. The mob wears one enchanted piece, and killing it gives extra experience and may drop that enchantment as a book.
@@ -434,6 +454,10 @@ Passive: digging dirt, grass, podzol or similar soil with a shovel can open a gr
 | `maxPieceLevel` | `2` | Highest level of the enchantment on a grave mob's piece. |
 
 ### Omni Binding
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Omni Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/2-omni-binding.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -465,6 +489,10 @@ Sneak and right-click an enchanting table to roll it new offers, paid with clay 
 Enchanting leading Golemancy makes the Clockwork Runesmith.
 
 ### Golem Inscription
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Inscription" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/1-golem-inscription.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -498,6 +526,10 @@ Passive: when one of your golems kills a mob that wears or holds enchanted gear,
 
 ### Curse Sink
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Curse Sink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/3-curse-sink.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Right-click a golem you built with Golemancy while holding a cursed item to move its curses onto the golem, leaving the item clean. Each curse the golem carries adds to its attack damage but makes it take more damage.
@@ -515,6 +547,10 @@ Enchanting leading Herbalism makes the Verdant Runesmith.
 
 ### Verdant Table
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Verdant Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/1-verdant-table.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: flowers, azaleas and spore blossoms close to an enchanting table you use count as bookshelves, every couple of plants as one, up to a cap. Its offers come out higher in level and in cost.
@@ -529,7 +565,7 @@ Passive: flowers, azaleas and spore blossoms close to an enchanting table you us
 ### Fortune Seeds
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fortune Seeds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/2-fortune-seeds.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fortune Seeds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/2-fortune-seeds.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -632,6 +668,10 @@ Pick up a book with Feather Falling or Knockback and click it onto a mace to put
 
 ### Heavy Lessons
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Heavy Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/2-heavy-lessons.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: when a mob you hit with a mace smash attack (a hit while falling) dies soon after, its experience also charges the enchanted book in your off hand. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
@@ -665,6 +705,10 @@ Passive: while you hold a mace, the Feather Falling on your boots cuts more of y
 Enchanting leading Nether makes the Infernal Runesmith.
 
 ### Blackstone Library
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blackstone Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/1-blackstone-library.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -733,6 +777,10 @@ Passive: when you mine ore that drops experience while holding an enchanted book
 
 ### Salvaged Enchant
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Salvaged Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/2-salvaged-enchant.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: when one of your enchanted pickaxes breaks from wear, it may leave one of its enchantments, picked at random and never a curse, as an enchanted book at your feet. Eternal Pick keeps pickaxes from breaking, so the two do not combine.
@@ -743,6 +791,10 @@ Passive: when one of your enchanted pickaxes breaks from wear, it may leave one 
 | `chanceByLevel` | `0.333, 0.5, 1` | Chance a breaking pickaxe leaves a book, at levels 1, 2 and 3. |
 
 ### Lapis Seam
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lapis Seam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/3-lapis-seam.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -780,6 +832,10 @@ Passive: while an enchanted book is in your off hand, your bow and crossbow shot
 
 ### Distant Mending
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Distant Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/2-distant-mending.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: when your shot kills a mob far from you while you hold a damaged bow or crossbow with Mending, the kill's experience repairs that weapon first, at a better rate than vanilla Mending. Only what is left over drops as orbs.
@@ -814,6 +870,10 @@ Enchanting leading Rift makes the Rifted Runesmith.
 
 ### Ender Shelf
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ender Shelf" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/1-ender-shelf.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: enchanted books stored in your ender chest count as bookshelves around any enchanting table you use, every couple of books as one, up to a cap. Its offers come out higher in level and in cost.
@@ -825,6 +885,10 @@ Passive: enchanted books stored in your ender chest count as bookshelves around 
 | `maximumShelvesByLevel` | `6, 10, 15` | Most bookshelves the ender chest counts as at levels 1, 2 and 3. |
 
 ### Soulbound Rift
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Soulbound Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/2-soulbound-rift.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. Cooldown: 30 min, 20 min, 15 min at levels 1, 2 and 3.
 
@@ -859,6 +923,10 @@ Enchanting leading Seaborne makes the Tidal Runesmith.
 
 ### Drowned Library
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Drowned Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/1-drowned-library.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: an enchanting table with water right above it counts nearby prismarine, sea lanterns and conduits as bookshelves. Its offers also tend to turn into water enchantments that fit the item: Respiration, Depth Strider, Riptide, Loyalty, Luck of the Sea or Lure.
@@ -873,6 +941,10 @@ Passive: an enchanting table with water right above it counts nearby prismarine,
 
 ### Catch Echo
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Catch Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/2-catch-echo.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: when you reel in a catch while holding an enchanted book in your other hand, the catch's experience also charges the book. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
@@ -886,7 +958,7 @@ Passive: when you reel in a catch while holding an enchanted book in your other 
 ### Tide Binding
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tide Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/3-tide-binding.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tide Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/3-tide-binding.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -906,6 +978,10 @@ Enchanting leading Stealth makes the Silent Runesmith.
 
 ### Shadow Rune
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shadow Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/1-shadow-rune.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Enchant leggings at an enchanting table while sneaking, and the top offer becomes Swift Sneak, at a higher level the more the offer costs. While you wear leggings with Swift Sneak, each of its levels also makes you sneak faster.
@@ -916,6 +992,10 @@ Enchant leggings at an enchanting table while sneaking, and the top offer become
 | `speedPerLevelByLevel` | `0.2, 0.35, 0.5` | Sneak speed each worn Swift Sneak level adds at levels 1, 2 and 3. |
 
 ### Hidden Study
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hidden Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/2-hidden-study.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -928,6 +1008,10 @@ Passive: experience you collect while Umbral Form or Shadowmeld hides you (sneak
 | `multiplierByLevel` | `2, 3, 4` | Multiplier on hidden experience charge at levels 1, 2 and 3. |
 
 ### Thorned Shadow
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Thorned Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/3-thorned-shadow.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -960,6 +1044,10 @@ Passive: when you kill a mob with a sword while holding an enchanted book in you
 | `shareByLevel` | `0.25, 0.5, 0.75` | Share of the victim's maximum health added as charge at levels 1, 2 and 3; 120 charge raises one enchantment a level. |
 
 ### Heirloom Ink
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Heirloom Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/2-heirloom-ink.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -1012,6 +1100,10 @@ Right-click your pet with an enchanted book in hand to bind the book's Protectio
 | `thornsPerLevel` | `1` | Damage each Thorns level deals back to what attacks the pet. |
 
 ### Library Cat
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Library Cat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/2-library-cat.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 

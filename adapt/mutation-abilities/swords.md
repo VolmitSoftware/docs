@@ -408,6 +408,10 @@ Passive: an Heirloom Edge sword (a sword you renamed at an anvil, which banks da
 
 ### Ruin Whetstone
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ruin Whetstone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/2-ruin-whetstone.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: when you do Whetstone Ritual (sneak and right-click a grindstone with a sword to sharpen it for a while) at a grindstone inside a generated structure, such as a village or a ruin, the sharpening is one step stronger and lasts longer.
@@ -673,6 +677,10 @@ Passive: a sword hit on a mob that has Witherblade's Wither (your sword hits wit
 | `trailSegmentTicks` | `30` | How long each trail segment stays, in ticks. |
 
 ### Trophy Edge
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trophy Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/2-trophy-edge.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -983,6 +991,10 @@ Swords leading Seaborne makes the Tidal Duelist.
 
 ### Whirlpool Cyclone
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Whirlpool Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/1-whirlpool-cyclone.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: when a sword hit releases Tempest Flow's slash (a critical hit at full stacks that also cuts and bleeds the mobs around the target) while you are in water or rain, the mobs and players around you are dragged in toward you. Slashed targets standing in water or rain bleed for longer.
@@ -1140,6 +1152,10 @@ Passive: when a mob or player hits one of your pets near you, your Riposte Windo
 Swords leading TragOul makes the Sanguine Duelist.
 
 ### Reaping Cyclone
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Reaping Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/1-reaping-cyclone.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 

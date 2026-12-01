@@ -364,6 +364,10 @@ Passive: the first time you craft each kind of item, you get experience for each
 
 ### Fine Brushwork
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fine Brushwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/2-fine-brushwork.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: brushes you craft are marked as yours. Each suspicious sand or gravel you finish brushing with one of them gets extra rolls for Archaeologist rewards, each with a chance of a common or a rare find.
@@ -408,6 +412,10 @@ Passive: when you open a structure chest whose loot is rolled as you open it, on
 | `cooldownMillis` | `0` | Cooldown after a book rises, in milliseconds. |
 
 ### Brushed Tome
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brushed Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/2-brushed-tome.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -457,6 +465,10 @@ Passive: your action bar names the nearest buried treasure or suspicious sand or
 
 ### Deep Brush
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Deep Brush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/2-deep-brush.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: each suspicious sand or gravel you finish brushing also has a chance to give you treasure from Gravekeeper's finds, such as flint, pottery sherds or an emerald.
@@ -497,6 +509,10 @@ Discovery leading Golemancy makes the Clockwork Seeker.
 
 ### Shared Field Notes
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shared Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: your golems' hits on a mob get a share of Explorer's Luck's banked damage against its kind (extra damage that grows with each kill of that kind). From level 2, a golem's kill of a kind you have never killed counts as your own kill for Explorer's Luck and pays you its first-kill skill XP.
@@ -508,6 +524,10 @@ Passive: your golems' hits on a mob get a share of Explorer's Luck's banked dama
 | `bountyFromLevel` | `2` | The level from which a golem's first kill of a species pays you its bounty. |
 
 ### Explorer's Escort
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Explorer's Escort" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-explorers-escort.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -523,6 +543,10 @@ Passive: the first time you enter a biome or structure type, your nearby golems 
 | `maxGolems` | `8` | Most golems that share the reward. |
 
 ### Pointed Gaze
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pointed Gaze" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
@@ -558,6 +582,10 @@ Passive: the first time you enter a biome you get one of its native plants, such
 | `pulseMillis` | `5000` | Milliseconds between pulses. |
 
 ### Seed Vault
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seed Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-seed-vault.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -612,6 +640,10 @@ Look at a mob, not a player, for a couple of seconds to mark it for a while. A m
 
 ### Cornered in Stone
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cornered in Stone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/2-cornered-in-stone.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: when you take a hit while World Armor is giving you armor (bonus armor from hard blocks like stone around you), you gain extra armor for a few seconds.
@@ -623,6 +655,10 @@ Passive: when you take a hit while World Armor is giving you armor (bonus armor 
 | `durationTicks` | `120` | How long the extra armor lasts, in ticks. |
 
 ### Lucky Dig
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lucky Dig" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-lucky-dig.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -794,7 +830,7 @@ Sneak and right-click with a compass while holding an ore, raw ore, ingot or gem
 ### Stone Bound
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Bound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/3-stone-bound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stone Bound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/3-stone-bound.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -945,6 +981,10 @@ Passive: while you are in water, your action bar names the nearest shipwreck, oc
 
 ### Tidal Brush
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tidal Brush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/2-tidal-brush.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: when you finish brushing suspicious sand or gravel while in water or rain, you get extra common archaeology finds such as brick, clay or flint. Each block also has a chance to give a nautilus shell or prismarine crystals.
@@ -959,7 +999,7 @@ Passive: when you finish brushing suspicious sand or gravel while in water or ra
 ### Brine Mending
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brine Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brine Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1063,6 +1103,10 @@ Passive: after Experimental Resistance saves you (it spends experience levels to
 
 ### Ground Truth
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ground Truth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/3-ground-truth.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: while exactly one hostile mob or player is near you, World Armor (bonus armor from hard blocks like stone around you) gives you more armor.
@@ -1105,6 +1149,10 @@ Passive: chests and spawners near your closest few pets glow for you through blo
 
 ### Studied Taming
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Studied Taming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/2-studied-taming.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Look at an untamed animal for a moment, then feed it its taming food: Wild Empathy (a better chance to tame an animal) gets an extra chance to tame it at once.
@@ -1117,6 +1165,10 @@ Look at an untamed animal for a moment, then feed it its taming food: Wild Empat
 | `gazeRange` | `16` | Farthest an animal can be studied from, in blocks. |
 
 ### Pack Notes
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/3-pack-notes.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -1184,6 +1236,10 @@ Passive: the first time you enter each kind of structure, a skeleton servant tha
 Discovery leading Unarmed makes the Iron-Fisted Seeker.
 
 ### Stone Knuckles
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stone Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/1-stone-knuckles.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 

@@ -18,7 +18,7 @@ Crafting leading Agility makes the Fleet Artisan.
 ### Worn In Boots
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Worn In Boots" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/1-worn-in-boots.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Worn In Boots" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/1-worn-in-boots.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 3 s.
@@ -48,6 +48,10 @@ Passive: fences, walls and fence gates you craft carry your mark. When Vault (sp
 | `speedPerBlock` | `0.12` | Speed added for each block of carry. |
 
 ### Running Bench
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Running Bench" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/3-running-bench.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -81,6 +85,10 @@ Craft the Prefab Crate to pack a build copied with a Mason's Template (Skyhook's
 
 ### Template Copy
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Template Copy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-architect/2-template-copy.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Craft a copy of a Mason's Template (Skyhook's copy tool) that holds a saved shape: you get new templates with the same shape and rotation, and yours comes back. Each copy costs paper from your inventory, and another player can build from a copy with their own blocks.
@@ -92,6 +100,10 @@ Craft a copy of a Mason's Template (Skyhook's copy tool) that holds a saved shap
 | `paperPerCopyByLevel` | `4, 2, 1` | Paper each copy costs at levels 1, 2 and 3, counting the one in the grid. |
 
 ### Fine Chalk
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fine Chalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-architect/3-fine-chalk.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -109,7 +121,7 @@ Crafting leading Axes makes the Cleaving Artisan.
 ### Hewn Salvage
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hewn Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/1-hewn-salvage.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hewn Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/1-hewn-salvage.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -123,6 +135,10 @@ Sneak and right-click a dropped item with any axe to take it apart into half of 
 
 ### Timber Masterwork
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Timber Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/2-timber-masterwork.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: logs you break carry your mark, and so do the planks and sticks you craft from them. Tools and armor you craft with any of your marked wood roll a Masterwork bonus (extra durability shown as Masterwork on the item) more often than your usual chance.
@@ -135,7 +151,7 @@ Passive: logs you break carry your mark, and so do the planks and sticks you cra
 ### Thrown Teardown
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thrown Teardown" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/3-thrown-teardown.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thrown Teardown" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/3-thrown-teardown.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -154,6 +170,10 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 Crafting leading Blocking makes the Shielded Artisan.
 
 ### Tuned Shield
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tuned Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-blocking/1-tuned-shield.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 1.5 s.
 
@@ -204,6 +224,10 @@ Crafting leading Brewing makes the Distilled Artisan.
 
 ### Brewed Rations
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brewed Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/1-brewed-rations.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Craft brewed rations to stretch a potion over several meals: each portion gives the potion's first effect when eaten, for a share of the potion's length. Shift-click crafting does not work for them.
@@ -253,7 +277,7 @@ Crafting leading Chronos makes the Timeless Artisan.
 ### Undo the Craft
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Undo the Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/1-undo-the-craft.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Undo the Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/1-undo-the-craft.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -341,6 +365,10 @@ Craft a copy of a pottery sherd and get your original back as well. Each copy co
 
 ### Dissected Gear
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Dissected Gear" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/3-dissected-gear.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: unstackable items a mob drops when a player kills it remember the mob's kind. With Explorer's Luck, taking one apart with Unmaker's take-apart (drop it, then sneak and right-click it with shears) counts as kills toward Explorer's Luck's bonus damage against that kind.
@@ -359,6 +387,10 @@ Crafting leading Enchanting makes the Runic Artisan.
 
 ### Etched Reforge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Etched Reforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/1-etched-reforge.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Use a smithing table to write an enchanted book's strongest enchantments onto a tool, weapon or armor piece, using up the book. At level 3, a piece with a Masterwork bonus (extra durability shown as Masterwork on the item) also raises its lowest enchantment by one level.
@@ -372,7 +404,7 @@ Use a smithing table to write an enchanted book's strongest enchantments onto a 
 ### Unpicked Runes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unpicked Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/2-unpicked-runes.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unpicked Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/2-unpicked-runes.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -385,6 +417,10 @@ Passive: when you take apart an enchanted item with Unmaker's take-apart (drop i
 | `chanceByLevel` | `0.2, 0.35, 0.5` | Chance of the book at levels 1, 2 and 3. |
 
 ### Masterwork Discount
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Masterwork Discount" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/3-masterwork-discount.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -434,7 +470,7 @@ Passive: each craft that uses sand, gravel, clay, mud, soul sand or similar soft
 ### Masterwork Spade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Masterwork Spade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/3-masterwork-spade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Masterwork Spade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/3-masterwork-spade.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -452,6 +488,10 @@ Passive: while you have Landshaper, digging with a shovel that carries a Masterw
 Crafting leading Golemancy makes the Clockwork Artisan.
 
 ### Bench Runes
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bench Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/1-bench-runes.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -517,6 +557,10 @@ Passive: hoes you craft may come out with a reach mark, shown on the hoe, coveri
 
 ### Homegrown Portions
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Homegrown Portions" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/2-homegrown-portions.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: crops you harvest fully grown remember you, and food you craft or smelt from them can give extra portions, a second roll on top of Provisioner's bonus portions (extra food when you craft or cook food).
@@ -529,6 +573,10 @@ Passive: crops you harvest fully grown remember you, and food you craft or smelt
 | `dishes` | `"bread", "cookie", "pumpkin_pie", "cake", "baked_potato", "mushroom_stew", "beetroot_soup", "rabbit_stew", "suspicious_stew"` | Dishes that count as food besides what the server calls edible, as ids without the minecraft prefix. |
 
 ### Seed Satchel
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seed Satchel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/3-seed-satchel.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Third slot. No cooldown.
 
@@ -544,6 +592,10 @@ Passive: when a right-click uses up the last seeds, carrots, potatoes or nether 
 Crafting leading Hunter makes the Feral Artisan.
 
 ### Trophy Forging
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trophy Forging" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/1-trophy-forging.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -662,6 +714,10 @@ Passive: gear you upgrade to netherite at a smithing table can come out with Gra
 | `resistPerPieceByLevel` | `0.05, 0.07, 0.1` | Resist chance each worn Masterwork netherite piece adds at levels 1, 2 and 3. |
 
 ### Crafted Skulls Burn
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Crafted Skulls Burn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/2-crafted-skulls-burn.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -875,6 +931,10 @@ Passive: fish you cook in a furnace or smoker, and food you craft with fish, giv
 
 ### Net Maker
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Net Maker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/3-net-maker.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Third slot. No cooldown.
 
 Passive: fishing rods you craft can roll a Masterwork bonus (extra durability), as Grand Artisan's tools and armor do. With Deep Fortune, each catch on a Masterwork rod has an extra chance to also bring a bonus item and some experience orbs.
@@ -890,6 +950,10 @@ Passive: fishing rods you craft can roll a Masterwork bonus (extra durability), 
 Crafting leading Stealth makes the Silent Artisan.
 
 ### Felt Lining
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Felt Lining" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/1-felt-lining.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -1021,7 +1085,7 @@ Passive: food you craft becomes a treat. Right-click one of your pets with a tre
 ### Pet Collar
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pet Collar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-taming/3-pet-collar.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pet Collar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-taming/3-pet-collar.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s.
@@ -1040,7 +1104,7 @@ Crafting leading TragOul makes the Sanguine Artisan.
 ### Blood Set Craft
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Set Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/1-blood-set-craft.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Set Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/1-blood-set-craft.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1073,7 +1137,7 @@ Craft a damaged armor piece with the repair recipe this ability adds to mend it,
 ### Charnel Compactor
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Charnel Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/3-charnel-compactor.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Charnel Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/3-charnel-compactor.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1111,7 +1175,7 @@ Craft Hand Wraps and hold them in your off hand: your punches with an empty main
 ### Stitched Combo
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stitched Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-unarmed/2-stitched-combo.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stitched Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-unarmed/2-stitched-combo.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.

@@ -36,6 +36,10 @@ Passive: when a mob or player hits you in melee while you sprint, you are thrown
 
 ### Running Kill
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Running Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/2-running-kill.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: a kill you make while running at Slipstream's top speed rolls for Stalker's Trail trophies (extra drops and sometimes a head) as if you had sneaked, and may also drop a feather or a rabbit's foot.
@@ -256,7 +260,7 @@ Passive: when a hit leaves you below a share of your health, you instantly drink
 ### Blooded Vial
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blooded Vial" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/3-blooded-vial.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blooded Vial" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/3-blooded-vial.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -342,6 +346,10 @@ Passive: with Field Workshop, a few of the drops from each mob you kill are turn
 
 ### Lucky Craft
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lucky Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/2-lucky-craft.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Passive: for a while after a hit you take gives you Hunter's Luck, any tool or armor you craft that comes out without a Grand Artisan masterwork bonus (extra durability and an enchantment) gets a second chance to roll one.
@@ -390,6 +398,10 @@ Passive: with Omniscience, your action bar shows the nearest ravager, warden or 
 | `quarries` | `"minecraft:ravager", "minecraft:warden", "minecraft:elder_guardian"` | Entity ids counted as quarry. |
 
 ### First Trophy
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of First Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/2-first-trophy.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -543,7 +555,7 @@ Passive: when a hit you take sets off Blood Frenzy, your golems near you get Str
 ### Gatherer Spoils
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gatherer Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/2-gatherer-spoils.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gatherer Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/2-gatherer-spoils.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -687,6 +699,10 @@ Passive: when you lunge with a spear enchanted with Lunge while facing a mob on 
 Hunter leading Nether makes the Infernal Predator.
 
 ### Fire Blooded
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fire Blooded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/1-fire-blooded.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 

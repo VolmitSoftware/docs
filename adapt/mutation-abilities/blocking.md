@@ -78,7 +78,7 @@ Blocking leading Architect makes the Stonewrought Bulwark.
 ### Field Parapet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Parapet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/1-field-parapet.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Parapet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/1-field-parapet.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -205,6 +205,10 @@ Passive: a splash or lingering potion that hits your raised shield while you fac
 
 ### Parry Tonic
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Parry Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-parry-tonic.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
 Parry a hit (raise your shield just before it lands, facing the attacker) to get the effect of the last helpful potion you drank again, at the same strength, for a few seconds.
@@ -276,7 +280,7 @@ Parry a melee hit (raise your shield just before it lands, facing the attacker) 
 ### Familiar Blows
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Familiar Blows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-familiar-blows.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Familiar Blows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-familiar-blows.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -298,7 +302,7 @@ Blocking leading Crafting makes the Forged Bulwark.
 ### Riveted Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Riveted Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/1-riveted-guard.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Riveted Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/1-riveted-guard.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -695,6 +699,10 @@ Passive: a melee attacker whose hit your raised shield blocks is bounced back a 
 
 ### Falling Bash
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Falling Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-falling-bash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Second slot. No cooldown.
 
 Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) after a longer drop, and it deals extra damage for every block you fell beyond a normal jump, up to a cap.
@@ -745,7 +753,7 @@ Passive: a blaze or ghast fireball, wither skull or dragon fireball that your ra
 ### Ash Stance
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ash Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/2-ash-stance.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ash Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/2-ash-stance.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -795,6 +803,10 @@ Passive: when a hit you block would wear your shield, one cobblestone or cobbled
 | `repairPerStoneByLevel` | `4, 7, 10` | Durability each spent stone mends at levels 1, 2 and 3. |
 
 ### Breach Bash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Breach Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/2-breach-bash.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Second slot. No cooldown.
 
@@ -986,7 +998,7 @@ Blocking leading Stealth makes the Silent Bulwark.
 ### Hunkered Down
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunkered Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/1-hunkered-down.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hunkered Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/1-hunkered-down.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1116,7 +1128,7 @@ Passive: while your shield is raised, your pets standing close behind you take n
 ### Pet Interpose
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pet Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/2-pet-interpose.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pet Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/2-pet-interpose.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1208,7 +1220,7 @@ Blocking leading Unarmed makes the Iron-Fisted Bulwark.
 ### Catch and Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Catch and Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/1-catch-and-throw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Catch and Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/1-catch-and-throw.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
