@@ -2,7 +2,7 @@
 title: "Skill - Crafting"
 description: "Crafting XP sources, adaptations, recipes, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -175,7 +175,7 @@ Taking a crafted result from a recipe using at least three different material ty
 
 5 levels · 5 knowledge, then 4 per level
 
-Each crafted tool or armor output rolls independently, including every item in a shift-click batch, and a success adds a random fraction of base durability shown as `+N Masterwork`; on 528 base durability the top of that roll is `+264 Masterwork`, not a fixed bonus. Masterwork does not refund ingredients.
+Each crafted tool or armor output, wolf armor included, rolls independently, including every item in a shift-click batch, and a success adds a random fraction of base durability shown as `+N Masterwork`; on 528 base durability the top of that roll is `+264 Masterwork`, not a fixed bonus. Masterwork does not refund ingredients.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|

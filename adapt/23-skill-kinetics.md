@@ -2,7 +2,7 @@
 title: "Skill - Kinetics"
 description: "Kinetics XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -46,7 +46,7 @@ Personal controls: Base jump assistance (on/off); Floaty hop (While sneaking/Eve
 
 5 levels · 2 knowledge, then 4 per level
 
-Passive bounciness is always applied. Effective bounciness caps at 1.0, so a slime bounce does not go higher; sneaking and honey blocks suppress bouncing, but a honey landing still arms the soft-block bonus for the next other surface, including a landing with no horizontal movement.
+Rubber Soul needs the bounciness attribute and is left out on a server version without it. Passive bounciness is always applied. Effective bounciness caps at 1.0, so a slime bounce does not go higher; sneaking and honey blocks suppress bouncing, but a honey landing still arms the soft-block bonus for the next other surface, including a landing with no horizontal movement.
 
 Personal controls: Base landing bounce (on/off); Extra springy-block bounce (on/off). The base bounce switch controls ordinary landing bounciness; Springy landing bonus controls the additional springy-surface bounce.
 

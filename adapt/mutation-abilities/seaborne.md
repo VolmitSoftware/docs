@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Seaborne"
 description: "The abilities of every mutation Seaborne leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -23,7 +23,7 @@ Seaborne leading Agility makes the Fleet Tidecaller.
 
 First slot. No cooldown.
 
-A Hydro Jet that bursts out through the surface keeps flying: you get Air Dash charges to spend with a left click in the air, and the landing rolls on its own with no sneak.
+Passive: when Maelstrom's jet (sneak while swimming) carries you up out of the water, it throws you higher and gives you a few mid-air dashes: left-click the air to dash where you look. For a few seconds after, a fall up to a set height deals you no fall damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -43,7 +43,7 @@ A Hydro Jet that bursts out through the surface keeps flying: you get Air Dash c
 
 Second slot. No cooldown.
 
-Sprint swimming builds your Wind Up as land sprinting does. You climb out of the water already at speed, and the buildup waits a few seconds for you to start running.
+Passive: sprint-swimming slowly stores up a speed boost, up to a cap. Start sprinting on land within a few seconds of leaving the water to spend it as a few seconds of extra running speed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -62,7 +62,7 @@ Sprint swimming builds your Wind Up as land sprinting does. You climb out of the
 
 Third slot. Cooldown: 20 s, 15 s, 12 s at levels 1, 2 and 3.
 
-In rain, an Air Dash that ends within 2 blocks of a mob calls Storm Strike's lightning down on it.
+Passive: while rain falls on you, a Skyrunner air dash (left-click the air while airborne) calls lightning on the first mob you pass close to. The bolt deals a share of Maelstrom's lightning damage and never hits players or your pets.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -84,7 +84,7 @@ Seaborne leading Architect makes the Stonewrought Tidecaller.
 
 First slot. No cooldown.
 
-While you are wet, every slab, stair, fence, wall, pane or lantern you place comes waterlogged, and it keeps working for a while after you dry off.
+Passive: while you are wet (in water, or with rain falling on you), and for a short time after you dry off, the slabs, stairs, fences, walls, panes, trapdoors, lanterns, chains, signs and iron bars you place come out waterlogged.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -99,7 +99,7 @@ While you are wet, every slab, stair, fence, wall, pane or lantern you place com
 
 Second slot. No cooldown.
 
-Turtle Miner mines prismarine, sea lanterns and other ocean monument blocks much faster. From level 2 they drop as themselves.
+Passive: in water you mine prismarine, sea lanterns, sponges and the other ocean monument blocks faster, while Turtle Miner (kept at level 1) is active. From level 2, those blocks drop as themselves when you break them in water, so a sea lantern drops a sea lantern.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -112,7 +112,7 @@ Turtle Miner mines prismarine, sea lanterns and other ocean monument blocks much
 
 Third slot. No cooldown.
 
-Fishing in water closed in on all sides by blocks you placed rolls bonus catches more often.
+Passive: when you fish in a pond you built, water closed in on every side and below by blocks you placed, each catch has a chance to bring a bonus catch: an extra fishing item, mostly fish, with experience orbs. The pond needs a minimum amount of water, and large open water never counts.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -135,7 +135,7 @@ Seaborne leading Axes makes the Cleaving Tidecaller.
 
 First slot. No cooldown.
 
-Thrown trident hits strip armor as Sunder does and keep a raised shield down, as Shield Splitter does.
+Passive: each hit of a trident you throw adds a shred stack to the target (each stack strips some of its armor), up to a cap, and the stacks fade a few seconds after your last hit. A player you hit while they raise a shield cannot use it for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -150,7 +150,7 @@ Thrown trident hits strip armor as Sunder does and keep a raised shield down, as
 
 Second slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
-An Axe Ground Smash in rain or water calls Storm Strike lightning on some of the mobs it throws.
+Jump, sneak in midair with an axe in your main hand and land still sneaking while you are wet (in water, or with rain falling on you) to call lightning on the mobs nearest you. Each bolt deals the damage of Maelstrom's lightning. It needs Worldsplitter and never strikes players or your pets.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -166,7 +166,7 @@ An Axe Ground Smash in rain or water calls Storm Strike lightning on some of the
 
 Third slot. No cooldown.
 
-Turtle Miner's underwater speed also works for an axe on logs, roots and mangrove, and wood you cut underwater floats straight into your inventory.
+Passive: in water, your axe ignores part of the underwater mining slowdown on logs, mangrove roots and other mangrove blocks, while Turtle Miner is active (kept at level 1). Wood you chop in water goes straight into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -187,7 +187,7 @@ Seaborne leading Blocking makes the Shielded Tidecaller.
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-A Hydro Jet with a shield in your off hand becomes a ram: the first mob in your path takes Bulwark Bash damage and is shoved and slowed. The shield cools down as after a bash.
+Passive: with a shield in your off hand, Maelstrom's jet (sneak while swimming) rams the first mob or player you reach. It takes damage, is shoved the way you are heading and gets Slowness for a few seconds, and your shield cannot be raised for a moment after.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -204,7 +204,7 @@ A Hydro Jet with a shield in your off hand becomes a ram: the first mob in your 
 
 Second slot. No cooldown.
 
-Tidal Ward holds more absorption while a shield rests in your off hand. The extra builds while you stand in the rain behind it.
+Passive: while you hold a shield in your off hand and rain falls on you, you slowly build extra absorption hearts on top of Leviathan's Tidal Ward (absorption that builds while you are wet). In water they hold, and without the shield or once you dry off they drain away.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -221,7 +221,7 @@ Tidal Ward holds more absorption while a shield rests in your off hand. The extr
 
 Third slot. No cooldown.
 
-While you swim with a shield in your off hand, drowned tridents, other mob projectiles and guardian beams that come at you from ahead are blocked by it.
+Passive: while you swim with a shield in your off hand, projectiles shot by mobs, drowned tridents included, and guardian beams that come at you from in front are blocked, for a little shield durability each. Hits from the side or behind get through, and players' projectiles are never blocked.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -241,7 +241,7 @@ Seaborne leading Brewing makes the Distilled Tidecaller.
 
 First slot. No cooldown.
 
-While you are wet, harmful effects on you wear off faster, and your helpful potion effects gain time for each second you stay wet.
+Passive: every second you are wet (in water, or with rain falling on you), harmful effects on you wear off faster, and the helpful effects of potions you brewed and drank yourself gain a little time, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -258,7 +258,7 @@ While you are wet, harmful effects on you wear off faster, and your helpful poti
 
 Second slot. No cooldown.
 
-Throw a trident with a potion you brewed in your off hand and the trident is dipped in it. Its next few hits give the target a short dose of that potion, and the bottle is used up.
+Throw a trident while holding a potion you brewed in your off hand to use up the potion and coat the trident. Its next few hits give the target that potion's effects for a few seconds each.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -274,7 +274,7 @@ Throw a trident with a potion you brewed in your off hand and the trident is dip
 
 Third slot. No cooldown.
 
-A Hydro Jet carries your brews with it. Players you jet past get a copy of your beneficial potion effects for a short while.
+Passive: when you jet with Maelstrom (sneak while swimming), each player you pass close to gets a short copy of your longest-running helpful effects from potions you brewed and drank. One jet shares with a few players at most.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -293,7 +293,7 @@ Seaborne leading Chronos makes the Timeless Tidecaller.
 
 First slot. No cooldown.
 
-Your thrown trident leaves a Temporal Echo that hits the same target a moment later for part of the damage. From level 2 the echo can call Storm Strike's lightning.
+Passive: a moment after a trident you throw hits a target, the hit repeats for a share of its damage. From level 2, while you are wet (in water, or with rain falling on you), the repeat also calls lightning for Maelstrom's lightning damage, once every few seconds per target at most.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -307,7 +307,7 @@ Your thrown trident leaves a Temporal Echo that hits the same target a moment la
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Storm Strike's lightning holds what it hits in a small Stasis Field for a moment, so the mob hangs in place for your next throw.
+Passive: when Maelstrom's lightning (in water or rain, your hits call it on the first hit on each target and every few hits after) strikes a mob, the mob hangs where it is for a moment, unable to move or fall. Players are never held.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -322,7 +322,7 @@ Storm Strike's lightning holds what it hits in a small Stasis Field for a moment
 
 Third slot. No cooldown.
 
-Air you have past a full bar while swimming is not wasted. It goes into your Time in a Bottle as stored time.
+Passive: while you swim with a full air bar, every few seconds one second of stored time goes into the first Time Lord chrono bottle in your inventory (a bottle that stores time to spend on furnaces, crops and more), up to a cap. It needs Leviathan.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -342,7 +342,7 @@ Seaborne leading Crafting makes the Forged Tidecaller.
 
 First slot. No cooldown.
 
-Fish you catch can come with an extra portion, as Provisioner gives, and junk such as boots, bowls and rods comes up already broken into its materials.
+Passive: each fish you catch has a chance to come with a second one. Boots, bowls, fishing rods, bows, tripwire hooks and glass bottles you reel in come up already broken into their materials, enchanted bows and rods included.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -357,7 +357,7 @@ Fish you catch can come with an extra portion, as Provisioner gives, and junk su
 
 Second slot. No cooldown.
 
-A thrown trident that hits comes back with some durability restored, using a prismarine shard from your inventory.
+Passive: when a damaged trident you throw hits a mob or player, it uses one prismarine shard from your inventory to restore some of its durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -372,7 +372,7 @@ A thrown trident that hits comes back with some durability restored, using a pri
 
 Third slot. No cooldown.
 
-Damaged tools and armor in a sunken chest you open for the first time come out partly repaired, as Tinkerer would fix them.
+Passive: the first time you open a sunken chest, barrel or other container (waterlogged or touching water), the damaged tools and armor inside get back a share of their lost durability. Each container is repaired once, and ones placed by players never count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -387,14 +387,13 @@ Seaborne leading Discovery makes the Wayfaring Tidecaller.
 
 First slot. Cooldown: 1 min.
 
-Some catches come up as a sea chart naming the nearest structure you have not visited yet. Trailblazer pays when you get there.
+Passive: a catch you reel in may also bring up a sea chart, a paper with the coordinates of the nearest structure of a kind you have not visited yet. Charts can lead to villages and other jigsaw structures, mineshafts, ocean monuments, strongholds, Nether fortresses and end cities.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `60000, 60000, 60000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chanceByLevel` | `0.1, 0.14, 0.2` | Chance a catch brings up a chart at levels 1, 2 and 3. |
-| `structures` | `"minecraft:shipwreck", "minecraft:ocean_ruin_cold", "minecraft:ocean_ruin_warm", "minecraft:buried_treasure", "minecraft:monument"` | Structure types a chart can lead to, one picked at random. |
-| `searchChunks` | `32` | How far a chart searches, in chunks. |
+| `searchChunks` | `32` | How far a chart searches for each structure type Cartographer Pulse finds, in chunks. |
 
 ### Sunken Relics
 
@@ -404,7 +403,7 @@ Some catches come up as a sea chart naming the nearest structure you have not vi
 
 Second slot. No cooldown.
 
-A sunken chest or barrel you open for the first time can hold a pottery sherd or an armor trim template.
+Passive: the first time you open a sunken chest, barrel or other container (waterlogged or touching water), it has a chance to gain a pottery sherd or an armor trim template, such as the Tide or Coast trim. Containers placed by players never count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -419,7 +418,7 @@ A sunken chest or barrel you open for the first time can hold a pottery sherd or
 
 Third slot. No cooldown.
 
-Thrown tridents deal more of your Field Notes bonus against drowned, guardians and other water mobs.
+Passive: Explorer's Luck gives you bonus damage against each kind of mob you have killed. A trident you throw multiplies that bonus against drowned, guardians, squid, fish and other water mobs.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -438,7 +437,7 @@ Seaborne leading Enchanting makes the Runic Tidecaller.
 
 First slot. No cooldown.
 
-A catch can be an enchanted book holding one enchantment already on your rod or trident, and at level 3 one level above it.
+Passive: when you catch something while holding an enchanted fishing rod or trident, you may also get an enchanted book with one of that item's enchantments at the same level. At level 3 the book is one level higher.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -450,7 +449,7 @@ A catch can be an enchanted book holding one enchantment already on your rod or 
 
 Second slot. No cooldown.
 
-A drowned you kill with a trident can give up its own trident, keeping any enchantments on it.
+Passive: when you kill a drowned that holds a trident, using a trident thrown or in hand, it has a chance to drop that trident with its enchantments and at least half its durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -465,7 +464,7 @@ A drowned you kill with a trident can give up its own trident, keeping any encha
 
 Third slot. No cooldown.
 
-Brine Skin's healing in water also mends your gear with Mending, a little durability for each heart it gives back.
+Passive: each heart you regenerate while in water, such as from Leviathan's Regeneration, mends a little durability on one damaged item with Mending that you hold or wear. It needs Leviathan.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -484,7 +483,7 @@ Seaborne leading Excavation makes the Earthen Tidecaller.
 
 First slot. No cooldown.
 
-A Hydro Jet aimed into sand, gravel, clay or mud bores straight through, and the dug blocks land in your inventory.
+Passive: when Maelstrom's jet (sneak while swimming) runs you into sand, gravel, clay or mud, it bores a short tunnel straight through those blocks, and what they drop goes into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -501,7 +500,7 @@ A Hydro Jet aimed into sand, gravel, clay or mud bores straight through, and the
 
 Second slot. No cooldown.
 
-Fishing in water with a sand, clay, gravel or mud bottom can hook Treasure Hunter's loot instead of a fish.
+Passive: when you fish over a bottom of sand, gravel, clay or mud, a catch may be swapped for buried treasure: bone, flint, clay, a pottery sherd or, rarely, an emerald.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -516,7 +515,7 @@ Fishing in water with a sand, clay, gravel or mud bottom can hook Treasure Hunte
 
 Third slot. Cooldown: 8 s.
 
-A thrown trident that hits sand, gravel, clay or mud digs a short hole and brings the drops back with it.
+Passive: when a trident you throw hits sand, gravel, clay or mud, it digs that block and the soft blocks right under it, a short way down, and their drops land in your inventory a moment later.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -532,7 +531,7 @@ Seaborne leading Golemancy makes the Clockwork Tidecaller.
 
 First slot. No cooldown.
 
-Storm Strike lightning arcs to your copper golems nearby and sets off Static Overdrive without hurting them.
+Passive: when Maelstrom's lightning (in water or rain, your hits call it on the first hit on each target and every few hits after) strikes, a few copper golems you have bound near you are charged by a harmless bolt and get Speed for a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -546,7 +545,7 @@ Storm Strike lightning arcs to your copper golems nearby and sets off Static Ove
 
 Second slot. No cooldown.
 
-Standing within 3 blocks of your iron golem underwater refills your air, as if Organic Oxygen Tank drew it from the golem.
+Passive: while you are in water within a few blocks of an iron golem you have bound, your air bar refills a few bubbles every second.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -558,7 +557,7 @@ Standing within 3 blocks of your iron golem underwater refills your air, as if O
 
 Third slot. Cooldown: 6 s.
 
-When a golem of yours beside you takes a hit for you while you are wet, your Tidal Ward gains absorption, even during its pause after damage.
+Passive: Leviathan's Tidal Ward is absorption hearts that build while you are wet (in water, or with rain falling on you). When a mob hits a golem you have bound within a few blocks of you while you are wet, the ward gains some absorption at once, even while a recent hit has paused it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -574,7 +573,7 @@ Seaborne leading Herbalism makes the Verdant Tidecaller.
 
 First slot. Cooldown: 3 s.
 
-While you swim, the kelp, sea pickles and coral fans around you grow as Wildgrowth grows crops, and your Tide Shrines near you count as fields. A hoe on kelp or sea pickles harvests the sea bed around it, leaving each root to grow back.
+Passive: while you are in water, kelp, sea pickles and coral fans around you grow, and so does the sea bed by your nearby Tide Shrines. Each growth costs a little hunger and stops when your food runs low. Right-click kelp or sea pickles with a hoe to harvest the sea bed around it, leaving each kelp root and one pickle to grow back.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -598,7 +597,7 @@ While you swim, the kelp, sea pickles and coral fans around you grow as Wildgrow
 
 Second slot. No cooldown.
 
-With seeds, bread or a crop in your off hand, fishing spends one per catch to raise the bonus catch chance.
+Passive: with seeds, wheat, bread, a carrot, a potato or a beetroot in your off hand, each catch you reel in uses one as bait and has a chance to bring a bonus catch: an extra fishing item, mostly fish, with experience orbs.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -615,7 +614,7 @@ With seeds, bread or a crop in your off hand, fishing spends one per catch to ra
 
 Third slot. No cooldown.
 
-Breaking seagrass or kelp underwater gives back air, as Organic Oxygen Tank would.
+Passive: breaking seagrass or kelp while you are in water and short of air gives you back a few bubbles of air.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -634,7 +633,7 @@ Seaborne leading Hunter makes the Feral Tidecaller.
 
 First slot. No cooldown.
 
-Your thrown trident hooks what it hits: as it recalls, the creature is dragged toward you. In water it is also marked with a glowing blood trail.
+Passive: a mob hit by a trident you throw is pulled a few blocks toward you a moment later. A mob hit while it is in water also glows for several seconds so you can track it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -650,7 +649,7 @@ Your thrown trident hooks what it hits: as it recalls, the creature is dragged t
 
 Second slot. No cooldown.
 
-Ink Veil's cloud also hides you: monsters it blinds lose track of you completely.
+Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its ink cloud, the hostile mobs it blinds drop you as a target and cannot target you again for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -666,7 +665,7 @@ Ink Veil's cloud also hides you: monsters it blinds lose track of you completely
 
 Third slot. No cooldown.
 
-For a while after a creature hits you, your Luck doubles, Fish Whisperer's included.
+Passive: for several seconds after a mob or player hits you, your Luck (better fishing catches and chest loot) is doubled, Deep Fortune's Luck included. It does nothing while you have no Luck.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -685,7 +684,7 @@ Seaborne leading Kinetics makes the Kinetic Tidecaller.
 
 First slot. No cooldown.
 
-Hydro Jet bursts count as running speed for Charge Lance, so a jet into a mob with a spear or trident lands a charged hit.
+Passive: with a trident or spear in your main hand, Maelstrom's jet (sneak while swimming) drives it into the first mob or player you reach, dealing damage and knocking it back the way you are heading.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -704,7 +703,7 @@ Hydro Jet bursts count as running speed for Charge Lance, so a jet into a mob wi
 
 Second slot. Cooldown: 2 s.
 
-Sprint swimming up out of the water throws you clear with Moon Jump's height, so you can clear a dock or a boat.
+Passive: when you sprint-swim up and out of the water, you leap a few blocks higher into the air, enough to land on a dock or a boat.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -721,7 +720,7 @@ Sprint swimming up out of the water throws you clear with Moon Jump's height, so
 
 Third slot. No cooldown.
 
-A thrown trident that hits pushes the mobs around its target away in a small Windburst.
+Passive: when a trident you throw hits a target, a gust pushes the mobs around that target away from it. Players are never pushed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -743,7 +742,7 @@ Seaborne leading Nether makes the Infernal Tidecaller.
 
 First slot. No cooldown.
 
-Trident hits on a burning target put the fire out in a burst of steam: the hit deals extra damage and the steam blinds monsters nearby. Fire from Magma Skin and Blaze Leech counts.
+Passive: when a trident you throw hits a target that is on fire, it puts the fire out in a burst of steam that adds damage to the hit and gives Blindness to the hostile mobs nearby. Each target can be quenched once every few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -761,7 +760,7 @@ Trident hits on a burning target put the fire out in a burst of steam: the hit d
 
 Second slot. Cooldown: 1 s.
 
-With Fire Resistance on you, sneaking in lava jets you forward as Hydro Jet does in water, at reduced strength.
+Passive: while you have Fire Resistance, sneak in lava to jet forward where you look, as Maelstrom's jet does in water, at part of its strength. Each lava jet costs hunger.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -778,7 +777,7 @@ With Fire Resistance on you, sneaking in lava jets you forward as Hydro Jet does
 
 Third slot. No cooldown.
 
-With Fire Resistance on you, a bobber left in lava and reeled in can bring up quartz, magma cream, blaze rods and other Nether loot.
+Passive: while you have Fire Resistance, cast your fishing rod into lava, wait a few seconds and reel in for a chance at Nether loot. It can be quartz, magma cream, gold nuggets, nether wart, glowstone dust, a blaze rod or a ghast tear, with experience orbs.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -796,7 +795,7 @@ Seaborne leading Pickaxes makes the Deep Tidecaller.
 
 First slot. No cooldown.
 
-Fishing below Y 0, catches can bring up raw iron, gold or copper, lapis, or rarely a diamond, and Autosmelt turns the raw ores into ingots.
+Passive: when you catch something with your bobber deep underground, in the deepslate layer, you may also get raw iron, copper or gold, lapis lazuli or, rarely, a diamond. With Motherlode the raw metals come up as ingots.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -813,7 +812,7 @@ Fishing below Y 0, catches can bring up raw iron, gold or copper, lapis, or rare
 
 Second slot. No cooldown.
 
-Deep Core's speed on deepslate also counts under water, stacked with Turtle Miner, so a flooded deepslate cave mines as fast as a dry one.
+Passive: in water, mining deepslate and deepslate ores with a pickaxe gets an extra speed boost on top of Turtle Miner (kept at level 1). It needs Earthshaker.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -830,7 +829,7 @@ Deep Core's speed on deepslate also counts under water, stacked with Turtle Mine
 
 Third slot. Cooldown: 15 s, 10 s, 6 s at levels 1, 2 and 3.
 
-A thrown trident that hits an ore breaks it as your pickaxe would, with Autosmelt, and brings the drop back to you.
+Passive: when a trident you throw hits an ore block, the ore breaks as if mined by a fitting pickaxe from your inventory, and the drops land in your inventory a moment later. You need such a pickaxe with you, and with Motherlode raw metals come as ingots.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -849,7 +848,7 @@ Seaborne leading Ranged makes the Far-Sighted Tidecaller.
 
 First slot. No cooldown.
 
-Thrown tridents take your arrow tricks: they pierce to the mob behind their target, from level 2 ricochet to another, and at level 3 home on the creature you look at.
+Passive: when a trident you throw hits a target, a mob just behind it takes a share of the hit too. From level 2 another mob nearby also takes a share, and from level 3 a trident thrown while you look at a target steers itself toward it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -872,7 +871,7 @@ Thrown tridents take your arrow tricks: they pierce to the mob behind their targ
 
 Second slot. No cooldown.
 
-A mob you hook with your fishing rod gets Pinning Shot's slow while the line holds it, and for a moment after it lets go.
+Passive: a mob or player you hook with your fishing rod gets Slowness while your line holds it, and keeps it for a few seconds after you reel in or the line breaks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -890,7 +889,7 @@ A mob you hook with your fishing rod gets Pinning Shot's slow while the line hol
 
 Third slot. No cooldown.
 
-While you are wet, Arrow Recovery gets your arrows back more often, washed out of the target and back into your quiver.
+Passive: while you are wet (in water, or with rain falling on you), each plain arrow you shoot into a mob or player has an extra chance to come straight back to your inventory, on top of Arrow Recovery (kept at level 1).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -910,7 +909,7 @@ Seaborne leading Rift makes the Rifted Tidecaller.
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-Reel in a mob on your fishing rod and it teleports to your side instead of being dragged.
+Passive: when you reel in a mob hooked on your fishing rod, it teleports right in front of you instead of being dragged. Mobs with too much max health are dragged as usual, and players are never teleported.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -925,7 +924,7 @@ Reel in a mob on your fishing rod and it teleports to your side instead of being
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Throw a trident with an ender pearl in your off hand and you follow it: where the trident lands, you arrive. The pearl is spent. Works from water at level 1 and anywhere from level 2.
+Throw a trident with an ender pearl in your off hand to spend the pearl and teleport to wherever the trident lands, on a block or a target. At level 1 you must throw from water, and from level 2 it works anywhere.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -936,7 +935,7 @@ Throw a trident with an ender pearl in your off hand and you follow it: where th
 
 Third slot. No cooldown.
 
-When your inventory is full, your catches go into your ender chest instead of the water: fish first, then treasure, then everything.
+Passive: when a catch would not fit in your inventory, it goes into your ender chest instead of landing on the ground. At level 1 this covers fish, from level 2 also treasure such as books and name tags, and at level 3 every catch.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -954,7 +953,7 @@ Seaborne leading Stealth makes the Silent Tidecaller.
 
 First slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-Ink Veil's cloud works like a Smoke Pellet: you turn invisible inside it, and mobs in it drop their target.
+Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its blinding ink cloud, you turn invisible for a few seconds, and every mob near you that was targeting you drops you as its target.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -970,7 +969,7 @@ Ink Veil's cloud works like a Smoke Pellet: you turn invisible inside it, and mo
 
 Second slot. Cooldown: 25 s, 20 s, 15 s at levels 1, 2 and 3.
 
-A Hydro Jet leaves a Shadow Decoy where you started it. Whatever was chasing you keeps on at the decoy while you shoot away.
+Passive: Maelstrom's jet (sneak while swimming) leaves a decoy where it started: a copy of you that nearby mobs attack instead of you until it fades. A new decoy replaces any decoy you already have.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -986,7 +985,7 @@ A Hydro Jet leaves a Shadow Decoy where you started it. Whatever was chasing you
 
 Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
-A trident you throw while sneaking or invisible, with no mob hunting you, lands as an Assassinate hit.
+Sneak, or be invisible, and throw a trident while no mob near you is targeting you: its first hit deals bonus damage, unless the target was already targeting you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1007,7 +1006,7 @@ Seaborne leading Swords makes the Bladed Tidecaller.
 
 First slot. No cooldown.
 
-A Hydro Jet through mobs with a sword in hand cuts them as sword hits with a Bloody Blade bleed, at Lunge Strike's reach, and the jet keeps going.
+Passive: with a sword in your main hand, Maelstrom's jet (sneak while swimming) cuts the first few targets you pass close to, each for a share of your sword's damage. It also starts a bleed on them: a little damage several times a second for a moment. The jet keeps going.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1027,7 +1026,7 @@ A Hydro Jet through mobs with a sword in hand cuts them as sword hits with a Blo
 
 Second slot. No cooldown.
 
-While you are wet, each sword kill puts absorption back into your Tidal Ward, even in the middle of a fight.
+Passive: while you are wet (in water, or with rain falling on you), each kill you make in melee with a sword refills some of Leviathan's Tidal Ward (absorption hearts that build while you are wet), even right after you took a hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1042,7 +1041,7 @@ While you are wet, each sword kill puts absorption back into your Tidal Ward, ev
 
 Third slot. No cooldown.
 
-Thrown tridents start a Bloody Blade bleed on what they hit.
+Passive: a trident you throw starts a bleed on what it hits: the target takes a little damage several times a second for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1063,7 +1062,7 @@ Seaborne leading Taming makes the Wild Tidecaller.
 
 First slot. No cooldown.
 
-Feed a dolphin raw cod or salmon and it joins you as a pet for a while. It follows you, gets Tame Health and Tame Damage, and goes for whatever hits you.
+Right-click a dolphin with raw cod or salmon to feed it one and make it follow you for a few minutes. It attacks whatever hits you, and with Alpha it gains extra health and attack damage. You lead one dolphin at a time.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1082,7 +1081,7 @@ Feed a dolphin raw cod or salmon and it joins you as a pet for a while. It follo
 
 Second slot. No cooldown.
 
-In rain, every few bites of your pets call Storm Strike's lightning on what they bite.
+Passive: while rain falls where your pet is, each pet you tamed calls lightning on what it bites every few bites, dealing the damage of Maelstrom's lightning (the lightning your own hits call in water or rain).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1098,7 +1097,7 @@ In rain, every few bites of your pets call Storm Strike's lightning on what they
 
 Third slot. Cooldown: 10 min, 7 min, 5 min at levels 1, 2 and 3.
 
-A cat you own near you while you fish brings you a catch of its own now and then.
+Passive: when you catch something with a cat you tamed near you, the cat brings you a raw cod or salmon of its own.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1117,7 +1116,7 @@ Seaborne leading TragOul makes the Sanguine Tidecaller.
 
 First slot. No cooldown.
 
-Thrown trident hits heal you for part of their damage, twice as much in rain, and the trident turns home after each heal.
+Passive: when a trident you throw damages a target while you are hurt, you heal a share of that damage, up to a cap per hit, and more while rain falls on you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1134,7 +1133,7 @@ Thrown trident hits heal you for part of their damage, twice as much in rain, an
 
 Second slot. No cooldown.
 
-Monsters blinded by your Ink Veil also get Curse of Frailty.
+Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its blinding ink cloud, the hostile mobs it blinds also get Weakness and Slowness for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1145,7 +1144,7 @@ Monsters blinded by your Ink Veil also get Curse of Frailty.
 
 Third slot. No cooldown.
 
-A mob killed by your Storm Strike lightning sets off a Corpse Explosion with a bigger blast.
+Passive: when a mob dies within a moment of Maelstrom's lightning (the lightning your hits call in water or rain) striking it, its corpse explodes, damaging the mobs around it for a share of its max health. Players are never hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1168,7 +1167,7 @@ Seaborne leading Unarmed makes the Iron-Fisted Tidecaller.
 
 First slot. No cooldown.
 
-A Hydro Jet that ends at a creature with your hands empty lands a Sucker Punch at jet speed, with extra damage.
+Passive: with nothing in your main hand, Maelstrom's jet (sneak while swimming) lands a punch on the first mob or player you reach, dealing damage and knocking it back the way you are heading.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1187,7 +1186,7 @@ A Hydro Jet that ends at a creature with your hands empty lands a Sucker Punch a
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-A bare-handed punch that ends a full Combo Chain in rain or water calls Storm Strike's lightning, even when Storm Strike is waiting.
+Passive: while you are wet (in water, or with rain falling on you), the last punch of a quick run of bare-handed punches calls lightning on its target for the damage of Maelstrom's lightning. This bolt comes on top of the ones Maelstrom calls itself.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1203,7 +1202,7 @@ A bare-handed punch that ends a full Combo Chain in rain or water calls Storm St
 
 Third slot. No cooldown.
 
-Meditation in water or rain also fills your Tidal Ward, and the ward holds more while you meditate.
+Passive: sneak and stand still with nothing in your main hand (Meditation, kept at level 1) while you are wet, in water or rain, to fill the absorption hearts of Leviathan's Tidal Ward faster and let it hold a few extra. The extra hearts drain once you dry off.
 
 | Key | Default | What it does |
 |---|---|---|

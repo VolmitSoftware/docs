@@ -23,7 +23,7 @@ Herbalism leading Agility makes the Fleet Warden.
 
 First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-Food eaten with Herbalist's Hippo puts you near top running speed at once, and your sprinting and sprint jumps cost no hunger for a while after.
+Passive: eating any food gives you Speed, and for a while sprinting and sprint jumps cost no hunger. The Speed is stronger at the top level. Needs Iron Stomach (the upgrade that makes food fill you more).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -40,7 +40,7 @@ Food eaten with Herbalist's Hippo puts you near top running speed at once, and y
 
 Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-When Hungry Shield moves a melee hit into your food, the blow also knocks you a step to the side, out of the attacker's reach, as Cat Reflexes does.
+Passive: when Iron Stomach (it pays part of each hit from your food bar) takes food for a melee hit, the blow pushes you a step to the side and back, out of the attacker's reach.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -56,7 +56,7 @@ When Hungry Shield moves a melee hit into your food, the blow also knocks you a 
 
 Third slot. No cooldown.
 
-While you cling to a wall, the growth aura grows vines down the wall below you, so you can slide back down the face you climbed. Each vine costs food.
+Passive: when you cling to a wall (sneak against it in midair, from Skyrunner), vines grow down the wall from where you hang, so you can climb back down. Each vine costs a little food, and it happens once per climb, until you land. Needs Wildgrowth.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -77,7 +77,7 @@ Herbalism leading Architect makes the Stonewrought Warden.
 
 First slot. No cooldown.
 
-Spore Bloom also weathers the blocks you placed nearby: cobblestone and stone bricks turn mossy, and vines hang from their undersides. Only your own placements change.
+Passive: when you start a Spore Bloom (sneak and place a red or brown mushroom on mycelium or podzol), cobblestone, stone bricks and their walls that you placed nearby turn mossy. Some of them also grow a vine underneath. Only blocks you placed recently change.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -90,7 +90,7 @@ Spore Bloom also weathers the blocks you placed nearby: cobblestone and stone br
 
 Second slot. No cooldown.
 
-Sneak-sowing seeds plants them along the guide of the chalk wand you carry instead of around you, so a long row or a curved bed is planted in one go.
+Sneak and right-click with seeds while a Chalk Wand (Master Builder's wand) with a drawn guide sits in your off hand or hotbar. The seeds are planted one per spot on the farmland along that guide, or on soul sand for nether wart. Needs Wildgrowth.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -106,7 +106,7 @@ Sneak-sowing seeds plants them along the guide of the chalk wand you carry inste
 
 Third slot. No cooldown.
 
-Crops growing on dirt or farmland you placed yourself get an extra stage from each growth pulse, so raised beds and rooftop gardens grow faster than a field.
+Passive: while you have Wildgrowth (an aura that grows crops around you), crops on dirt, farmland, grass or soul sand that you placed yourself can grow an extra stage every moment. Only soil you placed recently and within the aura's reach counts.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -122,7 +122,7 @@ Herbalism leading Axes makes the Cleaving Warden.
 
 First slot. No cooldown.
 
-A Harvest Moon sweep also shakes the trees in its reach: their leaves drop apples, saplings and sticks into your inventory, and the leaves stay up.
+Passive: each Harvest Moon sweep (right-click a ripe crop with a hoe) also shakes the trees near the crop you clicked. Their leaves give you what they would drop, such as saplings, sticks and apples, straight into your inventory and stay up. A shaken tree needs a long rest first.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -140,7 +140,7 @@ A Harvest Moon sweep also shakes the trees in its reach: their leaves drop apple
 
 Second slot. No cooldown.
 
-While Wildgrowth is around you, saplings near you grow one stage at a time.
+Passive: while you have Wildgrowth, saplings and mangrove propagules near you get a growth step every so often, as from bone meal, until they grow into trees.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -154,7 +154,7 @@ While Wildgrowth is around you, saplings near you grow one stage at a time.
 
 Third slot. No cooldown.
 
-Breaking a melon or pumpkin with an axe harvests every ripe one connected to that patch into your inventory and leaves the stems.
+Break a melon or pumpkin with an axe to also harvest the melons and pumpkins linked to it through their stems, straight into your inventory. The stems stay to grow more.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -173,7 +173,7 @@ Herbalism leading Blocking makes the Shielded Warden.
 
 First slot. No cooldown.
 
-For a few seconds after you eat, blocked hits cost your shield no durability and return the meal's saturation as absorption.
+Passive: for a few seconds after you eat any food, your shield takes no durability damage. Each hit you block in that time gives you absorption (extra health that soaks damage), drawn from the saturation the meal gave, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -190,7 +190,7 @@ For a few seconds after you eat, blocked hits cost your shield no durability and
 
 Second slot. Cooldown: 10 s, 15 s, 20 s at levels 1, 2 and 3.
 
-Sneak-placing a mushroom with a shield in your other hand grows a mushroom wall in front of you instead of a carpet underfoot.
+Sneak and place a red or brown mushroom while you hold a shield in your off hand to grow a wall of mushroom blocks, two blocks high, just in front of you. It uses the mushroom, and the wall disappears after a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -206,7 +206,7 @@ Sneak-placing a mushroom with a shield in your other hand grows a mushroom wall 
 
 Third slot. No cooldown.
 
-On farmland, grass or moss, your raised shield cannot be pushed back and guards a wider arc.
+Passive: while you raise a shield standing on farmland, grass, moss, mycelium or dirt, you take no knockback. Melee hits and projectiles from your sides are blocked as well, within a wider arc than a shield normally covers.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -225,7 +225,7 @@ Herbalism leading Brewing makes the Distilled Warden.
 
 First slot. No cooldown.
 
-Food eaten with Herbalist's Hippo adds time to each beneficial potion on you for every food point it restores, never past the potion's starting length.
+Passive: each food you eat gives back lost time to the beneficial potion effects on you, a set amount for every hunger point the meal restored. An effect never runs longer than it did when it started. Needs Iron Stomach (the upgrade that makes food fill you more).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -236,7 +236,7 @@ Food eaten with Herbalist's Hippo adds time to each beneficial potion on you for
 
 Second slot. No cooldown.
 
-Herbalist's Luck can also roll brewing ingredients: spider eyes from grass, glistering melon slices from melons, and now and then a golden carrot from ripe carrots.
+Passive: breaking grass can drop a spider eye, breaking a melon can drop a glistering melon slice, and breaking a ripe carrot crop can, more rarely, drop a golden carrot. Needs Harvest Moon (the upgrade that took over Herbalist's Luck), and the chance grows with its level.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -252,7 +252,7 @@ Herbalist's Luck can also roll brewing ingredients: spider eyes from grass, glis
 
 Third slot. No cooldown.
 
-A Spore Bloom made with a lingering potion in your off hand leaves that potion's cloud hanging over the bloomed ground. The bottle is used up.
+Start a Spore Bloom (sneak and place a red or brown mushroom on mycelium or podzol) with a lingering potion in your off hand to use the bottle and leave its cloud over the bloom's center. Every mob and player in the cloud, you included, gets the potion's effects while it lasts.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -272,7 +272,7 @@ Herbalism leading Chronos makes the Timeless Warden.
 
 First slot. No cooldown.
 
-Crops you replant with Harvest & Replant or Compost Cascade come back a few stages grown, so a field you work crops faster.
+Passive: crops your Harvest Moon sweep replants (right-click a ripe crop with a hoe) come back a few growth stages along instead of from seed, never fully ripe. The same goes for crops replanted when you sneak and right-click a composter.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -288,7 +288,7 @@ Crops you replant with Harvest & Replant or Compost Cascade come back a few stag
 
 Second slot. No cooldown.
 
-Harvest & Replant on a crop repeats a moment later on the next ripe crop down the row, as Temporal Echo replays a shot, and keeps going while it finds them.
+Passive: after a Harvest Moon sweep (right-click a ripe crop with a hoe to harvest and replant the crops around it), the harvest runs on down the row, away from you. Every moment it harvests and replants the next ripe crop in that line, until the row ends or you stop holding a hoe.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -305,7 +305,7 @@ Harvest & Replant on a crop repeats a moment later on the next ripe crop down th
 
 Third slot. No cooldown.
 
-Sneak while falling with a flower in your hand and you drift down slowly, paid in food instead of a time budget.
+Sneak while falling with a flower in either hand to drift down slowly, as with Slow Falling. It costs one hunger point (half a drumstick) for every few blocks you sink, and ends when you stop sneaking, put the flower away or run out of food.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -324,7 +324,7 @@ Herbalism leading Crafting makes the Forged Warden.
 
 First slot. No cooldown.
 
-A Harvest Moon sweep with a crafting table in your off hand bakes the harvest on the spot: wheat into bread, potatoes into baked potatoes and beetroots into soup. From level 2, Provisioner adds a portion.
+Hold a crafting table in your off hand during a Harvest Moon sweep (right-click a ripe crop with a hoe), and part of the harvest comes out cooked. Wheat comes out as bread, potatoes as baked potatoes and beetroots as beetroot soup, using bowls you carry. From level 2, Provisioner adds one more of each.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -341,7 +341,7 @@ A Harvest Moon sweep with a crafting table in your off hand bakes the harvest on
 
 Second slot. No cooldown.
 
-Food you crafted yourself fills you more when you eat it.
+Passive: food you craft yourself, such as bread or pumpkin pie, is noted as yours. Eating one of those foods gives you extra hunger points and saturation.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -356,7 +356,7 @@ Food you crafted yourself fills you more when you eat it.
 
 Third slot. No cooldown.
 
-Compost Cascade bales the produce around it and in your pack: wheat into hay bales, melon slices into melons, dried kelp into blocks.
+Passive: when you sneak and right-click a composter to run Harvest Moon's composter cascade, loose wheat, melon slices and dried kelp around it and in your inventory are packed into hay bales, melons and dried kelp blocks. The blocks and any loose leftovers go to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -371,7 +371,7 @@ Herbalism leading Discovery makes the Wayfaring Warden.
 
 First slot. No cooldown.
 
-Every 64 of a crop you sweep with Harvest Moon banks a little more yield for that crop, the way Field Notes banks per species.
+Passive: your Harvest Moon sweeps (right-click a ripe crop with a hoe) keep a lifetime count of each kind of produce they gather. The more of one kind you have swept, the more extra of it each sweep gives, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -388,7 +388,7 @@ Every 64 of a crop you sweep with Harvest Moon banks a little more yield for tha
 
 Second slot. No cooldown.
 
-While Wildgrowth is around you, the ripe crops, bee nests and wild berries nearby glow for you, as Keen Eye outlines chests.
+Passive: while you have Wildgrowth, ripe crops, ripe berry bushes, bee nests and beehives around you get an outline only you can see, renewed every few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -406,7 +406,7 @@ While Wildgrowth is around you, the ripe crops, bee nests and wild berries nearb
 
 Third slot. No cooldown.
 
-Each food you eat for the first time is noted. Every few new foods you have tasted add 1 to each meal through Herbalist's Hippo.
+Passive: every kind of food you eat is noted the first time. For every few different foods you have tasted, each meal gives one more hunger point, up to a cap. Needs Iron Stomach (the upgrade that makes food fill you more).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -426,7 +426,7 @@ Herbalism leading Enchanting makes the Runic Warden.
 
 First slot. No cooldown.
 
-Crops picked with Harvest & Replant drop a little experience. With an enchanted book in hand, it charges Echo of Knowledge faster instead.
+Passive: your Harvest Moon sweeps (right-click a ripe crop with a hoe) drop an experience point for every few crops harvested. With Soulforged and an enchanted book in your main hand, that experience charges the book instead, and each full charge raises one of its enchantments a level.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -443,7 +443,7 @@ Crops picked with Harvest & Replant drop a little experience. With an enchanted 
 
 Second slot. No cooldown.
 
-Compost Cascade takes the enchanted gear in your off hand. Each piece gives its enchantments back as experience, as Grindstone Recovery pays.
+Sneak and right-click a composter with enchanted gear or an enchanted book in your off hand to compost it. The item is used up and you get experience for each of its enchantment levels. Needs Harvest Moon, which runs the composter cascade.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -458,7 +458,7 @@ Compost Cascade takes the enchanted gear in your off hand. Each piece gives its 
 
 Third slot. No cooldown.
 
-Breaking flowers with Herbalist's Luck can drop lapis lazuli. Cornflowers are twice as likely.
+Passive: breaking a flower can drop a lapis lazuli, and cornflowers drop it more often than other flowers. Needs Harvest Moon (the upgrade that took over Herbalist's Luck).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -474,7 +474,7 @@ Herbalism leading Excavation makes the Earthen Warden.
 
 First slot. No cooldown.
 
-Potatoes, carrots and beetroots taken with Harvest & Replant roll Treasure Hunter loot from the soil underneath, without breaking the farmland.
+Passive: each ripe potato, carrot or beetroot crop your Harvest Moon sweep harvests (right-click a ripe crop with a hoe) can turn up a buried treasure from the soil. The farmland stays in place, and one sweep finds only a few. Needs Gravekeeper.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -490,7 +490,7 @@ Potatoes, carrots and beetroots taken with Harvest & Replant roll Treasure Hunte
 
 Second slot. No cooldown.
 
-Sneak-sowing seeds on dirt or grass tills it first with the shovel on your hotbar, which pays the durability, and plants the seeds.
+Sneak and right-click dirt or grass with seeds while a shovel is in your hotbar to till the ground around that spot into farmland and plant the seeds. Each spot uses one seed and one point of the shovel's durability. Needs Wildgrowth.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -506,7 +506,7 @@ Sneak-sowing seeds on dirt or grass tills it first with the shovel on your hotba
 
 Third slot. No cooldown.
 
-Rooted Footing covers sand, gravel, clay and mud as well, and fall damage it pays from food costs less.
+Passive: Rooted Footing (part of your fall damage is paid from your food bar instead of your health) also works when you land on sand, gravel, clay, mud and other soft ground. Every fall it softens costs less food.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -522,7 +522,7 @@ Herbalism leading Golemancy makes the Clockwork Warden.
 
 First slot. No cooldown.
 
-When you sweep a field with Harvest Moon, your Harvester golems nearby come to the field and carry its produce to your nearest Deposit Node.
+Passive: when you do a Harvest Moon sweep (right-click a ripe crop with a hoe) while one of your Harvester golems is nearby, your Harvesters walk to the field. The produce goes straight into your nearest Deposit Node (the container your golems deliver to).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -535,7 +535,7 @@ When you sweep a field with Harvest Moon, your Harvester golems nearby come to t
 
 Second slot. No cooldown.
 
-A Compost Cascade on a composter beside your Deposit Node composts the seeds and produce your golems delivered and puts bone meal in the node for each Harvester nearby.
+Passive: when you sneak and right-click a composter right next to one of your Deposit Nodes to run Harvest Moon's composter cascade, compostable items in the node are composted too. The node gets bone meal back for each of your Harvester golems working nearby.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -552,7 +552,7 @@ A Compost Cascade on a composter beside your Deposit Node composts the seeds and
 
 Third slot. No cooldown.
 
-While you hold pumpkins you grew and harvested yourself, a snow golem you build for Frost Frame starts with more health.
+Passive: each pumpkin you break is noted. Build a snow golem with a carved pumpkin or jack o'lantern while you have one noted, and the golem starts with extra health, using up one noted pumpkin. Needs Forgemaster.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -571,7 +571,7 @@ Herbalism leading Hunter makes the Feral Warden.
 
 First slot. Cooldown: 1 min.
 
-Food you grew and harvested yourself grants Strength and Speed for a short time when you eat it.
+Passive: food that drops from ripe crops you break, such as carrots, potatoes or berries, is noted as yours. Eating one of those foods gives you Strength and Speed for a few seconds. With Harvest Moon, only the crop you click counts, not the whole sweep.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -588,7 +588,7 @@ Food you grew and harvested yourself grants Strength and Speed for a short time 
 
 Second slot. No cooldown.
 
-Sweet berry bushes you planted hurt and slow mobs twice as much, and a mob caught in one starts a Blood Trail.
+Passive: sweet berry bushes you plant sting hostile mobs inside them for extra damage and Slowness. A stung mob also leaves a blood trail that only you can see, for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -608,7 +608,7 @@ Sweet berry bushes you planted hurt and slow mobs twice as much, and a mob caugh
 
 Third slot. Cooldown: 10 s.
 
-A kill near your fields grows the crops around the body a stage, as a Growth Aura pulse would.
+Passive: when you kill a mob, the growing crops around its body each grow one stage. Needs Wildgrowth.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -629,7 +629,7 @@ Herbalism leading Kinetics makes the Kinetic Warden.
 
 First slot. No cooldown.
 
-Landing on farmland from a height harvests and replants the ripe crops around you, as Harvest Moon does.
+Land on farmland from a fall high enough to hurt to harvest and replant the ripe crops around you, as a Harvest Moon sweep does. No hoe is needed, and the produce drops on the ground. Needs Harvest Moon.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -646,7 +646,7 @@ Landing on farmland from a height harvests and replants the ripe crops around yo
 
 Second slot. No cooldown.
 
-A meal puts spring in your legs: you jump higher for a while after you eat.
+Passive: each food you eat gives you Jump Boost for a while, so you jump higher.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -662,7 +662,7 @@ A meal puts spring in your legs: you jump higher for a while after you eat.
 
 Third slot. No cooldown.
 
-Crops you skate past with Surface Skate gain a growth step, paid from your food as Growth Aura is.
+Passive: while you sprint along the ground, the growing crops right around your path grow, costing a little food for each stage. It stops when your food runs low. Needs Wildgrowth.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -680,7 +680,7 @@ Herbalism leading Nether makes the Infernal Warden.
 
 First slot. No cooldown.
 
-Wildgrowth grows crimson and warped fungus on matching nylium into huge fungi, a few every half minute.
+Passive: while you have Wildgrowth (an aura that grows crops around you), a crimson fungus on crimson nylium or a warped fungus on warped nylium within its reach grows into a huge fungus. Only a few grow in each stretch of time.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -697,7 +697,7 @@ Wildgrowth grows crimson and warped fungus on matching nylium into huge fungi, a
 
 Second slot. Cooldown: 10 s.
 
-Sneak-use a crimson or warped fungus on netherrack and nylium blooms outward, the way Spore Bloom spreads mycelium on dirt.
+Sneak and right-click netherrack with a crimson or warped fungus to use the fungus and turn the netherrack around that spot into crimson or warped nylium, spreading outward ring by ring. Only netherrack with air above it changes.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -713,7 +713,7 @@ Sneak-use a crimson or warped fungus on netherrack and nylium blooms outward, th
 
 Third slot. No cooldown.
 
-Rooted Footing also works on nylium, soul soil and soul sand, and falls there cost you less food to soften.
+Passive: Rooted Footing (part of your fall damage is paid from your food bar instead of your health) also works when you land on crimson or warped nylium, soul soil or soul sand. Falls there cost less food per point of damage softened.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -733,7 +733,7 @@ Herbalism leading Pickaxes makes the Deep Warden.
 
 First slot. No cooldown.
 
-Underground, the growth aura also ripens glow berries, spreads moss over stone and lengthens pointed dripstone around you, and from level 3 grows amethyst buds.
+Passive: while there are blocks above your head, such as underground, a pulse around you puts glow berries on cave vines, spreads moss onto stone next to moss and makes hanging dripstone grow longer. At level 3 it also grows amethyst buds on budding amethyst. Needs Wildgrowth.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -751,7 +751,7 @@ Underground, the growth aura also ripens glow berries, spreads moss over stone a
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Sneak-place moss on stone or deepslate and it blooms out like Spore Bloom's mushrooms, turning the stone around it to moss and cobble to mossy cobble.
+Sneak and place a moss block on stone, deepslate, tuff, andesite, diorite or granite to spread moss around it. Exposed blocks of those kinds nearby turn into moss blocks, and cobblestone and stone bricks turn mossy.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -767,7 +767,7 @@ Sneak-place moss on stone or deepslate and it blooms out like Spore Bloom's mush
 
 Third slot. No cooldown.
 
-Glow berries eaten below sea level give you Haste for a while, so a cave crop keeps you mining.
+Passive: eating glow berries below sea level gives you Haste for a while. Needs Iron Stomach (the upgrade that makes food fill you more).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -787,7 +787,7 @@ Herbalism leading Ranged makes the Far-Sighted Warden.
 
 First slot. Cooldown: 4 s, 6 s, 8 s at levels 1, 2 and 3.
 
-While you hold a flower, the bees around you attack the mob you just shot, and come back to you after.
+Shoot a mob while you hold a flower to send a few of the bees near you after it. They sting it for a few seconds, then fly back to you. Needs Wildgrowth.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -805,7 +805,7 @@ While you hold a flower, the bees around you attack the mob you just shot, and c
 
 Second slot. No cooldown.
 
-Your arrows stuck in farmland pulse growth around them for a while, paid from your food as the growth aura is.
+Passive: an arrow you shoot into farmland makes a few of the crops around it grow a stage every second, for a while, at a little food per stage. It stops once the arrow is gone or your food runs low. Needs Wildgrowth.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -824,7 +824,7 @@ Your arrows stuck in farmland pulse growth around them for a while, paid from yo
 
 Third slot. No cooldown.
 
-Arrows that hit you while Hungry Shield takes the damage into your food can drop into your inventory.
+Passive: when an arrow hits you and Iron Stomach takes food for the hit (it pays part of each hit from your food bar), the arrow may land in your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -839,7 +839,7 @@ Herbalism leading Rift makes the Rifted Warden.
 
 First slot. No cooldown.
 
-The produce of each Harvest Moon sweep goes into the containers beside your chosen Rift Anchor, or your ender chest without one; seeds stay with you. Sneak and right-click one of your anchors with a hoe to choose it.
+Passive: produce from your Harvest Moon sweeps (right-click a ripe crop with a hoe) goes into your ender chest, or into the containers beside your chosen Rift Anchor (Pocket Realm's travel block). Seeds stay with you. Sneak and right-click one of your anchors with a hoe to choose it, and again to unchoose it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -855,7 +855,7 @@ The produce of each Harvest Moon sweep goes into the containers beside your chos
 
 Second slot. No cooldown.
 
-Compost Cascade also draws compostable items from your ender chest.
+Passive: when you sneak and right-click a composter to run Harvest Moon's composter cascade, compostable items from your ender chest are composted too. They fill the composter, and anything past full comes out as bone meal.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -872,7 +872,7 @@ Compost Cascade also draws compostable items from your ender chest.
 
 Third slot. No cooldown.
 
-Herbalist's Luck works on chorus plants: breaking one can drop an ender pearl.
+Passive: breaking a chorus plant or chorus flower can drop an ender pearl. Needs Harvest Moon (the upgrade that took over Herbalist's Luck).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -891,7 +891,7 @@ Herbalism leading Seaborne makes the Tidal Warden.
 
 First slot. No cooldown.
 
-While you are wet, Growth Aura reaches farther, and at the top level grows one more stage. From level 2, crops your Harvest Moon replants while wet come back a stage grown.
+Passive: while you stand in water or rain and have Wildgrowth, a second growth pulse grows crops farther out around you, for a little food per stage. At level 3 it also grows crops close to you. From level 2, crops your Harvest Moon sweep replants while you are wet come back a stage grown.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -911,7 +911,7 @@ While you are wet, Growth Aura reaches farther, and at the top level grows one m
 
 Second slot. No cooldown.
 
-Compost Cascade takes raw fish and seagrass from your inventory, and each fish fills several layers.
+Passive: when you sneak and right-click a composter to run Harvest Moon's composter cascade, raw fish and seagrass from your inventory go in first. Each fish fills several layers of the composter and each seagrass one, until it is full.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -927,7 +927,7 @@ Compost Cascade takes raw fish and seagrass from your inventory, and each fish f
 
 Third slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3.
 
-In rain or water, a hit Hungry Shield takes costs no food and the rain soaks a little more of it.
+Passive: while you are in water or rain, each hit you take loses a flat amount of damage. The food Iron Stomach takes for that hit (it pays part of each hit from your food bar) is given back, up to a limit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -947,7 +947,7 @@ Herbalism leading Stealth makes the Silent Warden.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-While you hold a flower, the bees around you swarm a mob that targets you, blinding it so it loses you.
+Passive: while you hold a flower, a mob that starts targeting you is swarmed by bees near you. It is blinded for a moment and loses track of you. It only works when bees are close by.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -964,7 +964,7 @@ While you hold a flower, the bees around you swarm a mob that targets you, blind
 
 Second slot. No cooldown.
 
-While hidden by Shadowmeld or Umbral Form, a hoe harvests and replants crops silently without breaking your cover.
+Sneak and right-click a ripe crop with a hoe while you are invisible, from Umbral Form or a potion, to pick and replant just that crop in silence. The produce goes straight to your inventory, and you can pick a few crops each time you turn invisible.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -979,7 +979,7 @@ While hidden by Shadowmeld or Umbral Form, a hoe harvests and replants crops sil
 
 Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-Eating a golden carrot or glow berries while sneaking turns you invisible at once.
+Eat a golden carrot or glow berries while sneaking to turn invisible for a few seconds. While it lasts, mobs cannot start targeting you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -998,7 +998,7 @@ Herbalism leading Swords makes the Bladed Warden.
 
 First slot. Cooldown: 5 s.
 
-With a flower in your off hand, the bees around you follow your sword's target and sting it, and the stings carry your Poisoned Blade poison.
+Hit a mob with a sword while you hold a flower in your off hand to send a few of the bees near you at it. They sting it for a few seconds, and with Witherblade each sting also poisons it. Needs Wildgrowth.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1018,7 +1018,7 @@ With a flower in your off hand, the bees around you follow your sword's target a
 
 Second slot. Cooldown: 10 s.
 
-While you hold a sword, the growth pulse around you catches hostile mobs standing on grass or crops in roots and slows them, as Hamstring slows.
+Passive: while you hold a sword and have Wildgrowth, roots catch the hostile mobs near you that stand in crops or on grass, dirt, moss or farmland, giving them Slowness for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1036,7 +1036,7 @@ While you hold a sword, the growth pulse around you catches hostile mobs standin
 
 Third slot. No cooldown.
 
-With a sword in hand on grass, moss or farmland, Rooted Footing steadies you against knockback.
+Passive: while you hold a sword and stand on farmland, grass, moss, mycelium or dirt, you take less knockback. Needs Rooted Footing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1051,7 +1051,7 @@ Herbalism leading Taming makes the Wild Warden.
 
 First slot. Cooldown: 45 s.
 
-Harvesting a crop that grew on its own feeds your pets and the animals you fed inside Wildgrowth's reach, one of your own produce each: they heal and graze in place without trampling, and never breed from it.
+Passive: when you break a ripe crop, your pets and the animals you have fed nearby each eat one of their foods from your inventory. They heal, graze around their spot for a while without trampling farmland, and do not breed from it. Needs Wildgrowth.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1072,7 +1072,7 @@ Harvesting a crop that grew on its own feeds your pets and the animals you fed i
 
 Second slot. No cooldown.
 
-When you eat, your pets nearby eat with you and heal for part of what the food gave you.
+Passive: when you eat, each hurt pet near you heals a little for every hunger point the meal restored.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1088,7 +1088,7 @@ When you eat, your pets nearby eat with you and heal for part of what the food g
 
 Third slot. No cooldown.
 
-Holding a flower, wild animals nearby follow you, and with a flower in your off hand Wild Empathy's instant tame comes easier.
+Passive: while you hold a flower and have Wildgrowth, untamed animals near you walk over to you. With a flower in your off hand, right-clicking a tameable animal with its taming food has an extra chance to tame it at once, using one food.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1109,7 +1109,7 @@ Herbalism leading TragOul makes the Sanguine Warden.
 
 First slot. No cooldown.
 
-Compost Cascade takes the rotten flesh, bones and Bone Harvest globes on the ground around it. Each globe grows the crops in its reach.
+Passive: when you sneak and right-click a composter to run Harvest Moon's composter cascade, rotten flesh and bones lying on the ground nearby are composted too. Bone Harvest globes (dropped by your kills) lying there are used up, and each one grows the crops around the composter.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1124,7 +1124,7 @@ Compost Cascade takes the rotten flesh, bones and Bone Harvest globes on the gro
 
 Second slot. No cooldown.
 
-When your food is too low for Wildgrowth to pay, its growth goes on paid with blood from your Crimson Tide reservoir.
+Passive: once your food is too low for Wildgrowth (the aura that grows crops around you) to pay, crops in its reach keep growing on blood from Crimson Tide's reservoir (your stored overhealing). Each point of blood pays for a few growth steps.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1141,7 +1141,7 @@ When your food is too low for Wildgrowth to pay, its growth goes on paid with bl
 
 Third slot. No cooldown.
 
-Hungry Shield no longer stops at your last 6 food: past that point it absorbs from your blood reservoir.
+Passive: when Iron Stomach (it pays part of each hit from your food bar) runs out of food to spend, the rest of its share of each hit is paid from Crimson Tide's blood reservoir (your stored overhealing) instead of your health.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1160,7 +1160,7 @@ Herbalism leading Unarmed makes the Iron-Fisted Warden.
 
 First slot. No cooldown.
 
-Food you eat past full with Herbalist's Hippo turns into strength in your hands: each extra point adds bare hand damage for a short time.
+Passive: when a food you eat would fill your food bar past full, each hunger point that does not fit adds damage to your punches with an empty hand for a while, up to a cap. Needs Iron Stomach.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1177,7 +1177,7 @@ Food you eat past full with Herbalist's Hippo turns into strength in your hands:
 
 Second slot. No cooldown.
 
-While you Meditate, Hungry Shield refills: the meditation pulses also put food back.
+Passive: sneak and stand still with both hands empty, as you do to Meditate, and you get back one hunger point every few seconds until your food bar is full. Needs Iron Stomach.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1193,7 +1193,7 @@ While you Meditate, Hungry Shield refills: the meditation pulses also put food b
 
 Third slot. No cooldown.
 
-Standing on farmland, grass or moss roots you: knockback barely moves you, and Disarm cannot take your off hand.
+Passive: while you stand on farmland, grass, moss, mycelium or dirt, you take less knockback, and a hit that knocks the item out of your off hand puts it straight back.
 
 | Key | Default | What it does |
 |---|---|---|

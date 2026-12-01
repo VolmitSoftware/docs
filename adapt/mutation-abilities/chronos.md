@@ -23,7 +23,7 @@ Chronos leading Agility makes the Fleet Timekeeper.
 
 First slot. No cooldown.
 
-A Pocket Watch pulse that slows your fall rearms a spent Air Dash charge. A dash taken while the slow holds travels farther.
+Passive: while Pocket Watch slows your fall (sneak while falling with a clock in your inventory), your spent Skyrunner mid-air charges come back, up to a few per jump. A dash you take while the slow fall holds carries you farther.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -39,7 +39,7 @@ A Pocket Watch pulse that slows your fall rearms a spent Air Dash charge. A dash
 
 Second slot. No cooldown.
 
-A Second Chance rewind puts back the Slipstream speed you had built at your mark, so you sprint off at speed, and refills your Skyrunner charges.
+Passive: when Second Chance rewinds you to where you stood a few seconds ago, the Slipstream speed you had built up then comes back as soon as you sprint. In midair, your Skyrunner charges also refill.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -55,7 +55,7 @@ A Second Chance rewind puts back the Slipstream speed you had built at your mark
 
 Third slot. No cooldown.
 
-When Second Chance saves you, Wind Up jumps toward its top speed and Armor-Up gives you sprint armor at once. The slowed enemies around you get a clear look at your back.
+Passive: when Second Chance saves you from a killing blow, you gain a burst of movement speed and bonus armor for a few seconds to get away.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -73,7 +73,7 @@ Chronos leading Architect makes the Stonewrought Timekeeper.
 
 First slot. Cooldown: 45 s.
 
-Sneak and swap hands with a clock to undo your newest chalk fill, stamp, wand face or replace, reaching back tenfold further than Wrecking Hand. Each block still standing returns what it cost. Within 10 minutes, Time Lord's restoration near the spot puts the build back, paid again.
+Sneak and press swap hands with a clock in either hand to undo your newest Architect build, such as a chalk fill, stamp or Builder's Wand face, even one far older than Wrecking Hand can reach. Blocks still standing come back to you. For a while after, Time Lord's restoration near the spot can rebuild it, paid again.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -92,7 +92,7 @@ Sneak and swap hands with a clock to undo your newest chalk fill, stamp, wand fa
 
 Second slot. No cooldown.
 
-When Second Chance saves you, the last blocks you placed are pulled back through time into a ring around you. The ring holds for a few seconds, then the blocks return to where they were.
+Passive: when Second Chance saves you from a killing blow, the blocks you placed most recently nearby are pulled into a ring around you as a shelter. A few seconds later, each block still in the ring goes back to where it was.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -111,7 +111,7 @@ When Second Chance saves you, the last blocks you placed are pulled back through
 
 Third slot. No cooldown.
 
-Your time aura ages copper blocks around you one oxidation stage at a time, and a chrono bottle used on copper ages it a stage at once. Weathered roofs no longer take weeks.
+Passive: unwaxed full copper blocks inside your time aura (Time Lord's area around you that grows crops and speeds up furnaces) slowly age one oxidation stage at a time. Right-click a copper block with a chrono bottle to spend some stored time and age it one stage at once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -132,7 +132,7 @@ Chronos leading Axes makes the Cleaving Timekeeper.
 
 First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
-Sneak and click a clock to rewind your last thrown axe: its throw cooldown clears, and an axe still lying where it fell comes back to your hand.
+Sneak and click with a clock in either hand to rewind your last Worldsplitter throw (left-click the air with an axe): its throw cooldown clears, and if the axe lies on the ground where it landed, it returns to your hand. You must be within reach of that spot.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -147,7 +147,7 @@ Sneak and click a clock to rewind your last thrown axe: its throw cooldown clear
 
 Second slot. No cooldown.
 
-Temporal Echo replays your axe throws: an after image strikes the same mob a second later for part of the damage.
+Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) hits a target, an after-image strikes the same target again a moment later for a share of the damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -163,7 +163,7 @@ Temporal Echo replays your axe throws: an after image strikes the same mob a sec
 
 Third slot. No cooldown.
 
-When Second Chance saves you, your Bark Hide hardens at once and the enemies around you each take one Sunder stack.
+Passive: when Second Chance saves you from a killing blow, you gain extra absorption hearts for several seconds. Every mob and player around you that you can hurt, except your pets, takes a shred stack that lowers its armor for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -188,7 +188,7 @@ Chronos leading Blocking makes the Shielded Timekeeper.
 
 First slot. No cooldown.
 
-While Borrowed Time holds damage over you, each hit you block with a shield erases some of that debt. A long guarded fight can leave you owing nothing.
+Passive: while you still owe delayed damage from Second Chance or Borrowed Time (part of each hit you took, dealt to you over the next seconds), each hit you block with a shield clears some of what you owe.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -203,7 +203,7 @@ While Borrowed Time holds damage over you, each hit you block with a shield eras
 
 Second slot. No cooldown.
 
-A Second Chance rewind also undoes the wear your shield took in the rewound window and clears a shield cooldown an axe put on it.
+Passive: when Second Chance rewinds you to where you stood a few seconds ago, the shield in your hand gets back the durability it lost in those seconds, and a shield an axe disabled is ready again at once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -218,7 +218,7 @@ A Second Chance rewind also undoes the wear your shield took in the rewound wind
 
 Third slot. No cooldown.
 
-A Stasis Field thrown with a shield in your off hand also raises a small bubble on the shield that walks with you, carrying the shots it stopped.
+Passive: when your Frozen Moment stasis field opens while you hold a shield in your off hand, a small bubble also forms in front of you and moves with you for a few seconds. Projectiles that enter it stop and are carried along until it ends, and mobs in it slow to a crawl.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -234,7 +234,7 @@ Chronos leading Brewing makes the Distilled Timekeeper.
 
 First slot. Cooldown: 45 s.
 
-Sneak and swap hands with a clock to pause your beneficial potion effects. They come back with the time they had left when you swap again or the pause runs out.
+Sneak and press swap hands with a clock in either hand to pause your beneficial potion effects: they come off and stop counting down. Do it again, or wait out the longest pause, to get them back with the time they had left. Beacon effects and nearly finished effects are not paused.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -251,7 +251,7 @@ Sneak and swap hands with a clock to pause your beneficial potion effects. They 
 
 Second slot. No cooldown.
 
-Throw your Stasis Field with a brewed potion in your off hand and it is steeped in: harmful effects hold on the mobs it pins, helpful ones on you while you stand inside.
+Passive: when your Frozen Moment stasis field opens while you hold a potion in your off hand, one potion is used and steeped into the field until it ends. Its harmful effects keep hitting mobs held inside, and its helpful effects stay on you while you stand inside.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -266,7 +266,7 @@ Throw your Stasis Field with a brewed potion in your off hand and it is steeped 
 
 Third slot. No cooldown.
 
-A harmful effect that already hit you in the last minute is shorter the next time, as Deja Vu dulls a repeated hurt. A second witch potion bothers you less than the first.
+Passive: a harmful effect such as Poison, Wither, Slowness or Weakness that hits you again soon after the last time is shortened.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -286,7 +286,7 @@ Chronos leading Crafting makes the Forged Timekeeper.
 
 First slot. No cooldown.
 
-Use a chrono bottle while a worn tool or armor piece is in your off hand to rewind its wear with stored time.
+Hold a chrono bottle (the bottle that stores time as you carry it) in your main hand and a damaged tool, weapon or armor piece in your off hand, then right-click to spend stored time repairing the off-hand item.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -302,7 +302,7 @@ Use a chrono bottle while a worn tool or armor piece is in your off hand to rewi
 
 Second slot. No cooldown.
 
-Furnaces and smokers you opened lately keep cooking faster while you stay near them, carried along by your time aura.
+Passive: furnaces, smokers and blast furnaces you opened in the last few minutes keep cooking faster while you stay within a fair distance of them, even outside your time aura (Time Lord's area around you that speeds up furnaces).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -321,7 +321,7 @@ Furnaces and smokers you opened lately keep cooking faster while you stay near t
 
 Third slot. No cooldown.
 
-When Second Chance saves you from a killing blow, it also rewinds the wear your armor took in the moments before.
+Passive: when Second Chance saves you from a killing blow, the armor you wear gets back the durability it lost in the seconds before the blow.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -340,7 +340,7 @@ Chronos leading Discovery makes the Wayfaring Timekeeper.
 
 First slot. No cooldown.
 
-Deja Vu remembers the species in your Field Notes: their first hit on you is already dulled as if you had felt it before, and dulled harder.
+Passive: the first hit you take from a kind of mob you have killed enough of, as counted by Explorer's Luck, is reduced the way Deja Vu reduces a repeated hit, only more. A hit counts as first when that kind has not hit you for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -356,7 +356,7 @@ Deja Vu remembers the species in your Field Notes: their first hit on you is alr
 
 Second slot. No cooldown.
 
-A suspicious block you finish brushing inside your time aura may give up a second find. At level 3 it always does.
+Passive: while you have Time Lord's time aura, a suspicious sand or gravel block you finish brushing may drop a second copy of its find.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -372,7 +372,7 @@ A suspicious block you finish brushing inside your time aura may give up a secon
 
 Third slot. No cooldown.
 
-A Second Chance save makes every mob nearby glow through walls, and the one that hit you takes your Field Notes bonus twice while it glows.
+Passive: when Second Chance saves you from a killing blow, every mob nearby glows through walls for a few seconds. While they glow, your hits on the mob that dealt the blow add Explorer's Luck's bonus damage against its kind a second time.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -393,7 +393,7 @@ Chronos leading Enchanting makes the Runic Timekeeper.
 
 First slot. No cooldown.
 
-A Second Chance rewind turns back your enchanted gear: durability lost since the mark comes back, and at the top level an enchanted item that broke in that time returns.
+Passive: when Second Chance rewinds you to where you stood a few seconds ago, the enchanted gear in your hands and armor slots gets back durability it lost in those seconds. At the top level, an enchanted item that broke in that time comes back too.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -409,7 +409,7 @@ A Second Chance rewind turns back your enchanted gear: durability lost since the
 
 Second slot. No cooldown.
 
-Spend bottled time on an anvil and for a minute your anvil work costs as if the item had never been worked.
+Right-click an anvil with a chrono bottle (the bottle that stores time as you carry it) to spend stored time. For a short while after, every anvil job you do costs only a few experience levels at most, as if the item had never been worked.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -426,7 +426,7 @@ Spend bottled time on an anvil and for a minute your anvil work costs as if the 
 
 Third slot. No cooldown.
 
-A Second Chance rewind soon after you enchant undoes the enchant: the item comes back plain and your levels and lapis return.
+Passive: if Second Chance rewinds you shortly after you enchant an item at an enchanting table, the new enchantments come off and you get back the experience levels and lapis lazuli the enchant cost.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -445,7 +445,7 @@ Chronos leading Excavation makes the Earthen Timekeeper.
 
 First slot. No cooldown.
 
-Temporal Echo replays Clod Hurler: a clod that hits a mob hits it again a second later, if the mob still stands.
+Passive: when a block flung by Clod Hurler (digging soft ground with a shovel near a hostile mob throws it at the mob) hits a mob, an echo hits the same mob again a moment later for a share of the damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -461,7 +461,7 @@ Temporal Echo replays Clod Hurler: a clod that hits a mob hits it again a second
 
 Second slot. No cooldown.
 
-A Second Chance rewind also puts back the soft ground you dug just before, and each block leaves your inventory as it returns.
+Passive: when Second Chance rewinds you to where you stood a few seconds ago, the dirt, sand, gravel and other soft ground you dug in those seconds is put back. Each block put back uses one of that block from your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -473,7 +473,7 @@ A Second Chance rewind also puts back the soft ground you dug just before, and e
 
 Third slot. Cooldown: 45 s.
 
-Shovel digs in grave soil can disturb a grave, and whatever rises comes up held in time, so your first hits land before it can fight back.
+Passive: digging dirt, grass, podzol or similar soil with a shovel has a small chance to raise a zombie or skeleton from a grave. It rises frozen in place for a few seconds, so you get free hits, then attacks you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -489,7 +489,7 @@ Chronos leading Golemancy makes the Clockwork Timekeeper.
 
 First slot. Cooldown: 3 min.
 
-Sneak and swap hands with a clock near your golems to run them at triple speed, for 60 s of stored chrono bottle time.
+Sneak and press swap hands with a clock in either hand to make your golems near you work faster for a while. It uses stored time from the chrono bottles you carry (bottles that store time as you carry them).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -508,7 +508,7 @@ Sneak and swap hands with a clock near your golems to run them at triple speed, 
 
 Second slot. No cooldown.
 
-A Second Chance rewind takes your nearby golems back with you in time: they return to where they stood and get back health they lost.
+Passive: when Second Chance rewinds you to where you stood a few seconds ago, your golems near you go back to where they stood then, and get back part of the health they lost since.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -525,7 +525,7 @@ A Second Chance rewind takes your nearby golems back with you in time: they retu
 
 Third slot. No cooldown.
 
-A hit that would shatter one of your golems near you leaves it at low health instead and slows its attacker, as Hourglass Guard does for you. Each golem can be saved once per cooldown.
+Passive: when damage would destroy one of your golems near you, it is left at low health and cannot be hurt for a moment, and a mob that dealt the hit is slowed. Each golem can be saved once per cooldown.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -545,7 +545,7 @@ Chronos leading Herbalism makes the Verdant Timekeeper.
 
 First slot. No cooldown.
 
-Once per in-game day, sneak and swap hands with a clock to age every crop around you one stage. The growth counts as bone meal.
+Sneak and press swap hands with a clock in either hand to grow every crop around you by one stage, once per in-game day. Crops grown this way count as bone-mealed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -563,7 +563,7 @@ Once per in-game day, sneak and swap hands with a clock to age every crop around
 
 Second slot. No cooldown.
 
-A chrono bottle spends stored time on composters, which fill, from level 2 on beehives, which come up full of honey, and from level 3 on saplings, which grow into trees.
+Right-click with a chrono bottle (the bottle that stores time as you carry it) to spend stored time: a composter fills up at once. Higher levels add beehives and bee nests, which fill with honey, and then saplings, which grow into trees.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -582,7 +582,7 @@ A chrono bottle spends stored time on composters, which fill, from level 2 on be
 
 Third slot. No cooldown.
 
-Borrowed Time's debt is paid from your food bar before your health, as Hungry Shield would. A full stomach soaks the slow pulses.
+Passive: when delayed damage from Second Chance or Borrowed Time (part of each hit you took, dealt to you over the next seconds) comes due, part of each payment comes out of your food bar instead of your health, until your food runs low.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -602,7 +602,7 @@ Chronos leading Hunter makes the Feral Timekeeper.
 
 First slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-Click a clock while one of your Stalker's Trail blood trails is live to pull that mob back to where you first struck it, once per trail. Its health stays as it is.
+Hold a clock in either hand and click while Stalker's Trail shows a blood trail (left by a mob your hit badly wounded) to teleport that mob back to where you first hit it. Each wounded mob can be pulled back only once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -617,7 +617,7 @@ Click a clock while one of your Stalker's Trail blood trails is live to pull tha
 
 Second slot. No cooldown.
 
-Aberrant Touch roots a wounded mob on your Blood Trail with fewer stacks.
+Passive: with Frozen Moment, your melee hits on a badly wounded mob add a stack, and once enough stacks build up it is rooted (stopped in place) for a moment. Stacks fade if you stop hitting it for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -637,7 +637,7 @@ Aberrant Touch roots a wounded mob on your Blood Trail with fewer stacks.
 
 Third slot. No cooldown.
 
-Overtime stretches the buffs your hunter's instincts give you when hit, so the Regeneration and Strength from a hit stay with you through the rest of the fight.
+Passive: buffs you get the moment a hit lands on you, such as Blood Frenzy's Regeneration, last even longer: on top of Time Lord's longer potion effects, they gain an extra share of that extension.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -657,7 +657,7 @@ Chronos leading Kinetics makes the Kinetic Timekeeper.
 
 First slot. No cooldown.
 
-Pocket Watch slowing no longer costs a mace its fall: you keep the height you had, and hovering adds to the smash.
+Passive: when Pocket Watch slows your fall (sneak while falling with a clock in your inventory) while you hold a mace, you keep part of the fall height you had, and each moment you hover adds more, up to a cap. Your next mace hit before landing smashes as if from that height.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -674,7 +674,7 @@ Pocket Watch slowing no longer costs a mace its fall: you keep the height you ha
 
 Second slot. No cooldown.
 
-Spear hits add extra Aberrant Touch stacks, so a spear can root a target before it reaches you.
+Passive: with Frozen Moment, each hit you land with a spear adds more than one stack to the mob, and at a few stacks it is rooted (stopped in place) for a moment. Stacks fade a few seconds after your last hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -693,7 +693,7 @@ Spear hits add extra Aberrant Touch stacks, so a spear can root a target before 
 
 Third slot. No cooldown.
 
-A mace smash inside your own Stasis Field ends the field at once, and every other mob pinned in it takes part of the smash.
+Passive: a mace smash attack (a hit while falling) on a target inside your own Frozen Moment stasis field deals a share of its damage to every other mob held in the field, then ends your fields.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -712,7 +712,7 @@ Chronos leading Nether makes the Infernal Timekeeper.
 
 First slot. No cooldown.
 
-Your Stasis Field catches ghast fireballs, blaze fireballs and wither skulls. When it ends, they fly back at whoever fired them.
+Passive: your Frozen Moment stasis field catches up to a few ghast fireballs, blaze fireballs and wither skulls that others shot into it and holds them still. When the field ends, they fly back at whoever fired them.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -728,7 +728,7 @@ Your Stasis Field catches ghast fireballs, blaze fireballs and wither skulls. Wh
 
 Second slot. No cooldown.
 
-Pocket Watch over lava lets you hang in place instead of only slowing your fall, long enough to throw a block or turn back.
+Passive: when Pocket Watch slows your fall (sneak while falling with a clock in your inventory) above lava, you stop sinking and hang in place for a moment, once per fall, so you can place a block or steer away.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -744,7 +744,7 @@ Pocket Watch over lava lets you hang in place instead of only slowing your fall,
 
 Third slot. No cooldown.
 
-In the Nether, Overtime gives Fire Resistance twice its usual extra time, and Fire Resistance from food or drink, such as Crimson Feast's, lasts longer still.
+Passive: in the Nether, every Fire Resistance you get, from potions, Hellwalker's lava walking or anything else, lasts longer than Time Lord alone makes it (Time Lord stretches beneficial effects on you).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -764,7 +764,7 @@ Chronos leading Pickaxes makes the Deep Timekeeper.
 
 First slot. No cooldown.
 
-Inside your own Stasis Field you mine with Haste. Each block you break inside keeps the field up a little longer, for one amethyst shard.
+Passive: while you stand in your Frozen Moment stasis field (thrown with an amethyst shard) holding a pickaxe, you mine with Haste. Each block you break inside adds a little time, and when the field ends that time reopens it on the same spot for one more amethyst shard, up to a cap.
 
 When the field would end, the time it earned opens again on the same spot and takes one amethyst shard from your inventory. Without a shard the field ends on time and the action bar says so. Your next Frozen Moment throw waits until 3 seconds after the added time runs out.
 
@@ -783,7 +783,7 @@ When the field would end, the time it earned opens again on the same spot and ta
 
 Second slot. No cooldown.
 
-Lava and water near the middle of your Stasis Field stop flowing until it ends, so you can cut through a lava pocket and wall it off.
+Passive: while your Frozen Moment stasis field (thrown with an amethyst shard) lasts, lava and water near its middle stop flowing, so you can mine through a lava pocket and wall it off.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -798,7 +798,7 @@ Lava and water near the middle of your Stasis Field stop flowing until it ends, 
 
 Third slot. No cooldown.
 
-Your time aura works harder on furnaces and blast furnaces that are smelting ore.
+Passive: furnaces and blast furnaces inside your time aura (Time Lord's area around you that grows crops and speeds up furnaces) cook much faster while smelting raw ore, ore blocks or ancient debris.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -819,7 +819,7 @@ Chronos leading Ranged makes the Far-Sighted Timekeeper.
 
 First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-Sneak and right click air with a clock to freeze the enemy arrows, tridents and fireballs near you. When they resume they fly back at their shooters as your own shots, with your Stormshot pierce and Hunter's Web snare.
+Sneak and right-click the air with a clock in either hand to freeze arrows, tridents and fireballs that others shot near you. When the freeze ends they fly back at their shooters as your shots, with Stormshot's piercing and Hunter's Web's caging if you have those upgrades.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -836,7 +836,7 @@ Sneak and right click air with a clock to freeze the enemy arrows, tridents and 
 
 Second slot. No cooldown.
 
-While Pocket Watch slows your fall, your bow draws faster, so you can loose a full shot on the way down.
+Passive: while Pocket Watch slows your fall (sneak while falling with a clock in your inventory), a bow you release before full draw fires as if drawn longer, up to a full draw.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -847,7 +847,7 @@ While Pocket Watch slows your fall, your bow draws faster, so you can loose a fu
 
 Third slot. No cooldown.
 
-Deja Vu learns arrows. Each repeat hit from the same shooter makes its next shots crawl as they near you, so you can step out of them.
+Passive: once a mob or player has hit you with projectiles more than once, its next shots slow down as they come close to you, more with each repeat hit, so you can step aside. Shooters are forgotten a while after their last hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -869,7 +869,7 @@ Chronos leading Rift makes the Rifted Timekeeper.
 
 First slot. Cooldown: 30 s.
 
-Within 3 to 5 s of a pearl, chorus fruit or blink, sneak and swap hands with a clock to go back to where you left, with at least the health you had there. Never into a place you cannot enter.
+Sneak and press swap hands with a clock in either hand shortly after you teleport by ender pearl, chorus fruit or Phase Step blink to go back to where you left, with at least the health you had there. It fails if that spot is protected from you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -885,7 +885,7 @@ Within 3 to 5 s of a pearl, chorus fruit or blink, sneak and swap hands with a c
 
 Second slot. No cooldown.
 
-An ender pearl you throw into your Stasis Field hangs frozen inside it until the bubble ends, then flies on. Throw now and arrive later.
+Passive: an ender pearl you throw while your Frozen Moment stasis field is open stops when it enters the field and hangs there until the field ends or a time limit runs out, then flies on, so you arrive later.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -900,7 +900,7 @@ An ender pearl you throw into your Stasis Field hangs frozen inside it until the
 
 Third slot. Cooldown: 2 min, 90 s, 1 min at levels 1, 2 and 3.
 
-Fall below the floor of the world while sneaking and Pocket Watch blinks you back to the last solid block you stood on. The End's edge stops being a death sentence.
+Passive: if you fall out of the bottom of the world while sneaking, you blink back to the last solid block you stood on, with no fall damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -919,7 +919,7 @@ Chronos leading Seaborne makes the Tidal Timekeeper.
 
 First slot. No cooldown.
 
-A Stasis Field in water stops the water: it stops flowing, mobs inside cannot swim or ride its currents, and tridents hang in place while it holds.
+Passive: when your Frozen Moment stasis field opens in water, the water inside stops for part of the field's time: it stops flowing, mobs in it cannot swim or drift, and tridents that enter hang still until it ends.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -934,7 +934,7 @@ A Stasis Field in water stops the water: it stops flowing, mobs inside cannot sw
 
 Second slot. No cooldown.
 
-Your time aura also works on the sea: kelp, seagrass and sea pickles grow near you, and from level 2 turtle eggs hatch sooner.
+Passive: kelp, seagrass and sea pickles inside your time aura (Time Lord's area around you that grows crops) may grow as if bone-mealed. At higher levels, turtle eggs in it crack toward hatching too.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -951,7 +951,7 @@ Your time aura also works on the sea: kelp, seagrass and sea pickles grow near y
 
 Third slot. No cooldown.
 
-Borrowed Time also defers part of your drowning damage. Whatever of it you still owe when you reach air is forgiven, so a long dive costs less.
+Passive: part of each drowning hit is delayed by Borrowed Time and dealt to you later in small payments. Whatever of it you still owe when your air bar is full again is forgiven, so long dives cost less health.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -971,7 +971,7 @@ Chronos leading Stealth makes the Silent Timekeeper.
 
 First slot. No cooldown.
 
-A Second Chance rewind leaves a Shadow Decoy where you stood. You stay invisible while it lasts and the hunters go for the decoy.
+Passive: when Second Chance rewinds you to where you stood a few seconds ago, a decoy (a copy of you that nearby mobs attack instead) stays at the spot you left, and you are invisible while it lasts.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -987,7 +987,7 @@ A Second Chance rewind leaves a Shadow Decoy where you stood. You stay invisible
 
 Second slot. No cooldown.
 
-While Shadowmeld or Umbral Form hides you, Borrowed Time stops collecting and your debt shrinks every second you stay hidden.
+Passive: while Umbral Form keeps you hidden (sneaking unseen makes you invisible), delayed damage from Second Chance or Borrowed Time stops landing. That damage is part of each hit you took, dealt to you over the next seconds. A share of what you owe fades every second you stay hidden.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1002,7 +1002,7 @@ While Shadowmeld or Umbral Form hides you, Borrowed Time stops collecting and yo
 
 Third slot. No cooldown.
 
-Mobs pinned in your Stasis Field have not seen you, so your hits on them carry part of Assassinate's multiplier and count as unseen for Death Mark.
+Passive: your melee hits on mobs held in your Frozen Moment stasis field (thrown with an amethyst shard) deal extra damage, as if you struck unseen. With Death Mark, such a hit also counts as one the mob did not see.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1017,7 +1017,7 @@ Chronos leading Swords makes the Bladed Timekeeper.
 
 First slot. No cooldown.
 
-Every third sword hit strikes again 1 s later as an after-image, which cannot crit or set off other effects.
+Passive: every few melee hits with a sword, the last one strikes again a moment later as an after-image, dealing a share of that hit's damage. The echo cannot crit and sets off no other on-hit effects.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1035,7 +1035,7 @@ Every third sword hit strikes again 1 s later as an after-image, which cannot cr
 
 Second slot. No cooldown.
 
-Bleed on a mob pinned in your Stasis Field is held back. Every held tick lands at once when the field lets it go.
+Passive: Witherblade bleed (magic damage your sword hits keep dealing for a few seconds) on a mob held in your Frozen Moment stasis field is held back. When the field ends, all of it lands at once, multiplied.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1050,7 +1050,7 @@ Bleed on a mob pinned in your Stasis Field is held back. Every held tick lands a
 
 Third slot. No cooldown.
 
-When Second Chance saves you, a riposte arms at once, and your next sword hit carries both Riposte Window's and Executioner's Edge's bonus.
+Passive: when Second Chance saves you from a killing blow, your next melee hit with a sword within a moment or two deals bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1067,7 +1067,7 @@ Chronos leading Taming makes the Wild Timekeeper.
 
 First slot. No cooldown.
 
-A pet that would die rewinds 4 s instead, back to where it stood with the health it had. Each pet rewinds at most once per 5 to 10 minutes.
+Passive: when one of your pets would die, it rewinds instead: it goes back to where it stood a few seconds ago, with the health it had then. Each pet can rewind once per cooldown.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1083,7 +1083,7 @@ A pet that would die rewinds 4 s instead, back to where it stood with the health
 
 Second slot. No cooldown.
 
-Your pets move freely inside your Stasis Field and bite the mobs it pins harder.
+Passive: your pets deal extra damage to mobs held in your Frozen Moment stasis field (thrown with an amethyst shard, it slows mobs to a crawl). The field never slows your pets, so they can fight inside it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1098,7 +1098,7 @@ Your pets move freely inside your Stasis Field and bite the mobs it pins harder.
 
 Third slot. No cooldown.
 
-Right-click your pet with a chrono bottle to spend stored time healing it.
+Right-click a hurt pet with a chrono bottle (the bottle that stores time as you carry it) in your main hand to spend stored time healing it, as much as the bottle can pay for.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1117,7 +1117,7 @@ Chronos leading TragOul makes the Sanguine Timekeeper.
 
 First slot. No cooldown.
 
-A Second Chance rewind replays the kills you made just before it: each corpse's Corpse Explosion goes off again where it fell, the moment you return.
+Passive: when Second Chance rewinds you to where you stood a few seconds ago, each mob you killed in the seconds before bursts again where it fell, damaging hostile mobs around it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1134,7 +1134,7 @@ A Second Chance rewind replays the kills you made just before it: each corpse's 
 
 Second slot. No cooldown.
 
-Mobs pinned in your Stasis Field are drained into your health every second, from anywhere inside the bubble.
+Passive: every second while your Frozen Moment stasis field (thrown with an amethyst shard) lasts, a few mobs held inside it lose health and you gain the same amount.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1146,7 +1146,7 @@ Mobs pinned in your Stasis Field are drained into your health every second, from
 
 Third slot. No cooldown.
 
-After Last Rites saves you, Deja Vu holds on to the hit that nearly killed you. That kind of damage hurts you far less for a while.
+Passive: when Deathless saves you from a killing blow, damage of the same kind as that blow (fire, falling, a mob's attack and so on) hurts you much less for a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1166,7 +1166,7 @@ Chronos leading Unarmed makes the Iron-Fisted Timekeeper.
 
 First slot. Cooldown: 20 s.
 
-Sneak and click a clock to stop your Unbroken Combo's clock: the stacks hold with no grace timer, so you can walk to the next mob without losing them.
+Sneak and click with a clock in either hand while you have Unbroken Combo stacks (each hit without a weapon adds one) to hold the combo: its stacks do not time out for a few seconds while you walk to the next target.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1181,7 +1181,7 @@ Sneak and click a clock to stop your Unbroken Combo's clock: the stacks hold wit
 
 Second slot. No cooldown.
 
-A Second Chance rewind while you hold a mob in Seismic Throw's grab takes the mob back with you. Drag a creeper to where you were a few seconds ago, then throw it.
+Passive: when Second Chance rewinds you to where you stood a few seconds ago while you hold a mob or player in Seismic Throw's grab (sneak and punch with empty hands), it comes with you and lands in front of you. Targets much bigger than you stay behind.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1196,7 +1196,7 @@ A Second Chance rewind while you hold a mob in Seismic Throw's grab takes the mo
 
 Third slot. No cooldown.
 
-Each bare hand punch you land while you owe Borrowed Time debt pays some of it off. Keep swinging and the bill shrinks.
+Passive: while you owe delayed damage from Second Chance or Borrowed Time (part of each hit you took, dealt to you over the next seconds), each punch you land with an empty main hand clears some of it.
 
 | Key | Default | What it does |
 |---|---|---|

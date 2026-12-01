@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Axes"
 description: "The abilities of every mutation Axes leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -23,7 +23,7 @@ Axes leading Agility makes the Fleet Reaver.
 
 First slot. No cooldown.
 
-Axe Ground Smash takes in the speed you brought to it. A smash landed out of a sprint or a high jump deals more damage and throws mobs forward along your run.
+Jump, then sneak in midair with an axe and land still sneaking for an Axe Ground Smash that damages and knocks back everything around you. Landing out of a sprint or a long fall makes it hit harder and throws everything it hits forward along your run.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -43,7 +43,7 @@ Axe Ground Smash takes in the speed you brought to it. A smash landed out of a s
 
 Second slot. Cooldown: 14 s, 11 s, 8 s at levels 1, 2 and 3.
 
-A Throwing Axe that sticks in a block pulls you to it like an Air Dash and spends one dash charge in the air. You land with the axe back in your hand.
+Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) hits a block within range, you are pulled to that spot and the axe drops into your hand.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -61,7 +61,7 @@ A Throwing Axe that sticks in a block pulls you to it like an Air Dash and spend
 
 Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
 
-Striking a creature that already carries 3 Sunder stacks puts you at Wind Up's top speed at once, so you can stay on what you cracked open.
+Passive: when your axe hits a target that already carries several shred stacks from Sundering Cleave, you gain Speed and start sprinting for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -78,7 +78,7 @@ Axes leading Architect makes the Stonewrought Reaver.
 
 First slot. No cooldown.
 
-Logs felled by Timberfall drop stripped; from level 2 your felled-logs choice cuts them into 4 planks each instead.
+Passive: the logs a Timberfall felling drops (sneak and break a log with an axe) come out stripped, up to a cap per tree. From level 2 you can choose to get them as planks instead, four planks for each log.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -96,7 +96,7 @@ Logs felled by Timberfall drop stripped; from level 2 your felled-logs choice cu
 
 Second slot. No cooldown.
 
-Throw an axe into one of your own recent placements and it breaks that block and the matching blocks touching it, handing them back as Mason's Eraser does.
+Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) hits a block you placed in the last few minutes, that block and up to a few matching blocks you placed touching it break and go back into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -111,7 +111,7 @@ Throw an axe into one of your own recent placements and it breaks that block and
 
 Third slot. No cooldown.
 
-A tree Timberfall fells beside a drop or over water lays its logs down across the gap, away from you. The bridge counts as your placements, so a Wrecking Throw picks it up.
+Passive: when you fell a tree with Timberfall (sneak and break a log with an axe) at the edge of a drop or water, its logs are laid as a straight bridge across the gap, away from you. Each bridge block uses one felled log from your inventory, and Wrecking Throw can take the bridge back.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -131,7 +131,7 @@ Axes leading Blocking makes the Shielded Reaver.
 
 First slot. No cooldown.
 
-With a shield in your off hand, every axe hit adds a Counter Guard stack. A Ground Smash spends all your stacks and adds damage per stack to each creature it launches.
+Hit with an axe while a shield is in your off hand to add guard stacks, up to a cap, which fade a while after the last one. Jump, then sneak in midair with an axe and land still sneaking for an Axe Ground Smash: it damages and knocks back everything around you and spends every stack for extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -147,7 +147,7 @@ With a shield in your off hand, every axe hit adds a Counter Guard stack. A Grou
 
 Second slot. No cooldown.
 
-While you have Bark Hide stacks, blocked hits eat bark instead of your shield's durability, and the spent bark mends your shield a little.
+Passive: while you carry Bark Hide stacks, hits you block with a shield cost the shield no durability. Every few blocked hits use up one bark stack instead, and that stack mends the shield a little.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -159,7 +159,7 @@ While you have Bark Hide stacks, blocked hits eat bark instead of your shield's 
 
 Third slot. No cooldown.
 
-A thrown axe that hits a creature bounces back toward you. Raise your shield as it arrives to catch it in hand, which also adds a Counter Guard stack and cuts the throw cooldown.
+Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) hits a target close to you, it flies back to you. Raise your shield as it arrives to catch it for a guard stack, which Axe and Board's smash spends. A catch also cuts the cooldown before your next throw.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -181,7 +181,7 @@ Axes leading Brewing makes the Distilled Reaver.
 
 First slot. No cooldown.
 
-A Throwing Axe thrown with a splash or lingering potion in your off hand carries it and breaks it where the axe hits. One potion per throw.
+Hold a splash or lingering potion in your off hand and left-click the air with an axe to throw it with Worldsplitter. The axe takes one potion along and breaks it where it hits. Extra effects added to a potion, such as those of mixed brews, last only part of their time at lower levels.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -198,7 +198,7 @@ A Throwing Axe thrown with a splash or lingering potion in your off hand carries
 
 Second slot. No cooldown.
 
-Chop logs with an empty glass bottle in your off hand and the bottle slowly fills with sap. When it is full it becomes a Bottled Absorption potion.
+Break logs with an axe while holding an empty glass bottle in your off hand. Every few logs, one bottle fills with sap and becomes a Bottled Absorption potion, which gives Absorption when you drink it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -214,7 +214,7 @@ Chop logs with an empty glass bottle in your off hand and the bottle slowly fill
 
 Third slot. No cooldown.
 
-Sunder also wears down the target's good potion effects, so a witch or a buffed player loses them faster. At full Sunder stacks one effect is cleared.
+Passive: your axe hits on a target carrying shred stacks from Sundering Cleave cut the remaining time of its beneficial potion effects. From level 2, a hit on a target at the shred cap also removes its longest beneficial effect.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -234,7 +234,7 @@ Axes leading Chronos makes the Timeless Reaver.
 
 First slot. Cooldown: 14 s, 12 s, 10 s at levels 1, 2 and 3.
 
-Everything Axe Ground Smash launches hangs frozen at the top of its arc, as if caught in a Stasis Field, so you can cleave it before it falls.
+Jump, then sneak in midair with an axe and land still sneaking for an Axe Ground Smash that damages and knocks back everything around you. Everything it hits then freezes in midair near the top of its flight for a moment, so you can strike it again before it falls.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -250,7 +250,7 @@ Everything Axe Ground Smash launches hangs frozen at the top of its arc, as if c
 
 Second slot. No cooldown.
 
-A thrown axe lands several Aberrant Touch stacks at once, enough to root a target with a second throw.
+Passive: each time an axe you throw with Worldsplitter (left-click the air with an axe) hits a mob or player, it adds a few slow stacks, each one level of Slowness, which fade a few seconds after the last hit. At enough stacks the target is rooted (stopped in place) for a moment and the stacks reset.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -270,7 +270,7 @@ A thrown axe lands several Aberrant Touch stacks at once, enough to root a targe
 
 Third slot. Cooldown: 20 s.
 
-A hit that breaks your last Bark Hide stack defers part of the rest of that hit as Borrowed Time debt, paid back slowly.
+Passive: when a hit breaks your last Bark Hide stack, part of the damage left after the absorption is delayed and dealt to you a little at a time over the next few seconds instead.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -290,7 +290,7 @@ Axes leading Crafting makes the Forged Reaver.
 
 First slot. No cooldown.
 
-Once Sunder is at its cap on an armored mob, your axe hits can knock a piece of armor off and split it into materials on the ground. Players never lose armor this way.
+Passive: once Sundering Cleave's shred stacks (armor-lowering stacks your axe hits add) reach their cap on an armored mob, each further axe hit may knock a piece of armor off it. The piece breaks into its crafting materials on the ground, or drops whole. Players never lose armor this way.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -305,7 +305,7 @@ Once Sunder is at its cap on an armored mob, your axe hits can knock a piece of 
 
 Second slot. No cooldown.
 
-Logs a Timberfall swing fells go into your inventory as planks, four to a log, and some come with sticks.
+Passive: every log a Timberfall swing fells (sneak and break a log with an axe to fell the whole tree) comes to your inventory as planks of its wood instead. Some logs also add a few sticks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -322,7 +322,7 @@ Logs a Timberfall swing fells go into your inventory as planks, four to a log, a
 
 Third slot. No cooldown.
 
-An axe you combine from two axes in a crafting grid, as Tinkerer does, holds more Sunder: past the cap its hits add extra stacks, and the mark stays on that axe.
+Combine two axes of the same kind into one, the vanilla repair craft, and the new axe is marked. Once a target has as many shred stacks as Sundering Cleave allows, hits with a marked axe add a few extra stacks that lower its armor further and fade a few seconds after your last hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -342,7 +342,7 @@ Axes leading Discovery makes the Wayfaring Reaver.
 
 First slot. Cooldown: 30 s, 20 s, 15 s at levels 1, 2 and 3.
 
-Felling a tree with Timberfall opens the view: chests and spawners near the stump glow for you for a few seconds.
+Passive: when you fell a tree with Timberfall (sneak and break a log with an axe), up to a few chests and spawners near the stump glow for you for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -359,7 +359,7 @@ Felling a tree with Timberfall opens the view: chests and spawners near the stum
 
 Second slot. No cooldown.
 
-A Throwing Axe that hits a creature reads it for you: its health, armor and where it is stay on your screen after you look away.
+Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) hits a mob or player within range, your action bar tracks it for a few seconds: its health, its armor, and how far away it is and in which direction.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -376,7 +376,7 @@ A Throwing Axe that hits a creature reads it for you: its health, armor and wher
 
 Third slot. No cooldown.
 
-Logs and leaves around you count as hard ground, as for World Armor, so a thick forest gives you armor the way a cave does.
+Passive: logs and leaves around you give you bonus armor, more the thicker the trees, up to a cap. The bonus updates every couple of seconds while you move.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -398,7 +398,7 @@ Axes leading Enchanting makes the Runic Reaver.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Throw your axe with an enchanted book in your off hand and that throw carries the book's weapon enchantments, such as Fire Aspect, Knockback or Looting. The book is not used up but needs a rest between throws.
+Hold an enchanted book in your off hand and left-click the air with an axe to throw it with Worldsplitter. The throw carries up to a few of the book's weapon enchantments (Sharpness, Smite, Bane of Arthropods, Fire Aspect, Knockback, Looting) to what it hits. The book is not used up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -414,7 +414,7 @@ Throw your axe with an enchanted book in your off hand and that throw carries th
 
 Second slot. No cooldown.
 
-Each Sunder stack you put on a target also weakens the Protection on its armor by one level while the stack lasts. Enchanted gear stops being a wall against your axe.
+Passive: your axe hits ignore one level of Protection on the target's armor for each shred stack Sundering Cleave has put on it (armor-lowering stacks from axe hits), up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -430,12 +430,12 @@ Each Sunder stack you put on a target also weakens the Protection on its armor b
 
 Third slot. No cooldown.
 
-Mark your axe with Soul Link and a thrown axe that misses flies back to your hand after a moment instead of lying where it fell.
+Passive: when a Worldsplitter throw (left-click the air with an axe) would break an axe you linked with Soulforged (sneak and right-click an anvil holding it), the axe survives with one durability left. It comes back to your hand after a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `returnMillisByLevel` | `4000, 3000, 2000` | How long before the axe comes back at levels 1, 2 and 3, in milliseconds. |
+| `returnMillisByLevel` | `4000, 3000, 2000` | How long before the saved axe comes back at levels 1, 2 and 3, in milliseconds. |
 
 ## Excavation
 
@@ -449,7 +449,7 @@ Axes leading Excavation makes the Earthen Reaver.
 
 First slot. No cooldown.
 
-Felling a tree with Timberfall tears up the dirt and roots under the stump into your inventory. Each felled tree rolls Treasure Hunter once on the soil it lifted.
+Passive: when you fell a tree with Timberfall (sneak and break a log with an axe), the soft ground under the stump is dug up into your inventory, a block or more deep. Each time, you also have a chance at one of Gravekeeper's treasures, such as flint, a pottery sherd or an emerald.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -466,7 +466,7 @@ Felling a tree with Timberfall tears up the dirt and roots under the stump into 
 
 Second slot. No cooldown.
 
-A Ground Smash that lands on dirt, grass, sand or mud sinks the creatures it hits into the soft ground. They come down stuck in place for a moment, and Soft Fall takes the edge off your own landing.
+Jump, then sneak in midair with an axe and land still sneaking for an Axe Ground Smash that damages and knocks back everything around you. On soft ground such as dirt, sand or mud, everything it hits is driven down and rooted (stopped in place) for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -484,7 +484,7 @@ A Ground Smash that lands on dirt, grass, sand or mud sinks the creatures it hit
 
 Third slot. No cooldown.
 
-Your axe digs dirt, grass and podzol as a shovel would, and what it breaks goes into your inventory, so clearing a forest floor needs no tool swap.
+Passive: your axe digs dirt, grass, podzol, mycelium and mud at a share of the speed of a shovel of the same material, and what it digs goes straight into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -505,7 +505,7 @@ Axes leading Golemancy makes the Clockwork Reaver.
 
 First slot. No cooldown.
 
-An Axe Ground Smash makes your golems nearby slam the ground with you, damaging and launching the mobs around each of them for part of your smash's damage.
+Jump, then sneak in midair with an axe and land still sneaking for an Axe Ground Smash that damages and knocks back everything around you. Up to a few of your golems nearby slam the ground with you, hitting what stands around each of them for a share of your smash.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -523,7 +523,7 @@ An Axe Ground Smash makes your golems nearby slam the ground with you, damaging 
 
 Second slot. No cooldown.
 
-Logs and leaves that do not fit in your inventory go to your nearest Gatherer golem instead of the ground, and it carries them home.
+Passive: when logs or leaves you break with an axe drop more than your inventory can hold, the extra items land at your nearest Gatherer golem (a golem with a Gatherer core) instead of at your feet.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -538,7 +538,7 @@ Logs and leaves that do not fit in your inventory go to your nearest Gatherer go
 
 Third slot. No cooldown.
 
-Each log you chop while Bark Hide is up also gives your nearest golem absorption, so a long chop with your golems around leaves them padded for the next fight.
+Passive: each log you break with an axe gives your nearest golem some absorption, up to a cap. It wears off as the golem takes hits, or a while after your last log.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -556,7 +556,7 @@ Axes leading Herbalism makes the Verdant Reaver.
 
 First slot. No cooldown.
 
-Every natural tree Timberfall fells replants itself from a sapling you carry, and the saplings around it grow one stage.
+Passive: when you fell a tree with Timberfall (sneak and break a log with an axe), a sapling of its wood from your inventory is planted where the trunk stood. Up to a few young saplings nearby also grow one stage, a step closer to becoming trees.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -576,7 +576,7 @@ Every natural tree Timberfall fells replants itself from a sapling you carry, an
 
 Second slot. No cooldown.
 
-Leaves your axe chains through are composted on the spot into bone meal for you.
+Passive: every few leaf blocks you break with an axe, including the canopy a Timberfall felling clears, add one bone meal to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -591,7 +591,7 @@ Leaves your axe chains through are composted on the spot into bone meal for you.
 
 Third slot. No cooldown.
 
-Cleave's cone also harvests ripe sweet berries, glow berries and cocoa it passes through and replants them, as Harvest and Replant does.
+Left-click with an axe to pick the ripe sweet berries, cocoa pods and glow berries in a wide arc in front of you, up to a few plants per swing. The harvest goes into your inventory and the plants stay to grow again.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -612,7 +612,7 @@ Axes leading Hunter makes the Feral Reaver.
 
 First slot. No cooldown.
 
-A Throwing Axe hit starts Blood Trail on the mob at any health, and your next axe hit on it soon after lands with Predator Focus ramped up.
+Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) hits a mob, it leaves a blood trail only you can see, at any health, as with Stalker's Trail. Your next axe hit on that mob within a few seconds deals bonus damage, as if Apex Predator's hit stacks were already built up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -629,7 +629,7 @@ A Throwing Axe hit starts Blood Trail on the mob at any health, and your next ax
 
 Second slot. No cooldown.
 
-An Axe Ground Smash landed while Hunter's Heights is on you reaches wider and hits harder.
+Jump, then sneak in midair with an axe and land still sneaking for an Axe Ground Smash that damages and knocks back everything around you. While Hunter's Heights is on you (the Jump Boost you get when you take a hit), the smash reaches wider and hits harder.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -645,7 +645,7 @@ An Axe Ground Smash landed while Hunter's Heights is on you reaches wider and hi
 
 Third slot. No cooldown.
 
-Cleave's side hits on a mob below half health start a Blood Trail on it, and cleaved mobs already on a trail take extra damage.
+Passive: when Sundering Cleave's arc (the side targets each axe hit also strikes) catches a target at or below half health, it starts a blood trail on it, as Stalker's Trail does. Later arc hits on a target this has trailed deal extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -664,7 +664,7 @@ Axes leading Kinetics makes the Kinetic Reaver.
 
 First slot. No cooldown.
 
-A Throwing Axe that hits a block bounces once toward the nearest creature, and that hit throws it as Windburst does.
+Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) hits a block, the nearest mob or player near that spot takes part of the axe's damage and is thrown up and away from the impact.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -683,7 +683,7 @@ A Throwing Axe that hits a block bounces once toward the nearest creature, and t
 
 Second slot. No cooldown.
 
-With an axe in hand, holding sneak while falling dives like Meteor Cadence, and the Axe Ground Smash that ends the dive lands wider and harder for every block fallen.
+Jump or drop, then hold sneak in midair with an axe in your main hand to dive faster. Land still sneaking for an Axe Ground Smash that damages and knocks back everything around you, reaching wider and hitting harder for every block you fell.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -703,7 +703,7 @@ With an axe in hand, holding sneak while falling dives like Meteor Cadence, and 
 
 Third slot. No cooldown.
 
-Each Bark Hide stack you carry makes you harder to move, as Heavy Frame does. A woodsman full of bark holds his ground.
+Passive: each Bark Hide stack you carry (two hearts of absorption from breaking logs with an axe) adds knockback resistance, up to a cap. It refreshes each time you break a log with an axe or take a hit, and lasts a while after.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -724,7 +724,7 @@ Axes leading Nether makes the Infernal Reaver.
 
 First slot. No cooldown.
 
-A sneaking Timberfall swing at a crimson or warped stem fells the whole fungus: stems, wart blocks, shroomlights and vines. Stems add Bark Hide absorption and stack Fire Resistance up to a cap.
+Sneak and break a crimson or warped stem with an axe to fell the whole huge fungus: its stems, wart blocks, shroomlights and vines. Each stem felled adds a Bark Hide stack (two hearts of absorption) and some Fire Resistance, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -742,7 +742,7 @@ A sneaking Timberfall swing at a crimson or warped stem fells the whole fungus: 
 
 Second slot. No cooldown.
 
-A Ground Smash on netherrack, soul sand or basalt throws up ash and embers. Mobs it launches catch fire, and off soul sand they are slowed when they land.
+Jump, then sneak in midair with an axe and land still sneaking for an Axe Ground Smash that damages and knocks back everything around you. On Nether ground such as netherrack, basalt or soul soil, everything it reaches also catches fire, and on soul sand it is slowed as well.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -760,7 +760,7 @@ A Ground Smash on netherrack, soul sand or basalt throws up ash and embers. Mobs
 
 Third slot. No cooldown.
 
-While you hold Bark Hide absorption, burning no longer eats it, and Ghast Ward's cut on fireballs and blasts is stronger.
+Passive: while you carry Bark Hide stacks, fire and burning hurt your health directly instead of wearing down your bark absorption. Explosions and fireballs also deal less damage to you, on top of Brimstone's cut.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -781,7 +781,7 @@ Axes leading Pickaxes makes the Deep Reaver.
 
 First slot. No cooldown.
 
-A Ground Smash that lands on stone, deepslate or ore cracks the floor around you into your inventory, ore smelted as Autosmelt does. Each block it breaks adds a little damage to the launch.
+Jump, then sneak in midair with an axe and land still sneaking for an Axe Ground Smash that damages and knocks back everything around you. Landing on stone or ore also breaks the floor around your feet into your inventory, with raw ore smelted, and each block broken adds damage to the smash.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -798,7 +798,7 @@ A Ground Smash that lands on stone, deepslate or ore cracks the floor around you
 
 Second slot. No cooldown.
 
-A thrown axe that strikes an ore block splits it out of the wall into your inventory, smelted as Autosmelt does, and from level 2 it follows the vein a short way.
+Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) hits an ore block, the ore breaks into your inventory with raw metal smelted, and from level 2 more of the vein breaks too. An axe of too low a material breaks the ore with no drops.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -813,7 +813,7 @@ A thrown axe that strikes an ore block splits it out of the wall into your inven
 
 Third slot. No cooldown.
 
-A Cleave that catches two or more creatures adds a Stone Skin stack, so a crowd hardens you as much as a stretch of rock would.
+Passive: when one axe hit and Sundering Cleave's arc together strike two or more targets, you gain a hardening stack, up to a cap. Every few stacks raise your Resistance by one level, and the stacks fade a while after your last such swing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -836,7 +836,7 @@ Axes leading Ranged makes the Far-Sighted Reaver.
 
 First slot. No cooldown.
 
-A Throwing Axe flies at your Force Shot speed, and Arrow Recovery puts it back in your hand when it hits. From level 2 it pierces like your arrows, and at level 3 it bounces once off a block like Ricochet Bolt.
+Passive: axes you throw with Worldsplitter (left-click the air with an axe) fly faster. From level 2, an axe that hits a target also strikes the next target just behind it, and from level 3, one that hits a block strikes the nearest target near that spot, each for part of the axe's damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -857,7 +857,7 @@ A Throwing Axe flies at your Force Shot speed, and Arrow Recovery puts it back i
 
 Second slot. No cooldown.
 
-Throwing an axe in midair pushes you backward as Lunge Shot does, so a jump and throw doubles as a retreat.
+Passive: throwing an axe with Worldsplitter (left-click the air with an axe) while you are in midair pushes you backward, away from where you look, so a jump and throw also gets you out of reach.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -873,7 +873,7 @@ Throwing an axe in midair pushes you backward as Lunge Shot does, so a jump and 
 
 Third slot. No cooldown.
 
-An axe hit on a floating mob ends its Levitation and slams it down, dealing damage when it lands.
+Passive: when your axe hits a mob or player that has Levitation, such as one caged by a Hunter's Web Snare Arrow, the Levitation ends and the target is slammed to the ground, taking damage when it lands.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -894,7 +894,7 @@ Axes leading Rift makes the Rifted Reaver.
 
 First slot. No cooldown.
 
-A thrown axe comes back to your hand through the void when it hits, and a creature it struck is dragged toward you.
+Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) hits a mob or player not too far from you, the target is dragged a few blocks toward you and the axe drops straight into your hand.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -912,7 +912,7 @@ A thrown axe comes back to your hand through the void when it hits, and a creatu
 
 Second slot. Cooldown: 2 s, 1.5 s, 1 s at levels 1, 2 and 3.
 
-Axe Chop reaches through the void: right click a log column you are looking at from a distance and its top log comes off and lands in your inventory.
+Right-click the air with an axe while looking at a log beyond arm's reach to break the top log of that trunk from where you stand. The log drops straight into your inventory and costs one point of axe durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -928,7 +928,7 @@ Axe Chop reaches through the void: right click a log column you are looking at f
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A Shield Splitter hit on a blocking enemy blinks it backward through the void, breaking its footing.
+Passive: when your axe hits a mob or player that is blocking with a shield, the target is teleported a few blocks straight back, away from you, to the farthest safe spot in that line.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -947,7 +947,7 @@ Axes leading Seaborne makes the Tidal Reaver.
 
 First slot. No cooldown.
 
-A Throwing Axe flies back to your hand after it hits, as a Loyalty trident does, and faster while you are wet. From level 2, in rain, Storm Strike calls lightning where it lands.
+Passive: an axe you throw with Worldsplitter (left-click the air with an axe) flies back to your hand after it lands, faster while you are in water or rain. From level 2, an axe that lands in the rain calls lightning there, and a target it hit takes lightning damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -961,7 +961,7 @@ A Throwing Axe flies back to your hand after it hits, as a Loyalty trident does,
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-A Hydro Jet with an axe in hand makes your next axe hit cleave all the way around you.
+Sneak while swimming with an axe in your main hand to jet forward with Maelstrom. Your next axe hit within a moment also strikes every mob around you, not only those in front, for a share of the hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -980,7 +980,7 @@ A Hydro Jet with an axe in hand makes your next axe hit cleave all the way aroun
 
 Third slot. No cooldown.
 
-Logs you chop in the rain or standing in water feed Tidal Ward, even during its pause after a hit, up to the ward's cap.
+Passive: each log you break with an axe while in water or rain adds absorption to Leviathan's tidal ward (absorption you build while wet), up to its cap. This works even in the pause after you take a hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -999,7 +999,7 @@ Axes leading Stealth makes the Silent Reaver.
 
 First slot. No cooldown.
 
-A Throwing Axe that hits a creature that cannot see you lands Assassinate damage. From level 2, if it kills, the axe comes straight back to your hand with its throw cooldown cleared.
+Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) hits a mob that is not hunting you and is facing away or cannot see you, it deals bonus damage, as an unseen strike. At higher levels, if that mob dies, the axe comes straight back to your hand, ready to throw again.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1017,7 +1017,7 @@ A Throwing Axe that hits a creature that cannot see you lands Assassinate damage
 
 Second slot. Cooldown: 20 s, 15 s, 12 s at levels 1, 2 and 3.
 
-Sneak-breaking leaves with an axe drops a curtain of leaves around you. You are hidden as inside a Smoke Pellet cloud, with no gunpowder spent.
+Sneak and break leaves with an axe to hide behind falling leaves: you turn invisible for a few seconds, mobs chasing you lose track of you, and no mob can target you until it ends.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1032,7 +1032,7 @@ Sneak-breaking leaves with an axe drops a curtain of leaves around you. You are 
 
 Third slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
 
-When a mob spots you while you hold an axe, a Throwing Axe at it within 2 seconds throws splinters in its eyes. It goes blind and you slip into Shadowmeld at once.
+When a mob starts targeting you while you hold an axe, hit it within a moment with an axe you throw with Worldsplitter (left-click the air with an axe). It is blinded, and you turn invisible and nearby mobs lose track of you for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1054,7 +1054,7 @@ Axes leading Swords makes the Bladed Reaver.
 
 First slot. No cooldown.
 
-Mobs caught in your axe's Cleave cone start a Bloody Blade bleed, so one wide swing opens up a group. The extra bleeds are weaker than a sword's own.
+Passive: when your axe hits a target, up to a few of the side targets Sundering Cleave's arc also strikes start to bleed, taking small hits of damage for a few seconds. The bleed is weaker than a sword's Witherblade bleed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1072,7 +1072,7 @@ Mobs caught in your axe's Cleave cone start a Bloody Blade bleed, so one wide sw
 
 Second slot. No cooldown.
 
-Riposte Window arms for your axe as well as your sword. The first axe hit inside the window gets the riposte bonus and puts Sunder stacks on the target.
+Block a hit with a raised shield to arm Riposte Window, a short window for a counterattack. Your first axe hit inside that window deals Riposte Window's bonus damage and adds a few shred stacks from Sundering Cleave to the target.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1087,7 +1087,7 @@ Riposte Window arms for your axe as well as your sword. The first axe hit inside
 
 Third slot. No cooldown.
 
-Axe hits build Blade Flow stacks, at a smaller step than a sword's, so a long axe fight speeds up instead of staying slow.
+Passive: each axe hit adds a stack of attack speed, up to a cap. The stacks reset when you go a few seconds without an axe hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1108,7 +1108,7 @@ Axes leading Taming makes the Wild Reaver.
 
 First slot. No cooldown.
 
-Your nearest idle wolf runs to a thrown axe and brings it back to you. A creature the axe hit is marked for your pets as with Alpha's Command, with no bone spent.
+Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) hits a mob or player, your pets nearby attack it and it glows for a few seconds. If an idle wolf of yours is near, it runs to fetch the axe, which reaches your hand when the wolf's trip ends.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1127,7 +1127,7 @@ Your nearest idle wolf runs to a thrown axe and brings it back to you. A creatur
 
 Second slot. No cooldown.
 
-Creatures your Ground Smash launches are fair game: pets within reach leap and bite them while they are in the air, with Tame Damage added to the bite.
+Jump, then sneak in midair with an axe and land still sneaking for an Axe Ground Smash that damages and knocks back everything around you. Each of your pets nearby then leaps at a different target the smash hit and bites it for extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1147,7 +1147,7 @@ Creatures your Ground Smash launches are fair game: pets within reach leap and b
 
 Third slot. No cooldown.
 
-Felling logs with your axe also coats your nearest pet in bark. It gets Bark Hide's absorption, which it loses as it takes hits.
+Passive: every few logs you break with an axe give your nearest pet two hearts of absorption, up to a cap. It wears off as the pet takes hits, or a while after your last log.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1169,7 +1169,7 @@ Axes leading TragOul makes the Sanguine Reaver.
 
 First slot. No cooldown.
 
-Each extra mob a Cleave swing hits heals you a little. A Cleave kill can fire a Corpse Lance from that body without waiting on the lance cooldown.
+Passive: each extra target Sundering Cleave's arc strikes heals you a little, up to a cap per swing. When an arc target dies right after, a blood lance from its body hits the nearest hostile mob nearby, once per short cooldown.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1190,7 +1190,7 @@ Each extra mob a Cleave swing hits heals you a little. A Cleave kill can fire a 
 
 Second slot. No cooldown.
 
-Kill with a Throwing Axe and it bounces off the corpse at the nearest other hostile mob for half damage.
+Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) kills its target, it bounces off the body into the nearest hostile mob nearby for part of its damage. At higher levels a bounce that kills can bounce again.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1209,7 +1209,7 @@ Kill with a Throwing Axe and it bounces off the corpse at the nearest other host
 
 Third slot. No cooldown.
 
-With no bones in your inventory, Marrow Armor can spend a Bark Hide stack instead and take part of a heavy hit with it.
+Passive: when a heavy hit lands on you and you carry no bones for Deathless to spend, one of your Bark Hide stacks is used up instead and takes part of the hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1229,7 +1229,7 @@ Axes leading Unarmed makes the Iron-Fisted Reaver.
 
 First slot. No cooldown.
 
-Cleave's side hits shove each creature back and up the way Shockwave Clap does, and the main target can lose its weapon as from Disarm.
+Passive: when your axe hits a target, every side target Sundering Cleave's arc strikes is shoved back and up. A mob you hit directly may also drop the item in its main hand.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1247,7 +1247,7 @@ Cleave's side hits shove each creature back and up the way Shockwave Clap does, 
 
 Second slot. No cooldown.
 
-For a few seconds after you throw your axe, your bare hand hits add Sunder stacks as axe hits do.
+Passive: for a few seconds after you throw an axe with Worldsplitter (left-click the air with an axe), your punches with an empty main hand add Sundering Cleave shred stacks, as axe hits do. An axe that comes back in that time goes to a free inventory slot, leaving your hand empty.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1262,7 +1262,7 @@ For a few seconds after you throw your axe, your bare hand hits add Sunder stack
 
 Third slot. No cooldown.
 
-Each Bark Hide stack you carry hardens your fists, adding bare hand damage.
+Passive: each Bark Hide stack you carry (two hearts of absorption from breaking logs with an axe) adds damage to your punches with an empty main hand.
 
 | Key | Default | What it does |
 |---|---|---|

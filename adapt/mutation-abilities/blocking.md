@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Blocking"
 description: "The abilities of every mutation Blocking leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -23,7 +23,7 @@ Blocking leading Agility makes the Fleet Bulwark.
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A hit your raised shield stops springs you back, the way Kip-Up does after a hit. Sprint soon after and Wind Up starts at full speed.
+Passive: a hit your raised shield blocks springs you a few blocks back, away from the attacker. Start sprinting within a few seconds after and you get Speed for a short while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -43,7 +43,7 @@ A hit your raised shield stops springs you back, the way Kip-Up does after a hit
 
 Second slot. No cooldown.
 
-A raised shield no longer slows you to a crawl. You walk at a steady pace behind it and still step up single blocks the way Vault clears fences.
+Passive: while your shield is raised you walk at a steady pace instead of a crawl, and you step up full blocks without jumping.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -59,7 +59,7 @@ A raised shield no longer slows you to a crawl. You walk at a steady pace behind
 
 Third slot. Cooldown: 20 s, 15 s, 12 s at levels 1, 2 and 3.
 
-Sneak while blocking and facing an ally who is in reach, and you dash to their side to cover them with Interpose. A running start carries you farther.
+Raise your shield, face another player within reach and start sneaking to dash to their side, stopping just short of them. The dash carries farther if you were sprinting.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -83,7 +83,7 @@ Blocking leading Architect makes the Stonewrought Bulwark.
 
 First slot. No cooldown.
 
-Hold Bastion Stance with a block stack in your main hand and a wall of that block rises in front of you, stopping shots and mobs. It folds back into your stack when the stance drops.
+Sneak while blocking with a shield and a stack of blocks in your main hand, and a wall of those blocks rises just in front of you, using blocks from the stack. It cannot be broken. When you stop, it folds back into your inventory and needs a rest before it rises again.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -101,7 +101,7 @@ Hold Bastion Stance with a block stack in your main hand and a wall of that bloc
 
 Second slot. No cooldown.
 
-A Bulwark Bash that drives a mob into a block you placed pins it against the wall, stunned, and deals extra damage.
+Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) on a target with a block you placed right behind it. The bash deals extra damage and pins the target to the wall, stunned (stopped in place and weakened) for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -117,7 +117,7 @@ A Bulwark Bash that drives a mob into a block you placed pins it against the wal
 
 Third slot. No cooldown.
 
-Standing within 2 blocks of a wall you built, you hold more Counter Guard stacks, and a blocked shot gives two stacks instead of one.
+Each hit your shield blocks stores a counter stack, and a parry (raising your shield just before a hit lands, facing the attacker) spends them all to strike the attacker back. While you stand next to a few blocks you placed, you can hold extra stacks, and each blocked shot stores two.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -138,7 +138,7 @@ Blocking leading Axes makes the Cleaving Bulwark.
 
 First slot. No cooldown.
 
-A hit you block while holding an axe strips armor from the attacker as a Sunder stack. A Perfect Guard parry with an axe in hand also knocks the attacker's shield out for a few seconds.
+Hold an axe in your main hand and block hits with your shield: each blocked hit strips some of the attacker's armor for a few seconds, stacking up to a cap. A parry (raising your shield just before the hit lands, facing the attacker) also disables a player attacker's shield for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -157,7 +157,7 @@ A hit you block while holding an axe strips armor from the attacker as a Sunder 
 
 Second slot. No cooldown.
 
-Bulwark Bash with an axe in your main hand carries through in Cleave's cone, so the creatures beside your target take part of the bash too.
+Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) with an axe in your main hand. A few other targets beside it, in a cone in front of you, take a share of the bash damage too.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -175,7 +175,7 @@ Bulwark Bash with an axe in your main hand carries through in Cleave's cone, so 
 
 Third slot. No cooldown.
 
-Hits you take in Bastion Stance with an axe in hand harden into Bark Hide stacks, so holding the line pays you back in absorption when you step out.
+Sneak while blocking with a shield and an axe in your main hand: every few hits you take add a bark stack, up to a cap. When you stop sneaking, each stack turns into two hearts of absorption (extra hearts that soak damage).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -195,7 +195,7 @@ Blocking leading Brewing makes the Distilled Bulwark.
 
 First slot. Cooldown: 12 s, 9 s, 6 s at levels 1, 2 and 3.
 
-A splash or lingering potion that hits your raised shield does not break on you. A helpful one is taken in at part of its length, and from level 2 a harmful one flies back at whoever threw it.
+Passive: a splash or lingering potion that hits your raised shield while you face it is caught. A helpful one gives you its effects for part of their length, and at higher levels a harmful one flies back the way it came.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -207,7 +207,7 @@ A splash or lingering potion that hits your raised shield does not break on you.
 
 Second slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-A Perfect Guard parry gives you a short dose of the last helpful potion you drank.
+Parry a hit (raise your shield just before it lands, facing the attacker) to get the effect of the last helpful potion you drank again, at the same strength, for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -222,7 +222,7 @@ A Perfect Guard parry gives you a short dose of the last helpful potion you dran
 
 Third slot. No cooldown.
 
-Interposing for an ally also shares your helpful potion effects with them for a while.
+Sneak while blocking with a shield near another player at low health and your shield takes part of each hit meant for them. When it does, that player also gets copies of your helpful potion effects for a few seconds, with a wait before the same player can get them again.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -242,7 +242,7 @@ Blocking leading Chronos makes the Timeless Bulwark.
 
 First slot. No cooldown.
 
-Projectiles your shield blocks stop and hang frozen in front of it. Lowering the shield releases them all back the way they came.
+Passive: shots your raised shield blocks stop and hang in the air in front of you, up to a cap. When you lower the shield, or after a while, they all fly back the way they came as your own shots.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -259,7 +259,7 @@ Projectiles your shield blocks stop and hang frozen in front of it. Lowering the
 
 Second slot. No cooldown.
 
-A Perfect Guard parry on a melee hit lays Aberrant Touch on the attacker. Parry it often enough and it is rooted where it stands.
+Parry a melee hit (raise your shield just before it lands, facing the attacker) to slow the attacker, more with each parry. Each parry also adds stacks to it, and when enough build up before they fade, it is rooted (stopped in place) for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -281,7 +281,7 @@ A Perfect Guard parry on a melee hit lays Aberrant Touch on the attacker. Parry 
 
 Third slot. No cooldown.
 
-While you hold Bastion Stance, Deja Vu remembers the hits you block as well as the ones you take, so an attacker that breaks through deals less each time.
+Sneak while blocking with a shield, and every hit from an attacker, blocked or not, is remembered. Each of its hits that gets past your shield deals less damage for every hit remembered from it, up to a cap. An attacker is forgotten a while after its last hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -303,7 +303,7 @@ Blocking leading Crafting makes the Forged Bulwark.
 
 First slot. No cooldown.
 
-When a blocked hit would cost your shield durability, a plank, iron nugget or ingot from your inventory can be spent instead, like a crafting repair. On a Masterwork shield each spent item also restores some durability.
+Passive: when a hit you block would wear your shield, an iron nugget, a plank or an iron ingot from your inventory may be used up instead, and the shield loses no durability. Nuggets are used first and ingots last. A Masterwork shield (only Tuned Shield crafts one) also mends some durability for each material used.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -319,7 +319,7 @@ When a blocked hit would cost your shield durability, a plank, iron nugget or in
 
 Second slot. No cooldown.
 
-Arrows your raised shield stops are kept: they drop into your inventory instead of breaking.
+Passive: an arrow or spectral arrow your raised shield blocks may go into your inventory instead of breaking. Tipped arrows keep their effects.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -334,7 +334,7 @@ Arrows your raised shield stops are kept: they drop into your inventory instead 
 
 Third slot. No cooldown.
 
-Every chain armor piece you wear cuts the durability your shield loses to blocked hits.
+Passive: each chainmail armor piece you wear cuts the durability your shield loses when it blocks hits. The cut grows with every piece, up to all four.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -353,7 +353,7 @@ Blocking leading Discovery makes the Wayfaring Bulwark.
 
 First slot. No cooldown.
 
-Blocking a species you have studied in Field Notes grants two Counter Guard stacks a block instead of one. Against a species at its Field Notes cap, Perfect Guard's window is longer.
+Each hit your shield blocks stores a counter stack, and a parry (raising your shield just before a hit lands, facing the attacker) spends them all to strike back. Blocked hits from a kind of mob Explorer's Luck has noted many kills of store two stacks, and kinds with even more noted kills are easier to parry.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -371,7 +371,7 @@ Blocking a species you have studied in Field Notes grants two Counter Guard stac
 
 Second slot. No cooldown.
 
-Each Perfect Guard parry teaches you about the species that swung. It counts toward that species' Field Notes bank as if you had killed one.
+Parry a hit or shot from a mob (raise your shield just before it lands, facing the attacker) to count as a few kills of its kind for Explorer's Luck's kill notes, which add bonus damage against that kind. Each kind gains only so much from parries per day, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -389,7 +389,7 @@ Each Perfect Guard parry teaches you about the species that swung. It counts tow
 
 Third slot. No cooldown.
 
-Bastion Stance draws on World Armor: while you hold it, World Armor's bonus from the stone around you is raised.
+Sneak while blocking with a shield to raise World Armor's bonus (armor from how hard the blocks around you are) by a share while you hold that pose.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -408,7 +408,7 @@ Blocking leading Enchanting makes the Runic Bulwark.
 
 First slot. No cooldown.
 
-When Counter Guard strikes back, it uses the attacker's own weapon enchantments: Fire Aspect burns it, Knockback throws it, and Sharpness or Power adds to the counter damage.
+Each hit your shield blocks stores a counter stack, and a parry (raising your shield just before a hit lands, facing the attacker) spends them all to strike the attacker back. If its weapon has Fire Aspect, Knockback, Sharpness or Power, the strike turns them on it: it burns, is thrown back or takes extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -426,7 +426,7 @@ When Counter Guard strikes back, it uses the attacker's own weapon enchantments:
 
 Second slot. No cooldown.
 
-Each Unbreaking level on your shield gives blocked hits a chance to mend it.
+Passive: each hit you block that wears a shield enchanted with Unbreaking has a chance to repair some of its durability. Each Unbreaking level on the shield raises the chance.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -442,7 +442,7 @@ Each Unbreaking level on your shield gives blocked hits a chance to mend it.
 
 Third slot. No cooldown.
 
-A Bulwark Bash knocks the enchantments on the struck mob's weapon down a level for a short time.
+Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) on a mob holding an enchanted weapon to weaken it: its strongest enchantments each drop one level for a while, then come back. Players' gear is never touched.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -462,7 +462,7 @@ Blocking leading Excavation makes the Earthen Bulwark.
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-Raising your shield while standing on dirt, sand or gravel heaps up a wall of that ground in front of you. It stops shots for a few seconds, then crumbles to nothing.
+Raise your shield while standing on dirt, grass, sand, gravel, clay, mud, snow or similar soft ground, and a wall of that ground rises in front of you. It cannot be broken and crumbles away after a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -479,7 +479,7 @@ Raising your shield while standing on dirt, sand or gravel heaps up a wall of th
 
 Second slot. No cooldown.
 
-A Bulwark Bash that lands on sand or gravel throws up a cloud of it, blinding the creatures it struck.
+Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) on a target standing on sand or gravel to throw up a cloud of it. The target and the mobs and players around it get Blindness for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -496,7 +496,7 @@ A Bulwark Bash that lands on sand or gravel throws up a cloud of it, blinding th
 
 Third slot. Cooldown: 4 s.
 
-A Perfect Guard parry while you stand on soft ground kicks a clod of it into the attacker, as Clod Hurler throws one.
+Parry a hit (raise your shield just before it lands, facing the attacker) while standing on dirt, sand, gravel or other soft ground to kick a clod of it at the attacker for damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -515,7 +515,7 @@ Blocking leading Golemancy makes the Clockwork Bulwark.
 
 First slot. No cooldown.
 
-When a parry spends your Counter Guard stacks, your nearest golem punches the attacker too, harder for each stack spent.
+Each hit your shield blocks stores a counter stack, and a parry (raising your shield just before a hit lands, facing the attacker) spends them all to strike the attacker back. Your nearest Golemancy golem also punches the attacker from where it stands, harder for each stack spent.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -532,7 +532,7 @@ When a parry spends your Counter Guard stacks, your nearest golem punches the at
 
 Second slot. No cooldown.
 
-Interpose also covers your bound golems: while you block, part of the damage they take near you lands on your shield instead.
+Passive: while your shield is raised, part of the damage your Golemancy golems near you take lands on your shield as lost durability instead.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -548,7 +548,7 @@ Interpose also covers your bound golems: while you block, part of the damage the
 
 Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
 
-A Bulwark Bash that knocks a mob toward your golem has the golem throw it into the air with a punch of its own.
+Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) that knocks a target toward one of your Golemancy golems, and the golem punches it into the air for extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -569,7 +569,7 @@ Blocking leading Herbalism makes the Verdant Bulwark.
 
 First slot. Cooldown: 6 s, 4 s, 3 s at levels 1, 2 and 3.
 
-Melee hits you block send bees from nearby at the attacker. They sting once and fly home without dying.
+Block a melee hit with your shield, and bees near you fly at the attacker, sting it and give it Poison, then fly back home. The bees survive the sting.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -590,7 +590,7 @@ Melee hits you block send bees from nearby at the attacker. They sting once and 
 
 Second slot. No cooldown.
 
-Blocked hits can mend your shield from the farm: when the repair rolls, it eats bone meal or seeds from your inventory and repairs more.
+Passive: when a hit you block wears your shield, there is a chance one bone meal from your inventory is used up to repair the shield. Without bone meal, a seed is used instead and repairs less.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -607,7 +607,7 @@ Blocked hits can mend your shield from the farm: when the repair rolls, it eats 
 
 Third slot. No cooldown.
 
-Damage you pull onto your shield with Interpose is paid partly from your food, as Hungry Shield pays for your own hits, sparing the shield.
+Sneak while blocking with a shield near another player at low health and your shield takes part of each hit meant for them. Part of that damage is paid from your food bar instead, which spares your shield as much wear. It stops while your food is low.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -628,7 +628,7 @@ Blocking leading Hunter makes the Feral Bulwark.
 
 First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-Hits your shield stops count as hits taken for Hunter's Regen, Speed, Strength and Resistance, at reduced duration. The attacker also goes on your Blood Trail.
+Passive: a hit your raised shield blocks gives you Regeneration, Speed, Strength and Resistance for a short time, and the attacker glows (visible through walls) for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -645,7 +645,7 @@ Hits your shield stops count as hits taken for Hunter's Regen, Speed, Strength a
 
 Second slot. No cooldown.
 
-A Bulwark Bash pins the mob it strikes as if it had stepped in your Snare Line. It cannot move for a moment, and the mobs around it are still pushed back.
+Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) to root the target (stop it in place) for a moment. The bash still knocks back everything else around it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -661,7 +661,7 @@ A Bulwark Bash pins the mob it strikes as if it had stepped in your Snare Line. 
 
 Third slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
-Hold Bastion Stance for 2 seconds and mobs that are not close lose track of you, as they do when Vanishing Step turns you unseen.
+Sneak while blocking with a shield for a moment, and mobs chasing you that are not close lose track of you. Mobs nearer than a set distance keep after you, and the others can find you again later.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -683,7 +683,7 @@ Blocking leading Kinetics makes the Kinetic Bulwark.
 
 First slot. No cooldown.
 
-A melee hit you block bounces the attacker back off your shield with Rubber Soul's spring. A blocked arrow flies back faster.
+Passive: a melee attacker whose hit your raised shield blocks is bounced back a few blocks. An arrow your shield blocks flies back the way it came, faster, with a short wait between arrows.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -697,7 +697,7 @@ A melee hit you block bounces the attacker back off your shield with Rubber Soul
 
 Second slot. No cooldown.
 
-Bulwark Bash gains weight from the drop, as a mace smash does. The further you fell before the strike, the harder the bash lands.
+Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) after a longer drop, and it deals extra damage for every block you fell beyond a normal jump, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -714,7 +714,7 @@ Bulwark Bash gains weight from the drop, as a mace smash does. The further you f
 
 Third slot. No cooldown.
 
-Interpose also covers falls: a nearby ally who lands hard while you block has part of the fall taken on your shield.
+Passive: while your shield is raised, part of the fall damage another player near you takes lands on your shield as lost durability instead.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -734,7 +734,7 @@ Blocking leading Nether makes the Infernal Bulwark.
 
 First slot. No cooldown.
 
-Ghast fireballs, blaze shots and wither skulls you block can go back at their shooter. While you burn, melee hits you block set the attacker on fire.
+Passive: a blaze or ghast fireball, wither skull or dragon fireball that your raised shield blocks may fly back the way it came. While you are on fire, each melee hit your shield blocks sets the attacker on fire too.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -750,7 +750,7 @@ Ghast fireballs, blaze shots and wither skulls you block can go back at their sh
 
 Second slot. No cooldown.
 
-While you hold Bastion Stance, fire and lava hurt you less, and from level 2 you stop burning sooner.
+Sneak while blocking with a shield to take less damage from fire, burning, lava, magma blocks and campfires. At higher levels you also stop burning about twice as fast while you hold that pose.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -767,7 +767,7 @@ While you hold Bastion Stance, fire and lava hurt you less, and from level 2 you
 
 Third slot. No cooldown.
 
-A Bulwark Bash while you wear netherite gives the target Wither, longer for each piece you wear.
+Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) while wearing netherite armor to give the target Wither. Each netherite piece you wear makes it last longer.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -786,7 +786,7 @@ Blocking leading Pickaxes makes the Deep Bulwark.
 
 First slot. No cooldown.
 
-Your shield mends itself from the stone you carry. A blocked hit that would cost durability can eat one cobblestone or cobbled deepslate instead, and each stone spent restores durability.
+Passive: when a hit you block would wear your shield, one cobblestone or cobbled deepslate from your inventory may be used up instead. The shield loses no durability and gets some repaired as well.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -798,7 +798,7 @@ Your shield mends itself from the stone you carry. A blocked hit that would cost
 
 Second slot. No cooldown.
 
-A Bulwark Bash into a stone wall instead of a creature breaks a face of stone ahead of you as Tunnel Bore does, and the stone goes to your inventory.
+Sprint, jump and, while falling, punch a natural stone block with a shield in your off hand to break a patch of stone around it. With a pickaxe in your main hand the broken stone goes into your inventory. Each breach puts your shield on cooldown.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -816,7 +816,7 @@ A Bulwark Bash into a stone wall instead of a creature breaks a face of stone ah
 
 Third slot. Cooldown: 5 s.
 
-Blocking a melee hit while you stand on stone chips the floor and flings the shards at the attacker.
+Block a melee hit with your shield while standing on stone, cobblestone, deepslate or another natural stone, and shards from the floor hit the attacker for damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -835,7 +835,7 @@ Blocking leading Ranged makes the Far-Sighted Bulwark.
 
 First slot. No cooldown.
 
-Arrows your shield blocks can go into your inventory with their tipped effects kept. Your next arrow soon after a block flies as a full draw critical hit.
+Passive: an arrow your raised shield blocks may go into your inventory, tipped effects kept. The next arrow you shoot within a few seconds of blocking one flies as a critical hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -851,7 +851,7 @@ Arrows your shield blocks can go into your inventory with their tipped effects k
 
 Second slot. No cooldown.
 
-Shots you parry fly back at their shooter, pin what they hit as Pinning Shot does, and bounce on to nearby enemies as Ricochet Bolt does.
+Parry a shot (raise your shield just before it lands, facing it) to send it back the way it came. Whatever it hits is pinned (stopped in place) for a moment, and the shot bounces on to a few hostile mobs nearby, dealing part of its damage and pinning each.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -869,7 +869,7 @@ Shots you parry fly back at their shooter, pin what they hit as Pinning Shot doe
 
 Third slot. No cooldown.
 
-With your shield up you see the path of shots coming at you, and Perfect Guard's window is wider against them.
+Passive: while your shield is raised, shots that mobs fire at you show their path as a line of light. Your other abilities of this mutation that need a parry (raising your shield just before a hit lands, facing it) give you a wider timing window against shots.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -889,7 +889,7 @@ Blocking leading Rift makes the Rifted Bulwark.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-A Perfect Guard parry on a projectile blinks you to the shooter's side, facing it.
+Parry a shot (raise your shield just before it lands, facing it) from a shooter within range, and you teleport beside the shooter, facing it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -904,7 +904,7 @@ A Perfect Guard parry on a projectile blinks you to the shooter's side, facing i
 
 Second slot. No cooldown.
 
-Interpose reaches allies through the rift. You can take a share of a hit for a wounded ally you can see well beyond the normal range.
+Sneak while blocking with a shield near another player at low health and your shield takes part of each hit meant for them. While you can see them, you can cover them from much farther away.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -919,7 +919,7 @@ Interpose reaches allies through the rift. You can take a share of a hit for a w
 
 Third slot. Cooldown: 2 min.
 
-When a hit would kill you while your shield is raised, the shield takes the blow instead, as Void Skin would save you, and you keep your pearls.
+Passive: when damage would kill you while your shield is raised, the shield takes it instead and loses a share of its full durability. It cannot save you when the shield has too little durability left.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -938,7 +938,7 @@ Blocking leading Seaborne makes the Tidal Bulwark.
 
 First slot. No cooldown.
 
-While you are wet, your raised shield sends tridents back, Drowned throws included. Hits blocked while wet add Tidal Ward absorption.
+Passive: while you are in water or rain, tridents your raised shield blocks fly back the way they came. Each hit your shield blocks while wet also adds a little absorption (extra health that soaks damage), up to a cap that resets once it is used up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -954,7 +954,7 @@ While you are wet, your raised shield sends tridents back, Drowned throws includ
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-A Perfect Guard parry while you are wet bursts ink in the attacker's face, blinding it and the monsters near it.
+Raise your shield just before a hit lands, facing the attacker, while you are in water or rain. Ink bursts in the attacker's face and gives it and the hostile mobs around it Blindness.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -971,7 +971,7 @@ A Perfect Guard parry while you are wet bursts ink in the attacker's face, blind
 
 Third slot. No cooldown.
 
-While you are wet, blocked hits that wear your shield get a second repair roll. A shield used at sea wears far slower.
+Passive: while you are in water or rain, each hit you block that wears your shield has a chance to repair some of its durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -991,7 +991,7 @@ Blocking leading Stealth makes the Silent Bulwark.
 
 First slot. No cooldown.
 
-While you hold Bastion Stance, mobs that are not already hitting you lose track of you as with Silent Step, and arrows from behind can miss.
+Sneak while blocking with a shield for a moment, and mobs that have not hit you in the last few seconds lose track of you and cannot target you again until you stop. While you hold that pose, projectiles from behind may miss you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1010,7 +1010,7 @@ While you hold Bastion Stance, mobs that are not already hitting you lose track 
 
 Second slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
-A Perfect Guard parry leaves a shadow where you stood and slips you a step aside. The attacker goes for the shadow instead of you.
+Parry a hit or shot from a mob (raise your shield just before it lands, facing the attacker) to slip a short step sideways and leave a shadow where you stood. The mob walks to the shadow and cannot target you for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1026,7 +1026,7 @@ A Perfect Guard parry leaves a shadow where you stood and slips you a step aside
 
 Third slot. No cooldown.
 
-A ghostly buffer of absorption, as Ghost's Armor gives, refills while your shield is up. Hits you block never reset it.
+Passive: while your shield is raised, you gain absorption (extra hearts that soak damage) every second, up to a cap. Damage your shield does not block pauses the refill for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1047,7 +1047,7 @@ Blocking leading Swords makes the Bladed Bulwark.
 
 First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-A Perfect Guard parry with a sword in your main hand cuts the attacker at once and makes it bleed, without a swing. From level 3 the cut also hamstrings.
+Hold a sword in your main hand and parry a hit with your shield (raise it just before the hit lands, facing the attacker). The attacker takes a share of your sword damage at once and bleeds (takes damage over time) briefly. At higher levels the cut also slows its movement for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1068,7 +1068,7 @@ A Perfect Guard parry with a sword in your main hand cuts the attacker at once a
 
 Second slot. No cooldown.
 
-When Interpose takes a hit for an ally, you mark the attacker. Your sword hits on it deal more for a few seconds.
+Sneak while blocking with a shield near another player at low health and your shield takes part of each hit meant for them. The attacker is marked for a few seconds, and your sword hits on it deal extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1084,7 +1084,7 @@ When Interpose takes a hit for an ally, you mark the attacker. Your sword hits o
 
 Third slot. No cooldown.
 
-Hits you block no longer break your Blade Flow, and blocking with a sword in hand builds it.
+Passive: each sword hit you land adds a flow stack, which raises your attack speed, up to a cap. Hits your shield blocks while you hold a sword add stacks too, one for every few blocked hits. Stacks fade a few seconds after the last one is added, and any damage your shield does not block clears them.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1101,7 +1101,7 @@ Blocking leading Taming makes the Wild Bulwark.
 
 First slot. No cooldown.
 
-Your own pets behind your raised shield or your Planted Bulwark take no projectile damage and slowly heal.
+Passive: while your shield is raised, your pets standing close behind you take no damage from shots coming from the front and heal a little each second. Pets behind your planted Living Wall (your shield set down as a glass wall) get the same cover.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1121,7 +1121,7 @@ Your own pets behind your raised shield or your Planted Bulwark take no projecti
 
 Second slot. No cooldown.
 
-Interpose covers your pets too: sneak while blocking and part of the damage your nearby pets take lands on your shield instead.
+Sneak while blocking with a shield, and part of the damage your pets near you take lands on your shield as lost durability instead.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1137,7 +1137,7 @@ Interpose covers your pets too: sneak while blocking and part of the damage your
 
 Third slot. No cooldown.
 
-Your Counter Guard stacks also guard your pets. When a pet near you is hit, one stack is spent and the attacker takes the counter.
+Each hit your shield blocks stores a counter stack, and a parry (raising your shield just before a hit lands, facing the attacker) spends them all to strike the attacker back. When something hits one of your pets near you, one stack is spent to strike that attacker back too.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1156,7 +1156,7 @@ Blocking leading TragOul makes the Sanguine Bulwark.
 
 First slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
-Each hit your shield blocks drains the attacker for part of Will of Pain's amount and heals you for it. Counter Guard's strikes also heal you for a share of what they deal.
+Each hit your shield blocks drains a little health from the attacker into you and stores a counter stack. A parry (raising your shield just before a hit lands, facing the attacker) spends all stacks to strike the attacker back and heals you for a share of that damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1173,7 +1173,7 @@ Each hit your shield blocks drains the attacker for part of Will of Pain's amoun
 
 Second slot. No cooldown.
 
-When a blocked hit would wear your shield, a bone from your inventory can take the wear instead, as Marrow Armor spends bones.
+Passive: when a hit you block would wear your shield, a bone from your inventory may be used up instead, and the shield loses no durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1188,7 +1188,7 @@ When a blocked hit would wear your shield, a bone from your inventory can take t
 
 Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-A Perfect Guard parry against a mob at low health kills it outright, setting off Corpse Explosion around it. Bosses and players are never killed this way.
+Parry a hit or shot from a mob at low health (raise your shield just before it lands, facing the attacker) to kill the mob outright. Its body then bursts, damaging the hostile mobs around it. Bosses and players are never killed this way.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1213,7 +1213,7 @@ Blocking leading Unarmed makes the Iron-Fisted Bulwark.
 
 First slot. No cooldown.
 
-A Perfect Guard parry against a melee attacker grabs it with your free hand, as Grapple does. Punch or release sneak to throw it along your look, and a thrown mob that hits a wall takes your Counter Guard stacks as damage.
+Parry a melee hit from a mob (raise your shield just before it lands, facing the attacker) to grab it and hold it in front of you. Punch, stop sneaking or wait to throw it where you look. If it hits a wall, it uses up your counter stacks and takes damage for each. Every hit you block adds one, up to a cap. Bosses cannot be grabbed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1234,7 +1234,7 @@ A Perfect Guard parry against a melee attacker grabs it with your free hand, as 
 
 Second slot. No cooldown.
 
-A Bulwark Bash with your main hand empty opens a Combo Chain on the struck creature, so the punches after it start strong.
+Land a Bulwark Bash with an empty main hand (sprint, jump and hit a target while falling, with a shield in your off hand) to start a combo on that target with a few stacks. Each punch you land on it after that deals extra damage per stack and adds one, up to a cap, until you pause too long.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1252,7 +1252,7 @@ A Bulwark Bash with your main hand empty opens a Combo Chain on the struck creat
 
 Third slot. No cooldown.
 
-Counter Guard stacks spent on an attacker also press on it as Pressure Point does, one step of slowness and weakness per stack.
+Each hit your shield blocks stores a counter stack, and a parry (raising your shield just before a hit lands, facing the attacker) spends them all to strike the attacker back. Each stack spent also gives the attacker a level of Slowness and Weakness for a few seconds, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|

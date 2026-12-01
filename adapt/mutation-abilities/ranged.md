@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Ranged"
 description: "The abilities of every mutation Ranged leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,7 +19,7 @@ Ranged leading Agility makes the Fleet Marksman.
 
 First slot. No cooldown.
 
-Drawing a bow in the air slows your fall, an arrow loosed in the air from at least half a draw flies fully drawn, and your first arrow hit while airborne refills Skyrunner's charges, once per airtime.
+Draw a bow in midair to fall slowly while you draw, for a limited time each jump. An arrow you shoot in midair, even when only partly drawn, flies as a fully drawn critical shot, and your first arrow hit before you land refills your Skyrunner mid-air charges.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -37,7 +37,7 @@ Drawing a bow in the air slows your fall, an arrow loosed in the air from at lea
 
 Second slot. No cooldown.
 
-Loose an arrow while clinging to a wall and Lunge Shot's recoil kicks you off it, away from where you aimed.
+Shoot a bow while you sneak in midair against a wall, as when clinging with Skyrunner, and the shot kicks you off the wall, away from where you aimed. Your kicks refill when you land.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -55,7 +55,7 @@ Loose an arrow while clinging to a wall and Lunge Shot's recoil kicks you off it
 
 Third slot. No cooldown.
 
-An arrow loosed at Wind Up's top speed takes some of your running speed with it and flies faster. Shooting does not break your sprint.
+Passive: if you start drawing a bow while sprinting, the arrow flies faster, more the faster you were running, and you keep sprinting after the shot.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -76,7 +76,7 @@ Ranged leading Architect makes the Stonewrought Marksman.
 
 First slot. No cooldown.
 
-Your arrows bounce off blocks you placed without losing speed, and gain damage on each bounce. A wall you built becomes a backboard for shots around corners.
+Passive: your arrows bounce off blocks you placed, keeping their speed, and each bounce adds damage to the arrow's next hit. Only blocks you placed since you last joined count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -92,7 +92,7 @@ Your arrows bounce off blocks you placed without losing speed, and gain damage o
 
 Second slot. No cooldown.
 
-A Pinning Shot hit on a creature standing against a block you placed nails it to the wall. It cannot move at all for a moment.
+Passive: when your arrow hits a mob or player pinned by Hunter's Web (a Snare Arrow hit cuts its movement hard) while it stands against a block you placed, it cannot move at all for a moment. Only blocks you placed since you last joined count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -108,7 +108,7 @@ A Pinning Shot hit on a creature standing against a block you placed nails it to
 
 Third slot. No cooldown.
 
-An arrow shot into a wall with ladders or scaffolding in your off hand lays a line of them from where it struck down to the ground.
+Hold ladders or scaffolding in your off hand and shoot the side of a block: a column of them is placed from where the arrow hit down to the ground. Each one placed uses one from your off hand.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -127,7 +127,7 @@ Ranged leading Axes makes the Cleaving Marksman.
 
 First slot. No cooldown.
 
-Your arrows strip armor like Sunder, and an arrow into a raised shield disables it as Shield Splitter does.
+Passive: each arrow hit strips a layer of armor from the target, stacking up to a cap, and the layers fade a few seconds after your last hit. An arrow that hits a player holding up a shield disables the shield for a moment instead.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -146,7 +146,7 @@ Your arrows strip armor like Sunder, and an arrow into a raised shield disables 
 
 Second slot. No cooldown.
 
-A fully drawn arrow that hits a mob splits on impact: the mobs just behind it take a share of the hit, as Cleave does for a swing.
+Passive: when a fully drawn arrow hits a mob or player, the targets standing just behind it, along the arrow's path, take a share of the hit's damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -164,7 +164,7 @@ A fully drawn arrow that hits a mob splits on impact: the mobs just behind it ta
 
 Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-A fully drawn arrow into a natural log knocks the top logs off that tree as Axe Chop does, and Fetch Shot brings them to you.
+Passive: a fully drawn arrow that hits a log or nether stem knocks logs off the top of that trunk, and they go straight into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -184,7 +184,7 @@ Ranged leading Blocking makes the Shielded Marksman.
 
 First slot. No cooldown.
 
-Sneak still with a shield in your off hand and Bastion Stance keeps covering you while you draw. Arrows from the stance gain part of Heavy Draw's damage bonus without its speed loss.
+Sneak and stand still with a shield in your off hand, then shoot a bow: the arrow gets an extra share of the damage bonus Stormshot gives your arrows. While you draw in that stance, projectiles that hit you deal less damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -200,7 +200,7 @@ Sneak still with a shield in your off hand and Bastion Stance keeps covering you
 
 Second slot. No cooldown.
 
-An arrow loosed soon after a Bulwark Bash flies as a full draw shot, and Floaters lifts the mob you bashed when it hits.
+Shoot a bow soon after a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) and the arrow flies as a fully drawn critical shot. If it hits the target you bashed, Levitation lifts it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -217,7 +217,7 @@ An arrow loosed soon after a Bulwark Bash flies as a full draw shot, and Floater
 
 Third slot. No cooldown.
 
-An arrow loosed after something strikes your raised shield seeks that attacker, as Heartseeker does, with no need to look at it, while it stays in range.
+Passive: when a mob or player hits you while you hold up a shield, arrows you shoot from a bow in the next few seconds curve toward that attacker while it stays in range. You do not need to aim at it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -239,7 +239,7 @@ Ranged leading Brewing makes the Distilled Marksman.
 
 First slot. No cooldown.
 
-With a splash or lingering potion in your off hand, fully drawn arrows carry it and break it where they land. One potion lasts a few shots.
+Hold a splash or lingering potion in your off hand and shoot a fully drawn bow: the arrow splashes a weaker dose of that potion where it lands. One potion lasts a few shots. Harmful effects never touch you, and a lingering potion splashes without leaving a cloud.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -256,7 +256,7 @@ With a splash or lingering potion in your off hand, fully drawn arrows carry it 
 
 Second slot. No cooldown.
 
-Shoot a splash potion out of the air, yours or a witch's, and it bursts at that spot with a wider cloud.
+Passive: when your arrow passes through a thrown splash or lingering potion in midair, yours or anyone's, the potion bursts on the spot and splashes a wider area than normal. Its harmful effects never touch you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -274,7 +274,7 @@ Shoot a splash potion out of the air, yours or a witch's, and it bursts at that 
 
 Third slot. No cooldown.
 
-A Floaters lift on a creature under a harmful potion stretches that potion's remaining time.
+Passive: when your arrow hit lifts a mob or player with Levitation, as a Snare Arrow from Hunter's Web does, every harmful effect already on it lasts longer. Each target can be affected only once every few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -290,7 +290,7 @@ Ranged leading Chronos makes the Timeless Marksman.
 
 First slot. Cooldown: 8 s.
 
-A fully drawn bow shot fires again 1.5 s later from where it left, on the same path, without using an arrow. The replay sets off no Ranged effects.
+Passive: a moment after a fully drawn bow shot, a second arrow fires from the spot where yours left, along the same path, without using an arrow. It deals a share of the shot's damage, sets off none of your other ranged abilities and never hits you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -308,7 +308,7 @@ A fully drawn bow shot fires again 1.5 s later from where it left, on the same p
 
 Second slot. No cooldown.
 
-A Rewind, Instant Recall or Second Chance returns to your quiver the arrows you shot in the seconds it took you back through.
+Passive: when Second Chance rewinds you (sneak and press swap hands, or a hit that would kill you), you get back a share of the plain arrows you shot in the last few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -324,7 +324,7 @@ A Rewind, Instant Recall or Second Chance returns to your quiver the arrows you 
 
 Third slot. No cooldown.
 
-Pinning Shot hits add Aberrant Touch stacks, so a creature you keep pinning is rooted in place.
+Passive: each arrow hit on a mob or player pinned by Hunter's Web (a Snare Arrow hit cuts its movement hard) adds a stack and more Slowness. Enough stacks root it (stop it in place) for a moment, and stacks reset after a few seconds without a hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -349,7 +349,7 @@ Ranged leading Crafting makes the Forged Marksman.
 
 First slot. No cooldown.
 
-Out of arrows, drawing your bow crafts a few from flint, sticks and feathers in your inventory. With Bulk Artisan one draw crafts more.
+Right-click with a bow while you carry no arrows to turn flint, sticks and feathers from your inventory into a few plain arrows. With Field Workshop, each right-click makes more.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -366,7 +366,7 @@ Out of arrows, drawing your bow crafts a few from flint, sticks and feathers in 
 
 Second slot. No cooldown.
 
-Tipped arrows that hit a creature while you know Arrow Recovery can come back with their tip at its full length.
+Passive: every few hits your tipped arrows land on a mob or player, one tipped arrow with the same effect comes back to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -381,7 +381,7 @@ Tipped arrows that hit a creature while you know Arrow Recovery can come back wi
 
 Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-Shoot with a bundle of arrows in your off hand and the shot splits, spending extra arrows from the bundle. Each extra arrow deals part of the shot's damage.
+Shoot a bow with a bundle holding plain arrows in your off hand to fire extra arrows from the bundle, fanned out beside your shot. Each extra arrow deals a share of the main arrow's damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -402,7 +402,7 @@ Ranged leading Discovery makes the Wayfaring Marksman.
 
 First slot. Cooldown: 1.5 s.
 
-An arrow that sticks in a block outlines chests and spawners near it for you. At level 3 it shows ores as well.
+Passive: when your arrow hits a block, chests, barrels, spawners and vaults around it get an outline you can see through blocks for a few seconds. From level 3, ores nearby are outlined too.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -420,7 +420,7 @@ An arrow that sticks in a block outlines chests and spawners near it for you. At
 
 Second slot. No cooldown.
 
-Arrows hit creatures you have looked over with a drawn bow, as Insight reads them, where their armor is thin, ignoring part of it.
+Start drawing a bow while looking at a mob or player to note its weak spot for a while. Your arrows that hit it then ignore part of its armor.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -437,7 +437,7 @@ Arrows hit creatures you have looked over with a drawn bow, as Insight reads the
 
 Third slot. Cooldown: 10 s, 7 s, 4 s at levels 1, 2 and 3.
 
-An arrow into suspicious sand or gravel brushes it out at once with Archaeologist's rolls, and Fetch Shot brings the find to you.
+Passive: an arrow that hits suspicious sand or suspicious gravel turns it into plain sand or gravel and puts a random archaeology find in your inventory. The find is rolled at random, not the item buried in that block.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -456,7 +456,7 @@ Ranged leading Enchanting makes the Runic Marksman.
 
 First slot. No cooldown.
 
-A bow kill on a mob wearing enchanted gear can knock one of its enchantments loose as a book. Kills from 20 blocks or more drop books far more often.
+Passive: when your arrow kills a mob wearing or holding enchanted gear, it may drop an enchanted book with one of that gear's enchantments. Kills from long range drop a book more often.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -473,7 +473,7 @@ A bow kill on a mob wearing enchanted gear can knock one of its enchantments loo
 
 Second slot. No cooldown.
 
-Piercing arrows pass through Protection as if the armor were bare. Each Protection level the target wears adds damage instead of taking it away.
+Passive: your piercing arrows, which is every arrow while you have Stormshot, ignore the target's Protection and Projectile Protection. Each level of those enchantments it wears adds damage instead.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -488,7 +488,7 @@ Piercing arrows pass through Protection as if the armor were bare. Each Protecti
 
 Third slot. Cooldown: 30 s, 20 s, 10 s at levels 1, 2 and 3.
 
-A fully drawn arrow that hits an enchanting table reshuffles its offers for you, as Offer Reroll does, for the same lapis and levels.
+Shoot a fully drawn arrow into an enchanting table near you to reroll its enchantment offers for you, as Fate Weaver's reroll does. Each reroll uses lapis lazuli and experience levels.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -509,7 +509,7 @@ Ranged leading Excavation makes the Earthen Marksman.
 
 First slot. Cooldown: 1 s, 0.5 s, 0.25 s at levels 1, 2 and 3.
 
-An arrow that hits dirt, sand, gravel or clay breaks that block into your inventory, and from level 2 some of Tunneler's neighbors too, so you can dig out a bank from a distance.
+Passive: when your arrow hits soft ground such as dirt, sand, gravel, clay, mud or snow within range, the block breaks and its drops go straight into your inventory. From level 2, a few soft blocks around it break too, across the face the arrow hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -525,7 +525,7 @@ An arrow that hits dirt, sand, gravel or clay breaks that block into your invent
 
 Second slot. No cooldown.
 
-Arrows that stick in dirt, sand, gravel or mud always come back to you, dug out and dropped in your inventory.
+Passive: your plain arrows that land in soft ground such as dirt, sand, gravel or mud come straight back to your inventory, if they land within range of you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -540,7 +540,7 @@ Arrows that stick in dirt, sand, gravel or mud always come back to you, dug out 
 
 Third slot. No cooldown.
 
-An arrow that strikes soft ground, every Ricochet Bolt bounce included, throws up a Clod Hurler clod at the nearest hostile mob.
+Passive: when your arrow hits soft ground such as dirt, sand, gravel or mud, a clod of that block flies at the nearest hostile mob around it and hurts what it hits.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -563,7 +563,7 @@ Ranged leading Golemancy makes the Clockwork Marksman.
 
 First slot. No cooldown.
 
-Your arrows seek the mob your nearest golem is fighting, as Heartseeker does, with no lock needed. Your arrows never hit your golems.
+Passive: when one of your golems near you is fighting a mob or player, arrows you shoot from a bow curve toward its target. Your arrows never hit your own golems.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -582,7 +582,7 @@ Your arrows seek the mob your nearest golem is fighting, as Heartseeker does, wi
 
 Second slot. No cooldown.
 
-Your arrow can bounce off one of your iron golems toward the mob it is fighting, as Ricochet Bolt bounces, with a bounce bonus.
+Passive: an arrow that hits one of your iron golems bounces off it toward the mob or player that golem is fighting, with extra damage for each bounce. If the golem is not fighting, the arrow passes through it harmlessly.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -599,7 +599,7 @@ Your arrow can bounce off one of your iron golems toward the mob it is fighting,
 
 Third slot. No cooldown.
 
-When a mob hits one of your golems, your next arrow into that mob strikes with doubled Force Shot.
+Passive: when a mob or player hits one of your golems, your next arrow hit on that attacker within a few seconds deals extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -619,7 +619,7 @@ Ranged leading Herbalism makes the Verdant Marksman.
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-An arrow that sticks in grass, dirt or farmland plants a sweet berry bush there, using one sweet berry from your inventory. Mobs caught in it are slowed and hurt as by any bush.
+Passive: when your arrow lands on top of grass, dirt or farmland, it plants a sweet berry bush there, using one sweet berry from your inventory. Mobs that walk into the bush are slowed and hurt, as by any berry bush.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -634,7 +634,7 @@ An arrow that sticks in grass, dirt or farmland plants a sweet berry bush there,
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-An arrow fired with a flower in your off hand bursts in pollen where it lands, growing the crops around it.
+Hold any flower in your off hand and shoot a bow: crops around the spot where the arrow lands grow. The flower is not used up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -650,7 +650,7 @@ An arrow fired with a flower in your off hand bursts in pollen where it lands, g
 
 Third slot. No cooldown.
 
-Arrows you shoot while standing on farmland fly faster, so you can guard your own field.
+Passive: arrows you shoot from a bow while standing on farmland fly faster, which also makes them hit harder.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -669,7 +669,7 @@ Ranged leading Hunter makes the Feral Marksman.
 
 First slot. No cooldown.
 
-An arrow hit that leaves a mob badly wounded starts a Stalker's Trail blood trail. A bow drawn toward the wounded mob then locks onto it past Trueflight's range.
+Passive: when your arrow leaves a mob or player badly hurt, it is marked with a burst of blood only you see. For a while after, arrows you shoot from a bow roughly toward it curve onto it, even from far away.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -690,7 +690,7 @@ An arrow hit that leaves a mob badly wounded starts a Stalker's Trail blood trai
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-With a Snare Line snare in your off hand, a fully drawn arrow carries it. A mob it hits is snared in place, and a miss sets the snare where the arrow lands.
+Hold a crafted snare (the Stalker's Trail trap) in your off hand and shoot a fully drawn bow to send it with the arrow. A target it hits is held in place for a moment, and if it hits a block, the snare is set there and holds the first hostile mob that steps on it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -707,7 +707,7 @@ With a Snare Line snare in your off hand, a fully drawn arrow carries it. A mob 
 
 Third slot. No cooldown.
 
-Arrow hits on the same mob build Predator Focus as melee hits do, at a slower rate, and your melee picks up the stacks when you close in.
+Passive: repeated arrow hits on the same mob or player build stacks, and each stack makes your arrows on it hit harder. Your next melee hit on that target spends all the stacks for bonus damage. Hitting a different target with an arrow starts over.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -728,7 +728,7 @@ Ranged leading Kinetics makes the Kinetic Marksman.
 
 First slot. No cooldown.
 
-An arrow fired from well above its target lands like a mace smash: damage rises with the drop, and at higher levels it throws nearby mobs as Windburst does.
+Passive: an arrow you shoot at a target far below you deals extra damage for each block it dropped past a set height. From level 2 the hit also throws the mobs and players around the target away from it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -749,7 +749,7 @@ An arrow fired from well above its target lands like a mace smash: damage rises 
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A fully drawn shot fired straight down while you are in the air kicks you upward as Moon Jump would.
+Shoot a fully drawn arrow almost straight down while you are in the air to be kicked upward. The kick also clears any fall you had built up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -761,7 +761,7 @@ A fully drawn shot fired straight down while you are in the air kicks you upward
 
 Third slot. No cooldown.
 
-A creature your arrow lifts with Floaters lands hard: its fall damage grows and its armor cracks as Breachwright cracks it.
+Passive: when your arrow hit lifts a mob or player with Levitation, as a Snare Arrow from Hunter's Web does, its cobweb cage is torn away so it rises freely. When it lands, it takes extra fall damage and loses some armor for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -783,7 +783,7 @@ Ranged leading Nether makes the Infernal Marksman.
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-With a wither skeleton skull in your off hand, a fully drawn arrow carries it and bursts as a Wither Skull Throw skull where it hits, using up the skull.
+Hold a wither skeleton skull in your off hand and shoot a fully drawn bow to use up the skull: where the arrow hits, it bursts in a small explosion that breaks no blocks and gives Wither to everything nearby but you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -802,7 +802,7 @@ With a wither skeleton skull in your off hand, a fully drawn arrow carries it an
 
 Second slot. No cooldown.
 
-Arrows bounce off netherrack, magma or basalt as Ricochet Bolt bounces, and come off the bounce burning.
+Passive: your arrows bounce once off netherrack, magma blocks and basalt and leave the bounce burning. A target the burning arrow hits is set on fire.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -818,7 +818,7 @@ Arrows bounce off netherrack, magma or basalt as Ricochet Bolt bounces, and come
 
 Third slot. Cooldown: 10 s, 7 s, 4 s at levels 1, 2 and 3.
 
-Shoot a piglin while holding a gold ingot in your off hand and it barters with you as if handed the ingot. Fetch Shot brings the result to you.
+Hold a gold ingot in your off hand and shoot a piglin: the arrow deals no damage, the piglin gets the ingot, and what it gives you in the barter goes straight into your inventory. Your arrows never hurt piglins while you hold gold in your off hand.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -838,13 +838,12 @@ Ranged leading Pickaxes makes the Deep Marksman.
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-An arrow that hits stone, deepslate or ore breaks that block with the best pickaxe in your hotbar, its enchantments and Autosmelt included, once per arrow. At the top level Ricochet Bolt bounces carry it to the next block.
+Passive: when your arrow hits stone, deepslate, similar rock or any ore, the block breaks as if mined with the best pickaxe in your hotbar, enchantments included. At higher levels it also breaks the stone or ore block right behind it. Each block costs that pickaxe durability.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bounceLevel` | `3` | Level from which Ricochet Bolt bounces of the arrow break the blocks they hit too. |
-| `bounceChainTicks` | `60` | Ticks after a dig in which the shot's ricochet bounces keep digging. |
+| `deepLevel` | `3` | Level from which the arrow also breaks the stone, deepslate or ore behind the block it hit. |
 
 ### Stone Recovery
 
@@ -854,7 +853,7 @@ An arrow that hits stone, deepslate or ore breaks that block with the best picka
 
 Second slot. No cooldown.
 
-Arrows that hit stone, deepslate or ore come back to you, as Arrow Recovery returns them, instead of breaking or sticking.
+Passive: some of your plain arrows that hit stone, deepslate, similar rock or any ore come straight back to your inventory instead of staying in the block. Arrows from an Infinity bow do not count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -869,7 +868,7 @@ Arrows that hit stone, deepslate or ore come back to you, as Arrow Recovery retu
 
 Third slot. Cooldown: 1 s.
 
-Drawing a bow underground shows Quarry Sense outlines of ore along the line you are aiming.
+Right-click with a bow while there are blocks above your head, such as underground, to outline the ores along the line you aim. The outlines show through blocks for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -890,7 +889,7 @@ Ranged leading Rift makes the Rifted Marksman.
 
 First slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3.
 
-Shoot a bow with an ender pearl in your off hand and the pearl rides the arrow: you teleport to where it lands and the pearl is spent. Force Shot carries you farther than a throw.
+Shoot a bow with an ender pearl in your off hand to spend the pearl and teleport to where the arrow lands. If it lands too far away or where you have no room to stand, the pearl is still used and you stay put.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -905,7 +904,7 @@ Shoot a bow with an ender pearl in your off hand and the pearl rides the arrow: 
 
 Second slot. No cooldown.
 
-When your inventory is full, what Fetch Shot gathers goes into your ender chest instead of staying on the ground.
+Passive: Fetch Shot pulls dropped items near your arrow's impact into your inventory. When your inventory is full, the items it could not take go into your ender chest instead.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -922,7 +921,7 @@ When your inventory is full, what Fetch Shot gathers goes into your ender chest 
 
 Third slot. No cooldown.
 
-Your arrows hit endermen instead of being dodged, and a hit stops the enderman from teleporting away for a while.
+Passive: your arrows hit endermen instead of letting them teleport away. A hit enderman is anchored for a few seconds: whenever it teleports or wanders off, it is pulled back to where it was hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -942,7 +941,7 @@ Ranged leading Seaborne makes the Tidal Marksman.
 
 First slot. No cooldown.
 
-Arrows you loose while wet keep more of their speed underwater. From level 2, every one that hits counts toward Storm Strike's lightning.
+Passive: arrows you shoot from a bow while in water or rain lose less speed underwater. From level 2, every few hits these arrows land on the same target call down lightning that damages it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -961,7 +960,7 @@ Arrows you loose while wet keep more of their speed underwater. From level 2, ev
 
 Second slot. No cooldown.
 
-Floaters works the other way underwater: a mob your arrow hits in water is dragged down instead of lifted, and cannot swim back up for a moment.
+Passive: your arrow hits on a mob or player in water drag it down, and for a moment it cannot swim back up. Any Levitation the hit gave it is removed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -978,7 +977,7 @@ Floaters works the other way underwater: a mob your arrow hits in water is dragg
 
 Third slot. No cooldown.
 
-An arrow loosed low over water skips off the surface the way Ricochet Bolt bounces off blocks, gaining speed with each skip.
+Passive: an arrow you shoot from a bow at a low angle skips off water when it comes down on it, flying on a little faster after each skip.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1001,7 +1000,7 @@ Ranged leading Stealth makes the Silent Marksman.
 
 First slot. No cooldown.
 
-An arrow you loose while hidden hits with part of Assassinate's multiplier and does not give you away: the target and the mobs around it never learn where it came from.
+Passive: an arrow you shoot while hidden (invisible, or sneaking unseen by any mob) deals extra damage. For a few seconds after, the target and the mobs around it cannot target you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1020,7 +1019,7 @@ An arrow you loose while hidden hits with part of Assassinate's multiplier and d
 
 Second slot. No cooldown.
 
-An arrow into a tripwire, pressure plate or sculk sensor, the traps Trap Sense outlines, sets it off from where you stand, or from level 2 breaks it with no sound.
+Passive: an arrow that hits a tripwire, tripwire hook, pressure plate or sculk sensor within range sets it off from a distance. From level 2 it removes the trap instead, silently and with no drop.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1036,7 +1035,7 @@ An arrow into a tripwire, pressure plate or sculk sensor, the traps Trap Sense o
 
 Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
 
-When a mob spots you, your next arrow at it carries Pinning Shot at full strength.
+Passive: when a mob starts targeting you, your next arrow hit on it within a few seconds pins it (cuts its movement hard) for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1058,7 +1057,7 @@ Ranged leading Swords makes the Bladed Marksman.
 
 First slot. No cooldown.
 
-Your arrows bleed what they hit as Bloody Blade does, and arrows on a target under Executioner's Edge's health threshold get part of its bonus damage.
+Passive: every arrow hit makes the target bleed (take damage over time) for a moment. Arrows that hit a target at low health also deal extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1077,7 +1076,7 @@ Your arrows bleed what they hit as Bloody Blade does, and arrows on a target und
 
 Second slot. No cooldown.
 
-Heavy Draw arrows hamstring a running target, slowing it as Hamstring does.
+Passive: while you have Stormshot, your arrows slow a running mob or player they hit for a few seconds, and a hit player stops sprinting.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1090,7 +1089,7 @@ Heavy Draw arrows hamstring a running target, slowing it as Hamstring does.
 
 Third slot. No cooldown.
 
-A target your arrow lifts with Floaters is open to your falling swing: critical sword hits on it, the strike behind Crimson Cyclone, deal extra damage.
+Passive: when your arrow hit lifts a mob or player with Levitation, as a Snare Arrow from Hunter's Web does, its cobweb cage is torn away. For a few seconds after, your critical sword hits (hits while falling) on it while it floats deal extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1110,7 +1109,7 @@ Ranged leading Taming makes the Wild Marksman.
 
 First slot. Cooldown: 10 s.
 
-An arrow hit marks its target as Alpha's Command does, without a bone. Your wolves, cats and llamas nearby chase it for a few seconds with extra attack damage.
+Passive: when your arrow hits a mob or player, your nearest tamed wolves, cats and llamas attack it, and their hits on it deal extra damage for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1124,7 +1123,7 @@ An arrow hit marks its target as Alpha's Command does, without a bone. Your wolv
 
 Second slot. No cooldown.
 
-Arrows shot while your own horse gallops take some of its speed, hitting harder the faster you ride.
+Passive: arrows you shoot from a bow while riding your own horse, donkey, mule or camel at speed deal extra damage, more the faster you ride, and carry some of your mount's speed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1142,7 +1141,7 @@ Arrows shot while your own horse gallops take some of its speed, hitting harder 
 
 Third slot. No cooldown.
 
-With your parrot close by, hostiles you cannot see are outlined while you draw your bow.
+Draw a bow while your tamed parrot is off your shoulder within a few blocks of you: hostile mobs near you that you cannot see get a red outline only you see, until you stop drawing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1163,7 +1162,7 @@ Ranged leading TragOul makes the Sanguine Marksman.
 
 First slot. No cooldown.
 
-With no arrows left, your bow fires bones from your inventory. A bone that hits drains health from the target to you.
+Right-click with a bow while you carry no arrows to spend one bone and fire a bone shot at once, with no draw. A bone shot that hits drains health: the target loses extra health and you regain the same amount. Bone shots have a short wait between them.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1182,7 +1181,7 @@ With no arrows left, your bow fires bones from your inventory. A bone that hits 
 
 Second slot. No cooldown.
 
-Your arrows seek creatures Death Sense would show as badly wounded, and lock on to them from further away.
+Passive: when you shoot a bow roughly toward mobs or players that are badly hurt, the arrow curves onto the most hurt of them.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1202,7 +1201,7 @@ Your arrows seek creatures Death Sense would show as badly wounded, and lock on 
 
 Third slot. No cooldown.
 
-When you are under half health, your arrows lay Curse of Frailty's weakness on what they hit.
+Passive: while your health is low, every arrow hit you land gives the target Weakness for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1223,7 +1222,7 @@ Ranged leading Unarmed makes the Iron-Fisted Marksman.
 
 First slot. No cooldown.
 
-Your arrow hits apply Pressure Point's slowness and weakness as a punch would. A punch soon after your arrow hit opens with Combo Chain stacks already on it.
+Passive: each arrow hit gives the target Slowness and Weakness that grow stronger with more hits. If you then punch that target with no weapon in your hand within a few seconds, the punch deals extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1244,7 +1243,7 @@ Your arrow hits apply Pressure Point's slowness and weakness as a punch would. A
 
 Second slot. No cooldown.
 
-A Pinning Shot hit can knock the weapon out of a mob's hand, as Disarm does with a punch.
+Passive: when your arrow hits a mob pinned by Hunter's Web (a Snare Arrow hit cuts its movement hard), it may drop the item in its hand or its shield. Players keep their items.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1260,7 +1259,7 @@ A Pinning Shot hit can knock the weapon out of a mob's hand, as Disarm does with
 
 Third slot. No cooldown.
 
-With no armor on, as Glass Cannon fights, Heavy Draw's damage bonus grows.
+Passive: while you wear no armor, your arrows deal extra damage: a further share of the damage bonus Stormshot gives them is added on top.
 
 | Key | Default | What it does |
 |---|---|---|

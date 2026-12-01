@@ -23,7 +23,7 @@ Nether leading Agility makes the Fleet Ashwalker.
 
 First slot. No cooldown.
 
-While you burn or stand on magma, sprinting runs at Wind Up's top speed at once. Each burn that fire protection turns away plates you with one point of armor.
+Passive: while you are on fire or standing on a magma block, you sprint faster. Each fire, lava or magma hit that is cancelled before it hurts you, such as by Hellwalker's fire immunity, adds a point of armor, up to a cap, until a few seconds pass without one.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -42,7 +42,7 @@ While you burn or stand on magma, sprinting runs at Wind Up's top speed at once.
 
 Second slot. Cooldown: 25 s, 20 s, 15 s at levels 1, 2 and 3.
 
-A wither skull thrown at the ground while you are in the air bursts under you and throws you along your look like an Air Dash.
+While you are in midair, look steeply down and throw a wither skull with Wither King (right-click with a wither skeleton skull): instead of flying, it bursts under you and flings you forward the way you face. Your fall distance resets with the launch.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -59,7 +59,7 @@ A wither skull thrown at the ground while you are in the air bursts under you an
 
 Third slot. No cooldown.
 
-A meal from Crimson Feast fills your legs. For a while after, sprinting in the Nether costs no hunger, and you run fast on netherrack and basalt as on soul sand.
+Passive: after you eat a Nether plant with Crimson Feast (right-click a fungus, roots, sprouts or vines to eat it), for a while sprinting in the Nether costs no hunger, and you sprint faster on netherrack, basalt, soul sand and soul soil.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -79,7 +79,7 @@ Nether leading Architect makes the Stonewrought Ashwalker.
 
 First slot. No cooldown.
 
-Nether stone you mine in the Nether can drop already dressed: netherrack as nether bricks, basalt as polished basalt, blackstone as polished blackstone bricks.
+Passive: when you mine netherrack, basalt or blackstone in the Nether, the block can drop already dressed: netherrack as nether bricks, basalt as polished basalt and blackstone as polished blackstone bricks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -94,7 +94,7 @@ Nether stone you mine in the Nether can drop already dressed: netherrack as neth
 
 Second slot. No cooldown.
 
-Soul sand and soul soil laid by players carry you faster when you sprint, so a road you lay through the Nether becomes a fast lane.
+Passive: sprinting on soul sand or soul soil that a player placed gives you a burst of speed, so a road you lay through the Nether becomes a fast lane.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -106,7 +106,7 @@ Soul sand and soul soil laid by players carry you faster when you sprint, so a r
 
 Third slot. No cooldown.
 
-While you ride a strider, a basalt path forms under it across lava, so the strider can bring others across. The path melts back after a while.
+Passive: while you ride a strider over lava, the lava just ahead of and beside it turns to basalt, leaving a path others can walk across. The path cannot be mined and melts back into lava after a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -128,7 +128,7 @@ Nether leading Axes makes the Cleaving Ashwalker.
 
 First slot. No cooldown.
 
-Fight on fire and Magma Skin's ignite spreads to the mobs in your axe's cleave cone. Burning targets take an extra layer of Sunder.
+Passive: while you are on fire, each axe hit also sets a few other mobs in front of you burning, never players or passive animals. If the target you hit is already burning, it also gains an extra shred stack (lowers its armor), building up with repeated hits and fading a few seconds later.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -150,7 +150,7 @@ Fight on fire and Magma Skin's ignite spreads to the mobs in your axe's cleave c
 
 Second slot. No cooldown.
 
-While you are on fire, logs your axe breaks can drop as charcoal, cooked by the flames on you.
+Passive: while you are on fire, logs and wood you break with an axe in your main hand can drop as charcoal instead.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -165,7 +165,7 @@ While you are on fire, logs your axe breaks can drop as charcoal, cooked by the 
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-Swing your axe at a ghast fireball close to you and it splits in the air, bursting harmlessly short of you.
+Swing an axe (left-click) while a ghast fireball is close to you to destroy it in midair, so it never explodes.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -184,7 +184,7 @@ Nether leading Blocking makes the Shielded Ashwalker.
 
 First slot. Cooldown: 3 s.
 
-Stride across lava with your shield raised and it pushes a wave ahead of you that sets mobs burning and throws them back. Each wave costs a little hunger.
+Raise your shield while you stride across lava in the Nether with Hellwalker (moving on lava pushes you across it) to push a wave ahead of you that sets mobs in front of you burning and throws them back. Each wave that hits costs a hunger point (half a drumstick).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -204,7 +204,7 @@ Stride across lava with your shield raised and it pushes a wave ahead of you tha
 
 Second slot. No cooldown.
 
-While you block, Ghast Ward also covers the players behind you, at part of its strength.
+Passive: while you raise your shield, players standing behind you take less damage from ghast fireballs and other explosions.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -220,7 +220,7 @@ While you block, Ghast Ward also covers the players behind you, at part of its s
 
 Third slot. Cooldown: 1.5 s.
 
-Blocking a fire hit or a blaze shot feeds you as Blaze Leech does and repairs your shield a little.
+Passive: when a fiery hit lands while your shield is raised (a fireball, a burning arrow or attacker, or a Fire Aspect weapon), you gain a little food and Regeneration, and your shield regains some durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -238,7 +238,7 @@ Nether leading Brewing makes the Distilled Ashwalker.
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-Your thrown splash potions leave a ring of harmless soul fire for 4 s that gives their effects once more to everything that steps in. One ring at a time.
+Passive: a splash potion you throw leaves a ring of harmless soul fire where it lands for a few seconds. Each mob or player that enters the ring gets the potion's effects once more for part of their time, but harmful effects never touch you. Only your newest ring burns.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -259,7 +259,7 @@ Your thrown splash potions leave a ring of harmless soul fire for 4 s that gives
 
 Second slot. No cooldown.
 
-A wither skull thrown with a lingering potion in your off hand spends the potion and bursts into a cloud of it where it hits.
+Hold a lingering potion in your off hand and throw a wither skull with Wither King (right-click with a wither skeleton skull) to use the potion: where the skull hits, a cloud gives its effects to everything inside for a few seconds. Harmful effects reach only others, helpful ones only you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -276,7 +276,7 @@ A wither skull thrown with a lingering potion in your off hand spends the potion
 
 Third slot. No cooldown.
 
-Piglin barters credited to you can add a ghast tear, magma cream or blaze powder.
+Passive: when a piglin near you finishes a barter, it can add a ghast tear, magma cream or blaze powder to what it hands over.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -295,7 +295,7 @@ Nether leading Chronos makes the Timeless Ashwalker.
 
 First slot. No cooldown.
 
-A wither skull you throw opens a Time Bomb field where it hits. Mobs inside are slowed and withered, and arrows flying in stop dead.
+Passive: where a wither skull you throw with Wither King (right-click with a wither skeleton skull) hits, it leaves a field that lasts a few seconds. Mobs inside are slowed hard and get Wither, and arrows that fly into it stop in midair. Players are not affected.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -313,7 +313,7 @@ A wither skull you throw opens a Time Bomb field where it hits. Mobs inside are 
 
 Second slot. Cooldown: 10 s.
 
-A ghast fireball that would hit you stops in the air for a moment, as if caught in a Stasis Field, giving you time to punch it back.
+Passive: a ghast fireball about to hit you stops in midair for a moment instead, then flies on unless you punch it back first.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -328,7 +328,7 @@ A ghast fireball that would hit you stops in the air for a moment, as if caught 
 
 Third slot. No cooldown.
 
-Part of the fire and lava damage you take is deferred and paid back a little at a time. Each Blaze Leech moment pays off one heart of it.
+Passive: part of each fire, lava or magma hit on you is delayed and dealt to you a little at a time over the next seconds. Sometimes when fire hurts you or you hit a burning target in melee, some of what you still owe is cleared.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -352,7 +352,7 @@ Nether leading Crafting makes the Forged Ashwalker.
 
 First slot. No cooldown.
 
-Nether stone you mine comes out already worked: netherrack as nether bricks, then basalt as polished basalt, then blackstone as polished blackstone.
+Passive: netherrack you mine drops as a nether brick instead. From level 2, basalt drops as polished basalt, and at level 3, blackstone drops as polished blackstone.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -363,7 +363,7 @@ Nether stone you mine comes out already worked: netherrack as nether bricks, the
 
 Second slot. No cooldown.
 
-Piglin barters credited to you can hand over their items twice.
+Passive: when a piglin near you finishes a barter, it can hand over all of its items a second time.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -378,7 +378,7 @@ Piglin barters credited to you can hand over their items twice.
 
 Third slot. No cooldown.
 
-When Blaze Leech would feed you, as fire hurts you or you strike a burning target, the heat smelts a few raw ores in your inventory into ingots.
+Passive: sometimes when fire, lava or magma hurts you, or you hit a burning target in melee, a few raw iron, gold or copper in your inventory smelt into ingots.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -395,7 +395,7 @@ Nether leading Discovery makes the Wayfaring Ashwalker.
 
 First slot. No cooldown.
 
-A piglin barter credited to you can pay from a bastion treasure list instead. Explorer's Luck raises the chance.
+Passive: when a piglin near you finishes a barter, it can give one bastion treasure instead of its usual items, such as gold blocks, diamonds, netherite scrap or ancient debris. The chance is higher while you have Explorer's Luck.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -407,7 +407,7 @@ A piglin barter credited to you can pay from a bastion treasure list instead. Ex
 
 Second slot. No cooldown.
 
-Nether stone you break in the Nether can turn up archaeology finds: mostly gold nuggets and quartz, now and then a pottery sherd or a gold ingot.
+Passive: Nether stone you break in the Nether (netherrack, basalt, blackstone and their polished forms) now and then turns up a find: usually gold nuggets or quartz, sometimes a pottery sherd or a gold ingot.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -423,7 +423,7 @@ Nether stone you break in the Nether can turn up archaeology finds: mostly gold 
 
 Third slot. No cooldown.
 
-A wither skull you throw curves gently toward a creature you studied a moment ago: one you clicked, or the one in your sights.
+Passive: a wither skull you throw with Wither King (right-click with a wither skeleton skull) curves gently toward the mob in your sights, or, with none there, toward the last mob you right-clicked a few seconds before.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -445,7 +445,7 @@ Nether leading Enchanting makes the Runic Ashwalker.
 
 First slot. Cooldown: 3 min, 2 min, 90 s at levels 1, 2 and 3.
 
-A mob that dies burning while you are on fire or wield Fire Aspect can leave the best enchantment on its gear as a book.
+Passive: when you kill a burning mob while you are on fire or hold a Fire Aspect weapon, it can drop an enchanted book holding the highest enchantment on the gear it wore. Only mobs wearing enchanted gear count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -460,7 +460,7 @@ A mob that dies burning while you are on fire or wield Fire Aspect can leave the
 
 Second slot. Cooldown: 10 s.
 
-A hit with a Fire Aspect weapon makes you count as burning for Magma Skin for a few seconds, so its bonus damage lands without you being on fire.
+Passive: a melee hit with a Fire Aspect weapon while you are not on fire deals bonus damage, and your melee hits keep that bonus for a few seconds after.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -475,7 +475,7 @@ A hit with a Fire Aspect weapon makes you count as burning for Magma Skin for a 
 
 Third slot. No cooldown.
 
-Piglin barters credited to you can add an enchanted book of Soul Speed or Fire Protection.
+Passive: when a piglin near you finishes a barter, it can add an enchanted book of Soul Speed or Fire Protection at a random level.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -494,7 +494,7 @@ Nether leading Excavation makes the Earthen Ashwalker.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-A wither skull you throw that hits the ground blasts out a 3 by 3 pocket of soft ground and netherrack, and the drops go to your inventory.
+Passive: when a wither skull you throw with Wither King (right-click with a wither skeleton skull) hits a block, it digs out a 3 by 3 pocket of netherrack and soft ground such as dirt, sand and gravel. The blocks go to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -509,7 +509,7 @@ A wither skull you throw that hits the ground blasts out a 3 by 3 pocket of soft
 
 Second slot. No cooldown.
 
-Nether stone you break in the Nether can turn up Nether finds: gold nuggets, quartz, blaze powder and the odd ancient debris.
+Passive: Nether stone you break in the Nether (netherrack, basalt, blackstone and their polished forms) can turn up a find: gold nuggets, quartz or blaze powder, and rarely ancient debris.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -525,7 +525,7 @@ Nether stone you break in the Nether can turn up Nether finds: gold nuggets, qua
 
 Third slot. Cooldown: 20 s.
 
-When a ghast fireball bursts near you, the blocks it knocks loose close to the blast come to you as drops instead of being lost.
+Passive: when a ghast fireball explodes near you, the blocks it destroys close to the blast drop straight into your inventory instead of being lost.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -541,7 +541,7 @@ Nether leading Golemancy makes the Clockwork Ashwalker.
 
 First slot. No cooldown.
 
-Catch fire and your golems near you burn with you, unharmed: fire and lava cannot hurt them, and their hits ignite and deal your Magma Skin bonus.
+Passive: while you are on fire, your golems near you take no fire, lava or magma damage, and their hits deal bonus damage and set the target burning.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -552,7 +552,7 @@ Catch fire and your golems near you burn with you, unharmed: fire and lava canno
 
 Second slot. No cooldown.
 
-When Blaze Leech would feed you, as fire hurts you or you strike a burning target, your golems near you heal too.
+Passive: sometimes when fire, lava or magma hurts you, or you hit a burning target in melee, your golems near you regain some health.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -570,7 +570,7 @@ When Blaze Leech would feed you, as fire hurts you or you strike a burning targe
 
 Third slot. No cooldown.
 
-A wither skeleton you kill can rise again as your servant for a minute, sword and all. One recruit at a time.
+Passive: a wither skeleton you kill can rise again as your servant for a while, holding a stone sword. It attacks the mobs you hit and never targets players, and you can have only one at a time.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -590,7 +590,7 @@ Nether leading Herbalism makes the Verdant Ashwalker.
 
 First slot. No cooldown.
 
-Nether plants you eat with Crimson Feast count as food for Herbalist's Hippo, and each gives a short Fire Resistance in any world.
+Passive: each Nether plant you eat with Crimson Feast (right-click a fungus, roots, sprouts or vines to eat it) gives you extra food and Fire Resistance for a few seconds, in any world.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -605,7 +605,7 @@ Nether plants you eat with Crimson Feast count as food for Herbalist's Hippo, an
 
 Second slot. Cooldown: 20 s.
 
-A strider you ride eats a warped fungus from your inventory for a burst of speed.
+Passive: while you ride a strider and carry warped fungus, the strider eats one from your inventory for a burst of speed lasting a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -621,7 +621,7 @@ A strider you ride eats a warped fungus from your inventory for a burst of speed
 
 Third slot. No cooldown.
 
-When Blaze Leech would feed you, as fire hurts you or you strike a burning target, you also get Herbalist's Hippo's bonus, so a fight in the fire keeps you fed.
+Passive: sometimes when fire, lava or magma hurts you, or you hit a burning target in melee, you gain a hunger point or two (half a drumstick each).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -642,7 +642,7 @@ Nether leading Hunter makes the Feral Ashwalker.
 
 First slot. No cooldown.
 
-A wither skull you throw seeks the creature your Blood Trail follows, one you wounded below half health. A kill with it can drop trophy materials and a head.
+Passive: a wither skull you throw with Wither King (right-click with a wither skeleton skull) homes in on the last mob you left at half health or lower, if it is close enough. Mobs your skulls kill can drop trophies such as bones, leather or gunpowder, and some drop their head.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -657,7 +657,7 @@ A wither skull you throw seeks the creature your Blood Trail follows, one you wo
 
 Second slot. No cooldown.
 
-Piglin barters credited to you can pay one more of an item they handed over.
+Passive: when a piglin near you finishes a barter, it can hand over one of its item stacks a second time.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -672,7 +672,7 @@ Piglin barters credited to you can pay one more of an item they handed over.
 
 Third slot. No cooldown.
 
-A ghast fireball or explosion that hurts you fills Adrenaline as if you were badly wounded, until the ringing fades.
+Passive: when a ghast fireball or other explosion hurts you, for a few seconds your hits deal bonus damage as if you were badly wounded. If your health is already that low, it adds nothing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -693,7 +693,7 @@ Nether leading Kinetics makes the Kinetic Ashwalker.
 
 First slot. Cooldown: 1 s.
 
-Lava Walker carries your sprint: you skate across lava near sprint speed, and jumping off lava bounces you up as Rubber Soul does.
+Passive: while you stride across lava in the Nether with Hellwalker (moving on lava pushes you across it), sprinting skates you along at close to sprint speed, and jumping bounces you up off the lava.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -709,7 +709,7 @@ Lava Walker carries your sprint: you skate across lava near sprint speed, and ju
 
 Second slot. No cooldown.
 
-Blasts that Ghast Ward softens throw you as a controlled launch along your look instead of knocking you about, and the landing does not hurt.
+Passive: in the Nether, a ghast fireball or explosion that hurts you throws you the way you are looking instead of knocking you back. The landing after it does no fall damage, up to a set height.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -727,7 +727,7 @@ Blasts that Ghast Ward softens throw you as a controlled launch along your look 
 
 Third slot. No cooldown.
 
-Spear hits from a strider's back carry its speed as Mounted Shock does, and add fire damage.
+Passive: while you ride a strider, your spear hits deal extra damage the faster the strider moves, plus bonus fire damage, and set the target burning.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -750,7 +750,7 @@ Nether leading Pickaxes makes the Deep Ashwalker.
 
 First slot. No cooldown.
 
-While you are on fire, ore you mine comes out smelted. At the top level ancient debris comes out as netherite scrap.
+Passive: while you are on fire, iron, gold and copper ore you mine can drop ingots instead of raw ore. At the top level, ancient debris drops as netherite scrap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -766,7 +766,7 @@ While you are on fire, ore you mine comes out smelted. At the top level ancient 
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A wither skull you throw breaks the stone and netherrack around where it hits into your inventory, ore smelted as Autosmelt does.
+Passive: when a wither skull you throw with Wither King (right-click with a wither skeleton skull) hits a block, it breaks the stone, Nether stone and iron, gold or copper ore around that spot. The blocks go to your inventory, with the ore smelted into ingots.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -781,7 +781,7 @@ A wither skull you throw breaks the stone and netherrack around where it hits in
 
 Third slot. No cooldown.
 
-Breaking Nether stone in the Nether builds Stone Skin's stacking resistance, so a long dig hardens you.
+Passive: each netherrack, basalt or blackstone block you break in the Nether adds a stack, and every few stacks raise your Resistance by a level, up to a cap. Stacks fade a few seconds after your last break.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -803,7 +803,7 @@ Nether leading Ranged makes the Far-Sighted Ashwalker.
 
 First slot. No cooldown.
 
-While you are on fire, your arrows fly burning and set what they hit alight. From level 2, a burning arrow that lands feeds you as Blaze Leech does.
+Passive: while you are on fire, arrows you shoot fly burning and set the mob or player they hit burning. From level 2, each such hit also gives you a little food and Regeneration, at most once every few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -824,7 +824,7 @@ While you are on fire, your arrows fly burning and set what they hit alight. Fro
 
 Second slot. No cooldown.
 
-Sneak with a wither skeleton skull in hand to see where a throw would fly, and Force Shot's speed carries into the skull you throw.
+Start sneaking with a wither skeleton skull in your main hand to see a line, shown only to you, where a thrown skull would fly. Skulls you throw with Wither King (right-click with the skull) also fly faster.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -841,7 +841,7 @@ Sneak with a wither skeleton skull in hand to see where a throw would fly, and F
 
 Third slot. No cooldown.
 
-When Wither Resistance stops Wither on you, your next arrows carry Wither I.
+Passive: each time Wither damage on you is cancelled, such as by Wither King's Wither resistance, your next few arrows are charged. A charged arrow gives the mob or player it hits Wither for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -861,7 +861,7 @@ Nether leading Rift makes the Rifted Ashwalker.
 
 First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-Lava never keeps you: fall into it, or burn low in it, and you blink out to the last solid block you stood on, spending one ender pearl.
+Passive: when lava hurts you after a fall into it, or would leave your health low, and you carry an ender pearl, the pearl is used and you blink back to the last solid block you stood on, with the fire put out.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -877,7 +877,7 @@ Lava never keeps you: fall into it, or burn low in it, and you blink out to the 
 
 Second slot. Cooldown: 10 s.
 
-Warped fungus you eat with Crimson Feast sends you along your look in a short blink to a safe landing.
+Eat a warped fungus with Crimson Feast (right-click it) to blink forward the way you face, to the farthest safe spot on solid ground before a wall.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -888,7 +888,7 @@ Warped fungus you eat with Crimson Feast sends you along your look in a short bl
 
 Third slot. No cooldown.
 
-A Rift Gate jump you make while riding a strider takes the strider along, and you land back in the saddle.
+Passive: when a teleport, such as a Rift Gate jump (a gate item that returns you to a bound spot), moves you while you ride a strider, the strider is taken along and you land back in its saddle.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -904,7 +904,7 @@ Nether leading Seaborne makes the Tidal Ashwalker.
 
 First slot. Cooldown: 45 s.
 
-Step onto lava while wet and it cools under your feet for a moment, then melts back. Water buckets work in the Nether for you; the water stays still and evaporates after 30 s.
+Step onto lava while wet, or within a few seconds of leaving water or rain, to start a steam walk: for a few seconds, lava under and around your feet turns solid as you walk, then melts back. Water buckets also work in the Nether for you, making a still pool that never flows or hardens lava and dries up after a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -927,7 +927,7 @@ Step onto lava while wet and it cools under your feet for a moment, then melts b
 
 Second slot. No cooldown.
 
-Soaked through, you count as burning for Magma Skin: your melee hits deal part of its bonus and scald the target without fire touching you.
+Passive: while you are wet (in water or rain) and not on fire, your melee hits deal bonus damage and set the target burning for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -943,7 +943,7 @@ Soaked through, you count as burning for Magma Skin: your melee hits deal part o
 
 Third slot. Cooldown: 4 s.
 
-Swimming in water above magma or beside lava feeds you as Blaze Leech does, with Regeneration while you stay in it.
+Passive: while you move through water with magma blocks or lava close below or beside you, every few seconds you heal a little, gain some food and get Regeneration.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -961,7 +961,7 @@ Nether leading Stealth makes the Silent Ashwalker.
 
 First slot. Cooldown: 6 s, 4 s, 3 s at levels 1, 2 and 3.
 
-While you are on fire you leave a smoke cloud now and then, with no gunpowder spent. Mobs inside it lose track of you.
+Passive: while fire, lava or magma is burning you, you leave a smoke cloud where you stand every few seconds. Mobs inside a cloud lose track of you and cannot target you until it clears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -977,7 +977,7 @@ While you are on fire you leave a smoke cloud now and then, with no gunpowder sp
 
 Second slot. No cooldown.
 
-Piglins leave you alone while you sneak, and at the top level always. Piglin Broker also credits you with barters from further away.
+Passive: piglins do not target you while you sneak, and at the top level not at all. Piglin Broker's bonus (extra items from piglin barters near you) also reaches piglins farther away. Piglin brutes are not affected.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -989,7 +989,7 @@ Piglins leave you alone while you sneak, and at the top level always. Piglin Bro
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Surviving a ghast fireball throws up ash around you. Ghasts and blazes lose sight of you.
+Passive: when a ghast fireball hits you and you survive, ghasts and blazes stop targeting you and cannot target you again for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1009,7 +1009,7 @@ Nether leading Swords makes the Bladed Ashwalker.
 
 First slot. No cooldown.
 
-Sword hits while you burn open a Bloody Blade bleed. Its pulses set the target alight and can feed you as Blaze Leech does.
+Passive: while you are on fire, a sword hit makes the target bleed (takes small damage in quick pulses) for a moment. Each pulse sets it burning and can feed you a little food and Regeneration. A new bleed can start only every few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1032,7 +1032,7 @@ Sword hits while you burn open a Bloody Blade bleed. Its pulses set the target a
 
 Second slot. No cooldown.
 
-A wither skull you throw that hits a mob stops it healing, as Witherblade does, and your next sword hit on it within a few seconds cuts deeper.
+Passive: when a wither skull you throw with Wither King (right-click with a wither skeleton skull) hits a mob, the mob cannot regain health for a few seconds. Your next sword hit on it in that time deals extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1048,7 +1048,7 @@ A wither skull you throw that hits a mob stops it healing, as Witherblade does, 
 
 Third slot. No cooldown.
 
-Sword hits while you burn build a Blade Flow that fire damage does not break, and each stack is worth more attack speed.
+Passive: while you are on fire, each sword hit adds a stack of attack speed, up to a cap, on top of Tempest Flow's. Fire, lava and magma damage do not reset these stacks, but other damage does, and they fade a few seconds after your last hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1069,7 +1069,7 @@ Nether leading Taming makes the Wild Ashwalker.
 
 First slot. No cooldown.
 
-While you are in the Nether or on fire, pets near you take no fire, lava or magma damage, and their bites can set targets alight.
+Passive: while you are in the Nether or on fire, your pets near you take no fire, lava or magma damage, and their melee hits can set the target burning.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1085,7 +1085,7 @@ While you are in the Nether or on fire, pets near you take no fire, lava or magm
 
 Second slot. Cooldown: 1 s.
 
-Lava Walker carries your pets with you. Pets close behind follow you across lava without sinking or burning.
+Passive: while you stride across lava in the Nether with Hellwalker (moving on lava pushes you across it), a few of your pets close to you are pulled along after you and take no fire or lava damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1104,7 +1104,7 @@ Lava Walker carries your pets with you. Pets close behind follow you across lava
 
 Third slot. No cooldown.
 
-Ghast Ward spreads over your pets near you, so ghast fireballs and other explosions hurt them less too.
+Passive: your pets near you take less damage from ghast fireballs and other explosions.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1124,7 +1124,7 @@ Nether leading TragOul makes the Sanguine Ashwalker.
 
 First slot. No cooldown.
 
-A wither skull you throw drinks from what it hits: part of its damage heals you, and what you cannot use goes to your blood reservoir. At the top level, a mob the skull kills bursts in a plague nova.
+Passive: damage from a wither skull you throw with Wither King (right-click with a wither skeleton skull) heals you for a share of it, and any excess fills your blood reservoir (Crimson Tide's store of overhealing). At the top level, a skull kill bursts and damages hostile mobs around it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1144,7 +1144,7 @@ A wither skull you throw drinks from what it hits: part of its damage heals you,
 
 Second slot. No cooldown.
 
-While you are on fire, the damage you deal heals you as Soul Siphon does, and more.
+Passive: while you are on fire, damage you deal to a mob or player heals you for a share of it, up to a limit each second. This heals on top of Crimson Tide's own healing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1159,7 +1159,7 @@ While you are on fire, the damage you deal heals you as Soul Siphon does, and mo
 
 Third slot. No cooldown.
 
-Mobs that die in lava or fire near you fill your blood reservoir.
+Passive: when a mob dies from fire, burning or lava within a few blocks of you, it adds blood to your blood reservoir (Crimson Tide's store of overhealing, spent by TragOul abilities before your health).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1179,7 +1179,7 @@ Nether leading Unarmed makes the Iron-Fisted Ashwalker.
 
 First slot. No cooldown.
 
-Standing in fire or on magma banks heat charges. Your next bare-hand hit spends them all for fire damage and sets the target alight.
+Passive: while you stand in fire or lava, on a magma block or campfire, or are burning, you bank a heat charge every few seconds, up to a cap. Your next punch with an empty main hand spends every charge for bonus damage and sets the target burning.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1196,7 +1196,7 @@ Standing in fire or on magma banks heat charges. Your next bare-hand hit spends 
 
 Second slot. No cooldown.
 
-A creature you grab with a sneaking bare-hand hit while you are on fire catches fire and burns for as long as you hold on.
+While you are on fire, sneak and punch a mob or player with no tool in either hand (the same input that grabs with Seismic Throw) to set it burning. It then takes fire damage every second while you keep sneaking close to it, for a few seconds at most.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1213,7 +1213,7 @@ A creature you grab with a sneaking bare-hand hit while you are on fire catches 
 
 Third slot. No cooldown.
 
-A ghast fireball you punch back flies faster and bursts harder.
+Passive: a ghast fireball you punch back with an empty main hand flies faster, and its explosion deals extra damage to everything around it but you.
 
 | Key | Default | What it does |
 |---|---|---|

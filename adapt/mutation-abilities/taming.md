@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Taming"
 description: "The abilities of every mutation Taming leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,7 +19,7 @@ Taming leading Agility makes the Fleet Packmaster.
 
 First slot. No cooldown.
 
-An arrow aimed at a running pet of yours can miss and nudge it aside, as Cat Reflexes does for you. Guardian Instinct leaps reach you from farther away.
+Passive: while you hold Untouchable, a projectile that hits one of your pets while it runs may miss, and the pet hops aside. While you hold Blood Bond, a shot that no pet leapt in front of gets a second intercept roll, and a pet from farther away can take it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -35,7 +35,7 @@ An arrow aimed at a running pet of yours can miss and nudge it aside, as Cat Ref
 
 Second slot. No cooldown.
 
-Mounts you own use Vault and Featherfoot: a fence in their path is cleared in a hop, and they never trample crops or slow in berry bushes or powder snow.
+Passive: while you ride a mount you own, it hops over fences and walls in its path, never tramples farmland and is not slowed by berry bushes. Higher levels clear taller walls and add powder snow, then cobwebs, honey blocks and soul sand.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -56,7 +56,7 @@ Mounts you own use Vault and Featherfoot: a fence in their path is cleared in a 
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-When one of your pets lands a kill, you dash forward with a burst of speed to chase the next target behind the pack.
+Passive: when one of your pets kills a mob, you gain Speed for a few seconds and dash forward in the direction you face.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -78,7 +78,7 @@ Taming leading Architect makes the Stonewrought Packmaster.
 
 First slot. No cooldown.
 
-When your pet would fall far or step into lava, a tinted glass block forms under it for 10 seconds. Wolves following you along a cliff stop dying at the edge.
+Passive: while you hold Skyhook, when one of your pets near you falls from a height or ends up in lava, a tinted glass block forms under it to catch it and turns back after a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -96,7 +96,7 @@ When your pet would fall far or step into lava, a tinted glass block forms under
 
 Second slot. No cooldown.
 
-Animals you tame or breed inside a fenced pen you built get a stronger Stable Hand bias.
+Passive: an animal you tame or breed inside a pen of fences, gates or walls you placed, closed on at least three sides, gets extra speed, jump and health on top of Stable Hand's bonus.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -113,7 +113,7 @@ Animals you tame or breed inside a fenced pen you built get a stronger Stable Ha
 
 Third slot. No cooldown.
 
-Your idle wolves fetch the Scaffolder refunds and Mason's Eraser overflow that fall while you build and bring them back to you.
+Passive: while you hold One Mind and either Skyhook or Wrecking Hand, block items that drop near you, such as leftovers from building, are fetched by your idle wolves and put straight into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -136,7 +136,7 @@ Taming leading Axes makes the Cleaving Packmaster.
 
 First slot. No cooldown.
 
-Your pets' bites strip armor as Sunder stacks, up to part of its cap. A bite on a target holding up a shield knocks the shield out for a few seconds.
+Passive: while you hold Sundering Cleave, each bite from your pets adds a shred stack (it lowers the target's armor for a few seconds), up to part of Sundering Cleave's cap. A bite on a player raising a shield disables the shield for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -155,7 +155,7 @@ Your pets' bites strip armor as Sunder stacks, up to part of its cap. A bite on 
 
 Second slot. No cooldown.
 
-When one of your pets lands a kill, your next axe hit cleaves one more creature beside the one you strike.
+Passive: after one of your pets kills a mob, your next axe hit within a few seconds also strikes the nearest hostile mob beside your target for part of the damage. Works only while you hold Sundering Cleave.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -172,7 +172,7 @@ When one of your pets lands a kill, your next axe hit cleaves one more creature 
 
 Third slot. No cooldown.
 
-Damage that Shared Pain would pass to your pets is soaked up by your Bark Hide stacks first, so a stocked woodsman spares his dogs.
+Passive: when Blood Bond moves part of a hit you take onto your pets, your Bark Hide stacks (absorption from breaking logs with an axe) take that damage off your pets instead. Each stack soaks a little and then breaks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -191,7 +191,7 @@ Taming leading Blocking makes the Shielded Packmaster.
 
 First slot. No cooldown.
 
-A pet that takes a projectile for you sends it back at the shooter, as Mirror Guard returns a shot, and each save puts durability back on your shield.
+Passive: while you hold Mirror Guard, when a pet leaps in front of a shot for you through Blood Bond, it sends the shot back at the shooter. Each such save also repairs a little of a shield you hold.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -207,7 +207,7 @@ A pet that takes a projectile for you sends it back at the shooter, as Mirror Gu
 
 Second slot. No cooldown.
 
-Wolves wearing wolf armor hold their ground like Bastion Stance: hits from the front hurt them less and do not knock them back.
+Passive: while you hold Living Wall, your wolves wearing wolf armor take less damage from hits in front of them and are not knocked back by those hits.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -224,7 +224,7 @@ Wolves wearing wolf armor hold their ground like Bastion Stance: hits from the f
 
 Third slot. No cooldown.
 
-Last Breath sets your pet down behind your shield instead of beside you. If you are blocking when it lands, it heals at once.
+Passive: when Blood Bond saves one of your pets from death, the pet is set down just behind you instead of beside you. If you are blocking with a shield when it lands, it also heals.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -245,7 +245,7 @@ Taming leading Brewing makes the Distilled Packmaster.
 
 First slot. No cooldown.
 
-Use a potion on your pet to feed it. A harmful potion rides its next bites onto what it attacks, and a helpful one stays on the pet for a few minutes.
+Right-click one of your pets with a drinkable potion to feed it to the pet, leaving you the empty bottle. A harmful potion coats its next few bites, each giving the target that effect for a few seconds, and a helpful one stays on the pet for a few minutes.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -262,7 +262,7 @@ Use a potion on your pet to feed it. A harmful potion rides its next bites onto 
 
 Second slot. No cooldown.
 
-Shared Pain hurts a pet less while it carries a helpful effect.
+Passive: when Blood Bond moves part of a hit you take onto your pets, a pet with any helpful potion effect on it gets back a share of the damage it took.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -277,7 +277,7 @@ Shared Pain hurts a pet less while it carries a helpful effect.
 
 Third slot. No cooldown.
 
-A pet near you leaps into a harmful splash potion thrown at you and takes it in your place, as Guardian Instinct takes shots, with the effect cut short on the pet.
+Passive: while you hold Blood Bond, when someone else's harmful splash potion hits you, your nearest pet leaps in and takes it, so you get none of its effects. The pet gets the effects for a shorter time.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -298,7 +298,7 @@ Taming leading Chronos makes the Timeless Packmaster.
 
 First slot. No cooldown.
 
-The share of your damage that Shared Pain puts on your pets is taken as Borrowed Time debt, paid back at 1 health a second instead of all at once. Healing pays the debt first.
+Passive: when Blood Bond moves part of a hit you take onto your pets, each pet takes that damage slowly instead of all at once, up to a cap. It loses a little health each second until the debt is paid, never below half a heart, and healing the pet pays the debt first.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -314,7 +314,7 @@ The share of your damage that Shared Pain puts on your pets is taken as Borrowed
 
 Second slot. No cooldown.
 
-The creature you send your pack at with the whistle is rooted, as Aberrant Touch roots, the moment the first pet bites it.
+Send your pets at a mob with the Beastmaster's Whistle (One Mind's right-click), and the first bite on it within a few seconds roots it (stops it in place) for a moment. Works only while you hold Frozen Moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -332,7 +332,7 @@ The creature you send your pack at with the whistle is rooted, as Aberrant Touch
 
 Third slot. No cooldown.
 
-Pack Leader Aura's Speed and Regeneration stay on your pets for a while after they leave its radius.
+Passive: while you hold Alpha, a pet that leaves your aura keeps the aura's Speed and Regeneration for a few seconds afterward.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -347,7 +347,7 @@ Taming leading Crafting makes the Forged Packmaster.
 
 First slot. No cooldown.
 
-Click a wolf, llama or horse you own with an empty Boutilier backpack to strap it on as a saddlebag. Whatever your bagged wolf fetches goes into its bag; sneak-click the pet with an empty hand to take it out.
+Right-click a wolf, llama, horse, donkey or mule you own with an empty Boutilier backpack to strap it on as a saddlebag. Sneak and right-click the pet with an empty hand to open the bag. While you hold One Mind, a bagged wolf puts the drops it fetches near you into its bag. Contents are lost if the pet dies.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -367,7 +367,7 @@ Click a wolf, llama or horse you own with an empty Boutilier backpack to strap i
 
 Second slot. No cooldown.
 
-Animals your pets kill drop cooked meat, and hide animals now and then drop extra leather, with Craftable Leather.
+Passive: each raw meat an animal drops when one of your pets kills it may come out already cooked. Hide animals (cows, mooshrooms, horses, donkeys, mules, llamas, hoglins and camels) may also drop one extra leather.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -383,7 +383,7 @@ Animals your pets kill drop cooked meat, and hide animals now and then drop extr
 
 Third slot. No cooldown.
 
-A pet in Masterwork armor that takes a shot for you through Guardian Instinct spends armor durability instead of its own health.
+Passive: when a pet wearing Masterwork body armor leaps in front of a shot for you through Blood Bond, the armor loses durability instead of the pet losing health.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -402,7 +402,7 @@ Taming leading Discovery makes the Wayfaring Packmaster.
 
 First slot. No cooldown.
 
-When you breed animals, the young take after the best speed, jump and health of either parent, as Insight would show them, before Stable Hand's bias is added.
+Passive: while you hold Omniscience, a baby from animals you breed gets its speed, jump and health raised toward the better parent's, closing part of the gap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -417,7 +417,7 @@ When you breed animals, the young take after the best speed, jump and health of 
 
 Second slot. No cooldown.
 
-An idle wolf of yours sniffs out suspicious sand and gravel nearby, digs it up, and brings you what Archaeologist would have found.
+Passive: while you hold One Mind, every so often an idle wolf of yours finds suspicious sand or gravel near it, digs it up and brings you one of Archaeologist's bonus rewards. The block turns to plain sand or gravel, so its normal brushing loot is lost.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -437,7 +437,7 @@ An idle wolf of yours sniffs out suspicious sand and gravel nearby, digs it up, 
 
 Third slot. No cooldown.
 
-Riding one of your mounts, Trailblazer's speed reward goes to the mount as well.
+Passive: while you hold Explorer's Luck and ride a mount you own, any Speed effect on you is shared with the mount, up to a Speed level that rises with this ability's level.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -457,7 +457,7 @@ Taming leading Enchanting makes the Runic Packmaster.
 
 First slot. No cooldown.
 
-Creatures in enchanted gear your pets kill drop part of Arcane Siphon's experience as orbs and can drop one of their enchantments as a book.
+Passive: when one of your pets kills a mob that wears or holds enchanted gear, the mob drops extra experience orbs for each enchantment on that gear. It may also drop an enchanted book with one of those enchantments.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -474,7 +474,7 @@ Creatures in enchanted gear your pets kill drop part of Arcane Siphon's experien
 
 Second slot. No cooldown.
 
-Experience orbs out of your reach are picked up by your idle wolves and carried back to you.
+Passive: while you hold One Mind, your idle wolves run to experience orbs near you that are out of your pickup reach and bring the experience back to you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -489,7 +489,7 @@ Experience orbs out of your reach are picked up by your idle wolves and carried 
 
 Third slot. No cooldown.
 
-A pet that takes a shot for you with Guardian Instinct uses your armor's Protection levels to cut the damage.
+Passive: when a pet leaps in front of a shot for you through Blood Bond, it takes less damage for each level of Protection on the armor you wear, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -509,7 +509,7 @@ Taming leading Excavation makes the Earthen Packmaster.
 
 First slot. No cooldown.
 
-Now and then an idle wolf near you paws up a dirt, sand or gravel block, rolls your Treasure Hunter loot and fetches it to you.
+Passive: while you hold One Mind and Gravekeeper, every so often an idle wolf of yours digs at dirt, sand or gravel near it and brings you a treasure find from Gravekeeper's loot. The ground is left as it was.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -528,7 +528,7 @@ Now and then an idle wolf near you paws up a dirt, sand or gravel block, rolls y
 
 Second slot. No cooldown.
 
-A donkey, mule or llama you own near you catches what Shovel Drop to Inventory cannot fit and carries it. Sneak-click it with an empty hand to take it all.
+Passive: when you dig with a shovel and a drop does not fit in your inventory, a donkey, mule or llama of yours nearby catches it in its saddlebag instead. Sneak and right-click the animal with an empty hand to take everything out. Contents are lost if it dies.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -545,7 +545,7 @@ A donkey, mule or llama you own near you catches what Shovel Drop to Inventory c
 
 Third slot. No cooldown.
 
-When Guardian Instinct sends a pet to take a shot for you, the pet kicks a Clod Hurler clod back at the shooter.
+Passive: when a pet leaps in front of a shot for you through Blood Bond, it kicks a clod of dirt back at the shooter, damaging it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -561,7 +561,7 @@ Taming leading Golemancy makes the Clockwork Packmaster.
 
 First slot. Cooldown: 2 s.
 
-Your golems count as pets: Alpha's buffs reach them inside its aura, they share your hits with Blood Bond, and the Beastmaster's Whistle sends them at a target or calls them back.
+Passive: your golems count as pets. In Alpha's aura they hit harder, have more health and get its Speed and Regeneration, and with Blood Bond part of each hit you take moves onto nearby golems. Right-click a mob with the Beastmaster's Whistle to send nearby golems at it, or sneak and right-click to call them to you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -581,7 +581,7 @@ Your golems count as pets: Alpha's buffs reach them inside its aura, they share 
 
 Second slot. No cooldown.
 
-Click one of your iron golems with a saddle to ride it. It walks where you look, slower than a horse, Mounted Tactics' damage applies from its back, and it fights what you hit.
+Right-click one of your iron golems with a saddle to ride it, keeping the saddle. It walks where you look, slower than a horse, your melee hits from its back deal extra damage, and the golem attacks whatever you hit. Works only while you hold Forgemaster.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -600,7 +600,7 @@ Click one of your iron golems with a saddle to ride it. It walks where you look,
 
 Third slot. No cooldown.
 
-When Last Breath saves one of your pets, it is sent to your nearest golem's home instead of beside you, and Golem Mending heals it there.
+Passive: while you hold Grand Overseer, when Blood Bond saves one of your pets from death, the pet is sent to the home spot of your nearest golem and heals there over several seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -621,7 +621,7 @@ Taming leading Herbalism makes the Verdant Packmaster.
 
 First slot. No cooldown.
 
-Each of your sitting pets runs a small Wildgrowth pulse of its own around it, and no pet of yours tramples farmland. Sit a wolf in each field to keep it growing.
+Passive: while you hold Wildgrowth, your sitting pets make the crops around them grow every few seconds, up to a number of pets that rises with level. Your pets never trample farmland.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -640,7 +640,7 @@ Each of your sitting pets runs a small Wildgrowth pulse of its own around it, an
 
 Second slot. No cooldown.
 
-Riding one of your mounts across ripe crops harvests and replants them as you pass, with Harvest & Replant doing the work from the saddle. From level 2 the harvest goes into your inventory with Hoe Drop to Inventory.
+Passive: while you hold Harvest Moon and ride a mount you own, ripe crops it walks over are harvested and replanted, in a row that widens with level. From level 2 the harvest goes straight into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -656,7 +656,7 @@ Riding one of your mounts across ripe crops harvests and replants them as you pa
 
 Third slot. No cooldown.
 
-A pet of yours that gets hurt eats a crop from your inventory, and Tame Regeneration heals it twice as much from that hit.
+Passive: when one of your pets near you takes a hit, it eats one crop from your inventory (wheat, carrots, potatoes, beetroot, berries or melon slices) and heals again by the amount Alpha heals it. Works only while you hold Alpha.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -676,7 +676,7 @@ Taming leading Hunter makes the Feral Packmaster.
 
 First slot. No cooldown.
 
-A bite from your pet that leaves a mob badly wounded starts your Stalker's Trail blood trail on it, and a kill your pet makes can roll your trophies as a precise kill.
+Passive: when your pet's bite leaves a mob badly wounded, the mob leaves Stalker's Trail's blood trail that only you can see. Mobs your pets kill may also drop its trophies, such as extra leather, bones or a head. Works only while you hold Stalker's Trail.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -688,7 +688,7 @@ A bite from your pet that leaves a mob badly wounded starts your Stalker's Trail
 
 Second slot. No cooldown.
 
-Fetch wolves also go after the drops of mobs you killed far away, such as with a bow, and bring them back to you.
+Passive: while you hold One Mind, when you kill a mob too far away for One Mind's fetch, such as with a bow, your idle wolves run out to its drops and bring them back to your feet.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -707,7 +707,7 @@ Fetch wolves also go after the drops of mobs you killed far away, such as with a
 
 Third slot. No cooldown.
 
-When Last Breath saves one of your pets, Adrenaline fires for you as if you were at half health.
+Passive: while you hold Blood Frenzy, when Blood Bond saves one of your pets from death, your melee hits deal extra damage for a few seconds, as if Blood Frenzy had set off at low health.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -727,7 +727,7 @@ Taming leading Kinetics makes the Kinetic Packmaster.
 
 First slot. No cooldown.
 
-Your pets bounce like Rubber Soul and take less fall damage. A pet that pounces from 3 or more blocks up hits like a small mace smash.
+Passive: while you hold Featherweight, your pets take less fall damage and bounce when they land. A pet that bites while dropping from a few blocks up hits harder, like a small mace smash. It needs the bounciness attribute and is left out on server versions without it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -746,7 +746,7 @@ Your pets bounce like Rubber Soul and take less fall damage. A pet that pounces 
 
 Second slot. No cooldown.
 
-Beast Recall reaches farther, and the pet lands beside you with a small Windburst that clears mobs away from you.
+Sneak and right-click with the Beastmaster's Whistle to recall your nearest pet within range (One Mind's recall). The pet lands beside you with a gust that throws hostile mobs near you away. Works only while you hold Comet.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -766,7 +766,7 @@ Beast Recall reaches farther, and the pet lands beside you with a small Windburs
 
 Third slot. No cooldown.
 
-Your pets intercept shots with Guardian Instinct from farther away, dashing in as Lunge Conductor dashes.
+Passive: while you hold Blood Bond, a shot that no pet leapt in front of gets a second roll at Blood Bond's intercept chance, and this time a pet from farther away can dash in and take it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -787,7 +787,7 @@ Taming leading Nether makes the Infernal Packmaster.
 
 First slot. No cooldown.
 
-Wild Empathy works on hoglins with crimson fungus. A bonded hoglin follows you and fights what hurts you or what you hit.
+Right-click a hoglin with crimson fungus to try to bond it, using one fungus per try. A bonded hoglin follows you, never attacks you or your pets, and fights mobs that hurt you or that you hit. Like any hoglin, it turns into a zoglin outside the Nether.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -803,7 +803,7 @@ Wild Empathy works on hoglins with crimson fungus. A bonded hoglin follows you a
 
 Second slot. No cooldown.
 
-Your idle wolves wade into lava for a dropped item and bring it back, safe from the heat while they do. An item they go for does not burn.
+Passive: while you hold One Mind and Hellwalker, an idle wolf of yours wades into lava near you, with Fire Resistance, for an item still floating there, such as netherite gear, and brings it back to your feet. A wolf also sets off the moment an item near you starts to burn.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -818,7 +818,7 @@ Your idle wolves wade into lava for a dropped item and bring it back, safe from 
 
 Third slot. No cooldown.
 
-Wither skeletons your pets kill count as yours for Wither Harvest, so the pack brings home bones, coal and skulls.
+Passive: wither skeletons your pets kill drop part of Wither King's harvest: extra bones and coal, and a chance at a skull. Works only while you hold Wither King.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -833,7 +833,7 @@ Taming leading Pickaxes makes the Deep Packmaster.
 
 First slot. No cooldown.
 
-Tame Regeneration heals your pets more while they stand on stone or deepslate. At level 3 every pet of yours below Y 40 has Resistance I.
+Passive: while you hold Alpha, a pet of yours hit while standing on stone, deepslate or similar rock heals extra on top of Alpha's heal. From level 3, your pets deep underground near you also have Resistance.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -853,7 +853,7 @@ Tame Regeneration heals your pets more while they stand on stone or deepslate. A
 
 Second slot. No cooldown.
 
-While you mine, your nearest wolf growls when a creeper comes close, and the creeper glows for you.
+Passive: for a few seconds after you break a block with a pickaxe, a creeper coming near you makes your nearest wolf growl, and the creeper glows red for you for a moment. Needs one of your wolves nearby.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -868,7 +868,7 @@ While you mine, your nearest wolf growls when a creeper comes close, and the cre
 
 Third slot. No cooldown.
 
-When one of your pets lands a kill below ground, you gain a Stone Skin stack.
+Passive: when one of your pets kills a mob deep underground, you gain a stack, and every few stacks raise your Resistance by a level, up to a cap. The stacks fade a few seconds after the last such kill. Works only while you hold Eternal Pick.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -887,7 +887,7 @@ Taming leading Ranged makes the Far-Sighted Packmaster.
 
 First slot. No cooldown.
 
-Your llamas spit at whatever you shoot or whatever hurts you. The spit carries your Pinning Shot, plus Floaters at level 3.
+Passive: your llamas near you spit at any mob or player you hit with a projectile, and at any mob that hurts you. While you hold Hunter's Web, the spit slows its target, and from level 3 it also lifts it with Levitation.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -907,7 +907,7 @@ Your llamas spit at whatever you shoot or whatever hurts you. The spit carries y
 
 Second slot. No cooldown.
 
-Idle wolves fetch your arrows that missed and bring them back.
+Passive: while you hold One Mind, your idle wolves fetch arrows you shot that are stuck in blocks near you and put them back in your inventory. Arrows you could not pick up anyway, such as Infinity arrows, are left.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -921,7 +921,7 @@ Idle wolves fetch your arrows that missed and bring them back.
 
 Third slot. No cooldown.
 
-Each kill your pets land makes your next arrows pierce one more mob.
+Passive: each mob one of your pets kills charges your next arrows, and each charged arrow you shoot pierces through one more mob. A new pet kill refills the charges instead of adding to them.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -936,7 +936,7 @@ Taming leading Rift makes the Rifted Packmaster.
 
 First slot. No cooldown.
 
-Your pets blink to reach a target or catch up with you, and arrive with Rift Resistance.
+Passive: while you hold Phase Step, a pet of yours that is far from the mob it is chasing, or lagging behind you, teleports a short way toward it and arrives with Resistance for a moment. Sitting pets stay put.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -957,7 +957,7 @@ Your pets blink to reach a target or catch up with you, and arrive with Rift Res
 
 Second slot. No cooldown.
 
-Drops near you that your wolves fetch go straight into your ender chest instead of being carried back.
+Passive: while you hold One Mind and Pocket Realm, your idle wolves fetch items lying near you and put them straight into your ender chest, up to a number of items each minute. What does not fit is dropped beside you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -977,7 +977,7 @@ Drops near you that your wolves fetch go straight into your ender chest instead 
 
 Third slot. No cooldown.
 
-A pet Last Breath saves is sent to the spot your bound Rift Gate eye points at instead of beside you, out of the fight.
+Passive: when Blood Bond saves one of your pets from death, the pet is sent on to the spot your bound Rift Gate recall gate leads to, out of the fight. You must carry a bound gate, which is not used up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -997,7 +997,7 @@ Taming leading Seaborne makes the Tidal Packmaster.
 
 First slot. No cooldown.
 
-Your horse type mounts swim well and never throw you in deep water. From level 2 your pets breathe underwater, and at level 3 they heal with Brine Skin's regeneration in water.
+Passive: a horse, donkey, mule or camel you own swims where you look while you ride it in water, and does not throw you off unless you sneak. While you hold Leviathan, from level 2 your pets in water never run out of air, and from level 3 they also regenerate there.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1018,7 +1018,7 @@ Your horse type mounts swim well and never throw you in deep water. From level 2
 
 Second slot. No cooldown.
 
-Wild Empathy also bonds axolotls with a bucket of tropical fish and turtles with seagrass. They follow you in water.
+Right-click an axolotl with a bucket of tropical fish, or a turtle with seagrass, to try to bond it. Each try uses the fish (you keep a water bucket) or one seagrass. A bonded axolotl or turtle follows you around.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1036,7 +1036,7 @@ Wild Empathy also bonds axolotls with a bucket of tropical fish and turtles with
 
 Third slot. No cooldown.
 
-When one of your pets lands a kill in water, you gain Dolphin's Grace and Conduit Power.
+Passive: when one of your pets kills a mob while the pet or the mob is in water, you gain Dolphin's Grace and Conduit Power for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1055,7 +1055,7 @@ Taming leading Stealth makes the Silent Packmaster.
 
 First slot. No cooldown.
 
-A mob your pet bites loses you for a moment, so your next hit on it lands as an Assassinate opening.
+Passive: while you hold Death Mark, a mob bitten by one of your pets loses track of you for a moment. Your next melee hit on it counts as an unseen Death Mark strike even if you are not sneaking: it kills a mob under the health cap outright, or steals an item from a tougher one.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1071,7 +1071,7 @@ A mob your pet bites loses you for a moment, so your next hit on it lands as an 
 
 Second slot. No cooldown.
 
-A pet's first bite on a pillager, vindicator or piglin can roll Cutpurse's steal, and the pet brings what it took back to you.
+Passive: while you hold Death Mark, your pet's first bite on a pillager, vindicator, evoker, piglin or piglin brute may steal an item from that mob's loot, and the pet carries it back to you. Each mob can be robbed only once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1089,7 +1089,7 @@ A pet's first bite on a pillager, vindicator or piglin can roll Cutpurse's steal
 
 Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-When one of your pets takes an arrow for you with Guardian Instinct, it bursts into a Smoke Pellet cloud and you slip from sight inside it.
+Passive: while you hold Phantom Decoy, when a pet leaps in front of a shot for you through Blood Bond, it bursts into smoke. You turn invisible for a few seconds, and mobs hunting you nearby lose track of you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1109,7 +1109,7 @@ Taming leading Swords makes the Bladed Packmaster.
 
 First slot. No cooldown.
 
-Your pets' bites carry Hamstring and Executioner's Edge: fleeing targets are slowed and wounded ones take extra damage.
+Passive: your pets' bites slow a target that is running away. While you hold Duelist's Verdict, their bites also deal extra damage to a target at low health.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1129,7 +1129,7 @@ Your pets' bites carry Hamstring and Executioner's Edge: fleeing targets are slo
 
 Second slot. No cooldown.
 
-Your Blade Flow stacks also flow into your pets nearby: each stack makes their bites hit harder.
+Passive: while you have Tempest Flow stacks (built by your sword hits), each bite from your pets near you deals extra damage for every stack.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1146,7 +1146,7 @@ Your Blade Flow stacks also flow into your pets nearby: each stack makes their b
 
 Third slot. No cooldown.
 
-Sneak-right-click a grindstone with a bone to sharpen your pets for ten minutes, as Whetstone Ritual sharpens a sword, paid in levels.
+Sneak and right-click a grindstone while holding a bone to sharpen every pet of yours nearby, so their bites deal extra damage for several minutes. Each sharpening costs experience levels.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1164,7 +1164,7 @@ Taming leading TragOul makes the Sanguine Packmaster.
 
 First slot. No cooldown.
 
-A kill by one of your pets sets off Corpse Explosion at the corpse, and the pet heals for part of what the blast deals.
+Passive: when one of your pets kills a mob, the body bursts in Plague Nova's blood nova (a blast that hurts hostile mobs around it) at part of its damage. The pet heals by part of the damage the blast deals. Works only while you hold Plague Nova.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1180,7 +1180,7 @@ A kill by one of your pets sets off Corpse Explosion at the corpse, and the pet 
 
 Second slot. No cooldown.
 
-A pet that dies with Last Breath spent rises as one of your Skeletal Servants for a short while, still fighting at your side.
+Passive: while you hold Blood Bond, when one of your pets dies anyway (its Blood Bond save was still on cooldown), a skeletal servant rises where it fell and fights for you for a while. Each pet can rise at most once every several minutes.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1196,7 +1196,7 @@ A pet that dies with Last Breath spent rises as one of your Skeletal Servants fo
 
 Third slot. No cooldown.
 
-Your pets' bites carry Curse of Frailty, so what they bite is weakened just as an attacker of yours would be. At level 3 it is slowed too.
+Passive: each bite from your pets gives the target Weakness for a few seconds. From level 3 the bite also gives Slowness.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1216,7 +1216,7 @@ Taming leading Unarmed makes the Iron-Fisted Packmaster.
 
 First slot. No cooldown.
 
-Your pets' bites can disarm what they bite. From level 2 they press a Pressure Point, and at level 3 each pet builds its own Combo Chain on its target.
+Passive: while you hold Unbroken Combo, your pets' bites may knock the held item out of a mob's hand. From level 2 each bite also slows the target, building up to a stronger Slowness, and from level 3 each pet's repeated bites on one target deal more damage with every bite.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1239,7 +1239,7 @@ Your pets' bites can disarm what they bite. From level 2 they press a Pressure P
 
 Second slot. No cooldown.
 
-While you meditate, your pets nearby gain absorption with you.
+Passive: while you sneak and have absorption hearts, such as from Meditation, your pets near you get Absorption worth a share of yours, lasting a few seconds after you stop.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1256,7 +1256,7 @@ While you meditate, your pets nearby gain absorption with you.
 
 Third slot. No cooldown.
 
-When Last Breath saves one of your pets, your next bare hand hit within 5 seconds is a Sucker Punch at extra damage.
+Passive: while you hold Titan Fists, when Blood Bond saves one of your pets from death, your next punch with an empty main hand within a few seconds deals extra damage.
 
 | Key | Default | What it does |
 |---|---|---|

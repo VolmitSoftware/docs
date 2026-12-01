@@ -23,7 +23,7 @@ Excavation leading Agility makes the Fleet Dredger.
 
 First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
-After Burrow digs a shaft, jump at the bottom within 5 s to shoot back up to the top, one block of lift for each block dug. The landing is cushioned as Roll Landing does.
+Sneak and dig soft ground with a shovel to sink a Landshaper shaft, then jump at its bottom within a few seconds to spring back up to the top. You take no fall damage on the landing after the spring.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -40,7 +40,7 @@ After Burrow digs a shaft, jump at the bottom within 5 s to shoot back up to the
 
 Second slot. No cooldown.
 
-Breaking soft blocks in front of you with a shovel while sprinting keeps your sprint and a burst of speed, so you come out of a dune still running.
+Sprint and dig soft ground in front of you with a shovel to keep sprinting through it, with a short burst of Speed after each block.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -56,7 +56,7 @@ Breaking soft blocks in front of you with a shovel while sprinting keeps your sp
 
 Third slot. Cooldown: 16 s, 12 s, 10 s at levels 1, 2 and 3.
 
-Aim Earth Mover at the ground under your own feet and it throws you up and forward like a Super Jump. Soft Fall covers the landing if you come down on soft ground.
+Look down at your feet and sneak and right-click the ground under you with a shovel to launch yourself up and forward, while the usual Earth Mover wave or Landshaper slam goes off. The landing still deals fall damage, cut by Soft Fall on soft ground.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -73,7 +73,7 @@ Excavation leading Architect makes the Stonewrought Dredger.
 
 First slot. No cooldown.
 
-Left-click with Grading Stakes to dig your chalk guide's line or circle and fill it with your off-hand block as a foundation, one block deeper per level.
+Hold Landshaper's Grading Stakes with a block in your off hand and left-click to pour a foundation along your chalk guide (the line or circle you draw with a Chalk Wand). Soft ground along it is dug with the shovel from your hotbar and filled with that block from your inventory, one block deeper per level.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -91,7 +91,7 @@ Left-click with Grading Stakes to dig your chalk guide's line or circle and fill
 
 Second slot. No cooldown.
 
-A Burrow shaft is lined with ladders from your inventory up one wall, so you can climb back out. At the top level a trapdoor from your inventory caps the hole.
+Sneak and dig soft ground with a shovel to sink a Landshaper shaft, and ladders from your inventory go up one wall of it from the bottom so you can climb back out. At level 3 a trapdoor from your inventory, any but iron, also closes the top.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -107,7 +107,7 @@ A Burrow shaft is lined with ladders from your inventory up one wall, so you can
 
 Third slot. No cooldown.
 
-Right-click one of your Chalk Line guides with a shovel and the whole guide is pressed into path blocks at once, each costing shovel durability.
+Right-click a block on your chalk guide (the line or circle you draw with a Chalk Wand) with a shovel, without sneaking, to turn the grass and dirt all along the guide into path blocks. Each block costs shovel durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -127,7 +127,7 @@ Excavation leading Axes makes the Cleaving Dredger.
 
 First slot. No cooldown.
 
-Your shovel digs logs and roots at near axe speed, and from level 2 the dig spreads through the wood around it. Mangrove roots you dig out drop as mangrove logs.
+Passive: your shovel breaks logs and mangrove roots almost as fast as an axe, and mangrove roots dug with it drop as mangrove logs. From level 2 each log you dig with it also breaks a few wood blocks around it in the face you dig into, for shovel durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -146,7 +146,7 @@ Your shovel digs logs and roots at near axe speed, and from level 2 the dig spre
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Burrow beside a tree trunk digs out its footing and the tree comes down as if felled by Timberfall, logs into your inventory and the stump left in the pit.
+Sneak and dig the soft ground right beside a tree trunk with a shovel to sink a Landshaper shaft, and the logs above the trunk's bottom log go straight into your inventory. The bottom log is left as a stump, and the leaves stay.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -161,7 +161,7 @@ Burrow beside a tree trunk digs out its footing and the tree comes down as if fe
 
 Third slot. No cooldown.
 
-Clods from Clod Hurler carry splinters. Clod hits strip armor as Sunder stacks, so a few clods soften a mob before you close in.
+Passive: Clod Hurler clods (blocks your shovel digs and flings at a hostile mob in sight) add shred stacks to the mob they hit, each stack lowering its armor, up to a cap. The stacks fade a few seconds after the last clod.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -184,7 +184,7 @@ Excavation leading Blocking makes the Shielded Dredger.
 
 First slot. No cooldown.
 
-Digging soft ground with a shield in your off hand banks counter stacks. The next Clod Hurler clod spends them all for extra damage and a shove per stack.
+Hold a shield in your off hand while you dig soft ground with a shovel to bank counter stacks, one per few blocks, up to a cap. Your next Clod Hurler clod (a block your shovel digs and flings at a hostile mob in sight) that hits spends them all for bonus damage and a shove per stack.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -203,7 +203,7 @@ Digging soft ground with a shield in your off hand banks counter stacks. The nex
 
 Second slot. No cooldown.
 
-Earthen digs can open a grave. The first swing its dead makes at you is always caught as a Perfect Guard while your shield is in your off hand.
+Passive: digging dirt or grass with a shovel can open a grave, raising a zombie or skeleton that attacks you. With a shield in your off hand, the first melee hit each one lands on you is blocked, and the mob is knocked back and slowed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -221,7 +221,7 @@ Earthen digs can open a grave. The first swing its dead makes at you is always c
 
 Third slot. No cooldown.
 
-Burrow with a shield in your off hand makes the shaft a foxhole. While you stand in it, shots from above are blocked as if your shield were raised.
+Hold a shield in your off hand and sneak and dig soft ground with a shovel to sink a Landshaper shaft. For a few seconds after, while you stand in it, projectiles that come at you from above are blocked.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -240,7 +240,7 @@ Excavation leading Brewing makes the Distilled Dredger.
 
 First slot. No cooldown.
 
-With a splash potion in your off hand, clods from Clod Hurler carry it to what they hit. One potion coats a few clods.
+Hold a splash potion in your off hand, and Clod Hurler clods (blocks your shovel digs and flings at a hostile mob in sight) that hit give the target its effects for part of their usual time. Each potion lasts a set number of clods. Of the vanilla potions only Poison, Slowness, Weakness, Harming, Healing, Slow Falling and Turtle Master work.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -256,7 +256,7 @@ With a splash potion in your off hand, clods from Clod Hurler carry it to what t
 
 Second slot. No cooldown.
 
-Drinking a Night Vision potion burns it as Super-Seeing Spelunker's fuel, and the ores around you stay outlined while it lasts.
+Drink a Night Vision potion to outline the ores near you through blocks for a while, colored by ore type and seen only by you. Only ores close to where you drank are shown.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -273,7 +273,7 @@ Drinking a Night Vision potion burns it as Super-Seeing Spelunker's fuel, and th
 
 Third slot. No cooldown.
 
-With a potion you brewed on you, Treasure Hunter rolls more often, and a rare roll can turn up glowstone, nether wart or blaze powder.
+Passive: while you carry any potion, digging sand, gravel, mud or clay with a shovel can turn up a find: usually treasure such as flint, a pottery sherd or an emerald, sometimes glowstone dust, nether wart or blaze powder.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -296,7 +296,7 @@ Excavation leading Chronos makes the Timeless Dredger.
 
 First slot. No cooldown.
 
-Sand, gravel and concrete powder next to a block you dig with a shovel hang frozen for a while instead of falling, so you can tunnel under a dune before it caves in.
+Passive: when you break a block with a shovel, the sand, gravel and concrete powder above and beside it stay in place for a few seconds instead of falling, then drop as usual.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -312,7 +312,7 @@ Sand, gravel and concrete powder next to a block you dig with a shovel hang froz
 
 Second slot. No cooldown.
 
-Mobs Earth Mover throws come down rooted in place.
+Sneak and right-click with a shovel to launch hostile mobs with Earth Mover's wave or Landshaper's slam, and each mob thrown is rooted (stopped in place) for a moment when it lands.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -330,7 +330,7 @@ Mobs Earth Mover throws come down rooted in place.
 
 Third slot. No cooldown.
 
-Digging with a shovel without a pause keeps building break speed, the way Overtime stretches an effect. A short pause resets it.
+Passive: each soft block you dig with a shovel shortly after the last one adds break speed, up to a cap. A short pause resets it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -351,7 +351,7 @@ Excavation leading Crafting makes the Forged Dredger.
 
 First slot. No cooldown.
 
-Your shovel's drops arrive already worked: four sand as sandstone, four clay balls as clay, mud as packed mud with a wheat from level 2, and gravel sometimes as flint.
+Passive: sand you dig with a shovel drops as sandstone, one for every four sand, and clay drops as clay blocks instead of clay balls. Gravel can drop flint instead. From level 2 mud drops as packed mud, using one wheat from your inventory each.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -363,7 +363,7 @@ Your shovel's drops arrive already worked: four sand as sandstone, four clay bal
 
 Second slot. No cooldown.
 
-OMNI T.O.O.L. makes room for more tools, and each merged tool keeps its own Masterwork bonus.
+Passive: your omni-tool (tools merged into one that swaps to the right tool as you work) holds a few more tools than its level allows. Merge them as usual by holding a tool on your cursor and shift-clicking it onto another.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -378,7 +378,7 @@ OMNI T.O.O.L. makes room for more tools, and each merged tool keeps its own Mast
 
 Third slot. No cooldown.
 
-Clod Hurler packs a brick or clay ball from your inventory into a clod's hit. Bricks hit hardest.
+Passive: each Clod Hurler clod (a block your shovel digs and flings at a hostile mob in sight) that hits uses a brick from your inventory to deal more damage. With no brick, it uses a clay ball for a smaller bonus.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -398,7 +398,7 @@ Excavation leading Discovery makes the Wayfaring Dredger.
 
 First slot. No cooldown.
 
-Dirt, sand and gravel you dig near a structure can roll Archaeologist's rewards, sherds included, as if they were suspicious blocks.
+Passive: digging dirt, grass, sand or gravel with a shovel near a structure can turn up treasure such as flint, a pottery sherd or an emerald.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -416,7 +416,7 @@ Dirt, sand and gravel you dig near a structure can roll Archaeologist's rewards,
 
 Second slot. No cooldown.
 
-Digging soft ground can turn up skulls, bone blocks and pottery sherds.
+Passive: digging dirt, grass, sand, gravel, mud or clay with a shovel can turn up a fossil: a skeleton skull, a bone block or a pottery sherd.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -432,7 +432,7 @@ Digging soft ground can turn up skulls, bone blocks and pottery sherds.
 
 Third slot. Cooldown: 30 s, 20 s, 15 s at levels 1, 2 and 3.
 
-Burrow near an underground structure and the shaft runs on as a sloping tunnel toward it instead of stopping.
+Sneak and dig soft ground with a shovel near a structure to sink a Landshaper shaft, and the shaft carries on from its floor as a sloping tunnel toward the structure. The tunnel cuts only soft ground and stops at the first other block.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -449,7 +449,7 @@ Excavation leading Enchanting makes the Runic Dredger.
 
 First slot. No cooldown.
 
-Digging sand, gravel, mud or clay can turn up an enchanted book. Standing in water or rain, as Mudlark counts it, doubles the chance.
+Passive: digging sand, gravel, mud or clay with a shovel can turn up an enchanted book with a common enchantment such as Efficiency or Protection. The chance doubles while you stand in water or rain.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -466,7 +466,7 @@ Digging sand, gravel, mud or clay can turn up an enchanted book. Standing in wat
 
 Second slot. No cooldown.
 
-Clods from Clod Hurler hit harder for each Efficiency level on your shovel.
+Passive: clods from Clod Hurler (blocks your shovel digs and flings at a hostile mob in sight) deal extra damage for each Efficiency level on the shovel in your hand when they hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -481,7 +481,7 @@ Clods from Clod Hurler hit harder for each Efficiency level on your shovel.
 
 Third slot. No cooldown.
 
-Drop a cursed item into a hole you dug and fill it in. After a while it works its way back up cleansed, as Curse Cleansing cleans it.
+Dig a hole with a shovel, drop items with Curse of Binding or Curse of Vanishing into it, and place a block in the hole soon after. A few minutes later they pop back up with those curses removed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -502,7 +502,7 @@ Excavation leading Golemancy makes the Clockwork Dredger.
 
 First slot. No cooldown.
 
-Near one of your Gatherer golems, what you dig with a shovel goes to it instead of you and ends up in its home chest.
+Passive: near one of your golems with a Gatherer core (the role core that collects items), drops from blocks you break with a shovel go straight into that golem's home chest. What does not fit drops as usual.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -517,7 +517,7 @@ Near one of your Gatherer golems, what you dig with a shovel goes to it instead 
 
 Second slot. No cooldown.
 
-Earth Mover throws the mobs it launches toward your nearest Guardian golem, which strikes them as they land.
+Sneak and right-click with a shovel to launch hostile mobs with Earth Mover's wave or Landshaper's slam, and each one is thrown toward your nearest golem with a Guardian core (the role core that fights). The golem strikes each mob that lands near it for extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -537,7 +537,7 @@ Earth Mover throws the mobs it launches toward your nearest Guardian golem, whic
 
 Third slot. No cooldown.
 
-Digging sand and gravel can turn up blank runes for Runic Augments, so digging feeds your workshop.
+Passive: digging sand or gravel with a shovel can turn up a blank rune, which you infuse at the Animus Plinth into a rune for your golems.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -556,7 +556,7 @@ Excavation leading Herbalism makes the Verdant Dredger.
 
 First slot. No cooldown.
 
-Shovel digs in dirt and grass leave the floor below as farmland. From level 2 they plant seeds from your inventory as Seed Sower does, and at level 3 the farmland starts watered.
+Passive: digging dirt or grass with a shovel turns the dirt under the dug block into farmland, a few blocks per swing. From level 2 each one is planted with seeds, a carrot or a potato from your inventory, and at level 3 the farmland starts watered.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -573,7 +573,7 @@ Shovel digs in dirt and grass leave the floor below as farmland. From level 2 th
 
 Second slot. No cooldown.
 
-Breaking grass blocks and dirt with a shovel rolls Herbalist's Luck, as breaking grass does, turning up seeds and saplings.
+Passive: digging dirt or grass with a shovel can turn up wheat, beetroot, pumpkin or melon seeds, or an oak or birch sapling.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -590,7 +590,7 @@ Breaking grass blocks and dirt with a shovel rolls Herbalist's Luck, as breaking
 
 Third slot. No cooldown.
 
-Mudlark rolls on mud and clay can also turn up sugar cane, kelp or a lily pad.
+Passive: digging mud or clay with a shovel can turn up sugar cane, kelp or a lily pad.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -611,7 +611,7 @@ Excavation leading Hunter makes the Feral Dredger.
 
 First slot. No cooldown.
 
-A block you dig with a shovel while a hostile is near becomes a pit. The first hostile to step in is held for a moment and glows with a Blood Trail.
+Dig soft ground with a shovel while a hostile mob is nearby to leave a pit in the hole for a while. The first hostile mob to step into it is rooted (stopped in place) for a moment and glows for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -631,7 +631,7 @@ A block you dig with a shovel while a hostile is near becomes a pit. The first h
 
 Second slot. Cooldown: 3 s.
 
-Seismic Ping also shows hostile mobs hidden in the rock and caves near you for 2 s.
+Passive: digging soft ground with a shovel makes hostile mobs near you that are out of your line of sight glow through walls for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -648,7 +648,7 @@ Seismic Ping also shows hostile mobs hidden in the rock and caves near you for 2
 
 Third slot. No cooldown.
 
-Clods of mud or clay from Clod Hurler stick to what they hit, slowing it and giving you Predator Focus stacks your next melee hit on it spends.
+Passive: Clod Hurler clods (blocks your shovel digs and flings at a hostile mob in sight) made of mud or clay give the mob they hit Slowness and focus stacks. Your next melee hit on that mob within a few seconds spends the stacks for bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -671,7 +671,7 @@ Excavation leading Kinetics makes the Kinetic Dredger.
 
 First slot. No cooldown.
 
-Mobs Earth Mover launches come down hard, taking fall damage as if from higher up. From level 2 they land with a Windburst that throws the mobs around them.
+Sneak and right-click with a shovel to launch hostile mobs with Earth Mover's wave or Landshaper's slam, and each one takes extra fall damage when it lands, as if it fell from higher up. From level 2 its landing also throws the hostile mobs around it outward.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -692,7 +692,7 @@ Mobs Earth Mover launches come down hard, taking fall damage as if from higher u
 
 Second slot. No cooldown.
 
-In Mass Shift's Titan form, a shovel dig takes more of the cells around it, and at level 3 it cuts one row deeper.
+Passive: while you are in Titan form (sneak and press swap hands while looking up), each soft block you dig with a shovel also breaks the blocks around it in the face you dig into. At level 3 it takes the face behind it too. Each extra block costs shovel durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -709,7 +709,7 @@ In Mass Shift's Titan form, a shovel dig takes more of the cells around it, and 
 
 Third slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
 
-A dive into dirt, sand or gravel from 8 or more blocks up digs a shaft where you land and takes the fall damage away.
+Passive: when you fall from high up onto soft ground such as dirt, sand or gravel, the ground under you is dug out a few blocks deep and you take no fall damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -729,7 +729,7 @@ Excavation leading Nether makes the Infernal Dredger.
 
 First slot. No cooldown.
 
-Clods of soul sand and soul soil from Clod Hurler burn and set what they hit on fire.
+Passive: Clod Hurler clods (blocks your shovel digs and flings at a hostile mob in sight) made of soul sand or soul soil set the mob they hit on fire for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -744,7 +744,7 @@ Clods of soul sand and soul soil from Clod Hurler burn and set what they hit on 
 
 Second slot. No cooldown.
 
-Burrowing into soul sand or soul soil hides you in the ground. You take no fire damage there and ghasts lose track of you until you dig out.
+Sneak and dig soul sand or soul soil with a shovel to sink a Landshaper shaft. For a few seconds after, while you stay in the shaft, fire does not hurt you and ghasts cannot target you. Lava still hurts you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -759,7 +759,7 @@ Burrowing into soul sand or soul soil hides you in the ground. You take no fire 
 
 Third slot. No cooldown.
 
-Landings on soul sand, soul soil and magma are cut further, on top of what Soft Fall already takes from soul ground.
+Passive: you take less fall damage when you land on soul sand, soul soil or a magma block. On soul sand and soul soil this comes on top of Soft Fall's cut (less fall damage on soft ground).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -774,7 +774,7 @@ Excavation leading Pickaxes makes the Deep Dredger.
 
 First slot. No cooldown.
 
-After Earthshaker bores or Landshaper digs, the rest of the 3 by 3 face, stone and soft ground alike, breaks with the right tool from your hotbar; each level reaches one face deeper.
+Passive: when you mine stone with a pickaxe (Earthshaker) or dig soft ground with a shovel (Landshaper), the rest of the 3 by 3 face around the block breaks too, stone and soft ground alike, each with the right tool from your hotbar. Each level reaches one face deeper, and each block costs its tool durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -792,7 +792,7 @@ After Earthshaker bores or Landshaper digs, the rest of the 3 by 3 face, stone a
 
 Second slot. Cooldown: 3 s.
 
-Shovel digs ping the ground around them and color each ore they find the way Quarry Sense does, so you know iron from diamond before you dig.
+Passive: digging soft ground with a shovel outlines the nearest ores around the dug block through the ground, colored by ore type and seen only by you, for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -810,7 +810,7 @@ Shovel digs ping the ground around them and color each ore they find the way Qua
 
 Third slot. No cooldown.
 
-Burrow keeps digging when it hits stone, using the pickaxe in your hotbar, so a shaft does not stop at the first rock.
+Sneak and dig soft ground with a shovel to sink a Landshaper shaft, and when it reaches stone the pickaxe in your hotbar digs on a few blocks deeper. Each block costs that pickaxe durability, and it stops above lava or a drop.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -831,7 +831,7 @@ Excavation leading Ranged makes the Far-Sighted Dredger.
 
 First slot. No cooldown.
 
-Clods from Clod Hurler hit like loaded shots: Force Shot's punch, then Pinning Shot's slow from level 2, then a Ricochet Bolt bounce onto the next hostile at level 3.
+Passive: Clod Hurler clods (blocks your shovel digs and flings at a hostile mob in sight) deal bonus damage. From level 2 they also give the mob Slowness for a moment, and at level 3 a share of the hit ricochets to the nearest other hostile mob.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -850,7 +850,7 @@ Clods from Clod Hurler hit like loaded shots: Force Shot's punch, then Pinning S
 
 Second slot. No cooldown.
 
-Mobs thrown by Earth Mover hang at the top of the arc with Floaters' levitation, so they make easy targets for your bow.
+Sneak and right-click with a shovel to launch hostile mobs with Earth Mover's wave or Landshaper's slam, and a few of them get Levitation near the top of the arc, hanging in the air for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -867,7 +867,7 @@ Mobs thrown by Earth Mover hang at the top of the arc with Floaters' levitation,
 
 Third slot. No cooldown.
 
-Standing in a shaft you dug with Burrow, your shots fly as if drawn further, and they do not give you away to mobs that cannot see you.
+Sneak and dig soft ground with a shovel to sink a Landshaper shaft. While you stand in it, shots from a bow you did not fully draw fly faster, closer to a full draw, and mobs that cannot see you cannot start targeting you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -887,7 +887,7 @@ Excavation leading Rift makes the Rifted Dredger.
 
 First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-What your shovel digs that does not fit in your inventory goes into your ender chest. From level 2, sneak at the bottom of a deep Burrow shaft for one free blink back to the top.
+Passive: drops from blocks you break with a shovel that do not fit in your inventory go into your ender chest. From level 2, after you sink a deep Landshaper shaft (sneak and dig soft ground with a shovel), sneak at its bottom to teleport back to the top.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -904,7 +904,7 @@ What your shovel digs that does not fit in your inventory goes into your ender c
 
 Second slot. Cooldown: 12 s, 9 s, 6 s at levels 1, 2 and 3.
 
-A Clod Hurler clod that hits a mob blinks it back to the hole the clod came out of.
+Passive: when a Clod Hurler clod (a block your shovel digs and flings at a hostile mob in sight) hits a mob, the mob is teleported into the last hole you dug with a shovel, as long as that hole is still open and close enough.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -919,7 +919,7 @@ A Clod Hurler clod that hits a mob blinks it back to the hole the clod came out 
 
 Third slot. Cooldown: 1 min.
 
-With no ender pearl on you, a killing hit spends dirt from your ender chest to blink you clear of it, as Void Skin does with a pearl.
+Passive: when a hit would kill you and you carry no ender pearl, dirt from your ender chest is used instead: the hit is cancelled and you teleport to safe ground a few blocks away.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -939,7 +939,7 @@ Excavation leading Seaborne makes the Tidal Dredger.
 
 First slot. No cooldown.
 
-Blocks you dig with a shovel under water leave dry air the water cannot fill for a while, so a tunnel carves a breathable passage through a riverbed. Treasure Hunter rolls at level 3.
+Passive: soft ground you dig with a shovel next to water leaves an air pocket the water cannot flow into for a while, so you can tunnel along a riverbed and breathe. At level 3 sand, gravel, mud and clay dug this way can also turn up treasure.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -957,7 +957,7 @@ Blocks you dig with a shovel under water leave dry air the water cannot fill for
 
 Second slot. Cooldown: 10 s.
 
-Digging sand or mud under water stirs up silt that blinds nearby monsters, as Ink Veil does.
+Passive: digging sand, gravel or mud with a shovel in or next to water stirs up silt that gives Blindness to the hostile mobs around you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -974,7 +974,7 @@ Digging sand or mud under water stirs up silt that blinds nearby monsters, as In
 
 Third slot. No cooldown.
 
-Burrow under water marks the chests and barrels buried around the shaft for you, as Deep Salvager marks them.
+Sneak and dig soft ground with a shovel under water to sink a Landshaper shaft, and chests and barrels around the shaft glow through blocks for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -991,7 +991,7 @@ Excavation leading Stealth makes the Silent Dredger.
 
 First slot. No cooldown.
 
-While you sneak at the bottom of a Burrow shaft you dug, hunting mobs lose you and you meld into the dark after a moment. Climb out and it ends.
+Sneak and dig soft ground with a shovel to sink a Landshaper shaft, then stand at its bottom and start sneaking. After a moment you turn invisible, and mobs hunting you lose track of you and cannot target you. Standing up or leaving the shaft ends it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1005,7 +1005,7 @@ While you sneak at the bottom of a Burrow shaft you dug, hunting mobs lose you a
 
 Second slot. No cooldown.
 
-Shovel digs made while you sneak do not draw mobs onto you, for a few digs each time you crouch.
+Sneak and dig soft ground with a shovel, and for a moment after each dig no mob can start targeting you. Each time you start sneaking you get a few such digs, and mobs already chasing you keep chasing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1021,7 +1021,7 @@ Shovel digs made while you sneak do not draw mobs onto you, for a few digs each 
 
 Third slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
-Earth Mover used while you are undetected hits every mob it throws with Assassinate's multiplier.
+Sneak and right-click with a shovel to launch hostile mobs with Earth Mover's wave or Landshaper's slam. Each mob that cannot see you when it is hit takes multiplied damage, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1038,7 +1038,7 @@ Excavation leading Swords makes the Bladed Dredger.
 
 First slot. No cooldown.
 
-Earthen digs can open a grave. A sword kill on its dead can turn up a Treasure Hunter find and sharpens that sword as a Whetstone Ritual does, without a grindstone.
+Passive: digging dirt or grass with a shovel can open a grave, raising a zombie or skeleton that attacks you. Killing it with a sword can drop a treasure find and gives your sword hits bonus damage for a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1058,7 +1058,7 @@ Earthen digs can open a grave. A sword kill on its dead can turn up a Treasure H
 
 Second slot. No cooldown.
 
-Clod Hurler clods blind what they hit for a moment. Your next sword hit on a blinded creature lands as a focused duel strike, even in a crowd.
+Passive: Clod Hurler clods (blocks your shovel digs and flings at a hostile mob in sight) blind the mob they hit for a moment. Your next sword hit on that mob before the Blindness ends deals bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1074,7 +1074,7 @@ Clod Hurler clods blind what they hit for a moment. Your next sword hit on a bli
 
 Third slot. No cooldown.
 
-Breaking mud or clay with a shovel coats your sword. Your next few sword hits poison as Poisoned Blade does.
+Dig mud or clay with a shovel to coat your sword, and its next few melee hits poison the target. Each mud or clay dig refills the coat.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1094,7 +1094,7 @@ Excavation leading Taming makes the Wild Dredger.
 
 First slot. No cooldown.
 
-A clod thrown by Clod Hurler marks the mob it hits for your pets, as Alpha's Command does, with no bone spent.
+Passive: when a Clod Hurler clod (a block your shovel digs and flings at a hostile mob in sight) hits a mob, your nearest pets attack it and it glows for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1107,7 +1107,7 @@ A clod thrown by Clod Hurler marks the mob it hits for your pets, as Alpha's Com
 
 Second slot. No cooldown.
 
-Earthen digs can open a grave, and your pets go for its zombie or skeleton at once. A kill they make there pays Grave Digger's bone loot as if you had made it.
+Passive: digging dirt or grass with a shovel can open a grave, raising a zombie or skeleton that attacks you, and your nearest pets go for it at once. If a pet kills it, it drops bone loot such as bones, bone meal or a skull.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1126,7 +1126,7 @@ Earthen digs can open a grave, and your pets go for its zombie or skeleton at on
 
 Third slot. No cooldown.
 
-Soft Fall covers your pets too, and a pet near you that falls onto dirt, grass, sand or mud takes less damage.
+Passive: your pets near you that land on soft ground such as dirt, sand or gravel take less fall damage, a share of what Soft Fall cuts from your own falls.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1142,7 +1142,7 @@ Excavation leading TragOul makes the Sanguine Dredger.
 
 First slot. No cooldown.
 
-Earthen digs can open a grave that rises on your side instead of against you, while you are under your limit of risen dead. It crumbles after a while.
+Passive: digging dirt or grass with a shovel can open a grave, raising a zombie or skeleton that fights hostile mobs for you and crumbles after a while. It never attacks players or pets, and only a few can be up at once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1161,7 +1161,7 @@ Earthen digs can open a grave that rises on your side instead of against you, wh
 
 Second slot. No cooldown.
 
-Clods from Clod Hurler carry rot. A clod that hits poisons the mob, and if it dies the poison jumps to the nearest hostile, as Plague Bearer spreads it.
+Passive: Clod Hurler clods (blocks your shovel digs and flings at a hostile mob in sight) poison the mob they hit. If it dies while still poisoned, the poison jumps once to the nearest hostile mob.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1177,7 +1177,7 @@ Clods from Clod Hurler carry rot. A clod that hits poisons the mob, and if it di
 
 Third slot. No cooldown.
 
-Digging dirt, soul sand and soul soil turns up old bones, feeding Marrow Armor and your Skeletal Servants.
+Passive: digging dirt, soul sand or soul soil with a shovel can turn up bones, which Deathless uses to absorb hits and raise skeleton servants.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1197,7 +1197,7 @@ Excavation leading Unarmed makes the Iron-Fisted Dredger.
 
 First slot. No cooldown.
 
-With both hands empty, dirt, sand, gravel and clay break at near a shovel's speed. From level 2 the dig spreads through the face around it, and at level 3 it rolls treasure and drops into your inventory.
+Passive: with nothing in either hand, you dig dirt, grass, sand, gravel, clay and mud almost as fast as with a shovel. From level 2 each such block also breaks a few more around it in the face you dig into, and at level 3 their drops go into your inventory and loose ground can turn up treasure.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1218,7 +1218,7 @@ With both hands empty, dirt, sand, gravel and clay break at near a shovel's spee
 
 Second slot. No cooldown.
 
-Each Clod Hurler clod that lands on a mob builds a combo stack on it. Your first bare-handed punch on that mob cashes them in, so you open from range and close in built up.
+Passive: each Clod Hurler clod (a block your shovel digs and flings at a hostile mob in sight) that hits a mob adds a combo stack to it, up to a cap, kept for a few seconds after the last clod. Your next punch on that mob with an empty hand spends them all for bonus damage. Stacks build on one mob at a time.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1235,7 +1235,7 @@ Each Clod Hurler clod that lands on a mob builds a combo stack on it. Your first
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-If a mob hits you while you dig soft ground, your next punch throws a fistful of dirt in its face and blinds it.
+Passive: if a mob hits you while you are digging soft ground, your next punch on it with an empty hand, within a few seconds, blinds it for a moment.
 
 | Key | Default | What it does |
 |---|---|---|

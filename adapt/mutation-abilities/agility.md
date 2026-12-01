@@ -23,7 +23,7 @@ Agility leading Architect makes the Stonewrought Runner.
 
 First slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
 
-At Slipstream's top speed, running off an edge lays a tinted glass path under each step. Each pane cracks away a few seconds after you pass.
+Passive: run off an edge, without jumping, while sprinting at the top speed of Slipstream's run (your sprint speed builds in steps up to a top speed), and tinted glass forms under each step so you keep running across the gap. Each pane breaks a few seconds later, and one bridge holds a limited number of panes.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -41,7 +41,7 @@ At Slipstream's top speed, running off an edge lays a tinted glass path under ea
 
 Second slot. No cooldown.
 
-Sneak in the air with no wall in reach and a block from your hotbar sets beside you for Skyrunner to latch onto. It comes back to your inventory when it expires.
+Sneak in the air with no wall beside you to set the first solid block from your hotbar in front of you, and Skyrunner clings to it as to a wall (release sneak to jump off). The block returns to your inventory a few seconds later. After you land, there is a wait before you can place another.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -58,7 +58,7 @@ Sneak in the air with no wall in reach and a block from your hotbar sets beside 
 
 Third slot. No cooldown.
 
-Ladder Slide works on scaffolding: look up to climb it fast, look down to slide. Topping out a scaffold column sets more scaffolding above you from your stack.
+Passive: inside scaffolding, look up to climb fast and look down to slide down, as Ladder Slide does on ladders. When you climb to the top of a column, scaffolding from your inventory is set above you so you keep climbing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -80,7 +80,7 @@ Agility leading Axes makes the Cleaving Runner.
 
 First slot. No cooldown.
 
-An air dash with an axe in your main hand carries you through creatures instead of stopping at them. Each one you pass takes a cleave hit and a sunder that cracks its armor.
+Passive: a Skyrunner air dash (left-click the air while airborne, for one mid-air charge) made with an axe in your main hand cuts each mob you pass close to, up to a limit. Each one takes a share of your attack damage and loses some armor for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -100,7 +100,7 @@ An air dash with an axe in your main hand carries you through creatures instead 
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-With an axe in hand, the Armor-Up you built on a sprint does not drain away when you stop. It hardens into Bark Hide absorption for 10 seconds.
+Passive: when you stop sprinting with an axe in your main hand, the armor Armor-Up built (armor that builds while you sprint and drains after you stop) also gives you absorption hearts for a few seconds, more for more armor, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -117,7 +117,7 @@ With an axe in hand, the Armor-Up you built on a sprint does not drain away when
 
 Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
 
-A recovery jump after a hit with an axe in hand makes your next axe hit within 2 seconds a Shield Splitter blow, even if the target is not blocking. A shield it does catch stays down longer.
+Passive: make Untouchable's recovery jump (jump right after a mob or player hits you to be pushed onward) with an axe in your main hand, and your next axe hit soon after deals bonus damage. If it hits a player raising a shield, that shield is disabled for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -138,7 +138,7 @@ Agility leading Blocking makes the Shielded Runner.
 
 First slot. No cooldown.
 
-While you sprint with a shield in your off hand, shots from behind hit the shield without you raising it, and some are sent back at the shooter. Each shot caught this way wears the shield as a normal block would.
+Passive: while you sprint with a shield in your off hand, projectiles from behind you hit the shield instead of you, without raising it. Each one costs shield durability as a block would, and some make you fire an arrow back at the shooter.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -155,7 +155,7 @@ While you sprint with a shield in your off hand, shots from behind hit the shiel
 
 Second slot. No cooldown.
 
-A roll with a shield in your off hand comes up straight into Bastion Stance, no standing still needed. You keep its knockback resistance and projectile cut for a few seconds.
+Passive: when Untouchable's roll (a fall up to a set height ends in a roll that cancels its damage) saves you with a shield in your off hand, you come up braced. For a few seconds you resist most knockback and projectiles deal less damage to you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -172,7 +172,7 @@ A roll with a shield in your off hand comes up straight into Bastion Stance, no 
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-Slide into a mob with a shield in your off hand and you hit it as a Bulwark Bash: bonus damage to it, and the mobs around it are pushed back and slowed.
+Start Slipstream's slide (sneak while sprinting to slide low along the ground) with a shield in your off hand. The first mob you slide into takes bash damage, and it and the mobs around it are knocked back and get Slowness for a moment. Players and your pets are never hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -196,7 +196,7 @@ Agility leading Brewing makes the Distilled Runner.
 
 First slot. No cooldown.
 
-Drinking a potion while sprinting keeps you sprinting. A potion drunk at Slipstream's top speed lasts longer, and from level 2 a leaping brew drunk mid sprint banks an extra mid-air charge for your next jump.
+Drink a potion while sprinting to keep sprinting once the drink ends. If Slipstream's run (your sprint speed builds in steps up to a top speed) is at top speed when you start drinking, the potion lasts longer. From level 2, a drink while you have Jump Boost gives your next jump one extra mid-air charge (shown on your HUD).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -212,7 +212,7 @@ Drinking a potion while sprinting keeps you sprinting. A potion drunk at Slipstr
 
 Second slot. No cooldown.
 
-A slide through a lingering cloud you threw soaks up its effect as you pass. You keep it for a few seconds after leaving the cloud.
+Use Slipstream's slide (sneak while sprinting to slide low along the ground) to pass through a lingering potion cloud you threw. The effects it gives you last a few seconds longer after you leave it, once per cloud.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -228,7 +228,7 @@ A slide through a lingering cloud you threw soaks up its effect as you pass. You
 
 Third slot. No cooldown.
 
-While you sprint, Untouchable can also make a thrown splash potion miss you, and the bottle bursts behind you instead. With Witch's Shelf, harmful brews are dodged at a better chance.
+Passive: while you sprint, a splash potion someone else throws can miss you, at a share of Untouchable's dodge chance (the chance a projectile misses you while you sprint). If you have Witch's Shelf, splash potions with harmful effects miss you more often.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -249,7 +249,7 @@ Agility leading Chronos makes the Timeless Runner.
 
 First slot. Cooldown: 16 s, 13 s, 10 s at levels 1, 2 and 3.
 
-While you hang latched on a wall, projectiles near you stop in the air as in a Stasis Field. They fly on when you let go.
+Passive: when you cling to a wall (sneak beside it in the air, with Skyrunner), projectiles flying near you stop and hang in the air. They fly on at their old speed when you let go of the wall or after a few seconds, whichever comes first.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -266,7 +266,7 @@ While you hang latched on a wall, projectiles near you stop in the air as in a S
 
 Second slot. No cooldown.
 
-An Air Dash plays itself again a moment later as a Temporal Echo, a second, shorter push along wherever you aim by then. Once per airtime.
+Passive: your first Skyrunner air dash each airtime (left-click the air while airborne, for one mid-air charge) repeats itself a moment later as a weaker push toward wherever you look by then. The echo needs you to still be in the air.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -283,7 +283,7 @@ An Air Dash plays itself again a moment later as a Temporal Echo, a second, shor
 
 Third slot. No cooldown.
 
-After you sidestep a shot, Deja Vu remembers that shooter. Its next shots are more likely to miss too while you keep sprinting.
+Passive: when Untouchable makes a projectile miss you while you sprint, you remember its shooter for a few seconds. While you keep sprinting, that shooter's next shots get an extra chance to miss you, and every miss renews the memory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -300,7 +300,7 @@ Agility leading Crafting makes the Forged Runner.
 
 First slot. No cooldown.
 
-Each Masterwork piece you wear makes Armor-Up's plating thicker while you sprint, and that extra plating lingers longer once you stop.
+Passive: while you sprint with Armor-Up's plating on you (armor that builds while you sprint and drains after you stop), each Masterwork armor piece you wear (crafted gear that rolled a masterwork bonus) adds extra armor on top. The extra armor stays a little longer per piece once you stop.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -317,7 +317,7 @@ Each Masterwork piece you wear makes Armor-Up's plating thicker while you sprint
 
 Second slot. No cooldown.
 
-Crafted food eaten at a full sprint keeps you sprinting and gives your stride back with a short burst of Speed.
+Passive: when you finish eating crafted food (bread, cookies, pumpkin pie, stews, beetroot soup, golden carrots or golden apples) that you started eating while sprinting, you go straight back into a sprint with a short burst of Speed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -332,7 +332,7 @@ Crafted food eaten at a full sprint keeps you sprinting and gives your stride ba
 
 Third slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
-A recovery jump after a hit burns 50 durability from one worn Masterwork piece to throw up a burst of plating at once.
+Passive: Untouchable's recovery jump is a jump right after a mob or player hits you to be pushed onward. When you make it, one Masterwork armor piece you wear (crafted gear that rolled a masterwork bonus) loses some durability and you gain extra armor for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -353,7 +353,7 @@ Agility leading Discovery makes the Wayfaring Runner.
 
 First slot. No cooldown.
 
-An air dash aimed close to the nearest structure Omniscience senses bends onto its bearing and carries farther.
+Passive: a Skyrunner air dash (left-click the air while airborne, for one mid-air charge) aimed roughly at the nearest structure turns to point straight at it and carries farther. It needs Omniscience and only finds structures a few chunks away.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -371,7 +371,7 @@ An air dash aimed close to the nearest structure Omniscience senses bends onto i
 
 Second slot. No cooldown.
 
-Armor-Up reads the ground as World Armor does: sprinting among stone adds armor on top of your plating, and it lingers longer once you stop.
+Passive: while you sprint with Armor-Up's plating on you (armor that builds while you sprint and drains after you stop), stone and harder blocks around you add extra armor, more the more of them there are. The extra armor stays a few seconds after you stop sprinting.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -390,7 +390,7 @@ Armor-Up reads the ground as World Armor does: sprinting among stone adds armor 
 
 Third slot. No cooldown.
 
-A creature you studied by looking at it is easier to dodge: its shots slip past even while you walk, and more often while you sprint.
+Passive: look at a mob or player to study it for a while. Its projectiles can then miss you even while you walk, as often as with Untouchable's sidestep (while you sprint, a projectile can miss you), and while you sprint they miss more often than usual.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -413,7 +413,7 @@ Agility leading Enchanting makes the Runic Runner.
 
 First slot. No cooldown.
 
-Sprinting with Slipstream charges your enchanted boots, 1 point per block. At full charge one boot enchantment (Feather Falling, Depth Strider, Soul Speed or Swift Sneak) rises one level past its normal cap.
+Passive: sprinting in enchanted boots, with Slipstream active, charges them by the distance you cover. Each full charge raises their Feather Falling, Depth Strider, Soul Speed or Swift Sneak by one level, and that enchantment can go past its normal maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -431,7 +431,7 @@ Sprinting with Slipstream charges your enchanted boots, 1 point per block. At fu
 
 Second slot. No cooldown.
 
-A roll from 12 blocks or more in enchanted boots mends them.
+Passive: when Untouchable's roll saves you from a long fall (a fall up to a set height ends in a roll that cancels its damage) while you wear enchanted boots, the boots regain some durability. Short falls do not count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -447,7 +447,7 @@ A roll from 12 blocks or more in enchanted boots mends them.
 
 Third slot. No cooldown.
 
-Projectile Protection on your leggings or boots makes Untouchable slip more shots, and every shot it slips in that gear drops a small experience orb.
+Passive: each level of Projectile Protection on your leggings and boots adds to the chance that Untouchable's sidestep (while you sprint, a projectile can miss you) makes a shot miss. Every shot you sidestep in that gear drops a few experience orbs.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -467,7 +467,7 @@ Agility leading Excavation makes the Earthen Runner.
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-Slide into dirt, sand, gravel or clay with a shovel in your hotbar and you dig through it, clearing a one by two hole ahead as you slide. Drops go to your inventory and the shovel takes wear for each block.
+Start Slipstream's slide (sneak while sprinting to slide low along the ground) with a shovel anywhere in your hotbar to dig through soft ground such as dirt, sand, gravel, clay or snow. You clear a gap two blocks high as you slide, the drops go to your inventory, and each block costs the shovel one durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -479,7 +479,7 @@ Slide into dirt, sand, gravel or clay with a shovel in your hotbar and you dig t
 
 Second slot. No cooldown.
 
-Slipstream's run builds faster on sand, gravel, dirt paths and mud, and landings there are cushioned while you sprint. Beaches and deserts become the fastest ground you have.
+Passive: while you sprint on soft ground such as sand, gravel, dirt, grass or mud, Slipstream's run (your sprint speed builds in steps up to a top speed) gets an extra boost, never past its top speed. Landing on soft ground while you sprint takes part of the fall damage off.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -496,7 +496,7 @@ Slipstream's run builds faster on sand, gravel, dirt paths and mud, and landings
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-When a recovery jump launches you off soft ground, your feet kick a clod out of the block at whoever hit you. The clod blinds the attacker for a moment.
+Jump right after a mob or player hits you in melee, standing on soft ground such as dirt, sand or gravel, and Untouchable's recovery jump (the push onward a jump after a hit gives) kicks a clod at the attacker. The clod deals a little damage and blinds it for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -513,7 +513,7 @@ Agility leading Golemancy makes the Clockwork Runner.
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-Sprint into one of your own golems and you vault off its shoulders, up and forward. A wall jump made beside one of your golems launches harder as it braces you.
+Sprint into one of your golems to vault off it, up and forward the way you look. A Skyrunner wall jump (release sneak while clinging to a wall in the air) made within a few blocks of one of your golems also launches you higher.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -529,7 +529,7 @@ Sprint into one of your own golems and you vault off its shoulders, up and forwa
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-When a hit sets up a recovery jump, the jump carries you toward your nearest Guardian golem instead of along your steering. The golem takes the mob that hit you as its target.
+Jump right after a mob or player hits you, and Untouchable's recovery jump (the push onward that jump gives) carries you toward your nearest golem with the Guardian role core instead. That golem then attacks whoever last hit you in melee.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -541,7 +541,7 @@ When a hit sets up a recovery jump, the jump carries you toward your nearest Gua
 
 Third slot. No cooldown.
 
-Landing on one of your own golems ends the fall there. You take no fall damage and the golem takes a small part of it.
+Passive: land on top of one of your golems, or right where it stands, and you take no fall damage. The golem takes a small share of that damage instead, and falls from higher than a set height are not caught.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -562,7 +562,7 @@ Agility leading Herbalism makes the Verdant Runner.
 
 First slot. No cooldown.
 
-Sprint through a field with a hoe in either hand and the grown crops along your path are harvested and replanted, with the drops going to your inventory.
+Sprint over fully grown crops with a hoe in either hand to harvest them as you pass. The drops go straight to your inventory and each crop is replanted on the spot. Each sprint harvests up to a cap, which resets when you stop sprinting.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -578,7 +578,7 @@ Sprint through a field with a hoe in either hand and the grown crops along your 
 
 Second slot. No cooldown.
 
-On grass, farmland, hay or crops, Untouchable rolls longer falls than on bare ground, and the crops you land on are not trampled.
+Passive: when you land on grass, farmland, hay bales, moss or crops, Untouchable's roll (a fall up to a set height ends in a roll that cancels its damage) also covers falls from higher up. Farmland you land on from a fall is not trampled.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -590,7 +590,7 @@ On grass, farmland, hay or crops, Untouchable rolls longer falls than on bare gr
 
 Third slot. No cooldown.
 
-While your food bar is full, Slipstream's run builds faster, so a good meal before a run gets you to top speed sooner.
+Passive: while your food bar is full and you sprint, each step of Slipstream's run (your sprint speed builds in steps up to a top speed) gives you extra speed on top. It never takes you past top speed, so it helps most early in a run.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -611,7 +611,7 @@ Agility leading Hunter makes the Feral Runner.
 
 First slot. No cooldown.
 
-While you sprint after a creature you wounded, Slipstream's run holds at its top speed for a while, and an air dash aimed at it gives its charge back.
+Passive: after you hit a mob in melee, sprint toward it while it is still hurt and Slipstream's run (your sprint speed builds in steps up to a top speed) jumps to top speed for a while. Air dashes aimed at that mob (left-click the air while airborne) give their mid-air charge back.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -630,7 +630,7 @@ While you sprint after a creature you wounded, Slipstream's run holds at its top
 
 Second slot. Cooldown: 8 s.
 
-A slide into a mob's legs sweeps it: it is held in place as if caught in a snare, and your first hit on it starts with 2 Predator Focus stacks.
+Passive: the first mob you slide into during Slipstream's slide (sneak while sprinting to slide low along the ground) is rooted (stopped in place) for a moment. Your next melee hit on that mob deals bonus damage. Players and your pets are never swept.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -650,7 +650,7 @@ A slide into a mob's legs sweeps it: it is held in place as if caught in a snare
 
 Third slot. Cooldown: 6 s.
 
-A sprint jump that lands within 2 blocks of a mob you hit in the last 5 seconds pounces on it. Your next hit on it carries several Predator Focus stacks at once.
+Passive: after you hit a mob in melee, land a sprint jump right beside it within a few seconds to pounce. Your next melee hit on that mob deals bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -672,7 +672,7 @@ Agility leading Kinetics makes the Kinetic Runner.
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-An air dash that ends in a creature while you hold a mace lands as a mace smash from a set height. It throws the crowd around the target and cracks its armor.
+Hold a mace and left-click the air while airborne to make a Skyrunner air dash (one mid-air charge): the first mob you dash into takes a mace smash as if you had fallen a set height. Its armor drops for a few seconds, and the mobs around it are thrown back. Players are never hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -694,7 +694,7 @@ An air dash that ends in a creature while you hold a mace lands as a mace smash 
 
 Second slot. No cooldown.
 
-Slipstream's slide keeps a skate's slick under you, so it holds its speed and runs much longer.
+Passive: Slipstream's slide (sneak while sprinting to slide low along the ground) keeps most of its starting speed the whole way instead of slowing down, and it carries on past its normal end.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -711,7 +711,7 @@ Slipstream's slide keeps a skate's slick under you, so it holds its speed and ru
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Rolling out of a mace dive leaves you braced as if you had landed a smash, with Resistance and knockback resistance for a few seconds.
+Passive: when Untouchable's roll saves you from a fall (a fall up to a set height ends in a roll that cancels its damage) while you hold a mace, you get Resistance and resist knockback for a few seconds. Short falls of a few blocks do not count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -732,7 +732,7 @@ Agility leading Nether makes the Infernal Runner.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-A slide that runs into lava skims across its surface without burning you. An air dash that would come down in lava carries you on to the nearest solid edge.
+Passive: Slipstream's slide (sneak while sprinting to slide low along the ground) skims across lava for a short stretch without burning you. If you fall toward lava soon after a Skyrunner air dash (left-click the air while airborne), you are thrown to the nearest solid edge.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -754,7 +754,7 @@ A slide that runs into lava skims across its surface without burning you. An air
 
 Second slot. No cooldown.
 
-Vault reads lava pools and fire lines as fences. Sprinting at one throws a jump long and high enough to clear it.
+Passive: sprint straight at a strip of lava or fire with solid ground just past it, and you leap over it on your own, the way Vault carries you over fences. Strips wider than the limit are not jumped.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -774,7 +774,7 @@ Vault reads lava pools and fire lines as fences. Sprinting at one throws a jump 
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-When a ghast fireball or other explosion throws you, a jump soon after rides the blast further and you land without fall damage.
+Passive: when an explosion hurts you, leaving the ground right after, by jumping or by being thrown, speeds you up so you ride the blast farther. You take no fall damage from that landing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -795,7 +795,7 @@ Agility leading Pickaxes makes the Deep Runner.
 
 First slot. No cooldown.
 
-An air dash with a pickaxe in your main hand smashes the stone in its path and keeps going. Each block breaks as your pickaxe would break it and wears the pickaxe.
+Air dash (left-click the air while airborne, for one mid-air charge) with a pickaxe in your main hand to smash through the rock in your path without losing speed. Each block drops as if mined with that pickaxe and costs it one durability, and the hardest blocks, such as obsidian, stop the dash.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -813,7 +813,7 @@ An air dash with a pickaxe in your main hand smashes the stone in its path and k
 
 Second slot. No cooldown.
 
-Sneak while falling beside stone with a pickaxe in hand and you drag the pick down the rock, slowing your fall to a slide. Each block of rock you scrape costs 1 durability.
+Sneak while falling next to stone or other rock a pickaxe can mine, with a pickaxe in your main hand, to drag it down the wall. Your fall slows to a slide and its fall damage shrinks, and each block you scrape down costs the pickaxe one durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -829,7 +829,7 @@ Sneak while falling beside stone with a pickaxe in hand and you drag the pick do
 
 Third slot. No cooldown.
 
-Break into a sprint soon after mining stone with a pickaxe and Resistance stays on you for a while. You leave a cave fight armored.
+Start sprinting within a few seconds of breaking stone or a harder block with a pickaxe to gain Resistance for a while. Each mined block sets up one sprint, so mine again before your next getaway.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -850,7 +850,7 @@ Agility leading Ranged makes the Far-Sighted Runner.
 
 First slot. No cooldown.
 
-Arrows you shot that stuck in a block are pitons: sneak beside one in the air to hang from it, and let go to jump off. From level 2, the latch pulls the arrow back into your inventory.
+Sneak in the air near an arrow you shot that is stuck in a block to hang from it: you stop in place while you hold sneak, for a few seconds at most. Let go of sneak to jump up. From level 2 the arrow returns to your inventory as you grab it, and each airtime allows a set number of holds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -869,7 +869,7 @@ Arrows you shot that stuck in a block are pitons: sneak beside one in the air to
 
 Second slot. No cooldown.
 
-Drawing a bow during a slide keeps the slide's speed, and the slide carries on a little longer while the bow is drawn. Loosing the arrow ends the slide.
+Draw a bow during Slipstream's slide (sneak while sprinting to slide low along the ground) and the slide keeps most of its starting speed while you hold the draw, carrying on a moment past its normal end. Shooting the arrow ends it, and crossbows do not count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -886,7 +886,7 @@ Drawing a bow during a slide keeps the slide's speed, and the slide carries on a
 
 Third slot. No cooldown.
 
-A shot you sidestep marks the one who fired it. Your next arrow at it within a few seconds seeks it as Heartseeker would, with no lock needed.
+Passive: when Untouchable makes a projectile miss you while you sprint, its shooter is marked for a few seconds. The next arrow you fire from a bow or crossbow in that time curves after the marked shooter on its own, wherever you aim.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -908,7 +908,7 @@ Agility leading Rift makes the Rifted Runner.
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-An air dash aimed into a thin wall passes through it and comes out on the far side, if there is room to stand there. Once per airtime.
+Passive: when you air dash (left-click the air while airborne, for one Skyrunner mid-air charge) at a thin wall just ahead of you, you pass through it and come out on the far side, still moving at dash speed. It needs room to stand on the far side and works once per airtime.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -924,7 +924,7 @@ An air dash aimed into a thin wall passes through it and comes out on the far si
 
 Second slot. No cooldown.
 
-During a slide, item drops you slide past fly into your ender chest as Void Magnet would pull them. You never have to stop to pick up loot on the run.
+Passive: during Slipstream's slide (sneak while sprinting to slide low along the ground), item drops near you go straight into your ender chest. Anything that does not fit in the ender chest stays on the ground.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -941,7 +941,7 @@ During a slide, item drops you slide past fly into your ender chest as Void Magn
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-When Cat Reflexes makes a shot miss, you blink a few blocks to the side instead of being nudged, with no pearl spent.
+Passive: when Untouchable makes a projectile miss you (it can while you sprint), you also blink a few blocks to your left or right, onto a safe spot. It uses no ender pearl.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -960,7 +960,7 @@ Agility leading Seaborne makes the Tidal Runner.
 
 First slot. No cooldown.
 
-A slide that runs off land onto water keeps going across the surface, skipping like a stone. When you sink, your run carries into the swim as Dolphin's Grace.
+Start Slipstream's slide (sneak while sprinting to slide low along the ground) and slide off land onto water to skim across the surface for a few blocks. When the skim runs out you drop in with Dolphin's Grace for a few seconds, so your speed carries into the swim.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -978,7 +978,7 @@ A slide that runs off land onto water keeps going across the surface, skipping l
 
 Second slot. No cooldown.
 
-You can latch onto falling water and bubble columns as if they were walls. Latches there do not use up Skyrunner's charges.
+Sneak in the air beside water or a bubble column, with no solid wall in reach, to hang there while you hold sneak, for a few seconds at most. Let go of sneak to jump up. It costs none of Skyrunner's mid-air charges (shown on your HUD), and each airtime allows a set number of water holds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -995,7 +995,7 @@ You can latch onto falling water and bubble columns as if they were walls. Latch
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-A recovery jump after a hit taken in water kicks off harder and leaves an ink cloud behind you, blinding whatever was chasing you.
+Jump right after a mob or player hits you while you stand in water, and Untouchable's recovery jump (the push onward that jump gives) launches you harder. An ink cloud bursts around you and gives every mob nearby, your pets too, Blindness for a moment. Players are not blinded.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1016,7 +1016,7 @@ Agility leading Stealth makes the Silent Runner.
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-At Slipstream's top speed, mobs beyond a set distance cannot start targeting you. A shot you sidestep can also make its shooter lose you.
+Passive: while you sprint at the top speed of Slipstream's run (your sprint speed builds in steps up to a top speed), mobs farther away than a set distance cannot start targeting you. When Untouchable makes a mob's projectile miss you, that mob also loses track of you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1031,7 +1031,7 @@ At Slipstream's top speed, mobs beyond a set distance cannot start targeting you
 
 Second slot. No cooldown.
 
-An air dash made while invisible keeps you hidden, and the mobs hunting you nearby lose your trail as you go.
+Passive: a Skyrunner air dash (left-click the air while airborne, for one mid-air charge) made while you are invisible makes every nearby mob that is targeting you lose track of you. It works a limited number of times each time you go invisible.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1047,7 +1047,7 @@ An air dash made while invisible keeps you hidden, and the mobs hunting you near
 
 Third slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
 
-A roll leaves a decoy where you hit the ground, and you roll on unseen while hunters go for the copy.
+Passive: when Untouchable's roll saves you from a fall (a fall up to a set height ends in a roll that cancels its damage), a decoy (an armor stand with your name) is left where you landed. Nearby mobs that were targeting you turn on it, and you turn invisible for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1067,7 +1067,7 @@ Agility leading Swords makes the Bladed Runner.
 
 First slot. No cooldown.
 
-Launching off a wall toward a creature makes your next sword swing within 1 second a cyclone cut at any height, with extra reach. From level 2, a hit gives back a mid-air charge.
+Wall jump toward a mob (release sneak while clinging to a wall in the air) with a sword in your main hand to gain extra reach for a second. Your next sword hit in that second also cuts the mobs around the target for a share of its damage, and from level 2 it gives back a mid-air charge if you are still airborne.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1088,7 +1088,7 @@ Launching off a wall toward a creature makes your next sword swing within 1 seco
 
 Second slot. No cooldown.
 
-A slide past a creature with a sword drawn cuts at its legs. It is slowed as Hamstring does, even if it was standing still.
+Start Slipstream's slide (sneak while sprinting to slide low along the ground) with a sword in your main hand. Each mob you slide past gets Slowness for a few seconds, up to a set number per slide. The slide deals no damage and never slows players or your pets.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1107,7 +1107,7 @@ A slide past a creature with a sword drawn cuts at its legs. It is slowed as Ham
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-After a melee hit lands on you, a recovery jump toward the attacker arms a riposte on it with no shield needed. Your first sword hit on it before you land is the riposte.
+After a mob hits you in melee, jump toward it at once for Untouchable's recovery jump (a jump right after a hit that pushes you onward). Your first sword hit on that mob before you land deals bonus damage. Hits from players do not set it up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1129,7 +1129,7 @@ Agility leading Taming makes the Wild Runner.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Fall onto your own horse, donkey, mule, llama, strider or pig and you drop straight into the saddle with no fall damage. The mount gets a short burst of Speed.
+Drop from a few blocks up onto a horse, donkey, mule or llama you tamed, or onto any pig or strider, and you land straight in its seat with no fall damage. The mount gets a short burst of Speed, and it must have no rider already.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1147,7 +1147,7 @@ Fall onto your own horse, donkey, mule, llama, strider or pig and you drop strai
 
 Second slot. No cooldown.
 
-While you sprint well into Slipstream's run, your pets within 16 blocks run at your pace. Wolves and cats keep up through a long run instead of falling behind.
+Passive: once Slipstream's run (your sprint speed builds in steps up to a top speed) passes a set share of its top speed, your pets nearby get Speed for as long as you keep sprinting. Wolves, cats and other pets keep up through a long run instead of falling behind.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1165,7 +1165,7 @@ While you sprint well into Slipstream's run, your pets within 16 blocks run at y
 
 Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-Jump while riding your own mount and it leaps with Skyrunner's high jump. Horses, llamas and even pigs clear walls they never could.
+Press jump while riding a mount that stands on the ground, such as a horse, llama or pig, to make it leap far higher than it can jump on its own. It works on any mount you ride, not only ones you tamed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1185,7 +1185,7 @@ Agility leading TragOul makes the Sanguine Runner.
 
 First slot. No cooldown.
 
-An air dash that passes through creatures drains health from each one and heals you for what they lost. A dash that drained enough of them gives its charge straight back.
+Passive: when you air dash (left-click the air while airborne, for one Skyrunner mid-air charge), each mob your path crosses loses some health and you heal by as much. Draining enough mobs in one dash gives the charge back, once every few seconds. Players and your pets are never drained.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1205,7 +1205,7 @@ An air dash that passes through creatures drains health from each one and heals 
 
 Second slot. No cooldown.
 
-A slide into mobs cuts at their legs. Each mob you slide through gets Curse of Frailty's Weakness and Slowness for a few seconds, as if it had hit you.
+Passive: each mob you pass through during Slipstream's slide (sneak while sprinting to slide low along the ground) gets Weakness and Slowness for a few seconds. A slide affects only a few mobs, and players and your pets are never affected.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1223,7 +1223,7 @@ A slide into mobs cuts at their legs. Each mob you slide through gets Curse of F
 
 Third slot. No cooldown.
 
-A fall too long for Untouchable's roll is still rolled on a bone from your inventory if you sneak, and the bone takes part of the fall off. Keep a stack on you.
+Passive: if you are sneaking when you land from a fall too high for Untouchable's roll (a fall up to a set height ends in a roll that cancels its damage), one bone from your inventory is used up to take a share of the fall damage off.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1242,7 +1242,7 @@ Agility leading Unarmed makes the Iron-Fisted Runner.
 
 First slot. No cooldown.
 
-A bare hand punch right after a wall jump or an air dash counts as a sprinting Sucker Punch, and its knockback grows with your speed.
+Passive: punch a mob or player with an empty main hand right after a wall jump or air dash (Skyrunner moves that cost a mid-air charge), and the punch deals bonus damage and knocks the target back the way you are moving. The faster you move, the farther it flies, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1261,7 +1261,7 @@ A bare hand punch right after a wall jump or an air dash counts as a sprinting S
 
 Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-While latched on a wall, punch a mob within reach to kick off it. You launch away as from a wall jump, and the mob takes your fist with Pressure Point's slow.
+While you cling to a wall (sneak beside it in the air, with Skyrunner), punch a mob or player with an empty main hand to kick off. You launch up and away from the target without spending a mid-air charge, and the target gets Slowness for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1280,7 +1280,7 @@ While latched on a wall, punch a mob within reach to kick off it. You launch awa
 
 Third slot. No cooldown.
 
-While Armor-Up plating is on you, Titan Fists' Glass Cannon counts your worn armor for less, so you can run in armored and still hit nearly as if bare.
+Passive: while Armor-Up's plating is on you (armor that builds while you sprint and drains after you stop), Titan Fists treats part of your worn armor as missing. Your punches with no tool in either hand then hit closer to how they hit with no armor on.
 
 | Key | Default | What it does |
 |---|---|---|

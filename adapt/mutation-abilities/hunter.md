@@ -23,7 +23,7 @@ Hunter leading Agility makes the Fleet Predator.
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-A hit that lands on you mid sprint throws you clear of the attacker, and Blood Frenzy's regeneration and speed from that hit last longer.
+Passive: when a mob or player hits you in melee while you sprint, you are thrown clear, away from the attacker. With Blood Frenzy, the Regeneration from that hit lasts longer and you also get a short burst of Speed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -38,7 +38,7 @@ A hit that lands on you mid sprint throws you clear of the attacker, and Blood F
 
 Second slot. No cooldown.
 
-A kill made at Slipstream's top running speed counts as a clean trophy kill, and can add a feather or a rabbit's foot.
+Passive: a kill you make while running at Slipstream's top speed rolls for Stalker's Trail trophies (extra drops and sometimes a head) as if you had sneaked, and may also drop a feather or a rabbit's foot.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -53,7 +53,7 @@ A kill made at Slipstream's top running speed counts as a clean trophy kill, and
 
 Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
-While Vanishing Step keeps you invisible, a Slipstream slide carries you further, and every mob you slide past loses track of you.
+Passive: when you start a Slipstream slide (sprint, then sneak) while invisible, the slide carries you farther, and mobs hunting you that you pass close by during it lose track of you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -74,7 +74,7 @@ Hunter leading Architect makes the Stonewrought Predator.
 
 First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
-When a mob hits you, a short wall of tinted glass rises between you and fades after a few seconds. Killing that mob while the wall stands counts as a clean trophy kill.
+Passive: when a mob hits you in melee, a wall of tinted glass two blocks high rises in the open space between you and it, then vanishes after a few seconds. Killing that mob before the wall vanishes rolls for Stalker's Trail trophies (extra drops, sometimes a head) as if you had sneaked.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -90,7 +90,7 @@ When a mob hits you, a short wall of tinted glass rises between you and fades af
 
 Second slot. No cooldown.
 
-Your blood trail is chalked on the ground as marks only you see, so it stays readable after the mob turns a corner. The marks fade a while after the trail ends.
+Passive: while a mob is on your blood trail, white ash marks are left on the ground along its path. Each mark stays for a while, so you can still follow the path after the blood trail itself has ended.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -107,7 +107,7 @@ Your blood trail is chalked on the ground as marks only you see, so it stays rea
 
 Third slot. No cooldown.
 
-Mobs standing on blocks you placed are on your ground: your hits on them build Apex Predator's ramp faster.
+Passive: your hits on a target standing on a block you placed add extra Apex Predator stacks, so your damage bonus on it climbs faster. Placed blocks stop counting after a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -128,7 +128,7 @@ Hunter leading Axes makes the Cleaving Predator.
 
 First slot. No cooldown.
 
-While you are hurt, Blood Frenzy's low-health boost reaches Sundering Cleave's side hits, and its cone widens as your health falls.
+Passive: while you are below full health, your axe hits widen Sundering Cleave's arc (the side hits on targets in front of you), more the lower your health. With Blood Frenzy, those side hits also gain a share of its low-health boost, so they hit harder as your health falls.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -145,7 +145,7 @@ While you are hurt, Blood Frenzy's low-health boost reaches Sundering Cleave's s
 
 Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-Taking a hit spends one Bark Hide layer to make Blood Frenzy's regeneration run longer.
+Passive: when a hit you take sets off Blood Frenzy while you carry Bark Hide absorption (a layer of absorption hearts for each log you break with an axe), one layer is spent to make Blood Frenzy's Regeneration last longer.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -160,7 +160,7 @@ Taking a hit spends one Bark Hide layer to make Blood Frenzy's regeneration run 
 
 Third slot. No cooldown.
 
-With Apex Predator, each Sundering Cleave layer on a ravager, warden, iron golem or other big game adds to your damage against it.
+Passive: with Apex Predator, your axe hits on big game (ravagers, iron golems, wardens, elder guardians and bosses) deal extra damage for each Sundering Cleave shred stack it carries. Keep hitting it with an axe to build more shred.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -179,7 +179,7 @@ Hunter leading Blocking makes the Shielded Predator.
 
 First slot. No cooldown.
 
-When a mob on your blood trail turns to fight, some of its melee hits from the front are stopped by the shield in your off hand without raising it. Each one stopped adds an Apex Predator stack on that mob.
+Passive: while you hold a shield in your off hand, melee hits from a target on your blood trail that stands in front of you have a chance to be stopped, without raising the shield. Each stopped hit adds an Apex Predator stack on that target, so your next hits on it deal more damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -194,7 +194,7 @@ When a mob on your blood trail turns to fight, some of its melee hits from the f
 
 Second slot. No cooldown.
 
-With Apex Predator, blocking a ravager, warden, iron golem or other big game takes no knockback and wears your shield less.
+Passive: with Apex Predator, when big game (ravagers, iron golems, wardens, elder guardians and bosses) hits you while your shield is raised, you take no knockback from that hit and the shield loses less durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -210,7 +210,7 @@ With Apex Predator, blocking a ravager, warden, iron golem or other big game tak
 
 Third slot. No cooldown.
 
-Shots Mirror Guard sends back from your raised shield bend toward the nearest mob on your blood trail instead of the shooter.
+Passive: with Mirror Guard, projectiles that strike your raised shield are steered at the nearest target on your blood trail within range, instead of going back at the shooter.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -230,7 +230,7 @@ Hunter leading Brewing makes the Distilled Predator.
 
 First slot. No cooldown.
 
-Clean trophy kills can drop that species' brewing ingredient: spider eyes, blaze powder, ghast tears, rabbit feet, phantom membranes, magma cream. At the top level, big game drops two.
+Passive: your Stalker's Trail trophy kills (kills made while sneaking or with a long-range shot) of spiders, blazes, ghasts, rabbits, phantoms, magma cubes and big game may drop an extra brewing item, such as a spider eye or blaze powder. At the top level, big game drops two.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -246,7 +246,7 @@ Clean trophy kills can drop that species' brewing ingredient: spider eyes, blaze
 
 Second slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-A hit that drops you below half health makes you drink the first healing or regeneration potion in your hotbar, without stopping to do it.
+Passive: when a hit leaves you below a share of your health, you instantly drink the first Potion of Healing or Regeneration in your hotbar, without switching to it or stopping. The empty bottle stays in its slot.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -261,7 +261,7 @@ A hit that drops you below half health makes you drink the first healing or rege
 
 Third slot. No cooldown.
 
-Killing a mob on your blood trail can leave a vial of its blood. Drinking it gives you strength for a while.
+Passive: killing a mob on your blood trail may drop a Blooded Vial, a honey bottle that gives you Strength for a while when you drink it, along with what honey normally does.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -281,7 +281,7 @@ Hunter leading Chronos makes the Timeless Predator.
 
 First slot. No cooldown.
 
-Apex Predator's ramp no longer resets when you break off or switch targets: each mob keeps its own stacks for a while, so you can back away, heal and return to the same ramp.
+Passive: Apex Predator remembers your stacks on your last few targets for a while. If you switch targets or stop hitting, then come back to one of them in time, your next hit on it picks up its old stacks again.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -297,7 +297,7 @@ Apex Predator's ramp no longer resets when you break off or switch targets: each
 
 Second slot. Cooldown: 90 s, 70 s, 50 s at levels 1, 2 and 3.
 
-A hit that drops you below half health marks where you stood just before it, so your next Second Chance rewind takes you back there with the health you had.
+Passive: when a hit leaves you below half health, the spot where you stood a moment before is marked for a while. Your next Second Chance rewind input (sneak and press swap hands) takes you back to that spot instead, restoring the health you had there if it was higher.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -313,7 +313,7 @@ A hit that drops you below half health marks where you stood just before it, so 
 
 Third slot. No cooldown.
 
-Every clean trophy kill adds stored time to the Time Lord bottle you carry; big game adds more.
+Passive: with Time Lord, each Stalker's Trail trophy kill (a kill made while sneaking or with a long-range shot) adds stored time to the first chrono bottle you carry that is not full. Big game (ravagers, iron golems, wardens, elder guardians and bosses) adds extra time.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -333,7 +333,7 @@ Hunter leading Crafting makes the Forged Predator.
 
 First slot. No cooldown.
 
-Kill drops that Items Drop to Inventory catches are dressed on the spot: bones become bone meal, string becomes wool by fours, rotten flesh becomes leather.
+Passive: with Field Workshop, a few of the drops from each mob you kill are turned into useful items on the spot: bones into bone meal, string into white wool and rotten flesh into leather. Items Drop to Inventory then sends them to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -344,7 +344,7 @@ Kill drops that Items Drop to Inventory catches are dressed on the spot: bones b
 
 Second slot. No cooldown.
 
-Hunter's Luck from a hit also raises your Masterwork rolls for a while: gear you craft plain gets a second Masterwork chance.
+Passive: for a while after a hit you take gives you Hunter's Luck, any tool or armor you craft that comes out without a Grand Artisan masterwork bonus (extra durability and an enchantment) gets a second chance to roll one.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -360,7 +360,7 @@ Hunter's Luck from a hit also raises your Masterwork rolls for a while: gear you
 
 Third slot. No cooldown.
 
-Apex Predator's ramp climbs past its cap with a Masterwork weapon in your hand, one step for each share of Masterwork durability it carries.
+Passive: once your Apex Predator stacks on a target reach their cap, each further hit on it with a masterwork weapon (one that rolled a Grand Artisan masterwork bonus) counts as one more stack, up to a few. The more extra durability the masterwork bonus gave, the more extra stacks it allows.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -380,7 +380,7 @@ Hunter leading Discovery makes the Wayfaring Predator.
 
 First slot. No cooldown.
 
-Omniscience reads out the nearest wild ravager, warden or elder guardian with its distance and bearing.
+Passive: with Omniscience, your action bar shows the nearest ravager, warden or elder guardian within range, with its distance and compass direction. The readout updates every couple of seconds while one is near.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -393,7 +393,7 @@ Omniscience reads out the nearest wild ravager, warden or elder guardian with it
 
 Second slot. No cooldown.
 
-The first kill of each species you note with Explorer's Luck counts as a clean Stalker's Trail trophy kill, with a better chance at its head.
+Passive: the first time you kill each kind of mob (the kill Explorer's Luck rewards), it rolls for Stalker's Trail trophies (extra drops and sometimes the mob's head) as if you had sneaked, with a better head chance. If the kill was already a sneaking or long-range kill, you get an extra head roll instead.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -408,7 +408,7 @@ The first kill of each species you note with Explorer's Luck counts as a clean S
 
 Third slot. No cooldown.
 
-When one of your snares catches a mob, Omniscience shows its direction and distance for a while.
+Passive: with Omniscience, when one of your Stalker's Trail snares roots or catches a mob, your action bar shows that mob's direction and distance for a while, as long as you stay within range of it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -428,7 +428,7 @@ Hunter leading Enchanting makes the Runic Predator.
 
 First slot. No cooldown.
 
-Killing a mob on your blood trail that wears enchanted gear can drop one of its enchantments as a book, as Arcane Siphon does.
+Passive: killing a mob on your blood trail that wears or holds enchanted gear may drop one of that gear's enchantments as an enchanted book, on top of Arcane Siphon's own chance.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -443,7 +443,7 @@ Killing a mob on your blood trail that wears enchanted gear can drop one of its 
 
 Second slot. No cooldown.
 
-A clean kill of big game can leave an enchanted book made for that kind of quarry: Smite for the undead, Bane of Arthropods for spiders, Impaling for sea beasts, Sharpness for the rest.
+Passive: a Stalker's Trail trophy kill (made while sneaking or with a long-range shot) of big game may drop an enchanted book for hunting its kind. Big game is ravagers, iron golems, wardens, elder guardians and bosses. Smite is for undead, Impaling for elder guardians, Sharpness for the rest.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -458,7 +458,7 @@ A clean kill of big game can leave an enchanted book made for that kind of quarr
 
 Third slot. No cooldown.
 
-While you follow a mob on your blood trail, the action bar names the enchantments on its gear.
+Passive: while the nearest mob on your blood trail wears or holds enchanted gear, your action bar names the enchantments on that gear, with their levels. Higher levels name more of them.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -478,7 +478,7 @@ Hunter leading Excavation makes the Earthen Predator.
 
 First slot. Cooldown: 25 s, 20 s, 15 s at levels 1, 2 and 3.
 
-A hit you take on dirt, sand or gravel sinks you 2 blocks into the earth, which closes over you for a moment. Mobs lose you, and Blood Frenzy's regeneration runs faster while you are under.
+Passive: when you survive a hit while standing on dirt, grass, sand, gravel or other soft ground, you sink two blocks into it and the ground closes over you for a few seconds, then you return to the surface. Mobs hunting you lose track of you, and any Regeneration you have becomes one level stronger.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -494,7 +494,7 @@ A hit you take on dirt, sand or gravel sinks you 2 blocks into the earth, which 
 
 Second slot. No cooldown.
 
-Hits you make from a shaft, with your head below the ground, land several Apex Predator stacks at once, and kills from there count as clean trophy kills.
+Passive: while a solid block is just above your head, as in a shaft you dug, each hit you land adds several Apex Predator stacks at once instead of one. Kills you make from there roll for Stalker's Trail trophies (extra drops, sometimes a head) as if you had sneaked.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -510,7 +510,7 @@ Hits you make from a shaft, with your head below the ground, land several Apex P
 
 Third slot. No cooldown.
 
-For a while after a hit, Hunter's Luck gives sand and gravel you dig an extra treasure roll.
+Passive: for a while after a hit you take gives you Hunter's Luck, sand and gravel you break may drop a small extra treasure, such as a gold nugget, flint or an emerald.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -531,7 +531,7 @@ Hunter leading Golemancy makes the Clockwork Predator.
 
 First slot. No cooldown.
 
-When a hit sets off Blood Frenzy or Hunter's Resistance, your golems nearby get strength, speed or resistance for part of the time.
+Passive: when a hit you take sets off Blood Frenzy, your golems near you get Strength and Speed for a few seconds. When it sets off Hunter's Resistance, they also get your Resistance for part of its time.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -548,7 +548,7 @@ When a hit sets off Blood Frenzy or Hunter's Resistance, your golems nearby get 
 
 Second slot. No cooldown.
 
-Kill drops that Items Drop to Inventory cannot fit land at your nearest Gatherer golem instead, which gathers them and carries them home.
+Passive: when you kill a mob and its drops do not all fit in your inventory, the rest land beside your nearest Gatherer golem (a golem with Forgemaster's Gatherer Core) instead of at your feet, for it to gather.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -563,7 +563,7 @@ Kill drops that Items Drop to Inventory cannot fit land at your nearest Gatherer
 
 Third slot. No cooldown.
 
-Blood Frenzy's low-health boost reads the lower of your health and your nearest golem's, so a battered golem drives your hits too.
+Passive: with Blood Frenzy, your melee hits deal extra damage while your nearest golem is more hurt than you. The bonus grows with the gap, as if Blood Frenzy's low-health boost read the golem's health instead of yours.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -583,7 +583,7 @@ Hunter leading Herbalism makes the Verdant Predator.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-With Wildgrowth, taking a hit while you hold a flower sends nearby bees at the attacker.
+Passive: with Wildgrowth, when a mob hits you, in melee or with a projectile, while you hold a flower in your main hand, bees near you turn and attack it. Players who hit you are never targeted.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -600,7 +600,7 @@ With Wildgrowth, taking a hit while you hold a flower sends nearby bees at the a
 
 Second slot. No cooldown.
 
-Set a snare with wheat, seeds or carrots in your off hand and it takes one as bait: passive animals that eat it walk to the snare and are held there.
+Right-click a block with a snare while holding wheat, carrots or seeds in your off hand to bait the snare with one of them. For a while, nearby animals that eat that food (cows and sheep for wheat, pigs and horses for carrots, chickens for seeds) walk to it and are held still beside it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -621,7 +621,7 @@ Set a snare with wheat, seeds or carrots in your off hand and it takes one as ba
 
 Third slot. No cooldown.
 
-Taking a hit while you stand on farmland, grass or moss gives Hunter's Resistance one level higher and longer.
+Passive: when a hit you take gives you Resistance from Hunter's Resistance while you stand on grass, dirt, farmland, moss or mycelium, that Resistance is one level stronger and lasts longer. Resistance you already had before the hit is not boosted.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -640,7 +640,7 @@ Hunter leading Kinetics makes the Kinetic Predator.
 
 First slot. No cooldown.
 
-The speed burst Blood Frenzy gives you after a hit counts as a charge: your next spear hit within 3 seconds deals part of Lancer's full charge damage.
+Passive: when a hit you take sets off Blood Frenzy, your next melee hit with a spear within a few seconds deals extra damage, a share of Lancer's top running bonus, as if you had charged in at full speed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -656,7 +656,7 @@ The speed burst Blood Frenzy gives you after a hit counts as a charge: your next
 
 Second slot. No cooldown.
 
-With Apex Predator, Comet's smash strips more armor from ravagers, wardens and other big game.
+Passive: with Apex Predator, a mace smash attack that lands on big game (ravagers, iron golems, wardens, elder guardians and bosses) strips extra armor from it for a while, on top of Comet's shred.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -671,7 +671,7 @@ With Apex Predator, Comet's smash strips more armor from ravagers, wardens and o
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-A spear lunge at a mob on your blood trail homes onto it.
+Passive: when you lunge with a spear enchanted with Lunge while facing a mob on your blood trail (the trail a mob leaves once your hit leaves it badly wounded), the lunge steers you straight at it if it is within reach.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -690,7 +690,7 @@ Hunter leading Nether makes the Infernal Predator.
 
 First slot. No cooldown.
 
-Lava and magma damage count as a hit for Blood Frenzy, so standing in flame keeps its regeneration, strength and speed running.
+Passive: burns from lava and magma blocks set off Blood Frenzy (bonus damage, a speed burst and Regeneration), which normally ignores them, at most once every few seconds. Each of these frenzies costs food as usual.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -705,7 +705,7 @@ Lava and magma damage count as a hit for Blood Frenzy, so standing in flame keep
 
 Second slot. No cooldown.
 
-Clean kills of blazes, ghasts and wither skeletons can drop a blaze rod, ghast tear or wither skeleton skull.
+Passive: your Stalker's Trail trophy kills (kills made while sneaking or with a long-range shot) of blazes, ghasts and wither skeletons may drop an extra blaze rod, ghast tear or wither skeleton skull.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -720,7 +720,7 @@ Clean kills of blazes, ghasts and wither skeletons can drop a blaze rod, ghast t
 
 Third slot. No cooldown.
 
-Your snares in the Nether set fire to whatever trips them.
+Passive: in the Nether, a mob your snare roots or catches (Stalker's Trail snares, set by right-clicking a block with a crafted snare) is set on fire for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -739,7 +739,7 @@ Hunter leading Pickaxes makes the Deep Predator.
 
 First slot. No cooldown.
 
-Kill enough mobs from one spawner and your next pickaxe break on it drops the spawner, as Silk-Spawner does, with no Silk Touch or sneak needed.
+Passive: once you have killed enough mobs that came out of one spawner, breaking that spawner with any pickaxe drops it as an item, with no Silk Touch or sneaking needed. Its kill count then starts over.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -756,7 +756,7 @@ Kill enough mobs from one spawner and your next pickaxe break on it drops the sp
 
 Second slot. No cooldown.
 
-A wounded mob on your blood trail that hides behind rock glows for you through it, so it can still be followed.
+Passive: when the nearest mob on your blood trail is hidden from you behind a few solid blocks, it glows red for you through them, so you can keep following it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -772,7 +772,7 @@ A wounded mob on your blood trail that hides behind rock glows for you through i
 
 Third slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
-A hit you take while mining adds a Stone Skin stack from Eternal Pick.
+Passive: with Eternal Pick, a hit you take within a few seconds of breaking a block with a pickaxe adds one of its mining stacks, the stacks that raise your Resistance every few steps.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -787,7 +787,7 @@ Hunter leading Ranged makes the Far-Sighted Predator.
 
 First slot. No cooldown.
 
-The nearest wild creature of your Tracker's Compass species glows for you far past the compass's range, and a bow drawn at it locks on so the arrow seeks it.
+Passive: while you hold a Tracker's Compass set to a kind of mob, the nearest wild one of that kind glows gold for you, far beyond the compass's range. With the compass in your off hand, start drawing a bow while aiming at the glowing mob, and the arrow you shoot curves onto it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -814,7 +814,7 @@ The nearest wild creature of your Tracker's Compass species glows for you far pa
 
 Second slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
-A hit you take puts your next arrow on edge. Shot within a few seconds, it flies faster and pins whatever it strikes.
+Passive: after any hit you take, the next arrow you shoot within a few seconds flies faster, and the target it strikes is rooted (stopped in place) for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -833,7 +833,7 @@ A hit you take puts your next arrow on edge. Shot within a few seconds, it flies
 
 Third slot. No cooldown.
 
-With Apex Predator, ravagers, wardens and other big game take extra damage from your arrows too.
+Passive: with Apex Predator, your arrows and other projectiles deal extra damage to big game (ravagers, iron golems, wardens, elder guardians and bosses).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -853,7 +853,7 @@ Hunter leading Rift makes the Rifted Predator.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-A mob you wound into a blood trail is tagged while the trail lasts. Throw a plain ender pearl and it is pulled to where the pearl lands.
+Passive: when an ender pearl you throw lands, the nearest mob on your blood trail within range is teleported to the landing spot too, so it arrives right beside you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -868,7 +868,7 @@ A mob you wound into a blood trail is tagged while the trail lasts. Throw a plai
 
 Second slot. No cooldown.
 
-A hit that sets off Blood Frenzy's speed burst also makes Phase Step's blink ready again, so the burst can end in a blink away.
+Passive: when a hit you take sets off Blood Frenzy, Phase Step's blink (double jump to teleport ahead) is ready again at once, at most once every few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -883,7 +883,7 @@ A hit that sets off Blood Frenzy's speed burst also makes Phase Step's blink rea
 
 Third slot. No cooldown.
 
-A mob caught in your snare is tagged, so your next ender pearl moves it to where the pearl lands.
+Passive: when your snare roots or catches a mob, it is tagged for a while, and the next ender pearl you throw teleports it to where the pearl lands, beside you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -902,7 +902,7 @@ Hunter leading Seaborne makes the Tidal Predator.
 
 First slot. Cooldown: 2 s.
 
-A wounded mob leaving a blood trail in water draws the sea on it: nearby dolphins and axolotls hunt it down, and it can no longer outswim you.
+Passive: when you hit a mob on your blood trail while it is in water, nearby dolphins and axolotls attack it, and it gets Slowness for a few seconds so it cannot outswim you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -920,7 +920,7 @@ A wounded mob leaving a blood trail in water draws the sea on it: nearby dolphin
 
 Second slot. Cooldown: 2 s.
 
-A hit taken while swimming throws you forward in a burst of swim speed.
+Passive: when you take a hit while in water, you are thrown forward where you look and get Dolphin's Grace for a moment, so you can dart away.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -937,7 +937,7 @@ A hit taken while swimming throws you forward in a burst of swim speed.
 
 Third slot. No cooldown.
 
-Clean kills in water roll sea trophies: prismarine or ink sacs, and rarely a nautilus shell or a drowned's trident.
+Passive: your Stalker's Trail trophy kills (made while sneaking or with a long-range shot) of mobs in water may drop a prismarine shard or an ink sac, and rarely a nautilus shell, or a trident from a drowned.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -957,7 +957,7 @@ Hunter leading Stealth makes the Silent Predator.
 
 First slot. No cooldown.
 
-When a hit turns you invisible with Vanishing Step, mobs hunting you drop you and new ones cannot pick you up for a moment.
+Passive: when a hit you take turns you invisible through Vanishing Step, mobs near you that are hunting you lose track of you, and no mob can make you its target for a few seconds after.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -973,7 +973,7 @@ When a hit turns you invisible with Vanishing Step, mobs hunting you drop you an
 
 Second slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
 
-The speed burst Blood Frenzy gives you after a hit leaves a smoke cloud behind you, spending one gunpowder. Mobs inside lose track of you.
+Passive: when a hit you take sets off Blood Frenzy and you carry gunpowder, one is used to leave a smoke cloud where you stand for a few seconds. Mobs inside it lose track of any player and cannot pick a new player target.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -990,7 +990,7 @@ The speed burst Blood Frenzy gives you after a hit leaves a smoke cloud behind y
 
 Third slot. No cooldown.
 
-Blood Frenzy's regeneration after a hit is one level stronger and lasts longer while you are invisible or inside a Smoke Flight cloud.
+Passive: when a hit you take while invisible or inside a Smoke Flight cloud sets off Blood Frenzy's Regeneration, that Regeneration is one level stronger and lasts longer. Regeneration you already had before the hit is not boosted.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1009,7 +1009,7 @@ Hunter leading Swords makes the Bladed Predator.
 
 First slot. No cooldown.
 
-With Duelist's Verdict, each Apex Predator stack on a target raises a finishing threshold: a sword hit that leaves it below that share of its health finishes it.
+Passive: with Duelist's Verdict, a sword hit that would leave its target below a share of its maximum health kills it outright. The share grows with each Apex Predator stack you have on that target (one per hit in a row on it), up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1025,7 +1025,7 @@ With Duelist's Verdict, each Apex Predator stack on a target raises a finishing 
 
 Second slot. Cooldown: 2 s.
 
-A sprinting Lunge Strike at a creature on your blood trail lunges further and closes the gap.
+Passive: when you sprint and hit a target on your blood trail with a sword, you are pushed farther forward on top of Lunge Strike's lunge (the dash a sprinting sword hit gives), so you stay on it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1041,7 +1041,7 @@ A sprinting Lunge Strike at a creature on your blood trail lunges further and cl
 
 Third slot. No cooldown.
 
-Witherblade's wound lasts longer the lower your health is when you strike.
+Passive: when a sword hit gives a target Witherblade's Wither (it bleeds and cannot heal) while you are below full health, that Wither lasts longer, more the lower your health is.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1056,7 +1056,7 @@ Hunter leading Taming makes the Wild Predator.
 
 First slot. Cooldown: 5 s.
 
-Your pets take up your blood trail or your Tracker's Compass species on their own, never past 32 blocks from you, and their bites on that quarry build and use your Apex Predator ramp.
+Passive: a few of your pets near you go after the nearest mob on your blood trail, or, while you hold a Tracker's Compass, the nearest mob of its kind. They never chase far from you, and their bites add to your Apex Predator stacks on it and deal more damage for each stack.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1078,7 +1078,7 @@ Your pets take up your blood trail or your Tracker's Compass species on their ow
 
 Second slot. No cooldown.
 
-When a hit sets off Blood Frenzy, pets near you get speed and strength at half its length.
+Passive: when a hit you take sets off Blood Frenzy, your pets near you get Speed and Strength for a few seconds, so they fight harder alongside you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1094,7 +1094,7 @@ When a hit sets off Blood Frenzy, pets near you get speed and strength at half i
 
 Third slot. No cooldown.
 
-A clean kill drops scraps your pets eat on the spot: wolves near the body heal and get a short Strength.
+Passive: when you make a Stalker's Trail trophy kill (a kill made while sneaking or with a long-range shot), your tamed wolves near the body heal some health and get Strength for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1115,7 +1115,7 @@ Hunter leading TragOul makes the Sanguine Predator.
 
 First slot. No cooldown.
 
-While a mob carries your blood trail, each melee hit on it also strikes the nearest mob of its kind for part of the hit.
+Passive: each melee hit on a mob on your blood trail also hurts the nearest other mob of the same kind near it, for a share of the hit's damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1131,7 +1131,7 @@ While a mob carries your blood trail, each melee hit on it also strikes the near
 
 Second slot. No cooldown.
 
-A mob caught in your snare bleeds each second while it is held, and you heal for what it loses.
+Passive: a mob your snare roots or catches bleeds for a few seconds, losing some health every second, and you heal for whatever it loses.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1147,7 +1147,7 @@ A mob caught in your snare bleeds each second while it is held, and you heal for
 
 Third slot. No cooldown.
 
-Clean trophy kills can drop a Bone Harvest globe along with the trophy.
+Passive: a Stalker's Trail trophy kill (made while sneaking or with a long-range shot) may also drop a Bone Harvest globe, a blood or bone globe that gives you a buff when you pick it up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1166,7 +1166,7 @@ Hunter leading Unarmed makes the Iron-Fisted Predator.
 
 First slot. No cooldown.
 
-Blood Frenzy's low-health boost drives your bare-hand hits, and a hit that sets off Blood Frenzy adds Unbroken Combo stacks.
+Passive: with Blood Frenzy, your hits without a weapon deal extra damage the lower your health is. With Unbroken Combo, a hit you take that sets off Blood Frenzy also adds a few combo stacks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1182,7 +1182,7 @@ Blood Frenzy's low-health boost drives your bare-hand hits, and a hit that sets 
 
 Second slot. No cooldown.
 
-A sprinting punch on a mob on your blood trail lands harder and keeps the trail going.
+Passive: a sprinting hit without a weapon on a target on your blood trail deals extra damage and starts its blood trail over at full length.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1197,7 +1197,7 @@ A sprinting punch on a mob on your blood trail lands harder and keeps the trail 
 
 Third slot. No cooldown.
 
-A bare-hand kill counts as a clean trophy kill, so brawling can bring in trophies and heads.
+Passive: a kill you make with a hit without a weapon rolls for Stalker's Trail trophies (extra drops and sometimes a head) even if you were not sneaking, at a share of the usual trophy chance.
 
 | Key | Default | What it does |
 |---|---|---|

@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Unarmed"
 description: "The abilities of every mutation Unarmed leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -23,7 +23,7 @@ Unarmed leading Agility makes the Fleet Brawler.
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-A Battering Charge hit springs you back off the target, up and away, with no fall damage.
+Sprint and punch a mob or player with an empty main hand to spring back up and away from it. You take no fall damage when you land.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -41,7 +41,7 @@ A Battering Charge hit springs you back off the target, up and away, with no fal
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-Hurl a mob with Grapple while you are in the air and you push off it as if it were a wall, getting a Wall Jump launch in the other direction.
+Throw a mob or player with Seismic Throw (sneak and punch to grab it, then punch again or stop sneaking to throw) while you are in the air to push off it. You launch up and back, away from where you look, and your fall so far is cleared.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -58,7 +58,7 @@ Hurl a mob with Grapple while you are in the air and you push off it as if it we
 
 Third slot. No cooldown.
 
-When you end Meditation by moving, your first sprint starts with Wind Up already built, once the Meditation built enough absorption.
+Passive: after you Meditate (sneak and stand still with both hands empty, out of combat) long enough to build some absorption, start sprinting within a few seconds of stopping to get a short burst of extra speed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -82,7 +82,7 @@ Unarmed leading Architect makes the Stonewrought Brawler.
 
 First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
-A mob you hurl with Grapple into a wall gets boxed in by blocks from your hotbar. The box holds it for a short time, then the blocks come back to you.
+Passive: when a mob or player you throw with Seismic Throw (sneak and punch to grab it, then punch again or stop sneaking to throw) hits a wall, blocks from your hotbar box it in on every side and above. After a few seconds the box vanishes and the blocks return to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -98,7 +98,7 @@ A mob you hurl with Grapple into a wall gets boxed in by blocks from your hotbar
 
 Second slot. Cooldown: 4 s.
 
-A Battering Charge into a wall of placed blocks smashes through it and sends the blocks to your inventory. You can burst out of your own fort.
+Sprint and punch a placed block with an empty main hand to smash through the wall: placed blocks in a short, two-high line in front of you break and go into your inventory. Natural blocks are not affected.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -114,7 +114,7 @@ A Battering Charge into a wall of placed blocks smashes through it and sends the
 
 Third slot. No cooldown.
 
-Meditation builds absorption faster when blocks you placed close in around you on most sides. A small hut of your own becomes a place to rest between fights.
+Passive: Meditation (sneak and stand still with both hands empty, out of combat) builds absorption faster while placed blocks close you in within a few blocks on enough sides, counting the four walls and the roof.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -137,7 +137,7 @@ Unarmed leading Axes makes the Cleaving Brawler.
 
 First slot. No cooldown.
 
-Punching the base of a natural tree with an empty hand fells it as Timberfall does, a few logs per punch, and the logs land in your inventory.
+Punch the bottom log of a tree with an empty main hand to pull a few logs off it per punch, from the top down, straight into your inventory. Trees over a size limit are left alone, and logs players placed stay.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -153,7 +153,7 @@ Punching the base of a natural tree with an empty hand fells it as Timberfall do
 
 Second slot. No cooldown.
 
-A Disarm that knocks an axe loose flings it straight back at the wielder as a Throwing Axe hit.
+Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) knocks an axe out of a mob's hand, the mob takes extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -168,7 +168,7 @@ A Disarm that knocks an axe loose flings it straight back at the wielder as a Th
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A Shockwave Clap aimed into leaves strips them in its cone as Leaf Miner does, dropping what they hold.
+Sneak and punch the air or a block, with no tool in either hand, while facing natural leaves within a few blocks. The leaves in front of you break and drop what they normally drop, and a shockwave knocks back the targets in a cone.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -189,7 +189,7 @@ Unarmed leading Blocking makes the Shielded Brawler.
 
 First slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3.
 
-Right-click a block or mob with both hands empty just before a hit to parry it without a shield: the hit is negated, half of it goes back to the attacker, the attacker staggers, and your next bare-hand hit within 3 s hits harder.
+Right-click with both hands empty just before a hit lands, facing the attacker, to parry it. The hit is cancelled, the attacker is pushed back with Slowness and Weakness, a melee attacker takes back a share of the damage and a projectile flies back. Your next punch within a few seconds deals bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -210,7 +210,7 @@ Right-click a block or mob with both hands empty just before a hit to parry it w
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A Shockwave Clap shoves creatures through their raised shields and knocks the shields out of use, as an axe would.
+Sneak and punch the air or a block, with no tool in either hand, while a mob or player in front of you holds up a shield. You clap a shockwave that knocks back everything in a cone in front of you, and each player in it with a raised shield has the shield put on cooldown.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -230,7 +230,7 @@ A Shockwave Clap shoves creatures through their raised shields and knocks the sh
 
 Third slot. No cooldown.
 
-Meditation keeps working with a shield in your off hand, and while you hold the shield raised and stand still it builds absorption faster.
+Sneak and stand still, out of combat, with a shield in your off hand and nothing in your main hand to meditate and build absorption (extra hearts), up to a higher cap than Meditation's. Raise the shield while you meditate to build it faster.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -254,7 +254,7 @@ Unarmed leading Brewing makes the Distilled Brawler.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-A Sucker Punch rips one beneficial effect off the target and puts it on you with its time left. Lingering Brew stretches whatever you take.
+Sprint and punch a mob or player with an empty main hand to steal its beneficial effect with the most time left. It loses the effect and you get it at the same level, up to a time cap, stretched further if you have Master Distiller.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -269,7 +269,7 @@ A Sucker Punch rips one beneficial effect off the target and puts it on you with
 
 Second slot. No cooldown.
 
-While you Meditate, harmful effects on you run out faster. A poisoned brawler can sit and breathe it off.
+Passive: while you Meditate (sneak and stand still with both hands empty, out of combat), harmful effects on you, such as Poison, Wither or Slowness, run out faster.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -285,7 +285,7 @@ While you Meditate, harmful effects on you run out faster. A poisoned brawler ca
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A Shockwave Clap blows a lingering potion cloud forward along its cone. Mobs it throws carry the cloud's effect with them.
+Sneak and punch the air or a block, with no tool in either hand, next to or facing a lingering potion cloud. The cloud is blown a few blocks forward, a shockwave knocks back the targets in a cone, and each target it pushes gets the cloud's effects for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -310,7 +310,7 @@ Unarmed leading Chronos makes the Timeless Brawler.
 
 First slot. No cooldown.
 
-Every 4th punch in a Combo Chain lands again a second later as a Temporal Echo for part of its damage. The echo adds Aberrant Touch slowness and keeps the chain alive.
+Passive: every few Unbroken Combo stacks you build (each punch without a melee weapon adds one), that punch lands again a moment later for a share of its damage. The echo gives the target Slowness and restarts your combo timer.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -328,7 +328,7 @@ Every 4th punch in a Combo Chain lands again a second later as a Temporal Echo f
 
 Second slot. Cooldown: 14 s, 12 s, 10 s at levels 1, 2 and 3.
 
-A creature you throw with Grapple stops at the top of its arc, held in a small stasis, then drops. It is open to punches the whole time.
+Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab it, then punch again or stop sneaking to throw) stops at the top of its arc and hangs in the air for a moment before it drops. You can keep hitting it while it hangs.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -344,7 +344,7 @@ A creature you throw with Grapple stops at the top of its arc, held in a small s
 
 Third slot. No cooldown.
 
-While you Meditate, the cooldown your Rewind, Instant Recall and Hourglass Guard share runs faster. Rest between fights winds the clock back up.
+Passive: while you Meditate (sneak and stand still with both hands empty, out of combat), the cooldown of Second Chance's rewind runs down faster.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -364,7 +364,7 @@ Unarmed leading Crafting makes the Forged Brawler.
 
 First slot. Cooldown: 0.5 s.
 
-Punch a dropped item with a bare hand to take it apart as Deconstruction does, no shears needed. Titan Fists makes it return more.
+Left-click the air with an empty main hand while looking at a dropped item to break it into a share of the material it was mostly made from, as Unmaker does with shears. Titan Fists makes it return more.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -381,7 +381,7 @@ Punch a dropped item with a bare hand to take it apart as Deconstruction does, n
 
 Second slot. No cooldown.
 
-Meditating near a crafting table you placed charges your next tool or armor made there with extra durability.
+Meditate (sneak and stand still with both hands empty, out of combat) within a few blocks of a crafting table a player placed to charge it. The next tool or armor you craft near that table gets extra maximum durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -399,7 +399,7 @@ Meditating near a crafting table you placed charges your next tool or armor made
 
 Third slot. No cooldown.
 
-Glass Cannon still works while you wear leather armor, at part of its bonus.
+Passive: with Titan Fists, whose punches are far stronger with no armor on, wearing only leather armor keeps a share of that no-armor bonus. It works up to a set number of leather pieces, and any other armor piece turns it off.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -420,7 +420,7 @@ Unarmed leading Discovery makes the Wayfaring Brawler.
 
 First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-Punch stone or deepslate with an empty hand to sound out the rock: chests, spawners and open caves behind it glow for you for 3 seconds.
+Punch stone, deepslate, andesite, diorite, granite or tuff with an empty main hand to sound out the rock behind it. Chests, spawners and the first open cave along your line of sight sparkle for you for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -433,7 +433,7 @@ Punch stone or deepslate with an empty hand to sound out the rock: chests, spawn
 
 Second slot. No cooldown.
 
-While you Meditate, Sixth Sense lists every structure in reach instead of only the nearest, with the way to each.
+Passive: when you start to Meditate (sneak and stand still with both hands empty, out of combat), your chat lists every structure within range, each with its direction and distance.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -450,7 +450,7 @@ While you Meditate, Sixth Sense lists every structure in reach instead of only t
 
 Third slot. No cooldown.
 
-Punching through gravel, sand or dirt with bare fists can turn up Archaeologist's common finds.
+Break gravel, sand, red sand, dirt, coarse dirt or rooted dirt with an empty main hand for a small chance to turn up one or two small finds, such as flint, bone, string or coal.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -469,7 +469,7 @@ Unarmed leading Enchanting makes the Runic Brawler.
 
 First slot. No cooldown.
 
-When Disarm knocks an enchanted item from a mob's hand, its highest enchantment can come off as a book beside it.
+Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) knocks an enchanted item out of a mob's hand, its highest-level enchantment has a chance to come off and drop beside it as an enchanted book.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -484,7 +484,7 @@ When Disarm knocks an enchanted item from a mob's hand, its highest enchantment 
 
 Second slot. No cooldown.
 
-A Sucker Punch that kills a mob wearing enchanted gear drops Arcane Siphon's experience for that gear again at your feet.
+Passive: when a sprinting punch with an empty main hand kills a mob that wears or holds enchanted gear, experience orbs drop at your feet, more for each enchantment on its gear.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -500,7 +500,7 @@ A Sucker Punch that kills a mob wearing enchanted gear drops Arcane Siphon's exp
 
 Third slot. Cooldown: 8 s, 10 s, 12 s at levels 1, 2 and 3.
 
-Reach a high Combo Chain and your next punch lifts the highest enchantment off the target's held weapon for a while. It fights you with a plain blade.
+Passive: once your Unbroken Combo has enough stacks, a punch with no tool in either hand on a mob removes the highest enchantment from the item in its main hand. The enchantment returns after a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -520,7 +520,7 @@ Unarmed leading Excavation makes the Earthen Brawler.
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A Shockwave Clap on soft ground tears blocks out of the cone in front of you and throws them as Clod Hurler clods, which deal the damage the clap does not.
+Sneak and punch the air or a block, with no tool in either hand, while standing on dirt, sand, gravel or other soft ground. A few natural soft blocks in front of you tear loose and drop, each one hits a target in the cone for damage, and a shockwave knocks the cone back.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -543,7 +543,7 @@ A Shockwave Clap on soft ground tears blocks out of the cone in front of you and
 
 Second slot. No cooldown.
 
-Throw a grappled mob onto soft ground and it sinks in up to the waist, stuck for a moment.
+Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab it, then punch again or stop sneaking to throw) that lands on dirt, sand, gravel or other soft ground is rooted (stopped in place) for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -560,11 +560,13 @@ Throw a grappled mob onto soft ground and it sinks in up to the waist, stuck for
 
 Third slot. No cooldown.
 
-A bare-hand kill on a mob from Grave Digger can roll its grave loot again.
+Passive: digging any dirt, grass block, podzol or mycelium with a shovel may open a grave, raising a zombie or skeleton that attacks you. Graves you open have a cooldown. When you kill a mob raised from any grave with no tool in either hand, it may drop all its loot twice.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `graveChance` | `0.03` | Chance an earthen shovel dig opens a grave. |
+| `graveCooldownMillis` | `20000` | Milliseconds between graves for one player. |
 | `chanceByLevel` | `0.3, 0.6, 1` | Chance of the second roll at levels 1, 2 and 3. |
 
 ## Golemancy
@@ -579,7 +581,7 @@ Unarmed leading Golemancy makes the Clockwork Brawler.
 
 First slot. No cooldown.
 
-A creature you Grapple and hurl toward one of your iron golems is caught and slammed by it. The golem's hit counts toward your own Combo Chain.
+Passive: when a mob or player you throw with Seismic Throw (sneak and punch to grab it, then punch again or stop sneaking to throw) flies past one of your bound iron golems, the golem slams it upward for a share of its attack damage. The slam adds a stack to your Unbroken Combo.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -598,7 +600,7 @@ A creature you Grapple and hurl toward one of your iron golems is caught and sla
 
 Second slot. No cooldown.
 
-Meditating next to your golems heals them while you build absorption.
+Passive: while you Meditate (sneak and stand still with both hands empty, out of combat), your bound golems nearby heal a little every second.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -611,7 +613,7 @@ Meditating next to your golems heals them while you build absorption.
 
 Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
-Sneak and grab your own copper or frost golem with empty hands to hurl it. It lands on the first creature in its path, hurting and slowing it.
+Sneak and right-click your own copper or frost golem with both hands empty to throw it where you look. It damages the first mob or player it hits and gives it Slowness, and it takes no fall damage when it lands.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -636,7 +638,7 @@ Unarmed leading Herbalism makes the Verdant Brawler.
 
 First slot. No cooldown.
 
-Punching a ripe crop with an empty hand harvests and replants it and the crops beside it. Each crop punched keeps your Combo Chain alive.
+Punch a fully grown crop with an empty main hand to harvest and replant it, along with grown crops right beside it, a few per punch. Each harvest also restarts your Unbroken Combo timer, so the combo does not run out.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -651,7 +653,7 @@ Punching a ripe crop with an empty hand harvests and replants it and the crops b
 
 Second slot. No cooldown.
 
-Second Wind eats a fresh crop from your inventory for a bigger refill.
+Passive: when you kill a mob with no tool in either hand while you are not full, you eat one crop from your inventory, such as a carrot, potato or wheat, for extra hunger points. This comes on top of what Second Wind (a bare-hand kill restores hunger) gives.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -666,7 +668,7 @@ Second Wind eats a fresh crop from your inventory for a bigger refill.
 
 Third slot. Cooldown: 8 s.
 
-A Combo Chain finisher on a mob standing on grass sprouts a cobweb at its feet, holding it in place.
+Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) hits a target standing on a grass block, a cobweb grows at its feet and holds it there for a moment, then disappears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -685,7 +687,7 @@ Unarmed leading Hunter makes the Feral Brawler.
 
 First slot. No cooldown.
 
-A mob you hurl with Grapple lands wounded and carries Predator Focus stacks, so your next punch on it lands at that ramp. From level 2 it also starts a Blood Trail.
+Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab it, then punch again or stop sneaking to throw) is marked where it lands. Your next punch on it within a few seconds deals bonus damage, and from level 2 it glows for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -705,7 +707,7 @@ A mob you hurl with Grapple lands wounded and carries Predator Focus stacks, so 
 
 Second slot. No cooldown.
 
-Meditation builds absorption faster while you are below half health.
+Passive: while your health is low, Meditation (sneak and stand still with both hands empty, out of combat) builds absorption faster. It still stops at Meditation's usual cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -723,7 +725,7 @@ Meditation builds absorption faster while you are below half health.
 
 Third slot. No cooldown.
 
-Items your Disarm knocks loose fly into your inventory, and a mob you disarmed can drop extra loot when it dies.
+Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) knocks an item out of a mob's hand, the item goes into your inventory. When that mob dies, it has a chance to drop an extra item.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -742,7 +744,7 @@ Unarmed leading Kinetics makes the Kinetic Brawler.
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-A Shockwave Clap during a fall of 4 blocks or more slams down as a Windburst, throwing mobs under and around you, and cuts the fall damage.
+Sneak and punch the air or a block, with no tool in either hand, while falling from a height to send a shockwave in all directions that knocks back mobs and players around you. The fall damage you take on landing in the next few seconds is reduced.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -765,7 +767,7 @@ A Shockwave Clap during a fall of 4 blocks or more slams down as a Windburst, th
 
 Second slot. No cooldown.
 
-A Battering Charge hits harder the faster you are moving, the way Charge Lance builds on speed.
+Sprint and punch a mob or player with an empty main hand for bonus damage that grows with your speed, up to a cap. Plain sprinting gives only a small part of it, and faster movement, such as from Speed or ice, gives more.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -783,7 +785,7 @@ A Battering Charge hits harder the faster you are moving, the way Charge Lance b
 
 Third slot. Cooldown: 10 s.
 
-Take a hit while your Combo Chain is at 3 or more and you get Quake Guard's brace, so the chain is not knocked out of reach.
+Passive: when a mob or player hits you while your Unbroken Combo has a few stacks, you brace and take no knockback for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -804,7 +806,7 @@ Unarmed leading Nether makes the Infernal Brawler.
 
 First slot. No cooldown.
 
-A Combo Chain run sets the target on fire. While it burns, your punches restore food and saturation as Blaze Leech does.
+Passive: once your Unbroken Combo (each hit without a melee weapon adds a stack) has enough stacks, your next punch with no tool in either hand sets the target on fire. While it burns, every few punches on it restore a little hunger and saturation.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -823,7 +825,7 @@ A Combo Chain run sets the target on fire. While it burns, your punches restore 
 
 Second slot. No cooldown.
 
-Your fists break netherrack, soul sand and soul soil at a stone tool's speed, and netherrack drops when punched out.
+Passive: with an empty main hand you break netherrack, soul sand and soul soil faster, up to the speed of a stone tool. Netherrack you punch out drops as a block.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -842,7 +844,7 @@ Your fists break netherrack, soul sand and soul soil at a stone tool's speed, an
 
 Third slot. No cooldown.
 
-A bare-hand kill while you are burning puts the fire out and gives you Fire Resistance.
+Passive: when you kill a mob with no tool in either hand while you are on fire, the fire goes out and you get Fire Resistance.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -861,7 +863,7 @@ Unarmed leading Pickaxes makes the Deep Brawler.
 
 First slot. Cooldown: 1.5 s.
 
-A bare-hand punch on an ore can chisel ore off it as Ore Chisel does. From level 2, iron, gold and copper come out as ingots.
+Punch an ore with an empty main hand for a chance to knock off one of its drops, such as raw iron or a diamond, without breaking the block. From level 2, raw iron, gold and copper come off as ingots.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -878,7 +880,7 @@ A bare-hand punch on an ore can chisel ore off it as Ore Chisel does. From level
 
 Second slot. No cooldown.
 
-A creature you throw with Grapple into stone breaks a hole in it and takes extra damage.
+Passive: when a mob or player you throw with Seismic Throw hits a wall of stone, deepslate, netherrack or similar rock, it breaks a hole into the rock and takes extra damage. To throw, sneak and punch to grab it, then punch again or stop sneaking. Blocks players placed are not broken.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -895,7 +897,7 @@ A creature you throw with Grapple into stone breaks a hole in it and takes extra
 
 Third slot. No cooldown.
 
-Meditating underground slowly repairs the pickaxes on your hotbar.
+Passive: while you Meditate (sneak and stand still with both hands empty, out of combat) with blocks above your head, such as underground, the pickaxes on your hotbar regain durability every second.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -915,7 +917,7 @@ Unarmed leading Ranged makes the Far-Sighted Brawler.
 
 First slot. Cooldown: 6 s.
 
-A mob thrown by Grapple flies like your arrows: faster as with Force Shot, piercing mobs in its way, and from level 2 bouncing off a wall.
+Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab it, then punch again or stop sneaking to throw) flies faster and damages the mobs and players it passes. From level 2 it bounces off the first wall it hits.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -935,7 +937,7 @@ A mob thrown by Grapple flies like your arrows: faster as with Force Shot, pierc
 
 Second slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
-With empty hands, a punch timed at an incoming arrow catches it, and the arrow goes into your inventory.
+Left-click the air with both hands empty just as an arrow flies at you from the front to catch it. The arrow goes into your inventory instead of hitting you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -951,7 +953,7 @@ With empty hands, a punch timed at an incoming arrow catches it, and the arrow g
 
 Third slot. No cooldown.
 
-Combo Chain stacks you have when you switch to a bow carry into your next shot, each one adding damage.
+Switch to a bow or crossbow while your Unbroken Combo has stacks, then shoot within a few seconds. That shot deals extra damage for each stack you had when you switched.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -972,7 +974,7 @@ Unarmed leading Rift makes the Rifted Brawler.
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-A Sucker Punch knocks the mob through a rift: it lands further along your look, as an Ender Taglock target would, and takes fall damage from the drop.
+Sprint and punch a mob with an empty main hand to send it through a rift. It teleports several blocks ahead the way you face and drops from a few blocks up. Players and bosses are not sent.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -988,7 +990,7 @@ A Sucker Punch knocks the mob through a rift: it lands further along your look, 
 
 Second slot. No cooldown.
 
-Items Disarm knocks out of a mob's hand drop into your ender chest instead of onto the ground. Weapons first, then shields, then anything held.
+Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) knocks a weapon, tool or bow out of a mob's hand, it goes into your ender chest instead of onto the ground. From level 2 shields go there too, and from level 3 any held item.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1004,7 +1006,7 @@ Items Disarm knocks out of a mob's hand drop into your ender chest instead of on
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A Battering Charge that would fall short blinks you the last stretch into the target.
+Sprint and left-click the air with an empty main hand while aiming at a mob or player just beyond punching reach. You blink next to it, and it takes damage and is knocked back.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1027,7 +1029,7 @@ Unarmed leading Seaborne makes the Tidal Brawler.
 
 First slot. No cooldown.
 
-Grapple a creature while you are in water to drag it under. It cannot swim up and loses air while you hold it.
+Grab a mob or player with Seismic Throw (sneak and punch it with no tool in either hand) while you and it are in water. For a few seconds it is pulled down and loses air every second, even after you let go or throw it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1044,7 +1046,7 @@ Grapple a creature while you are in water to drag it under. It cannot swim up an
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A Shockwave Clap underwater pushes a wave: creatures in the cone are carried much further, and loose items in it wash back to you.
+Sneak and punch the air or a block, with no tool in either hand, while you are in water to clap a wave. It knocks the targets in a cone in front of you far back and washes dropped items in the cone toward you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1067,7 +1069,7 @@ A Shockwave Clap underwater pushes a wave: creatures in the cone are carried muc
 
 Third slot. No cooldown.
 
-A bare-hand kill in water refills your air and gives you Dolphin's Grace.
+Passive: when you kill a mob with no tool in either hand while you are in water, your air refills and you get Dolphin's Grace.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1086,7 +1088,7 @@ Unarmed leading Stealth makes the Silent Brawler.
 
 First slot. No cooldown.
 
-A Disarm from a hit the mob did not see coming can put the knocked loose item straight into your inventory.
+Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) knocks the held item out of a mob that was not targeting you, the item has a chance to go straight into your inventory instead of onto the ground.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1101,7 +1103,7 @@ A Disarm from a hit the mob did not see coming can put the knocked loose item st
 
 Second slot. No cooldown.
 
-Pressure Point from a hit the mob did not see coming stacks faster and silences the mob.
+Passive: while you have Unbroken Combo, a punch with no tool in either hand on a mob that is not targeting you raises its Slowness by more than one level at once and silences it, so it makes no sound for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1115,7 +1117,7 @@ Pressure Point from a hit the mob did not see coming stacks faster and silences 
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A Shockwave Clap inside your Phantom Decoy smoke blows a cloud of it forward over the mobs in front of you.
+Sneak and punch the air or a block, with no tool in either hand, while you stand in the smoke cloud left by Phantom Decoy's Shadow Step. You clap a shockwave that knocks back targets in a cone, and a new smoke cloud forms a few blocks ahead, blinding what is inside and hiding players in it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1141,7 +1143,7 @@ Unarmed leading Swords makes the Bladed Brawler.
 
 First slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-When Disarm knocks a sword from a mob, it can land in your empty main hand. Your first hit with it is an Executioner's Edge hit, whatever the target's health.
+Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) knocks a sword out of a mob's hand while your main hand is empty, the sword may land in your hand. Your next sword hit within a few seconds deals bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1158,7 +1160,7 @@ When Disarm knocks a sword from a mob, it can land in your empty main hand. Your
 
 Second slot. No cooldown.
 
-Draw a sword mid chain and your Combo Chain stacks turn into Blade Flow stacks, so switching weapons keeps your pace.
+Switch to a sword while your Unbroken Combo has stacks to turn them into Tempest Flow stacks (sword-hit stacks that raise your attack speed) at a set rate. The combo ends, but your sword starts at speed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1174,7 +1176,7 @@ Draw a sword mid chain and your Combo Chain stacks turn into Blade Flow stacks, 
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A Battering Charge hit slows its target as Hamstring would, and a sprinting player loses the sprint. A runner you tackle stays down for your sword.
+Sprint and punch a mob or player with an empty main hand to give it Slowness for a few seconds. A sprinting player you hit also stops sprinting.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1194,7 +1196,7 @@ Unarmed leading Taming makes the Wild Brawler.
 
 First slot. No cooldown.
 
-Your Combo Chain stacks also lift your nearby pets' damage. From level 2, at 5 stacks every one of them jumps your target.
+Passive: while your Unbroken Combo has stacks, each punch with no tool in either hand makes your pets nearby hit harder for a few seconds, more for each stack. From level 2, a punch at high stacks also sends every nearby pet at your target.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1213,7 +1215,7 @@ Your Combo Chain stacks also lift your nearby pets' damage. From level 2, at 5 s
 
 Second slot. No cooldown.
 
-Throw a grappled mob and your pets turn on it, with their first bites hitting harder.
+Passive: when you throw a mob or player with Seismic Throw (sneak and punch to grab it, then punch again or stop sneaking to throw), your pets nearby attack it, and each pet's first hit on it within a few seconds deals extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1230,7 +1232,7 @@ Throw a grappled mob and your pets turn on it, with their first bites hitting ha
 
 Third slot. No cooldown.
 
-The Second Wind from a bare-hand kill also heals your pets nearby.
+Passive: when you kill a mob with no tool in either hand, each hurt pet near you heals a little, on top of what Second Wind (a bare-hand kill restores hunger) gives you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1250,7 +1252,7 @@ Unarmed leading TragOul makes the Sanguine Brawler.
 
 First slot. No cooldown.
 
-Unbroken Combo's finisher spends your Crimson Tide blood: each heart adds damage, and the target bleeds as much again over 4 seconds.
+Passive: Unbroken Combo's finisher (sneak and punch at full combo stacks) spends blood from Crimson Tide's reservoir (healing past full health, stored as blood), up to a cap, for bonus damage per heart spent. The target then bleeds the same amount again over the next few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1267,7 +1269,7 @@ Unbroken Combo's finisher spends your Crimson Tide blood: each heart adds damage
 
 Second slot. No cooldown.
 
-Meditation's pulses also fill Crimson Tide's blood reservoir.
+Passive: while you Meditate (sneak and stand still with both hands empty, out of combat), each second adds blood to Crimson Tide's reservoir, the store that healing past full health fills and other abilities spend.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1283,7 +1285,7 @@ Meditation's pulses also fill Crimson Tide's blood reservoir.
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A Shockwave Clap spreads the Poison and Wither on the creatures in its cone to everything else in it.
+Sneak and punch the air or a block, with no tool in either hand, while a target in front of you has Poison or Wither. You clap a shockwave that knocks back the targets in a cone, and each of them gets that effect at the same level for a share of the longest time left on it.
 
 | Key | Default | What it does |
 |---|---|---|

@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Kinetics"
 description: "The abilities of every mutation Kinetics leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,7 +19,7 @@ Kinetics leading Agility makes the Fleet Meteor.
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-Run speed you carry into a mace dive is banked: Comet's shockwave grows with it, up to 50% stronger, and you land keeping that speed.
+Passive: when you jump or stop sprinting while faster than a normal sprint (from Speed or other boosts), the extra speed is banked for a few seconds. Your next mace smash (a mace hit while falling) spends it: Comet's shockwave grows with it, up to a cap, and you keep that speed for a moment after landing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -37,7 +37,7 @@ Run speed you carry into a mace dive is banked: Comet's shockwave grows with it,
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A mace smash started from a Wall Jump release adds the height you were latched at to the smash, so a short wall gives a full slam.
+Passive: when you let go of a Skyrunner wall cling (sneak by a wall in midair, then release), the height you clung at is added to the fall of a mace smash (a mace hit while falling) you land within a few seconds, up to a cap. A short wall then gives a full-strength smash.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -53,7 +53,7 @@ A mace smash started from a Wall Jump release adds the height you were latched a
 
 Third slot. No cooldown.
 
-Armor-Up's armor steadies you while a mace or spear is in your hand: each point of it adds knockback resistance.
+Passive: while a mace or spear is in your main hand, each point of bonus armor Armor-Up gives you (armor that builds while you sprint) also adds knockback resistance, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -73,7 +73,7 @@ Kinetics leading Architect makes the Stonewrought Meteor.
 
 First slot. No cooldown.
 
-A mace smash past Windburst's height throws blocks from your off hand stack at the mobs around you as Brickbats, each hitting harder the farther you fell.
+Passive: with Comet, a mace smash (a mace hit while falling) from a few blocks up throws blocks from the stack in your off hand at the nearest mobs and players around you, one block each, up to a cap. Each block deals more damage the farther you fell.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -92,7 +92,7 @@ A mace smash past Windburst's height throws blocks from your off hand stack at t
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-At the top of a Moon Jump sneak hop, a Scaffolder block appears under your feet from the stack you hold, so you can climb a few hops into the air. The blocks expire and come back as scaffolds do.
+Sneak and jump while holding blocks to place one from that stack under your feet near the top of the jump. Keep sneak-jumping to climb a few blocks into the air. The blocks vanish after a few seconds and come back to you. Needs Featherweight and Skyhook.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -109,7 +109,7 @@ At the top of a Moon Jump sneak hop, a Scaffolder block appears under your feet 
 
 Third slot. Cooldown: 3 s.
 
-A Dead Zone shove that drives an attacker into a wall you built makes it hit the wall hard: it takes damage and is slowed.
+Passive: while you hold a spear, a mob or player that hits you from close by (inside Dead Zone's shove range) and ends up against a block you placed takes damage and Slowness. Only blocks placed while you have this ability count. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -129,7 +129,7 @@ Kinetics leading Axes makes the Cleaving Meteor.
 
 First slot. No cooldown.
 
-A mace smash with an axe in your off hand throws targets along your facing instead of in a ring. Every target it throws takes Sunder stacks, and a raised shield is broken.
+Passive: a mace smash (a mace hit while falling) with an axe in your off hand throws every mob and player near you in the direction you face. Each one gets sunder stacks (each lowers its armor and toughness for a few seconds, up to a cap), and a player blocking with a shield has it disabled for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -152,7 +152,7 @@ A mace smash with an axe in your off hand throws targets along your facing inste
 
 Second slot. Cooldown: 30 s, 20 s, 15 s at levels 1, 2 and 3.
 
-Smashing down beside a tree with a mace shakes it apart. Logs break as if chopped and fall into your inventory, and loose leaves come down with them.
+Passive: a mace smash (a mace hit while falling) landed right beside a tree fells its connected logs, up to a cap, straight into your inventory, and some leaves next to them break too. Logs drop as if cut with the axe in your off hand when you hold one.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -168,7 +168,7 @@ Smashing down beside a tree with a mace shakes it apart. Logs break as if choppe
 
 Third slot. No cooldown.
 
-With an axe in your off hand, a spear hit that pins with Impale Pin also cracks armor as an axe would.
+Passive: with Lancer and an axe in your off hand, a spear hit landed from a few blocks away adds a sunder stack to the target (each stack lowers its armor and toughness for a few seconds), up to a cap. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -190,7 +190,7 @@ Kinetics leading Blocking makes the Shielded Meteor.
 
 First slot. No cooldown.
 
-Dive with Meteor Cadence holding a shield and you land shield first: the smash target takes part of a Bulwark Bash and everything around you is slowed. That landing hurts you less.
+Passive: with Comet and a shield in your off hand, a mace smash (a mace hit while falling) hits its target harder, gives Slowness to every mob and player around you, and cuts the fall damage of that landing by a share.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -206,7 +206,7 @@ Dive with Meteor Cadence holding a shield and you land shield first: the smash t
 
 Second slot. No cooldown.
 
-Running at a target with a spear behind a shield, raised or held in your off hand while you charge the spear, no longer costs you Charge Lance's speed. From level 2, arrows from the front glance off while you charge.
+Passive: with Lancer and a shield in your off hand, a spear hit while you hold right-click to charge the spear deals bonus damage as if charging had not slowed you. From level 2, projectiles from the front glance off you while you charge at a run. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -227,7 +227,7 @@ Running at a target with a spear behind a shield, raised or held in your off han
 
 Third slot. No cooldown.
 
-Each attacker Dead Zone shoves away counts as a blocked hit, adding a guard stack you spend to throw back part of the next hit that gets through.
+Passive: each time a mob or player hits you from close by (inside Dead Zone's shove range) while you hold a spear, you gain a guard stack, up to a cap. A later hit from farther away spends one, and a share of its damage goes back to the attacker instead of you. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -248,7 +248,7 @@ Kinetics leading Brewing makes the Distilled Meteor.
 
 First slot. No cooldown.
 
-Speed from a Swiftness potion counts toward Charge Lance's spear bonus, and Jump Boost adds height to your mace smashes.
+Passive: with Lancer, your spear hits deal bonus damage while you have Speed, more for a stronger Speed effect. While you have Jump Boost, your mace smashes (mace hits while falling) count extra fall height for each level of it, so they hit harder.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -268,7 +268,7 @@ Speed from a Swiftness potion counts toward Charge Lance's spear bonus, and Jump
 
 Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-A spear hit inside Impale Pin's band applies the effect of a tipped arrow from your inventory, using up the arrow.
+Passive: with Lancer, a spear hit from a few blocks away uses up the first tipped arrow in your inventory and gives the target that arrow's effects for a few seconds. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -283,7 +283,7 @@ A spear hit inside Impale Pin's band applies the effect of a tipped arrow from y
 
 Third slot. Cooldown: 4 s.
 
-Smash a mob carrying a harmful effect and the effect is driven deeper, doubling its remaining time up to a cap.
+Passive: a mace smash (a mace hit while falling) on a target with harmful effects, such as Poison or Slowness, doubles the time each one has left, adding at most a capped amount per effect.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -302,7 +302,7 @@ Kinetics leading Chronos makes the Timeless Meteor.
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-An Impale Pin spear hit freezes the target. Damage it takes while frozen is held back and lands all at once when it thaws.
+Passive: with Lancer, a spear hit from a few blocks away freezes a mob for a moment (it stops moving and acting). Damage it takes while frozen is held back and dealt all at once when it thaws, with extra on top at higher levels. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -318,7 +318,7 @@ An Impale Pin spear hit freezes the target. Damage it takes while frozen is held
 
 Second slot. No cooldown.
 
-While Heavy Frame braces you, Borrowed Time pushes more of each hit into later payments.
+Passive: in Heavy Frame's stance, you sneak with a mace or spear in your main hand to resist knockback. While you are in it, Borrowed Time (part of each hit is dealt to you later) holds back an extra share of each hit, up to a cap, which you pay over the next few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -336,7 +336,7 @@ While Heavy Frame braces you, Borrowed Time pushes more of each hit into later p
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-After a Charge Lance hit, a clock click takes you back to where the charge began, so you can run the same line again.
+After a spear hit while running (with Lancer), right-click with a clock within a few seconds to teleport back to where that run began, so you can charge the same line again. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -356,7 +356,7 @@ Kinetics leading Crafting makes the Forged Meteor.
 
 First slot. No cooldown.
 
-When Breachwright strips armor from a mob that wears it, a piece can break off and fall apart into part of its materials, as Deconstruction would give.
+Passive: with Comet and Unmaker, a mace smash (a mace hit while falling) on a mob wearing armor may knock one piece off, which breaks apart and drops a share of the materials it was crafted from.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -372,7 +372,7 @@ When Breachwright strips armor from a mob that wears it, a piece can break off a
 
 Second slot. No cooldown.
 
-A spear lunge scoops up dropped items along its path. From level 2, full stacks you carry are packed with Compactor when the dash ends.
+Passive: when you jab with a spear enchanted with Lunge, you pick up the dropped items around you as you dash forward. From level 2, full stacks of ingots, gems and raw ores you carry are then packed into blocks. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -384,7 +384,7 @@ A spear lunge scoops up dropped items along its path. From level 2, full stacks 
 
 Third slot. No cooldown.
 
-Armor you crafted yourself steadies you when you fight with a mace or spear, adding knockback resistance for each piece worn.
+Passive: armor you craft is marked as made by you. While a mace or spear is in your main hand, each marked piece you wear adds knockback resistance. Only armor crafted while you have this ability counts.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -403,7 +403,7 @@ Kinetics leading Discovery makes the Wayfaring Meteor.
 
 First slot. No cooldown.
 
-A mace smash on the ground shows you the ores, chests and spawners buried below the impact.
+Passive: a mace smash (a mace hit while falling) scans a narrow column of ground below you, and the ores, chests and other storage blocks, and spawners in it get an outline only you can see through blocks for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -417,7 +417,7 @@ A mace smash on the ground shows you the ores, chests and spawners buried below 
 
 Second slot. No cooldown.
 
-In Mass Shift's Pocket form, you brush suspicious sand and gravel faster and Archaeologist can roll twice.
+Passive: in Pocket form (sneak and press swap hands while looking down), each brush stroke on suspicious sand or gravel may count twice, so you finish sooner. When one is done, Archaeologist (bonus rewards from brushing) may roll a second reward into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -433,7 +433,7 @@ In Mass Shift's Pocket form, you brush suspicious sand and gravel faster and Arc
 
 Third slot. No cooldown.
 
-Surface Skate glides faster in biomes your Trailblazer has already logged.
+Passive: with Explorer's Luck, while Surface Skate makes you slide (sprinting keeps your speed on the ground), you also move faster in any biome you have visited before.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -452,7 +452,7 @@ Kinetics leading Enchanting makes the Runic Meteor.
 
 First slot. No cooldown.
 
-A landed mace smash shuts off the highest enchantment on each piece of a mob's armor for a while. At level 3, a kill in that time can drop one of them as a book.
+Passive: with Comet, a mace smash (a mace hit while falling) on a mob strips the highest enchantment from each armor piece it wears for a while. From level 3, killing it before they return may drop one of them as an enchanted book.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -468,7 +468,7 @@ A landed mace smash shuts off the highest enchantment on each piece of a mob's a
 
 Second slot. No cooldown.
 
-With a spear in your main hand, Phalanx Reach lets you use enchanting tables and anvils from farther away.
+Right-click the air with a spear while looking at an enchanting table or anvil beyond your normal reach to open it from where you stand. Needs Lancer, and a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -483,7 +483,7 @@ With a spear in your main hand, Phalanx Reach lets you use enchanting tables and
 
 Third slot. No cooldown.
 
-Charge Lance's speed bonus also raises the Sharpness and Impaling on your spear while you are at top speed.
+Passive: with Lancer, a spear hit while you sprint at full speed multiplies the extra damage your spear's Sharpness and Impaling add. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -503,7 +503,7 @@ Kinetics leading Excavation makes the Earthen Meteor.
 
 First slot. Cooldown: 4 s.
 
-A mace smash on dirt, sand, gravel, clay or mud blows out a crater, and the blocks fly as clods at nearby mobs.
+Passive: a mace smash (a mace hit while falling) landed while you stand on soft ground (dirt, grass, sand, gravel, clay, mud, snow) digs out the soft blocks in a square under you, which drop as if dug. Each block dug throws a clod at a nearby mob, up to a cap, that damages it and knocks it back a little.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -521,7 +521,7 @@ A mace smash on dirt, sand, gravel, clay or mud blows out a crater, and the bloc
 
 Second slot. No cooldown.
 
-A Windburst on dirt, sand or gravel throws up dust that blinds the mobs it throws.
+Passive: with Comet, a mace smash (a mace hit while falling) from a few blocks up that lands while you stand on soft ground (dirt, grass, sand, gravel, clay, mud, snow) throws up dust that gives Blindness to the mobs and players around you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -538,7 +538,7 @@ A Windburst on dirt, sand or gravel throws up dust that blinds the mobs it throw
 
 Third slot. No cooldown.
 
-Quake Guard's brace after a smash on soft ground lasts longer, and while it holds you cannot be knocked off your feet.
+Passive: a mace smash (a mace hit while falling) landed on soft ground (dirt, grass, sand, gravel, clay, mud, snow) stretches Quake Guard's brace to a multiple of its length. The brace is armor toughness and knockback resistance after a smash, and while it lasts you take no knockback at all.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -557,7 +557,7 @@ Kinetics leading Golemancy makes the Clockwork Meteor.
 
 First slot. Cooldown: 6 s.
 
-A Charge Lance hit at full running speed calls your nearby golems onto the same target. Each one's first hit on it carries part of your speed bonus.
+Passive: with Lancer, a spear hit while you sprint at full speed sends your golems near you after the target for a few seconds. Each golem's first hit on it deals bonus damage based on how fast you were running. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -573,7 +573,7 @@ A Charge Lance hit at full running speed calls your nearby golems onto the same 
 
 Second slot. No cooldown.
 
-Heavy Frame draws on your golems. With one beside you, sneaking with a mace or spear makes you immovable.
+Passive: while you sneak with a mace or spear in your main hand and one of your golems stands right beside you, you take no knockback at all.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -585,7 +585,7 @@ Heavy Frame draws on your golems. With one beside you, sneaking with a mace or s
 
 Third slot. No cooldown.
 
-Windburst from your smash throws your own golems too, toward the creature nearest each. A golem that lands on one deals part of your smash damage.
+Passive: with Comet, a mace smash (a mace hit while falling) from a few blocks up throws your golems near you toward the nearest mob or player each one can reach. A golem that lands next to its target deals it a share of the smash's damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -612,7 +612,7 @@ Kinetics leading Herbalism makes the Verdant Meteor.
 
 First slot. Cooldown: 8 s.
 
-A mace smash on grass, dirt or farmland blooms out: crops nearby grow, and seeds you carry plant the empty farmland in that ring.
+Passive: a mace smash (a mace hit while falling) landed on grass, dirt or farmland grows every crop in a circle around you by a stage or more, and plants seeds from your inventory on the empty farmland in that circle.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -628,7 +628,7 @@ A mace smash on grass, dirt or farmland blooms out: crops nearby grow, and seeds
 
 Second slot. No cooldown.
 
-While you hang with Terminal Toggle over farmland, seeds from your inventory fall and plant beneath you.
+Passive: while you hang in midair with Terminal Toggle (sneak in midair to switch between a dive and a slow, drifting fall), seeds from your inventory plant the empty farmland straight below you, a few each second as you drift across a field.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -643,7 +643,7 @@ While you hang with Terminal Toggle over farmland, seeds from your inventory fal
 
 Third slot. Cooldown: 3 s.
 
-Dead Zone shoves a creature into sweet berry bushes that sprout at its feet, slowing and pricking it.
+Passive: while you hold a spear, a mob or player that hits you from close by (inside Dead Zone's shove range) gets sweet berry bushes sprouting around it on grass or dirt, slowing and pricking it until they vanish a few seconds later. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -664,7 +664,7 @@ Kinetics leading Hunter makes the Feral Meteor.
 
 First slot. No cooldown.
 
-Every mob a mace smash or Comet's wave hits is marked as prey, and your next melee hit on it counts extra Predator Focus stacks.
+Passive: a mace smash (a mace hit while falling) marks its target as prey for a few seconds, and with Comet it also marks every mob and player near you. With Apex Predator, your next melee hit on a marked target deals bonus damage, like extra Apex Predator stacks (bonus damage from hits in a row).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -682,7 +682,7 @@ Every mob a mace smash or Comet's wave hits is marked as prey, and your next mel
 
 Second slot. Cooldown: 3 s.
 
-Dead Zone's reach grows as your health falls, as Adrenaline grows your damage.
+Passive: Dead Zone's shove (while you hold a spear, a mob or player that hits you from close by is pushed away) reaches farther the more health you are missing, up to its full extra reach when you are nearly dead. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -697,7 +697,7 @@ Dead Zone's reach grows as your health falls, as Adrenaline grows your damage.
 
 Third slot. No cooldown.
 
-Hits you take while braced in Heavy Frame are stored as Hunter's Strength and spent all at once on your next mace smash.
+Passive: with Blood Frenzy, each hit you take while in Heavy Frame's stance (sneak with a mace or spear in your main hand to resist knockback) is stored, up to a cap. Your next mace smash (a mace hit while falling) spends them all and deals extra damage for each stored hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -717,7 +717,7 @@ Kinetics leading Nether makes the Infernal Meteor.
 
 First slot. No cooldown.
 
-A mace smash on netherrack, basalt or magma throws a ring of fire around the impact, and everything Windburst throws burns. Ashwalker keeps the fire off you.
+Passive: with Comet, a mace smash (a mace hit while falling) over Nether ground such as netherrack, basalt, blackstone or magma lights a ring of fire around the impact and sets every mob and player near you burning. With Hellwalker, the fire on you is put out right away.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -734,7 +734,7 @@ A mace smash on netherrack, basalt or magma throws a ring of fire around the imp
 
 Second slot. No cooldown.
 
-A Charge Lance hit at speed while you are on fire passes your flames to the target, and the hit gets Magma Skin's bonus.
+Passive: with Lancer, a spear hit while you run and are on fire sets the target burning. With Brimstone, that hit also deals extra damage. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -751,7 +751,7 @@ A Charge Lance hit at speed while you are on fire passes your flames to the targ
 
 Third slot. No cooldown.
 
-Quake Guard's brace also softens blasts and fireballs while it lasts.
+Passive: with Brimstone, while Quake Guard's brace is on (knockback resistance and armor toughness for a moment after each mace smash), you take less damage from explosions, fireballs, wither skulls and fireworks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -770,7 +770,7 @@ Kinetics leading Pickaxes makes the Deep Meteor.
 
 First slot. No cooldown.
 
-A spear lunge into stone, deepslate or ore cuts a 1 by 2 tunnel along the dash at your hotbar pickaxe's tier. Ore it cuts drops as if mined.
+Passive: when you jab with a spear enchanted with Lunge while a pickaxe is in your hotbar, you cut a tunnel two blocks tall straight ahead through stone, deepslate, netherrack and ores that pickaxe can mine. Blocks drop as if mined with it, and each one costs it durability. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -786,7 +786,7 @@ A spear lunge into stone, deepslate or ore cuts a 1 by 2 tunnel along the dash a
 
 Second slot. No cooldown.
 
-Bracing in Heavy Frame holds your Stone Skin stacks so they do not fade, and keeps their Resistance on you.
+Passive: in Heavy Frame's stance, you sneak with a mace or spear in your main hand to resist knockback. With Eternal Pick, entering it while you have Resistance keeps that Resistance on you at the same level for as long as you hold the stance, up to a time cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -801,7 +801,7 @@ Bracing in Heavy Frame holds your Stone Skin stacks so they do not fade, and kee
 
 Third slot. Cooldown: 1 s.
 
-A spear strike on an ore within Phalanx Reach chisels it as Ore Chisel does, from farther than a pickaxe can reach. Your hotbar pickaxe takes the wear.
+Left-click an ore with a spear, even a few blocks past your normal reach, to chisel it without breaking it: each strike may knock loose one piece of its ore, and the first pickaxe in your hotbar loses durability. Needs Lancer and Motherlode, and a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -822,7 +822,7 @@ Kinetics leading Ranged makes the Far-Sighted Meteor.
 
 First slot. No cooldown.
 
-A mace smash throws arrows stuck in the ground around you back out as live arrows at the nearest mobs.
+Passive: a mace smash (a mace hit while falling) pulls the arrows stuck in blocks around you back out and fires each one at the nearest mob or player you can hurt, up to a cap. They fly as your arrows.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -841,7 +841,7 @@ A mace smash throws arrows stuck in the ground around you back out as live arrow
 
 Second slot. No cooldown.
 
-A spear hit that pins with Impale Pin drives your arrows stuck in that creature deeper.
+Passive: each of your arrows that hits a target is counted for a while, up to a cap. With Lancer, a spear hit on that target from a few blocks away cashes them in, dealing extra damage for each counted arrow. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -858,7 +858,7 @@ A spear hit that pins with Impale Pin drives your arrows stuck in that creature 
 
 Third slot. No cooldown.
 
-Sneaking with Heavy Frame braces your aim. Heavy Draw's speed penalty shrinks while you hold still.
+Passive: with Stormshot, arrows, snowballs and eggs you shoot while in Heavy Frame's stance (sneak with a mace or spear in your main hand to resist knockback) fly a little faster. Hold the mace in your main hand and the bow or crossbow in your off hand.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -878,7 +878,7 @@ Kinetics leading Rift makes the Rifted Meteor.
 
 First slot. No cooldown.
 
-Your fall distance carries through an ender pearl or Rift Blink, so a pearl thrown straight up and a mace smash on the way down hits as if you fell the whole way.
+Passive: when you teleport with an ender pearl or Phase Step's blink while falling, the distance you had already fallen carries over, up to a cap, so a mace smash (a mace hit while falling) after it hits as if you fell the whole way.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -895,7 +895,7 @@ Your fall distance carries through an ender pearl or Rift Blink, so a pearl thro
 
 Second slot. No cooldown.
 
-Pearl landings take Soft Catch's cut on any block you land on, so a pearl hurts you less than it should.
+Passive: with Featherweight, the damage an ender pearl deals you when it teleports you is cut by a share, wherever you land.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -910,7 +910,7 @@ Pearl landings take Soft Catch's cut on any block you land on, so a pearl hurts 
 
 Third slot. Cooldown: 14 s, 11 s, 8 s at levels 1, 2 and 3.
 
-A spear lunge at a mob out of reach blinks you to it, and Charge Lance counts the distance you crossed as speed.
+Passive: when you jab with a spear enchanted with Lunge at a mob or player beyond your reach, you blink to just in front of it if there is room to stand. With Lancer, your next spear hit on it soon after deals bonus damage, more the farther you blinked. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -931,7 +931,7 @@ Kinetics leading Seaborne makes the Tidal Meteor.
 
 First slot. No cooldown.
 
-Meteor Cadence dives through water at full speed, and a smash that lands underwater throws everything in a wider radius than Windburst's.
+Sneak while swimming down with a mace to sink fast. A mace hit after sinking a few blocks counts as a smash (a mace hit while falling) with the depth as its fall, and any smash underwater throws every mob and player around you away in a wide burst. Needs Comet.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -949,7 +949,7 @@ Meteor Cadence dives through water at full speed, and a smash that lands underwa
 
 Second slot. Cooldown: 15 s, 12 s, 8 s at levels 1, 2 and 3.
 
-Sprinting onto water with Surface Skate carries you across the surface for a short distance before you sink, like a stone skipped over a pond.
+Sprint off land onto water to skim across the surface for a few seconds instead of sinking, as long as you keep sprinting.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -965,7 +965,7 @@ Sprinting onto water with Surface Skate carries you across the surface for a sho
 
 Third slot. Cooldown: 30 s, 20 s, 15 s at levels 1, 2 and 3.
 
-A mace smash in rain or water calls Storm Strike's lightning down on the target.
+Passive: with Maelstrom, a mace smash (a mace hit while falling) while you are in water or rain calls lightning down on its target, dealing extra damage to it alone.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -984,7 +984,7 @@ Kinetics leading Stealth makes the Silent Meteor.
 
 First slot. No cooldown.
 
-A mace smash on a mob that has not noticed you adds part of Assassinate's multiplier to the hit.
+Passive: with Death Mark, a mace smash (a mace hit while falling) on a mob that is not targeting you deals bonus damage, a share of what a sneak attack would add.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -996,7 +996,7 @@ A mace smash on a mob that has not noticed you adds part of Assassinate's multip
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-A spear lunge leaves a shadow where it started, so the mobs you lunged past turn back to the wrong spot.
+Passive: with Phantom Decoy, when you jab with a spear enchanted with Lunge, the mobs chasing you near the spot you jabbed from lose you for a few seconds and walk back to that spot. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1012,7 +1012,7 @@ A spear lunge leaves a shadow where it started, so the mobs you lunged past turn
 
 Third slot. No cooldown.
 
-In Mass Shift's Pocket form, mobs notice you from a shorter distance.
+Passive: in Pocket form (sneak and press swap hands while looking down), mobs only notice and target you from a shorter distance, unless you attack them first.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1031,7 +1031,7 @@ Kinetics leading Swords makes the Bladed Meteor.
 
 First slot. No cooldown.
 
-A Charge Lance hit at speed opens a bleed like Bloody Blade's that ignores armor. Faster hits bleed longer.
+Passive: with Lancer and Witherblade, a spear hit while you run makes the target bleed (magic damage each second that ignores armor) for a few seconds, longer the faster you ran. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1050,7 +1050,7 @@ A Charge Lance hit at speed opens a bleed like Bloody Blade's that ignores armor
 
 Second slot. Cooldown: 8 s.
 
-Right after a mace smash lands, your next sword hit gets Executioner's Edge's bonus whatever the target's health.
+Passive: with Duelist's Verdict, your first sword hit within a moment of landing a mace smash (a mace hit while falling) deals extra damage, whatever the target's health. Swap to a sword fast to use it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1066,7 +1066,7 @@ Right after a mace smash lands, your next sword hit gets Executioner's Edge's bo
 
 Third slot. No cooldown.
 
-A target hit by Impale Pin is also hamstrung: it cannot sprint for a while.
+Passive: with Lancer, a spear hit from a few blocks away hamstrings the target for a few seconds: a player cannot sprint, and a mob moves slower. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1086,7 +1086,7 @@ Kinetics leading Taming makes the Wild Meteor.
 
 First slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
-A mace smash throws your pets nearby toward the nearest enemy. From level 2 each pet lands with a small burst of its own.
+Passive: a mace smash (a mace hit while falling) throws your pets near you toward the nearest mob or player you can hurt. From level 2, each thrown pet lands with a gust that knocks back the targets around it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1104,7 +1104,7 @@ A mace smash throws your pets nearby toward the nearest enemy. From level 2 each
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A jab with a Lunge spear while riding your own horse carries the horse with you, and the hit stacks with Mounted Shock.
+Swing a spear enchanted with Lunge while riding a mount you tamed to dash the mount forward the way you look. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1119,7 +1119,7 @@ A jab with a Lunge spear while riding your own horse carries the horse with you,
 
 Third slot. No cooldown.
 
-Quake Guard's brace after a smash also goes to your pets nearby.
+Passive: each mace smash (a mace hit while falling) also gives your pets near you a share of Quake Guard's brace (knockback resistance and armor toughness for a moment after a smash).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1135,7 +1135,7 @@ Kinetics leading TragOul makes the Sanguine Meteor.
 
 First slot. No cooldown.
 
-Mobs a mace smash damages can drop a bone globe. A smash from 8 blocks or more also widens the corpse blast of every mob it kills, reaching mobs past its usual edge.
+Passive: a target you mace smash (a mace hit while falling) may drop a bone globe only you can pick up, which gives you random buffs like Bone Harvest's globes. With Plague Nova, a smash from high up that kills a mob widens that mob's blood nova, hitting hostile mobs just past its usual edge.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1154,7 +1154,7 @@ Mobs a mace smash damages can drop a bone globe. A smash from 8 blocks or more a
 
 Second slot. Cooldown: 3 s.
 
-A running Charge Lance hit drains health back to you as Will of Pain does. The faster you ran, the more it takes.
+Passive: with Lancer, a spear hit while you run, when you are missing health, deals extra damage and heals you by the same amount, more the faster you ran. Needs a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1171,7 +1171,7 @@ A running Charge Lance hit drains health back to you as Will of Pain does. The f
 
 Third slot. No cooldown.
 
-A hit during a Quake Guard brace is taken by Marrow Armor without spending a bone.
+Passive: after a mace smash (a mace hit while falling), while Quake Guard's brace is on, a bone that Deathless uses to absorb a hit is given back, up to a cap per smash. The brace gives knockback resistance and armor toughness for a moment after each smash.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1190,7 +1190,7 @@ Kinetics leading Unarmed makes the Iron-Fisted Meteor.
 
 First slot. No cooldown.
 
-In Mass Shift's Titan form, Grapple's hurl flies farther.
+Passive: in Titan form (sneak and press swap hands while looking up), a mob or player you throw with Seismic Throw (sneak and punch it bare-handed, then punch again or stop sneaking) flies farther.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1205,7 +1205,7 @@ In Mass Shift's Titan form, Grapple's hurl flies farther.
 
 Second slot. No cooldown.
 
-In Mass Shift's Pocket form, your combo's grace window is longer, so a small fighter can dart in and out without losing the chain.
+Passive: in Pocket form (sneak and press swap hands while looking down), your Unbroken Combo (stacks from hits in a row without a weapon) waits longer between hits before it ends, so you can dart in and out without losing it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1220,7 +1220,7 @@ In Mass Shift's Pocket form, your combo's grace window is longer, so a small fig
 
 Third slot. No cooldown.
 
-After a Windburst throws mobs, you can Grapple one out of the air from farther than arm's reach: swing at it to yank it to you.
+After a mace smash (a mace hit while falling) from a few blocks up, left-click the air within a moment at a mob or player that was near the impact to yank it toward you from beyond arm's reach. Needs Comet and Seismic Throw.
 
 | Key | Default | What it does |
 |---|---|---|

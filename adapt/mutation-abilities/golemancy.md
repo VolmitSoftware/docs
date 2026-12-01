@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Golemancy"
 description: "The abilities of every mutation Golemancy leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -23,7 +23,7 @@ Golemancy leading Agility makes the Fleet Artificer.
 
 First slot. No cooldown.
 
-Golems following you match part of your sprint speed and hop fences and one block walls, so they keep up on a run. From level 2, frost golems lay snow as they go.
+Passive: while you sprint, your golems in Follow mode get a share of your speed boost and hop over fences, walls and one-block steps to keep up. From level 2, frost golems leave a trail of snow where they run.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -41,7 +41,7 @@ Golems following you match part of your sprint speed and hop fences and one bloc
 
 Second slot. No cooldown.
 
-Your golems that follow you or stand guard can slide aside from arrows and tridents, turning toward the shooter.
+Passive: your golems in Follow mode and your Guardian golems (golems bound with a Guardian Core) have a chance to dodge a projectile. The shot does no damage, and the golem slides aside and turns to face the shooter.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -54,7 +54,7 @@ Your golems that follow you or stand guard can slide aside from arrows and tride
 
 Third slot. No cooldown.
 
-Your golems climb ladders, vines and scaffolding at Ladder Slide's speed and step down short drops without harm.
+Passive: your golems climb ladders, vines, scaffolding and other climbable blocks on their way somewhere, and they take no damage from short falls. Longer falls hurt them less.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -73,7 +73,7 @@ Golemancy leading Architect makes the Stonewrought Artificer.
 
 First slot. Cooldown: 45 s.
 
-Preview a template stamp, then right-click one of your golems with the template: it builds the stamp from your nearest Deposit Node while you stay within 32 blocks.
+Right-click a spot with a Mason's Template (Skyhook's build copier) to preview its copy there, then soon after right-click one of your golems with it. The golem builds the copy block by block from your nearest Deposit Node (the container your golems deliver to) and stops if you walk too far away.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -91,7 +91,7 @@ Preview a template stamp, then right-click one of your golems with the template:
 
 Second slot. No cooldown.
 
-Sneak and right click your Breaker golem with an empty hand to have it take down your build around it, as Mason's Eraser does. It removes only blocks you placed and carries them home.
+Sneak and right-click one of your Breaker golems with an empty hand to have it take down the player-placed blocks around it, from the top down, a few each second, and put them in its home chest. Natural blocks, chests and other blocks that store items or data are left alone.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -110,7 +110,7 @@ Sneak and right click your Breaker golem with an empty hand to have it take down
 
 Third slot. Cooldown: 20 s, 12 s, 6 s at levels 1, 2 and 3.
 
-When the stack in your hand runs out while you build, a nearby Gatherer golem brings a matching stack from its home chest.
+Passive: when you place the last block of a stack, a Gatherer golem (a golem that picks up drops and delivers them) near you takes a stack of that block from its home chest and puts it straight into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -125,7 +125,7 @@ Golemancy leading Axes makes the Cleaving Artificer.
 
 First slot. No cooldown.
 
-Lumber golems fell the whole tree at once, as Wood-Miner does. From level 2 they clear the crown as Leaf-Miner does, and at level 3 they throw their axe at hostile mobs between jobs.
+Passive: when a Lumber golem (a golem that fells trees at a Lumber Node) chops a log, the logs connected to it come down too and go to its home chest. From level 2 it also clears the tree's leaves, and from level 3 your working Lumber golems hit nearby hostile mobs with a thrown axe every few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -147,7 +147,7 @@ Lumber golems fell the whole tree at once, as Wood-Miner does. From level 2 they
 
 Second slot. No cooldown.
 
-Iron golem punches leave Sunder on what they hit and, with your Cleave, sweep through a share of your Cleave cone.
+Passive: each punch from one of your iron golems gives the mob a shred stack (lowers its armor and armor toughness for a few seconds), up to a cap. With Sundering Cleave, the punch also deals part of its damage to other mobs in an arc in front of the golem.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -166,7 +166,7 @@ Iron golem punches leave Sunder on what they hit and, with your Cleave, sweep th
 
 Third slot. No cooldown.
 
-Your golems mend a little for every log you break with an axe near them. Chopping beside a hurt golem patches it up.
+Passive: each log you break with an axe heals your hurt golems near that log a little.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -187,7 +187,7 @@ Golemancy leading Blocking makes the Shielded Artificer.
 
 First slot. No cooldown.
 
-A Guardian golem with a shield in its home chest catches shots aimed at you near it and sends them back at the shooter, as Mirror Block does. Each one wears the shield.
+Passive: while one of your Guardian golems (golems bound with a Guardian Core) is near you, a shot that hits you may be caught and sent back at the shooter instead. The golem must keep a shield in its home chest (the container you linked it to with the Crook). Each catch wears that shield down.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -205,7 +205,7 @@ A Guardian golem with a shield in its home chest catches shots aimed at you near
 
 Second slot. No cooldown.
 
-Golems following you cut the damage of shots that pass them on the way to you, as Shield Wall does for players behind a shield.
+Passive: a shot that hits you deals less damage if it passed one of your golems in Follow mode on the way, so golems standing between you and the shooter work as a wall.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -223,7 +223,7 @@ Golems following you cut the damage of shots that pass them on the way to you, a
 
 Third slot. No cooldown.
 
-While you hold Bastion Stance, your golems nearby heal as they would at home and take less knockback.
+While you sneak with a shield raised and have Living Wall, your hurt golems near you heal a little every second and take less knockback.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -244,7 +244,7 @@ Golemancy leading Brewing makes the Distilled Artificer.
 
 First slot. No cooldown.
 
-A Sorter golem beside a brewing stand keeps it running from its home chest: it adds blaze powder, water bottles and nether wart, and carries finished potions home.
+Passive: your Sorter golems (golems that sort items into containers) in Work mode keep the brewing stands next to them running from their home chest. They add blaze powder, fill empty slots with water bottles, add nether wart and put finished potions in the home chest.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -261,7 +261,7 @@ A Sorter golem beside a brewing stand keeps it running from its home chest: it a
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-A Guardian golem with splash potions in its home chest throws healing at you when you drop low and harmful brews at what it is fighting.
+Passive: a Guardian golem (a golem bound with a Guardian Core) near you uses splash potions from its home chest. When your health runs low it throws Healing or Regeneration at you, and in a fight it throws Harming, Poison, Slowness or Weakness at the mob it is attacking. Each throw uses one potion.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -282,7 +282,7 @@ A Guardian golem with splash potions in its home chest throws healing at you whe
 
 Third slot. No cooldown.
 
-Sneak and give one of your golems a potion to brew it into the golem. The golem keeps that effect while it is near you.
+Sneak and right-click one of your golems with a drinkable potion of a helpful effect, such as Swiftness, Strength or Fire Resistance, to pour it in. The golem keeps that effect while it stays near you, and once it holds as many brews as it can, a new one replaces the oldest.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -300,7 +300,7 @@ Golemancy leading Chronos makes the Timeless Artificer.
 
 First slot. No cooldown.
 
-Your golems at work carry a small Accelerate aura: crops, furnaces, smokers and brewing stands near a working golem advance as if you stood there. Each second every crop, furnace, smoker, blast furnace and brewing stand within the aura advances.
+Passive: your golems near you that are set to Work mode, busy or idle, carry a small version of your time aura, Time Lord's area that speeds things up. Furnaces, smokers, blast furnaces and brewing stands around them run faster, and nearby crops grow, at a share of your aura's rate.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -315,7 +315,7 @@ Your golems at work carry a small Accelerate aura: crops, furnaces, smokers and 
 
 Second slot. No cooldown.
 
-Each Dormant Golem you carry banks the time it sleeps into the Time in a Bottle you carry.
+Passive: while you carry Dormant Golems (golems packed into blocks with the Crook) and a chrono bottle, each Dormant Golem adds a little stored time to the bottle every minute, until the bottle reaches a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -331,7 +331,7 @@ Each Dormant Golem you carry banks the time it sleeps into the Time in a Bottle 
 
 Third slot. No cooldown.
 
-While one of your golems is close, part of the debt Borrowed Time holds back is paid from its health instead of yours.
+Passive: when you take damage while one of your golems is near you, the nearest golem takes part of the hit in your place: a share of what Borrowed Time would delay (deal to you over the next few seconds). The golem never drops below a set share of its health.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -348,7 +348,7 @@ Golemancy leading Crafting makes the Forged Artificer.
 
 First slot. No cooldown.
 
-A Sorter golem working beside a crafting table runs Compactor on its home chest: full stacks of a supported item become blocks.
+Passive: a Sorter golem sorts items into containers. When one finishes a job with a crafting table close by, it compacts full stacks in its home chest into blocks. This covers ingots, gems, raw ores, nuggets, coal, redstone, wheat, slime balls, bone meal and dried kelp.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -360,7 +360,7 @@ A Sorter golem working beside a crafting table runs Compactor on its home chest:
 
 Second slot. No cooldown.
 
-A Gatherer golem with shears in its home chest takes apart damaged tools and armor it picks up, as Deconstruction does, and delivers the materials home.
+Passive: a Gatherer golem picks up drops and delivers them. With shears in its home chest, it takes apart the damaged iron, gold, copper, chainmail, diamond and netherite tools and armor it picks up. It puts the materials in its home chest. The more worn an item is, the less comes back.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -372,7 +372,7 @@ A Gatherer golem with shears in its home chest takes apart damaged tools and arm
 
 Third slot. No cooldown.
 
-Golem Mending heals more when the ingot or block you mend with was crafted by you. What you craft carries your stamp.
+Passive: iron and copper ingots, iron and copper blocks, snow blocks and bone meal you craft carry your stamp. Healing one of your golems by right-clicking it with a stamped item heals it more.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -392,7 +392,7 @@ Golemancy leading Discovery makes the Wayfaring Artificer.
 
 First slot. No cooldown.
 
-A golem following you outlines chests and spawners all around itself, as Keen Eye does. At level 3 it waits at the first chest it finds until you catch up.
+Passive: your golems in Follow mode scan around themselves, and chests and spawners near them get an outline only you can see for a few seconds. At level 3, a golem that finds a chest walks to it and waits there until you catch up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -408,7 +408,7 @@ A golem following you outlines chests and spawners all around itself, as Keen Ey
 
 Second slot. No cooldown.
 
-A Breaker golem with a brush in its home chest works the suspicious sand and gravel near it, rolling your Archaeologist bonus once for each one. The block is left for you to brush.
+Passive: a Breaker golem mines the blocks a Breaker Node lists. When one with a brush in its home chest breaks a block, it checks the nearest suspicious sand or gravel around it. It may find an Archaeologist reward, which goes in its home chest. Each block is checked once and stays for you to brush.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -425,7 +425,7 @@ A Breaker golem with a brush in its home chest works the suspicious sand and gra
 
 Third slot. No cooldown.
 
-Golems standing among stone and deepslate gain World Armor from the blocks around them, as you do.
+Passive: your golems gain bonus armor from the hard blocks around them, a share of what World Armor would give you in the same spot. Harder blocks, such as stone, deepslate and obsidian, give more.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -446,7 +446,7 @@ Golemancy leading Enchanting makes the Runic Artificer.
 
 First slot. No cooldown.
 
-A Gatherer golem holding essence near your enchanting table counts as bookshelves.
+Passive: when you use an enchanting table, the essence (stored experience) your Gatherer golems (golems that pick up drops and deliver them) near it hold counts as extra bookshelves, up to a cap, raising the table's offers. The essence is not used up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -463,7 +463,7 @@ A Gatherer golem holding essence near your enchanting table counts as bookshelve
 
 Second slot. No cooldown.
 
-Sneak and use a golem rune with an enchanted book in your off hand. The book is used up and the rune comes out a tier higher.
+Hold a single rune in your main hand and an enchanted book in your off hand, then sneak and right-click to use up the book and raise the rune's tier. The book needs an enchantment of at least a set level, and a top-tier rune cannot go higher.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -475,7 +475,7 @@ Sneak and use a golem rune with an enchanted book in your off hand. The book is 
 
 Third slot. No cooldown.
 
-Gatherer golems pick up experience orbs too and hand the experience to you when you come near.
+Passive: every second, your Gatherer golems (golems that pick up drops and deliver them) soak up the experience orbs around them, up to a cap, and give you that experience when you come close to them.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -493,7 +493,7 @@ Golemancy leading Excavation makes the Earthen Artificer.
 
 First slot. No cooldown.
 
-A Breaker golem with a shovel in its home chest digs the soft ground around each block it breaks, as Tunneler spreads, and rolls Treasure Hunter finds on sand and gravel.
+Passive: a Breaker golem mines the blocks a Breaker Node lists. When one with a shovel in its home chest breaks a block, it also digs a few blocks of soft ground (dirt, sand, gravel and similar) around it. It puts them in its home chest. With Gravekeeper, sand and gravel it digs can turn up treasure.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -509,7 +509,7 @@ A Breaker golem with a shovel in its home chest digs the soft ground around each
 
 Second slot. No cooldown.
 
-When your iron golems slam a mob, the ground heaves like an Earth Mover: the mob is thrown up and slowed.
+Passive: when one of your iron golems punches a mob, the mob is knocked up into the air and gets Slowness for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -527,7 +527,7 @@ When your iron golems slam a mob, the ground heaves like an Earth Mover: the mob
 
 Third slot. No cooldown.
 
-A golem of yours that drops low on health on soft ground burrows in, heals there safely, then climbs back out.
+Passive: when a hit leaves one of your golems low on health while it stands on dirt, sand, gravel, clay, mud, snow or similar soft ground, it sinks into the ground, cannot be hurt and heals for a few seconds, then climbs back out. Each golem can do this only once in a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -550,7 +550,7 @@ Golemancy leading Herbalism makes the Verdant Artificer.
 
 First slot. No cooldown.
 
-Your Harvester golems carry your Growth Aura while they work. From level 2, spare seeds in their home chest are composted into bone meal.
+Passive: with Wildgrowth, your Harvester golems (golems that harvest and replant crops) in Work mode carry part of your growth aura, so crops around them grow faster. From level 2, when a Harvester's home chest holds a big stock of one kind of seed, the spare seeds slowly turn into bone meal.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -569,7 +569,7 @@ Your Harvester golems carry your Growth Aura while they work. From level 2, spar
 
 Second slot. No cooldown.
 
-Harvester golems use Seed Sower: they plant empty farmland near their work with seeds from their home chest.
+Passive: after each job a Harvester golem (a golem that harvests and replants crops) finishes, it plants the empty farmland near that spot with wheat seeds, carrots, potatoes or beetroot seeds from its home chest.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -581,7 +581,7 @@ Harvester golems use Seed Sower: they plant empty farmland near their work with 
 
 Third slot. No cooldown.
 
-Your golems standing on grass or moss draw from the ground and slowly heal, as Rooted Footing roots you.
+Passive: your hurt golems standing on grass, moss, mycelium, podzol or rooted dirt heal a little every few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -602,7 +602,7 @@ Golemancy leading Hunter makes the Feral Artificer.
 
 First slot. No cooldown.
 
-A mob you wound into a Blood Trail is chased by your Guardian golems nearby until the trail ends or the mob dies.
+Passive: with Stalker's Trail, when your hit leaves a mob badly wounded, your nearest Guardian golems (golems bound with a Guardian Core) drop what they are doing and chase and attack it for several seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -616,7 +616,7 @@ A mob you wound into a Blood Trail is chased by your Guardian golems nearby unti
 
 Second slot. No cooldown.
 
-Animals your Rancher golems cull count as clean Trophy Skinner kills, so a pen pays out trophies and the odd head.
+Passive: with Stalker's Trail, animals your Rancher golems (golems that tend animals at a Pasture Node) cull can drop bonus trophy items, leather for most animals, and sometimes a few bones.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -631,7 +631,7 @@ Animals your Rancher golems cull count as clean Trophy Skinner kills, so a pen p
 
 Third slot. No cooldown.
 
-Your golems deal part of your Big Game Hunter bonus against ravagers, wardens, iron golems and other big game.
+Passive: your golems' hits and shots deal bonus damage to ravagers, iron golems, wardens, elder guardians and bosses. The bonus is a share of the big game damage bonus your Apex Predator level gives.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -646,7 +646,7 @@ Golemancy leading Kinetics makes the Kinetic Artificer.
 
 First slot. No cooldown.
 
-Your own golem counts as a slime block for you: land on it to bounce back up with no fall damage. A mace smash from that bounce counts the arc as fall.
+Passive: fall onto one of your own golems, without sneaking, to take no fall damage and bounce back up higher than you fell. A mace smash within a few seconds of the bounce counts part of the bounce height as fall distance, so it hits harder.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -670,7 +670,7 @@ Your own golem counts as a slime block for you: land on it to bounce back up wit
 
 Second slot. No cooldown.
 
-Your iron golems' punches throw what they hit, and the pack around it, away from you.
+Passive: when one of your iron golems punches a mob, that mob and a few mobs right next to it are thrown away from you. Players, pets and golems are never thrown.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -686,7 +686,7 @@ Your iron golems' punches throw what they hit, and the pack around it, away from
 
 Third slot. No cooldown.
 
-In Mass Shift's Pocket form you can ride your copper golem. It keeps working and moves faster with you aboard.
+While Mass Shift has you in Pocket form (shrunk: sneak, look down and press swap hands), right-click one of your copper golems to ride it. It keeps working and moves faster while you ride.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -702,7 +702,7 @@ Golemancy leading Nether makes the Infernal Artificer.
 
 First slot. No cooldown.
 
-A golem with gold ingots in its home chest tosses one to a piglin near it now and then, as if you had thrown it, so Piglin Broker credits you.
+Passive: each of your golems with gold ingots in its home chest drops one at the feet of a piglin near it now and then. The piglin barters with it as if you had thrown it, so Piglin Broker counts the trade as yours.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -716,12 +716,13 @@ A golem with gold ingots in its home chest tosses one to a piglin near it now an
 
 Second slot. No cooldown.
 
-Your Breaker golems break basalt, blackstone and netherrack faster in the Nether.
+Passive: your Breaker golems (golems that mine the blocks a Breaker Node lists) clear basalt, blackstone and netherrack faster in the Nether. Each block one breaks there builds toward a bonus break, which instantly takes the nearest of those rocks its node lists, if one is close to the golem.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fasterByLevel` | `0.25, 0.5, 0.75` | How much faster Breakers work in the Nether at levels 1, 2 and 3. 0.25 is 25% faster. |
+| `fasterByLevel` | `0.25, 0.5, 0.75` | How much faster Breakers clear Nether rock in the Nether at levels 1, 2 and 3: each block they break there banks this share of one more basalt, blackstone or netherrack break. 0.25 is 25% faster. |
+| `reach` | `3` | How far from the golem a banked break reaches, in blocks. |
 
 ### Ghast Guard
 
@@ -731,7 +732,7 @@ Your Breaker golems break basalt, blackstone and netherrack faster in the Nether
 
 Third slot. No cooldown.
 
-Guardian golems near you knock ghast fireballs back toward the ghast before they reach you.
+Passive: when a ghast's fireball is about to hit you while one of your Guardian golems (golems bound with a Guardian Core) is near you, the golem knocks it back toward the ghast and the hit never lands.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -748,7 +749,7 @@ Golemancy leading Pickaxes makes the Deep Artificer.
 
 First slot. No cooldown.
 
-A Breaker golem with a pickaxe in its home chest vein-mines connected ore. From level 2 it smelts iron, gold and copper, and at level 3 its pickaxe never drops below 1 durability.
+Passive: when a Breaker golem with a pickaxe in its home chest breaks a block, it also mines the ore connected to that block and puts it in its home chest, wearing that pickaxe down. From level 2 iron, gold and copper come out as ingots, and from level 3 the pickaxe never breaks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -761,7 +762,7 @@ A Breaker golem with a pickaxe in its home chest vein-mines connected ore. From 
 
 Second slot. No cooldown.
 
-When a Breaker golem finishes a break, it runs a Quarry Sense scan from where it stands and the ore it finds glows for you.
+Passive: when a Breaker golem (a golem that mines the blocks a Breaker Node lists) breaks a block, the ore around the golem gets an outline you can see through blocks for a while, as Quarry Sense shows you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -776,7 +777,7 @@ When a Breaker golem finishes a break, it runs a Quarry Sense scan from where it
 
 Third slot. No cooldown.
 
-Breaker golems harden as they mine, gaining Stone Skin stacks and the Resistance that comes with them while they keep working.
+Passive: each block a Breaker golem (a golem with a Breaker Core, which mines what a Breaker Node lists) breaks adds a stack, up to a cap, and gives it Resistance that grows stronger with more stacks. Its stacks are lost after a few seconds without a break.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -798,7 +799,7 @@ Golemancy leading Ranged makes the Far-Sighted Artificer.
 
 First slot. No cooldown.
 
-Your Guardian and iron golems shoot arrows from your inventory at hostile mobs, with your Force Shot and Arrow Piercing. Arrow Recovery sends some spent arrows back to you.
+Passive: every few seconds your iron golems and Guardian golems near you shoot the nearest hostile mob they can see, each shot using one arrow from your inventory. With Stormshot the shots hit harder and pass through hostile mobs behind the target, and Arrow Recovery sometimes gives the arrow back.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -822,7 +823,7 @@ Your Guardian and iron golems shoot arrows from your inventory at hostile mobs, 
 
 Second slot. No cooldown.
 
-Your frost golems' snowballs carry your Pinning Shot slow.
+Passive: with Hunter's Web, each snowball from your frost golems pins the mob it hits, giving it Slowness for part of the time Hunter's Web pins a target. The same mob is pinned again only after a short pause.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -838,7 +839,7 @@ Your frost golems' snowballs carry your Pinning Shot slow.
 
 Third slot. No cooldown.
 
-An arrow a Guardian golem takes for you is thrown back into the shooter.
+Passive: when an arrow shot by a mob hits one of your Guardian golems (golems bound with a Guardian Core), the shooter takes a share of that arrow's damage back, as long as it is within range of the golem.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -854,7 +855,7 @@ Golemancy leading Rift makes the Rifted Artificer.
 
 First slot. No cooldown.
 
-A golem whose home chest is an ender chest delivers what it carries into your own ender chest.
+Passive: a golem whose home chest is an ender chest puts everything it carries into your own ender chest each time it finishes a job. Only a few of your golems can deliver this way.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -869,7 +870,7 @@ A golem whose home chest is an ender chest delivers what it carries into your ow
 
 Second slot. No cooldown.
 
-A golem you pack with Stasis goes straight into your ender chest. Take its Dormant Golem out anywhere and wake it there.
+Passive: when you pack a golem into a Dormant Golem with the Crook, the block moves from your inventory into your ender chest, so you can take it out at any ender chest and wake the golem there. Your ender chest holds only a few Dormant Golems this way.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -884,7 +885,7 @@ A golem you pack with Stasis goes straight into your ender chest. Take its Dorma
 
 Third slot. No cooldown.
 
-Gatherer golems pull nearby drops to them on a pulse, as Void Magnet pulls drops to you.
+Passive: every second, your Gatherer golems (golems that pick up drops and deliver them) in Work mode pull the dropped items around them toward themselves.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -904,7 +905,7 @@ Golemancy leading Seaborne makes the Tidal Artificer.
 
 First slot. No cooldown.
 
-Angler golems roll Fisher's Fantasy on their catches at part of your chance, and with Fish Whisperer fish come to their bobbers sooner.
+Passive: with Deep Fortune, each catch an Angler golem (a golem that fishes at a Fishing Node) lands may add an extra fish to its home chest, and your Angler golems wait less for a bite.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -921,7 +922,7 @@ Angler golems roll Fisher's Fantasy on their catches at part of your chance, and
 
 Second slot. No cooldown.
 
-Gatherer golems wade out for drops floating in water or sunk on the bottom near them, moving as Dolphin's Grace moves you.
+Passive: every second, your Gatherer golems (golems that pick up drops and deliver them) in Work mode pull items floating or sunk in water near them toward themselves, and get Dolphin's Grace while they are in water.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -941,7 +942,7 @@ Gatherer golems wade out for drops floating in water or sunk on the bottom near 
 
 Third slot. No cooldown.
 
-Your golems standing in water or rain heal as Brine Skin heals you and take less damage. Frost golems are left out.
+Passive: your golems standing in water or out in the rain get Regeneration while they are hurt and take less damage from every source. Frost golems are left out.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -964,7 +965,7 @@ Golemancy leading Stealth makes the Silent Artificer.
 
 First slot. No cooldown.
 
-Guardian golems stay invisible and silent until a mob targets you. Then one appears behind it, and its first hit lands with part of your Assassinate.
+Passive: your Guardian golems (golems bound with a Guardian Core) near you turn invisible and silent. When a mob targets you, the nearest hidden Guardian appears behind it and attacks, and with Death Mark its first hit deals bonus damage. That golem then waits a while before it hides again.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -985,7 +986,7 @@ Guardian golems stay invisible and silent until a mob targets you. Then one appe
 
 Second slot. No cooldown.
 
-A golem that takes a heavy hit puffs out a smoke cloud. Mobs around it go blind, and you are hidden if you stand close.
+Passive: when one of your golems takes a heavy hit (one that costs it a large share of its health), it puffs out a smoke cloud that gives Blindness to its attacker and the mobs around it. If you stand close to the golem, you turn invisible for as long as the cloud lasts.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1001,7 +1002,7 @@ A golem that takes a heavy hit puffs out a smoke cloud. Mobs around it go blind,
 
 Third slot. No cooldown.
 
-While you are Shadowmelded, golems that follow you are hidden too, and mobs do not target them.
+Passive: while Umbral Form keeps you invisible (sneaking unseen), your nearest golems in Follow mode turn invisible too and mobs cannot target them. They reappear as soon as your invisibility ends.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1017,7 +1018,7 @@ Golemancy leading Swords makes the Bladed Artificer.
 
 First slot. No cooldown.
 
-Bone golems that hold a sword fight with your sword skills: Bloody Blade bleeds, Poisoned Blade poisons and Hamstring slows.
+Passive: when one of your bone golems hits a mob while holding a sword, the hit makes it bleed (damage every second for a few seconds), poisons it and gives it Slowness. Bleed and poison grow with your Witherblade level and Slowness with your Hamstring level. Each golem does this once every few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1038,7 +1039,7 @@ Bone golems that hold a sword fight with your sword skills: Bloody Blade bleeds,
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-When a Guardian golem near you takes a hit, your Riposte Window opens on the attacker as if you had blocked it.
+Passive: when a mob hits one of your Guardian golems (golems bound with a Guardian Core) near you, Riposte Window opens on that mob as if you had blocked it. Your next sword hit on it before the window closes deals bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1053,7 +1054,7 @@ When a Guardian golem near you takes a hit, your Riposte Window opens on the att
 
 Third slot. No cooldown.
 
-Copper golems at home with a grindstone in reach sharpen swords in their home chest, as Whetstone Ritual does, so your spare blades are ready when you pick them up.
+Passive: your copper golems standing near their home chest with a grindstone close by sharpen the swords in that chest, one at a time. A sharpened sword deals a little extra damage per hit for a long while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1073,7 +1074,7 @@ Golemancy leading Taming makes the Wild Artificer.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Your Rancher golems become keepers: each round they heal your pets and the animals you fed or bred around their home and lead strays back.
+Passive: animals you feed their breeding food or breed become yours to keep. Every so often each of your Rancher golems (golems that tend animals at a Pasture Node) heals your hurt pets and kept animals around its home, and walks kept animals that wandered off back home.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1095,7 +1096,7 @@ Your Rancher golems become keepers: each round they heal your pets and the anima
 
 Second slot. No cooldown.
 
-Guardian golems watch over your pets too. A mob that hurts one of your pets near a Guardian becomes that golem's target.
+Passive: when a mob hurts one of your pets, your nearest Guardian golem (a golem bound with a Guardian Core) within range of that pet goes after the mob and attacks it for several seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1111,7 +1112,7 @@ Guardian golems watch over your pets too. A mob that hurts one of your pets near
 
 Third slot. No cooldown.
 
-Right-click one of your pets with the Artificer's Crook to hold it in stasis where it stands, the way Stasis holds a golem: it cannot move, be hurt or wander off until you wake it the same way.
+Right-click one of your pets with the Artificer's Crook to freeze it where it stands: it cannot move or be hurt until you right-click it with the Crook again. Only a few pets can be held this way at once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1126,7 +1127,7 @@ Golemancy leading TragOul makes the Sanguine Artificer.
 
 First slot. No cooldown.
 
-Hand a golem core to one of your skeletal servants and it works as a bone golem. Its lifetime only runs while it is idle; then it crumbles and drops the core. Legionnaires still count toward your servant cap.
+Right-click one of your skeletal servants while holding a Blank Animus Core or a Guardian Core to make it a bone golem with that core. Its time runs down only while it stands idle, and when time runs out it crumbles and drops the core. It still counts toward your servant limit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1141,7 +1142,7 @@ Hand a golem core to one of your skeletal servants and it works as a bone golem.
 
 Second slot. No cooldown.
 
-When one of your golems falls, a skeletal servant climbs out of the wreck and takes over its shift, fighting there for a while. It counts toward your servant cap.
+Passive: when one of your golems dies near you, a skeletal servant rises where it fell and fights for you for a while. It counts toward your skeletal servant limit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1157,7 +1158,7 @@ When one of your golems falls, a skeletal servant climbs out of the wreck and ta
 
 Third slot. No cooldown.
 
-A mob that hits one of your Guardian golems loses health, and the golem heals for what it lost.
+Passive: each time a mob hits or shoots one of your Guardian golems (golems bound with a Guardian Core, which fight for you), the mob loses some health and the golem heals by the same amount. Hits from players do not count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1176,7 +1177,7 @@ Golemancy leading Unarmed makes the Iron-Fisted Artificer.
 
 First slot. No cooldown.
 
-Your iron golems build a combo of their own punches, and the last punch of a run hurls the target as Grapple does.
+Passive: each of your iron golems counts its punches, and when it lands enough in a row, that punch hurls the mob away from it. A pause of a few seconds between punches starts the count over.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1194,7 +1195,7 @@ Your iron golems build a combo of their own punches, and the last punch of a run
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-When three or more hostiles close in on you, a Guardian golem near you claps them back, as Shockwave Clap does.
+Passive: when enough hostile mobs crowd close around you and one of your Guardian golems (golems bound with a Guardian Core) is nearby, the golem claps and knocks them all back away from you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1214,7 +1215,7 @@ When three or more hostiles close in on you, a Guardian golem near you claps the
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-When your iron golem takes a hit beside you, your next bare hand hit lands as a Sucker Punch without the sprint.
+Passive: when one of your iron golems takes a hit right beside you, your next punch with an empty hand within a few seconds deals bonus damage. The bonus grows with your Titan Fists level.
 
 | Key | Default | What it does |
 |---|---|---|

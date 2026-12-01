@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Rift"
 description: "The abilities of every mutation Rift leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -23,7 +23,7 @@ Rift leading Agility makes the Fleet Voidwalker.
 
 First slot. No cooldown.
 
-A blink keeps your running speed instead of stopping you, and you arrive with your Skyrunner mid-air charges for wall jumps and air dashes refilled.
+Passive: a Phase Step blink (double jump to teleport where you look) keeps a share of your running speed, so you land still moving the way you blinked. If you land in midair, your Skyrunner charges (each pays for a midair jump, wall jump or air dash) refill.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -39,7 +39,7 @@ A blink keeps your running speed instead of stopping you, and you arrive with yo
 
 Second slot. No cooldown.
 
-Start a Rift Gate channel at full Wind Up, after an unbroken sprint, and the channel and its Blindness end sooner.
+Passive: if you have been sprinting without a break for a few seconds when you start a Rift Gate channel (the wait, blind and floating, before a recall gate teleports you), the channel is shorter.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -55,7 +55,7 @@ Start a Rift Gate channel at full Wind Up, after an unbroken sprint, and the cha
 
 Third slot. No cooldown.
 
-Escaping a killing hit through Void Skin turns your next jump into a stronger Kip-Up launch, so you can get clear of where you landed.
+Passive: after Voidborn saves you from a killing hit (an ender pearl teleports you to a safe spot), your next jump within a few seconds launches you forward the way you face, with a burst of speed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -77,7 +77,7 @@ Rift leading Architect makes the Stonewrought Voidwalker.
 
 First slot. Cooldown: 5 s, 5 s, 0 s at levels 1, 2 and 3.
 
-An ender pearl that sets you down over a drop lays a tinted glass floor under your feet, so pearls off cliffs or over lava become safe crossings.
+Passive: when an ender pearl lands you with open air or lava under your feet, a tinted glass floor appears beneath you for a few seconds and stops your fall.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -90,7 +90,7 @@ An ender pearl that sets you down over a drop lays a tinted glass floor under yo
 
 Second slot. No cooldown.
 
-The Rift Conduit container you last closed feeds your Supply Line from anywhere in its world. When your last block runs out and nothing on you can refill it, the stack comes from that chest.
+Passive: the Rift Conduit container (one you linked to another with an ender pearl) you last closed becomes your home supply. When you place the last block of a stack and nothing on you refills it, a matching stack comes from that container, from anywhere in its world. Needs Master Builder.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -105,7 +105,7 @@ The Rift Conduit container you last closed feeds your Supply Line from anywhere 
 
 Third slot. No cooldown.
 
-When Void Skin blinks you away from a killing hit, tinted glass walls you in where you land, giving you a few seconds to drink or eat.
+Passive: when Voidborn saves you from a killing hit (an ender pearl teleports you to a safe spot), tinted glass walls you in where you land for a few seconds, then breaks away.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -124,7 +124,7 @@ Rift leading Axes makes the Cleaving Voidwalker.
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-With an axe in your main hand, an ender pearl or blink landing hits like Axe Ground Smash: creatures near you take its damage, get launched and gain one Sunder stack.
+Passive: when you Phase Step blink (double jump to teleport where you look) or land an ender pearl with an axe in your main hand, you smash the ground on arrival. Targets around you take damage, less at the edge, are launched, and have their armor shredded (armor points removed) for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -146,7 +146,7 @@ With an axe in your main hand, an ender pearl or blink landing hits like Axe Gro
 
 Second slot. No cooldown.
 
-A blink while your thrown axe is still in flight within range takes you to it and brings it back to your hand.
+Passive: if you Phase Step blink (double jump to teleport where you look) while your Worldsplitter axe (left-click the air with an axe to throw it) is still flying nearby, you land where the axe is and it returns to your hand.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -161,7 +161,7 @@ A blink while your thrown axe is still in flight within range takes you to it an
 
 Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-Sneak-hit a log with a plain ender pearl to tag it. Throwing the pearl fells the whole tree as Timberfall does and sends the logs to your inventory.
+Sneak and left-click a log while holding a plain ender pearl to tag that tree with the pearl. Right-click the tagged pearl later to use it up and fell the tree's logs from afar, up to a cap, straight into your inventory. Leaves are left standing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -183,7 +183,7 @@ Rift leading Blocking makes the Shielded Voidwalker.
 
 First slot. No cooldown.
 
-For a moment after a Rift Blink you block from every side, and projectiles that hit you go back to their shooters.
+Passive: for a moment after each Phase Step blink (double jump to teleport where you look), hits from mobs and players cannot hurt you, and projectiles that hit you fly back at whoever shot them with a share of their damage. No shield is needed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -200,7 +200,7 @@ For a moment after a Rift Blink you block from every side, and projectiles that 
 
 Second slot. Cooldown: 1 min, 40 s, 20 s at levels 1, 2 and 3.
 
-When your shield breaks, the next shield in your ender chest moves straight to your off hand.
+Passive: when a shield you hold breaks, the next shield in your ender chest moves into your off hand, as long as that hand is empty.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -214,7 +214,7 @@ When your shield breaks, the next shield in your ender chest moves straight to y
 
 Third slot. No cooldown.
 
-Arrows and tridents your shield stops are pulled into your ender chest instead of dropping, even while you are not sneaking.
+Passive: arrows your raised shield blocks are moved into your ender chest once they come to rest near you, sneaking or not. At higher levels blocked tridents are taken too. Arrows that could not be picked up, such as Infinity arrows, are left alone.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -235,7 +235,7 @@ Rift leading Brewing makes the Distilled Voidwalker.
 
 First slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
-With a potion in your off hand, an ender pearl landing breaks it over the arrival. Helpful effects land on you and your allies, harmful ones on the mobs around you.
+Passive: when an ender pearl lands you while you hold a potion in your off hand, one potion breaks over your arrival. Its helpful effects go to you, players near you and your pets, and its harmful effects go to the other mobs around you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -250,7 +250,7 @@ With a potion in your off hand, an ender pearl landing breaks it over the arriva
 
 Second slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-When a potion effect runs out, a potion with the same effect is drunk from your ender chest if one is there.
+Passive: when a potion effect on you runs out, a drinkable potion with that effect is drunk straight from your ender chest, giving you all of its effects again. The empty bottle stays in your ender chest. Splash and lingering potions are never used.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -260,7 +260,7 @@ When a potion effect runs out, a potion with the same effect is drunk from your 
 
 Third slot. No cooldown.
 
-A splash potion you throw rebounds off walls, as Pearl Rebound does, and breaks on the next impact. Bank a splash around a corner.
+Passive: splash and lingering potions you throw bounce off walls instead of breaking, then break on the next thing they hit, letting you bank one past a corner. Floors and ceilings break them as usual.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -279,7 +279,7 @@ Rift leading Chronos makes the Timeless Voidwalker.
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-Each Rift Blink or pearl landing leaves a Stasis bubble where you left, freezing projectiles aimed at you and pinning the mobs that chased you.
+Passive: each Phase Step blink (double jump to teleport where you look) or ender pearl landing leaves a stasis field where you stood. The field is a sphere where mobs slow to a crawl and cannot jump, and projectiles hang still in the air, for a moment. It never slows players or your pets.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -297,7 +297,7 @@ Each Rift Blink or pearl landing leaves a Stasis bubble where you left, freezing
 
 Second slot. No cooldown.
 
-Your Rift Gate channels finish sooner, as if Accelerate were running on them, so you spend less time standing exposed.
+Passive: your Rift Gate channel (the wait, blind and floating, before a recall gate teleports you to its bound spot) is shorter, so you stand exposed for less time.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -312,7 +312,7 @@ Your Rift Gate channels finish sooner, as if Accelerate were running on them, so
 
 Third slot. No cooldown.
 
-A mob you send away with Ender Taglock arrives held in time, pinned in place and unable to attack for a moment.
+Passive: a mob you send with Ender Taglock (sneak and hit it holding an ender pearl, then throw that pearl to teleport the mob where it lands) arrives rooted (stopped in place) and cannot hurt anyone until the hold ends.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -332,7 +332,7 @@ Rift leading Crafting makes the Forged Voidwalker.
 
 First slot. Cooldown: 1 min, 30 s, 10 s at levels 1, 2 and 3.
 
-While Void Magnet is armed, materials that reach a full stack in your ender chest are compacted there, iron into blocks and so on.
+Passive: Pocket Realm's magnet pulls nearby drops into your ender chest. While you sneak with it, any ingot, raw ore, coal, redstone, lapis, glowstone dust, diamond or emerald your ender chest holds enough of is pressed into blocks there. Blocks that do not fit go to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -343,7 +343,7 @@ While Void Magnet is armed, materials that reach a full stack in your ender ches
 
 Second slot. No cooldown.
 
-Crafters touching the far end of a Rift Conduit craft what you send. A crafter learns its recipe the first time it crafts, then works through each delivery and sends the results back to you.
+Passive: crafters touching one of your Rift Conduit containers (two containers linked with an ender pearl) learn the recipe they first craft with redstone. When you close the other container, they craft from what it sent over and the results come back to the container you closed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -360,7 +360,7 @@ Crafters touching the far end of a Rift Conduit craft what you send. A crafter l
 
 Third slot. No cooldown.
 
-When a tool or piece of armor breaks, it is salvaged as Deconstruction would and the parts wait for you in your ender chest.
+Passive: when a tool, weapon or piece of armor breaks, a share of the main material it was crafted from (the iron of an iron pickaxe, say) goes into your ender chest. What does not fit goes to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -375,7 +375,7 @@ Rift leading Discovery makes the Wayfaring Voidwalker.
 
 First slot. No cooldown.
 
-Make a structure in your Atlas a waystone: a Rift Anchor without a block, counted against your anchor cap, that you travel to from the anchor menu like any other, for its ender pearl and channel.
+Right-click a structure in your Explorer's Atlas (Omniscience's list of your finds) to make it a waystone: a Rift Anchor with no block, which you travel to from Pocket Realm's anchor menu like any anchor, paying its ender pearl and channel. Waystones count against your anchor cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -389,7 +389,7 @@ Make a structure in your Atlas a waystone: a Rift Anchor without a block, counte
 
 Second slot. No cooldown.
 
-A creature you tag with Ender Taglock shows you its Insight readout and stays outlined for you through walls.
+Passive: when you tag a mob with Ender Taglock (sneak and hit it holding an ender pearl), its Insight readout (health and other details) shows on your action bar, and it glows for you alone, through walls, for a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -400,7 +400,7 @@ A creature you tag with Ender Taglock shows you its Insight readout and stays ou
 
 Third slot. No cooldown.
 
-Your Void Magnet reaches farther inside the kinds of structures you have found.
+Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into your ender chest) inside a structure such as a village, temple or stronghold, it reaches farther. Only structure types Explorer's Luck has recorded you entering count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -420,7 +420,7 @@ Rift leading Enchanting makes the Runic Voidwalker.
 
 First slot. No cooldown.
 
-An enchanting table you use tops its lapis slot up from your ender chest through Inflated Pocket Dimension, enough for the cheapest offer at level 1 and for any offer at level 3. Lapis the table still holds when you close it comes back to your inventory, as it always does.
+Passive: when you put an item in an enchanting table, lapis from your ender chest tops up the table's lapis slot, more at higher levels. Lapis left in the table goes to your inventory when you close it, as usual. Needs Pocket Realm.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -435,7 +435,7 @@ An enchanting table you use tops its lapis slot up from your ender chest through
 
 Second slot. No cooldown.
 
-Experience orbs near where you leave come through the rift with you when you pearl or blink away, so you can leave a fight without leaving its experience.
+Passive: when you Phase Step blink (double jump to teleport where you look) or land an ender pearl, experience orbs near where you left are moved to you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -451,7 +451,7 @@ Experience orbs near where you leave come through the rift with you when you pea
 
 Third slot. No cooldown.
 
-Enchanted tools and armor your armed Void Magnet reaches are ground down to experience, as a grindstone would, unless they are Soul Linked.
+Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into your ender chest), enchanted tools, weapons and armor that drop within its reach are destroyed for experience, a share of what a grindstone gives. Your Soulforged linked item, thrown gear and gear near a recent player death are spared.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -472,7 +472,7 @@ Rift leading Excavation makes the Earthen Voidwalker.
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-An ender pearl that lands on soft ground blows out a hollow under you, and the loose soil flies at nearby mobs as clods.
+Passive: when an ender pearl lands you on soft ground (dirt, sand, gravel, clay, mud or snow), the ground under you is blown out and drops as items, and clods of it strike the nearest mobs, or players where PvP is allowed, for damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -486,7 +486,7 @@ An ender pearl that lands on soft ground blows out a hollow under you, and the l
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-A blink aimed down into soft ground digs a Burrow shaft and drops you to its bottom.
+Passive: when you Phase Step blink (double jump to teleport where you look) while looking steeply down and land on dirt, sand, gravel or other shovel ground, a shaft is dug straight down from there and you drop to its bottom.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -503,7 +503,7 @@ A blink aimed down into soft ground digs a Burrow shaft and drops you to its bot
 
 Third slot. No cooldown.
 
-Ender pearl landings on dirt, sand, gravel or other soft ground hurt you less.
+Passive: when an ender pearl lands you on soft ground (dirt, grass, sand, gravel, clay, mud, soul sand or snow), the landing hurts you less.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -518,7 +518,7 @@ Rift leading Golemancy makes the Clockwork Voidwalker.
 
 First slot. No cooldown.
 
-Golems following you arrive beside you after a pearl, a blink or a Rift Gate trip, so they never fall behind.
+Passive: when you Phase Step blink (double jump to teleport where you look), land an ender pearl, or travel by Rift Gate or a Rift Anchor, your nearest golems set to follow you come along and arrive beside you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -530,7 +530,7 @@ Golems following you arrive beside you after a pearl, a blink or a Rift Gate tri
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Ender Taglock works on your own golems. Sneak-hit one with a plain ender pearl to tag it, then throw the pearl to swap places with it.
+Sneak and hit one of your own golems while holding a plain ender pearl to tag it with the pearl. Right-click the tagged pearl later to use it up and swap places with that golem.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -545,7 +545,7 @@ Ender Taglock works on your own golems. Sneak-hit one with a plain ender pearl t
 
 Third slot. No cooldown.
 
-Sneak and right-click one of your golems with a Reliquary Portkey to bind it, then use the Portkey anywhere in its world to open its cargo and take what it carries.
+Sneak and right-click one of your golems with a Reliquary Portkey (Remote Access's key for opening a container from anywhere) to bind it to that golem. Right-click the Portkey anywhere in the golem's world to open what it carries and take items out. Items you put in come back to you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -560,7 +560,7 @@ Rift leading Herbalism makes the Verdant Voidwalker.
 
 First slot. No cooldown.
 
-Each mature crop you harvest grows the chorus flowers near it one step, as forced growth. Chorus fruit sends you to the spot you look at instead of a random one.
+Passive: harvesting a ripe crop grows the chorus flowers near it one step each, a few flowers per harvest. Eating chorus fruit teleports you to the spot you look at, within range, instead of a random spot.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -581,7 +581,7 @@ Each mature crop you harvest grows the chorus flowers near it one step, as force
 
 Second slot. No cooldown.
 
-When Seed Sower runs out of seeds in a hotbar slot, Inflated Pocket Dimension refills it from your ender chest and the sowing keeps going.
+Passive: when a stack of seeds in your hotbar runs out, the same seeds come from your ender chest into that slot, so Wildgrowth's sowing keeps going. Needs Wildgrowth and Pocket Realm.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -596,7 +596,7 @@ When Seed Sower runs out of seeds in a hotbar slot, Inflated Pocket Dimension re
 
 Third slot. No cooldown.
 
-Void Skin can spend chorus fruit in place of an ender pearl when you have none.
+Passive: when a hit would kill you and you carry no plain ender pearl, Voidborn can spend chorus fruit instead to save you (teleport you to a safe spot). Each save uses some chorus fruit, fewer at higher levels.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -615,7 +615,7 @@ Rift leading Hunter makes the Feral Voidwalker.
 
 First slot. No cooldown.
 
-After a blink, your next melee hit starts your Apex Predator ramp partway up. From level 2 it also starts a blood trail on that target whatever its health.
+Passive: your first melee hit soon after a Phase Step blink (double jump to teleport where you look) starts Apex Predator's stacks (bonus damage for hitting one target again and again) partway up. From level 2 that hit also leaves a Stalker's Trail blood trail, seen only by you, on a mob whatever its health.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -633,7 +633,7 @@ After a blink, your next melee hit starts your Apex Predator ramp partway up. Fr
 
 Second slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-A pearl thrown while one of your blood trails shows lands you at the newest point of the trail instead of where it falls.
+Passive: while one of your Stalker's Trail blood trails shows (a trail only you see, left by a badly wounded mob), an ender pearl you land teleports you next to that mob instead of where the pearl fell.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -648,7 +648,7 @@ A pearl thrown while one of your blood trails shows lands you at the newest poin
 
 Third slot. No cooldown.
 
-A Void Skin save sets off all of your Hunter hit reactions at once.
+Passive: when Voidborn saves you from a killing hit (an ender pearl teleports you to a safe spot), you get Hunter's Regeneration, Speed and Resistance at once for a few seconds, each at the level your Hunter skill gives it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -669,7 +669,7 @@ Rift leading Kinetics makes the Kinetic Voidwalker.
 
 First slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
-Landing from an ender pearl throws the mobs around you as Windburst does and braces you as Quake Guard does for a few seconds.
+Passive: when an ender pearl lands you, mobs, and players where PvP is allowed, around you are thrown back. For a few seconds after, you resist knockback, gain armor toughness and can fall a few blocks farther without damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -689,7 +689,7 @@ Landing from an ender pearl throws the mobs around you as Windburst does and bra
 
 Second slot. No cooldown.
 
-A blink adds your running speed to the blink's length, and you keep that speed when you come out.
+Passive: when you Phase Step blink (double jump to teleport where you look) while running, the blink reaches farther the faster you were moving, up to a cap, and you land still carrying that speed in the blink's direction.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -707,7 +707,7 @@ A blink adds your running speed to the blink's length, and you keep that speed w
 
 Third slot. No cooldown.
 
-When Anti-Levitation drops you with a mace in hand, the fall becomes a Meteor Cadence dive, and landing smashes the ground around you harder the farther you fell.
+Passive: when you end Levitation with Voidborn (sneak while levitating) while holding a mace in midair, you dive down fast. On landing, mobs and players around you take damage that grows with how far you fell, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -733,7 +733,7 @@ Rift leading Nether makes the Infernal Voidwalker.
 
 First slot. No cooldown.
 
-A Rift Gate channel you start in the Nether takes less time, and at the top level leaves no Blindness when you arrive.
+Passive: a Rift Gate channel (the wait, blind and floating, before a recall gate teleports you) that you start in the Nether is shorter, and at the top level you arrive with no Blindness.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -749,7 +749,7 @@ A Rift Gate channel you start in the Nether takes less time, and at the top leve
 
 Second slot. No cooldown.
 
-Your Void Magnet catches items about to burn in lava or fire near you and sends them to your ender chest.
+Passive: an item on the ground near you that lava or fire starts to burn goes into your ender chest instead, if there is room. Needs Pocket Realm.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -760,7 +760,7 @@ Your Void Magnet catches items about to burn in lava or fire near you and sends 
 
 Third slot. No cooldown.
 
-An ender pearl that lands in lava bounces off it instead of being lost. Once its bounces are spent, you land on the nearest solid block.
+Passive: an ender pearl you throw that lands in lava bounces back up off the surface instead of being lost. Once its bounces are used, its next lava landing sets you down on the nearest safe block nearby.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -781,7 +781,7 @@ Rift leading Pickaxes makes the Deep Voidwalker.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-An ender pearl that lands on stone bores a plug into it and you arrive inside. The stone goes to your inventory.
+Passive: when an ender pearl you throw hits stone, cobblestone, deepslate, tuff, andesite, diorite, granite or calcite, it bores a hole into that rock and you arrive inside. The mined rock goes into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -798,7 +798,7 @@ An ender pearl that lands on stone bores a plug into it and you arrive inside. T
 
 Second slot. Cooldown: 30 s, 20 s, 10 s at levels 1, 2 and 3.
 
-Sneak-hit an ore with a plain ender pearl to tag it. Throwing the pearl mines the ore with your pickaxe from afar and pulls its drops into your inventory, smelted when Autosmelt works for you.
+Sneak and left-click an ore while holding a plain ender pearl to tag that ore with the pearl. Right-click the tagged pearl later to use it up and mine the ore from afar with a pickaxe from your off hand or hotbar. The drops go to your inventory, smelted when you hold Motherlode.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -813,7 +813,7 @@ Sneak-hit an ore with a plain ender pearl to tag it. Throwing the pearl mines th
 
 Third slot. No cooldown.
 
-When Void Skin saves you, you also gain Stone Skin stacks for a short while.
+Passive: when Voidborn saves you from a killing hit (an ender pearl teleports you to a safe spot), you also gain Resistance for a few seconds, stronger at higher levels.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -833,7 +833,7 @@ Rift leading Ranged makes the Far-Sighted Voidwalker.
 
 First slot. No cooldown.
 
-While your Void Magnet is armed it also pulls your stuck and dropped arrows to you. Drawing a bow with no arrows on you takes some from your ender chest.
+Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into your ender chest), your arrows stuck in blocks and dropped arrows near you fly into your inventory. Right-click a bow or crossbow with no arrows on you to take a handful from your ender chest.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -850,7 +850,7 @@ While your Void Magnet is armed it also pulls your stuck and dropped arrows to y
 
 Second slot. No cooldown.
 
-A blink while you draw a bow keeps the draw, and the arrow you loose within a second of landing locks on as a Heartseeker shot.
+Passive: if you Phase Step blink (double jump to teleport where you look) while drawing a bow, the arrow you loose right after landing homes in on the mob or player in your sights. It does nothing while you hold Trueflight, which steers your shots itself.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -863,7 +863,7 @@ A blink while you draw a bow keeps the draw, and the arrow you loose within a se
 
 Third slot. No cooldown.
 
-With Ricochet Bolt learned, thrown pearls rebound more times, and each bounce keeps its speed.
+Passive: ender pearls you throw bounce off blocks a few more times, after Phase Step's own bounce, before they land you, and each bounce keeps the pearl's speed. Needs Trueflight.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -878,7 +878,7 @@ Rift leading Seaborne makes the Tidal Voidwalker.
 
 First slot. No cooldown.
 
-A blink underwater goes further and refills part of your air bar, and a pearl thrown underwater flies straight instead of sinking.
+Passive: a Phase Step blink (double jump to teleport where you look) that you start in water reaches farther and refills part of your air. Ender pearls you throw in water fly straight instead of sinking until they leave the water.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -895,7 +895,7 @@ A blink underwater goes further and refills part of your air bar, and a pearl th
 
 Second slot. No cooldown.
 
-Sneak and left-click the water with a Reliquary Portkey to bind the sunken chest or barrel you are looking at, then open it from the surface.
+Sneak and left-click the air with a Reliquary Portkey (Remote Access's key for opening a bound container from anywhere) to bind the underwater chest or barrel you are looking at, from far beyond normal reach. Right-click the Portkey to open it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -906,7 +906,7 @@ Sneak and left-click the water with a Reliquary Portkey to bind the sunken chest
 
 Third slot. Cooldown: 90 s, 1 min, 45 s at levels 1, 2 and 3.
 
-When your air runs out, you blink straight up to the nearest air above you instead of starting to drown.
+Passive: when you start to drown, you teleport straight up to the nearest open air above you instead of taking the damage. It fails when no such spot lies within reach above you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -925,7 +925,7 @@ Rift leading Stealth makes the Silent Voidwalker.
 
 First slot. Cooldown: 16 s, 12 s, 8 s at levels 1, 2 and 3.
 
-A Phase Step blink leaves a Phantom Decoy where you stood, with no Smoke Pellet, and the mobs hunting you turn on it while you land somewhere else.
+Passive: each Phase Step blink (double jump to teleport where you look) leaves a decoy where you stood, a copy of you that nearby mobs attack instead of you until it fades. No Smoke Pellet is used.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -941,7 +941,7 @@ A Phase Step blink leaves a Phantom Decoy where you stood, with no Smoke Pellet,
 
 Second slot. No cooldown.
 
-While your Void Magnet is armed, a silent pulse reaching a little past it pulls nearby drops into your inventory without breaking Shadowmeld. From level 2, what you cannot carry goes into your ender chest.
+Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into your ender chest), a second pull with no sound or particles draws nearby drops into your inventory, reaching farther at higher levels. From level 2, what you cannot carry goes into your ender chest.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -958,7 +958,7 @@ While your Void Magnet is armed, a silent pulse reaching a little past it pulls 
 
 Third slot. No cooldown.
 
-When Void Skin blinks you away from a killing hit, you land in Shadowmeld, invisible and untargeted. Striking ends it.
+Passive: when Voidborn saves you from a killing hit (an ender pearl teleports you to a safe spot), you turn invisible for a few seconds and mobs cannot target you. Hitting anything ends it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -977,7 +977,7 @@ Rift leading Swords makes the Bladed Voidwalker.
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A blink that passes through creatures cuts each one with your held sword and starts a bleed.
+Passive: a Phase Step blink is a double jump to teleport where you look. When you blink with a sword in your main hand, each mob, or player where PvP is allowed, along the path takes a share of your sword's damage. Each also starts to bleed (small damage over a few seconds).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -996,7 +996,7 @@ A blink that passes through creatures cuts each one with your held sword and sta
 
 Second slot. No cooldown.
 
-Void Skin's escape blink leaves an after image where you stood, and it cuts the attacker once with your sword.
+Passive: when Voidborn saves you from a killing hit (an ender pearl teleports you to a safe spot) while you hold a sword, the attacker takes a cut for a share of your attack damage, if it was near where you stood.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1012,7 +1012,7 @@ Void Skin's escape blink leaves an after image where you stood, and it cuts the 
 
 Third slot. No cooldown.
 
-While your Void Magnet is armed, each pulse drags the creatures your sword has bled a step toward you.
+Passive: a mob you hit with a sword while it has Witherblade's Wither (your sword hits give Wither and a bleed) is marked. While you sneak with Pocket Realm's magnet, each marked mob that still has Wither is dragged a step toward you every second.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1033,7 +1033,7 @@ Rift leading Taming makes the Wild Voidwalker.
 
 First slot. No cooldown.
 
-A thrown ender pearl or a Rift Blink brings your nearest pets along, landing beside you.
+Passive: when you Phase Step blink (double jump to teleport where you look) or land an ender pearl, your nearest pets from where you left come with you and arrive beside you. Pets told to sit stay behind.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1050,7 +1050,7 @@ A thrown ender pearl or a Rift Blink brings your nearest pets along, landing bes
 
 Second slot. No cooldown.
 
-Sneak right-click one of your hurt pets with an empty hand and Inflated Pocket Dimension pulls a food it likes out of your ender chest and feeds it, healing it as Tame Regeneration does.
+Sneak and right-click one of your hurt pets with an empty hand to feed it a food it likes from your ender chest, which heals it. Wolves take meat, cats and ocelots fish, horses and llamas wheat, apples or hay, camels cactus and foxes berries. Needs Pocket Realm.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1065,7 +1065,7 @@ Sneak right-click one of your hurt pets with an empty hand and Inflated Pocket D
 
 Third slot. No cooldown.
 
-When Void Skin blinks you to safety, you land beside your nearest pet instead of a random safe spot.
+Passive: when Voidborn saves you from a killing hit (an ender pearl teleports you to a safe spot), you land beside your nearest pet instead, if one is close enough.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1084,7 +1084,7 @@ Rift leading TragOul makes the Sanguine Voidwalker.
 
 First slot. No cooldown.
 
-When you Rift Blink or land an ender pearl, your Skeletal Servants nearby come with you and arrive around you.
+Passive: when you Phase Step blink (double jump to teleport where you look) or land an ender pearl, your nearest skeleton servants (raised by Skeletal Servant or Deathless) from where you left come along and arrive around you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1100,7 +1100,7 @@ When you Rift Blink or land an ender pearl, your Skeletal Servants nearby come w
 
 Second slot. Cooldown: 2.5 s.
 
-With no bones in your inventory, Marrow Armor reaches into your ender chest for one.
+Passive: when a hit lands and you carry no bones, Deathless spends a bone from your ender chest to absorb part of it, as it would a bone from your inventory. That bone absorbs a share of the usual part, rising with level. Light hits do not spend one.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1116,7 +1116,7 @@ With no bones in your inventory, Marrow Armor reaches into your ender chest for 
 
 Third slot. No cooldown.
 
-Bone Harvest globes you leave behind are not lost. After a short while they go to your ender chest; right-click a banked globe to take its buff.
+Passive: Bone Harvest globes (blood or bone globes your kills can drop, giving a buff when picked up) that you leave lying for a few seconds go to your ender chest. Hold a banked globe in your main hand and right-click to take its buff.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1135,7 +1135,7 @@ Rift leading Unarmed makes the Iron-Fisted Voidwalker.
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A blink toward a mob close by ends right behind it, and your next punch within a second counts as a Sucker Punch.
+Passive: when you Phase Step blink (double jump to teleport where you look) while facing a mob close by, you land just behind it, facing it. Punch it with an empty main hand right after landing for bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1153,7 +1153,7 @@ A blink toward a mob close by ends right behind it, and your next punch within a
 
 Second slot. Cooldown: 8 s.
 
-With empty hands, a melee hit can pass through you as you phase a step aside.
+Passive: while both your hands are empty, a melee hit on you has a chance to miss as you teleport a step to the side. It fails when there is no safe spot beside you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1169,7 +1169,7 @@ With empty hands, a melee hit can pass through you as you phase a step aside.
 
 Third slot. No cooldown.
 
-Drops from mobs you kill with bare hands go straight into your ender chest, as your Void Magnet would send them.
+Passive: when you kill a mob with your bare hand, its drops go straight into your ender chest, up to a cap per kill, and the rest fall as usual. Needs Pocket Realm.
 
 | Key | Default | What it does |
 |---|---|---|

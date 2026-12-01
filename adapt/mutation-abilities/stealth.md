@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Stealth"
 description: "The abilities of every mutation Stealth leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -23,7 +23,7 @@ Stealth leading Agility makes the Fleet Shade.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-While you cling to a wall sneaking, mobs past close range cannot target you, whichever way they face. Letting go leaves a Shadow Decoy clinging to the wall.
+Passive: while you sneak in midair beside a wall, as when clinging with Skyrunner, you turn invisible and mobs cannot target you unless one watches you from close range. Letting go leaves a decoy (a copy of you that nearby mobs attack instead) on the wall for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -41,7 +41,7 @@ While you cling to a wall sneaking, mobs past close range cannot target you, whi
 
 Second slot. No cooldown.
 
-Item Snatch works while you sprint at full Wind Up, pulling drops along your path into your inventory without stopping to sneak.
+Passive: once you have sprinted for a few seconds without stopping, drops near you fly into your inventory as you run, the way Item Snatch pulls them while you sneak.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -59,7 +59,7 @@ Item Snatch works while you sprint at full Wind Up, pulling drops along your pat
 
 Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
 
-A hit landed while you are unseen, within 1 s of an air dash or of letting go of a wall, kills outright like Death Mark on mobs bigger than its health cap.
+Passive: with Death Mark, a melee hit on a mob that cannot see you, landed right after an air dash or a wall release, kills it outright. This works even if its max health is above Death Mark's cap (the most health a mob can have for Death Mark to kill it), up to a raised cap. Players and bosses never die this way.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -80,7 +80,7 @@ Stealth leading Architect makes the Stonewrought Shade.
 
 First slot. No cooldown.
 
-A Smoke Pellet cloud also raises a ring of tinted glass where it lands. Mobs outside cannot see in, and the glass drops nothing.
+Press sneak with gunpowder in either hand to throw a smoke cloud where you look, using one gunpowder: it blinds everything inside and hides players in it from mobs. A ring of tinted glass also rises around the cloud for a few seconds, blocking sight into it, and drops nothing if broken.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -97,7 +97,7 @@ A Smoke Pellet cloud also raises a ring of tinted glass where it lands. Mobs out
 
 Second slot. No cooldown.
 
-Traps Trap Sense outlines can be taken apart while you sneak, as Mason's Eraser takes back what you placed: the item comes back to you, with no sound.
+Passive: while you sneak, breaking a tripwire, pressure plate, sculk sensor, sculk shrieker or empty trapped chest takes it as an item without triggering it. Only a few traps count until you stand up and sneak again.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -112,7 +112,7 @@ Traps Trap Sense outlines can be taken apart while you sneak, as Mason's Eraser 
 
 Third slot. No cooldown.
 
-Ghost's Armor refills faster while you stand under a roof you built.
+Passive: while Umbral Form keeps you invisible (it turns you invisible while you sneak unseen) under a roof a player built, a second layer of bonus armor builds beside Umbral Form's, at a share of its rate and size. The next hit you take breaks both layers.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -132,7 +132,7 @@ Stealth leading Axes makes the Cleaving Shade.
 
 First slot. No cooldown.
 
-An unseen axe hit spreads its Assassinate damage to the creatures in the Cleave cone in front of you, not only the one you struck.
+Passive: a melee hit with an axe on a target that cannot see you (you sneak while it looks away, or you are invisible) also strikes up to a few other mobs in front of you for a share of its damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -150,7 +150,7 @@ An unseen axe hit spreads its Assassinate damage to the creatures in the Cleave 
 
 Second slot. Cooldown: 2 s, 1.5 s, 1 s at levels 1, 2 and 3.
 
-While you hold an axe, hunters that strike your Shadow Decoy take a Cleave hit back and Sunder stacks.
+Passive: while you hold an axe, each mob that strikes your decoy (the copy of you Phantom Decoy leaves) takes a hit back for a share of your attack damage and gets shred stacks, which lower its armor and armor toughness for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -169,7 +169,7 @@ While you hold an axe, hunters that strike your Shadow Decoy take a Cleave hit b
 
 Third slot. No cooldown.
 
-While Shadowmeld hides you, logs you chop with an axe do not break your veil, and the falling wood alerts no one.
+Passive: while Umbral Form keeps you invisible (it turns you invisible while you sneak unseen), chopping logs with an axe does not reveal you, and mobs near you that were hunting you lose track of you. Only a few logs count until you stand up and sneak again.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -189,7 +189,7 @@ Stealth leading Blocking makes the Shielded Shade.
 
 First slot. No cooldown.
 
-Your Shadow Decoy raises your shield. Arrows that hit it fly back at their shooters, and melee hits it takes build counter stacks that your next melee hit spends as extra damage.
+Passive: when a mob shoots your decoy (the copy of you Phantom Decoy leaves), the arrow is stopped and the shooter takes its damage, a few arrows per decoy. Melee hits on the decoy build counter stacks, and your next melee hit within a few seconds spends them all for extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -209,7 +209,7 @@ Your Shadow Decoy raises your shield. Arrows that hit it fly back at their shoot
 
 Second slot. No cooldown.
 
-A Smoke Pellet cloud you throw works as a Shield Wall for anyone behind it. Arrows that pass through the smoke lose most of their bite.
+Press sneak with gunpowder in either hand to throw a smoke cloud where you look, using one gunpowder: it blinds everything inside and hides players in it from mobs. While the cloud lasts, any projectile that passes through it deals much less damage to what it hits, your own included.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -225,7 +225,7 @@ A Smoke Pellet cloud you throw works as a Shield Wall for anyone behind it. Arro
 
 Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-The first hit you take while Shadowmeld hides you is turned aside as a Perfect Guard parry, with or without a shield. You are revealed after it.
+Passive: while Umbral Form keeps you invisible (it turns you invisible while you sneak unseen), the next hit a mob or player lands on you is blocked completely, with or without a shield. The block ends your invisibility.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -244,7 +244,7 @@ Stealth leading Brewing makes the Distilled Shade.
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-An unseen hit uses one harmful potion from your off hand on the target, at a longer duration. Poison, Weakness, Slowness and the Bottled brews all work.
+Passive: with a potion that has a harmful effect in your off hand, a melee hit on a target that cannot see you (you sneak while it looks away, or you are invisible) uses up the potion. The target gets its harmful effects for longer than the potion would.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -259,7 +259,7 @@ An unseen hit uses one harmful potion from your off hand on the target, at a lon
 
 Second slot. No cooldown.
 
-A Smoke Pellet thrown with a lingering potion in your other hand mixes the potion into the cloud. Mobs blinded inside also get its effect. One potion per throw.
+Press sneak with gunpowder in one hand and a lingering potion in the other to throw a smoke cloud where you look: it blinds everything inside and hides players in it from mobs. The potion is used up, and every mob in the cloud gets its effects for a share of their time. Players never do.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -275,7 +275,7 @@ A Smoke Pellet thrown with a lingering potion in your other hand mixes the potio
 
 Third slot. No cooldown.
 
-A crouched kill tops up the good potion effects you have active, up to the time each potion started with.
+Passive: each kill you make while sneaking adds a few seconds to each beneficial effect a potion gave you, whether you drank it, were splashed or stood in its cloud. An effect never runs longer than the potion first gave it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -294,7 +294,7 @@ Stealth leading Chronos makes the Timeless Shade.
 
 First slot. No cooldown.
 
-While Shadowmeld hides you, mobs near you move slower. At level 3 projectiles near you hang in the air until you break it.
+Passive: while Umbral Form keeps you invisible (it turns you invisible while you sneak unseen), mobs near you get Slowness. At level 3, projectiles that come near you also stop and hang in the air until you stand up or are revealed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -315,7 +315,7 @@ While Shadowmeld hides you, mobs near you move slower. At level 3 projectiles ne
 
 Second slot. No cooldown.
 
-Your Shadow Decoy walks back along the path you took in the last few seconds, as Rewind would replay it, so the hunters follow it away from you.
+Passive: each decoy you leave with Phantom Decoy (a copy of you that nearby mobs attack instead of you) walks back along the path you took over the last few seconds, leading the mobs chasing it away from you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -332,7 +332,7 @@ Your Shadow Decoy walks back along the path you took in the last few seconds, as
 
 Third slot. No cooldown.
 
-When a hit breaks your Ghost's Armor, Deja Vu takes that damage as already felt, so the next hits of that kind are reduced.
+Passive: when a hit breaks Umbral Form's armor layer (bonus armor it builds while you sneak unseen), your next few hits of that same damage type, such as arrows or falling, deal less damage to you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -352,7 +352,7 @@ Stealth leading Crafting makes the Forged Shade.
 
 First slot. No cooldown.
 
-An unseen hit can take apart the mob's held crossbow, axe or sword: part of its materials falls into your inventory, and the mob fights barehanded.
+Passive: a melee hit on a mob that cannot see you (you sneak while it looks away, or you are invisible) has a chance to take apart the sword, axe or crossbow it holds. The mob loses the weapon, and part of the materials it is made from go into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -368,7 +368,7 @@ An unseen hit can take apart the mob's held crossbow, axe or sword: part of its 
 
 Second slot. No cooldown.
 
-Item Snatch packs what it pulls in: when it brings your count of a compactable item to nine, it is turned into a block on the spot. Ingots and gems first, crops from level 2, everything Compactor knows at level 3.
+Passive: while you sneak, whenever your count of an ingot or gem rises to nine or more, as Item Snatch pulls drops in, each nine are packed into their block. From level 2 wheat, dried kelp and melon slices are packed too, and at level 3 also coal, redstone, raw ores, nuggets, slime balls and bone meal.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -385,7 +385,7 @@ Item Snatch packs what it pulls in: when it brings your count of a compactable i
 
 Third slot. No cooldown.
 
-An unseen hit on a pillager, vindicator or piglin can lift the pattern of its weapon. Your next craft of that weapon gives back part of its ingredients.
+Passive: a melee hit on a pillager, vindicator or piglin that cannot see you (you sneak while it looks away, or you are invisible) may copy the pattern of the sword, axe or crossbow it holds. The next time you craft that weapon, part of its materials come back to you. Patterns are lost when you log out.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -405,7 +405,7 @@ Stealth leading Discovery makes the Wayfaring Shade.
 
 First slot. No cooldown.
 
-While Shadowmeld hides you, chests and spawners around you glow for you through walls, and from level 2 creatures do too.
+Passive: while Umbral Form keeps you invisible (it turns you invisible while you sneak unseen), chests, barrels and spawners around you get an outline only you can see, through walls. From level 2, mobs around you glow for you too.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -424,7 +424,7 @@ While Shadowmeld hides you, chests and spawners around you glow for you through 
 
 Second slot. No cooldown.
 
-An unseen hit can lift a relic from the mob: a head, a pottery sherd or a trim template, worth Discovery XP through Relic Appraiser when you look it over. Once per mob.
+Passive: your first melee hit on each mob that cannot see you (you sneak while it looks away, or you are invisible) has a small chance to steal a relic: a pottery sherd, an armor trim template or a mob head. With Explorer's Luck you can appraise relics for skill XP.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -439,7 +439,7 @@ An unseen hit can lift a relic from the mob: a head, a pottery sherd or a trim t
 
 Third slot. No cooldown.
 
-Ghost's Armor refills faster underground, as World Armor reads the stone around you.
+Passive: while Umbral Form keeps you invisible (it turns you invisible while you sneak unseen) and you stand on stone underground, a second layer of bonus armor builds beside Umbral Form's, at a share of its rate and size. The next hit you take breaks both layers.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -460,7 +460,7 @@ Stealth leading Enchanting makes the Runic Shade.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-An unseen hit on a mob wearing or holding enchanted gear lifts its highest enchantment onto a book in your inventory, and the mob's item loses it. Once per mob.
+Passive: a melee hit on a mob that cannot see you (you sneak while it looks away, or you are invisible) takes the highest enchantment off its gear and gives it to you on an enchanted book. Each mob loses one enchantment at most, and at level 1 the book is one level lower.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -475,7 +475,7 @@ An unseen hit on a mob wearing or holding enchanted gear lifts its highest encha
 
 Second slot. Cooldown: 0.5 s.
 
-Mobs that strike your Shadow Decoy take the Thorns on your armor, and from level 2 Fire Aspect on your weapon sets them burning.
+Passive: each mob that strikes your decoy (the copy of you Phantom Decoy leaves) takes damage for the Thorns levels on your armor. From level 2, Fire Aspect on the weapon in your main hand also sets it on fire.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -494,7 +494,7 @@ Mobs that strike your Shadow Decoy take the Thorns on your armor, and from level
 
 Third slot. No cooldown.
 
-While you sneak, Item Snatch pulls enchanted books and enchanted gear first, and from farther away than other drops.
+Passive: while you sneak, enchanted gear and enchanted books near you fly into your inventory, from farther away than Item Snatch reaches for other drops.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -516,7 +516,7 @@ Stealth leading Excavation makes the Earthen Shade.
 
 First slot. No cooldown.
 
-Sneak with dirt, sand, gravel or other soft ground in hand and no gunpowder to throw it as a Smoke Pellet. The cloud is smaller but blinds longer.
+Press sneak holding dirt, sand, gravel or another soft ground block, and no gunpowder, to throw one block as a dust cloud where you look. Like a smoke cloud it hides players inside from mobs, and it is smaller but blinds everything inside for longer.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -533,7 +533,7 @@ Sneak with dirt, sand, gravel or other soft ground in hand and no gunpowder to t
 
 Second slot. No cooldown.
 
-Leave a Shadow Decoy with dirt, sand, gravel or other soft ground in your main hand and the decoy is packed from it, standing longer. The block is used up.
+Passive: when you leave a decoy with Phantom Decoy (a copy of you that nearby mobs attack instead of you) while holding dirt, sand, gravel or another soft ground block in your main hand, one block is used up and the decoy stands longer.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -548,7 +548,7 @@ Leave a Shadow Decoy with dirt, sand, gravel or other soft ground in your main h
 
 Third slot. No cooldown.
 
-While you sneak, Trap Sense also outlines the ore around you that Seismic Ping would find.
+Passive: while you sneak, ore blocks around you get an outline only you can see, through walls, renewed every few seconds while you stay crouched.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -570,7 +570,7 @@ Stealth leading Golemancy makes the Clockwork Shade.
 
 First slot. No cooldown.
 
-Your Shadow Decoy wraps your nearest golem instead of leaving a copy: hunters go for the golem, which takes less damage for a few seconds. The swap hands key trades places with it.
+Passive: when you leave a decoy with Phantom Decoy while one of your golems is nearby, the golem takes the decoy's place: mobs hunting you turn on it, and it takes less damage for a few seconds. While it stands in for you, press swap hands to trade places with it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -584,7 +584,7 @@ Your Shadow Decoy wraps your nearest golem instead of leaving a copy: hunters go
 
 Second slot. No cooldown.
 
-When your inventory is full, Item Snatch sends what it grabs to your nearest Gatherer golem, which takes it home.
+Passive: while you sneak with your inventory and hotbar full, drops near you are sent to your nearest Gatherer golem (a golem with a Gatherer Core, which collects items and carries them home) instead of staying on the ground.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -602,7 +602,7 @@ When your inventory is full, Item Snatch sends what it grabs to your nearest Gat
 
 Third slot. No cooldown.
 
-A creature busy fighting your golem stops watching you. After a moment it counts as unaware for Death Mark.
+Passive: with Death Mark, once a mob has been fighting one of your golems for a moment, your melee hits on it count as unseen for Death Mark (an unseen hit kills a mob under a health cap outright, or robs it), even while it faces you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -623,7 +623,7 @@ Stealth leading Herbalism makes the Verdant Shade.
 
 First slot. No cooldown.
 
-While you sneak in tall grass, crops or flowers, creatures that are not close cannot target you, even when they watch. From level 2 the cover also pulls crop drops to you and sows their seeds on empty farmland.
+Passive: while you sneak in tall grass, crops or flowers, you turn invisible and mobs cannot target you unless one watches you from close range. From level 2, crop drops near you fly into your inventory, and seeds, carrots and potatoes among them are planted on empty farmland beside you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -643,7 +643,7 @@ While you sneak in tall grass, crops or flowers, creatures that are not close ca
 
 Second slot. No cooldown.
 
-A Shadow Decoy left on farmland stands longer and pulses growth on the crops around it.
+Passive: a decoy you leave with Phantom Decoy while standing on farmland stands longer, and while it stands, crops on farmland around it grow a stage now and then.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -661,7 +661,7 @@ A Shadow Decoy left on farmland stands longer and pulses growth on the crops aro
 
 Third slot. No cooldown.
 
-A kill made while crouched among plants feeds you more, as Herbalist's Hippo does for a meal.
+Passive: each kill you make while sneaking in tall grass, crops or flowers fills your food bar by a few hunger points and some saturation.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -680,7 +680,7 @@ Stealth leading Hunter makes the Feral Shade.
 
 First slot. No cooldown.
 
-An unseen hit starts a Predator Focus ramp on the target part way up and opens a Blood Trail on it, so the chase after an ambush hits hard from the first swing.
+Passive: a melee hit on a target that cannot see you (you sneak while it looks away, or you are invisible) starts a damage ramp on it already part way up and makes it glow for a few seconds. Each further hit on it adds damage up to a cap, until you stop hitting it for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -699,7 +699,7 @@ An unseen hit starts a Predator Focus ramp on the target part way up and opens a
 
 Second slot. No cooldown.
 
-When a mob attacks your Shadow Decoy, you get Hunter's Strength as if the hit were yours, once per decoy.
+Passive: each decoy you leave with Phantom Decoy is a copy of you that mobs attack instead of you. With Blood Frenzy, the first time a mob strikes each one, you get a share of Blood Frenzy's attack damage bonus for a moment, as if the hit had landed on you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -716,7 +716,7 @@ When a mob attacks your Shadow Decoy, you get Hunter's Strength as if the hit we
 
 Third slot. No cooldown.
 
-A mob held in your Hunter's Snare cannot see you, so your first hit on it lands as an Assassinate.
+Passive: your first melee hit on a mob rooted by a Stalker's Trail snare (a trap that stops a mob in place) deals bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -737,7 +737,7 @@ Stealth leading Kinetics makes the Kinetic Shade.
 
 First slot. No cooldown.
 
-Dropping into a crouch out of a Surface Skate sprint keeps you sliding instead of braking. From level 2 mobs cannot target you while you slide crouched.
+Sneak right out of a sprint to keep sliding at a share of your sprint speed, instead of Surface Skate braking you to a halt. From level 2 you also turn invisible for a moment while you stay crouched in the slide, so mobs cannot target you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -755,7 +755,7 @@ Dropping into a crouch out of a Surface Skate sprint keeps you sliding instead o
 
 Second slot. No cooldown.
 
-A mob held by your Impale Pin can have its pockets picked as Cutpurse does, even if it has seen you. Once per mob.
+Passive: a melee hit on a mob pinned by Lancer (slowed by your spear hit) has a chance to steal items from its loot into your inventory, even if it can see you. Each mob can be robbed once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -773,7 +773,7 @@ A mob held by your Impale Pin can have its pockets picked as Cutpurse does, even
 
 Third slot. No cooldown.
 
-While your Ghost's Armor layer is full, you also hold knockback resistance, as Quake Guard braces you after a smash.
+Passive: while Umbral Form's armor layer (bonus armor it builds while you sneak unseen) is full, you resist knockback. The resistance goes as soon as the layer is no longer full.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -793,7 +793,7 @@ Stealth leading Nether makes the Infernal Shade.
 
 First slot. No cooldown.
 
-Smoke Pellet clouds in the Nether or near fire burn: mobs inside catch fire and go blind, and you get Fire Resistance while inside.
+Press sneak with gunpowder in either hand to throw a smoke cloud where you look, using one gunpowder: it blinds everything inside and hides players in it from mobs. In the Nether, or near fire or lava, the cloud also sets mobs inside on fire and gives you Fire Resistance while you stand in it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -811,7 +811,7 @@ Smoke Pellet clouds in the Nether or near fire burn: mobs inside catch fire and 
 
 Second slot. No cooldown.
 
-While you sneak, Item Snatch pulls drops out of lava and fire before they burn.
+Passive: while you sneak, drops near you that sit in lava or fire, or are already burning, fly into your inventory before they burn up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -828,7 +828,7 @@ While you sneak, Item Snatch pulls drops out of lava and fire before they burn.
 
 Third slot. No cooldown.
 
-A kill made while crouched also gives you Fire Resistance, as the Nether looks after its own.
+Passive: each mob or player you kill while sneaking gives you Fire Resistance for a few seconds. Kills made by your golems do not count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -847,7 +847,7 @@ Stealth leading Pickaxes makes the Deep Shade.
 
 First slot. No cooldown.
 
-Mine a trap that Trap Sense shows you, sneaking with a pickaxe, and it drops as an item without going off: tripwires and pressure plates, then empty trapped chests, then sculk sensors and shriekers.
+Sneak and break a tripwire, tripwire hook or pressure plate with a pickaxe to take it as an item without triggering it. From level 2 empty trapped chests work too, and at level 3 sculk sensors and sculk shriekers.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -863,7 +863,7 @@ Mine a trap that Trap Sense shows you, sneaking with a pickaxe, and it drops as 
 
 Second slot. No cooldown.
 
-Each ore you mine while crouched gives back a little hunger, as a crouched kill would.
+Passive: each ore block you break while sneaking gives you back part of a hunger point (half a drumstick), and the parts add up across ores.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -878,7 +878,7 @@ Each ore you mine while crouched gives back a little hunger, as a crouched kill 
 
 Third slot. Cooldown: 40 s, 30 s, 20 s at levels 1, 2 and 3.
 
-Crouch in a one by two gap you mined yourself in the last half minute and Shadowmeld takes you at once, with no wait.
+Sneak inside a one by two hole you mined yourself a short time ago, walled in on at least three sides, to turn invisible at once, so mobs cannot target you, for as long as you stay crouched in it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -900,7 +900,7 @@ Stealth leading Ranged makes the Far-Sighted Shade.
 
 First slot. No cooldown.
 
-Your Shadow Decoy shoots arrows from your inventory at the mobs it draws, as your own shots. Arrows it misses come back to you.
+Passive: while you carry arrows, a decoy you leave with Phantom Decoy shoots one of your arrows now and then at a mob attacking it, counted as your own shot. Arrows that hit no mob come back to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -918,7 +918,7 @@ Your Shadow Decoy shoots arrows from your inventory at the mobs it draws, as you
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-With gunpowder in your off hand, a fully drawn arrow bursts into a Smoke Pellet cloud where it lands, using one gunpowder.
+Shoot a fully drawn bow with gunpowder in your off hand, and the arrow bursts into a smoke cloud where it lands, using one gunpowder. The cloud blinds everything inside and hides players in it from mobs.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -931,7 +931,7 @@ With gunpowder in your off hand, a fully drawn arrow bursts into a Smoke Pellet 
 
 Third slot. No cooldown.
 
-While you sneak with a bow drawn, Stealth Vision outlines the mobs in front of you.
+Passive: while you sneak and draw a bow or crossbow, mobs in the direction you aim get an outline only you can see, through walls.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -949,7 +949,7 @@ Stealth leading Rift makes the Rifted Shade.
 
 First slot. No cooldown.
 
-Soon after a blink, right-click a creature that cannot see you with an empty hand to Shadow Step behind it without a Smoke Pellet, at your Shadow Step's range and cooldown. While no mob hunts you, Phase Step blinks leave no particles or sound.
+Right-click a mob that cannot see you (you sneak while it looks away, or you are invisible) with an empty hand soon after a Phase Step blink to Shadow Step behind it. This is Phantom Decoy's teleport, with no Smoke Pellet used, under Shadow Step's cooldown. Blinks you make while no mob nearby hunts you leave no particles or sound.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -965,7 +965,7 @@ Soon after a blink, right-click a creature that cannot see you with an empty han
 
 Second slot. No cooldown.
 
-Throw a plain pearl while your Shadow Decoy stands and the decoy goes where the pearl lands instead of you, as Ender Taglock sends a tagged mob. The hunters follow it. Once per decoy.
+Throw an ender pearl while your decoy (the copy of you Phantom Decoy leaves) stands, and the decoy teleports to where the pearl lands instead of you, taking the mobs chasing it along. It works once per decoy, and a pearl that lands too far from the decoy teleports you as normal.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -982,7 +982,7 @@ Throw a plain pearl while your Shadow Decoy stands and the decoy goes where the 
 
 Third slot. No cooldown.
 
-A kill landed by an unseen hit sends some of its drops straight into your ender chest.
+Passive: when a melee hit on a mob that cannot see you (you sneak while it looks away, or you are invisible) kills it, or it dies right after, a few of its drops go straight into your ender chest.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1003,7 +1003,7 @@ Stealth leading Seaborne makes the Tidal Shade.
 
 First slot. No cooldown.
 
-Sneaking in water hides you even from mobs looking at you. At level 3 guardians and drowned cannot target you at all while you stay down.
+Passive: while you sneak in water, you turn invisible and mobs near you cannot see or target you, even when they look at you. A mob watching from farther out still breaks the cover. From level 3, guardians and drowned never target you while you sneak in water.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1021,7 +1021,7 @@ Sneaking in water hides you even from mobs looking at you. At level 3 guardians 
 
 Second slot. No cooldown.
 
-A kill you make while crouched underwater gives back air as well as hunger.
+Passive: each kill you make while sneaking in water gives you back some air bubbles, so you can stay under longer.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1036,7 +1036,7 @@ A kill you make while crouched underwater gives back air as well as hunger.
 
 Third slot. No cooldown.
 
-A Shadow Decoy you leave in water draws guardian beams and drowned throws to itself, so you can swim past a monument wall.
+Passive: a decoy you leave with Phantom Decoy in water draws every guardian and drowned near it for a few seconds. They target the decoy instead of you, so their beams and tridents go at it while you swim past.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1053,7 +1053,7 @@ Stealth leading Swords makes the Bladed Shade.
 
 First slot. No cooldown.
 
-While you sneak and no other mob hunts you, a melee hit you take is partly parried and a free Shadow Step puts you behind the attacker, where your next hit on it is a Death Mark opening. Needs Shadow Step ready and room behind it. 15 s cooldown.
+Passive: when a mob or player hits you in melee while you sneak and no other mob hunts you, part of the hit is blocked and you Shadow Step behind the attacker (Phantom Decoy's teleport) with no Smoke Pellet used. With Death Mark, your next hit on it counts as unseen. It needs Shadow Step ready and has its own cooldown.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1070,7 +1070,7 @@ While you sneak and no other mob hunts you, a melee hit you take is partly parri
 
 Second slot. No cooldown.
 
-While you hold a sword, mobs that swing at your Shadow Decoy are cut back with a Bloody Blade bleed.
+Passive: while you hold a sword, each mob that strikes your decoy (the copy of you Phantom Decoy leaves) starts to bleed, taking damage over a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1087,7 +1087,7 @@ While you hold a sword, mobs that swing at your Shadow Decoy are cut back with a
 
 Third slot. No cooldown.
 
-A Lunge Strike started out of a sneak keeps Silent Step's cover through the lunge and reaches a little farther.
+Passive: a sword hit while sprinting, soon after you stop sneaking, pushes you a little farther forward, gives you extra reach for a moment and turns you invisible briefly.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1109,7 +1109,7 @@ Stealth leading Taming makes the Wild Shade.
 
 First slot. No cooldown.
 
-While you are invisible or sneaking unseen, your pets near you cannot be targeted either, and a pet's first bite on a mob that was not after it deals Assassinate damage.
+Passive: while you are invisible, or sneaking with no mob seeing you, mobs cannot target your pets near you. Each pet's first bite on a mob that is not targeting that pet deals bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1127,7 +1127,7 @@ While you are invisible or sneaking unseen, your pets near you cannot be targete
 
 Second slot. Cooldown: 1 s.
 
-With no decoy standing, press the swap hands key while sneaking to trade places with your nearest pet, as Decoy Swap does with a decoy.
+Sneak and press swap hands while you have no decoy standing to trade places with your nearest pet. The pet appears where you stood.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1142,7 +1142,7 @@ With no decoy standing, press the swap hands key while sneaking to trade places 
 
 Third slot. No cooldown.
 
-A kill you make while crouched feeds your pets too: the pets near you heal.
+Passive: each kill you make while sneaking heals every hurt pet near you by a little health.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1163,7 +1163,7 @@ Stealth leading TragOul makes the Sanguine Shade.
 
 First slot. No cooldown.
 
-A mob you kill with an unseen hit rises as a Skeletal Servant for a short time, no bones needed.
+Passive: when a melee hit on a mob that cannot see you (you sneak while it looks away, or you are invisible) kills it, or it dies right after, a Skeletal Servant (a skeleton that fights for you) rises where it fell for a while, with no bones needed. Only a few of these stand at once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1181,7 +1181,7 @@ A mob you kill with an unseen hit rises as a Skeletal Servant for a short time, 
 
 Second slot. No cooldown.
 
-A crouched kill also puts blood into your Crimson Tide reservoir.
+Passive: with Crimson Tide, each kill you make while sneaking stores some blood in its reservoir (spare health that Trag'oul abilities costing health spend first), up to the reservoir's size.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1196,7 +1196,7 @@ A crouched kill also puts blood into your Crimson Tide reservoir.
 
 Third slot. No cooldown.
 
-Poison or Wither spreads through a Smoke Pellet cloud: one mob inside carrying it passes it to every other mob in the cloud, once per pellet.
+Press sneak with gunpowder in either hand to throw a smoke cloud where you look, using one gunpowder: it blinds everything inside and hides players in it from mobs. The first time a mob inside has Poison or Wither, every other mob in the cloud gets the same effect for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1216,7 +1216,7 @@ Stealth leading Unarmed makes the Iron-Fisted Shade.
 
 First slot. No cooldown.
 
-An unseen bare hand hit is a chokehold: it strikes with Assassinate's multiplier on your Unarmed fist damage, and makes no sound, so Shadowmeld holds.
+Passive: a punch with an empty main hand on a target that cannot see you (you sneak while it looks away, or you are invisible) deals bonus damage based on your attack damage. If you were invisible and still sneak, your invisibility returns right after the hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1232,7 +1232,7 @@ An unseen bare hand hit is a chokehold: it strikes with Assassinate's multiplier
 
 Second slot. Cooldown: 2 s.
 
-While your hands are free, hunters that strike your Shadow Decoy take a share of your fist damage.
+Passive: while your main hand holds no tool, each mob that strikes your decoy (the copy of you Phantom Decoy leaves) takes a hit back for a share of your attack damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1247,7 +1247,7 @@ While your hands are free, hunters that strike your Shadow Decoy take a share of
 
 Third slot. No cooldown.
 
-A crouched bare hand kill gives both Umbral Recovery and Second Wind, and stretches any Invisibility you have.
+Passive: each melee kill you make while sneaking with an empty main hand restores some hunger and saturation and gives you a short Regeneration, as Second Wind does. It also adds a few seconds to any Invisibility you have, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|

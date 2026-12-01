@@ -23,7 +23,7 @@ Discovery leading Agility makes the Fleet Seeker.
 
 First slot. Cooldown: 20 s.
 
-A Cartographer Pulse sent while you are 10 or more blocks above the ground, from a wall latch or the top of a high jump, reaches farther and can mark more than one structure.
+Sneak and right-click with a compass while you are in the air high above the ground (gliding, falling or clinging to a wall) to send a long-range Cartographer Pulse. It marks up to several structures of different kinds with direction lines only you see and points your compass at the nearest.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -43,7 +43,7 @@ A Cartographer Pulse sent while you are 10 or more blocks above the ground, from
 
 Second slot. No cooldown.
 
-While you hang on a wall latch, Keen Eye outlines chests and spawners all around you, through the wall you cling to.
+Passive: while you cling to a wall with Skyrunner (sneak beside a wall in mid-air), chests and spawners all around you glow for you through blocks. The outlines refresh every second while you cling.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -60,7 +60,7 @@ While you hang on a wall latch, Keen Eye outlines chests and spawners all around
 
 Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-A fall that would drop you to Experimental Resistance's threshold rolls you out of it as a Roll Landing would, no sneak needed, paid in levels instead of food.
+Passive: when a fall would leave you at low health or kill you, you land in a roll that spends a few experience levels and takes away part of the fall damage. Without enough levels you take the full fall.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -82,7 +82,7 @@ Discovery leading Architect makes the Stonewrought Seeker.
 
 First slot. No cooldown.
 
-A Cartographer Pulse also draws a Chalk Line guide along the ground toward the structure it finds. From level 2, a block placed on the guide lays a road along it.
+Sneak and right-click with a compass to send a Cartographer Pulse: when it finds a structure, a line only you see is drawn along the ground toward it for a while. From level 2, placing a block on that line paves the next stretch of ground along it with the same block, taken from your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -101,7 +101,7 @@ A Cartographer Pulse also draws a Chalk Line guide along the ground toward the s
 
 Second slot. No cooldown.
 
-Experimental Resistance can take building blocks from your inventory in place of levels when it saves you.
+Passive: when Experimental Resistance saves you (it spends experience levels to soften a hit that would leave you at low health), it takes building blocks from your inventory instead of the levels, a set number per level. It pays this way only when you carry enough full solid blocks to cover the whole price.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -116,7 +116,7 @@ Experimental Resistance can take building blocks from your inventory in place of
 
 Third slot. Cooldown: 2 min, 90 s, 1 min at levels 1, 2 and 3.
 
-Finding a new biome or structure refills Magic Foundation's block budget and clears its cooldown, so you can bridge out over what you just found.
+Passive: the first time you enter a biome or structure type, Skyhook's floor (the temporary blocks that form under you while you sneak) gets its block budget refilled and its cooldown cleared.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -135,7 +135,7 @@ Discovery leading Axes makes the Cleaving Seeker.
 
 First slot. No cooldown.
 
-Sixth Sense also points at the nearest wood you have never felled. The first log you fell of a new wood pays an experience bounty and refills Bark Hide.
+Passive: your action bar names the nearest kind of tree around you whose logs you have never broken, with its direction and distance, and a short line points to it. The first log of each new kind you break with an axe gives you experience and refills Bark Hide's absorption hearts.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -156,7 +156,7 @@ Sixth Sense also points at the nearest wood you have never felled. The first log
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Keen Eye picks out the heart log of a tree you look at. Break that log with an axe and the whole tree comes down, without Timberfall.
+Hold an axe and look at a log: the bottom log of its trunk glows for you. Break that glowing log with an axe to bring down the rest of the tree's logs at once, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -174,7 +174,7 @@ Keen Eye picks out the heart log of a tree you look at. Break that log with an a
 
 Third slot. No cooldown.
 
-When Experimental Resistance saves you, it spends your Bark Hide stacks before your experience.
+Passive: when Experimental Resistance saves you (it spends experience levels to soften a hit that would leave you at low health), it spends your Bark Hide stacks first (the absorption hearts chopping logs gives you). Each stack covers a few levels of the price, and any rest is paid in levels.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -193,7 +193,7 @@ Discovery leading Blocking makes the Shielded Seeker.
 
 First slot. No cooldown.
 
-While Insight is on a creature, its next attack on you is parried as a Perfect Guard if you hold a shield, raised or not. Each parry pays experience.
+Passive: while you hold a shield in either hand, the next attack from the mob or player you look at, or just looked at, is parried: the hit is cancelled, the attacker is pushed back and you get a little experience. Each attacker can be parried only once in a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -212,7 +212,7 @@ While Insight is on a creature, its next attack on you is parried as a Perfect G
 
 Second slot. No cooldown.
 
-Skeletons, pillagers and other shooters drawing on you glow through walls. Raise your shield within a moment of the glow and their first arrow is turned back as Mirror Block would.
+Passive: skeletons, pillagers and other shooting mobs that target you glow red for you, even through walls. Raise a shield right after one starts glowing and keep it up, and its first shot at you flies back the way it came.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -230,7 +230,7 @@ Skeletons, pillagers and other shooters drawing on you glow through walls. Raise
 
 Third slot. No cooldown.
 
-When Experimental Resistance saves you with a shield in hand, it takes its price from the shield instead of your experience.
+Passive: when Experimental Resistance saves you (it spends experience levels to soften a hit that would leave you at low health), it takes durability from a shield in either hand instead of the levels. The shield needs enough durability left to pay, and an unbreakable shield never pays.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -249,7 +249,7 @@ Discovery leading Brewing makes the Distilled Seeker.
 
 First slot. No cooldown.
 
-Your first visit to a biome brews a potion suited to it into an empty bottle you carry: Fire Resistance in the Nether, Water Breathing at sea, Night Vision in deep caves, Swiftness on plains.
+Passive: the first time you enter a biome while carrying an empty glass bottle, one bottle becomes a potion suited to it. It is Fire Resistance in hot biomes and the Nether, Water Breathing by water, Night Vision underground, Speed in grasslands and Regeneration elsewhere. With Master Distiller it lasts longer.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -265,7 +265,7 @@ Your first visit to a biome brews a potion suited to it into an empty bottle you
 
 Second slot. No cooldown.
 
-Experimental Resistance drinks a healing or regeneration potion from your inventory when it saves you, and takes fewer levels for it.
+Passive: when Experimental Resistance saves you (it spends experience levels to soften a hit that would leave you at low health), it also drinks a healing or regeneration potion from your inventory and takes fewer levels. The potion heals you or gives you Regeneration and leaves an empty bottle.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -280,7 +280,7 @@ Experimental Resistance drinks a healing or regeneration potion from your invent
 
 Third slot. No cooldown.
 
-The first kill of a species for Field Notes can drop a brewing ingredient taken from it: spider eyes, slime balls, blaze powder, phantom membrane or ghast tears.
+Passive: your first kill of a kind of mob, while you have Explorer's Luck, has a chance to drop a brewing material from it, such as a spider eye, slime ball, magma cream, blaze powder, phantom membrane or ghast tear.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -299,7 +299,7 @@ Discovery leading Chronos makes the Timeless Seeker.
 
 First slot. No cooldown.
 
-The first visit to a biome or structure marks the spot. For a while, a clock click returns you there.
+Right-click with a clock to return to the spot where you first stood in your newest biome or structure type, while that mark lasts and you are within reach of it. Each new first visit moves the mark, and each mark takes you back once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -315,7 +315,7 @@ The first visit to a biome or structure marks the spot. For a while, a clock cli
 
 Second slot. No cooldown.
 
-Relic Appraiser also stores time in the Time in a Bottle you carry, more for rarer finds.
+Passive: when you appraise a relic (sneak and right-click with a music disc, mob head, armor trim template or pottery sherd), the first chrono bottle in your inventory also stores time, more for rarer relics.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -334,7 +334,7 @@ Relic Appraiser also stores time in the Time in a Bottle you carry, more for rar
 
 Third slot. Cooldown: 2 min, 90 s, 1 min at levels 1, 2 and 3.
 
-Click a clock while looking at a spawner and it stops spawning for a while.
+Right-click with a clock while looking at a spawner or trial spawner to stop it from spawning mobs for a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -354,7 +354,7 @@ Discovery leading Crafting makes the Forged Seeker.
 
 First slot. No cooldown.
 
-The first time you ever craft an item, the craft pays experience for each different material in the recipe. From level 2 it also gives a second result.
+Passive: the first time you craft each kind of item, you get experience for each different material that went into it. From level 2 you also get a second copy of the result.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -366,7 +366,7 @@ The first time you ever craft an item, the craft pays experience for each differ
 
 Second slot. No cooldown.
 
-A brush you crafted yourself works Archaeologist better: a finished suspicious block rolls its rewards more than once.
+Passive: brushes you craft are marked as yours. Each suspicious sand or gravel you finish brushing with one of them gets extra rolls for Archaeologist rewards, each with a chance of a common or a rare find.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -384,7 +384,7 @@ A brush you crafted yourself works Archaeologist better: a finished suspicious b
 
 Third slot. No cooldown.
 
-Gear you found in a structure chest can be appraised. Appraising it pays experience and breaks it down into its materials.
+Sneak and right-click while holding gear you found in a structure's loot chest to appraise it: it breaks into part of the materials it was crafted from and gives you experience. Only gear from chests whose loot rolled as you opened them counts, and damaged armor must be repaired first.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -400,7 +400,7 @@ Discovery leading Enchanting makes the Runic Seeker.
 
 First slot. No cooldown.
 
-The first time a structure chest's loot rolls as you open it, the enchantments on one enchanted book from the roll rise one level each, never past the vanilla maximum.
+Passive: when you open a structure chest whose loot is rolled as you open it, one enchanted book from that roll has some of its enchantments raised one level each, never past their normal maximum. More of them rise at higher levels.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -411,7 +411,7 @@ The first time a structure chest's loot rolls as you open it, the enchantments o
 
 Second slot. No cooldown.
 
-Brushing suspicious sand or gravel can uncover an enchanted book alongside Archaeologist's rewards.
+Passive: each suspicious sand or gravel you finish brushing has a chance to also give you an enchanted book.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -428,7 +428,7 @@ Brushing suspicious sand or gravel can uncover an enchanted book alongside Archa
 
 Third slot. No cooldown.
 
-An Insight look on a creature or player also lists the enchantments on its gear. You know what that armor is worth before you swing.
+Passive: look at a mob or player and your action bar lists the enchantments on its armor. From level 2 it also lists those on its held items, and at level 3 it shows their levels.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -447,7 +447,7 @@ Discovery leading Excavation makes the Earthen Seeker.
 
 First slot. No cooldown.
 
-Sixth Sense also tracks buried treasure chests and suspicious sand or gravel near you, with direction and distance on the action bar.
+Passive: your action bar names the nearest buried treasure or suspicious sand or gravel near you, with its direction and distance, and a short line points to it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -459,7 +459,7 @@ Sixth Sense also tracks buried treasure chests and suspicious sand or gravel nea
 
 Second slot. No cooldown.
 
-Brushing a suspicious block to the end also rolls Treasure Hunter's loot table, so a dig site gives both kinds of finds.
+Passive: each suspicious sand or gravel you finish brushing also has a chance to give you treasure from Gravekeeper's finds, such as flint, pottery sherds or an emerald.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -476,7 +476,7 @@ Brushing a suspicious block to the end also rolls Treasure Hunter's loot table, 
 
 Third slot. No cooldown.
 
-World Armor counts packed dirt, sand, gravel and clay around you as stone while you stand in a shaft you dug yourself.
+Passive: while you stand in a hole or shaft you dug yourself through dirt, sand, gravel or clay, those soft blocks around you count as stone for World Armor (bonus armor from hard blocks like stone around you).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -499,7 +499,7 @@ Discovery leading Golemancy makes the Clockwork Seeker.
 
 First slot. No cooldown.
 
-Your Field Notes damage bonus against each species applies to your golems' hits too. From level 2, a golem's first kill of a new species pays you its bounty.
+Passive: your golems' hits on a mob get a share of Explorer's Luck's banked damage against its kind (extra damage that grows with each kill of that kind). From level 2, a golem's kill of a kind you have never killed counts as your own kill for Explorer's Luck and pays you its first-kill skill XP.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -511,7 +511,7 @@ Your Field Notes damage bonus against each species applies to your golems' hits 
 
 Second slot. No cooldown.
 
-Your following golems share Trailblazer's reward: on a first visit to a biome or structure they are healed and sped up.
+Passive: the first time you enter a biome or structure type, your nearby golems that are following you are healed and get a burst of speed for a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -526,7 +526,7 @@ Your following golems share Trailblazer's reward: on a first visit to a biome or
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-Hold your Insight gaze on a hostile creature for a moment and your golems nearby go for it, as an Overseer attack signal would send them.
+Look at a hostile mob for a moment and your golems near you go after it for a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -548,7 +548,7 @@ Discovery leading Herbalism makes the Verdant Seeker.
 
 First slot. No cooldown.
 
-Your first visit to a biome hands you one of its native plants: a sapling, seeds or a flower. Keen Eye also outlines rare plants nearby: glow berries, cocoa, pitcher plants and spore blossoms.
+Passive: the first time you enter a biome you get one of its native plants, such as a sapling, cactus, kelp or seeds. Glow berries, cocoa, pitcher plants and spore blossoms near you also glow for you through blocks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -561,7 +561,7 @@ Your first visit to a biome hands you one of its native plants: a sapling, seeds
 
 Second slot. No cooldown.
 
-Brushing suspicious sand or gravel can turn up an old seed: torchflower seeds, a pitcher pod, or rarely a sniffer egg.
+Passive: each suspicious sand or gravel you finish brushing has a chance to give you torchflower seeds or a pitcher pod, and rarely a sniffer egg instead.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -577,7 +577,7 @@ Brushing suspicious sand or gravel can turn up an old seed: torchflower seeds, a
 
 Third slot. Cooldown: 20 s.
 
-A Cartographer Pulse with a sapling or seeds in your off hand points your compass to the nearest land around you where that plant grows wild.
+Sneak and right-click with a compass while holding a sapling, seeds or another wild plant in your off hand to point the compass at the nearest land where that plant grows wild, instead of a structure. A line only you see shows the way.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -598,7 +598,7 @@ Discovery leading Hunter makes the Feral Seeker.
 
 First slot. No cooldown.
 
-Hold an Insight look on a creature for 2 seconds to mark it. A marked creature leaves a Blood Trail from full health and takes more of your Field Notes bonus.
+Look at a mob, not a player, for a couple of seconds to mark it for a while. A marked mob leaves a red trail only you see, and Explorer's Luck's banked damage against its kind (extra damage that grows with each kill of that kind) counts for more on your hits.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -614,7 +614,7 @@ Hold an Insight look on a creature for 2 seconds to mark it. A marked creature l
 
 Second slot. No cooldown.
 
-World Armor rises for a few seconds after you take a hit, so a fight in stone tunnels gets harder to win against you.
+Passive: when you take a hit while World Armor is giving you armor (bonus armor from hard blocks like stone around you), you gain extra armor for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -626,7 +626,7 @@ World Armor rises for a few seconds after you take a hit, so a fight in stone tu
 
 Third slot. No cooldown.
 
-While Hunter's Luck is on you after a hit, Archaeologist's rare rewards come up more often.
+Passive: with Hunter's Luck, taking damage raises your luck for a while, at a hunger cost. While it is on you, each suspicious sand or gravel you finish brushing has an extra chance at one of Archaeologist's rare rewards. These are a diamond, an emerald, gold ingots or amethyst shards.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -646,7 +646,7 @@ Discovery leading Kinetics makes the Kinetic Seeker.
 
 First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-A Cartographer Pulse also launches you toward the structure it found, in a drifting hang like Terminal Toggle's until you land.
+Sneak and right-click with a compass to send a Cartographer Pulse: when it finds a structure, you are also launched toward it and drift down with lighter gravity until you land.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -665,7 +665,7 @@ A Cartographer Pulse also launches you toward the structure it found, in a drift
 
 Second slot. Cooldown: 10 s.
 
-At the top of a Moon Jump or Featherweight hop, Sixth Sense lists several structures around you for a few seconds, not only the nearest one.
+Passive: at the top of each jump while Featherweight is active (your higher, floating jumps), your action bar lists the nearest few structures around you with direction and distance for a few seconds, and a short line points to each.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -683,7 +683,7 @@ At the top of a Moon Jump or Featherweight hop, Sixth Sense lists several struct
 
 Third slot. No cooldown.
 
-Landing in a biome you have never visited costs you less fall damage, and gives you a burst of speed.
+Passive: when you land from a fall in a biome you have not discovered yet, part of the fall damage is taken away and you get a burst of speed for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -705,7 +705,7 @@ Discovery leading Nether makes the Infernal Seeker.
 
 First slot. No cooldown.
 
-In the Nether, Keen Eye also outlines ancient debris, gilded blackstone and chests through the rock around you, on a slow pulse.
+Passive: in the Nether, ancient debris, gilded blackstone, chests and spawners near you glow for you through rock. The scan repeats on a slow pulse.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -722,7 +722,7 @@ In the Nether, Keen Eye also outlines ancient debris, gilded blackstone and ches
 
 Second slot. No cooldown.
 
-World Armor counts basalt, blackstone and nether bricks as extra hard rock. Fortress halls and basalt deltas armor you more than deep stone.
+Passive: basalt, blackstone and nether bricks around you count as extra hard rock for World Armor (bonus armor from hard blocks like stone around you), so you get more armor in basalt deltas and fortresses.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -740,7 +740,7 @@ World Armor counts basalt, blackstone and nether bricks as extra hard rock. Fort
 
 Third slot. No cooldown.
 
-Look at a lava lake for a second and Insight draws the shortest crossing you can make with Lava Walker, with the food it will cost.
+Look at lava for a moment and a line only you see marks the shortest straight crossing of that pool. Your action bar shows its length in blocks and about how much food walking across it would cost.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -763,7 +763,7 @@ Discovery leading Pickaxes makes the Deep Seeker.
 
 First slot. No cooldown.
 
-Keen Eye's forward view outlines ore near you, one kind of ore for each amount of that ore you have mined.
+Passive: ore within a few blocks in front of you glows for you through stone, for each kind of ore you have mined enough of while you have this ability. Deepslate ores count with their stone kind.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -782,7 +782,7 @@ Keen Eye's forward view outlines ore near you, one kind of ore for each amount o
 
 Second slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-A Cartographer Pulse with ore, a raw drop or an ingot in your off hand points your compass at the nearest vein of that ore instead of a structure.
+Sneak and right-click with a compass while holding an ore, raw ore, ingot or gem in your off hand to point the compass at the nearest block of that ore instead of a structure. A line only you see shows the way, and your action bar shows the distance.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -799,7 +799,7 @@ A Cartographer Pulse with ore, a raw drop or an ingot in your off hand points yo
 
 Third slot. No cooldown.
 
-While you carry Stone Skin stacks, World Armor's bonus from the rock around you goes up.
+Passive: each Eternal Pick stack you carry (gained by mining natural blocks, fading when you stop) raises your World Armor (bonus armor from hard blocks like stone around you) by a share, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -822,7 +822,7 @@ Discovery leading Ranged makes the Far-Sighted Seeker.
 
 First slot. No cooldown.
 
-Look at a creature through Insight and it stays locked for a while. Your next arrow seeks it as a Heartseeker arrow does, with no draw lock, and at level 3 even behind cover.
+Look at a mob for a moment to lock onto it for a while, shown by a red ring. Your next arrow curves to it in flight, and from level 3 it does so even when the mob is behind cover.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -841,7 +841,7 @@ Look at a creature through Insight and it stays locked for a while. Your next ar
 
 Second slot. No cooldown.
 
-A Cartographer Pulse with a bow in your off hand also fires a burning flare arrow toward the structure and leaves a marker line pointing at it. It uses one arrow.
+Sneak and right-click with a compass while holding a bow or crossbow in your off hand: when the Cartographer Pulse finds a structure, it also fires a burning, glowing arrow toward it and leaves a red line only you see pointing there. Each flare uses one arrow.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -858,7 +858,7 @@ A Cartographer Pulse with a bow in your off hand also fires a burning flare arro
 
 Third slot. No cooldown.
 
-A bow kill from far away banks twice the Field Notes progress for that species, so a sniper learns a mob as fast as a brawler.
+Passive: a mob you kill with a shot from far away counts twice for Explorer's Luck, banking twice the extra damage against its kind.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -877,7 +877,7 @@ Discovery leading Rift makes the Rifted Seeker.
 
 First slot. No cooldown.
 
-Pick a structure kind with a sneaking left click of an ender eye, then throw the eye: it is used up and sets off toward the nearest structure of that kind.
+Sneak and left-click with an ender eye to choose a structure kind, then right-click with it to use the eye up and find the nearest structure of that kind. A particle trail points the way, your compass points to it and your action bar shows its distance.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -893,7 +893,7 @@ Pick a structure kind with a sneaking left click of an ender eye, then throw the
 
 Second slot. No cooldown.
 
-An ender pearl you throw maps where it lands: chests and spawners near the landing glow for you for a few seconds.
+Passive: when an ender pearl you throw lands, chests and spawners around the landing spot glow for you through blocks for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -910,7 +910,7 @@ An ender pearl you throw maps where it lands: chests and spawners near the landi
 
 Third slot. No cooldown.
 
-When Void Skin finds no safe spot nearby, it blinks you to the nearest structure you have found instead of world spawn.
+Passive: when Voidborn saves you from a killing blow (using an ender pearl) but finds no safe spot nearby and would send you to world spawn, you land on the nearest structure your Omniscience Atlas has recorded instead.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -930,7 +930,7 @@ Discovery leading Seaborne makes the Tidal Seeker.
 
 First slot. No cooldown.
 
-While you swim, Sixth Sense finds shipwrecks, ocean ruins, monuments and buried treasure farther away. From level 2, Keen Eye outlines chests through the water all around you.
+Passive: while you are in water, your action bar names the nearest shipwreck, ocean ruin, ocean monument or buried treasure with its direction and distance, and a short line points to it. From level 2, chests and spawners near you also glow for you through blocks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -947,7 +947,7 @@ While you swim, Sixth Sense finds shipwrecks, ocean ruins, monuments and buried 
 
 Second slot. No cooldown.
 
-Suspicious sand or gravel brushed while you are wet yields as if you brushed faster, and can give a nautilus shell or prismarine crystals.
+Passive: when you finish brushing suspicious sand or gravel while in water or rain, you get extra common archaeology finds such as brick, clay or flint. Each block also has a chance to give a nautilus shell or prismarine crystals.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -964,7 +964,7 @@ Suspicious sand or gravel brushed while you are wet yields as if you brushed fas
 
 Third slot. No cooldown.
 
-Better Mending repairs more per experience point while you are wet.
+Passive: while you are in water or rain, Better Mending (sneak and left-click with a damaged Mending item to repair it with experience points) repairs more durability per experience point.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -983,7 +983,7 @@ Discovery leading Stealth makes the Silent Seeker.
 
 First slot. No cooldown.
 
-An Insight look tells you whether a creature can see you. Study one while sneaking and it loses track of you.
+Look at a mob and your action bar shows whether it can see you. If it can, keep looking at it while you sneak for a moment: it loses track of you and cannot target you again for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1001,7 +1001,7 @@ An Insight look tells you whether a creature can see you. Study one while sneaki
 
 Second slot. No cooldown.
 
-Your Field Notes damage bonus for a species counts for more on hits that creature never saw coming.
+Passive: when you hit a mob that is not after you and has no line of sight to you, Explorer's Luck's banked damage against its kind (extra damage that grows with each kill of that kind) counts for more.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1016,7 +1016,7 @@ Your Field Notes damage bonus for a species counts for more on hits that creatur
 
 Third slot. No cooldown.
 
-When Experimental Resistance saves you, you drop into a smoke cloud like a Smoke Pellet's, and nearby mobs lose you.
+Passive: when Experimental Resistance saves you (it spends experience levels to soften a hit that would leave you at low health), a smoke cloud bursts around you for a few seconds. Inside it you turn invisible, mobs drop their aggression and cannot target you, and everything inside is blinded, you included.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1036,7 +1036,7 @@ Discovery leading Swords makes the Bladed Seeker.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Study a creature with Insight and your next sword hit on it lands as an Executioner's Edge finishing blow, whatever its health.
+Look at a mob or player for a few seconds until sparks burst over it. Your next sword hit on it deals extra damage, as Duelist's Verdict's bonus against low-health targets would, whatever its health.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1053,7 +1053,7 @@ Study a creature with Insight and your next sword hit on it lands as an Executio
 
 Second slot. No cooldown.
 
-When Experimental Resistance spends your levels to keep you alive, your next sword hit within a few seconds heals you for part of its damage.
+Passive: after Experimental Resistance saves you (it spends experience levels to soften a hit that would leave you at low health), your next sword hit within a few seconds heals you for a share of its damage. Only the first sword hit after the save counts.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1065,7 +1065,7 @@ When Experimental Resistance spends your levels to keep you alive, your next swo
 
 Third slot. No cooldown.
 
-World Armor's bonus counts for more while you fight one foe alone. In a stone corridor, one on one, you are hard to move.
+Passive: while exactly one hostile mob or player is near you, World Armor (bonus armor from hard blocks like stone around you) gives you more armor.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1088,7 +1088,7 @@ Discovery leading Taming makes the Wild Seeker.
 
 First slot. No cooldown.
 
-Your pets are your eyes: Keen Eye outlines chests and spawners near each of them. From level 2, a pet that enters a new biome or structure first earns you a Trailblazer reward.
+Passive: chests and spawners near your closest few pets glow for you through blocks. From level 2, when one of your pets is the first to reach a biome or structure type you have never visited, you get experience and a short burst of speed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1107,7 +1107,7 @@ Your pets are your eyes: Keen Eye outlines chests and spawners near each of them
 
 Second slot. No cooldown.
 
-Hold an Insight look on a wild animal for a moment before you feed it and Wild Empathy's instant tame is more likely to take.
+Look at an untamed animal for a moment, then feed it its taming food: Wild Empathy (a better chance to tame an animal) gets an extra chance to tame it at once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1120,7 +1120,7 @@ Hold an Insight look on a wild animal for a moment before you feed it and Wild E
 
 Third slot. No cooldown.
 
-Kills your pets make count toward your Field Notes, so the first kill bounty and the damage bank fill while your wolves do the work.
+Passive: when one of your pets kills a mob, it can count as your own kill for Explorer's Luck, banking extra damage against that kind of mob and paying its first-kill skill XP.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1139,7 +1139,7 @@ Discovery leading TragOul makes the Sanguine Seeker.
 
 First slot. No cooldown.
 
-When Experimental Resistance saves you, it pays from your Crimson Tide blood first. From level 2 it then takes bones, before any levels.
+Passive: Experimental Resistance spends experience levels to soften a hit that would leave you at low health. When it saves you, it pays first from Crimson Tide's blood reservoir (healing past full health that your hits store), then from level 2 with bones from your inventory. Only what is left costs levels.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1156,7 +1156,7 @@ When Experimental Resistance saves you, it pays from your Crimson Tide blood fir
 
 Second slot. No cooldown.
 
-Against species you have a Field Notes bonus on, Soul Siphon heals you more.
+Passive: when you hit a mob whose kind you have banked damage against with Explorer's Luck, Crimson Tide (all damage you deal heals you for a share) heals you extra, up to a limit each second.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1172,7 +1172,7 @@ Against species you have a Field Notes bonus on, Soul Siphon heals you more.
 
 Third slot. No cooldown.
 
-Each structure type you find for the first time raises a free Skeletal Servant beside you to walk in with you. It needs no bones.
+Passive: the first time you enter each kind of structure, a skeleton servant that fights for you rises beside you for a while. It costs no bones.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1187,7 +1187,7 @@ Discovery leading Unarmed makes the Iron-Fisted Seeker.
 
 First slot. No cooldown.
 
-World Armor's bonus also hardens your fists: each point of armor it gives adds bare hand damage, so punches deep underground hit hardest.
+Passive: while World Armor gives you armor (bonus armor from hard blocks like stone around you), your punches with an empty main hand deal extra damage for each point of it, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1203,7 +1203,7 @@ World Armor's bonus also hardens your fists: each point of armor it gives adds b
 
 Second slot. No cooldown.
 
-Your first bare hand hit on a species you have never killed finds its weak point: Pressure Point lands two steps at once.
+Passive: your first punch with an empty main hand on a mob of a kind you have no banked kill damage against gives it Slowness II and Weakness II for a few seconds. Each mob can be struck this way only once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1220,7 +1220,7 @@ Your first bare hand hit on a species you have never killed finds its weak point
 
 Third slot. No cooldown.
 
-You can brush suspicious sand and gravel with an empty hand, faster than a brush, and Archaeologist's rare find chance rises.
+Right-click suspicious sand or gravel with an empty hand to brush it, faster than with a brush. A block brushed clean this way gives you one Archaeologist reward, with a better chance of a rare one, but its own buried item is lost.
 
 | Key | Default | What it does |
 |---|---|---|

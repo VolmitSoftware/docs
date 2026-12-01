@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Enchanting"
 description: "The abilities of every mutation Enchanting leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -23,7 +23,7 @@ Enchanting leading Agility makes the Fleet Runesmith.
 
 First slot. No cooldown.
 
-Enchanting boots or leggings can stamp a landing roll on them. While worn, the stamp takes part of every fall, whatever you have learned.
+Passive: enchanting boots or leggings at an enchanting table may stamp them with a landing mark. Whoever wears a stamped piece takes less fall damage from then on, even a player without this ability. A piece is stamped only once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -39,7 +39,7 @@ Enchanting boots or leggings can stamp a landing roll on them. While worn, the s
 
 Second slot. No cooldown.
 
-Grinding the enchantments off boots banks them as air dashes, one per level removed. Sneak and swing in mid air to dash before they fade.
+Use a grindstone to remove the enchantments from boots and store them as air dashes, one per enchantment level removed. While in the air, sneak and left-click to dash forward where you look, using one dash. Stored dashes fade after a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -57,7 +57,7 @@ Grinding the enchantments off boots banks them as air dashes, one per level remo
 
 Third slot. No cooldown.
 
-An enchant that costs 3 levels or more leaves you light on your feet for a while: you jump higher and land softer.
+Passive: each enchant you make at an enchanting table gives you Jump Boost and cuts your fall damage for a while. Cheap offers with a small level requirement do not count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -79,7 +79,7 @@ Enchanting leading Architect makes the Stonewrought Runesmith.
 
 First slot. No cooldown.
 
-Click a Blast Protection or Unbreaking book onto a stack of building blocks. Blast Protection makes the placed blocks immune to explosions, and Unbreaking makes them slower for anyone else to mine.
+Pick up a book with Blast Protection or Unbreaking and click it onto a stack of blocks to ward it, using up the book. Blocks you place from a Blast Protection stack survive explosions, and anyone but you who starts mining an Unbreaking block gets Mining Fatigue for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -96,7 +96,7 @@ Click a Blast Protection or Unbreaking book onto a stack of building blocks. Bla
 
 Second slot. No cooldown.
 
-Laying blocks while an enchanted book sits in your off hand charges that book, as Echo of Knowledge does.
+Passive: while an enchanted book is in your off hand, every few blocks you place add a little charge to it. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -108,7 +108,7 @@ Laying blocks while an enchanted book sits in your off hand charges that book, a
 
 Third slot. No cooldown.
 
-Use an enchanted book on one of your Elevator blocks. Efficiency links it to an elevator farther away, and Feather Falling makes trips down land softly.
+Right-click an Elevator block while holding an enchanted book to use up the book. Efficiency links the elevator to another one farther above or below than it normally reaches, and Feather Falling removes the fall damage after you ride it down.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -128,7 +128,7 @@ Enchanting leading Axes makes the Cleaving Runesmith.
 
 First slot. No cooldown.
 
-Every log you chop charges the enchanted book in your off hand, as Echo of Knowledge does with experience.
+Passive: each log you break while holding an enchanted book in your off hand adds charge to the book. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -143,7 +143,7 @@ Every log you chop charges the enchanted book in your off hand, as Echo of Knowl
 
 Second slot. No cooldown.
 
-Sneak right-click an enchanting table to reroll its offers for logs when you are out of lapis.
+Sneak and right-click an enchanting table to roll it new offers, paid with logs from your inventory. It steps in only when you cannot pay for the lapis reroll (Fate Weaver or Offer Reroll), and the table then waits a few seconds before the next reroll.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -159,7 +159,7 @@ Sneak right-click an enchanting table to reroll its offers for logs when you are
 
 Third slot. No cooldown.
 
-With a book of two or more enchantments in your off hand, chopping a log with your axe splits single books off it.
+Hold a book of two or more enchantments in your off hand and right-click a log with an axe to split single-enchantment books off it into your inventory. The original book always keeps at least one enchantment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -178,7 +178,7 @@ Enchanting leading Blocking makes the Shielded Runesmith.
 
 First slot. No cooldown.
 
-Click Protection, Thorns and Sharpness books onto a shield. Protection and Thorns work while it is raised, and Sharpness adds to the hits you land with it in your off hand.
+Click a book with Protection, Thorns or Sharpness onto a shield to put those enchantments on it, using up the book (Thorns and Sharpness at higher levels). While the shield is raised, Protection cuts damage and Thorns hurts mobs that hit you. Sharpness adds to your melee hits while the shield is in your off hand.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -198,7 +198,7 @@ Click Protection, Thorns and Sharpness books onto a shield. Protection and Thorn
 
 Second slot. No cooldown.
 
-Hits you block with a shield while an enchanted book is in your main hand charge that book, as if you had picked up experience.
+Passive: each hit that lands on you while you hold up a shield in your off hand and an enchanted book in your main hand charges the book. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -214,7 +214,7 @@ Hits you block with a shield while an enchanted book is in your main hand charge
 
 Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-Sneak with an enchanted book in your off hand and no shield to raise it against one hit. Protection stored in the book makes the block stronger.
+Passive: while you sneak with an enchanted book in your off hand and no shield in your main hand, the book takes a share of the next hit from a mob or player. A book that stores Protection takes a larger share.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -235,7 +235,7 @@ Enchanting leading Brewing makes the Distilled Runesmith.
 
 First slot. No cooldown.
 
-Enchant an item with a potion in your off hand and the potion soaks into it. While you wear or hold the item you have that effect at level I, for a set time of use in total.
+Enchant an item at an enchanting table with a potion in your off hand to soak the potion's effect into the item, leaving an empty bottle. While you hold or wear the item you have that effect at level one, until its total time of use runs out.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -250,7 +250,7 @@ Enchant an item with a potion in your off hand and the potion soaks into it. Whi
 
 Second slot. No cooldown.
 
-Drinking a potion while an enchanted book is in your other hand charges the book, more for longer potions.
+Passive: drinking a potion while holding an enchanted book in your other hand charges the book, more for potions with longer effects. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -266,7 +266,7 @@ Drinking a potion while an enchanted book is in your other hand charges the book
 
 Third slot. No cooldown.
 
-A mob you kill under potion effects pays bonus experience for each effect and may drop a matching splash potion.
+Passive: a mob you kill while it has potion effects drops extra experience for each effect and may also drop a splash potion of one of them.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -283,7 +283,7 @@ Enchanting leading Chronos makes the Timeless Runesmith.
 
 First slot. No cooldown.
 
-Enchanted books you carry age like wine: time in your inventory slowly adds Echo of Knowledge charge.
+Passive: every so often, each enchanted book in your inventory gains a little charge. When a book's charge fills, one of its enchantments rises a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -299,7 +299,7 @@ Enchanted books you carry age like wine: time in your inventory slowly adds Echo
 
 Second slot. No cooldown.
 
-Sneak right-click an enchanting table with a Time in a Bottle in your off hand to roll new offers for bottled time.
+Sneak and right-click an enchanting table with a chrono bottle (Time in a Bottle) in your off hand to roll it new offers, paid with time stored in the bottle. It steps in when the lapis reroll does not go through, even while that reroll is cooling down.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -315,7 +315,7 @@ Sneak right-click an enchanting table with a Time in a Bottle in your off hand t
 
 Third slot. No cooldown.
 
-Each enchant you commit pours time into the Time in a Bottle you carry.
+Passive: each enchant you make at an enchanting table adds stored time to the first chrono bottle (Time in a Bottle) in your inventory, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -331,7 +331,7 @@ Enchanting leading Crafting makes the Forged Runesmith.
 
 First slot. No cooldown.
 
-With a Runed Book in your main hand and Masterwork gear in your off hand, right-click to press its Masterwork bonus into the book; right-click with the full book and gear that has no bonus to set it there. One bonus per item.
+Craft the Runed Book, hold it in your main hand with masterwork gear from Grand Artisan in your off hand, and right-click to move the gear's bonus durability into the book, keeping a share of it. Right-click with the filled book and gear that has no bonus to set the bonus there, using up the book.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -343,7 +343,7 @@ With a Runed Book in your main hand and Masterwork gear in your off hand, right-
 
 Second slot. No cooldown.
 
-Enchanting table offers on Masterwork gear gain extra bookshelf power.
+Passive: when you enchant gear that has a masterwork bonus (rolled by Grand Artisan when you craft it), the enchanting table's offers come out as if more bookshelves stood around it, higher in level and in cost.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -358,7 +358,7 @@ Enchanting table offers on Masterwork gear gain extra bookshelf power.
 
 Third slot. No cooldown.
 
-Sneak while a transfer moves the last enchantment off a donor, and the bare donor breaks down into part of its main crafting ingredient, as Deconstruction returns it.
+Sneak while using Arcane Hand to move the last enchantment off a piece of gear (right-click it onto other gear), and the stripped piece breaks down into a share of the materials it was crafted from, which go to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -373,7 +373,7 @@ Enchanting leading Discovery makes the Wayfaring Runesmith.
 
 First slot. No cooldown.
 
-An enchanting table near a structure can offer its treasure enchantment: Swift Sneak by an ancient city, Soul Speed by a bastion, Frost Walker by an igloo or Mending by a stronghold.
+Passive: an enchanting table near an ancient city, bastion remnant, igloo or stronghold may turn some offers into that structure's treasure enchantment at level one, Swift Sneak, Soul Speed, Frost Walker or Mending in that order. Taking such an offer puts that enchantment on the item.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -389,7 +389,7 @@ An enchanting table near a structure can offer its treasure enchantment: Swift S
 
 Second slot. No cooldown.
 
-Gear you find in a structure chest always gives up its enchantments as books at the grindstone.
+Passive: enchanted gear in a structure chest whose loot you open first is marked as found. Grinding a found piece at a grindstone also gives you some of its enchantments as books, the highest ones first at this ability's top level.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -405,7 +405,7 @@ Gear you find in a structure chest always gives up its enchantments as books at 
 
 Third slot. No cooldown.
 
-Click a treasure book such as Mending, Frost Walker or Soul Speed onto a compass, and using the compass points it at the nearest structure that holds that enchantment.
+Pick up a book with Mending, Frost Walker, Soul Speed or Swift Sneak and click it onto a compass to charge it, using up the book. Right-click with the compass to point it at the nearest stronghold, igloo, bastion remnant or ancient city matching that enchantment and show the distance, using one charge.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -421,7 +421,7 @@ Enchanting leading Excavation makes the Earthen Runesmith.
 
 First slot. No cooldown.
 
-Earthen digs can open a grave whose mob wears one enchanted piece. Killing it pays more experience and can siphon that enchantment into a book.
+Passive: digging dirt, grass, podzol or similar soil with a shovel can open a grave that raises a zombie or skeleton against you, at most once every few seconds. The mob wears one enchanted piece, and killing it gives extra experience and may drop that enchantment as a book.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -437,7 +437,7 @@ Earthen digs can open a grave whose mob wears one enchanted piece. Killing it pa
 
 Second slot. No cooldown.
 
-Clicking an enchanted book onto an OMNI tool enchants the tools inside it too, not only the one showing.
+Pick up an enchanted book and click it onto your omni-tool (several tools merged into one by Omni-Tool) to enchant the tool showing and the tools stored inside it. Each tool takes only the enchantments it can hold, up to a number of tools, and the book is used up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -452,7 +452,7 @@ Clicking an enchanted book onto an OMNI tool enchants the tools inside it too, n
 
 Third slot. No cooldown.
 
-Sneak right-click an enchanting table to reroll its offers for clay balls or mud instead of lapis.
+Sneak and right-click an enchanting table to roll it new offers, paid with clay balls or mud from your inventory. It steps in only when you cannot pay for the lapis reroll (Fate Weaver or Offer Reroll), and the table then waits a few seconds before the next reroll.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -468,7 +468,7 @@ Enchanting leading Golemancy makes the Clockwork Runesmith.
 
 First slot. No cooldown.
 
-Use an enchanted book on your golem to write it onto the golem. Sharpness adds attack, Protection cuts the damage it takes and Efficiency speeds its work.
+Right-click a golem you built with Golemancy while holding an enchanted book to write the book's Sharpness, Protection or Efficiency onto it, using up the book. Sharpness adds to its attack damage, Protection cuts the damage it takes and Efficiency makes it work faster.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -488,7 +488,7 @@ Use an enchanted book on your golem to write it onto the golem. Sharpness adds a
 
 Second slot. No cooldown.
 
-Mobs in enchanted gear that your golems kill pay you part of the experience Arcane Siphon would.
+Passive: when one of your golems kills a mob that wears or holds enchanted gear, you receive experience points, more for each different enchantment on that gear. You do not need to be near the kill.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -500,7 +500,7 @@ Mobs in enchanted gear that your golems kill pay you part of the experience Arca
 
 Third slot. No cooldown.
 
-Click your golem with a cursed item to move the curses onto the golem. A cursed golem hits harder but takes more damage.
+Right-click a golem you built with Golemancy while holding a cursed item to move its curses onto the golem, leaving the item clean. Each curse the golem carries adds to its attack damage but makes it take more damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -517,7 +517,7 @@ Enchanting leading Herbalism makes the Verdant Runesmith.
 
 First slot. No cooldown.
 
-Flowers, azaleas and spore blossoms close to your enchanting table count as bookshelves, so a garden can stand in for a library.
+Passive: flowers, azaleas and spore blossoms close to an enchanting table you use count as bookshelves, every couple of plants as one, up to a cap. Its offers come out higher in level and in cost.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -534,7 +534,7 @@ Flowers, azaleas and spore blossoms close to your enchanting table count as book
 
 Second slot. No cooldown.
 
-Click a Fortune book onto a stack of seeds and the crops grown from them drop as if harvested with Fortune. The book is used up.
+Pick up a book with Fortune and click it onto a stack of seeds, carrots, potatoes or nether wart to mark the stack, using up the book. Crops you plant from it drop extra items the first time you harvest them, as if broken with Fortune. A melon or pumpkin keeps the Fortune of the stem it grew from.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -550,7 +550,7 @@ Click a Fortune book onto a stack of seeds and the crops grown from them drop as
 
 Third slot. No cooldown.
 
-An enchanted hoe in your hand ages the crops around you, one stage for every two levels of Efficiency and Fortune it carries.
+Passive: while you hold a hoe with Efficiency or Fortune in your main hand, crops around you keep growing, a few random spots at a time. Each spot gains one growth stage for every two levels of Efficiency and Fortune on the hoe, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -571,7 +571,7 @@ Enchanting leading Hunter makes the Feral Runesmith.
 
 First slot. No cooldown.
 
-Enchant a weapon with a Trophy Skinner head in your off hand and it keeps a bane for that kind of mob: extra damage to it from then on. The head is used up, and a weapon holds one bane.
+Enchant a melee weapon at an enchanting table while holding a zombie, skeleton, wither skeleton, creeper or piglin head in your off hand. One head is used up and the weapon gets a bane: it deals extra damage to that kind of mob from then on. A weapon holds one bane.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -586,7 +586,7 @@ Enchant a weapon with a Trophy Skinner head in your off hand and it keeps a bane
 
 Second slot. No cooldown.
 
-Sneak right-click an enchanting table to reroll its offers for Trophy Skinner materials instead of lapis.
+Sneak and right-click an enchanting table to roll it new offers, paid with mob drops from your inventory: gunpowder, bones, rotten flesh, string, blaze powder, ender pearls, redstone, porkchops or leather. It steps in only when you cannot pay for the lapis reroll, and the table then waits a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -602,7 +602,7 @@ Sneak right-click an enchanting table to reroll its offers for Trophy Skinner ma
 
 Third slot. No cooldown.
 
-Each hit you land in a row on a mob in enchanted gear raises the chance its death siphons one of those enchantments into a book.
+Passive: each hit you land on the same mob wearing or holding enchanted gear adds a focus stack, and stacks reset when you switch targets or stop hitting for a few seconds. When you kill it, each stack raises the chance it drops one of its gear's enchantments as a book.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -623,7 +623,7 @@ Enchanting leading Kinetics makes the Kinetic Runesmith.
 
 First slot. No cooldown.
 
-Click a Feather Falling book onto a mace to make it Density, or a Knockback book to make it Wind Burst, level for level.
+Pick up a book with Feather Falling or Knockback and click it onto a mace to put Density or Wind Burst on the mace at the same level, using up the book. At higher levels these can go past their usual maximum level.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -634,14 +634,14 @@ Click a Feather Falling book onto a mace to make it Density, or a Knockback book
 
 Second slot. No cooldown.
 
-Experience from mobs your mace smash kills charges the enchanted book in your off hand at a higher rate.
+Passive: when a mob you hit with a mace smash attack (a hit while falling) dies soon after, its experience also charges the enchanted book in your off hand. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chargePerExperience` | `2` | Charge each point of the kill's experience gives before the level multiplier; 120 charge raises one enchantment a level. |
 | `multiplierByLevel` | `2, 3, 4` | Multiplier on smash kill charge at levels 1, 2 and 3. |
-| `windowMillis` | `2000` | Milliseconds after a smash in which the kill still counts. |
+| `windowMillis` | `2000` | Milliseconds between a smash and the kill for the kill to count. |
 
 ### Featherbound Boots
 
@@ -651,7 +651,7 @@ Experience from mobs your mace smash kills charges the enchanted book in your of
 
 Third slot. No cooldown.
 
-When a mace smash misses and you land hard, the Feather Falling on your boots counts for more.
+Passive: while you hold a mace, the Feather Falling on your boots cuts more of your fall damage than it normally would.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -668,7 +668,7 @@ Enchanting leading Nether makes the Infernal Runesmith.
 
 First slot. No cooldown.
 
-Nether bricks and blackstone around your enchanting table power it like bookshelves, and its offers lean toward Fire Aspect, Flame and Fire Protection.
+Passive: nether bricks and blackstone close to an enchanting table you use count as bookshelves. With any around, its offers also tend to turn into Fire Aspect, Flame or Fire Protection when the item can take them, and at the top level these can go past their usual maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -687,7 +687,7 @@ Nether bricks and blackstone around your enchanting table power it like bookshel
 
 Second slot. No cooldown.
 
-Items you have Soul Linked that drop near you never burn in lava or fire.
+Passive: when an item linked by Soulforged or Soul Link (sneak and right-click an anvil holding it) drops near you, it cannot be destroyed, so lava, fire and explosions leave it alone.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -703,7 +703,7 @@ Items you have Soul Linked that drop near you never burn in lava or fire.
 
 Third slot. No cooldown.
 
-Experience you gain in the Nether charges the enchanted book in your main hand, faster at higher levels.
+Passive: experience you collect in the Nether also charges the enchanted book in your main hand. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -723,7 +723,7 @@ Enchanting leading Pickaxes makes the Deep Runesmith.
 
 First slot. No cooldown.
 
-Experience from ore you mine charges the enchanted book in your off hand, as Echo of Knowledge does.
+Passive: when you mine ore that drops experience while holding an enchanted book in your off hand, the book gains charge from it, and the orbs still drop. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -735,7 +735,7 @@ Experience from ore you mine charges the enchanted book in your off hand, as Ech
 
 Second slot. No cooldown.
 
-When a pickaxe breaks for good, one of its enchantments can be saved as a book that drops at your feet.
+Passive: when one of your enchanted pickaxes breaks from wear, it may leave one of its enchantments, picked at random and never a curse, as an enchanted book at your feet. Eternal Pick keeps pickaxes from breaking, so the two do not combine.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -746,7 +746,7 @@ When a pickaxe breaks for good, one of its enchantments can be saved as a book t
 
 Third slot. No cooldown.
 
-Lapis you mine yourself pays twice: each enchant you pay at the table hands some of it back.
+Passive: lapis lazuli you mine from ore is counted. Each enchant you make at an enchanting table hands back some of the lapis it used, drawn from that count, until the mined lapis is spent.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -766,7 +766,7 @@ Enchanting leading Ranged makes the Far-Sighted Runesmith.
 
 First slot. No cooldown.
 
-The enchanted book in your off hand lends its enchantments to your bow shots: Sharpness as Power, Fire Aspect as Flame, Knockback as Punch, and Looting adds drops.
+Passive: while an enchanted book is in your off hand, your bow and crossbow shots borrow its weapon enchantments. Sharpness adds damage like Power, Fire Aspect sets the target on fire, Knockback pushes it back and Looting may add extra drops. The book is not used up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -782,7 +782,7 @@ The enchanted book in your off hand lends its enchantments to your bow shots: Sh
 
 Second slot. No cooldown.
 
-Experience from a long range bow kill goes to your bow's Mending first and repairs more.
+Passive: when your shot kills a mob far from you while you hold a damaged bow or crossbow with Mending, the kill's experience repairs that weapon first, at a better rate than vanilla Mending. Only what is left over drops as orbs.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -799,7 +799,7 @@ Experience from a long range bow kill goes to your bow's Mending first and repai
 
 Third slot. No cooldown.
 
-Experience from your bow kills flies straight to you, and each orb adds damage to your next shot.
+Passive: when your shot kills a mob, its experience comes straight to you instead of dropping, and every few points of it store an orb of bonus damage for your next shot, up to a cap. Your next bow or crossbow shot spends all stored orbs, hit or miss.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -816,7 +816,7 @@ Enchanting leading Rift makes the Rifted Runesmith.
 
 First slot. No cooldown.
 
-Enchanted books kept in your ender chest add bookshelf power at any enchanting table you use.
+Passive: enchanted books stored in your ender chest count as bookshelves around any enchanting table you use, every couple of books as one, up to a cap. Its offers come out higher in level and in cost.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -828,7 +828,7 @@ Enchanted books kept in your ender chest add bookshelf power at any enchanting t
 
 Second slot. Cooldown: 30 min, 20 min, 15 min at levels 1, 2 and 3.
 
-Items you marked with Soul Link go into your ender chest when you die instead of dropping. Only so many are saved, and only now and then.
+Passive: when you die, items you have linked with Soulforged or Soul Link (sneak and right-click an anvil holding the item), earlier links included, go into free slots of your ender chest instead of dropping. This comes before the usual return on respawn, so it costs no experience levels.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -843,7 +843,7 @@ Items you marked with Soul Link go into your ender chest when you die instead of
 
 Third slot. No cooldown.
 
-Click a Feather Falling book onto your ender pearls and they land you without damage. A Punch book instead knocks back mobs where you land.
+Pick up a book with Feather Falling or Punch and click it onto a stack of ender pearls to ink them, using up the book. Pearls inked with Feather Falling land you without the usual pearl damage, and pearls inked with Punch knock mobs away from where they land.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -861,7 +861,7 @@ Enchanting leading Seaborne makes the Tidal Runesmith.
 
 First slot. No cooldown.
 
-An enchanting table under water counts prismarine, sea lanterns and conduits as bookshelves, and its offers lean toward Respiration, Depth Strider, Riptide, Loyalty, Luck of the Sea and Lure.
+Passive: an enchanting table with water right above it counts nearby prismarine, sea lanterns and conduits as bookshelves. Its offers also tend to turn into water enchantments that fit the item: Respiration, Depth Strider, Riptide, Loyalty, Luck of the Sea or Lure.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -875,7 +875,7 @@ An enchanting table under water counts prismarine, sea lanterns and conduits as 
 
 Second slot. No cooldown.
 
-Experience from fishing charges the enchanted book in your hand more than other experience.
+Passive: when you reel in a catch while holding an enchanted book in your other hand, the catch's experience also charges the book. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -891,7 +891,7 @@ Experience from fishing charges the enchanted book in your hand more than other 
 
 Third slot. No cooldown.
 
-Under water, right-clicking a trident in an anvil can put Riptide and Loyalty on it together, or Riptide and Channeling from the second level, at a higher cost.
+While standing in water with an anvil open, put a trident with Loyalty in the left slot and an item with Riptide in the right, then right-click the trident to move Riptide onto it, for experience levels. It works the other way round too, and at higher levels Riptide also joins Channeling.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -908,7 +908,7 @@ Enchanting leading Stealth makes the Silent Runesmith.
 
 First slot. No cooldown.
 
-Enchanting leggings while sneaking always offers Swift Sneak. Each Swift Sneak level you wear adds to your sneaking speed.
+Enchant leggings at an enchanting table while sneaking, and the top offer becomes Swift Sneak, at a higher level the more the offer costs. While you wear leggings with Swift Sneak, each of its levels also makes you sneak faster.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -919,7 +919,7 @@ Enchanting leggings while sneaking always offers Swift Sneak. Each Swift Sneak l
 
 Second slot. No cooldown.
 
-Experience you collect while Shadowmeld or Umbral Form's veil hides you charges the enchanted book in your off hand at a higher rate.
+Passive: experience you collect while Umbral Form or Shadowmeld hides you (sneaking out of sight) also charges the enchanted book in your off hand. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -931,7 +931,7 @@ Experience you collect while Shadowmeld or Umbral Form's veil hides you charges 
 
 Third slot. No cooldown.
 
-A mob that finds you and hits you while you are hidden takes your Thorns at extra strength and goes blind for a moment.
+Passive: when a mob hits you in melee while Umbral Form or Shadowmeld hides you, it takes extra thorns damage for each Thorns level on your armor and goes blind for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -952,7 +952,7 @@ Enchanting leading Swords makes the Bladed Runesmith.
 
 First slot. No cooldown.
 
-Sword kills charge the enchanted book in your off hand, as Echo of Knowledge does, by the victim's maximum health.
+Passive: when you kill a mob with a sword while holding an enchanted book in your off hand, the book gains charge, more for mobs with more maximum health. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -963,7 +963,7 @@ Sword kills charge the enchanted book in your off hand, as Echo of Knowledge doe
 
 Second slot. No cooldown.
 
-Anvil work on a sword with Heirloom Edge costs fewer levels.
+Passive: anvil work on a sword that has banked damage from Heirloom Edge (a named sword that grows stronger with kills) costs fewer experience levels.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -978,7 +978,7 @@ Anvil work on a sword with Heirloom Edge costs fewer levels.
 
 Third slot. No cooldown.
 
-Fighting a single enemy, you read the enchantments on its gear, and your sword ignores some of its Protection.
+Passive: when you hit a target with a sword while it is the only hostile mob or player near you, your action bar lists the enchantments on its gear, and your hit ignores some of its armor's Protection.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1000,7 +1000,7 @@ Enchanting leading Taming makes the Wild Runesmith.
 
 First slot. No cooldown.
 
-Use an enchanted book on your pet to bind it. Protection cuts damage it takes, Sharpness adds bite damage and Thorns hurts what attacks it.
+Right-click your pet with an enchanted book in hand to bind the book's Protection, Sharpness and Thorns into its collar. Protection cuts the damage the pet takes, Sharpness adds to its attacks and Thorns hurts whatever attacks it. The whole book is used up, other enchantments included.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1015,7 +1015,7 @@ Use an enchanted book on your pet to bind it. Protection cuts damage it takes, S
 
 Second slot. No cooldown.
 
-Your cat sitting within 3 blocks of an enchanting table adds bookshelf power to its offers.
+Passive: while a cat you tamed sits near an enchanting table you use, the table's offers come out as if more bookshelves stood around it, higher in level and in cost.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1031,7 +1031,7 @@ Your cat sitting within 3 blocks of an enchanting table adds bookshelf power to 
 
 Third slot. No cooldown.
 
-Experience from breeding your animals charges the enchanted book in your hand at a higher rate.
+Passive: when you breed two animals while holding an enchanted book in either hand, the breeding experience also charges the book. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1051,7 +1051,7 @@ Enchanting leading TragOul makes the Sanguine Runesmith.
 
 First slot. No cooldown.
 
-The levels an enchant takes are paid in health instead, never leaving you below one heart.
+Passive: when you enchant at an enchanting table, the experience levels it takes are given back and paid with your health instead, a set amount per level. It stops before your health runs low, and any levels your health cannot cover are paid as usual.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1068,7 +1068,7 @@ The levels an enchant takes are paid in health instead, never leaving you below 
 
 Second slot. No cooldown.
 
-The health Will of Pain drains charges the enchanted book in your main hand.
+Passive: health that Crimson Tide or Will of Pain drains from a mob or player that hurt you, and Crimson Tide's thorns damage, charges the enchanted book in your main hand. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1084,7 +1084,7 @@ The health Will of Pain drains charges the enchanted book in your main hand.
 
 Third slot. No cooldown.
 
-The Thorns on your armor bites back harder when you are struck, and the extra wear Thorns puts on that armor is spared.
+Passive: when a mob or player hits you while you wear armor with Thorns, it takes extra damage for every Thorns level you wear, on top of vanilla Thorns. Each Thorns piece also loses at most one durability point from that hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1104,7 +1104,7 @@ Enchanting leading Unarmed makes the Iron-Fisted Runesmith.
 
 First slot. No cooldown.
 
-Sneak and use a weapon book to ink your fists for a while: bare hand punches use its Sharpness, Smite, Fire Aspect, Knockback or Looting. The book is used up.
+Sneak and right-click the air holding an enchanted book with Sharpness, Smite, Fire Aspect, Knockback or Looting to use up the book. For a while, your bare-hand punches then work as if your fist carried those enchantments.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1120,7 +1120,7 @@ Sneak and use a weapon book to ink your fists for a while: bare hand punches use
 
 Second slot. No cooldown.
 
-The Thorns on your armor also bites what you punch with a bare hand, at a lower level.
+Passive: your bare-hand punches deal extra damage for each Thorns level on the armor you wear, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1136,7 +1136,7 @@ The Thorns on your armor also bites what you punch with a bare hand, at a lower 
 
 Third slot. No cooldown.
 
-A curse you lift at a grindstone while sneaking stays on your fist. Your next punches turn it on the target: Binding roots it, Vanishing hides it and makes it forget its target.
+Sneak while taking a grindstone result from an item with Curse of Binding or Vanishing to load that curse onto your fist for a few punches. Each bare-hand hit spends one: Binding roots the target (stops it in place), and Vanishing turns it invisible and makes it drop its target, for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|

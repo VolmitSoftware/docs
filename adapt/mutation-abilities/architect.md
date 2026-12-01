@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Architect"
 description: "The abilities of every mutation Architect leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -23,7 +23,7 @@ Architect leading Agility makes the Fleet Mason.
 
 First slot. No cooldown.
 
-Blocks you placed recently are handholds: a Wall Jump kick off one launches harder, and your own blocks give extra kicks once Wall Jump runs out.
+Release sneak in midair beside a block you placed recently to kick off it. A Skyrunner wall jump (cling to a wall while sneaking, then release) off your own block launches you higher, and when Skyrunner has no mid-air charge left, your own blocks still give a few extra kicks before you land.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -43,7 +43,7 @@ Blocks you placed recently are handholds: a Wall Jump kick off one launches hard
 
 Second slot. No cooldown.
 
-Brickbat throws carry your run: a block thrown while Wind Up carries you hits harder the closer you are to top speed.
+Passive: while you sprint, a block you throw with Brickbat (punch a mob with a block in hand to throw the block at it) deals extra damage, more the closer you run to Slipstream's top speed (the sprint speed that builds as you keep running). At a plain sprint it adds nothing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -60,7 +60,7 @@ Brickbat throws carry your run: a block thrown while Wind Up carries you hits ha
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-Slipstream Slide into blocks you placed and they break straight back into your inventory as you pass through.
+Passive: during a Slipstream slide (sneak while sprinting to slide low), blocks you placed in the last few minutes that stand in your path break and go straight into your inventory, so you slide through your own walls.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -82,7 +82,7 @@ Architect leading Axes makes the Cleaving Mason.
 
 First slot. No cooldown.
 
-A Builder's Wand fill of planks that runs short cuts the matching logs you carry into planks. From level 2 it strips logs for stripped log fills.
+Passive: when a Master Builder face fill (sneak with a block that matches the face you look at) of planks is short of blocks, matching logs you carry are cut into planks for it, four each. From level 2, a fill of stripped logs strips your plain logs the same way.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -97,7 +97,7 @@ A Builder's Wand fill of planks that runs short cuts the matching logs you carry
 
 Second slot. No cooldown.
 
-Brickbat can throw a log, and it lands like an axe blow, adding damage to what it hits.
+Passive: a log you throw with Brickbat (punch a mob with a block in hand to throw it) deals extra damage when it hits, like an axe blow.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -112,7 +112,7 @@ Brickbat can throw a log, and it lands like an axe blow, adding damage to what i
 
 Third slot. No cooldown.
 
-Logs you sneak-place over open air grow your Bark Hide, one stack of absorption for every few logs.
+Passive: every few logs you place while sneaking over open air give you a layer of absorption (extra hearts that soak up damage), up to a small cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -129,7 +129,7 @@ Architect leading Blocking makes the Shielded Mason.
 
 First slot. No cooldown.
 
-Glass you placed recently can send shots back: a projectile that hits it may fly back at its shooter, and the glass holds.
+Passive: glass and glass panes you placed recently can send back projectiles that hit them. A shot from a mob or another player may turn around and fly straight back at whoever fired it, and the glass takes no harm.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -146,7 +146,7 @@ Glass you placed recently can send shots back: a projectile that hits it may fly
 
 Second slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
-Take Bastion Stance and your Redstone Remote pulses its bound block, so planting your shield can slam a gate shut or light a signal.
+Start sneaking with a shield in either hand to fire a Redstone Remote you carry (a bound torch that pulses its block from afar) without taking it out, so you can shut a gate or light a signal mid-fight. Only a remote whose block is within reach fires. Needs Living Wall.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -161,7 +161,7 @@ Take Bastion Stance and your Redstone Remote pulses its bound block, so planting
 
 Third slot. No cooldown.
 
-After your shield blocks a hit, your next Brickbat throw within 3 seconds spends your Counter Guard stacks for damage and knocks its target back.
+Passive: each hit your raised shield blocks adds a guard stack, up to a cap, and stacks clear a few seconds after your last block. The next Brickbat block (punch a mob with a block in hand to throw it) that hits within those seconds spends them all for extra damage and knocks its target back.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -183,7 +183,7 @@ Architect leading Brewing makes the Distilled Mason.
 
 First slot. No cooldown.
 
-Sneak-place blocks with a splash or lingering potion in your off hand and the brew sets into them. Each creature standing on one gets its effect.
+Sneak and place blocks with a splash or lingering potion in your off hand to set its brew into them. Every mob or player standing on one, you included, keeps getting the potion's effects until the block runs dry. One potion covers several blocks, then turns into an empty bottle.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -201,7 +201,7 @@ Sneak-place blocks with a splash or lingering potion in your off hand and the br
 
 Second slot. No cooldown.
 
-Drink or throw the last potion of a kind in your hand and the same brew refills it from your bundles, backpacks and shulker boxes.
+Passive: when you drink or throw the last potion in your hand, the same brew refills it from a bundle, backpack or shulker box you carry. The empty bottle goes to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -216,7 +216,7 @@ Drink or throw the last potion of a kind in your hand and the same brew refills 
 
 Third slot. No cooldown.
 
-A brewing stand inside a room you built yourself, walls, floor and roof, brews faster and its potions last longer.
+Passive: a brewing stand you place inside a room closed in on every side, floor and roof included, by blocks you placed brews faster, and its potions last longer. A gap, or a block you did not place, in the room's shell stops it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -239,7 +239,7 @@ Architect leading Chronos makes the Timeless Mason.
 
 First slot. No cooldown.
 
-Blocks you placed remember themselves. One broken by an explosion, fire or another player comes back after a delay at no cost, so a creeper hole closes by itself.
+Passive: blocks you place are remembered for a while. If an explosion, fire or another player destroys one, it drops nothing and comes back on its own after a delay, at no cost. Each blast restores up to a set number of blocks, and only while you are online.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -252,7 +252,7 @@ Blocks you placed remember themselves. One broken by an explosion, fire or anoth
 
 Second slot. Cooldown: 2 s.
 
-Use a Redstone Remote with a clock in your off hand to send its pulse later instead of now. At the top level it pulses again and again for a short run.
+Right-click with a bound Redstone Remote (a torch that pulses its bound block from afar) while holding a clock in your off hand to send the pulse after a delay instead of at once. At the top level the pulse then repeats a few more times.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -269,7 +269,7 @@ Use a Redstone Remote with a clock in your off hand to send its pulse later inst
 
 Third slot. Cooldown: 4 s.
 
-A Builder's Wand fill echoes: a couple of seconds later the same fill runs again one layer further out, paid from your inventory.
+Passive: each Master Builder face fill (sneak while placing a block onto the same block to fill that face) echoes: a moment later it runs again one layer further out, once for each echo layer. Echoes use blocks you carry and only fill empty spots.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -285,7 +285,7 @@ Architect leading Crafting makes the Forged Mason.
 
 First slot. No cooldown.
 
-When a chalk fill or template build runs short of stairs, slabs, walls or other shapes, more are cut from the base blocks you carry at the stonecutter's or table's yield.
+Start a chalk fill (Master Builder's build along a Chalk Wand guide) or a Mason's Template build (Skyhook's copy tool). The stairs, slabs, planks and other crafted or stonecut blocks it lays are cut as needed from base blocks you carry. Higher levels also draw on carried bundles, backpacks and shulker boxes.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -306,7 +306,7 @@ When a chalk fill or template build runs short of stairs, slabs, walls or other 
 
 Second slot. No cooldown.
 
-Sneak-punch a placed stair, slab or wall with a block in hand to swap it for another shape of the same family. A bigger shape takes a slab from you, a smaller one gives one back.
+Sneak and punch a stair, slab or wall, holding any item, to recut it in place: stairs become slabs, slabs become stairs and walls become stairs. A slab grown into a stair takes a matching slab from you, and a stair cut down gives one back. Stone works at level 1, wood from level 2, every family at level 3.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -320,7 +320,7 @@ Sneak-punch a placed stair, slab or wall with a block in hand to swap it for ano
 
 Third slot. No cooldown.
 
-Mason's Eraser works on your older placements too: stairs, slabs and walls you placed long ago come straight back to your inventory.
+Passive: with Wrecking Hand's quick break, blocks you placed moments ago break almost at once and come back to you. A stair, slab or wall you placed too long ago for it still goes straight into your inventory as itself when you break it, instead of dropping, up to an age limit. It breaks at normal speed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -340,7 +340,7 @@ Architect leading Discovery makes the Wayfaring Mason.
 
 First slot. No cooldown.
 
-Blocks you placed nearby give armor by their hardness. At the top level, standing in a room you built with a roof and four walls gives the most.
+Passive: blocks you placed near you give you bonus armor, more for harder blocks such as stone or obsidian, up to a cap. At level 3, standing in a room you built, with your own blocks above you and on all four sides, gives the full cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -359,7 +359,7 @@ Blocks you placed nearby give armor by their hardness. At the top level, standin
 
 Second slot. No cooldown.
 
-Stand on top of a tall scaffolding column and Keen Eye looks all the way around you and farther than usual, lighting up hostiles.
+Passive: with Omniscience, standing on top of a tall column of scaffolding makes every hostile mob in a wide area around you glow, so you can see it through walls, renewed every couple of seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -377,7 +377,7 @@ Stand on top of a tall scaffolding column and Keen Eye looks all the way around 
 
 Third slot. No cooldown.
 
-A Brickbat kill of a species new to your Field Notes drops extra rolls of its loot.
+Passive: when a Brickbat (punch a mob with a block in hand to throw it) throw kills a kind of mob for the first time, the kill Explorer's Luck pays a bonus for, the mob's loot is rolled again for extra drops.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -392,7 +392,7 @@ Architect leading Enchanting makes the Runic Mason.
 
 First slot. No cooldown.
 
-Bookshelves you placed near an enchanting table power it, not only the ring two blocks out. It still counts at most 15 shelves.
+Passive: bookshelves you placed anywhere near an enchanting table count toward its offers when you use it, not only those in the ring two blocks around it, up to the usual maximum of shelves.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -407,7 +407,7 @@ Bookshelves you placed near an enchanting table power it, not only the ring two 
 
 Second slot. No cooldown.
 
-Magic Foundation keeps going past its budget by burning lapis lazuli from your inventory.
+Passive: when Skyhook's temporary floor (glass that forms under you while you sneak) runs out and leaves you over air, it keeps going by burning lapis lazuli from your inventory, one piece for several more blocks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -423,7 +423,7 @@ Magic Foundation keeps going past its budget by burning lapis lazuli from your i
 
 Third slot. No cooldown.
 
-Mason's Eraser with an Efficiency tool takes back several of your placements at once: the block you hit and the matching ones touching it.
+Passive: with Wrecking Hand, breaking a block you placed recently with an Efficiency tool also takes back the matching blocks you placed that touch it, straight into your inventory, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -444,7 +444,7 @@ Architect leading Excavation makes the Earthen Mason.
 
 First slot. No cooldown.
 
-Placing your last dirt, sand, gravel, clay or mud refills your hand from matching ground nearby, dug with the shovel on your hotbar.
+Passive: when you place the last dirt, coarse dirt, sand, red sand, gravel, clay or mud block in your hand, the nearest matching block in the ground around you is dug out and one lands back in your hand. Each dig needs a shovel on your hotbar and costs it durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -460,7 +460,7 @@ Placing your last dirt, sand, gravel, clay or mud refills your hand from matchin
 
 Second slot. No cooldown.
 
-Mason's Eraser on one of your placed blocks also takes the matching placed blocks touching it.
+Passive: with Wrecking Hand's quick break, blocks you placed moments ago break almost at once and come back to you. Breaking one of your recent blocks also takes the touching blocks of the same type you placed, and those touching them, back into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -476,7 +476,7 @@ Mason's Eraser on one of your placed blocks also takes the matching placed block
 
 Third slot. Cooldown: 2 s.
 
-A Chalk Line guide you finish lights up the ore near its path, so you can plan a road or tunnel around what is in the rock.
+Passive: when you finish a Chalk Wand guide (Master Builder's guide only you see), the ore within a few blocks of its path glows through the rock for a while, so you can plan a road or tunnel around it. Each new or changed guide is surveyed once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -494,7 +494,7 @@ Architect leading Golemancy makes the Clockwork Mason.
 
 First slot. No cooldown.
 
-Build a frost, iron or copper golem from blocks you placed and it wakes bound to you. A golem you built takes less damage and is repaired by right clicking it with its body block.
+Build an iron, snow or copper golem and place its pumpkin head yourself, and it wakes bound to you as Forgemaster's Animus Binding would bind it. Golems you built take less damage, and right-clicking one with its body block (iron, snow or copper block) heals it, using the block.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -507,7 +507,7 @@ Build a frost, iron or copper golem from blocks you placed and it wakes bound to
 
 Second slot. No cooldown.
 
-Your golems ride the Elevators you built toward their home floor, so they can work every floor of your tower.
+Passive: your golems standing on an Elevator block you placed (the crafted block you jump or sneak on to ride between floors) are carried up or down its column to the Elevator you placed nearest their home height. This lets them reach their home floor of a tower.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -523,7 +523,7 @@ Your golems ride the Elevators you built toward their home floor, so they can wo
 
 Third slot. No cooldown.
 
-When one of your golems falls 4 blocks or more, or drops toward lava or the void, a scaffold of glass appears under it and holds it.
+Passive: when one of your golems has fallen a few blocks, or is dropping toward lava or the void, a temporary block of tinted glass appears under it and holds it for a while. Each golem can be caught only once in a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -544,7 +544,7 @@ Architect leading Herbalism makes the Verdant Mason.
 
 First slot. No cooldown.
 
-Builder's Wand also plants. Aim at farmland, grass or dirt with seeds, saplings or flowers in hand and the wand fills the flat ground, one item per spot.
+Sneak and right-click the top of farmland holding seeds, a carrot or a potato, or grass or dirt holding a sapling or flower, to plant the whole square of matching ground around it, one item per spot. It needs Master Builder and uses only the stack in your hand.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -559,7 +559,7 @@ Builder's Wand also plants. Aim at farmland, grass or dirt with seeds, saplings 
 
 Second slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3.
 
-With Brickbat, sweet berries and cobwebs can be thrown. The throw plants a berry bush or a web at the creature's feet, holding it in place.
+Left-click the air holding sweet berries or a cobweb to throw one, as Brickbat (punch a mob with a block in hand to throw the block at it) throws blocks. A mob it hits is stopped, and a berry bush or cobweb appears at its feet and traps it for a moment before vanishing. Each throw uses one item.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -575,7 +575,7 @@ With Brickbat, sweet berries and cobwebs can be thrown. The throw plants a berry
 
 Third slot. No cooldown.
 
-With an empty hand or a non-tool, breaking leaves, grass, ferns, vines and other plants drops them whole, so you can gather plants without shears.
+Passive: plants you break drop themselves, as if cut with shears: leaves and grass at level 1, ferns and vines from level 2, and moss carpets, azaleas and dripleaf at level 3. It works with any item in hand.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -593,7 +593,7 @@ Architect leading Hunter makes the Feral Mason.
 
 First slot. No cooldown.
 
-Scaffolds you sneak-place give way under hostile mobs. The mob drops through and is held as if caught in a snare, and the scaffold comes back to you.
+Passive: scaffolding you place while sneaking is armed, up to a few at once. When a hostile mob stands on an armed scaffold, the scaffold vanishes and returns to you, and the mob gets strong Slowness that roots it (stops it in place) for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -606,7 +606,7 @@ Scaffolds you sneak-place give way under hostile mobs. The mob drops through and
 
 Second slot. No cooldown.
 
-Set a Hunter's Snare with Builder's Wand ready and a line of snares is laid ahead of you from your inventory, each armed as if set by hand.
+Sneak and right-click a block with a snare from Stalker's Trail (a crafted trap that roots hostile mobs and catches animals) to set it and lay more in a spaced line ahead of you, each armed as if you set it by hand. The extra snares come from the stack in your hand.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -622,7 +622,7 @@ Set a Hunter's Snare with Builder's Wand ready and a line of snares is laid ahea
 
 Third slot. No cooldown.
 
-Brickbat hits build Predator Focus on their target and mark it with Blood Trail, so you can wear down prey before you close in.
+Passive: with Apex Predator, each Brickbat throw (punch a mob with a block in hand to throw it) that hits the same target within a few seconds adds a focus stack, up to a cap, and each stack makes the next throw hit harder. With Stalker's Trail, a target you hit this way also gets Glowing for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -644,7 +644,7 @@ Architect leading Kinetics makes the Kinetic Mason.
 
 First slot. No cooldown.
 
-Magic Foundation glass bounces you like slime and takes the fall. From level 2, mobs bounce too.
+Passive: a fall onto tinted glass, such as Skyhook's temporary floor (glass that forms under you while you sneak), deals you no damage and bounces you back up part of the height. From level 2, mobs that land on tinted glass near you bounce too.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -661,7 +661,7 @@ Magic Foundation glass bounces you like slime and takes the fall. From level 2, 
 
 Second slot. No cooldown.
 
-A Brickbat thrown while you move fast hits harder, the faster the harder. Standing throws are unchanged.
+Passive: a Brickbat (punch a mob with a block in hand to throw it) throw deals extra damage the faster you are moving when it hits, up to a cap. Standing still adds nothing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -673,7 +673,7 @@ A Brickbat thrown while you move fast hits harder, the faster the harder. Standi
 
 Third slot. No cooldown.
 
-For a few seconds after a landed mace smash, the blocks you place are braced: explosions and pistons cannot move them for a while.
+Passive: for a few seconds after you land a mace smash (a mace hit while falling), the next few blocks you place are braced: explosions cannot destroy them and pistons cannot move them for a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -694,7 +694,7 @@ Architect leading Nether makes the Infernal Mason.
 
 First slot. No cooldown.
 
-Magic Foundation over lava lays smooth basalt drawn from the lava itself, and you never catch fire standing on it. It melts back after you step off.
+Passive: while you sneak with Skyhook's temporary floor (glass that forms under you while you sneak), lava under your feet turns to smooth basalt instead, which costs none of the glass. Standing on the basalt keeps you from burning, and it melts back to lava a while after you step off.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -710,7 +710,7 @@ Magic Foundation over lava lays smooth basalt drawn from the lava itself, and yo
 
 Second slot. No cooldown.
 
-Brickbat can throw magma blocks and netherrack. Magma sets what it hits alight, and netherrack lights a small fire where it lands.
+Passive: a magma block you throw with Brickbat (punch a mob with a block in hand to throw it) sets the target it hits on fire, and thrown netherrack lights a fire where it lands.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -725,7 +725,7 @@ Brickbat can throw magma blocks and netherrack. Magma sets what it hits alight, 
 
 Third slot. No cooldown.
 
-When Ghast Ward softens a fireball aimed at you, blocks you place in the next 2 seconds are blast proof for a while.
+Passive: with Brimstone, when a ghast fireball hits you, the next few blocks you place within a couple of seconds become blast proof for a while, so you can wall off the ghast.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -746,7 +746,7 @@ Architect leading Pickaxes makes the Deep Mason.
 
 First slot. No cooldown.
 
-Hold a pickaxe in your off hand and Builder's Wand works in reverse: swing at a face of the block you hold and it is mined one block deep, drops to your inventory, Autosmelt applied.
+Sneak and left-click a block while holding the same block in your main hand and a pickaxe in your off hand to mine it and the matching blocks around it on that face, one layer deep. Drops go straight to your inventory, ore as ingots when you have Motherlode, and each block costs pickaxe durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -762,7 +762,7 @@ Hold a pickaxe in your off hand and Builder's Wand works in reverse: swing at a 
 
 Second slot. No cooldown.
 
-Magic Foundation lays cobblestone or cobbled deepslate from your inventory before its glass, a real floor that costs none of its budget.
+Passive: when you sneak with air under your feet, cobblestone or cobbled deepslate from your inventory is laid there as a real block before Skyhook's temporary floor (glass that forms under you while you sneak) would form. Each sneak lays a limited number, then the glass takes over.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -777,7 +777,7 @@ Magic Foundation lays cobblestone or cobbled deepslate from your inventory befor
 
 Third slot. No cooldown.
 
-Mason's Eraser with a pickaxe in hand gives your placed sand back as glass, cobblestone as stone and clay as terracotta.
+Passive: with Wrecking Hand's quick break, blocks you placed moments ago break almost at once and come back to you. While you hold a pickaxe, a block it takes back comes back fired as in a furnace: sand as glass, cobblestone as stone, clay as terracotta, and a few others.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -793,7 +793,7 @@ Architect leading Ranged makes the Far-Sighted Mason.
 
 First slot. Cooldown: 3 s, 2 s, 1 s at levels 1, 2 and 3.
 
-With a placeable block in your off hand, a fully drawn bow fires the block instead of an arrow, and it is placed where it lands if you could build there.
+Draw a bow fully with a placeable block in your off hand to fire one block instead of an arrow. The block is placed where it lands if that spot is open and you could build there, and drops as an item if it lands out of range or cannot be placed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -809,7 +809,7 @@ With a placeable block in your off hand, a fully drawn bow fires the block inste
 
 Second slot. No cooldown.
 
-Shots you fire through a one block gap in a wall you built hit harder and show their path.
+Passive: an arrow you shoot through a one block gap between two blocks you placed, within a couple of blocks in front of you, deals bonus damage, and you see a line showing its path.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -826,7 +826,7 @@ Shots you fire through a one block gap in a wall you built hit harder and show t
 
 Third slot. Cooldown: 1 s.
 
-An arrow that hits a target block you placed fires your Redstone Remotes, so a shot can open a far gate or start a machine.
+Passive: when an arrow you shoot hits a Target block you placed, the Redstone Remotes you carry (torches bound to a block, which pulse it from afar) fire as if you used them, so one shot can open a far gate or start a machine. Only remotes whose bound block is within reach of you fire, up to a count per hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -846,7 +846,7 @@ Architect leading Rift makes the Rifted Mason.
 
 First slot. Cooldown: 2 s.
 
-Your two newest Elevators that do not share a column link, however far apart, and sneaking on one blinks you to the other, keeping your facing.
+Passive: your two newest Elevators (crafted blocks you jump on to go up and sneak on to go down) link as a pair when they stand in different columns. Sneak on one to teleport onto the other, keeping the way you face, as long as they are close enough and the other has room above it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -861,7 +861,7 @@ Your two newest Elevators that do not share a column link, however far apart, an
 
 Second slot. No cooldown.
 
-When Builder's Wand is short of the block you fill with, it tops up your hand from the same stack in your ender chest.
+Passive: when you start a Master Builder face fill (sneak while placing a block onto the same block) without enough of that block in your hand, the shortfall is pulled into your hand from your ender chest, up to a cap per fill. You do not need the chest with you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -876,7 +876,7 @@ When Builder's Wand is short of the block you fill with, it tops up your hand fr
 
 Third slot. No cooldown.
 
-With an ender pearl in your off hand, placing a block while you look at a face beyond your reach puts it there through a small rift.
+Hold an ender pearl in your off hand and right-click the air with a block to place it on the block you look at, past your normal reach. Every few blocks placed this way use up one pearl.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -896,7 +896,7 @@ Architect leading Seaborne makes the Tidal Mason.
 
 First slot. Cooldown: 30 s, 20 s, 10 s at levels 1, 2 and 3.
 
-A Builder's Wand fill underwater pumps out the water it closes in around you, so a sealed box becomes a dry room. From level 2 you dig faster inside.
+Sneak and place a block in water to close in the water around you, and a moment later that water is pumped out, leaving a dry room, if the enclosed water is small enough. From level 2 you also get Haste for a while to dig inside.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -913,7 +913,7 @@ A Builder's Wand fill underwater pumps out the water it closes in around you, so
 
 Second slot. No cooldown.
 
-A scaffold you sneak-place underwater holds a pocket of air. Swimming next to one refills your air a little at a time.
+Sneak and place scaffolding in water and it holds a pocket of air for a while. When you swim near one, your air refills a little every second. You can keep only a few pockets at once, and a new one replaces your oldest.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -931,7 +931,7 @@ A scaffold you sneak-place underwater holds a pocket of air. Swimming next to on
 
 Third slot. No cooldown.
 
-An Elevator ride through water ends with a full air bar.
+Passive: an Elevator ride (crafted blocks you jump on to go up and sneak on to go down) that starts or ends in water refills your air bar completely.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -946,7 +946,7 @@ Architect leading Stealth makes the Silent Mason.
 
 First slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
 
-A block you sneak-place between yourself and a mob hunting you breaks its sight: it loses you, and your first hit on it lands as from hiding.
+Sneak and place a block right between you and a mob that is after you, blocking its view of you, and it loses you for a moment. Your first hit on it before it can find you again deals bonus damage. A mob counts as after you while it targets you and for a few seconds after it last tried to, so mobs Silent Step keeps off you while you sneak count too.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -954,6 +954,7 @@ A block you sneak-place between yourself and a mob hunting you breaks its sight:
 | `hiddenMillisByLevel` | `1000, 2000, 3000` | How long the mob cannot find you again at levels 1, 2 and 3, in milliseconds. |
 | `hiddenHitBonus` | `0.5` | Share added to your first hit on a mob that lost you. |
 | `reach` | `16` | How far from you hunting mobs are checked, in blocks. |
+| `huntMemoryMillis` | `3000` | How long after a mob last tried to target you it still counts as hunting you, in milliseconds. |
 
 ### Mortar Dust
 
@@ -963,7 +964,7 @@ A block you sneak-place between yourself and a mob hunting you breaks its sight:
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-Erasing one of your blocks with Mason's Eraser leaves a puff of mortar dust. Mobs inside it that were after you lose you and cannot target you again until it settles, as if a Smoke Pellet had hit them.
+Passive: when Wrecking Hand's quick break (your recent blocks break at once and come back to you) takes back a block you placed, it throws up a puff of mortar dust. Mobs in the dust that are after you lose you and cannot target you again for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -981,7 +982,7 @@ Erasing one of your blocks with Mason's Eraser leaves a puff of mortar dust. Mob
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A Brickbat that lands without hitting anything makes a noise where it falls, and nearby hostiles not after you walk over to look.
+Passive: when a Brickbat (punch a mob with a block in hand to throw it) throw misses and lands without hitting a mob, it makes a noise, and hostile mobs near the spot that are not after you walk over to look.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1001,7 +1002,7 @@ Architect leading Swords makes the Bladed Mason.
 
 First slot. No cooldown.
 
-Blocks you throw with Brickbat bleed what they hit. A thrown glass block shatters and bleeds every creature near it too.
+Passive: a block you throw with Brickbat (punch a mob with a block in hand to throw it) makes the target bleed (lose a little health every half second) for a moment. A thrown glass block also shatters and bleeds the hostile mobs around where it lands.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1018,7 +1019,7 @@ Blocks you throw with Brickbat bleed what they hit. A thrown glass block shatter
 
 Second slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
-From a pillar you sneak-placed, your sword hits on mobs below you land as falling cyclone swings, hitting harder and cutting the mobs around.
+Passive: while you stand on a block you placed while sneaking, your sword hits on a target well below you deal bonus damage, and a sweep cuts the hostile mobs around it for part of the hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1036,7 +1037,7 @@ From a pillar you sneak-placed, your sword hits on mobs below you land as fallin
 
 Third slot. No cooldown.
 
-Iron bars you place cut any hostile pushed or walking into them, with a short bleed.
+Passive: iron bars you place hurt any hostile mob touching them and make it bleed (lose a little health every half second) for a moment, once per mob every few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1059,7 +1060,7 @@ Architect leading Taming makes the Wild Mason.
 
 First slot. Cooldown: 10 s.
 
-When Supply Line has nothing left to refill your last block, your nearest donkey, mule or llama walks over so you can restock from its packs. Chested animals answer first.
+Passive: when you place the last block in your hand and Master Builder's hand refill (an emptied stack refills from containers you carry) finds nothing, your nearest tamed donkey, mule or llama walks over to you, one with a chest first. Open its chest to restock.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1077,7 +1078,7 @@ When Supply Line has nothing left to refill your last block, your nearest donkey
 
 Second slot. No cooldown.
 
-Pets sitting near a bed you placed heal over time while you are away, and they stand up with Speed.
+Passive: your pets sitting near a bed you placed heal a little every few seconds while you are far from it. A pet that stands up there gets Speed for a while. Only the last few beds you placed count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1096,7 +1097,7 @@ Pets sitting near a bed you placed heal over time while you are away, and they s
 
 Third slot. No cooldown.
 
-Your standing pets inside a Chalk Line circle you drew stay inside it and go after hostiles that cross the line.
+Passive: while you carry a Chalk Circle Compass with a drawn circle (a Master Builder guide only you see) in your off hand or hotbar, your standing pets near the circle go back inside it and attack any hostile mob that steps in. A circle wider than the stat line allows does nothing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1116,7 +1117,7 @@ Architect leading TragOul makes the Sanguine Mason.
 
 First slot. No cooldown.
 
-Blocks you placed recently carry thorns. A hostile touching one takes damage every second, and you heal part of what it loses.
+Passive: blocks you placed recently carry thorns. Once a second, every hostile mob touching one takes damage, and you heal a share of the health it loses.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1134,7 +1135,7 @@ Blocks you placed recently carry thorns. A hostile touching one takes damage eve
 
 Second slot. No cooldown.
 
-When Magic Foundation runs out and leaves you over the drop, it keeps going on your health and lays bone blocks instead.
+Passive: while you sneak in midair with nothing under you, as when Skyhook's temporary floor (glass that forms under you while you sneak) has run out, bone blocks form under your feet instead. Every few bone blocks cost half a heart, and it stops when your health drops to a set number of hearts. The bone blocks stay.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1150,7 +1151,7 @@ When Magic Foundation runs out and leaves you over the drop, it keeps going on y
 
 Third slot. No cooldown.
 
-A Brickbat block that hits a creature splinters, and part of the hit is shared with the hostiles around it.
+Passive: when a block you throw with Brickbat (punch a mob with a block in hand to throw the block at it) hits a mob, it splinters. A few hostile mobs near the target each take a share of the hit plus some extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1172,7 +1173,7 @@ Architect leading Unarmed makes the Iron-Fisted Mason.
 
 First slot. No cooldown.
 
-Blocks you placed recently break in one sneaking punch without a tool and go back to your inventory, and clearing them builds Combo Chain stacks.
+Sneak and punch a block you placed recently to break it at once and get it back in your inventory. Every few blocks cleared this way add an Unbroken Combo stack (bonus damage built by your unarmed hits), up to a cap, and the stacks fade as a combo does.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1189,7 +1190,7 @@ Blocks you placed recently break in one sneaking punch without a tool and go bac
 
 Second slot. No cooldown.
 
-Brickbat hits count as punches for Combo Chain and carry Pressure Point's Slowness. A stack of cobblestone becomes ranged knuckles.
+Passive: Brickbat hits (punch a mob with a block in hand to throw the block at it) add Unbroken Combo stacks (bonus damage built by your unarmed hits) just as punches do. Every few Brickbat hits also give the target Slowness that stacks up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1206,7 +1207,7 @@ Brickbat hits count as punches for Combo Chain and carry Pressure Point's Slowne
 
 Third slot. No cooldown.
 
-Punch a stone block you placed and it turns into its next stonecutter shape in place: stone to bricks, bricks to chiseled, and so on.
+Punch a stone block you placed, with an empty hand and not sneaking, to turn it into the next shape of its family in place, such as stone to stone bricks to chiseled stone bricks. It works on stone, deepslate, sandstone, blackstone, tuff, quartz, copper and similar blocks, up to a number of shapes past what you placed.
 
 | Key | Default | What it does |
 |---|---|---|

@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Pickaxes"
 description: "The abilities of every mutation Pickaxes leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -23,7 +23,7 @@ Pickaxes leading Agility makes the Fleet Delver.
 
 First slot. No cooldown.
 
-Mine the block above you while clinging to the shaft wall with Wall Jump and you are lifted a block, so a vertical shaft becomes a ladder you cut as you climb.
+Cling to the side of a shaft (sneak in the air beside a wall) while you hold Skyrunner, and mine the block just above your head with a pickaxe to be lifted a block. Keep mining upward to climb the shaft, up to a few lifts per climb.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -39,7 +39,7 @@ Mine the block above you while clinging to the shaft wall with Wall Jump and you
 
 Second slot. No cooldown.
 
-Each ore Veinminer breaks banks Wind Up steps. Start sprinting within 5 seconds and they send you running out of the mine.
+Passive: with Slipstream, each ore Motherlode breaks along a vein (the connected ores after the one you mine) banks some running speed. Start sprinting within a few seconds to spend it all at once: more ore means a faster and longer burst.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -58,7 +58,7 @@ Each ore Veinminer breaks banks Wind Up steps. Start sprinting within 5 seconds 
 
 Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-Ore Chisel's right click on an ore out of reach pulls you up to it and holds you against the face, so you can chisel a high seam without building up.
+Right-click with a pickaxe while aiming at an ore a few blocks away, beyond arm's reach, to be pulled up to it, as long as you hold Motherlode and Skyrunner. You get Slow Falling for a moment on the way, so you can mine a high seam without building up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -78,7 +78,7 @@ Pickaxes leading Architect makes the Stonewrought Delver.
 
 First slot. No cooldown.
 
-While Earthshaker bores a level tunnel, the stone around it becomes your off-hand block, floor first, then walls, then ceiling, with a torch from your inventory every 8 blocks.
+Passive: each time Earthshaker bores a face (mining rock with a pickaxe also breaks the 3 by 3 face around it) while you look ahead, the floor around it becomes the block in your off hand, plus the walls from level 2 and the ceiling from level 3. A torch from your inventory goes down every few blocks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -94,7 +94,7 @@ While Earthshaker bores a level tunnel, the stone around it becomes your off-han
 
 Second slot. No cooldown.
 
-Sneak-mine stone on one of your Chalk Line guides and Tunnel Bore runs along the guide, cutting a marked line or curve as one passage.
+Sneak and mine stone or deepslate that lies on your chalk guide (the markers a Chalk Wand from Master Builder draws), with the wand in your off hand or hotbar. Earthshaker bores along the guide, breaking the rock on it as one passage, curves included. Each block costs pickaxe durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -110,7 +110,7 @@ Sneak-mine stone on one of your Chalk Line guides and Tunnel Bore runs along the
 
 Third slot. No cooldown.
 
-After Veinminer clears a vein, the holes it left are filled with cobblestone or cobbled deepslate from your inventory.
+Passive: after Motherlode breaks a vein (mining one ore breaks every connected block of it), the holes it left are filled with cobblestone or cobbled deepslate from your inventory, deepslate for deepslate ores when you have it. It stops when you run out, and never fills the spot you stand in.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -130,7 +130,7 @@ Pickaxes leading Axes makes the Cleaving Delver.
 
 First slot. No cooldown.
 
-Ore Chisel works on logs: right-click a log with your pickaxe to chip off a plank and a stick while the log stays put, until its chips are spent. With Bark Hide, chips harden your skin.
+While you hold Motherlode, right-click a log with a pickaxe to chip a plank and a stick off it while the log stays in place, a few chips per log. With Bark Hide, every few chips also give you a little absorption, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -149,7 +149,7 @@ Ore Chisel works on logs: right-click a log with your pickaxe to chip off a plan
 
 Second slot. No cooldown.
 
-Tunnel Bore clears planks and fences, then rails and cobwebs, so an old mineshaft opens up as you bore through it. The wood comes to your inventory and chests are left standing.
+While you hold Earthshaker, sneak and mine stone, planks or a fence with a pickaxe to also clear the planks and fences in the face around that block, and rails and cobwebs too from level 2, so an old mineshaft opens as you dig. What it clears goes to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -164,7 +164,7 @@ Tunnel Bore clears planks and fences, then rails and cobwebs, so an old mineshaf
 
 Third slot. No cooldown.
 
-Your pickaxe swings like an axe at cave pests: a hit on a silverfish, cave spider or endermite also strikes the ones beside it in Cleave's cone.
+Passive: when you hit a silverfish, cave spider or endermite with a pickaxe, a few other such pests near it in front of you take a share of the hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -186,7 +186,7 @@ Pickaxes leading Blocking makes the Shielded Delver.
 
 First slot. No cooldown.
 
-While you Tunnel Bore with a shield in your off hand, hits from behind are partly caught by the shield. Each face you bore puts durability back on that shield.
+Passive: while Earthshaker bores (mining rock with a pickaxe also breaks the 3 by 3 face around it) with a shield in your off hand, hits from behind you are partly blocked for a few seconds after each bore. Each bored block also puts durability back on the shield.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -199,7 +199,7 @@ While you Tunnel Bore with a shield in your off hand, hits from behind are partl
 
 Second slot. No cooldown.
 
-Gravel and sand that fall onto you while you mine land on the shield in your off hand and drop as items instead of burying you.
+Passive: while you hold a pickaxe with a shield in your off hand, sand, gravel and other falling blocks that land where you stand drop as items instead of burying you, up to a few each minute.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -214,7 +214,7 @@ Gravel and sand that fall onto you while you mine land on the shield in your off
 
 Third slot. No cooldown.
 
-While you have 2 or more Stone Skin stacks, an axe hit that disables your shield takes it out for less time.
+Passive: while Eternal Pick's mining Resistance is built up past its first level (every few blocks you mine raise it a level), an axe hit that disables your raised shield takes it out for less time.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -234,7 +234,7 @@ Pickaxes leading Brewing makes the Distilled Delver.
 
 First slot. No cooldown.
 
-Each ore Veinminer breaks adds time to the helpful potion effects on you, up to the length they had when first seen.
+Passive: each ore Motherlode breaks along a vein (the connected ores after the one you mine) adds a little time back to the helpful potion effects on you. An effect never gets more time than it had left when this first touched it, so veins hold your potions steady rather than lengthen them.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -249,7 +249,7 @@ Each ore Veinminer breaks adds time to the helpful potion effects on you, up to 
 
 Second slot. Cooldown: 1 min.
 
-Drink a potion with a pickaxe in your other hand and Repair Rhythm restores the pickaxe by a set amount.
+Drink any potion, water bottles included, while your other hand holds a damaged pickaxe, and the pickaxe gets some durability back. It works only while you hold Eternal Pick (your pickaxe never breaks and mining repairs it).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -264,7 +264,7 @@ Drink a potion with a pickaxe in your other hand and Repair Rhythm restores the 
 
 Third slot. No cooldown.
 
-Carrying blaze powder raises Autosmelt's extra ingot chance, burning one powder for every few ores smelted this way.
+Passive: iron, gold and copper ore that Motherlode smelts (those ores drop ingots when mined with a pickaxe) may drop one more ingot while you carry blaze powder. One blaze powder burns for every few ores mined this way. Silk Touch turns it off.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -284,7 +284,7 @@ Pickaxes leading Chronos makes the Timeless Delver.
 
 First slot. Cooldown: 20 min, 15 min, 10 min at levels 1, 2 and 3.
 
-When Unbreakable Pact catches your pickaxe at 1 durability, time winds it back and restores the wear it took recently.
+Passive: when Eternal Pick saves your pickaxe from breaking (it stops at its last point of durability), the durability it lost over the last stretch of mining comes back at once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -299,7 +299,7 @@ When Unbreakable Pact catches your pickaxe at 1 durability, time winds it back a
 
 Second slot. No cooldown.
 
-While Stone Skin stacks are up, Borrowed Time defers more of each hit you take and pays it back over a few seconds.
+Passive: while Eternal Pick's mining Resistance is on you (every few blocks you mine raise it a level), an extra share of each hit you take is held back and dealt to you over the next few seconds, as Borrowed Time does. These payments never take you below half a heart.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -316,7 +316,7 @@ While Stone Skin stacks are up, Borrowed Time defers more of each hit you take a
 
 Third slot. No cooldown.
 
-Quarry Sense outlines stay up longer, and walking back to a spot you scanned shows its outlines again without a new scan.
+Passive: each Quarry Sense scan (sneak and right-click with an iron or better pickaxe) also outlines the ores around you for longer, and the spot is remembered for a few minutes. Walk back to where you scanned and those outlines show again, with no new scan or cost.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -340,7 +340,7 @@ Pickaxes leading Crafting makes the Forged Delver.
 
 First slot. No cooldown.
 
-Ore a Veinminer run brings in arrives compacted: every 9 ingots, gems or dust become a storage block in your inventory, and each block pays experience.
+Passive: with Motherlode, mining one ore breaks every connected block of it. After it breaks a vein, the loose items of that ore in your inventory are packed into storage blocks, such as diamonds into diamond blocks. Each block made drops experience orbs.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -355,7 +355,7 @@ Ore a Veinminer run brings in arrives compacted: every 9 ingots, gems or dust be
 
 Second slot. No cooldown.
 
-Repair Rhythm procs also mend the tool or armor piece held in your off hand.
+Passive: each time Eternal Pick repairs your pickaxe as you mine, the damaged tool, armor piece or shield in your off hand is mended a little too.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -370,7 +370,7 @@ Repair Rhythm procs also mend the tool or armor piece held in your off hand.
 
 Third slot. No cooldown.
 
-When Unbreakable Pact stops your pickaxe at 1 durability, it patches itself with an ingot or gem of its material from your inventory.
+Passive: when Eternal Pick saves your pickaxe from breaking (it stops at its last point of durability), it uses one piece of its repair material from your inventory, such as an iron ingot for an iron pickaxe, to win back a good chunk of durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -389,7 +389,7 @@ Pickaxes leading Discovery makes the Wayfaring Delver.
 
 First slot. No cooldown.
 
-A Quarry Sense scan also outlines geodes, then mineshafts and dungeons, then other buried structures, inside part of its radius.
+Passive: each Quarry Sense scan (sneak and right-click with an iron or better pickaxe) also outlines budding amethyst nearby, so you can find geodes. From level 2 it outlines spawners and mineshafts too, and from level 3 every other structure around you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -409,7 +409,7 @@ A Quarry Sense scan also outlines geodes, then mineshafts and dungeons, then oth
 
 Second slot. No cooldown.
 
-Heads and skulls you break free with Trophy Polish come out appraised and pay a Relic Appraiser's worth of experience at once.
+Passive: with Explorer's Luck, each natural head or skull you mine with a pickaxe, the kind Trophy Polish rewards, also drops a burst of extra experience orbs.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -425,7 +425,7 @@ Heads and skulls you break free with Trophy Polish come out appraised and pay a 
 
 Third slot. Cooldown: 3 s.
 
-An Ore Chisel chip reads the vein behind it: the rest of the vein glows for you for a short time, and the action bar says how many blocks are in it.
+While you hold Motherlode, right-click an ore with a pickaxe to read its vein: the connected ore of that kind glows for you for a while, and your action bar shows how many blocks the vein has.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -445,7 +445,7 @@ Pickaxes leading Enchanting makes the Runic Delver.
 
 First slot. No cooldown.
 
-Carry an enchanted book of Fortune or Silk Touch and your pickaxe uses it on ore: Silk Touch while you sneak, Fortune otherwise. The book is kept.
+Passive: carry an enchanted book of Fortune or Silk Touch, and ore you mine with a pickaxe that has neither enchantment borrows it. Sneak while mining to get the ore block itself as with Silk Touch, or mine normally for Fortune's extra drops. The book is never used up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -460,7 +460,7 @@ Carry an enchanted book of Fortune or Silk Touch and your pickaxe uses it on ore
 
 Second slot. No cooldown.
 
-When Unbreakable Pact holds a Mending pickaxe at 1 durability, experience orbs nearby are pulled in to repair it.
+Passive: when Eternal Pick saves a pickaxe enchanted with Mending from breaking (it stops at its last point of durability), experience orbs around you are pulled to you, so Mending can start repairing it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -476,7 +476,7 @@ When Unbreakable Pact holds a Mending pickaxe at 1 durability, experience orbs n
 
 Third slot. No cooldown.
 
-Veinminer chains drop more experience from ores that give it, such as coal, lapis, redstone, diamond, emerald and quartz.
+Passive: blocks Motherlode breaks along a vein (the connected blocks after the one you mine) drop more experience orbs when they drop any, as coal, lapis, redstone, diamond, emerald and quartz ores do.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -495,7 +495,7 @@ Pickaxes leading Excavation makes the Earthen Delver.
 
 First slot. No cooldown.
 
-Your pickaxe digs dirt, sand, gravel and clay near shovel speed, and with Gravekeeper those digs still turn up bones, treasure and bonus drops.
+Passive: your pickaxe digs dirt, sand, gravel, mud and clay at close to shovel speed. With Gravekeeper, those pickaxe digs can still turn up its treasure, bones and extra clay balls as a shovel would.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -513,7 +513,7 @@ Your pickaxe digs dirt, sand, gravel and clay near shovel speed, and with Gravek
 
 Second slot. No cooldown.
 
-Sneak-mine clay or gravel and Veinminer chains through the connected blocks, sending them to your inventory.
+While you hold Motherlode, sneak and mine clay or gravel with a pickaxe to break the connected blocks of the same kind too, with their drops sent to your inventory. Each block costs pickaxe durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -528,7 +528,7 @@ Sneak-mine clay or gravel and Veinminer chains through the connected blocks, sen
 
 Third slot. No cooldown.
 
-When Repair Rhythm fixes your pickaxe, the shovel on your hotbar gets the same repair.
+Passive: each time Eternal Pick repairs your pickaxe as you mine, the first damaged shovel on your hotbar gets a share of the same repair.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -543,7 +543,7 @@ Pickaxes leading Golemancy makes the Clockwork Delver.
 
 First slot. No cooldown.
 
-Iron, gold and copper you mine smelt in the hands of your nearest golem with an Ember rune, and the ingots come to you, with a better chance at Autosmelt's extra ingot.
+Passive: while one of your golems carrying an Ember rune is near, iron, gold and copper ore you mine with a pickaxe is smelted into ingots with a better chance at an extra one, and the ingots go straight to your inventory. Silk Touch turns it off.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -555,7 +555,7 @@ Iron, gold and copper you mine smelt in the hands of your nearest golem with an 
 
 Second slot. Cooldown: 1 s.
 
-Chips you knock off iron and copper ore with Ore Chisel go straight to mending your nearest hurt golem instead of dropping.
+While you hold Motherlode, right-click iron or copper ore with a pickaxe while one of your golems nearby is hurt, and the chips you knock off mend that golem. Each chip costs pickaxe durability, and the ore stays in place.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -568,7 +568,7 @@ Chips you knock off iron and copper ore with Ore Chisel go straight to mending y
 
 Third slot. Cooldown: 5 min, 4 min, 3 min at levels 1, 2 and 3.
 
-When your pickaxe reaches Unbreakable Pact's last point of durability, your nearest copper or Gatherer golem brings you a spare pickaxe from its home chest.
+Passive: when Eternal Pick saves your pickaxe from breaking (it stops at its last point of durability), your nearest copper golem or golem with a Gatherer core brings you the best spare pickaxe from its home chest.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -588,7 +588,7 @@ Pickaxes leading Herbalism makes the Verdant Delver.
 
 First slot. No cooldown.
 
-Mining an amethyst cluster, glow lichen or cave vines with a pickaxe can replant it like Harvest and Replant, so cave crops regrow where you mined them.
+Passive: an amethyst cluster, glow lichen or cave vines you mine with a pickaxe may grow back in the same spot, the cluster as a small amethyst bud and the vines without berries.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -603,7 +603,7 @@ Mining an amethyst cluster, glow lichen or cave vines with a pickaxe can replant
 
 Second slot. No cooldown.
 
-A Quarry Sense scan also outlines azalea, rooted dirt and spore blossoms, so you can tell where a lush cave lies under you.
+Passive: each Quarry Sense scan (sneak and right-click with an iron or better pickaxe) also outlines moss, rooted dirt, azalea, hanging roots and spore blossoms nearby in green, so you can tell where a lush cave lies.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -621,7 +621,7 @@ A Quarry Sense scan also outlines azalea, rooted dirt and spore blossoms, so you
 
 Third slot. No cooldown.
 
-Sneak-mine a mushroom or fungus block and Veinminer brings caps, stems, wart blocks and shroomlights down together into your inventory.
+While you hold Motherlode, sneak and mine part of a huge mushroom or nether fungus tree with a pickaxe to break the connected caps, stems, wart blocks and shroomlights too, with the drops sent to your inventory. Each block costs pickaxe durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -640,7 +640,7 @@ Pickaxes leading Hunter makes the Feral Delver.
 
 First slot. Cooldown: 10 s.
 
-Tunnel Bore and Veinminer breaks show you the hostile mobs near you through the rock for a moment, outlined like a Blood Trail mark.
+Passive: when Earthshaker bores a face or Motherlode breaks a vein (every connected block of an ore you mine), hostile mobs around you get a red outline you can see through rock for a few seconds. With Earthshaker, mining rock with a pickaxe also breaks the 3 by 3 face around it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -657,7 +657,7 @@ Tunnel Bore and Veinminer breaks show you the hostile mobs near you through the 
 
 Second slot. No cooldown.
 
-A spawner you break with a pickaxe also drops its mob's Trophy Skinner materials.
+Passive: a natural spawner you break with a pickaxe also drops trophy materials for its mob, the kind Stalker's Trail's trophy kills give, such as bones from a skeleton spawner or string from a spider spawner.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -673,7 +673,7 @@ A spawner you break with a pickaxe also drops its mob's Trophy Skinner materials
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-Break the block under a hostile mob's feet with your pickaxe and it drops into the hole, is slowed, and starts a Blood Trail at any health.
+Break the block a hostile mob stands on with a pickaxe to drop it into the hole, slowed for a few seconds. With Stalker's Trail it also starts its blood trail on the mob (a glowing trail only you can see) at any health.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -695,7 +695,7 @@ Pickaxes leading Kinetics makes the Kinetic Delver.
 
 First slot. No cooldown.
 
-Break the block under your feet with a pickaxe and keep falling: each next block breaks as you reach it, and the landing is soft as hay.
+Break the block under your feet with a pickaxe, without sneaking, and you keep digging as you drop: each block below you breaks as you reach it. Most of the fall damage is taken away, and the shaft stops at the hardest blocks such as obsidian and never opens into water or lava.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -713,7 +713,7 @@ Break the block under your feet with a pickaxe and keep falling: each next block
 
 Second slot. No cooldown.
 
-Each Stone Skin stack adds armor toughness to Quake Guard's brace after a smash.
+Passive: every few blocks you mine raise Eternal Pick's mining Resistance a level. Each mace smash (a mace hit while falling) that lands while it is on you gives you extra armor toughness for a few seconds. It grows with each level of that Resistance and stacks on Quake Guard's brace.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -729,7 +729,7 @@ Each Stone Skin stack adds armor toughness to Quake Guard's brace after a smash.
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-The last ore of a Veinminer chain bursts out like a small Windburst, throwing nearby mobs away from you.
+Passive: when Motherlode breaks a vein (mining one ore breaks every connected block of it), a gust bursts from the last block of the vein and throws the hostile mobs around it away from you, without damaging them.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -750,7 +750,7 @@ Pickaxes leading Nether makes the Infernal Delver.
 
 First slot. No cooldown.
 
-Tunnel Bore works on netherrack, basalt and blackstone at Netherrack Mason's speed, and from level 2 the lava it opens cools to obsidian before it can flow.
+Passive: with Netherrack Mason, your pickaxe mines netherrack, basalt and blackstone faster. While you hold Earthshaker, sneak and mine those blocks to bore out the face around them too, and from level 2 lava sources the bore opens turn to obsidian.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -763,7 +763,7 @@ Tunnel Bore works on netherrack, basalt and blackstone at Netherrack Mason's spe
 
 Second slot. No cooldown.
 
-Mining nether gold ore, then gilded blackstone, then gold blocks does not anger piglins that see it, while Piglin Broker has you on its books.
+Passive: for a few seconds after you mine nether gold ore with a pickaxe, piglins will not target you, so mining gold near them does not start a fight. Gilded blackstone counts from level 2, and gold and raw gold blocks from level 3.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -778,7 +778,7 @@ Mining nether gold ore, then gilded blackstone, then gold blocks does not anger 
 
 Third slot. Cooldown: 45 s, 35 s, 25 s at levels 1, 2 and 3.
 
-When a block you mine lets lava out next to you, Fire Resistance holds off the burn completely for a few seconds and Lava Walker carries you out of the flow.
+Passive: when you mine a block next to lava with a pickaxe, close to you, you get Fire Resistance and a burst of speed for a few seconds, and any fire on you goes out.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -799,7 +799,7 @@ Pickaxes leading Ranged makes the Far-Sighted Delver.
 
 First slot. No cooldown.
 
-Blocks Tunnel Bore breaks can fire a stone shard at the nearest hostile. Shards carry your Arrow Piercing and Pinning Shot.
+Passive: each extra block Earthshaker bores (mining rock with a pickaxe also breaks the 3 by 3 face around it) may fire a stone shard that damages the nearest hostile mob in range. With Stormshot a shard also hits the next hostile mob behind it, and with Hunter's Web it slows its target.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -818,7 +818,7 @@ Blocks Tunnel Bore breaks can fire a stone shard at the nearest hostile. Shards 
 
 Second slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
-Ore Chisel's air click reaches much farther: a stone chip flies out to the ore and chisels it where it sits.
+While you hold Motherlode, right-click the air with a pickaxe while aiming at an ore beyond arm's reach, and a stone chip flies out to chisel it. Each shot costs pickaxe durability and may knock a piece of ore loose where it sits, and the ore block stays in place.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -835,7 +835,7 @@ Ore Chisel's air click reaches much farther: a stone chip flies out to the ore a
 
 Third slot. No cooldown.
 
-Each Stone Skin stack adds arrow damage while you shoot standing on stone or deepslate.
+Passive: arrows you shoot while standing on stone or deepslate, with Eternal Pick's mining Resistance on you (every few blocks you mine raise it a level), deal extra damage for each level of that Resistance.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -854,7 +854,7 @@ Pickaxes leading Rift makes the Rifted Delver.
 
 First slot. No cooldown.
 
-With a full inventory, pickaxe drops go to your ender chest. Veinminer chains also pull loose drops near the vein into it.
+Passive: when your inventory is full, drops from blocks you mine with a pickaxe go to your ender chest instead of the ground. After Motherlode breaks a vein (mining one ore breaks every connected block of it), loose items lying around the vein go to your ender chest too.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -869,7 +869,7 @@ With a full inventory, pickaxe drops go to your ender chest. Veinminer chains al
 
 Second slot. Cooldown: 2 min, 1 min, 30 s at levels 1, 2 and 3.
 
-When Unbreakable Pact stops your pickaxe at 1 durability, the worn pick goes into your ender chest and the best spare pickaxe there comes to your hand.
+Passive: when Eternal Pick saves the pickaxe in your hand from breaking (it stops at its last point of durability), it trades places with the best spare pickaxe in your ender chest, highest material first, then most durability left.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -884,7 +884,7 @@ When Unbreakable Pact stops your pickaxe at 1 durability, the worn pick goes int
 
 Third slot. No cooldown.
 
-Obsidian Rush also works on end stone and purpur.
+Passive: while you hold Earthshaker, hitting end stone, end stone bricks or purpur blocks with a pickaxe makes you mine them faster for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -904,7 +904,7 @@ Pickaxes leading Seaborne makes the Tidal Delver.
 
 First slot. No cooldown.
 
-Tunnel Bore under water pushes the water out of each face it cuts and holds an air pocket there for a while, so you can cut a sea floor tunnel and breathe in it.
+Passive: when Earthshaker bores a face (mining rock with a pickaxe also breaks the 3 by 3 face around it) next to water, each block it cuts there is kept clear of water for a while, so you can tunnel under water and breathe in the gap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -919,7 +919,7 @@ Tunnel Bore under water pushes the water out of each face it cuts and holds an a
 
 Second slot. No cooldown.
 
-Quarry Sense under water also outlines sunken chests and barrels, the ones Deep Salvager would mark.
+Passive: a Quarry Sense scan (sneak and right-click with an iron or better pickaxe) made while you are in water also outlines the chests and barrels around you in gold, such as those in shipwrecks and ruins.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -936,7 +936,7 @@ Quarry Sense under water also outlines sunken chests and barrels, the ones Deep 
 
 Third slot. No cooldown.
 
-Mine a block next to lava while you are wet and the lava it touches is quenched into obsidian or cobblestone before it can flow at you.
+Passive: while you stand in water or rain, mining a block next to lava with a pickaxe turns the lava touching that block into obsidian, or cobblestone where the lava is flowing, before it can reach you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -955,7 +955,7 @@ Pickaxes leading Stealth makes the Silent Delver.
 
 First slot. No cooldown.
 
-Sculk sensors and shriekers do not hear most of your sneaking mining, and at level 3 none of it, so you can mine an ancient city without waking the Warden.
+Passive: while you sneak with a pickaxe in hand, sculk sensors and shriekers may not hear the blocks you break, with a better chance at each level, so you can mine through an ancient city without waking the Warden.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -970,7 +970,7 @@ Sculk sensors and shriekers do not hear most of your sneaking mining, and at lev
 
 Second slot. Cooldown: 3 s.
 
-A sneaking pickaxe hit on a mob that has not noticed you lands as an Assassinate hit, and the point goes through some of the target's armor.
+While you hold Death Mark, sneak and hit a mob with a pickaxe before it targets you for an ambush strike that deals extra damage, more at each level.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -988,7 +988,7 @@ A sneaking pickaxe hit on a mob that has not noticed you lands as an Assassinate
 
 Third slot. No cooldown.
 
-Your Stone Skin stacks add to Ghost's Armor's buffer, so the next hit after a long dig is soaked up by the rock you carry.
+Passive: while you hold Umbral Form, mining stone or deepslate with Eternal Pick's mining Resistance on you (every few blocks you mine raise it a level) stores a stone buffer, bigger for each level of that Resistance. The next damage you take is reduced by the buffer, and blocked if it is smaller.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1007,7 +1007,7 @@ Pickaxes leading Swords makes the Bladed Delver.
 
 First slot. No cooldown.
 
-Ore broken by Veinminer slowly hones your edge by Whetstone Ritual steps while a sword rides your hotbar, up to a cap, at no level cost.
+Passive: while a sword is on your hotbar, every so many ores Motherlode breaks along a vein add a honing step of extra attack damage, up to a cap. The bonus fades a while after the last step.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1025,7 +1025,7 @@ Ore broken by Veinminer slowly hones your edge by Whetstone Ritual steps while a
 
 Second slot. No cooldown.
 
-Unbreakable Pact also guards your sword: a hit that would break it can stop at 1 durability.
+Passive: while you hold Eternal Pick, damage that would break one of your swords may leave it at its last point of durability instead, with a better chance at each level.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1040,7 +1040,7 @@ Unbreakable Pact also guards your sword: a hit that would break it can stop at 1
 
 Third slot. No cooldown.
 
-Breaking a natural skull or head with a pickaxe while an Heirloom Edge sword is on your hotbar adds a kill to the sword.
+Passive: each natural head or skull you mine with a pickaxe, the kind Trophy Polish rewards, counts as kills for the Heirloom Edge sword on your hotbar (a sword named at an anvil that grows stronger every few kills).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1059,7 +1059,7 @@ Pickaxes leading Taming makes the Wild Delver.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Breaking an ore sends your nearest wolf to the next block of that ore nearby. It sits beside it and the ore glows for you for 5 seconds.
+Passive: when you mine an ore with a pickaxe, your nearest tamed wolf runs to the closest other block of that ore nearby and then sits down, and that ore glows for you for a few seconds, even through rock.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1078,7 +1078,7 @@ Breaking an ore sends your nearest wolf to the next block of that ore nearby. It
 
 Second slot. No cooldown.
 
-Mining drops that do not fit your inventory are carried to your llama nearby and kept at its side for you.
+Passive: when your inventory has no room, drops from blocks you mine with a pickaxe are moved next to your tamed llama nearby, where they wait for you without despawning and only you can pick them up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1093,7 +1093,7 @@ Mining drops that do not fit your inventory are carried to your llama nearby and
 
 Third slot. No cooldown.
 
-Each Repair Rhythm proc also heals your nearest pet.
+Passive: each time Eternal Pick repairs your pickaxe as you mine, your nearest hurt pet is healed a little.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1113,7 +1113,7 @@ Pickaxes leading TragOul makes the Sanguine Delver.
 
 First slot. No cooldown.
 
-While you are above half health, a damaged pickaxe drinks 1 health from you every so many blocks and restores durability.
+Passive: while you are above half health, every so many blocks you mine with a damaged pickaxe take a little of your health and put durability back on the pickaxe.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1130,7 +1130,7 @@ While you are above half health, a damaged pickaxe drinks 1 health from you ever
 
 Second slot. No cooldown.
 
-Breaking a bone block with a pickaxe raises a Skeletal Servant from it at no bone cost, one at a time, for a limited time.
+Break a natural bone block, such as one from a buried fossil, with a pickaxe to raise a Skeletal Servant (a skeleton that fights for you) from it for a limited time, with no bones spent. Only one servant raised this way stands at a time.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1145,7 +1145,7 @@ Breaking a bone block with a pickaxe raises a Skeletal Servant from it at no bon
 
 Third slot. No cooldown.
 
-A head or skull Trophy Polish breaks free can also drop a Bone Harvest globe.
+Passive: a natural head or skull you mine with a pickaxe may also drop a bone globe from Bone Harvest. Pick it up before it fades to get short random buffs.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1164,7 +1164,7 @@ Pickaxes leading Unarmed makes the Iron-Fisted Delver.
 
 First slot. No cooldown.
 
-Each stone block you mine stores fist damage for 10 seconds. Switch to an empty hand and your next punch spends it.
+Passive: each stone or deepslate block you mine with a pickaxe stores a little extra punch damage, up to a cap, kept for a few seconds after your last block. Switch to an empty hand and your next hit adds all of it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1181,7 +1181,7 @@ Each stone block you mine stores fist damage for 10 seconds. Switch to an empty 
 
 Second slot. No cooldown.
 
-When Unbreakable Pact stops your pickaxe at 1 durability, your hands take over: Iron Fists mine stone close to pickaxe speed for a while.
+Passive: with Titan Fists, when Eternal Pick saves your pickaxe from breaking (it stops at its last point of durability), your bare hands mine stone and deepslate at a share of that pickaxe's speed for a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1197,7 +1197,7 @@ When Unbreakable Pact stops your pickaxe at 1 durability, your hands take over: 
 
 Third slot. No cooldown.
 
-A sprinting bare-hand hit spends your Stone Skin stacks on a Battering Charge that throws the target further for each stack.
+Passive: with Titan Fists, a sprinting punch with an empty hand while Eternal Pick's mining Resistance is on you (every few blocks you mine raise it a level) spends that Resistance to throw the target away from you, farther for each level spent.
 
 | Key | Default | What it does |
 |---|---|---|

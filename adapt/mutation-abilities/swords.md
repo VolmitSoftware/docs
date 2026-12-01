@@ -23,7 +23,7 @@ Swords leading Agility makes the Fleet Duelist.
 
 First slot. No cooldown.
 
-Sword hits while airborne stop your fall for a moment. A sword kill in the air refills your Skyrunner charges, so a fight can stay off the ground.
+Passive: a sword hit while you are in the air stops your fall for a moment, a few times before you land. A sword kill in the air refills your Skyrunner charges (your mid-air jumps and dashes), so a fight can stay off the ground.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -39,7 +39,7 @@ Sword hits while airborne stop your fall for a moment. A sword kill in the air r
 
 Second slot. Cooldown: 14 s, 11 s, 8 s at levels 1, 2 and 3.
 
-A Lunge Strike landed in the air while you have Super Jump goes up as well as forward, and the creature you hit is lifted with you for a follow-up.
+Passive: a Lunge Strike (a sword hit while sprinting, which pushes you forward) landed while you are in the air lifts both you and the target a few blocks up, ready for a follow-up hit. It works only while you have Skyrunner.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -54,7 +54,7 @@ A Lunge Strike landed in the air while you have Super Jump goes up as well as fo
 
 Third slot. No cooldown.
 
-While Duelist's Focus holds, your Armor-Up armor stops draining. The armor you ran in with stays until the duel ends.
+Passive: while you fight with a sword in a Duelist's Verdict duel (exactly one hostile mob or player near you), the Armor-Up armor you built by sprinting stops draining, up to a cap, until the duel ends.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -74,7 +74,7 @@ Swords leading Architect makes the Stonewrought Duelist.
 
 First slot. Cooldown: 1 s, 0.75 s, 0.5 s at levels 1, 2 and 3.
 
-Machete's swing also cuts down your own recent placements in its reach, scaffolding and glass included, and gives them back.
+Passive: each Machete swing (left-click with a sword, which cuts plants in front of you) also removes blocks you placed recently within its reach and puts them back in your inventory. Containers such as chests are left alone.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -91,7 +91,7 @@ Machete's swing also cuts down your own recent placements in its reach, scaffold
 
 Second slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3.
 
-Placing a block between you and an attacker just as it swings takes the hit as a block and arms your Riposte Window.
+Place a block between you and a mob or player in the moment before its melee hit lands to cancel the hit. Your Riposte Window also arms as if you had blocked with a shield, so your next sword hit deals bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -106,7 +106,7 @@ Placing a block between you and an attacker just as it swings takes the hit as a
 
 Third slot. No cooldown.
 
-Sneak and use your sword on the air while you carry a stonecutter to do Whetstone Ritual anywhere, for one extra level. The sharpening lasts longer.
+Sneak and right-click the air with a sword while you carry a stonecutter to do Whetstone Ritual (a sharpening that adds melee damage for a while) without a grindstone. It costs one more experience level than the ritual, and from level 2 the sharpening lasts longer.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -129,7 +129,7 @@ Swords leading Axes makes the Cleaving Duelist.
 
 First slot. Cooldown: 16 s, 12 s, 10 s at levels 1, 2 and 3.
 
-A Lunge Strike into a raised shield splits it as an axe would, disabling it, and your Riposte Window opens at once for the follow-up.
+Passive: a Lunge Strike (a sword hit while sprinting, which pushes you forward) on a target raising a shield arms your Riposte Window, so your next sword hit deals bonus damage. Against a player it also disables the shield for a few seconds, as an axe does.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -144,7 +144,7 @@ A Lunge Strike into a raised shield splits it as an axe would, disabling it, and
 
 Second slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
-Machete swings chain through connected leaves and put them in your inventory, so a sword clears a jungle path as fast as an axe.
+Passive: each Machete swing (left-click with a sword, which cuts plants in front of you) also cuts through the leaves connected to the ones it reaches, and their drops go straight into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -160,7 +160,7 @@ Machete swings chain through connected leaves and put them in your inventory, so
 
 Third slot. No cooldown.
 
-Sword kills add a Bark Hide stack, as if you had chopped a log. A fight against a group leaves you wrapped in absorption.
+Passive: each kill with a sword hit adds a stack of Bark Hide (two hearts of absorption per stack, which you normally build by breaking logs with an axe), up to a cap. The stacks fade a while after the last one.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -179,7 +179,7 @@ Swords leading Blocking makes the Shielded Duelist.
 
 First slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
-Swing a sword at an arrow as it reaches you and the blade sends it back at the shooter, no shield needed. Tridents work from level 2 and fireballs at level 3.
+Swing a sword (left-click) as an arrow flies at you to send it back at whoever shot it, no shield needed. From level 2 this also works on tridents, and at level 3 on fireballs.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -199,7 +199,7 @@ Swing a sword at an arrow as it reaches you and the blade sends it back at the s
 
 Second slot. No cooldown.
 
-The sword hit that spends a Riposte Window also throws back the other mobs around you, as Bulwark Bash does.
+Passive: your riposte (the next sword hit after a hit lands on your raised shield, which Riposte Window makes stronger) also knocks back the other mobs around you and slows them for a moment. Players and your pets are never pushed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -218,7 +218,7 @@ The sword hit that spends a Riposte Window also throws back the other mobs aroun
 
 Third slot. No cooldown.
 
-Sword kills repair the shield in your off hand and shorten its cooldown.
+Passive: when your sword hit kills a mob or player while you hold a shield in your off hand, the shield regains some durability, and if an axe has disabled it, you can raise it again sooner.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -238,7 +238,7 @@ Swords leading Brewing makes the Distilled Duelist.
 
 First slot. No cooldown.
 
-With a harmful potion in your off hand, each sword hit lands part of its effects on the target. The potion is used up after a few hits.
+Hold a potion with a harmful effect, such as Poison or Weakness, in your off hand, and each sword hit gives the target that effect for a share of the potion's time. Every few hits use up one potion, leaving an empty bottle. Instant effects such as Harming do not carry over.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -255,7 +255,7 @@ With a harmful potion in your off hand, each sword hit lands part of its effects
 
 Second slot. No cooldown.
 
-While Duelist's Focus holds, your beneficial potion effects stop running down.
+Passive: when you fight with a sword in a Duelist's Verdict duel (exactly one hostile mob or player near you), the good potion effects on you stop running down until the duel ends, up to a time limit each duel.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -271,7 +271,7 @@ While Duelist's Focus holds, your beneficial potion effects stop running down.
 
 Third slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
-Machete cuts turn up brewing ingredients: cobwebs can give a spider eye, sugar cane sugar, and melon stems glistering slices.
+Passive: each Machete swing (left-click with a sword, which cuts plants in front of you) also cuts cobwebs, sugar cane and melon stems in its reach. Each one has a chance to add a spider eye, sugar or a glistering melon slice to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -291,7 +291,7 @@ Swords leading Chronos makes the Timeless Duelist.
 
 First slot. Cooldown: 6 s, 4.5 s, 3 s at levels 1, 2 and 3.
 
-A critical sword hit spends stored time from a chrono bottle you carry and winds your next swing up at once, so it lands fully charged.
+Passive: a critical sword hit (one landed while falling) spends a little time from a chrono bottle you carry (Time Lord's bottle that fills with time), and your next sword swing within a few seconds is fully charged at once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -308,7 +308,7 @@ A critical sword hit spends stored time from a chrono bottle you carry and winds
 
 Second slot. No cooldown.
 
-Hamstring slows stack up on one target. Enough of them root it in place.
+Passive: each Hamstring hit (a sword hit on a running target, which slows it) on the same target adds a stack, and stacks fade if a few seconds pass without another. At enough stacks the target is rooted (stopped in place) for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -327,7 +327,7 @@ Hamstring slows stack up on one target. Enough of them root it in place.
 
 Third slot. No cooldown.
 
-With Deja Vu, in a duel you remember your foe's attacks twice as long, and the same attack from it hurts less each time.
+Passive: in a duel (exactly one hostile mob or player near you, with Duelist's Verdict), when that target hits you the same way as its last hit, such as another melee hit or another arrow, the hit deals less damage, and less again for each repeat in a row.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -348,7 +348,7 @@ Swords leading Crafting makes the Forged Duelist.
 
 First slot. No cooldown.
 
-A sword kill on a mob in armor can break one of its pieces down into your inventory, at Deconstruction's half return.
+Passive: a sword kill on a mob wearing armor may break one armor piece down into half of the material it was made from, which goes straight into your inventory. That piece no longer drops.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -363,7 +363,7 @@ A sword kill on a mob in armor can break one of its pieces down into your invent
 
 Second slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
-Plants you cut with Machete add up to crafting stock: sticks from bushes and saplings, string from vines, straight into your inventory. Cobwebs always give string.
+Passive: each Machete swing (left-click with a sword, which cuts plants in front of you) also cuts bushes, saplings, vines and cobwebs in its reach. Every few bushes or saplings add a stick to your inventory, every few vines a string, and each cobweb gives a string at once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -379,7 +379,7 @@ Plants you cut with Machete add up to crafting stock: sticks from bushes and sap
 
 Third slot. No cooldown.
 
-An Executioner's Edge kill on a skeleton, zombie or creeper can drop its head.
+Passive: when your sword kills a skeleton, zombie or creeper that was already at low health (Duelist's Verdict's finishing range), it may drop its head.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -398,7 +398,7 @@ Swords leading Discovery makes the Wayfaring Duelist.
 
 First slot. No cooldown.
 
-An Heirloom Edge sword remembers the species it has killed. The first kill of a new one banks extra heirloom damage and a larger Field Notes bonus.
+Passive: an Heirloom Edge sword (a sword you renamed at an anvil, which banks damage from its kills) remembers each kind of mob it has killed. The first kill of a new kind banks extra damage on it and, with Explorer's Luck, adds extra damage against that kind.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -410,7 +410,7 @@ An Heirloom Edge sword remembers the species it has killed. The first kill of a 
 
 Second slot. No cooldown.
 
-Whetstone Ritual at a grindstone inside a generated structure sharpens one step higher than at home and lasts longer.
+Passive: when you do Whetstone Ritual (sneak and right-click a grindstone with a sword to sharpen it for a while) at a grindstone inside a generated structure, such as a village or a ruin, the sharpening is one step stronger and lasts longer.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -425,7 +425,7 @@ Whetstone Ritual at a grindstone inside a generated structure sharpens one step 
 
 Third slot. No cooldown.
 
-In a duel your sword hits show the foe's health, and after a few hits on it your sword ignores part of its armor.
+Passive: in a duel (exactly one hostile mob or player near you, with Duelist's Verdict), each sword hit on that target shows its remaining health. After a few hits in a row on it, your sword hits ignore part of its armor.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -446,7 +446,7 @@ Swords leading Enchanting makes the Runic Duelist.
 
 First slot. No cooldown.
 
-A sword hit on a creature in enchanted gear strips one level from its best enchantment for a while and lends that level to your sword.
+Passive: a sword hit on a mob or player wearing or holding enchanted gear takes one level from its highest enchantment for a few seconds and adds that level to your sword for the same time. Your sword holds one borrowed level at a time, and each target can be robbed again only after a while.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -462,7 +462,7 @@ A sword hit on a creature in enchanted gear strips one level from its best encha
 
 Second slot. No cooldown.
 
-With lapis lazuli in your off hand, Whetstone Ritual is paid in lapis instead of experience levels.
+Hold lapis lazuli in your off hand while you do Whetstone Ritual (sneak and right-click a grindstone with a sword) to pay for the sharpening with lapis instead of experience levels. It still costs sword durability and shares the ritual's cooldown.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -480,7 +480,7 @@ With lapis lazuli in your off hand, Whetstone Ritual is paid in lapis instead of
 
 Third slot. No cooldown.
 
-When a Blade Flow run ends without you being hit, its stacks pour into the enchanted book in your off hand as Echo of Knowledge charge.
+Passive: when your Tempest Flow stacks (attack speed built by sword hits) lapse after your last hit and you took no damage meanwhile, they charge the enchanted book in your off hand. Each full charge raises one of the book's enchantments a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -501,7 +501,7 @@ Swords leading Excavation makes the Earthen Duelist.
 
 First slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
-Machete's sweep also digs grass, dirt, sand and gravel in its reach, and the blocks go to your inventory.
+Passive: each Machete swing (left-click with a sword, which cuts plants in front of you) also digs dirt, grass blocks, sand and gravel in its reach, and the blocks go straight into your inventory. Each block dug costs sword durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -516,7 +516,7 @@ Machete's sweep also digs grass, dirt, sand and gravel in its reach, and the blo
 
 Second slot. No cooldown.
 
-A sword kill on dirt, sand or gravel can open a small grave where the body fell. Dig it with a shovel in time for a Treasure Hunter roll.
+Passive: a sword kill on a mob standing on dirt, sand, gravel or similar soft ground may open a grave, shown on the block under it. Dig that block with a shovel before the grave closes for a chance at treasure.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -532,7 +532,7 @@ A sword kill on dirt, sand or gravel can open a small grave where the body fell.
 
 Third slot. No cooldown.
 
-A riposte throws the attacker back and slows it, as Earth Mover does.
+Passive: your riposte (the next sword hit after a hit lands on your raised shield, which Riposte Window makes stronger) also throws the target back a few blocks and gives it Slowness for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -555,7 +555,7 @@ Swords leading Golemancy makes the Clockwork Duelist.
 
 First slot. No cooldown.
 
-Mobs fighting one of your golems close by do not count against Duelist's Focus, so your golems hold the crowd while you take one enemy at a time.
+Passive: hostile mobs and players fighting one of your golems close to it do not count against Duelist's Verdict's duel (exactly one hostile mob or player near you), so your sword hits keep its bonus damage on the one left. At level 3 you also keep its damage reduction.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -571,7 +571,7 @@ Mobs fighting one of your golems close by do not count against Duelist's Focus, 
 
 Second slot. No cooldown.
 
-A sword kill gives your nearest golem a share of the Crescent Guard absorption you get.
+Passive: when your sword hit kills a mob or player, your nearest golem gets Absorption too, a share of the hearts Crescent Guard gives you for the kill.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -587,7 +587,7 @@ A sword kill gives your nearest golem a share of the Crescent Guard absorption y
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-A Lunge Strike at a creature one of your golems is fighting has the golem strike it in the same moment, with its full attack.
+Passive: when your Lunge Strike (a sword hit while sprinting, which pushes you forward) lands on a target that your golems near it are fighting, those golems strike it at the same moment with their full attack.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -608,7 +608,7 @@ Swords leading Herbalism makes the Verdant Duelist.
 
 First slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
-Machete swings also reap fully grown crops in their reach and replant them. The harvest goes to your inventory.
+Passive: each Machete swing (left-click with a sword, which cuts plants in front of you) also harvests fully grown wheat, carrots, potatoes, beetroots and nether wart in its reach into your inventory. Some of them are replanted with a seed from the harvest.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -624,7 +624,7 @@ Machete swings also reap fully grown crops in their reach and replant them. The 
 
 Second slot. No cooldown.
 
-Whetstone Ritual with a flower in your off hand oils the edge: a wither rose adds Wither and lily of the valley Poison to your hits, and an oxeye daisy gives you Regeneration on kills.
+Hold a wither rose, lily of the valley or oxeye daisy in your off hand during Whetstone Ritual (sneak and right-click a grindstone with a sword) to use the flower and oil that sword for a while. Oiled hits give Wither (rose) or Poison (lily), and daisy oil gives you Regeneration on each kill.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -640,7 +640,7 @@ Whetstone Ritual with a flower in your off hand oils the edge: a wither rose add
 
 Third slot. No cooldown.
 
-A sword kill on grass or farmland feeds the ground: crops around the body grow a stage, as if bone mealed.
+Passive: a sword kill on a mob standing on grass or farmland makes the crops around the body grow one stage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -660,7 +660,7 @@ Swords leading Hunter makes the Feral Duelist.
 
 First slot. No cooldown.
 
-A target your Witherblade keeps bleeding leaves you a blood trail at any health. Sword hits from behind on a trailed target deal more.
+Passive: a sword hit on a mob that has Witherblade's Wither (your sword hits wither and bleed it) leaves a blood trail behind it that only you can see for a few seconds. While the trail lasts, your sword hits on that mob from behind deal more damage. Players never get a trail.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -676,7 +676,7 @@ A target your Witherblade keeps bleeding leaves you a blood trail at any health.
 
 Second slot. No cooldown.
 
-A sword kill on a creature carrying enough Predator Focus stacks counts as clean for Trophy Skinner, sneaking or not.
+Passive: a sword kill on a mob you hit several times in a row (big mobs count for more) rolls Stalker's Trail's trophy drops, such as extra leather, bones or a head, as a sneaking kill does, even when you are not sneaking. It needs Apex Predator.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -693,7 +693,7 @@ A sword kill on a creature carrying enough Predator Focus stacks counts as clean
 
 Third slot. No cooldown.
 
-A riposte fills your Predator Focus on that attacker at once.
+Passive: your riposte (the next sword hit after a hit lands on your raised shield, which Riposte Window makes stronger) also fills part of your Apex Predator stacks on that target at once. Apex Predator stacks add damage to repeated hits on one target.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -712,7 +712,7 @@ Swords leading Kinetics makes the Kinetic Duelist.
 
 First slot. No cooldown.
 
-A Crimson Cyclone slash at the end of a Moon Jump or a Terminal Toggle dive adds the distance you fell to its damage, as a mace smash does.
+Passive: when a sword hit releases Tempest Flow's slash (a critical hit at full stacks that also cuts the mobs around the target) after a fall, the hit deals extra damage for each block you fell, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -729,7 +729,7 @@ A Crimson Cyclone slash at the end of a Moon Jump or a Terminal Toggle dive adds
 
 Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-In a duel, a foe that strikes you from within 2 blocks is shoved back out, and your next sword hit on it lands harder.
+Passive: in a duel (exactly one hostile mob or player near you, with Duelist's Verdict), when that target hits you from close up while you hold a sword, it is shoved back, and your next sword hit on it within a few seconds deals extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -747,7 +747,7 @@ In a duel, a foe that strikes you from within 2 blocks is shoved back out, and y
 
 Third slot. Cooldown: 8 s.
 
-A sword swing at the top of a Moon Jump throws a gust, a small Windburst that pushes the creatures around you away.
+Swing a sword (left-click) at the top of a jump to throw a gust that pushes the mobs and players around you away and slightly up. It works only while you have Featherweight.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -771,7 +771,7 @@ Swords leading Nether makes the Infernal Duelist.
 
 First slot. No cooldown.
 
-The Crimson Cyclone slash leaves the ground around its target burning for a moment. Your own cinders never burn you.
+Passive: when a sword hit releases Tempest Flow's slash (a critical hit at full stacks that also cuts the mobs around the target), the ground around the target catches fire for a moment. That fire never burns you while you stand in it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -787,7 +787,7 @@ The Crimson Cyclone slash leaves the ground around its target burning for a mome
 
 Second slot. No cooldown.
 
-An Heirloom Edge sword that has killed enough blazes takes on their fire, and its hits set targets alight.
+Passive: an Heirloom Edge sword (a sword you renamed at an anvil, which banks damage from its kills) counts the blazes it kills. Once it has killed enough, its hits set targets on fire for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -803,7 +803,7 @@ An Heirloom Edge sword that has killed enough blazes takes on their fire, and it
 
 Third slot. No cooldown.
 
-A Lunge Strike over lava carries you across with a long stride and Fire Resistance, and your boots touch down on the far side.
+Passive: a Lunge Strike (a sword hit while sprinting, which pushes you forward) with a strip of lava just ahead of you launches you across it with a short Fire Resistance, and you land on the far side. The lava must be narrow enough, with ground to stand on beyond it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -828,7 +828,7 @@ Swords leading Pickaxes makes the Deep Duelist.
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A sprinting sword swing into natural stone breaks a 1 by 2 hole with the pickaxe on your hotbar, and you lunge through it. The pickaxe pays the durability.
+Sprint and left-click natural stone with a sword, with a pickaxe on your hotbar, to break a hole two blocks high in front of you and push forward through it. The pickaxe does the mining and loses the durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -845,7 +845,7 @@ A sprinting sword swing into natural stone breaks a 1 by 2 hole with the pickaxe
 
 Second slot. No cooldown.
 
-Killing with a sword below sea level adds Stone Skin stacks, as stone breaks do.
+Passive: a sword kill below sea level adds a stack, and every few stacks raise your Resistance by a level, up to your Eternal Pick level. The stacks fade a few seconds after your last kill, and it works only while you have Eternal Pick.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -864,7 +864,7 @@ Killing with a sword below sea level adds Stone Skin stacks, as stone breaks do.
 
 Third slot. No cooldown.
 
-Whetstone Ritual can sharpen a pickaxe too: each sharpness step makes you break blocks faster instead of hitting harder.
+Sneak and right-click a grindstone holding a pickaxe to do Whetstone Ritual on it: you break blocks faster for the ritual's usual time, more for each sharpness step the ritual gives. It costs pickaxe durability and experience levels and shares the ritual's cooldown.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -886,7 +886,7 @@ Swords leading Ranged makes the Far-Sighted Duelist.
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A sword hit locks the creature as Heartseeker's target, so your next arrows seek it without drawing on it first.
+Passive: a sword hit makes the target your Trueflight lock (arrows you shoot curve to it) for a few seconds, so you can switch to a bow and fire without aiming at it while you draw. A lock you draw yourself still takes priority.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -901,7 +901,7 @@ A sword hit locks the creature as Heartseeker's target, so your next arrows seek
 
 Second slot. No cooldown.
 
-Blocking a shot with your shield arms a riposte you spend with your bow: the next arrow you land gets Riposte Window's bonus.
+Passive: when your raised shield blocks a projectile, your next arrow that hits a target within a few seconds deals Riposte Window's bonus damage (the extra damage your next sword hit gets after a shield block).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -916,7 +916,7 @@ Blocking a shot with your shield arms a riposte you spend with your bow: the nex
 
 Third slot. No cooldown.
 
-An Executioner's Edge kill pulls the arrows you shot into the body back into your inventory.
+Passive: when your sword kills a target that was already at low health (Duelist's Verdict's finishing range), some of the arrows you recently shot into it come back to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -936,7 +936,7 @@ Swords leading Rift makes the Rifted Duelist.
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A sprinting sword swing at a creature beyond your reach blinks you the rest of the way to it, and the swing lands on arrival.
+Sprint and left-click the air with a sword at a mob or player a few blocks beyond your reach to teleport right next to it. The swing lands as a hit when you arrive.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -953,7 +953,7 @@ A sprinting sword swing at a creature beyond your reach blinks you the rest of t
 
 Second slot. Cooldown: 10 s.
 
-A sword kill readies a free blink for a few seconds. Sneak to blink the way you look, ready for the next target.
+Passive: a sword kill readies a free blink (no ender pearl) for a few seconds: press sneak in that time to teleport a short way in the direction you look. It works only while you have Phase Step.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -970,7 +970,7 @@ A sword kill readies a free blink for a few seconds. Sneak to blink the way you 
 
 Third slot. Cooldown: 8 s.
 
-A riposte hit blinks you behind the target.
+Passive: your riposte (the next sword hit after a hit lands on your raised shield, which Riposte Window makes stronger) teleports you a few blocks behind the target, facing it. Nothing happens when there is no safe ground there.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -985,7 +985,7 @@ Swords leading Seaborne makes the Tidal Duelist.
 
 First slot. No cooldown.
 
-A Crimson Cyclone slash in water or rain drags nearby creatures in to you, and its bleed runs longer on wet targets.
+Passive: when a sword hit releases Tempest Flow's slash (a critical hit at full stacks that also cuts and bleeds the mobs around the target) while you are in water or rain, the mobs and players around you are dragged in toward you. Slashed targets standing in water or rain bleed for longer.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1007,7 +1007,7 @@ A Crimson Cyclone slash in water or rain drags nearby creatures in to you, and i
 
 Second slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
-Machete cuts kelp and seagrass underwater at a longer reach, and the kelp goes to your inventory.
+Passive: while you are in water, each Machete swing (left-click with a sword, which cuts plants in front of you) also cuts kelp and seagrass over a wider reach, and the kelp goes straight into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1023,7 +1023,7 @@ Machete cuts kelp and seagrass underwater at a longer reach, and the kelp goes t
 
 Third slot. No cooldown.
 
-A riposte hit while you are wet heals you, as Brine Skin would.
+Passive: your riposte (the next sword hit after a hit lands on your raised shield, which Riposte Window makes stronger) heals you a little while you are in water or rain.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1038,7 +1038,7 @@ Swords leading Stealth makes the Silent Duelist.
 
 First slot. Cooldown: 20 s.
 
-A sword critical hit on a creature that cannot see you stops it healing and bleeds it hard. If it dies within 3 s, you vanish for 2 s, unless another mob is hunting you. 20 s cooldown.
+Passive: a critical sword hit (one landed while falling) on a target that cannot see you bleeds it hard and stops its healing for a while. If it dies within a few seconds, you vanish (turn invisible and nearby mobs lose you), unless another mob is already hunting you. It needs Witherblade.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1058,7 +1058,7 @@ A sword critical hit on a creature that cannot see you stops it healing and blee
 
 Second slot. No cooldown.
 
-A mob you have hamstrung loses you once you sneak far enough from it, even if it was hunting you.
+Passive: after your Hamstring slows a mob (a sword hit on a running target slows it), sneak far enough away from it and it loses track of you, even if it was attacking you. It cannot target you again until the slow wears off.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1074,7 +1074,7 @@ A mob you have hamstrung loses you once you sneak far enough from it, even if it
 
 Third slot. No cooldown.
 
-Executioner's Edge takes a creature that has not seen you at a higher share of its health.
+Passive: in a duel (exactly one hostile mob or player near you), Duelist's Verdict's extra damage against low-health targets starts at a higher share of health when the target cannot see you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1094,7 +1094,7 @@ Swords leading Taming makes the Wild Duelist.
 
 First slot. No cooldown.
 
-A sword hit on a target your Witherblade keeps bleeding sends your nearby pets at it. From level 2 each bite of a sent pet refreshes the bleed.
+Passive: a sword hit on a target that has Witherblade's Wither (your sword hits wither it, bleed it and stop its healing) sends your pets near it to attack it. From level 2, their bites on it renew the Wither and the no-healing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1112,7 +1112,7 @@ A sword hit on a target your Witherblade keeps bleeding sends your nearby pets a
 
 Second slot. No cooldown.
 
-Duelist's Focus does not break when the second foe is busy fighting one of your pets.
+Passive: hostile mobs and players busy fighting one of your pets near you do not count against Duelist's Verdict's duel (exactly one hostile mob or player near you). You keep its bonus damage and damage reduction against the one left for you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1127,7 +1127,7 @@ Duelist's Focus does not break when the second foe is busy fighting one of your 
 
 Third slot. No cooldown.
 
-When a pet near you takes a hit, your Riposte Window arms for your next sword hit.
+Passive: when a mob or player hits one of your pets near you, your Riposte Window arms as if you had blocked with a shield: your next sword hit within a few seconds deals bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1143,7 +1143,7 @@ Swords leading TragOul makes the Sanguine Duelist.
 
 First slot. No cooldown.
 
-A creature the Crimson Cyclone slash cuts and bleeds that dies soon after rises as a Skeletal Servant for a short time.
+Passive: a mob hit by your Tempest Flow slash (a critical hit at full stacks that also cuts and bleeds the mobs around the target) that dies within a few seconds rises as a skeleton servant that fights for you for a short time. Only a few of these servants stand at once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1160,7 +1160,7 @@ A creature the Crimson Cyclone slash cuts and bleeds that dies soon after rises 
 
 Second slot. No cooldown.
 
-Executioner's Edge kills burst a second time, raising Corpse Explosion's share of the dead mob's health.
+Passive: when your sword kills a target that was already at low health (Duelist's Verdict's finishing range), the body bursts a second time, dealing magic damage to the mobs and players around it on top of Plague Nova's blood nova. Your pets are spared.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1179,7 +1179,7 @@ Executioner's Edge kills burst a second time, raising Corpse Explosion's share o
 
 Third slot. No cooldown.
 
-A hit that Marrow Armor takes does not clear your Blade Flow stacks.
+Passive: when Deathless spends a bone from your inventory to absorb part of a hit, you keep some of your Tempest Flow stacks (attack speed built by sword hits, which getting hurt normally ends), and all of them at level 3.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1200,7 +1200,7 @@ Swords leading Unarmed makes the Iron-Fisted Duelist.
 
 First slot. No cooldown.
 
-With your off hand empty, every few sword hits in Blade Flow add a free punch that applies Pressure Point and starts a Combo Chain.
+Passive: with your off hand empty, every few sword hits while you hold Tempest Flow stacks (attack speed built by sword hits) add a free punch that deals extra damage and stacks Slowness on the target. With Unbroken Combo, each punch also adds a combo stack.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1219,7 +1219,7 @@ With your off hand empty, every few sword hits in Blade Flow add a free punch th
 
 Second slot. No cooldown.
 
-Whetstone Ritual also hones your knuckles: Iron Fists hits harder for as long as the sword stays sharp.
+Passive: while your Whetstone Ritual sharpening is running (sneak and right-click a grindstone with a sword), your Titan Fists punches, made with no tool in either hand, deal extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1234,7 +1234,7 @@ Whetstone Ritual also hones your knuckles: Iron Fists hits harder for as long as
 
 Third slot. No cooldown.
 
-When your sword breaks or leaves your hand in a fight, your fists come up ready: Combo Chain starts with stacks on it.
+Passive: when your sword breaks, or you drop it, within a few seconds of giving or taking a hit, Unbroken Combo starts at once with several combo stacks (each one raises your unarmed damage and the target's Slowness).
 
 | Key | Default | What it does |
 |---|---|---|

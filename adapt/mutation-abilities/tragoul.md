@@ -23,7 +23,7 @@ TragOul leading Agility makes the Fleet Bloodbinder.
 
 First slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-A hit big enough to set off Blood Pact also fills your Wind Up speed and Armor-Up armor. For a few seconds after, Kip-Up works on any jump, not only the first.
+Passive: a heavy hit (one big enough for Blood Pact to roll its buffs) gives you a burst of speed if you have Slipstream and bonus armor from Armor-Up, both for a few seconds. With Untouchable, every jump in the next few seconds also pushes you onward the way you move.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -41,7 +41,7 @@ A hit big enough to set off Blood Pact also fills your Wind Up speed and Armor-U
 
 Second slot. No cooldown.
 
-Sprinting fast leaves a trail of your blood. Hostile mobs on it lose health each second, and Soul Siphon heals you for it.
+Passive: once Slipstream has built up your sprint speed, sprinting leaves a trail of blood behind you for a few seconds. Hostile mobs standing on it lose health every second, and Crimson Tide heals you for a share of that damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -61,7 +61,7 @@ Sprinting fast leaves a trail of your blood. Hostile mobs on it lose health each
 
 Third slot. Cooldown: 1 s.
 
-Damage Thorns sends back to an attacker builds your Armor-Up armor, even while you stand still. The armor falls away once the fight stops.
+Passive: each time a mob or player hits you, Crimson Tide's thorns damage also turns into bonus armor for you, building up with repeated hits to a cap. The armor fades a few seconds after the last hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -82,7 +82,7 @@ TragOul leading Architect makes the Stonewrought Bloodbinder.
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-When Marrow Armor spends a bone, a bone block wall rises halfway to the attacker and cuts its line to you until it falls.
+Passive: when Deathless spends a bone to soak up part of a hit from a mob or player a few blocks away, a short pillar of bone blocks rises halfway between you and it. The pillar vanishes after a few seconds, and breaking it drops nothing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -99,7 +99,7 @@ When Marrow Armor spends a bone, a bone block wall rises halfway to the attacker
 
 Second slot. No cooldown.
 
-When Will of Pain drains an attacker, it also drains mobs hunting you from behind placed blocks, reaching further past your walls.
+Passive: when a mob or player hits you, Crimson Tide's drain (health taken from whoever hurts you and given to you) also reaches up to a few other mobs hunting you from behind blocks placed by players, such as your walls. Its reach grows at higher levels.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -117,7 +117,7 @@ When Will of Pain drains an attacker, it also drains mobs hunting you from behin
 
 Third slot. No cooldown.
 
-A Skeletal Servant raised while you stand on blocks you placed becomes a sentinel: it holds that spot as a guard and lasts longer than a servant that follows you.
+Sneak and right-click with bones to raise a skeletal servant while you stand on a block placed by a player, and it becomes a sentinel that guards that spot instead of following you. A sentinel lasts longer than a normal servant, and when you have too many, the oldest goes back to following you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -137,7 +137,7 @@ TragOul leading Axes makes the Cleaving Bloodbinder.
 
 First slot. No cooldown.
 
-Corpse Explosion bursts into bone splinters that give each mob caught Sunder stacks. From level 2 they also knock down raised shields.
+Passive: mobs hit by Plague Nova's blood nova (the burst from each mob you kill that damages hostile mobs around it) lose some armor and armor toughness for a few seconds, more at higher levels. From level 2, a player it hits while holding up a shield cannot raise the shield for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -157,7 +157,7 @@ Corpse Explosion bursts into bone splinters that give each mob caught Sunder sta
 
 Second slot. No cooldown.
 
-Your Skeletal Servants fight with axes, and their hits apply your Sunder and, from level 2, Shield Splitter. They open the armor and shields you then finish.
+Passive: skeletal servants you raise by hand carry an axe instead of their usual weapon. Their axe hits lower the target's armor and armor toughness for a few seconds, building up to a cap, and from level 2 a player they hit while holding up a shield cannot raise it for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -174,7 +174,7 @@ Your Skeletal Servants fight with axes, and their hits apply your Sunder and, fr
 
 Third slot. No cooldown.
 
-When Last Rites saves you, your next axe swing cleaves in a full circle around you and heals you for each mob it hits.
+Passive: after Deathless saves you from a killing blow (leaving you at half a heart instead of dying), your next melee hit with an axe within a few seconds also strikes the hostile mobs around you for part of its damage. You heal a little for each mob it hits, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -198,7 +198,7 @@ TragOul leading Blocking makes the Shielded Bloodbinder.
 
 First slot. Cooldown: 1.5 s, 1 s, 0.5 s at levels 1, 2 and 3.
 
-Hits you block on a shield are still sent back by Thorns, stronger and with a shorter wait. From level 2 the attacker is also weakened by Curse of Frailty.
+Passive: when your shield blocks a hit from a mob or player, it still takes Crimson Tide's thorns damage (the damage sent back at whoever hurts you), more at higher levels. From level 2 the attacker also gets Weakness for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -214,7 +214,7 @@ Hits you block on a shield are still sent back by Thorns, stronger and with a sh
 
 Second slot. No cooldown.
 
-A hit Mirror Guard sends back also lashes other mobs near the attacker, as Globe of Pain splits a hit.
+Passive: when Mirror Guard cancels a melee hit (you raised your shield just before it landed, facing the attacker), a few other mobs near the attacker also take a share of the damage it sends back. Players near the attacker are not hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -231,7 +231,7 @@ A hit Mirror Guard sends back also lashes other mobs near the attacker, as Globe
 
 Third slot. Cooldown: 18 s, 15 s, 12 s at levels 1, 2 and 3.
 
-Hits you block count toward Blood Pact's damage trigger, so a heavy blow you stop can still grant its buffs.
+Passive: when your shield blocks a hit, a share of the blocked damage counts toward Blood Pact (random buffs such as Speed, Regeneration or Resistance after a heavy hit). If the hit then counts as heavy enough, you get those buffs without Blood Pact's chance roll.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -251,7 +251,7 @@ TragOul leading Brewing makes the Distilled Bloodbinder.
 
 First slot. No cooldown.
 
-A mob you kill while it carries a harmful effect other than Poison or Wither passes part of each effect's remaining time to the mobs nearby.
+Passive: when you kill a mob that has a harmful effect other than Poison or Wither, such as Slowness or Weakness, the nearest few hostile mobs around its body catch that effect at the same strength for part of its remaining time. Plague Nova already spreads Poison and Wither.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -269,7 +269,7 @@ A mob you kill while it carries a harmful effect other than Poison or Wither pas
 
 Second slot. Cooldown: 1 s.
 
-Thorns carries your sickness. A mob that hits you while you have Poison, Weakness or Slowness catches the same effect.
+Passive: while you have Poison, Weakness or Slowness, Crimson Tide's thorns pass it on: a mob or player that hits you catches each of those effects at the same strength for part of the time you have left.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -284,7 +284,7 @@ Thorns carries your sickness. A mob that hits you while you have Poison, Weaknes
 
 Third slot. No cooldown.
 
-Walking over a blood globe with an empty glass bottle can fill it with a Healing potion, and a bone globe with a Resistance potion.
+Passive: when you walk over a Bone Harvest globe (a blood or bone orb your kills can drop) while carrying an empty glass bottle, it may be bottled instead of giving its buffs. A blood globe becomes a Potion of Healing and a bone globe a potion of Resistance, each using one bottle.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -305,7 +305,7 @@ TragOul leading Chronos makes the Timeless Bloodbinder.
 
 First slot. No cooldown.
 
-Each kill adds time to every beneficial effect on you and pays back some of your Borrowed Time debt.
+Passive: each mob you kill adds a little time to every beneficial effect on you, up to a cap. It also clears some of the damage Borrowed Time has delayed (part of each hit you take, dealt to you over the next few seconds) before it lands.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -322,7 +322,7 @@ Each kill adds time to every beneficial effect on you and pays back some of your
 
 Second slot. No cooldown.
 
-When a Skeletal Servant falls, it rises again a few seconds later where it stood before the killing blow. Each servant rises once.
+Passive: when one of your skeletal servants dies, it rises again a few seconds later where it stood, with part of its health and the time it had left. A servant that has risen this way does not rise again.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -340,7 +340,7 @@ When a Skeletal Servant falls, it rises again a few seconds later where it stood
 
 Third slot. No cooldown.
 
-Curse of Frailty slows an attacker's swings as well as its steps, as if time dragged on it.
+Passive: a mob or player that hits you attacks more slowly for a few seconds. A player's attack speed drops, and a mob has some of its hits fail outright.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -360,7 +360,7 @@ TragOul leading Crafting makes the Forged Bloodbinder.
 
 First slot. Cooldown: 5 s.
 
-A kill on a mob that carried a weapon or armor piece fires that piece as a Corpse Lance, for more damage. From level 2 it breaks into Deconstruction's materials where it lands.
+Passive: when you kill a mob that wore armor or held a weapon or tool, that piece flies from its body as an extra Plague Nova lance (a seeking bolt) at the nearest other target, with bonus damage. From level 2 the piece breaks into its crafting materials where it hits.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -376,7 +376,7 @@ A kill on a mob that carried a weapon or armor piece fires that piece as a Corps
 
 Second slot. Cooldown: 2.5 s.
 
-Out of loose bones, Marrow Armor breaks a bone block into nine charges, and each charge soaks more of the hit.
+Passive: once you run out of bones for Deathless (which spends one bone to soak up part of a heavy hit), a bone block from your inventory breaks into nine charges, and each hit after that spends one. A charge soaks up more of the hit than a bone, and unused charges stay with you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -393,7 +393,7 @@ Out of loose bones, Marrow Armor breaks a bone block into nine charges, and each
 
 Third slot. No cooldown.
 
-Raise a Skeletal Servant with a wither skeleton skull in your off hand and it wears the skull and hits harder. At level 3 its hits wither. The skull is used up.
+Sneak and right-click with bones to raise a skeletal servant while you hold a wither skeleton skull in your off hand. The servant wears the skull, which is used up, and deals more damage, and from level 3 its hits also give Wither.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -414,7 +414,7 @@ TragOul leading Discovery makes the Wayfaring Bloodbinder.
 
 First slot. No cooldown.
 
-The first kill of a species you have never killed banks a larger Field Notes bounty, and from level 2 always drops a Bone Harvest globe.
+Passive: your first kill of a kind of mob you have no Explorer's Luck bonus against yet (each kill of a kind adds bonus damage against it) banks a larger bonus than usual. From level 2 that kill also always drops a Bone Harvest globe (an orb that gives buffs when you walk over it).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -431,7 +431,7 @@ The first kill of a species you have never killed banks a larger Field Notes bou
 
 Second slot. Cooldown: 5 s.
 
-Kills fire a Corpse Lance at the creature you last looked over with Insight first, if it is in reach.
+Passive: each kill also fires an extra Plague Nova lance (a seeking bolt) from the body. It goes first for the mob or player you last looked at, the one Omniscience showed stats for, if it is in reach, or else for the nearest target.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -445,7 +445,7 @@ Kills fire a Corpse Lance at the creature you last looked over with Insight firs
 
 Third slot. No cooldown.
 
-Bone globes you collect and bones Archaeologist digs up for you are worth several bones for Marrow Armor.
+Passive: each Bone Harvest bone globe (a white orb your kills can drop) you pick up also gives you a few bones for Deathless (which spends one bone to soak up part of a heavy hit). When brushing suspicious sand or gravel gives you bones, you get extra bones for each one.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -465,7 +465,7 @@ TragOul leading Enchanting makes the Runic Bloodbinder.
 
 First slot. Cooldown: 1 s.
 
-Each curse on the armor you wear makes Will of Pain drain more and adds Thorns damage. Binding and Vanishing become something you want.
+Passive: each Curse of Binding or Curse of Vanishing on the armor you wear makes Crimson Tide punish attackers harder. A mob or player that hits you loses extra health, which you gain, and takes extra thorns damage, more for each curse.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -481,7 +481,7 @@ Each curse on the armor you wear makes Will of Pain drain more and adds Thorns d
 
 Second slot. No cooldown.
 
-Every Bone Harvest globe you collect banks marrow that stands in for lapis. When you enchant, it pays the lapis back.
+Passive: each Bone Harvest globe (a blood or bone orb your kills can drop) you pick up banks some marrow, up to a cap. When you enchant at an enchanting table, banked marrow gives back the lapis lazuli the enchantment used.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -497,7 +497,7 @@ Every Bone Harvest globe you collect banks marrow that stands in for lapis. When
 
 Third slot. No cooldown.
 
-A Skeletal Servant raised while you hold an enchanted book in your off hand takes enchantments from it onto its weapon for as long as it lives. The book is not used up.
+Sneak and right-click with bones to raise a skeletal servant while you hold an enchanted book in your off hand. The servant's weapon takes enchantments from the book for as long as it lives, and the book is not used up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -516,7 +516,7 @@ TragOul leading Excavation makes the Earthen Bloodbinder.
 
 First slot. No cooldown.
 
-A kill on dirt, sand or gravel sinks the corpse into a grave. Dig the grave with a shovel to roll Grave Digger's loot again, and at level 3 gain a Bone Harvest globe.
+Passive: when you kill a mob standing on dirt, grass, sand, gravel or similar ground, the block under it becomes a grave. Break it with a shovel to dig up extra bones, bone meal and other grave finds. From level 3 a dug grave also gives you the buffs of a Bone Harvest globe.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -533,7 +533,7 @@ A kill on dirt, sand or gravel sinks the corpse into a grave. Dig the grave with
 
 Second slot. No cooldown.
 
-When Last Rites saves you on soft ground, you sink into it and the earth closes over you for a moment before you climb back up.
+Passive: when Deathless saves you from a killing blow (leaving you at half a heart instead of dying) while you stand on soft ground at least two blocks deep, such as dirt, sand or gravel, you sink into it and the ground closes over you. A few seconds later you are lifted back out and the ground is put back as it was.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -548,7 +548,7 @@ When Last Rites saves you on soft ground, you sink into it and the earth closes 
 
 Third slot. No cooldown.
 
-Standing on soul sand or soul soil, Soul Siphon heals you more for the damage you deal.
+Passive: while you stand on soul sand or soul soil, damage you deal heals you for an extra share on top of Crimson Tide's healing (which returns a share of all damage you cause as health), with its own limit each second.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -568,7 +568,7 @@ TragOul leading Golemancy makes the Clockwork Bloodbinder.
 
 First slot. No cooldown.
 
-Soul Siphon healing past your full health mends your most hurt golem nearby before any reaches your blood reservoir.
+Passive: when Crimson Tide's healing from damage you deal would go past your full health, your most hurt bound golem nearby is mended by several times the spare amount. What it receives is taken back out of your blood reservoir (where Crimson Tide stores that spare healing).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -585,7 +585,7 @@ Soul Siphon healing past your full health mends your most hurt golem nearby befo
 
 Second slot. No cooldown.
 
-Mobs your golems kill burst in your Corpse Explosion.
+Passive: a mob killed by one of your bound golems bursts in a blood nova like Plague Nova's, damaging the hostile mobs around its body for a share of your nova's damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -601,7 +601,7 @@ Mobs your golems kill burst in your Corpse Explosion.
 
 Third slot. No cooldown.
 
-Raise a servant with the Crook in your off hand and it rises beside the golem you look at, already holding its post.
+Sneak and right-click with bones to raise a skeletal servant while you hold the Artificer's Crook in your off hand and look at one of your golems. The servant appears beside that golem and stays there on guard instead of following you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -621,7 +621,7 @@ TragOul leading Herbalism makes the Verdant Bloodbinder.
 
 First slot. No cooldown.
 
-Each kill grows the crops near the corpse. From level 2 the grass under it turns to podzol with a mushroom.
+Passive: each mob you kill makes the crops around its body grow by one or more stages at once. From level 2, a grass block under the body turns to podzol with a brown mushroom on top.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -635,7 +635,7 @@ Each kill grows the crops near the corpse. From level 2 the grass under it turns
 
 Second slot. No cooldown.
 
-Skeletal Servants standing idle on farmland harvest and replant the ripe crops around them, as Harvest and Replant does.
+Passive: each of your skeletal servants standing idle on farmland harvests a ripe crop near it every couple of seconds. The crop drops its items on the ground and is replanted where it stood.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -652,7 +652,7 @@ Skeletal Servants standing idle on farmland harvest and replant the ripe crops a
 
 Third slot. Cooldown: 1 s.
 
-Mobs that hit you while you stand in crops or a berry bush get more of it back from Thorns.
+Passive: while you stand in a crop or a sweet berry bush, a mob or player that hits you takes extra thorns damage on top of Crimson Tide's (the damage sent back at whoever hurts you).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -667,7 +667,7 @@ TragOul leading Hunter makes the Feral Bloodbinder.
 
 First slot. Cooldown: 5 s.
 
-Kills fire a Corpse Lance at the mob your Blood Trail follows instead of the nearest one, and a lance hit renews its trail.
+Passive: each kill also fires an extra Plague Nova lance (a seeking bolt) from the body at the nearest other target. A target it hurts but does not kill gets a blood trail only you see, and later lances go for that trailed mob first while it is in reach.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -680,7 +680,7 @@ Kills fire a Corpse Lance at the mob your Blood Trail follows instead of the nea
 
 Second slot. No cooldown.
 
-Your Skeletal Servants follow your Blood Trail. They go after the trailed mob first, and their hits keep the trail fresh.
+Passive: your skeletal servants near you go after the mob your Stalker's Trail blood trail leads to (a mob you badly wounded), and their hits on it keep the trail fresh.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -694,7 +694,7 @@ Your Skeletal Servants follow your Blood Trail. They go after the trailed mob fi
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-A mob that Curse of Frailty weakens for hitting you is marked with your Blood Trail at once, no matter how much health it has left.
+Passive: a mob that hits you is marked with a blood trail only you see, like the ones Stalker's Trail leaves on mobs you badly wound, whatever health it has left.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -714,7 +714,7 @@ TragOul leading Kinetics makes the Kinetic Bloodbinder.
 
 First slot. No cooldown.
 
-Each hit Marrow Armor absorbs adds fall to your next mace smash, so a beating hits back harder from the ground.
+Passive: each hit Deathless soaks up with a bone (one bone takes part of a heavy hit) stores extra fall height, up to a cap. Your next mace smash attack (a mace hit while falling) deals damage as if you had fallen that much farther, and uses up the store.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -731,7 +731,7 @@ Each hit Marrow Armor absorbs adds fall to your next mace smash, so a beating hi
 
 Second slot. No cooldown.
 
-Corpse Explosion throws the mobs it hits outward from the corpse, as Windburst does.
+Passive: mobs hit by Plague Nova's blood nova (the burst from each mob you kill that damages hostile mobs around it) are thrown a few blocks away from the body and lifted off the ground.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -748,7 +748,7 @@ Corpse Explosion throws the mobs it hits outward from the corpse, as Windburst d
 
 Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-Raise a Skeletal Servant while you fall and it drops to the ground ahead of you. Your next falling strike also lands part of its damage on the mobs around it.
+Sneak and right-click with bones while falling to raise a skeletal servant on the ground a few blocks ahead of you. If your next melee hit within a few seconds also lands while you fall, hostile mobs around that servant take a share of its damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -769,7 +769,7 @@ TragOul leading Nether makes the Infernal Bloodbinder.
 
 First slot. Cooldown: 6 s, 4.5 s, 3 s at levels 1, 2 and 3.
 
-Every kill spreads Wither I to the hostiles around the corpse, and a wither skeleton kill fills your blood reservoir.
+Passive: when you kill a mob, a few hostile mobs around its body get Wither for a few seconds, wither skeletons and withers excepted. Killing a wither skeleton also adds blood to Crimson Tide's blood reservoir (stored spare healing that this skill's health costs use first).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -792,7 +792,7 @@ Every kill spreads Wither I to the hostiles around the corpse, and a wither skel
 
 Second slot. No cooldown.
 
-Raise a servant with a wither skeleton skull in your off hand and it wears the skull, using it up. Its hits wither.
+Sneak and right-click with bones to raise a skeletal servant while you hold a wither skeleton skull in your off hand. The servant wears the skull, which is used up, and each of its hits gives Wither for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -807,7 +807,7 @@ Raise a servant with a wither skeleton skull in your off hand and it wears the s
 
 Third slot. Cooldown: 1 s.
 
-Will of Pain drains a burning attacker harder, and the flames on it grow.
+Passive: when a mob or player that is on fire hits you, Crimson Tide's drain (health taken from whoever hurts you and given to you) takes extra from it, and its fire burns a few seconds longer, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -828,7 +828,7 @@ TragOul leading Pickaxes makes the Deep Bloodbinder.
 
 First slot. No cooldown.
 
-When you mine stone, deepslate or ore, your Skeletal Servants nearby each break a block of it beside yours at your pickaxe's tier. Ore they break drops to you.
+Passive: when you mine stone, deepslate or ore with a pickaxe, a few of your skeletal servants nearby each break one more rock or ore block next to it, as your pickaxe would. Ore they break goes straight to your inventory, and each servant rests a few seconds between blocks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -841,7 +841,7 @@ When you mine stone, deepslate or ore, your Skeletal Servants nearby each break 
 
 Second slot. Cooldown: 1 s.
 
-Thorns hits back harder for each Stone Skin stack you hold.
+Passive: while you have Resistance, such as the Resistance Eternal Pick builds as you mine, a mob or player that hits you takes extra thorns damage on top of Crimson Tide's, more for each level of Resistance, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -857,7 +857,7 @@ Thorns hits back harder for each Stone Skin stack you hold.
 
 Third slot. No cooldown.
 
-When Last Rites saves you underground, the stone around you closes in for a moment and seals you away from what was hitting you. The rock goes back as it was.
+Passive: when Deathless saves you from a killing blow (leaving you at half a heart instead of dying) with blocks above you, such as underground, stone fills the open space around you. A few seconds later it turns back into what was there, and it never fills a spot where a mob or player stands.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -876,7 +876,7 @@ TragOul leading Ranged makes the Far-Sighted Bloodbinder.
 
 First slot. Cooldown: 5 s.
 
-A kill fires one arrow from your inventory out of the corpse at the nearest mob. It is your own shot, so Arrow Piercing, Ricochet Bolt and Heartseeker carry it.
+Passive: when you kill a mob while carrying plain arrows, one arrow shoots out of its body at the nearest other target for a share of Plague Nova's lance damage (the killing blow's damage, much more if you wear no armor). It uses one arrow, counts as your own shot and cannot be picked up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -888,7 +888,7 @@ A kill fires one arrow from your inventory out of the corpse at the nearest mob.
 
 Second slot. No cooldown.
 
-Your Skeletal Servants draw arrows from your inventory, one for every two shots, and those shots carry Arrow Piercing, then Pinning Shot, then Floaters.
+Passive: bow shots from your skeletal servants pierce through a target, using one plain arrow from your inventory for every two shots. From level 2 those shots also slow what they hit, and at level 3 they lift it briefly with Levitation. Without arrows, servants shoot plain shots.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -903,7 +903,7 @@ Your Skeletal Servants draw arrows from your inventory, one for every two shots,
 
 Third slot. Cooldown: 1 s.
 
-Thorns answers arrows. When a shot hits you, the shooter takes extra Thorns damage wherever it stands.
+Passive: when a projectile hits you, its shooter takes an extra share of Crimson Tide's thorns damage (the damage sent back at whoever hurts you), however far away it stands.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -922,7 +922,7 @@ TragOul leading Rift makes the Rifted Bloodbinder.
 
 First slot. No cooldown.
 
-When Last Rites saves you, you blink to a safe spot nearby and every mob that was hunting you is drained by Will of Pain.
+Passive: when Deathless saves you from a killing blow (leaving you at half a heart instead of dying), you blink to a safe spot a few blocks away. Every mob that was hunting you loses some health, and you heal by what they lost.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -938,7 +938,7 @@ When Last Rites saves you, you blink to a safe spot nearby and every mob that wa
 
 Second slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-Raise a Skeletal Servant while your ender pearl is in flight and it rises where the pearl lands instead of at your feet.
+Throw an ender pearl, then sneak and right-click with bones while it is still in the air to raise a skeletal servant. When the pearl lands, the servant is moved to that spot instead of staying at your feet.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -953,7 +953,7 @@ Raise a Skeletal Servant while your ender pearl is in flight and it rises where 
 
 Third slot. No cooldown.
 
-When Will of Pain drains an attacker, the creature in your Ender Taglock pearl is drained too, even far away.
+Passive: Crimson Tide's drain takes health from whoever hurts you and gives it to you. When a mob or player hits you, it also drains the mob held in an Ender Taglock pearl you carry, if it is in range. The pearl is an ender pearl you tagged by sneaking and hitting the mob with it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -973,7 +973,7 @@ TragOul leading Seaborne makes the Tidal Bloodbinder.
 
 First slot. No cooldown.
 
-A Skeletal Servant raised in or beside water swims fast and breathes water. From level 2 it carries a trident, and at level 3 its hits call Storm Strike lightning in rain.
+Sneak and right-click with bones to raise a skeletal servant while you stand in or next to water, and it swims fast and breathes underwater. From level 2 it fights with a trident, and at level 3 its hits in the rain call down lightning that deals extra damage, once every few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -992,7 +992,7 @@ A Skeletal Servant raised in or beside water swims fast and breathes water. From
 
 Second slot. Cooldown: 2.5 s.
 
-Out of bones and in water or rain, Marrow Armor spends raw cod or salmon to soften heavy hits.
+Passive: when a hit lands while you are in water or rain and you have no bones left for Deathless (which spends one bone to soak up part of a heavy hit), one raw cod or salmon is used instead and soaks up part of the hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1008,7 +1008,7 @@ Out of bones and in water or rain, Marrow Armor spends raw cod or salmon to soft
 
 Third slot. No cooldown.
 
-While you are wet, health Will of Pain would drain past your full health becomes a ward of absorption.
+Passive: while you are in water or rain, health Crimson Tide drains from an attacker (each mob or player that hurts you loses some health to you) that would heal you past full becomes absorption instead, up to a cap. The absorption fades a while after it last grew.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1029,7 +1029,7 @@ TragOul leading Stealth makes the Silent Bloodbinder.
 
 First slot. No cooldown.
 
-When Last Rites saves you, a Shadow Decoy falls where you stood and the hunters turn on it, while your invisibility lasts until you strike.
+Passive: when Deathless saves you from a killing blow (leaving you at half a heart instead of dying), a decoy (a copy of you) appears where you fell and the mobs that were hunting you attack it instead. You stay invisible until you hit something, or for a while at most.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1046,7 +1046,7 @@ When Last Rites saves you, a Shadow Decoy falls where you stood and the hunters 
 
 Second slot. No cooldown.
 
-Your Skeletal Servants move without a sound, and their first hit on a mob that has not seen them carries part of Assassinate's multiplier.
+Passive: your skeletal servants make no sound, and the first hit each one lands on a mob that is not targeting it is a sneak attack that deals bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1062,7 +1062,7 @@ Your Skeletal Servants move without a sound, and their first hit on a mob that h
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-Corpse Explosion leaves a smoke cloud on the corpse that hides you while you stand in it, as a Smoke Pellet cloud does.
+Passive: each mob you kill leaves a small smoke cloud on its body for a few seconds, alongside Plague Nova's blood nova. While you stand in the cloud you are invisible, and mobs hunting you lose track of you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1083,7 +1083,7 @@ TragOul leading Swords makes the Bladed Bloodbinder.
 
 First slot. Cooldown: 5 s.
 
-While you hold a sword, a kill fires a Corpse Lance carrying your Bloody Blade bleed and Poisoned Blade poison. From level 2 a lance kill banks an Heirloom Edge kill on your sword.
+Passive: when you kill a mob while holding a sword, an extra Plague Nova lance (a seeking bolt) flies from its body at the nearest other target. A target it hurts but does not kill bleeds (takes damage over time) and is poisoned. From level 2, its kills count toward your Heirloom Edge sword's damage bonus.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1101,7 +1101,7 @@ While you hold a sword, a kill fires a Corpse Lance carrying your Bloody Blade b
 
 Second slot. No cooldown.
 
-A Skeletal Servant raised while you hold a sword in your off hand carries a copy of it, Whetstone sharp and all, and fights in melee.
+Sneak and right-click with bones to raise a skeletal servant while you hold a sword in your off hand. The servant fights in melee with a copy of that sword, enchantments included, at reduced damage that rises with level. Your own sword is not used up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1116,7 +1116,7 @@ A Skeletal Servant raised while you hold a sword in your off hand carries a copy
 
 Third slot. No cooldown.
 
-Mobs that share a sword hit through Globe of Pain bleed as Bloody Blade makes them bleed.
+Passive: when Globe of Pain splits one of your sword hits onto nearby mobs (each takes a share of the hit), a few of those mobs also start to bleed with Witherblade's bleed (damage every quarter second for a few seconds).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1135,7 +1135,7 @@ TragOul leading Taming makes the Wild Bloodbinder.
 
 First slot. No cooldown.
 
-Healing from Will of Pain and Soul Siphon that you cannot use goes to your most hurt pet nearby.
+Passive: when Crimson Tide's healing (health you drain from attackers and a share of the damage you deal) would go past your full health, your most hurt pet nearby is healed by a share of the spare amount.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1152,7 +1152,7 @@ Healing from Will of Pain and Soul Siphon that you cannot use goes to your most 
 
 Second slot. No cooldown.
 
-When Marrow Armor spends a bone to soften a hit, your nearest hurt wolf gets the bone and heals.
+Passive: each time Deathless spends a bone to soak up part of a hit (one bone per heavy hit), your nearest hurt wolf heals some health.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1168,7 +1168,7 @@ When Marrow Armor spends a bone to soften a hit, your nearest hurt wolf gets the
 
 Third slot. Cooldown: 1 s.
 
-Globe of Pain splits your melee hits onto the mobs your pets are biting, wherever they are in the fight, not only those beside your target.
+Passive: when you hit a target in melee, up to a few mobs your pets bit in the last few seconds take the same damage as your target, as long as they are within range of you. It works like Globe of Pain's split but reaches wherever your pets are fighting.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1185,7 +1185,7 @@ TragOul leading Unarmed makes the Iron-Fisted Bloodbinder.
 
 First slot. Cooldown: 8 s.
 
-Every bare-hand hit of a streak on a hostile mob or player heals you for each stack, capped per second as Crimson Tide is, and Unbroken Combo's finisher heals you for half its damage.
+Passive: each hit you land without a melee weapon on a hostile mob or player adds a streak stack and heals you a little per stack, up to a limit each second. Stacks reset after a few seconds without a hit. An Unbroken Combo finisher (sneak and punch at full combo stacks) also heals you for a share of its damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1202,7 +1202,7 @@ Every bare-hand hit of a streak on a hostile mob or player heals you for each st
 
 Second slot. Cooldown: 5 s.
 
-A bare hand kill mid combo fires a Corpse Lance that carries your Combo Chain, hitting harder for each stack.
+Passive: when you kill a mob with no melee weapon in hand during a combo (stacks built by hits landed without a weapon), an extra Plague Nova lance (a seeking bolt) flies from its body at the nearest other target. It deals extra damage for each combo stack.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1218,7 +1218,7 @@ A bare hand kill mid combo fires a Corpse Lance that carries your Combo Chain, h
 
 Third slot. No cooldown.
 
-A hit Marrow Armor absorbs loads your next bare hand punch with the bone it spent.
+Passive: each time Deathless spends a bone to soak up part of a hit (one bone per heavy hit), your next punch with an empty main hand within a few seconds deals bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|

@@ -2,7 +2,7 @@
 title: "Skill - Seaborne"
 description: "Seaborne XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -336,7 +336,7 @@ Each strike is a real lightning bolt on the target, seen and heard like weather 
 | `thunderStrikeEveryReduction` | `1` | Hits removed from that count in a thunderstorm. |
 | `minimumStrikeEvery` | `2` | Fewest hits from one strike to the next; never below 2. |
 | `targetStrikeGapMillis` | `1500` | Shortest time between two strikes on the same target. |
-| `strikeGapMillis` | `600` | Shortest time between any two strikes by the player, which limits strikes across a crowd. |
+| `strikeGapMillis` | `600` | Shortest time between two strikes by the player, which limits strikes across a crowd. Strikes on hits your own hits set off, such as Globe of Pain shares, keep a separate gap. |
 | `targetMemoryMillis` | `20000` | Time a target is remembered after the last hit; after that the next hit counts as the first again. |
 | `xpPerStrike` | `4` | Skill XP per strike on a natural mob. |
 | `strikePassiveMobs` | `false` | Whether strikes land on mobs that are not hostile: animals, villagers and mobs that only fight back. |

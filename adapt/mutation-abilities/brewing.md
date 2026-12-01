@@ -23,7 +23,7 @@ Brewing leading Agility makes the Fleet Alchemist.
 
 First slot. No cooldown.
 
-Swiftness and Leaping potions from your stand carry your footwork. Whoever drinks one sprints on less hunger, as with Marathoner, and tramples nothing, as with Featherfoot. From level 2 Leaping also gives Roll Landing.
+Passive: Swiftness and Leaping potions brewed in a stand you placed help whoever drinks one. While the potion lasts, sprinting costs them less hunger and tramples no farmland. From level 2, a Leaping potion also cuts fall damage on landings made while sneaking.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -40,7 +40,7 @@ Swiftness and Leaping potions from your stand carry your footwork. Whoever drink
 
 Second slot. No cooldown.
 
-A lingering Leaping cloud you brewed becomes a launch pad. A jump inside it gets your Super Jump lift with no sneak needed, and anyone in it takes no fall damage on the way back down into it.
+Throw a lingering Leaping potion you brewed to turn its cloud into a launch pad for a while. Any player who jumps inside it is launched high, no sneak needed, and nothing takes fall damage landing in it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -57,7 +57,7 @@ A lingering Leaping cloud you brewed becomes a launch pad. A jump inside it gets
 
 Third slot. No cooldown.
 
-A splash of Slowness or Bottled Fatigue you brewed takes the legs out from under what it hits. Nothing hit can jump for a few seconds, and players lose their Wind Up speed and Armor-Up armor.
+Throw a splash potion you brewed that carries Slowness or Mining Fatigue: every mob or player it hits cannot jump for a few seconds. A player hit also loses the speed Wind Up and the armor Armor-Up had built up.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -77,7 +77,7 @@ Brewing leading Architect makes the Stonewrought Alchemist.
 
 First slot. No cooldown.
 
-A splash potion you brewed that breaks on a block you placed seeps through the connected blocks you placed. Each one gives the effect to what stands at it, so one bottle covers a wall or floor you built.
+Throw a splash potion you brewed at a block you placed: it seeps through the connected blocks you placed, up to a cap. Every mob or player next to one of those blocks, beyond the normal splash, gets the effects for part of the potion's length.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -93,7 +93,7 @@ A splash potion you brewed that breaks on a block you placed seeps through the c
 
 Second slot. No cooldown.
 
-Drinking a potion you brewed while you are building gives you Steady Hands' grace, no knockback and a softer fall, for part of the potion's time.
+Drink a potion you brewed within a few seconds of placing a block. For part of the potion's length you take no knockback, even from explosions, and can fall a few extra blocks without damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -111,7 +111,7 @@ Drinking a potion you brewed while you are building gives you Steady Hands' grac
 
 Third slot. No cooldown.
 
-With Haste from a potion you brewed on you, a Builder's Wand fill reaches into the ring past the wand's face. Each fill burns a little of the Haste.
+Sneak and place a block while you have Haste from a potion you brewed and drank. Extra blocks are laid on the same surface just outside the 3 by 3 around that spot, wherever the surface is the same block. They come from your inventory, and each fill uses up some of your Haste.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -131,7 +131,7 @@ Brewing leading Axes makes the Cleaving Alchemist.
 
 First slot. No cooldown.
 
-Drink a Strength or Haste potion you brewed and while it lasts each axe hit adds an extra Sunder stack, and Cleave's cone is wider.
+Drink a Strength or Haste potion you brewed. While that effect lasts, each axe hit adds an extra shred stack (lowers armor and toughness) to the target, and Sundering Cleave's arc reaches wider, so more targets around you take part of the hit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -148,7 +148,7 @@ Drink a Strength or Haste potion you brewed and while it lasts each axe hit adds
 
 Second slot. No cooldown.
 
-Your brewing stands count a lit campfire under them for Super Heated Brew. Right-click a stand with logs to feed it, and each log speeds the current brew.
+Passive: a lit campfire under a brewing stand you placed speeds up its brewing as fire would. Right-click the stand with a log while it brews to feed it, and each log fed makes the current brew go faster, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -165,7 +165,7 @@ Your brewing stands count a lit campfire under them for Super Heated Brew. Right
 
 Third slot. No cooldown.
 
-Enemies standing in a lingering cloud you threw slowly gain Sunder stacks, their armor eaten away while they stay inside.
+Passive: every mob or player standing in a lingering potion cloud you threw, except you, slowly gains shred stacks (each lowers armor and toughness) while it stays inside, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -186,7 +186,7 @@ Brewing leading Blocking makes the Shielded Alchemist.
 
 First slot. No cooldown.
 
-Drink a harmful potion you brewed while holding a shield and it does not touch you. Instead your next blocked hits put that effect on the attacker.
+Drink a potion you brewed that has a harmful effect while holding a shield. Its effects skip you and coat the shield instead: the next few hits you block give its harmful effects to the attacker for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -198,7 +198,7 @@ Drink a harmful potion you brewed while holding a shield and it does not touch y
 
 Second slot. No cooldown.
 
-A lingering potion you brewed and threw at your own feet keeps its full size as long as you hold Bastion Stance inside it.
+Throw a lingering potion you brewed at your feet, then raise your shield and sneak inside the cloud. While you hold that stance, up to a time limit, the cloud keeps giving its effects at full size to every mob or player in it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -213,7 +213,7 @@ A lingering potion you brewed and threw at your own feet keeps its full size as 
 
 Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-When an axe knocks your shield out of use or it breaks, a helpful potion you brewed is drunk from your hotbar at once.
+Passive: when an axe hit knocks down your raised shield or your shield breaks, the first potion you brewed with only helpful effects in your hotbar is drunk at once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -231,7 +231,7 @@ Brewing leading Chronos makes the Timeless Alchemist.
 
 First slot. No cooldown.
 
-Finished potions left in your brewing stand keep aging and slowly gain length, up to a cap.
+Passive: finished potions left in a brewing stand you placed keep aging, gaining a tenth more length every few minutes, up to a cap. Aging runs only while you are online.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -248,7 +248,7 @@ Finished potions left in your brewing stand keep aging and slowly gain length, u
 
 Second slot. No cooldown.
 
-A splash potion you brewed splashes a second time at the same spot a moment later, the way Temporal Echo replays a shot. The echo is weaker than the first splash.
+Throw a splash potion you brewed and it splashes again at the same spot a moment later. The echo gives its lasting effects again, for part of their length, to every mob or player near the spot. Healing and Harming do not echo.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -264,7 +264,7 @@ A splash potion you brewed splashes a second time at the same spot a moment late
 
 Third slot. No cooldown.
 
-When Hourglass Guard saves you, the first Healing or Regeneration potion you brewed in your hotbar is drunk at once, with no drinking time.
+Passive: when Second Chance saves you from a killing hit, the first potion you brewed in your hotbar that carries Healing or Regeneration is drunk at once, and its lasting effects can run longer than normal.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -283,7 +283,7 @@ Brewing leading Crafting makes the Forged Alchemist.
 
 First slot. No cooldown.
 
-Shift-click an ingredient into your stand and it brews more rounds in a row, as Bulk Artisan does for crafts: after each one the finished bottles go to your inventory and fresh bottles and ingredient come from it.
+Shift-click an item from your inventory into a brewing stand's top slot to brew extra rounds in a row. After each round the finished potions go to your inventory, and fresh bottles like the ones you started with, plus another of that item, are taken from it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -298,7 +298,7 @@ Shift-click an ingredient into your stand and it brews more rounds in a row, as 
 
 Second slot. No cooldown.
 
-Thrifty Hands works at your stand: a brew can finish without using up its ingredient, which stays in the top slot for the next round.
+Passive: a brew that finishes in a brewing stand you placed may leave its top-slot item unused, ready for the next round. It works only while you are online.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -313,7 +313,7 @@ Thrifty Hands works at your stand: a brew can finish without using up its ingred
 
 Third slot. No cooldown.
 
-Right-click with a brewing stand in hand to open the last brewing stand of yours you used, from a distance, as a Portable Table opens a grid.
+Right-click the air with a brewing stand item in your main hand to open the last brewing stand you placed and used, from a distance. It must be in the same world and within reach, and it is forgotten when you log out.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -332,7 +332,7 @@ Brewing leading Discovery makes the Wayfaring Alchemist.
 
 First slot. No cooldown.
 
-Night Vision potions you brewed make chests and spawners show as Keen Eye shows them, from farther away, and nearby ores show through stone in their own color while they last.
+Drink a Night Vision potion you brewed. While it lasts, up to a cap, chests, barrels and spawners around you, and ores close by, get an outline you can see through blocks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -349,7 +349,7 @@ Night Vision potions you brewed make chests and spawners show as Keen Eye shows 
 
 Second slot. No cooldown.
 
-Creatures caught by a splash potion you brewed glow through walls for a while, and the strongest one shows you its Insight health readout.
+Throw a splash potion you brewed: every mob or player it hits, except you, glows through walls for a while, and your action bar shows the health of the toughest one hit. Everyone can see the glow.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -364,7 +364,7 @@ Creatures caught by a splash potion you brewed glow through walls for a while, a
 
 Third slot. No cooldown.
 
-Your brewing stands work faster in the Nether, deserts and badlands, where Super Heated Brew already likes the heat.
+Passive: brewing stands you placed in the Nether, deserts or badlands brew faster. It works only while you are online.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -383,7 +383,7 @@ Brewing leading Enchanting makes the Runic Alchemist.
 
 First slot. No cooldown.
 
-An enchanted book can go into your stand as a last ingredient. Its highest enchantment is spent and the potions gain a matching second effect: Sharpness adds Strength, Protection adds Resistance, Feather Falling adds Slow Falling, Respiration adds Water Breathing.
+Brew a second effect into a plain potion, chosen by the strongest matching enchantment on an enchanted book. Sharpness adds Strength, Protection adds Resistance, Fire Protection adds Fire Resistance, Feather Falling adds Slow Falling. Respiration adds Water Breathing, Efficiency adds Haste, Depth Strider adds Dolphin's Grace. The book is used up even with no match.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -399,7 +399,7 @@ An enchanted book can go into your stand as a last ingredient. Its highest encha
 
 Second slot. No cooldown.
 
-Glass bottles brewed with lapis as the ingredient bottle your own experience as bottles o' enchanting, losing some of it along the way.
+Brew Bottles o' Enchanting that store your own experience points: each bottle takes experience from you when the brew finishes and gives back less when thrown. A bottle you cannot pay for comes out as an empty glass bottle.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -415,7 +415,7 @@ Glass bottles brewed with lapis as the ingredient bottle your own experience as 
 
 Third slot. No cooldown.
 
-A Healing or Regeneration splash you brewed, thrown at a cursed item on the ground, can wash Curse of Vanishing or Binding from it.
+Throw a splash potion you brewed that carries Healing or Regeneration onto items lying on the ground. Each Curse of Vanishing or Curse of Binding on them may wash off.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -434,7 +434,7 @@ Brewing leading Excavation makes the Earthen Alchemist.
 
 First slot. No cooldown.
 
-A splash potion you brewed that lands on dirt, sand, gravel, clay or mud soaks into a 3 by 3 patch. Mobs standing on it get the effect for a short time, and Lingering Brew keeps the patch wet longer.
+Throw a splash potion you brewed onto soft ground such as dirt, sand, gravel, clay or mud to soak a 3 by 3 patch. Every mob or player standing on it keeps getting a short dose of the potion's lasting effects until the patch dries. Master Distiller makes the patch last longer.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -451,7 +451,7 @@ A splash potion you brewed that lands on dirt, sand, gravel, clay or mud soaks i
 
 Second slot. No cooldown.
 
-A brewing stand you own that stands on mud, clay or soul soil brews faster, and its potions last longer.
+Passive: brewing stands you placed on mud, packed mud, clay or soul soil brew faster, and the potions they brew last longer. It works only while you are online.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -467,7 +467,7 @@ A brewing stand you own that stands on mud, clay or soul soil brews faster, and 
 
 Third slot. No cooldown.
 
-Drink a Haste potion you brewed with a shovel in hand and Tunneler carves on every dig without sneaking while it lasts.
+Drink a Haste potion you brewed with a shovel in your main hand. While its Haste lasts, up to a cap, each block you dig with a shovel without sneaking also breaks extra blocks around it in the plane you face, each costing shovel durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -488,7 +488,7 @@ Brewing leading Golemancy makes the Clockwork Alchemist.
 
 First slot. No cooldown.
 
-A helpful splash potion you brewed lasts much longer on your golem, and the golem shares the effect with you and your other golems close to it.
+Throw a splash potion you brewed with only helpful effects at your golems. Each of your golems it hits keeps the effects several times as long, and passes them at normal length to you and your other golems close to it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -504,7 +504,7 @@ A helpful splash potion you brewed lasts much longer on your golem, and the gole
 
 Second slot. No cooldown.
 
-Healing and Regeneration splash potions you brewed heal your golems several times as much, as Golem Mending's remedies do.
+Throw a splash potion you brewed that carries Healing or Regeneration at your golems. On them Healing heals several times as much, and Regeneration lasts several times as long.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -515,7 +515,7 @@ Healing and Regeneration splash potions you brewed heal your golems several time
 
 Third slot. No cooldown.
 
-A Bottled Decay splash ages your copper golem one patina stage for more armor, and a Bottled Haste splash scrapes it back one stage for more speed. The stage holds for a while.
+Throw a splash potion you brewed that carries Wither or Haste at your copper golems. Wither ages each one a patina stage (more armor under Copper Frame), and Haste scrapes one back a stage (faster). The new stage is waxed in place for a while, then weathering goes on.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -534,7 +534,7 @@ Brewing leading Herbalism makes the Verdant Alchemist.
 
 First slot. No cooldown.
 
-Small flowers work as brewing ingredients on awkward potions and brew in their suspicious stew effect: poppy gives Night Vision, cornflower Jump Boost, allium Fire Resistance, lily of the valley Poison, and higher levels unlock more.
+Brew flower potions that bottle the effect each small flower gives in suspicious stew, such as Night Vision, Jump Boost or Poison. Higher levels unlock more flowers, and a flower you have not unlocked yet brews a potion with no effect.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -550,7 +550,7 @@ Small flowers work as brewing ingredients on awkward potions and brew in their s
 
 Second slot. No cooldown.
 
-A splash Healing or Regeneration potion you brewed grows every crop it lands on. One bottle tends a corner of a field.
+Throw a splash potion you brewed that carries Healing or Regeneration: every crop around the spot where it lands grows a few stages at once.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -565,7 +565,7 @@ A splash Healing or Regeneration potion you brewed grows every crop it lands on.
 
 Third slot. No cooldown.
 
-Right-click a brewing stand you own with bone meal to fuel it in place of blaze powder. A farm's compost keeps the cellar running.
+Right-click a brewing stand you placed with bone meal to fuel it in place of blaze powder. Each bone meal adds a few brews of fuel, up to a full stand's worth.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -585,7 +585,7 @@ Brewing leading Hunter makes the Feral Alchemist.
 
 First slot. No cooldown.
 
-A creature splashed by your potion or standing in your lingering cloud leaves a Blood Trail. At the top level, killing it while the trail is live can drop Trophy Skinner materials as if the kill were clean.
+Passive: every mob your splash or lingering potion reaches leaves a blood trail only you can see for a while, so you can track it. At level 3, killing one of those mobs while its trail lasts may drop a trophy (extra leather, bones and similar) as Stalker's Trail does.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -604,7 +604,7 @@ A creature splashed by your potion or standing in your lingering cloud leaves a 
 
 Second slot. No cooldown.
 
-A lingering potion thrown onto your Hunter's Snare soaks into it. When a monster trips the snare, the cloud bursts out around it.
+Throw a lingering potion you brewed onto a snare you set with Stalker's Trail: the cloud soaks into it instead of spreading. When a hostile mob steps next to that snare, the potion bursts out around it, giving its effects to every mob or player close by.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -615,7 +615,7 @@ A lingering potion thrown onto your Hunter's Snare soaks into it. When a monster
 
 Third slot. No cooldown.
 
-The Regeneration, Speed, Strength and Resistance you get from Hunter's on-hit adaptations last longer, stretched like the potions from your own stand.
+Passive: Regeneration and Resistance that your abilities give you the moment you are hit, such as Blood Frenzy's Regeneration and Hunter's Resistance, last longer.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -635,7 +635,7 @@ Brewing leading Kinetics makes the Kinetic Alchemist.
 
 First slot. No cooldown.
 
-Splash potions you throw burst with Windburst force, throwing nearby mobs outward and up. Your pets and allies are skipped.
+Passive: any splash potion you throw also bursts where it lands, throwing every mob or player nearby outward and up. You, your pets and your teammates are not thrown.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -652,7 +652,7 @@ Splash potions you throw burst with Windburst force, throwing nearby mobs outwar
 
 Second slot. No cooldown.
 
-You and your allies landing inside a lingering cloud you threw bounce as with Rubber Soul and take no fall damage there.
+Passive: you and your teammates take no fall damage landing inside a lingering potion cloud you threw, and bounce back up instead, higher after longer falls.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -668,7 +668,7 @@ You and your allies landing inside a lingering cloud you threw bounce as with Ru
 
 Third slot. No cooldown.
 
-Drinking a potion you brewed while a mace or spear is in your main hand gives you Heavy Frame's knockback resistance for a while, without the slowdown.
+Drink a potion you brewed with a mace or spear in your main hand to resist knockback, explosions included, for a while, as Heavy Frame does but without its slowdown.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -684,7 +684,7 @@ Brewing leading Nether makes the Infernal Alchemist.
 
 First slot. Cooldown: 45 s.
 
-Your brewing stands over soul fire or lava brew Strength, Fire Resistance, Speed and Regeneration one level higher, up to III, for two thirds of the duration.
+Passive: when a brew finishes in a brewing stand you placed over soul fire, a lit soul campfire or lava, some of its Strength, Fire Resistance, Speed and Regeneration potions come out one level stronger, up to level III, but shorter.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -701,7 +701,7 @@ Your brewing stands over soul fire or lava brew Strength, Fire Resistance, Speed
 
 Second slot. No cooldown.
 
-Crimson or warped fungus stands in for nether wart. Crimson brews awkward potions that also carry Fire Resistance, warped ones that carry Slow Falling, and potions brewed from them keep it.
+Brew a fungal awkward potion that carries Fire Resistance or Slow Falling for a short time. Every potion you then brew from it keeps that extra effect on top of its own.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -717,7 +717,7 @@ Crimson or warped fungus stands in for nether wart. Crimson brews awkward potion
 
 Third slot. No cooldown.
 
-Drinking a potion you brewed while burning puts the fire out and turns the burn time left into Regeneration.
+Drink a potion you brewed while you are on fire to put the fire out at once. The burn time you had left turns into Regeneration, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -737,7 +737,7 @@ Brewing leading Pickaxes makes the Deep Alchemist.
 
 First slot. No cooldown.
 
-Drinking a potion you brewed starts a free Quarry Sense scan, and it repeats while the potion lasts. No pickaxe or sneak click needed.
+Drink a potion you brewed to start scanning for ores around you, repeated every few seconds while the potion lasts, up to a cap. Each scan outlines nearby ores in their own color through blocks, as Quarry Sense does, with no pickaxe or click needed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -754,7 +754,7 @@ Drinking a potion you brewed starts a free Quarry Sense scan, and it repeats whi
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-A harmful splash potion you brewed that hits stone, deepslate or ore eats through it, breaking blocks there at your hotbar pickaxe's tier. Ore it breaks drops as if mined.
+Throw a harmful splash potion you brewed at stone, deepslate or ore while a pickaxe is in your hotbar. It eats through a few connected rock blocks, which drop what that pickaxe would mine from them. Blocks the pickaxe cannot mine are left alone.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -765,7 +765,7 @@ A harmful splash potion you brewed that hits stone, deepslate or ore eats throug
 
 Third slot. No cooldown.
 
-Redstone you mined yourself goes further in your stand: a potion lengthened with it gains more of the added length.
+Passive: redstone dust from redstone ore you mine is marked as yours. When you use it to lengthen potions in a brewing stand you placed, they gain extra length on top of the usual increase.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -784,7 +784,7 @@ Brewing leading Ranged makes the Far-Sighted Alchemist.
 
 First slot. No cooldown.
 
-Sneak and right-click your brewing stand with arrows in hand: a finished potion in it tips a bundle of them, with Lingering Brew's longer lengths when you have it.
+Sneak and right-click a brewing stand you placed while holding plain arrows. A finished potion in the stand is used up to tip a bundle of those arrows with its effects, which last longer when you have Master Distiller.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -796,7 +796,7 @@ Sneak and right-click your brewing stand with arrows in hand: a finished potion 
 
 Second slot. No cooldown.
 
-A spider eye brews a Night Vision potion into an Eagle Draught. While it lasts, each shot you loose marks where it will land, and drawing a bow spots targets from twice Heartseeker's lock range.
+Brew an Eagle Draught and drink it. While it lasts, a ring marks where each arrow you shoot will land, and starting to draw a bow makes the mob or player you aim at glow for a moment, even from far away.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -809,7 +809,7 @@ A spider eye brews a Night Vision potion into an Eagle Draught. While it lasts, 
 
 Third slot. No cooldown.
 
-Arrows you get back with Arrow Recovery from a creature under one of your potions can come back tipped with that potion.
+Passive: when Arrow Recovery gives you back an arrow from a mob or player that your splash or lingering potion reached recently, the arrow may come back tipped with that potion's effects.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -828,7 +828,7 @@ Brewing leading Rift makes the Rifted Alchemist.
 
 First slot. No cooldown.
 
-An ender pearl brews an awkward potion into a Rift Potion. Drinking it blinks you along your look to a safe spot; the splash version flings each mob it hits away.
+Brew a Rift Potion. Drink it to blink forward where you look to a safe spot nearby, or brew it into a splash potion and throw it to fling every mob or player it hits away from where it lands.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -845,7 +845,7 @@ An ender pearl brews an awkward potion into a Rift Potion. Drinking it blinks yo
 
 Second slot. No cooldown.
 
-A brewing stand you own sends finished potions straight into your ender chest when the brew completes. Leave a cellar running and drink from it anywhere.
+Passive: when a brew finishes in a brewing stand you placed while you are online, some of its potions go straight into your ender chest. Bottles your ender chest has no room for stay in the stand.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -860,7 +860,7 @@ A brewing stand you own sends finished potions straight into your ender chest wh
 
 Third slot. No cooldown.
 
-Rift Resistance counts as one of your brews: it lasts several times as long, long enough to matter in a fight.
+Passive: Rift Resistance, the hidden Resistance you get after a Phase Step blink or a Rift Gate trip, lasts several times as long, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -880,7 +880,7 @@ Brewing leading Seaborne makes the Tidal Alchemist.
 
 First slot. No cooldown.
 
-A brewing stand of yours touching water brews faster. Its potions last longer on anyone who drinks them while wet.
+Passive: brewing stands you placed that touch water brew faster. Their potions last longer for anyone who drinks them while standing in water. It works only while you are online.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -896,7 +896,7 @@ A brewing stand of yours touching water brews faster. Its potions last longer on
 
 Second slot. No cooldown.
 
-Your stand takes sea reagents. Dried kelp brews a Brine Draught that gives Brine Skin's regeneration in water, and a nautilus shell brews a Tide Draught that gives Dolphin's Grace.
+Brew a Brine Draught or a Tide Draught. A Brine Draught makes you regenerate health whenever you are in water while it lasts, and a Tide Draught gives you Dolphin's Grace for faster swimming.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -908,7 +908,7 @@ Your stand takes sea reagents. Dried kelp brews a Brine Draught that gives Brine
 
 Third slot. No cooldown.
 
-A splash of Blindness or Bottled Darkness you brewed that lands in water spreads like Ink Veil's cloud, wider than the splash and blinding every monster in it.
+Throw a splash potion you brewed that carries Blindness or Darkness into water. The ink spreads wider than the splash and blinds every hostile mob in it for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -929,7 +929,7 @@ Brewing leading Stealth makes the Silent Alchemist.
 
 First slot. No cooldown.
 
-Lingering potions you throw leave a cloud that hides you and your teammates inside it as Smoke Pellet does. From level 2, mobs inside lose their targets.
+Throw a lingering potion and, for a while after it lands, you and your teammates turn invisible while standing in its cloud. From level 2, mobs in the cloud also lose their targets.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -945,7 +945,7 @@ Lingering potions you throw leave a cloud that hides you and your teammates insi
 
 Second slot. Cooldown: 40 s, 30 s, 20 s at levels 1, 2 and 3.
 
-Drink an Invisibility potion you brewed while sneaking and a Shadow Decoy drops where you stood, drawing the hunters while you walk off.
+Drink an Invisibility potion you brewed while sneaking to leave a decoy where you stand: a copy of you that nearby mobs attack instead of you for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -960,7 +960,7 @@ Drink an Invisibility potion you brewed while sneaking and a Shadow Decoy drops 
 
 Third slot. No cooldown.
 
-Brewing stands you own in darkness get a larger Lingering Brew bonus.
+Passive: when a brew finishes in a brewing stand you placed in the dark, the extra length Master Distiller adds to its potions grows further. It works only while you are online.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -980,7 +980,7 @@ Brewing leading Swords makes the Bladed Alchemist.
 
 First slot. No cooldown.
 
-Your harmful splash potions cut as well as sting: everything they hit bleeds as from Bloody Blade, and your next sword hit on a bleeding target gets Executioner's Edge's bonus whatever its health.
+Throw a harmful splash potion you brewed: every target it hits bleeds (takes damage over time) for a few seconds. Your next sword hit on a bleeding target deals the bonus damage normally kept for targets at low health. Your pets are spared.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -999,7 +999,7 @@ Your harmful splash potions cut as well as sting: everything they hit bleeds as 
 
 Second slot. No cooldown.
 
-Brew a Strength potion with flint to make whetstone oil. Drinking it with a sword in hand sharpens the sword as Whetstone Ritual does, with no grindstone and no levels.
+Brew Whetstone Oil and drink it with a sword in your main hand. For a few minutes your attacks deal bonus damage, and the bonus stays with you if you switch weapons.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1015,7 +1015,7 @@ Brew a Strength potion with flint to make whetstone oil. Drinking it with a swor
 
 Third slot. No cooldown.
 
-A sword kill stretches the potions you brewed that are running on you.
+Kill a mob or player with a sword in your main hand to add time to every effect still running on you from a potion you brewed and drank, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1035,7 +1035,7 @@ Brewing leading Taming makes the Wild Alchemist.
 
 First slot. No cooldown.
 
-Splash and lingering potions you brewed never hurt your own pets, and a helpful one that lands on a pet lasts longer on it.
+Passive: splash and lingering potions you brewed never hurt your own pets, and their helpful effects last longer on your pets.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1050,7 +1050,7 @@ Splash and lingering potions you brewed never hurt your own pets, and a helpful 
 
 Second slot. No cooldown.
 
-Drinking a helpful potion you brewed gives the same effects to your pets close by, for part of the length.
+Drink a potion you brewed that has only helpful effects to give the same effects to your pets nearby, for part of the potion's length. Instant effects such as Healing are not shared.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1067,7 +1067,7 @@ Drinking a helpful potion you brewed gives the same effects to your pets close b
 
 Third slot. No cooldown.
 
-When Last Breath saves a pet, a Healing or Regeneration potion you brewed is taken from your inventory and used on it.
+Passive: when Blood Bond saves one of your pets from a killing hit, a Healing or Regeneration potion you brewed is taken from your inventory and used on it. The pet regains health and gets any Regeneration the potion carries.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1087,7 +1087,7 @@ Brewing leading TragOul makes the Sanguine Alchemist.
 
 First slot. No cooldown.
 
-A blood globe from Bone Harvest you pick up charges your stand: the next brew there raises some of its potions one level past their cap, and while you are under one of them Soul Siphon heals more.
+Passive: picking up a blood globe (dropped by Bone Harvest kills) stores a blood charge. The next brew in a stand you placed uses it to raise some of its potions one level, up to level III. While one of those potions you drank lasts, your hits heal you extra on top of Crimson Tide's life steal.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1105,7 +1105,7 @@ A blood globe from Bone Harvest you pick up charges your stand: the next brew th
 
 Second slot. Cooldown: 10 min.
 
-Drinking a Bottled Life you brewed winds back Last Rites, cutting what is left of its cooldown.
+Drink a Health Boost potion you brewed while Deathless's death save (the one that leaves you at half a heart instead of dying) is recharging, to cut a share of the time it has left.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1120,7 +1120,7 @@ Drinking a Bottled Life you brewed winds back Last Rites, cutting what is left o
 
 Third slot. No cooldown.
 
-The effects Blood Pact grants you are treated as your own brews and last longer.
+Passive: the Regeneration, Resistance, Fire Resistance, Absorption and Night Vision that Blood Pact gives you (random buffs after a heavy hit) last longer. Its Speed and Jump Boost do not.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1139,7 +1139,7 @@ Brewing leading Unarmed makes the Iron-Fisted Alchemist.
 
 First slot. No cooldown.
 
-Drinking a potion you brewed coats your fists: your next bare-hand hits give its effect to what you hit. A Poison or Weakness brew turns into a brawler's tool.
+Drink a potion you brewed to coat your fists. Your next few hits with an empty main hand also give the target the potion's lasting effects for a few seconds, and you still get them yourself.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1155,7 +1155,7 @@ Drinking a potion you brewed coats your fists: your next bare-hand hits give its
 
 Second slot. No cooldown.
 
-Brew a Strength potion with an iron ingot to make a Brawler's Draught. Its Strength only works while your hands are empty, but it is one level higher.
+Brew a Brawler's Draught and drink it. For a few minutes your hits with an empty main hand deal the extra damage of a strong Strength effect. Hits with anything in your hand get nothing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1171,7 +1171,7 @@ Brew a Strength potion with an iron ingot to make a Brawler's Draught. Its Stren
 
 Third slot. No cooldown.
 
-With no armor on, the way Glass Cannon fights, potions you brewed last longer on you.
+Drink a potion you brewed while wearing no armor at all, and its effects last longer on you. Instant effects such as Healing are unchanged.
 
 | Key | Default | What it does |
 |---|---|---|

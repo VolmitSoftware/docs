@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Crafting"
 description: "The abilities of every mutation Crafting leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -23,13 +23,12 @@ Crafting leading Agility makes the Fleet Artisan.
 
 First slot. Cooldown: 3 s.
 
-Boots you craft come out broken in. Wearing them, a sprint starts with a burst of speed and Marathoner saves more sprint hunger.
+Passive: boots you craft carry your mark. While you wear your own marked boots and have Slipstream, starting a sprint gives you a short burst of Speed that covers Slipstream's slow build-up.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `3000, 3000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `startByLevel` | `0.2, 0.3, 0.4` | How far toward top speed a sprint starts at levels 1, 2 and 3. |
-| `hungerSavedByLevel` | `0.15, 0.25, 0.35` | Extra share of sprint hunger saved at levels 1, 2 and 3. |
 | `burstTicks` | `40` | Ticks of Speed I at the top start share, scaled down for lower levels. |
 
 ### Hurdle Rails
@@ -40,7 +39,7 @@ Boots you craft come out broken in. Wearing them, a sprint starts with a burst o
 
 Second slot. No cooldown.
 
-Fences, walls and gates you craft are hurdles. Vaulting one you placed carries you farther forward.
+Passive: fences, walls and fence gates you craft carry your mark. When Vault (sprint and jump at a fence to clear it) takes you over one you placed, it carries you farther forward.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -52,7 +51,7 @@ Fences, walls and gates you craft are hurdles. Vaulting one you placed carries y
 
 Third slot. No cooldown.
 
-Each craft you take from a Portable Table you opened mid sprint banks a few seconds of Armor Up's armor.
+Passive: when you open a workstation from your hand with Field Workshop (click the air holding it) while sprinting, each craft you take from it gives you bonus armor for a few seconds. More crafts add time, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -69,7 +68,7 @@ Crafting leading Architect makes the Stonewrought Artisan.
 
 First slot. No cooldown.
 
-A Mason's Template and a chest craft into a crate holding every block the copy needs. Right-click a spot to see the build, left-click to turn it, and right-click again to unfold it there.
+Craft the Prefab Crate to pack a build copied with a Mason's Template (Skyhook's copy tool) and every block it needs from your inventory. Right-click a spot to preview it, left-click to turn it, and right-click the same spot again to unfold it there. Blocks it could not place come back with the template.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -84,7 +83,7 @@ A Mason's Template and a chest craft into a crate holding every block the copy n
 
 Second slot. No cooldown.
 
-Craft a Mason's Template with paper to copy its shape and rotation, so a friend can build it with their own blocks.
+Craft a copy of a Mason's Template (Skyhook's copy tool) that holds a saved shape: you get new templates with the same shape and rotation, and yours comes back. Each copy costs paper from your inventory, and another player can build from a copy with their own blocks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -96,7 +95,7 @@ Craft a Mason's Template with paper to copy its shape and rotation, so a friend 
 
 Third slot. No cooldown.
 
-Chalk Line wands you craft roll Masterwork, and a Masterwork wand sets points on blocks farther away than you can reach.
+Passive: Chalk Wands you craft for Master Builder (wands that draw build guides only you see) can roll a Masterwork bonus, as Grand Artisan's tools and armor do. While you hold a Masterwork wand, your block reach is longer, so you can set its points far away.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -115,7 +114,7 @@ Crafting leading Axes makes the Cleaving Artisan.
 
 First slot. No cooldown.
 
-Sneak and right-click a dropped item with an axe to take it apart as Deconstruction does. Wooden items give back more of their planks.
+Sneak and right-click a dropped item with any axe to take it apart into half of its main material, as Unmaker's take-apart does with shears. Wooden items give back a larger share of their planks. Each item taken apart costs the axe durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -126,7 +125,7 @@ Sneak and right-click a dropped item with an axe to take it apart as Deconstruct
 
 Second slot. No cooldown.
 
-Logs you chop mark the planks and sticks cut from them, and tools and armor crafted from your own wood roll Masterwork more often.
+Passive: logs you break carry your mark, and so do the planks and sticks you craft from them. Tools and armor you craft with any of your marked wood roll a Masterwork bonus (extra durability shown as Masterwork on the item) more often than your usual chance.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -141,7 +140,7 @@ Logs you chop mark the planks and sticks cut from them, and tools and armor craf
 
 Third slot. No cooldown.
 
-A Throwing Axe that lands among dropped items takes them apart, and the materials stay where they fell.
+Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) lands, the dropped items right around that spot are taken apart, as Unmaker's take-apart does. Each gives back a share of its main material, left where the item lay.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -158,7 +157,7 @@ Crafting leading Blocking makes the Shielded Artisan.
 
 First slot. Cooldown: 1.5 s.
 
-Shields you craft roll Masterwork, and a Masterwork shield widens Perfect Guard's window by the Masterwork durability it carries.
+Passive: shields you craft can roll a Masterwork bonus (extra durability), as Grand Artisan's tools and armor do. With Mirror Guard, a Masterwork shield raised a little too early for the parry still cancels the hit, without reflecting it, and a bigger bonus allows an earlier raise.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -176,7 +175,7 @@ Shields you craft roll Masterwork, and a Masterwork shield widens Perfect Guard'
 
 Second slot. No cooldown.
 
-A damaged shield in the crafting grid with planks or iron ingots beside it comes out repaired, with no anvil and no level cost.
+Craft a damaged shield together with the patch materials the recipe shows to repair it, with no anvil and no level cost. Each patch restores a set amount of durability, and one craft takes several patches.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -191,7 +190,7 @@ A damaged shield in the crafting grid with planks or iron ingots beside it comes
 
 Third slot. No cooldown.
 
-While you have a Portable Table open, hits from the front are taken by the shield in your off hand, so you can craft in the field without turning your back.
+Passive: while a workstation you opened from your hand with Field Workshop (click the air holding it) is open, a hit from in front of you is stopped by the shield in your off hand, which loses durability instead. A shield worn out this way breaks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -207,7 +206,7 @@ Crafting leading Brewing makes the Distilled Artisan.
 
 First slot. No cooldown.
 
-Craft a food with a potion and you get portions that each give the potion's effect when eaten, for part of its length.
+Craft brewed rations to stretch a potion over several meals: each portion gives the potion's first effect when eaten, for a share of the potion's length. Shift-click crafting does not work for them.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -223,7 +222,7 @@ Craft a food with a potion and you get portions that each give the potion's effe
 
 Second slot. No cooldown.
 
-Two potions of the same effect crafted together make one bottle that lasts the longer length plus part of the shorter.
+Craft a spliced potion to merge two drinkable potions of the same effect into one bottle. It lasts as long as the longer one plus a share of the shorter, at the stronger level of the two.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -238,7 +237,7 @@ Two potions of the same effect crafted together make one bottle that lasts the l
 
 Third slot. No cooldown.
 
-Armor crafted with a beneficial potion holds a little of it. When the wearer is hit, the piece can give a few seconds of that effect, once every 30 seconds.
+Craft steeped armor: an armor piece that holds a beneficial potion's effect, named on the piece. When a mob or player hits you while you wear it, it may give you that effect for a few seconds, and each piece has its own cooldown.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -259,7 +258,7 @@ Crafting leading Chronos makes the Timeless Artisan.
 
 First slot. No cooldown.
 
-Taking apart a piece you crafted a short while ago with Deconstruction gives back more of its ingredients, as if the craft never happened.
+Passive: when you take apart an unstackable item you crafted a short while ago with Unmaker's take-apart (drop it, then sneak and right-click it with shears), you get back a larger share of its main material.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -275,7 +274,7 @@ Taking apart a piece you crafted a short while ago with Deconstruction gives bac
 
 Second slot. No cooldown.
 
-Craft a sword or axe with a clock to make it carry Aberrant Touch. Its hits add slowness stacks that root a target at the threshold.
+Craft a Clockwork Edge sword or axe. While you have Frozen Moment, its hits on mobs add stacks of Slowness, each stack one level stronger, and a few stacks root the target (stop it in place) for a moment, then the count starts over. Players are not affected.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -295,7 +294,7 @@ Craft a sword or axe with a clock to make it carry Aberrant Touch. Its hits add 
 
 Third slot. No cooldown.
 
-Crafting the same recipe again soon after hands some ingredients back. Each repeat refreshes the window.
+Passive: when you take a craft from the same recipe as your last one within a few seconds, some of the materials it used come back to your inventory. Each repeat restarts the timer, and only recipes made from several different materials count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -316,7 +315,7 @@ Crafting leading Discovery makes the Wayfaring Artisan.
 
 First slot. No cooldown.
 
-Crafting a compass points your compass at the nearest structure Sixth Sense tracks.
+Passive: when you craft a compass, every ordinary compass you carry points at the nearest structure within range, such as a village, desert pyramid, igloo or buried treasure. It needs Omniscience.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -332,7 +331,7 @@ Crafting a compass points your compass at the nearest structure Sixth Sense trac
 
 Second slot. No cooldown.
 
-With Relic Appraiser, a pottery sherd pressed into clay at the table makes a copy of it, and the original comes back.
+Craft a copy of a pottery sherd and get your original back as well. Each copy costs some clay, and copies are limited to a few each real-world day.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -344,7 +343,7 @@ With Relic Appraiser, a pottery sherd pressed into clay at the table makes a cop
 
 Third slot. No cooldown.
 
-Taking apart gear a mob dropped with Deconstruction counts toward that species' Field Notes as kills.
+Passive: unstackable items a mob drops when a player kills it remember the mob's kind. With Explorer's Luck, taking one apart with Unmaker's take-apart (drop it, then sneak and right-click it with shears) counts as kills toward Explorer's Luck's bonus damage against that kind.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -362,7 +361,7 @@ Crafting leading Enchanting makes the Runic Artisan.
 
 First slot. No cooldown.
 
-Reforge gear at a smithing table with an enchanted book in the template slot to write the book's enchantments onto it. At level 3 a Masterwork piece also raises its lowest enchantment one level.
+Use a smithing table to write an enchanted book's strongest enchantments onto a tool, weapon or armor piece, using up the book. At level 3, a piece with a Masterwork bonus (extra durability shown as Masterwork on the item) also raises its lowest enchantment by one level.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -378,7 +377,7 @@ Reforge gear at a smithing table with an enchanted book in the template slot to 
 
 Second slot. No cooldown.
 
-Taking apart an enchanted item with Deconstruction can give back one of its enchantments as a book.
+Passive: when you take apart an enchanted item with Unmaker's take-apart (drop it, then sneak and right-click it with shears), you may also get one of its enchantments back on an enchanted book. Level 1 returns its lowest enchantment, level 2 a random one and level 3 its highest.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -389,7 +388,7 @@ Taking apart an enchanted item with Deconstruction can give back one of its ench
 
 Third slot. No cooldown.
 
-Masterwork gear costs fewer levels at the anvil, on top of Anvil Savant.
+Passive: anvil work where either item carries a Masterwork bonus (extra durability shown as Masterwork on the item) costs fewer experience levels, never less than one.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -408,7 +407,7 @@ Crafting leading Excavation makes the Earthen Artisan.
 
 First slot. No cooldown.
 
-Gravel, sand or mud crafted with a string sieves into flint, a clay ball or packed mud, and every so many sifts turn up a Treasure Hunter find.
+Craft flint, clay balls and packed mud with the sieve recipes this ability adds. Every so many items you sift this way roll for treasure, as Gravekeeper's digging does, and a find such as a pottery sherd or an emerald drops at your feet.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -424,7 +423,7 @@ Gravel, sand or mud crafted with a string sieves into flint, a clay ball or pack
 
 Second slot. No cooldown.
 
-Crafting with sand, clay or mud can hand one unit back, even on single material recipes like sandstone and bricks.
+Passive: each craft that uses sand, gravel, clay, mud, soul sand or similar soft ground has a chance to hand one of that material back to your inventory, even when the recipe uses nothing else.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -440,7 +439,7 @@ Crafting with sand, clay or mud can hand one unit back, even on single material 
 
 Third slot. No cooldown.
 
-A Masterwork shovel digs wider: Tunneler takes extra cells around each block while the shovel keeps its bonus durability.
+Passive: while you have Landshaper, digging with a shovel that carries a Masterwork bonus breaks a few more soft blocks around the dug block, in the plane you face, reaching one block further out than Landshaper. The bonus is extra durability shown as Masterwork on the item. Each extra block costs shovel durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -456,7 +455,7 @@ Crafting leading Golemancy makes the Clockwork Artisan.
 
 First slot. No cooldown.
 
-Tier 1 runes can be crafted at a crafting table from their four plinth items around a blank rune, for fewer levels and no ritual. At level 3 Thrifty Hands can hand one of the four back.
+Craft tier 1 runes (the golem upgrades Runeforged infuses at the Animus Plinth) without the plinth ritual, paying a share of the experience levels the ritual costs. The craft is refused if you lack the levels. At level 3, with Grand Artisan, a craft may hand back one of its materials.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -472,7 +471,7 @@ Tier 1 runes can be crafted at a crafting table from their four plinth items aro
 
 Second slot. No cooldown.
 
-Opening a crafting table lends the stacks in your golems' home chests nearby to your inventory, so crafts and Bulk Artisan batches can draw on them. What is left goes back when the table closes.
+Passive: when you open a crafting table, stacks from the home chests of your golems nearby (the chest each golem works from) move into your free inventory slots so you can craft with them. What is left goes back when you close it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -489,7 +488,7 @@ Opening a crafting table lends the stacks in your golems' home chests nearby to 
 
 Third slot. No cooldown.
 
-Sneak right-click one of your golems with an empty hand to open a station kept in its home chest, wherever the golem has walked, with no Portable Tables hunger. A crafting table works from level 1, stonecutters, looms and cartography tables from level 2, anvils and grindstones at level 3.
+Sneak and right-click one of your golems with an empty hand to use a workstation kept in its home chest, with no hunger cost, while the golem is near that chest. Level 1 opens crafting tables, level 2 adds stonecutters, looms and cartography tables, level 3 anvils and grindstones. It needs Field Workshop.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -508,7 +507,7 @@ Crafting leading Herbalism makes the Verdant Artisan.
 
 First slot. No cooldown.
 
-Hoes you craft can roll Masterwork reach. A reach hoe makes Harvest and Replant take the 3 by 3 around the crop, and the top roll at level 3 reaches 5 by 5.
+Passive: hoes you craft may come out with a reach mark, shown on the hoe, covering a 3 by 3 square or, from a rare roll at level 3, a wider one. While you have Harvest Moon, right-clicking a fully grown crop with a reach hoe also harvests and replants the grown crops in that square around it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -520,7 +519,7 @@ Hoes you craft can roll Masterwork reach. A reach hoe makes Harvest and Replant 
 
 Second slot. No cooldown.
 
-Food you craft or smelt from crops you harvested yourself rolls Provisioner a second time.
+Passive: crops you harvest fully grown remember you, and food you craft or smelt from them can give extra portions, a second roll on top of Provisioner's bonus portions (extra food when you craft or cook food).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -533,7 +532,7 @@ Food you craft or smelt from crops you harvested yourself rolls Provisioner a se
 
 Third slot. No cooldown.
 
-When the seeds in your hand run out, Seed Sower keeps sowing from the same seeds in the backpacks you carry.
+Passive: when a right-click uses up the last seeds, carrots, potatoes or nether wart in your hand, your hand refills with up to a stack of the same item from the Backpacks you carry. It needs Wildgrowth.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -548,7 +547,7 @@ Crafting leading Hunter makes the Feral Artisan.
 
 First slot. No cooldown.
 
-A weapon you craft from the drops of a Trophy Skinner kill remembers that species and deals more damage to it. The species is written on the item.
+Passive: while you have Stalker's Trail, drops from mobs you kill remember their kind. A weapon you craft with such a drop is marked with that kind and deals extra damage to it. Arrows and bolts it shoots, and a marked trident you throw, deal the extra damage too.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -563,7 +562,7 @@ A weapon you craft from the drops of a Trophy Skinner kill remembers that specie
 
 Second slot. No cooldown.
 
-The Hunter's Snare recipe makes more snares, and a craft that rolls Masterwork makes extra ones.
+Craft snares one at a time, not with a shift-click, and each craft makes more of them. These are the snares Stalker's Trail sets on a block to root hostile mobs (stop them in place) and catch animals. Each craft also rolls your Masterwork chance for extra snares.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -579,7 +578,7 @@ The Hunter's Snare recipe makes more snares, and a craft that rolls Masterwork m
 
 Third slot. No cooldown.
 
-Food you cook or craft from meat your kills dropped gives a burst of Hunter's Speed when eaten.
+Passive: meat and fish that drop from mobs you kill, and food you cook or craft from them, give you Speed for a few seconds when you eat them.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -599,7 +598,7 @@ Crafting leading Kinetics makes the Kinetic Artisan.
 
 First slot. No cooldown.
 
-A Portable Table opened while you sprint, skate or fall remembers your speed, and closing it gives that speed back.
+Passive: when you open a workstation from your hand with Field Workshop (click the air holding it) while moving, your speed and direction are saved, and closing it sends you on with a share of that speed.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -615,7 +614,7 @@ A Portable Table opened while you sprint, skate or fall remembers your speed, an
 
 Second slot. No cooldown.
 
-Wind charges come off your bench in bigger batches, and the ones you crafted burst wider when thrown.
+Passive: crafting wind charges gives you a few extra per craft, except with shift-click. A wind charge you crafted bursts wider when you throw it, also pushing away mobs and players just outside the normal burst.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -634,7 +633,7 @@ Wind charges come off your bench in bigger batches, and the ones you crafted bur
 
 Third slot. No cooldown.
 
-Full backpacks you carry weigh you down usefully: while sneaking with a mace or spear, each one adds to Heavy Frame's knockback resistance.
+Passive: when you start sneaking with a mace or spear in your main hand, each completely full Backpack you carry adds knockback resistance until you stand up, on top of Heavy Frame's (sneaking with a mace or spear steadies you). Only a few Backpacks count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -654,7 +653,7 @@ Crafting leading Nether makes the Infernal Artisan.
 
 First slot. No cooldown.
 
-Gear you upgrade to netherite at a smithing table has a high Masterwork chance. Each Masterwork netherite piece you wear adds a chance to shrug off wither and fire.
+Passive: gear you upgrade to netherite at a smithing table can come out with Grand Artisan's Masterwork bonus (extra durability shown as Masterwork on the item). Each Masterwork netherite armor piece you wear adds a chance to shrug off Wither, with Wither King, and fire or lava damage, with Hellwalker.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -666,7 +665,7 @@ Gear you upgrade to netherite at a smithing table has a high Masterwork chance. 
 
 Second slot. No cooldown.
 
-Wither skeleton skulls you craft can fly charged when you throw them with Wither Skull Throw, hitting harder and withering longer.
+Passive: wither skeleton skulls you craft can fly charged when you throw them with Wither King (right-click with a skull to throw it). A charged skull deals extra damage and leaves a longer Wither on what it hits.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -683,7 +682,7 @@ Wither skeleton skulls you craft can fly charged when you throw them with Wither
 
 Third slot. Cooldown: 30 s, 20 s, 10 s at levels 1, 2 and 3.
 
-With a blast furnace in your main hand, right-click lava or a magma block to smelt the raw ore you carry on the spot.
+Right-click lava or a magma block with a blast furnace in your main hand to smelt the raw iron, gold and copper and the ancient debris you carry, up to a set amount per use. Raw ores become ingots and ancient debris becomes netherite scrap, with no fuel.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -702,7 +701,7 @@ Crafting leading Pickaxes makes the Deep Artisan.
 
 First slot. No cooldown.
 
-Raw iron, gold and copper smelt into ingots in your crafting grid, burning a little coal from your inventory. At level 3 Autosmelt can add an ingot.
+Craft iron, gold and copper ingots without a furnace, using this ability's smelting recipes. They burn coal or charcoal from your inventory, one piece for every few ingots, and stop working when you run out. At level 3, with Motherlode, each ingot may come with a bonus ingot.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -717,7 +716,7 @@ Raw iron, gold and copper smelt into ingots in your crafting grid, burning a lit
 
 Second slot. No cooldown.
 
-Masterwork pickaxes dig deepslate and obsidian faster, on top of Deep Core and Obsidian Rush.
+Passive: while you have Earthshaker, mining deepslate or obsidian with a pickaxe that carries a Masterwork bonus (extra durability shown as Masterwork on the item) gives you extra break speed, renewed as long as you keep digging. It adds to Earthshaker's own faster deepslate and obsidian mining.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -733,7 +732,7 @@ Masterwork pickaxes dig deepslate and obsidian faster, on top of Deep Core and O
 
 Third slot. Cooldown: 1 s.
 
-Craft a chisel from flint and an iron nugget. It chisels ore as Ore Chisel does without touching your pickaxe, and wears out after a set number of uses.
+Craft a Chisel Kit and right-click an ore block with it to chip off a piece of that ore without breaking the block or wearing your pickaxe. Each use may drop a piece and uses up one of the kit's uses, and it only works while you have Motherlode.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -753,7 +752,7 @@ Crafting leading Ranged makes the Far-Sighted Artisan.
 
 First slot. No cooldown.
 
-Arrows you craft roll Masterwork, each stack of a shift click batch on its own. A Masterwork arrow flies faster, and at level 3 it pierces one more mob.
+Passive: arrows you craft can roll a Masterwork bonus, as Grand Artisan's tools and armor do. A Masterwork arrow you shoot flies faster, so it hits harder, and at level 3 it also passes through one more mob.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -769,7 +768,7 @@ Arrows you craft roll Masterwork, each stack of a shift click batch on its own. 
 
 Second slot. No cooldown.
 
-One lingering potion around arrows tips more than the usual eight, taking the extra plain arrows from your inventory.
+Craft tipped arrows with a single click, not a shift-click, and the potion tips more arrows than usual, taking the extra plain arrows from your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -784,7 +783,7 @@ One lingering potion around arrows tips more than the usual eight, taking the ex
 
 Third slot. No cooldown.
 
-Bows and crossbows you craft roll Masterwork, and a Masterwork bow draws faster: a part draw shoots as if pulled further.
+Passive: bows and crossbows you craft can roll a Masterwork bonus (extra durability), as Grand Artisan's tools and armor do. An arrow shot from a Masterwork bow before full draw flies as if you had drawn it further. Crossbows only get the durability.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -803,7 +802,7 @@ Crafting leading Rift makes the Rifted Artisan.
 
 First slot. No cooldown.
 
-Opening a crafting table, a Portable Table included, lends the first slots of your ender chest to your inventory, so crafts and Bulk Artisan batches can use them. What is left goes back when the table closes.
+Passive: when you open a crafting table, placed or opened from your hand with Field Workshop, stacks from the first slots of your ender chest move into your free inventory slots so you can craft with them. What is left goes back to the ender chest when you close it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -818,7 +817,7 @@ Opening a crafting table, a Portable Table included, lends the first slots of yo
 
 Second slot. No cooldown.
 
-Rift Gate eyes, Reliquary Portkeys and eyes of ender you craft can come out as a pair.
+Passive: when you craft a Rift Gate eye (an eye of ender that binds to a spot you teleport back to), a plain eye of ender or a Reliquary Portkey (opens a bound container from anywhere), you may get a second one free. Shift-click batch crafts do not count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -833,7 +832,7 @@ Rift Gate eyes, Reliquary Portkeys and eyes of ender you craft can come out as a
 
 Third slot. No cooldown.
 
-When Void Skin saves you with no ender pearl to spend, a worn Masterwork piece pays instead with part of its bonus.
+Passive: when a hit would kill you and you carry no ender pearl, a worn armor piece with a Masterwork bonus pays for Voidborn's rescue (a teleport to safety) instead. It loses part of that bonus, which is extra durability shown as Masterwork on the item.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -852,7 +851,7 @@ Crafting leading Seaborne makes the Tidal Artisan.
 
 First slot. No cooldown.
 
-You learn a trident recipe: 3 prismarine crystals over a stick and a nautilus shell, with 2 prismarine shards. Tridents you craft can roll Masterwork.
+Craft a trident with the recipe this ability adds. A trident made this way can roll a Masterwork bonus (extra durability), as Grand Artisan's tools and armor do, at a share of your usual chance.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -867,7 +866,7 @@ You learn a trident recipe: 3 prismarine crystals over a stick and a nautilus sh
 
 Second slot. No cooldown.
 
-Fish you cook or craft into a meal gives Water Breathing when eaten.
+Passive: fish you cook in a furnace or smoker, and food you craft with fish, gives you Water Breathing for a few seconds when you eat it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -878,7 +877,7 @@ Fish you cook or craft into a meal gives Water Breathing when eaten.
 
 Third slot. No cooldown.
 
-Fishing rods you craft roll Masterwork, and fishing with a Masterwork rod raises Fisher's Fantasy's bonus chance.
+Passive: fishing rods you craft can roll a Masterwork bonus (extra durability), as Grand Artisan's tools and armor do. With Deep Fortune, each catch on a Masterwork rod has an extra chance to also bring a bonus item and some experience orbs.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -894,7 +893,7 @@ Crafting leading Stealth makes the Silent Artisan.
 
 First slot. No cooldown.
 
-Armor you craft is lined. Wearing enough of your own pieces, mobs that are not looking at you do not notice you, as Silent Step would.
+Passive: armor you craft carries your mark. While you wear enough of your own marked pieces and are not sneaking, a mob that is not facing you cannot start targeting you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -910,7 +909,7 @@ Armor you craft is lined. Wearing enough of your own pieces, mobs that are not l
 
 Second slot. No cooldown.
 
-Boots you craft have soft soles. Wearing them, sculk sensors and shriekers do not hear your steps, as at Trap Sense's top level. From level 2 they do not hear your landings and swimming either, and at level 3 your eating, drinking and handling of items.
+Passive: boots you craft carry your mark. While you wear your own marked boots, sculk sensors and shriekers do not pick up your footsteps, from level 2 also your landings, swimming and splashing, and at level 3 your eating, drinking and handling of items.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -925,7 +924,7 @@ Boots you craft have soft soles. Wearing them, sculk sensors and shriekers do no
 
 Third slot. No cooldown.
 
-A mob head you craft with Craftable Skulls is a mask. Wearing it, mobs of its kind do not notice you, as if Silent Step hid you, until you come close or strike one.
+Passive: a zombie head, skeleton skull, creeper head or wither skeleton skull you craft with Craftable Skulls works as a mask. Wearing it, mobs of that kind (their variants such as husks and strays included) ignore you until you come close, though a mob you hit still fights back.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -944,7 +943,7 @@ Crafting leading Swords makes the Bladed Artisan.
 
 First slot. No cooldown.
 
-Swords you craft that roll Masterwork also roll extra attack damage. Tinkerer merging two swords adds their Heirloom Edge kills together.
+Passive: a sword you craft that comes out with Grand Artisan's Masterwork bonus (extra durability shown as Masterwork on the item) also rolls extra attack damage, written on the sword. Repairing two swords together adds up their Heirloom Edge kills (the kills a named sword counts toward its damage bonus).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -960,7 +959,7 @@ Swords you craft that roll Masterwork also roll extra attack damage. Tinkerer me
 
 Second slot. Cooldown: 1 min.
 
-Sneak right-click with a sword while holding a grindstone in your off hand to run Whetstone Ritual without placing it, at part of its bonus.
+Sneak and right-click with a sword while holding a grindstone in your off hand to get Whetstone Ritual's sharpening (bonus attack damage for a while) without placing the grindstone. It gives a share of the ritual's bonus and costs no durability or experience levels.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -975,7 +974,7 @@ Sneak right-click with a sword while holding a grindstone in your off hand to ru
 
 Third slot. No cooldown.
 
-A sword with a Masterwork bonus regains durability on each kill.
+Passive: each mob you kill with a sword that carries a Masterwork bonus (extra durability shown as Masterwork on the item) restores some of the sword's durability. Player kills do not count.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -994,7 +993,7 @@ Crafting leading Taming makes the Wild Artisan.
 
 First slot. Cooldown: 8.5 s, 7 s, 5 s at levels 1, 2 and 3.
 
-Wolf armor, horse armor and saddles you craft roll Masterwork. A pet wearing a Masterwork piece heals more from Tame Regeneration, more often.
+Passive: saddles, wolf armor and horse armor you craft can roll a Masterwork bonus, as Grand Artisan's tools and armor do. With Alpha, when a mob or player hurts a pet wearing a Masterwork piece, the pet heals extra on top of Alpha's healing.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1009,7 +1008,7 @@ Wolf armor, horse armor and saddles you craft roll Masterwork. A pet wearing a M
 
 Second slot. No cooldown.
 
-Food you craft with Provisioner can be fed to your pets. It heals them twice as much and gives them Pack Leader Aura's speed for a while.
+Passive: food you craft becomes a treat. Right-click one of your pets with a treat to use it up: the pet heals a good amount, whatever it normally eats, and gets Speed for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1027,7 +1026,7 @@ Food you craft with Provisioner can be fed to your pets. It heals them twice as 
 
 Third slot. Cooldown: 30 s.
 
-Craft a collar from leather and an iron nugget and put it on a pet. Sneak right-click with a collar to call collared pets to you from anywhere in the world.
+Craft a Pet Collar and put it on a pet by right-clicking your pet with it, up to a cap of collared pets. Sneak and right-click the air holding another collar to teleport every collared pet in a loaded area to you. It needs One Mind. A collared pet that dies or passes to another owner frees its collar.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1046,7 +1045,7 @@ Crafting leading TragOul makes the Sanguine Artisan.
 
 First slot. No cooldown.
 
-A kept globe in your off hand is spent by the next tool or armor craft. A blood globe makes it roll Masterwork from the top of its range, sure at level 3; a bone globe hands back one of every input.
+Sneak while picking up a Bone Harvest blood globe to keep it instead of using it. Craft a tool or armor piece with a kept globe in your off hand to use it up. A bone globe (Charnel Compactor presses them) gives back one of each material in the recipe, and a blood globe makes the piece roll a high Masterwork bonus (extra durability shown as Masterwork), certain at level 3.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1061,7 +1060,7 @@ A kept globe in your off hand is spent by the next tool or armor craft. A blood 
 
 Second slot. No cooldown.
 
-Put bones around a damaged armor piece at a crafting table to repair it. Armor mended this way absorbs a little more through Marrow Armor.
+Craft a damaged armor piece with the repair recipe this ability adds to mend it, with no anvil and no level cost. With Deathless, each piece mended this way that you wear takes a little off every hit you take, up to a cap for the set.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1079,7 +1078,7 @@ Put bones around a damaged armor piece at a crafting table to repair it. Armor m
 
 Third slot. No cooldown.
 
-The Compactor also presses bones into bone blocks and rotten flesh into leather, and every 9 bone blocks it presses can make a bone globe.
+Sneak and press swap hands while looking at a crafting table to press the bones you carry into bone blocks and your rotten flesh into leather. Every few bone blocks pressed roll for a bone globe, which Blood Set Craft spends from your off hand to hand back one of each material of a tool or armor craft.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1101,7 +1100,7 @@ Crafting leading Unarmed makes the Iron-Fisted Artisan.
 
 First slot. No cooldown.
 
-A new recipe, string around leather, makes hand wraps for the off hand. Bare handed punches with them on deal more damage, and crafted wraps can roll Masterwork to last longer.
+Craft Hand Wraps and hold them in your off hand: your punches with an empty main hand deal extra damage, and each punch uses up one of the uses shown on the wraps. Crafted wraps can roll a Masterwork bonus, as Grand Artisan's tools and armor do, which gives them more uses.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1117,14 +1116,14 @@ A new recipe, string around leather, makes hand wraps for the off hand. Bare han
 
 Second slot. No cooldown.
 
-Masterwork on your hand wraps holds more Combo Chain stacks, one for each 50 points of Masterwork.
+Passive: while you have Unbroken Combo, your punches with an empty main hand deal extra damage when the Hand Wraps in your off hand carry a Masterwork bonus. A bigger bonus adds more damage, up to a cap.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stacksByLevel` | `1, 2, 3` | Most extra stacks at levels 1, 2 and 3. |
-| `pointsPerStack` | `50` | Masterwork points per extra stack. |
-| `damagePerStack` | `0.05` | Damage each extra stack adds, as a share of the punch. |
+| `stacksByLevel` | `1, 2, 3` | Most damage steps at levels 1, 2 and 3. |
+| `pointsPerStack` | `25` | Masterwork points per damage step. |
+| `damagePerStack` | `0.05` | Damage each step adds, as a share of the punch. |
 
 ### Quick Rewrap
 
@@ -1134,7 +1133,7 @@ Masterwork on your hand wraps holds more Combo Chain stacks, one for each 50 poi
 
 Third slot. No cooldown.
 
-When your hand wraps wear out, they rewrap from string in your inventory before the next punch lands.
+Passive: when you punch with an empty main hand and the Hand Wraps in your off hand are worn out, they rewrap at once from string in your inventory, restoring part of their uses, so that punch already counts. It needs Titan Fists.
 
 | Key | Default | What it does |
 |---|---|---|
