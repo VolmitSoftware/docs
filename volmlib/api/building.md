@@ -2,7 +2,7 @@
 title: "Workspace builds"
 description: "Parallel plugin builds, test workers, local dependencies, and build logs"
 published: true
-date: 2026-11-01T00:00:00.000Z
+date: 2026-12-01T00:00:00.000Z
 tags: "volmlib, development, builds, testing"
 editor: markdown
 dateCreated: 2026-09-03T03:00:00.000Z
@@ -75,9 +75,19 @@ Run `./gradlew packedJar` from a plugin project to write its selected jar to `bu
 
 Each build compares the complete ordinary package with its XZ package and writes only the smaller candidate to `build/libs/`. The ordinary candidate is built in `build/tmp/packaging/<artifact>/`. Selection is automatic and needs no flag. Iris includes the native adapters in both candidates, so either selected format remains portable.
 
-When XZ wins, startup verifies and extracts the bundled runtime into the plugin's writable `cache/runtime/` directory. Later starts verify and reuse that cache. The ordinary format loads directly without extraction. Required external libraries retain their normal download and cache behavior.
+The XZ package keeps plugin descriptors, licences, slimjar data, the startup classes and the packed-runtime loader in the outer jar. Every other class and resource ships once, in the compact payload `META-INF/volmit/runtime.xz`. On first start the loader rebuilds the runtime jar from the payload and the outer jar into the plugin's writable `cache/runtime/` directory and checks its SHA-256; later starts reuse the verified cache. Build tools that need the runtime contents read them with `PackedJar.readRuntime`. The ordinary format loads directly without a cache. Required external libraries retain their normal download and cache behavior.
 
-`assemble` and `build` also produce the selected artifact in `build/libs/`. Multiplexor captures the exact final path declared by the project and exports only artifacts with the `runtime` role. BileTools and Gloss use the same combined jar on their supported servers and Velocity. Mod jars identify their loader and Minecraft target. Maven and API artifacts remain ordinary jars for compile-time use. Test fixtures and Iris mod jars are not packed. Install only one artifact for each plugin.
+`assemble` and `build` also produce the selected artifact in `build/libs/`. Multiplexor captures the exact final path declared by the project and exports only artifacts with the `runtime` role. BileTools and Gloss use the same combined jar on their supported servers and Velocity. Mod jars identify their loader and Minecraft target. Maven and API artifacts remain ordinary jars for compile-time use. Test fixtures and mod jars are not packed. Install only one artifact for each plugin.
+
+Mod builds apply the same plugin. Their `distribution` artifact sets `modded = true` and names the last task that rewrites the jar, such as `shadowJar`, `remapJar` or the Forge reobfuscation task. When that task is not an archive task, such as the Forge 1.20.1 SRG rename, `outputJar` names the jar it writes:
+
+```groovy
+create('distribution') {
+    modded = true
+    taskName = 'reobfShadowJar'
+    outputJar = productionJar.flatMap { RenameJar task -> task.output }
+}
+```
 
 Enable automatic package selection on the final runtime artifact in the shared packaging configuration:
 
@@ -100,7 +110,7 @@ Gloss and BileTools shrink their combined server and Velocity distribution befor
 
 Set `intermediate = true` only on an archive consumed by a separately audited final distribution, such as the Bukkit input to `universalJar`. Its size overage becomes a warning, while shrinking and all content checks remain active. The final distribution enforces its configured byte budget; intermediate reports identify that budget as applying to the `final distribution`.
 
-`packedJarAccessors` lists methods as `owner/internal/Class#method`. Each method must return `java.io.File` without parameters. The XZ candidate redirects these methods to the extracted runtime archive. Use them for class scanners that need the complete archive. Keep installed-jar identity and update paths separate.
+`packedJarAccessors` lists methods as `owner/internal/Class#method`. Each method must return `java.io.File` without parameters. The XZ candidate redirects these methods to the cached runtime archive. Use them for class scanners that need the complete archive. Keep installed-jar identity and update paths separate.
 
 `packedPayloadOnlyPrefixes` defaults to an empty list. Configure resource directories needed only after plugin bootstrap to keep their complete contents in the compressed runtime without duplicating them in the outer jar:
 
@@ -132,6 +142,8 @@ extensions.configure<art.arcane.volmit.packaging.PluginPackagingExtension> {
 
 Declarations must be qualified Java package names with at least three segments. Blank values, wildcards, and path syntax are rejected. Matching includes the exact package and its descendants, but excludes similarly named sibling packages. Source and bytecode checks use the same policy and rerun when it changes.
 
+Projects whose artifacts are all mod jars skip both boundary checks, because mod sources call Minecraft directly. A mod build that keeps Minecraft access inside implementation packages runs them with `nativeBoundaryChecks = true` in `pluginPackaging`; the Iris Fabric, Forge and NeoForge builds do this.
+
 Keep these declarations limited to implementation packages. Public contracts and gameplay logic must retain portable types; declaring the whole gameplay package would defeat that separation. For a multi-module plugin, include every runtime module's sources and class outputs in the verification tasks.
 
 ## Parallel builds and tests
@@ -159,7 +171,7 @@ Every plugin build applies the `art.arcane.volmit-packaging` Gradle plugin from 
 
 The plugin runs directly on each distributable archive task, including all four Iris platforms. Normal `shadowJar`, `jar`, and build commands use it without a workspace init script. It adds no build-tool classes to the runtime jar.
 
-Packaging runs three passes inside the archive task, in this order: a ProGuard shrink, VolmLib dependency pruning, and archive compaction. The archive is final when the task completes.
+Packaging runs four passes inside the archive task, in this order: debug-table stripping, a ProGuard shrink, VolmLib dependency pruning, and archive compaction. The stripping pass runs only when the shrink does. The archive is final when the task completes.
 
 ### ProGuard shrink
 
@@ -207,7 +219,9 @@ Every other audit check still fails the build in development packaging, includin
 
 Pruning follows Shadow's existing minimization. It removes unreachable classes only from explicitly selected VolmLib packages. All plugin-owned classes remain roots. The analysis follows bytecode, constant pools, descriptors, signatures, annotations, exact reflective class-name strings, nested classes, and service providers. Computed reflection names need explicit keep rules. Iris retains its Matter slices and leaves generated Caffeine classes outside pruning. Bundled VolmLib native noise libraries are removed when their native library loader class is absent after pruning. Libraries remain byte-identical when the loader is retained, including relocated and multi-release classes.
 
-Compilation of the project that applies the plugin omits local-variable debug tables while retaining source locations and parameter names. Projects that already disable debug metadata keep that setting. Artifacts with `stripLocalVariables = true` (Adapt, Animus, BileTools, Gloss, HiddenOre, Iris Bukkit, React, Rift, ShapedPortals, and Wormholes) also strip local-variable tables from every class that still carries them, which matters when the shrink is skipped, and omit archive directory entries; with `stripParameterNames = true` the same step drops method parameter names. A rewritten class keeps its instructions, annotations, source locations, and resources, and its constant pool is ordered the way the ProGuard shrink leaves it, which compresses better than the compiler's order. Classes that need no change are copied byte for byte. Archive compaction verifies content and replaces the archive only when smaller.
+Compilation of the project that applies the plugin omits local-variable debug tables while retaining source locations and parameter names. Projects that already disable debug metadata keep that setting. Every artifact strips local-variable tables from classes that still carry them and keeps method parameter names only on methods with a Director `@Param` parameter, the names Director reads; `stripParameterNames = true` drops every name, `false` keeps them all, and `parameterNameAnnotations` sets the annotations that keep them. When the shrink runs, these tables go before ProGuard, so the class bytes it writes are not rewritten afterwards. Every artifact drops `META-INF/maven/**`, and every artifact except mod jars drops archive directory entries, since mod loaders can list package directories.
+
+A rewritten class keeps its instructions, annotations, source locations, and resources. Its constant pool follows the order the ProGuard shrink leaves and its attributes follow ASM's order, which both compress better than the compiler's. Classes that need no change are copied byte for byte. Archive compaction verifies content, keeps the file's permissions, and replaces the archive only when smaller.
 
 ### Size gate
 
@@ -256,7 +270,7 @@ Exemptions live in `logging-policy-allowlist.txt` at the project root, one `<pat
 
 ## Native access check
 
-`verifyNativeBoundary` runs as part of `check`. It scans main Java sources in the project and its subprojects. Native Minecraft, CraftBukkit, Moonrise, and server-configuration references must live in VolmLib native implementation packages.
+`verifyNativeBoundary` runs as part of `check`, except in projects whose artifacts are all mod jars (see [Native implementation boundaries](#native-implementation-boundaries)). It scans main Java sources in the project and its subprojects. Native Minecraft, CraftBukkit, Moonrise, and server-configuration references must live in VolmLib native implementation packages.
 
 Use [Native server access](/volmlib/api/native-access) interfaces from plugin code. The check also accepts native sources supplied by VolmLib for mod-loader compilation. Test fixtures are outside this check.
 
