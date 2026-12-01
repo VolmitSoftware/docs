@@ -2,7 +2,7 @@
 title: "Items, Orbs & Bound Objects"
 description: "Experience orbs, backpacks, bound items, and stored item data"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -12,7 +12,7 @@ Adapt stores custom data on ordinary items. Most of these items require the owni
 
 ## Orbs
 
-Both orbs default to snowballs. Their material, model, and optional head texture are configurable through `items.experience-orb` and `items.knowledge-orb` in [models.toml](/adapt/06-gui-customization#modelstoml-format). `/adapt experience` and `/adapt knowledge` need `adapt.cheatitem`. From console the player argument is required. `all` writes every enabled skill. `random` picks one skill. Any other argument must be a skill id. `master` is not a skill id.
+Both orbs default to snowballs. Their material, model, and optional head texture are configurable through `items.experience-orb` and `items.knowledge-orb` in [models.toml](/adapt/06-gui-customization#modelstoml-format). `/adapt experience` and `/adapt knowledge` need `adapt.cheatitem`. From console the player argument is required. `all` writes every enabled skill. `random` picks one skill. Any other argument must be a skill id. `master` is not a skill id. `/adapt give` hands out these and every other Adapt item: [Giving items](/adapt/04-commands-permissions#giving-items).
 
 Right-click with an orb in either hand to receive its reward. Successful use consumes one orb, including in Creative mode, and suppresses the base item's placement or projectile action. Existing orbs remain usable after appearance configuration changes; new orbs use the current appearance. Names and lore are editable through [Localization](/adapt/07-localization).
 

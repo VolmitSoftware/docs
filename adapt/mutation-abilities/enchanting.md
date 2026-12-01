@@ -421,11 +421,13 @@ Enchanting leading Excavation makes the Earthen Runesmith.
 
 First slot. No cooldown.
 
-Mobs a grave raises against you wear one enchanted piece. Killing them pays more experience and can siphon that enchantment into a book.
+Earthen digs can open a grave whose mob wears one enchanted piece. Killing it pays more experience and can siphon that enchantment into a book.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `graveChance` | `0.03` | Chance an earthen shovel dig opens a grave. |
+| `graveCooldownMillis` | `20000` | Time between two graves for one player, in milliseconds. |
 | `payoutByLevel` | `1.5, 2, 3` | Experience a haunted grave mob drops, as a multiple of its own, at levels 1, 2 and 3. |
 | `bonusExperience` | `5` | Flat experience added to a haunted grave mob's drop. |
 | `bookChanceByLevel` | `0.3, 0.45, 0.6` | Chance a haunted grave mob gives up its enchantment as a book, at levels 1, 2 and 3. |

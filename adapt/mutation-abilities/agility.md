@@ -254,8 +254,8 @@ While you hang latched on a wall, projectiles near you stop in the air as in a S
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `16000, 13000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `3, 4, 5` | Radius of the stasis at levels 1, 2 and 3, in blocks. |
-| `holdTicksByLevel` | `40, 60, 80` | Longest the stasis holds at levels 1, 2 and 3, in ticks. |
+| `radiusByLevel` | `6, 8, 10` | Radius of the stasis at levels 1, 2 and 3, in blocks. |
+| `holdTicksByLevel` | `80, 120, 160` | Longest the stasis holds at levels 1, 2 and 3, in ticks. |
 | `maxProjectiles` | `16` | Most projectiles one stasis holds. |
 
 ### Echo Dash

@@ -312,7 +312,7 @@ Storm Strike's lightning holds what it hits in a small Stasis Field for a moment
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdTicksByLevel` | `20, 30, 40` | Ticks the struck mob is held at levels 1, 2 and 3. |
+| `holdTicksByLevel` | `40, 60, 80` | Ticks the struck mob is held at levels 1, 2 and 3. |
 
 ### Breath Bank
 

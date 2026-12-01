@@ -223,8 +223,8 @@ A Stasis Field thrown with a shield in your off hand also raises a small bubble 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `followTicksByLevel` | `40, 60, 80` | Ticks the shield bubble follows you at levels 1, 2 and 3. |
-| `radiusByLevel` | `2, 2.5, 3` | Shield bubble radius in blocks at levels 1, 2 and 3. |
+| `followTicksByLevel` | `80, 120, 160` | Ticks the shield bubble follows you at levels 1, 2 and 3. |
+| `radiusByLevel` | `4, 5, 6` | Shield bubble radius in blocks at levels 1, 2 and 3. |
 
 ## Brewing
 
@@ -479,7 +479,7 @@ Shovel digs in grave soil can disturb a grave, and whatever rises comes up held 
 |---|---|---|
 | `cooldownMillisByLevel` | `45000, 45000, 45000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `graveChance` | `0.01` | Chance a shovel dig in grave soil disturbs a grave. |
-| `heldTicksByLevel` | `40, 60, 80` | Ticks a risen mob is held at levels 1, 2 and 3. |
+| `heldTicksByLevel` | `80, 120, 160` | Ticks a risen mob is held at levels 1, 2 and 3. |
 
 ## Golemancy
 
@@ -764,7 +764,9 @@ Chronos leading Pickaxes makes the Deep Timekeeper.
 
 First slot. No cooldown.
 
-Inside your own Stasis Field you mine with Haste. Each block you break inside keeps the field up a little longer.
+Inside your own Stasis Field you mine with Haste. Each block you break inside keeps the field up a little longer, for one amethyst shard.
+
+When the field would end, the time it earned opens again on the same spot and takes one amethyst shard from your inventory. Without a shard the field ends on time and the action bar says so. Your next Frozen Moment throw waits until 3 seconds after the added time runs out.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -786,7 +788,7 @@ Lava and water near the middle of your Stasis Field stop flowing until it ends, 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `3, 4, 5` | Blocks from the field's middle where fluids hold at levels 1, 2 and 3; never past the field. |
+| `radiusByLevel` | `6, 8, 10` | Blocks from the field's middle where fluids hold at levels 1, 2 and 3; never past the field. |
 
 ### Ore Furnace
 
@@ -888,7 +890,7 @@ An ender pearl you throw into your Stasis Field hangs frozen inside it until the
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdTicksByLevel` | `60, 100, 160` | Longest a pearl is held, in ticks, at levels 1, 2 and 3. |
+| `holdTicksByLevel` | `120, 200, 320` | Longest a pearl is held, in ticks, at levels 1, 2 and 3. |
 
 ### Void Watch
 

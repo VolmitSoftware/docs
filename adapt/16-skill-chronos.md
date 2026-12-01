@@ -298,10 +298,10 @@ Hold an amethyst shard and sneak-right-click air or a permitted block. The bubbl
 |-----|--------------|------------------|
 | `playClockSounds` | `true` | Plays the bubble sounds. |
 | `consumeShard` | `true` | Takes the amethyst shard on cast. |
-| `baseRadius` | `3.5` | Bubble radius in blocks at level 0. |
-| `radiusPerLevel` | `0.75` | Extra bubble radius in blocks per level. |
-| `baseDurationMillis` | `3000` | Bubble lifetime in milliseconds at level 0. |
-| `durationPerLevelMillis` | `750` | Extra bubble lifetime in milliseconds per level. |
+| `baseRadius` | `7` | Bubble radius in blocks at level 0. |
+| `radiusPerLevel` | `1.5` | Extra bubble radius in blocks per level. |
+| `baseDurationMillis` | `6000` | Bubble lifetime in milliseconds at level 0. |
+| `durationPerLevelMillis` | `1500` | Extra bubble lifetime in milliseconds per level. |
 | `cooldownMillis` | `20000` | Milliseconds between casts. |
 | `centerYOffset` | `1` | Blocks the bubble center sits above the caster. |
 | `slownessAmplifier` | `5` | Slowness amplifier applied to mobs inside. |

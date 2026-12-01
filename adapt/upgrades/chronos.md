@@ -103,7 +103,7 @@ Restoration: sneak and right-click a block with a clock to bring back what explo
 
 3 levels · 13, 13 and 16 knowledge · Replaces Stasis Field and Aberrant Touch · Fuses Time Bomb
 
-Sneak and right-click with an amethyst shard to throw it, spending one shard. Where it lands, a stasis field opens for 5, 6 or 7 seconds with a radius of 4.25, 5 or 5.75 blocks at levels 1, 2 and 3. Mobs inside get Slowness V and cannot jump, and projectiles inside hang frozen until the field ends, then fall. Players, your pets and mobs protected as friendly are not affected. Throws recharge in 15 seconds; if the landing spot is protected, no field opens and the recharge is cleared.
+Sneak and right-click with an amethyst shard to throw it, spending one shard. Where it lands, a stasis field opens for 10, 12 or 14 seconds with a radius of 8.5, 10 or 11.5 blocks at levels 1, 2 and 3. Mobs inside get Slowness V and cannot jump, and projectiles inside hang frozen until the field ends, then fall. Players, your pets and mobs protected as friendly are not affected. Throws recharge in 15 seconds; if the landing spot is protected, no field opens and the recharge is cleared. The next throw also waits until 3 seconds after your last field ends, counting the time Fast Hours adds, so your fields never run back to back. At levels 1, 2 and 3 a field is down for at least 5, 3 and 3 seconds before the next one.
 
 Your melee hits on a target inside your own field root it with Slowness VII for 2 seconds. The same target can be rooted at most once every 3 seconds.
 
@@ -111,11 +111,12 @@ Creatures in the field can still jump on server versions without the jump streng
 
 | Key | Code default | What it does |
 |-----|--------------|--------------|
-| `radiusBase` | `3.5` | Field radius before level scaling, in blocks; never above 12. |
-| `radiusPerLevel` | `0.75` | Field radius added per level, in blocks. |
-| `durationMillisBase` | `4000` | Field duration before level scaling, in milliseconds; never above 30 seconds. |
-| `durationMillisPerLevel` | `1000` | Field duration added per level, in milliseconds. |
+| `radiusBase` | `7` | Field radius before level scaling, in blocks; never above 24. |
+| `radiusPerLevel` | `1.5` | Field radius added per level, in blocks. |
+| `durationMillisBase` | `8000` | Field duration before level scaling, in milliseconds; never above 60 seconds. |
+| `durationMillisPerLevel` | `2000` | Field duration added per level, in milliseconds. |
 | `throwCooldownMillis` | `15000` | Time between two throws, in milliseconds. |
+| `fieldBreakMillis` | `3000` | Shortest gap between your field ending, including time Fast Hours adds, and your next throw, in milliseconds. |
 | `fieldSlownessAmplifier` | `4` | Slowness amplifier on creatures inside the field. |
 | `fieldJumpLockAmplifier` | `-6` | Jump strength change inside the field, in sixths; negative values lower jumps. |
 | `rootTicks` | `40` | Root duration from a hit inside the field, in ticks. |

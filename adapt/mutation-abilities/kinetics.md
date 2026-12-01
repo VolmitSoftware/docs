@@ -1104,7 +1104,7 @@ A mace smash throws your pets nearby toward the nearest enemy. From level 2 each
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-A spear lunge while riding your own horse carries the horse with you, and the hit stacks with Mounted Shock.
+A jab with a Lunge spear while riding your own horse carries the horse with you, and the hit stacks with Mounted Shock.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1135,16 +1135,15 @@ Kinetics leading TragOul makes the Sanguine Meteor.
 
 First slot. No cooldown.
 
-Mobs a mace smash damages can drop a bone globe. A smash from 8 blocks or more also sets off a corpse blast for every mob it kills, at a wider radius.
+Mobs a mace smash damages can drop a bone globe. A smash from 8 blocks or more also widens the corpse blast of every mob it kills, reaching mobs past its usual edge.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `globeChanceByLevel` | `0.3, 0.5, 0.7` | Chance a smashed mob drops a bone globe at levels 1, 2 and 3. |
-| `blastScaleByLevel` | `1.25, 1.5, 2` | How many times as wide the corpse blast is at levels 1, 2 and 3. |
+| `blastScaleByLevel` | `1.25, 1.5, 2` | How many times as wide as your corpse blast or nova the blast reaches at levels 1, 2 and 3. |
 | `blastFallDistance` | `8` | Least fall distance for a smash kill to blast, in blocks. |
-| `blastRadius` | `3` | Corpse blast reach before scaling, in blocks. |
-| `blastDamage` | `4` | Damage the corpse blast deals to each hostile mob. |
+| `blastDamage` | `4` | Damage the blast deals to each hostile mob past the edge of your corpse blast or nova. |
 | `globeLifeTicks` | `200` | Ticks a dropped globe lasts. |
 
 ### Lance Drain

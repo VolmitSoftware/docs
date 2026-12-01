@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Adapt command syntax, effects, and permission nodes"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-11-30T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -33,6 +33,7 @@ Commands name skills and adaptations by id: `swords`, `rift`, `herbalism/luck`, 
 | `/adapt global-boost [seconds=10] [multiplier=10]` | `adapt.boost.global` | Add a temporary server XP multiplier |
 | `/adapt experience <skill> [amount=10] [player]` | `adapt.cheatitem` | Give an XP orb item |
 | `/adapt knowledge <skill> [amount=10] [player]` | `adapt.cheatitem` | Give a knowledge orb item |
+| `/adapt give <item> [amount=1] [player]` | `adapt.give` | Give Adapt items. See [Giving items](#giving-items) |
 | `/adapt claim-skill <skill> <level> [player]` | `adapt.determine` | Set a skill to level 0–100 |
 | `/adapt claim-adaptation <adaptation> <level> [force=false] [player]` | `adapt.determine` | Set an adaptation level |
 | `/adapt mutate [lead] [partner]` | `adapt.mutate` | Merge two of your skills into a mutated skill. See [Mutations](/adapt/35-mutations) |
@@ -93,25 +94,36 @@ These commands require `adapt.orphans` (default `op`) and run from a player or t
 | `/adapt golem list [player]` | `adapt.golemancy.admin` | List a player's golems with their ids, states, and last known positions |
 | `/adapt golem release <id> [player]` | `adapt.golemancy.admin` | Release one of a player's golems |
 | `/adapt golem wake [player]` | `adapt.golemancy.admin` | Recheck a player's loaded golems and wake the ones that can wake |
-| `/adapt golem give <item> [amount=1] [player]` | `adapt.golemancy.admin` | Give a player Golemancy items for testing; players need Adapt debug mode on |
 
-The player-targeted admin commands default to you. `list` also reads an offline player's roster without changing it; `release`, `wake`, and `give` need the player online. `id` is a golem id from `/adapt golem list`, or enough of its first characters to match exactly one of that player's golems. Releasing a loaded golem works like its owner's Release: it becomes an ordinary golem, drops its cores, runes, Masterwork Heart, and carried items, and returns its stored essence as experience. A missing, packed, or shattered golem leaves the roster at once: a released missing golem's body turns ordinary without drops if it shows up later, and a Dormant Golem or Shattered Core crumbles the next time it is used. An active golem that is not loaded is refused; release it once its chunk is loaded or it shows as missing. Waking never lifts `serverMaxActiveGolems`; golems beyond it stay asleep until room frees. See [Skill - Golemancy](/adapt/34-skill-golemancy).
+The player-targeted admin commands default to you. `list` also reads an offline player's roster without changing it; `release` and `wake` need the player online. `id` is a golem id from `/adapt golem list`, or enough of its first characters to match exactly one of that player's golems. Releasing a loaded golem works like its owner's Release: it becomes an ordinary golem, drops its cores, runes, Masterwork Heart, and carried items, and returns its stored essence as experience. A missing, packed, or shattered golem leaves the roster at once: a released missing golem's body turns ordinary without drops if it shows up later, and a Dormant Golem or Shattered Core crumbles the next time it is used. An active golem that is not loaded is refused; release it once its chunk is loaded or it shows as missing. Waking never lifts `serverMaxActiveGolems`; golems beyond it stay asleep until room frees. See [Skill - Golemancy](/adapt/34-skill-golemancy).
 
 `returns` lists unresolved node-item deliveries discovered when their chunks load; known returns stay listed after the chunk unloads. Copy the complete return id from the list. Use `outcome=delivered` to acknowledge an item already received. Use `outcome=missing` only after checking the owner's inventory and the ground at both the owner and the node; it schedules another delivery. The node's world must be loaded to confirm either outcome. Another delivery waits until its chunk is available, gives the item to its owner when possible, and otherwise drops it beside the node.
 {.is-warning}
 
-`give` hands out Golemancy items for testing. `item` is one of these ids, and tab completion lists them:
+## Giving items
 
-| Id | Item |
+`/adapt give <item> [amount=1] [player]` gives Adapt items. `item` is one of:
+
+- an item id, such as `golemancy/core/guardian`, `swords/tool/whetstone/keen`, or `brewing/haste_2`
+- a category, the first part of an id, such as `golemancy`, `brewing`, or `engine`, for one of every item in it
+- `all`, for one of every item
+
+Tab completion lists every id, every category, and `all`. Only items of enabled skills and adaptations are listed.
+
+| Ids | Items |
 |---|---|
-| `crook` | Artificer's Crook |
-| `blank_core`, `core/<role>` | Blank Animus Core, and the core of a role: `guardian`, `gatherer`, `harvester`, `lumber`, `breaker`, `rancher`, `sorter`, or `angler` |
-| `blank_node`, `node/<type>` | Blank Node, and the node of a type: `guard`, `collection`, `deposit`, `harvest`, `lumber`, `breaker`, `pasture`, `input`, `filter`, or `fishing` |
-| `blank_rune`, `rune/<aspect>/<tier>` | Blank Rune, and the rune of an aspect (`swiftness`, `might`, `ember`, `tide`, `order`, `entropy`, or `bulwark`) at tier 1, 2, or 3 |
-| `masterwork_heart` | Masterwork Heart |
-| `all` | One of every item above, with runes at every tier |
+| `engine/experience_orb/<skill>`, `engine/knowledge_orb/<skill>` | An orb holding 10 XP or 10 knowledge of that skill, as `/adapt experience` and `/adapt knowledge` give by default |
+| `<skill>/<item>` | An item of that skill, such as `crafting/backpack`, `architect/chalk/compass`, `golemancy/rune/might/2`, or `rift/tool/anchor` |
+| `brewing/<potion>` | A potion an adaptation brews, named after its brewing recipe |
+| `mutated/<lead>/<partner namespace>/<partner>/<item>` | An item of a mutated skill's ability, such as `mutated/crafting/adapt/unarmed/hand_wraps` |
 
-`amount` is 1 to 64 and defaults to 1; values outside that range are clamped. An item that stacks to fewer than `amount`, such as the Crook, arrives as that many separate items. `all` always gives one of each and ignores `amount`. Items that do not fit in the inventory drop at the player's feet. A Dormant Golem or Shattered Core belongs to the golem's owner and needs a golem id, so `give` does not offer them. A player runs `give` only with Adapt debug mode on, toggled by `/adapt debug mode` (permission `adapt.debug`); otherwise the command refuses and names that command. The console needs no debug mode and must name a player.
+An addon's item keeps its namespace, such as `example:magic/wand`. Crafted items come in the form the recipe makes: bound items are unbound, tools are empty, and a Whetstone is given once per grind.
+
+`amount` is how many of each item, defaults to 1, and is capped at a full inventory: 36 stacks of the item's own size, so 2304 of an item that stacks to 64 and 36 of one that does not stack. Items arrive in stacks of their own size, and what does not fit drops at the player's feet. `player` defaults to you; the console must name an online player.
+
+A given item is the same item crafting or play makes, so items that need an adaptation still need it: a player who has not learned the adaptation cannot use them.
+
+Items that only exist for something in a world are not given: Dormant Golems and Shattered Cores, Prefab Crates, taglocks and marked pearls, golem portkeys, Sea Charts, Seeking Compasses, and gear or potions changed by crafting or brewing from other items.
 
 ## Permissions
 
@@ -126,6 +138,7 @@ Most command permissions default to operators. `adapt.effects`, `adapt.theme`, `
 | `adapt.configurator` | Edit, reload, or restore configs, change the server language, edit language messages, and run `/adapt language update` |
 | `adapt.boost` / `adapt.boost.global` | Apply XP boosts |
 | `adapt.cheatitem` | Give XP and knowledge orbs |
+| `adapt.give` | Give any Adapt item with `/adapt give` |
 | `adapt.determine` | Set skills and adaptations |
 | `adapt.mutate` | Merge your own skills |
 | `adapt.pack` | Ask for the Adapt resource pack |
@@ -133,7 +146,7 @@ Most command permissions default to operators. `adapt.effects`, `adapt.theme`, `
 | `adapt.mutate.reset` | Remove a player's mutations with `unmutate` or `mutation-reset`; default `op` |
 | `adapt.clear` | Clear or reset profiles |
 | `adapt.orphans` | List, refund, and delete progress of missing addons; default `op` |
-| `adapt.golemancy.admin` | List, release, and wake other players' golems, give Golemancy items, and manage node returns; node returns also require operator status |
+| `adapt.golemancy.admin` | List, release, and wake other players' golems, and manage node returns; node returns also require operator status |
 | `adapt.effects` | Use `/adapt effects` |
 | `adapt.theme` | Use `/adapt theme` |
 | `adapt.debug` | Use debug mode |

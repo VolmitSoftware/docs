@@ -284,8 +284,8 @@ Each Rift Blink or pearl landing leaves a Stasis bubble where you left, freezing
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bubbleMillisByLevel` | `1500, 2000, 3000` | How long the bubble lasts at levels 1, 2 and 3, in milliseconds. |
-| `radius` | `3` | Radius of the bubble in blocks. |
+| `bubbleMillisByLevel` | `3000, 4000, 6000` | How long the bubble lasts at levels 1, 2 and 3, in milliseconds. |
+| `radius` | `6` | Radius of the bubble in blocks. |
 | `slownessAmplifier` | `5` | Slowness amplifier on mobs inside the bubble. |
 | `jumpLockAmplifier` | `-6` | Jump lock on mobs inside the bubble, from 0 (none) to -6 (no jumping). |
 

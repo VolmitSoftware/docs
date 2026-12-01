@@ -46,6 +46,7 @@ Mounts you own use Vault and Featherfoot: a fence in their path is cleared in a 
 | `forward` | `0.35` | Forward push of the hop. |
 | `hopOne` | `0.55` | Upward speed of a hop over a one block wall. |
 | `hopTwo` | `0.8` | Upward speed of a hop over a two block wall. |
+| `carryLift` | `0.2` | Upward speed given with the forward push once the mount is above the wall. |
 
 ### Kill Rush
 

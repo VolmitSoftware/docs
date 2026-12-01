@@ -300,16 +300,14 @@ Golemancy leading Chronos makes the Timeless Artificer.
 
 First slot. No cooldown.
 
-Your golems at work carry a small Accelerate aura: crops, furnaces, smokers and brewing stands near a working golem advance as if you stood there.
+Your golems at work carry a small Accelerate aura: crops, furnaces, smokers and brewing stands near a working golem advance as if you stood there. Each second every crop, furnace, smoker, blast furnace and brewing stand within the aura advances.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `radiusByLevel` | `2, 3, 4` | Blocks around a working golem its aura reaches at levels 1, 2 and 3. |
-| `rateByLevel` | `0.4, 0.7, 1` | Share of the aura's full rate at levels 1, 2 and 3. |
-| `growChance` | `0.35` | Chance at the full rate that a sampled crop grows a stage. |
-| `cookBoost` | `0.1` | Share of a furnace's cook time, or of a brew, skipped per sample at the full rate. |
-| `samplesPerGolem` | `4` | Blocks sampled around each working golem per second. |
+| `rateByLevel` | `0.4, 0.7, 1` | Share of your Accelerate's rate the aura applies each second at levels 1, 2 and 3. |
+| `maxBlocksPerGolem` | `256` | Most blocks visited around each working golem per second. A level 3 aura spans 243 blocks. |
 | `maxGolems` | `8` | Most working golems that carry the aura at once. |
 | `radius` | `64` | Blocks from you within which working golems carry the aura. |
 
