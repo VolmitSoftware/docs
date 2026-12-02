@@ -246,6 +246,8 @@ With both hands free of tools, sneak-punch to grab a target, then punch again or
 | `cooldownMillisFactor` | `5000` | Milliseconds removed at full level percent, floored at 1000. |
 | `exhaustionPerThrow` | `2.0` | Exhaustion added to you per throw. 0 disables the cost. |
 | `xpPerHurl` | `32` | Unarmed XP per throw. |
+| `maxHoldMassBase` | `40` | On modded servers: heaviest creature a hold can lift at level 1. |
+| `maxHoldMassFactor` | `80` | On modded servers: holdable mass added at max level. |
 
 ### Second Wind (`unarmed-second-wind`)
 

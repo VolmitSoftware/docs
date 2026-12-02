@@ -736,7 +736,7 @@ Passive: your Stalker's Trail trophy kills (kills made while sneaking or with a 
 
 Third slot. No cooldown.
 
-Passive: in the Nether, a mob your snare roots or catches (Stalker's Trail snares, set by right-clicking a block with a crafted snare) is set on fire for a few seconds.
+Passive: a mob your snare roots or catches (Stalker's Trail snares, set by right-clicking a block with a crafted snare) is set on fire for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|

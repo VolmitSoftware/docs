@@ -1133,7 +1133,7 @@ Passive: your pets sitting near a bed you placed heal a little every few seconds
 
 Third slot. No cooldown.
 
-Passive: while you carry a Chalk Circle Compass with a drawn circle (a Master Builder guide only you see) in your off hand or hotbar, your standing pets near the circle go back inside it and attack any hostile mob that steps in. A circle wider than the stat line allows does nothing.
+Passive: while you carry a Chalk Wand with a drawn circle (a Master Builder guide only you see) in your off hand or hotbar, your standing pets near the circle go back inside it and attack any hostile mob that steps in. A circle wider than the stat line allows does nothing.
 
 | Key | Default | What it does |
 |---|---|---|

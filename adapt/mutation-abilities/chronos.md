@@ -752,7 +752,7 @@ Passive: when Pocket Watch slows your fall (sneak while falling with a clock in 
 
 Third slot. No cooldown.
 
-Passive: in the Nether, every Fire Resistance you get, from potions, Hellwalker's lava walking or anything else, lasts longer than Time Lord alone makes it (Time Lord stretches beneficial effects on you).
+Passive: every Fire Resistance you get, from potions, Hellwalker's lava walking or anything else, lasts longer than Time Lord alone makes it (Time Lord stretches beneficial effects on you).
 
 | Key | Default | What it does |
 |---|---|---|

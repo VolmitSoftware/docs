@@ -117,6 +117,8 @@ Personal controls: Eligible targets (All permitted targets/Hostile mobs/Non-play
 | `maxAffectedPerActivation` | `12` | Most targets one shockwave pushes. Clamped to 16. |
 | `maxTargetFxPerActivation` | `8` | Most pushed targets that show their own cloud effect. Clamped to 12. |
 | `xpPerTargetHit` | `10` | Skill XP for each natural target the shockwave pushes. |
+| `maxHoldMassBase` | `40` | On modded servers: heaviest creature a hold can lift before level scaling. |
+| `maxHoldMassPerLevel` | `25` | On modded servers: holdable mass added per level. |
 
 ## See also
 

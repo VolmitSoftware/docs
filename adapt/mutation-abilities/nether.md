@@ -59,7 +59,7 @@ While you are in midair, look steeply down and throw a wither skull with Wither 
 
 Third slot. No cooldown.
 
-Passive: after you eat a Nether plant with Crimson Feast (right-click a fungus, roots, sprouts or vines to eat it), for a while sprinting in the Nether costs no hunger, and you sprint faster on netherrack, basalt, soul sand and soul soil.
+Passive: after you eat a Nether plant with Crimson Feast (right-click a fungus, roots, sprouts or vines to eat it), for a while sprinting costs no hunger, and you sprint faster on netherrack, basalt, soul sand and soul soil.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -79,7 +79,7 @@ Nether leading Architect makes the Stonewrought Ashwalker.
 
 First slot. No cooldown.
 
-Passive: when you mine netherrack, basalt or blackstone in the Nether, the block can drop already dressed: netherrack as nether bricks, basalt as polished basalt and blackstone as polished blackstone bricks.
+Passive: when you mine netherrack, basalt or blackstone, the block can drop already dressed: netherrack as nether bricks, basalt as polished basalt and blackstone as polished blackstone bricks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -188,7 +188,7 @@ Nether leading Blocking makes the Shielded Ashwalker.
 
 First slot. Cooldown: 3 s.
 
-Raise your shield while you stride across lava in the Nether with Hellwalker (moving on lava pushes you across it) to push a wave ahead of you that sets mobs in front of you burning and throws them back. Each wave that hits costs a hunger point (half a drumstick).
+Raise your shield while you stride across lava with Hellwalker (moving on lava pushes you across it) to push a wave ahead of you that sets mobs in front of you burning and throws them back. Each wave that hits costs a hunger point (half a drumstick).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -423,7 +423,7 @@ Passive: when a piglin near you finishes a barter, it can give one bastion treas
 
 Second slot. No cooldown.
 
-Passive: Nether stone you break in the Nether (netherrack, basalt, blackstone and their polished forms) now and then turns up a find: usually gold nuggets or quartz, sometimes a pottery sherd or a gold ingot.
+Passive: Nether stone you break (netherrack, basalt, blackstone and their polished forms) now and then turns up a find: usually gold nuggets or quartz, sometimes a pottery sherd or a gold ingot.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -525,7 +525,7 @@ Passive: when a wither skull you throw with Wither King (right-click with a with
 
 Second slot. No cooldown.
 
-Passive: Nether stone you break in the Nether (netherrack, basalt, blackstone and their polished forms) can turn up a find: gold nuggets, quartz or blaze powder, and rarely ancient debris.
+Passive: Nether stone you break (netherrack, basalt, blackstone and their polished forms) can turn up a find: gold nuggets, quartz or blaze powder, and rarely ancient debris.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -721,7 +721,7 @@ Nether leading Kinetics makes the Kinetic Ashwalker.
 
 First slot. Cooldown: 1 s.
 
-Passive: while you stride across lava in the Nether with Hellwalker (moving on lava pushes you across it), sprinting skates you along at close to sprint speed, and jumping bounces you up off the lava.
+Passive: while you stride across lava with Hellwalker (moving on lava pushes you across it), sprinting skates you along at close to sprint speed, and jumping bounces you up off the lava.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -737,7 +737,7 @@ Passive: while you stride across lava in the Nether with Hellwalker (moving on l
 
 Second slot. No cooldown.
 
-Passive: in the Nether, a ghast fireball or explosion that hurts you throws you the way you are looking instead of knocking you back. The landing after it does no fall damage, up to a set height.
+Passive: a ghast fireball or explosion that hurts you throws you the way you are looking instead of knocking you back. The landing after it does no fall damage, up to a set height.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -809,7 +809,7 @@ Passive: when a wither skull you throw with Wither King (right-click with a with
 
 Third slot. No cooldown.
 
-Passive: each netherrack, basalt or blackstone block you break in the Nether adds a stack, and every few stacks raise your Resistance by a level, up to a cap. Stacks fade a few seconds after your last break.
+Passive: each netherrack, basalt or blackstone block you break adds a stack, and every few stacks raise your Resistance by a level, up to a cap. Stacks fade a few seconds after your last break.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1109,7 +1109,7 @@ Nether leading Taming makes the Wild Ashwalker.
 
 First slot. No cooldown.
 
-Passive: while you are in the Nether or on fire, your pets near you take no fire, lava or magma damage, and their melee hits can set the target burning.
+Passive: your pets near you take no fire, lava or magma damage, and their melee hits can set the target burning.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1125,7 +1125,7 @@ Passive: while you are in the Nether or on fire, your pets near you take no fire
 
 Second slot. Cooldown: 1 s.
 
-Passive: while you stride across lava in the Nether with Hellwalker (moving on lava pushes you across it), a few of your pets close to you are pulled along after you and take no fire or lava damage.
+Passive: while you stride across lava with Hellwalker (moving on lava pushes you across it), a few of your pets close to you are pulled along after you and take no fire or lava damage.
 
 | Key | Default | What it does |
 |---|---|---|

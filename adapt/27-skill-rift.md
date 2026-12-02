@@ -79,6 +79,7 @@ Personal controls: Confirm binding (on/off); Confirm unbinding (on/off); Channel
 |-----|--------------|------------------|
 | `consumeOnUse` | `true` | When true the bound eye is consumed by a completed teleport. When false the eye survives and a 150 tick cooldown gates reuse. |
 | `requireCraftedEye` | `true` | When true only the crafted bound eye works and the recipe is registered. When false any eye of ender can be bound. |
+| `doorwayOpenTicks` | `200` | On modded servers: ticks the gate doorway stays open after the channel. |
 
 ### Rift Blink (`rift-blink`)
 

@@ -761,13 +761,13 @@ Rift leading Nether makes the Infernal Voidwalker.
 
 First slot. No cooldown.
 
-Passive: a Rift Gate channel (the wait, blind and floating, before a recall gate teleports you) that you start in the Nether is shorter, and at the top level you arrive with no Blindness.
+Passive: a Rift Gate channel (the wait, blind and floating, before a recall gate teleports you) is shorter, and at the top level you arrive with no Blindness.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `channelShareByLevel` | `0.75, 0.6, 0.5` | Share of a Nether Rift Gate channel kept at levels 1, 2 and 3. |
-| `noBlindnessLevel` | `3` | Level from which a Nether channel leaves no Blindness after arrival. |
+| `channelShareByLevel` | `0.75, 0.6, 0.5` | Share of a Rift Gate channel kept at levels 1, 2 and 3. |
+| `noBlindnessLevel` | `3` | Level from which a channel leaves no Blindness after arrival. |
 
 ### Lava Catch
 

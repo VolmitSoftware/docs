@@ -28,15 +28,15 @@ While you hold Master Builder, Builder's Wand, Supply Line and Chalk Line work f
 |----------|-----------------|-----------------|-----------------|
 | Builder's Wand | 1 | 1 | 1 |
 | Supply Line | 3 | 4 | 5 |
-| Chalk Line | 4 | 4 | 4 |
+| Chalk Line | 2 | 2 | 2 |
 
-[Builder's Wand](/adapt/12-skill-architect#builders-wand-architect-placement) fills a flat face with the stack you hold while you sneak and aim at a block. Master Builder widens that face from the wand's 3x3 to 5x5 at level 2 and 7x7 at level 3, so one placement can fill up to 9, 25 or 49 blocks. You need that many blocks in your hand. Each face is laid as one build of real placements that block-logging and protection plugins see, so Wrecking Hand can undo it. [Supply Line](/adapt/12-skill-architect#supply-line-architect-supply-line) refills the stack in your hand from loose stacks, bundles, backpacks and shulker boxes when you place its last item, with more refills per minute at higher levels. [Chalk Line](/adapt/12-skill-architect#chalk-line-architect-chalk-line) gives you all four chalk wands at every upgrade level, and your Circle Compass reaches a radius of 15, 24 and 32 blocks at levels 1, 2 and 3.
+[Builder's Wand](/adapt/12-skill-architect#builders-wand-architect-placement) fills a flat face with the stack you hold while you sneak and aim at a block. Master Builder widens that face from the wand's 3x3 to 5x5 at level 2 and 7x7 at level 3, so one placement can fill up to 9, 25 or 49 blocks. You need that many blocks in your hand. Each face is laid as one build of real placements that block-logging and protection plugins see, so Wrecking Hand can undo it. [Supply Line](/adapt/12-skill-architect#supply-line-architect-supply-line) refills the stack in your hand from loose stacks, bundles, backpacks and shulker boxes when you place its last item, with more refills per minute at higher levels. [Chalk Line](/adapt/12-skill-architect#chalk-line-architect-chalk-line) gives you every Chalk Wand mode and the Measuring Tape at every upgrade level, and your circles and spheres reach a radius of 15, 24 and 32 blocks at levels 1, 2 and 3.
 
-**Chalk fill.** Draw a finished guide with any chalk wand, hold the wand, put a block in your off hand and sneak-right-click. The block is laid along the guide a few at a time, so you see the build run along the line. Blocks come from your off hand first, then your inventory, then the bundles, backpacks and shulker boxes you carry. One fill lays at most 64, 160 and 320 blocks at levels 1, 2 and 3. Pick the fill shape in your personal controls: Outline follows the guide, Solid disc fills a Circle Compass guide out from its center from level 2, and Wall stacks the outline 2, 4 and 6 layers high (never fewer than 2) (upwards for flat guides, towards you for an upright circle). Every block is a real placement: it fills only air and replaceable blocks, stops at the first protected block, counts as player-placed, and costs one item. There is no refund, creative mode gets no free blocks, you run one build at a time, and you can start at most 3 fills in 10 seconds. Fills pay no skill XP. The result line tells you how many blocks were placed and why the fill stopped.
+**Chalk fill.** Draw a finished guide with any chalk wand, hold the wand, put a block in your off hand and sneak-right-click. The block is laid along the guide a few at a time, so you see the build run along the line. Blocks come from your off hand first, then your inventory, then the bundles, backpacks and shulker boxes you carry. One fill lays at most 64, 160 and 320 blocks at levels 1, 2 and 3. Pick the fill shape in your personal controls. Outline follows the guide, lays a sphere's one-block shell and a box's edges. Solid, from level 2, fills a circle out from its center and a sphere or box completely. Wall stacks the outline 2, 4 and 6 layers high (never fewer than 2) (upwards for flat guides, towards you for an upright circle), builds a sphere's upper half as a dome and a box's four sides; a flat box's sides rise the wall height. Every block is a real placement: it fills only air and replaceable blocks, stops at the first protected block, counts as player-placed, and costs one item. There is no refund, creative mode gets no free blocks, you run one build at a time, and you can start at most 3 fills in 10 seconds. Fills pay no skill XP. The result line tells you how many blocks were placed and why the fill stopped.
 
 Overcharge: when a fill starts and you can pay the other mutated skill's Fuel, it is spent and the fill may lay half again as many blocks (`overchargeStrength` in `[mutations]`).
 
-Personal controls: Chalk fill shape (Outline/Solid disc/Wall), Overcharge (On/Off).
+Personal controls: Chalk fill shape (Outline/Solid/Wall), Overcharge (On/Off).
 
 | Key | Code default | What it does |
 |-----|--------------|--------------|
@@ -44,12 +44,12 @@ Personal controls: Chalk fill shape (Outline/Solid disc/Wall), Overcharge (On/Of
 | `fillBlocksLevel1` | `64` | Most blocks one chalk fill lays at level 1. |
 | `fillBlocksLevel2` | `160` | Most blocks one chalk fill lays at level 2. |
 | `fillBlocksLevel3` | `320` | Most blocks one chalk fill lays at level 3. |
-| `circleRadiusLevel1` | `15` | Largest Circle Compass radius at level 1. Chalk Line's own limit applies when it is larger. |
-| `circleRadiusLevel2` | `24` | Largest Circle Compass radius at level 2. |
-| `circleRadiusLevel3` | `32` | Largest Circle Compass radius at level 3. |
+| `circleRadiusLevel1` | `15` | Largest chalk circle and sphere radius at level 1. Chalk Line's own limit applies when it is larger. |
+| `circleRadiusLevel2` | `24` | Largest chalk circle and sphere radius at level 2. |
+| `circleRadiusLevel3` | `32` | Largest chalk circle and sphere radius at level 3. |
 | `wallHeightAtFirstLevel` | `2` | Layers a wall fill stacks at level 1. |
 | `wallHeightPerLevel` | `2` | Wall layers added per level after the first. |
-| `discLevel` | `2` | Level from which a circle can be filled as a solid disc. |
+| `discLevel` | `2` | Level from which a circle, sphere or box can be filled solid. |
 | `fillsPerWindow` | `3` | Fills one player may start within the fill window. |
 | `fillWindowSeconds` | `10` | Length of the fill window in seconds. |
 | `blocksPerTick` | `4` | Blocks a fill lays per tick, before the server-wide `buildBlocksPerTick` cap. |

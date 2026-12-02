@@ -741,7 +741,7 @@ Discovery leading Nether makes the Infernal Seeker.
 
 First slot. No cooldown.
 
-Passive: in the Nether, ancient debris, gilded blackstone, chests and spawners near you glow for you through rock. The scan repeats on a slow pulse.
+Passive: ancient debris, gilded blackstone, chests and spawners near you glow for you through rock. The scan repeats on a slow pulse.
 
 | Key | Default | What it does |
 |---|---|---|

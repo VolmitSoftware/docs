@@ -37,10 +37,8 @@ Shapes list rows top to bottom, and a space is an empty cell. Symbols are define
 
 | Adaptation | Key and type | Recipe | Output | Required level |
 |---|---|---|---|---:|
-| Architect: Chalk Line | `architect-chalk-straightedge`, shaped | `S` / `T`. Keys: `S` String, `T` Stick | Straightedge chalk wand | 1 |
-| Architect: Chalk Line | `architect-chalk-polyline`, shaped | `S ` / ` T`. Keys: `S` String, `T` Stick | Polyline chalk wand | 2 |
-| Architect: Chalk Line | `architect-chalk-compass`, shaped | `T` / `S`. Keys: `T` Stick, `S` String | Compass chalk wand | 3 |
-| Architect: Chalk Line | `architect-chalk-arc-bow`, shaped | `TS`. Keys: `T` Stick, `S` String | Arc Bow chalk wand | 4 |
+| Architect: Chalk Line | `architect-chalk-wand`, shaped | `S` / `T`. Keys: `S` String, `T` Stick | Chalk Wand | 1 |
+| Architect: Chalk Line | `architect-measuring-tape`, shaped | `S` / `P`. Keys: `S` String, `P` Paper | Measuring Tape | 1 |
 | Architect: Elevator | `elevator`, shaped | `XXX` / `XYX` / `XXX`. Keys: `X` any Wool, `Y` Ender Pearl | Elevator item | 1 |
 | Architect: Wireless Redstone | `remote-redstone-torch`, shapeless | Redstone Torch + Target + Ender Pearl | Unbound wireless redstone torch | 1 |
 | Blocking: Chain Armorer | `blocking-chainarmorer-boots`, shaped | `I I` / `I I`. Keys: `I` Iron Nugget | Chainmail Boots | 1 |

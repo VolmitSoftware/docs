@@ -97,6 +97,7 @@ Personal controls: Collection control (While sneaking/Automatic collection).
 | `pearlsPerTrip` | `1` | Plain ender pearls spent per anchor trip. |
 | `stacksPerPearl` | `4` | Stacks sent between anchors per plain ender pearl. |
 | `sendStacksMax` | `54` | Most stacks moved by one send. |
+| `doorwayOpenTicks` | `200` | On modded servers: ticks a trip's doorway stays open after the channel. |
 
 ### Voidborn (`upgraded-rift-voidborn`)
 

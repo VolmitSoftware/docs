@@ -52,6 +52,7 @@ Launch speed is multiplied by `1 + (levelPercent * speedFactor)`. Each hit pays 
 |-----|--------------|------------------|
 | `speedFactor` | `1.135` | Extra launch speed at max level, as a fraction of the normal velocity. |
 | `challengeRewardLongShotReward` | `2000` | One-time XP granted with the Long Shot advancement. |
+| `projectiles` | `["*"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. |
 
 ### Arrow Piercing (`ranged-piercing`)
 
@@ -63,6 +64,10 @@ Launch speed is multiplied by `1 + (levelPercent * speedFactor)`. Each hit pays 
 5 levels · 8 knowledge, then 3 per level
 
 Arrows gain pierce levels equal to the adaptation level, applied once at launch, and each launch pays 5 Ranged XP. `ranged.piercing.extra-hits` counts only the second and later hits of an arrow.
+
+| Key | Code default | Behavior / units |
+|-----|--------------|------------------|
+| `projectiles` | `["minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. |
 
 ### Arrow Recovery (`ranged-recovery`)
 
@@ -78,6 +83,8 @@ An arrow fired from a bow without Infinity, on hitting a living target, can retu
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `hitChance` | `[10, 20, 30, 40, 50, 60, 70, 80]` | Recovery chance per level, in percent. Entry index is the level, clamped to the last entry. |
+| `launchers` | `["*"]` | Launcher item ids or `#tags` it reacts to, modded ones included; `*` for any. A Riptide trident never counts. |
+| `projectiles` | `["minecraft:arrow"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. Infinity and creative shots are never recovered. |
 
 ### Lunge Shot (`ranged-lunge-shot`)
 
@@ -93,6 +100,7 @@ Firing an arrow or trident while airborne subtracts the look direction times `le
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `factor` | `0.935` | Recoil speed at max level, in blocks per tick. |
+| `projectiles` | `["minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. |
 
 ### Web Snare (`ranged-webshot`)
 
@@ -153,6 +161,7 @@ Drawing a bow, or sneaking with a bow, crossbow, trident, snowball, egg, ender p
 | `maxRenderedSegments` | `36` | Cap on rendered simulation segments. |
 | `previewHighLoadPercent` | `42` | Ticker load percentage above which segment count is scaled down. |
 | `previewHighLoadSegmentScale` | `0.7` | Segment multiplier applied while high-load shedding is active. |
+| `launchers` | `["minecraft:bow", "minecraft:crossbow", "minecraft:trident", "minecraft:snowball", "minecraft:egg", "minecraft:ender_pearl", "minecraft:splash_potion", "minecraft:lingering_potion", "minecraft:experience_bottle"]` | Held items it previews, as item ids or `#tags`; `*` for any. A Riptide trident is never previewed. |
 
 ### Floaters (`ranged-floaters`)
 
@@ -174,6 +183,7 @@ A projectile hit can apply Levitation, using the level and owner stamped on that
 | `durationTicksFactor` | `110.0` | Levitation ticks added at max level. Applied duration is at least 20 ticks. |
 | `maxAmplifier` | `1.0` | Highest Levitation amplifier. Amplifier is `floor(levelPercent * maxAmplifier)`, so Levitation I below max level and Levitation II at max level. |
 | `skillXpOnProc` | `8.0` | Ranged XP granted to the shooter each time levitation lands. |
+| `projectiles` | `["*"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. |
 
 ### Pinning Shot (`ranged-pinning-shot`)
 
@@ -202,6 +212,7 @@ A hit can apply a hardcoded movement-speed modifier of `-min(1.0, 0.15 * (amplif
 | `cleanupThreshold` | `128` | Tracked targets before expired pin timestamps are swept. |
 | `entryTtlMillis` | `60000` | Age at which a tracked pin timestamp is dropped during a sweep, in milliseconds. |
 | `xpOnProc` | `12` | Ranged XP granted to the shooter each time a pin lands. |
+| `projectiles` | `["*"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. |
 
 ### Ricochet Bolt (`ranged-ricochet-bolt`)
 
@@ -240,6 +251,7 @@ A block hit bounces the projectile and adds speed and flat damage on the next hi
 | `xpPerRicochet` | `6` | Ranged XP granted per bounce. |
 | `xpPerRicochetStep` | `2` | Extra XP per bounce already made by that projectile. |
 | `applyToAllProjectiles` | `true` | When true, snowballs and eggs bounce as well. Arrows always bounce. |
+| `projectiles` | `["minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. Snowballs and eggs also bounce while `applyToAllProjectiles` is on. |
 
 ### Fetch Shot (`ranged-fetch-shot`)
 
@@ -260,6 +272,7 @@ A projectile impact moves nearby dropped items into the inventory. Fish hooks an
 | `maxCandidatesPerActivation` | `16` | Item entities inspected per impact. Hard cap 32. |
 | `maxAffectedPerActivation` | `8` | Item entities transferred per impact. Hard cap 16, and never above the candidate limit. |
 | `maxTargetFxPerActivation` | `3` | Successful fetches that get their own trail effect. Hard cap 8. |
+| `projectiles` | `["*"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. |
 
 ### Heavy Draw (`ranged-heavy-draw`)
 
@@ -279,6 +292,7 @@ Arrow, trident, snowball, and egg launches interpolate a speed penalty and a dam
 | `damageBonusStart` | `0.1` | Damage bonus at level 1, as a fraction of base damage. |
 | `damageBonusEnd` | `1.5` | Damage bonus at max level, as a fraction of base damage. |
 | `xpPerHeavyHit` | `4` | Ranged XP granted per heavy hit landed. |
+| `projectiles` | `["minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident", "minecraft:snowball", "minecraft:egg"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. |
 
 ### Heartseeker (`ranged-heartseeker`)
 
@@ -294,7 +308,8 @@ Right-clicking to draw a bow that is not on cooldown, while looking at a creatur
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `ignorePassiveMobs` | `false` | Exclude passive and neutral mobs from automatic acquisition, chain targets, and seeking-arrow damage. |
-| `lockRange` | `32` | Maximum distance at which drawing a bow can lock a creature, in blocks. |
+| `lockRangeStart` | `20` | Distance at which drawing a bow can lock a creature at level 1, in blocks. |
+| `lockRangeEnd` | `40` | Distance at which drawing a bow can lock a creature at max level, in blocks. |
 | `lockTimeoutMillis` | `6000` | Milliseconds a lock stays valid before the shot. |
 | `turnDegreesPerTick` | `10` | Maximum degrees the arrow turns toward its target per tick. |
 | `lungeTurnDegreesPerTick` | `18` | Maximum degrees per tick during the final approach. |
@@ -322,6 +337,8 @@ Right-clicking to draw a bow that is not on cooldown, while looking at a creatur
 | `cooldownTicksEnd` | `10` | Bow cooldown after a seeking shot at max level, in ticks. |
 | `xpPerSeek` | `8` | Ranged XP granted when a seeking shot is admitted. |
 | `xpPerHit` | `4` | Ranged XP granted per seeking arrow connection. |
+| `launchers` | `["minecraft:bow"]` | Launcher item ids or `#tags` it reacts to, modded ones included; `*` for any. A Riptide trident never counts. |
+| `projectiles` | `["minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. A trident ends its seek at the first hit and returns by Loyalty. |
 
 ## Reference
 

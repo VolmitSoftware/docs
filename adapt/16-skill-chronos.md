@@ -112,6 +112,12 @@ Shapeless recipe `chronos-time-bottle` is `CLOCK` + `POTION` + `GLASS_BOTTLE`, a
 | `xpPerEntityAgeTick` | `0.06` | XP per entity age tick added. |
 | `xpPerGrowthStep` | `2` | XP per growth stage advanced. |
 | `maxXPPerUse` | `55` | Ceiling on XP from a single spend. |
+| `baseFactorCap` | `4` | On modded servers: highest tick factor a bottle reaches at level 1. |
+| `factorCapPerLevel` | `2` | On modded servers: tick factor cap added per level after the first. |
+| `maxAccelerationFactor` | `16` | On modded servers: server-wide ceiling on the tick factor of any bottle. |
+| `accelerationTicks` | `600` | On modded servers: longest single acceleration, in ticks. |
+| `secondsPerExtraSecond` | `0.5` | On modded servers: stored seconds spent for each extra second an accelerated block runs. |
+| `xpPerAcceleratedTick` | `0.02` | On modded servers: skill XP per extra tick an accelerated block runs. |
 
 The stored-second price of one growth step is `naturalSeconds / steps`, times the profile multiplier, times `growthCostMultiplier`, times the level scale, floored at `minGrowthStepSeconds`.
 
@@ -217,6 +223,8 @@ A clock click rewinds position, health, and hunger. Inventory is not restored. R
 
 Shapeless recipe `chronos-time-bomb` is `SNOWBALL` + `CLOCK` + `DIAMOND` + `SAND` and produces a lingering potion. Right-click throws it. The field slows entities, applies mining fatigue, pins airborne players, and stops projectiles that enter it. A throw during cooldown plays a reject sound and is cancelled. Projectiles overlapping Stasis Field stay frozen until both effects release them, then regain their original gravity and motion.
 
+Enemies in the field take 25% more damage from every source, and keep the bonus for 1.5 seconds after the field ends or they leave it. A projectile that was inside the field at any point deals 25% more damage on its first hit, frozen ones included. Overlapping Chronos fields give each bonus once; a field projectile hitting an enemy inside a field gets both.
+
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `playClockSounds` | `true` | Plays the arm, tick, and reject sounds. |
@@ -260,6 +268,10 @@ Shapeless recipe `chronos-time-bomb` is `SNOWBALL` + `CLOCK` + `DIAMOND` + `SAND
 | `maxFreezeFxParticlesPerField` | `24` | Freeze-impact particles one field gets per scan cycle. |
 | `xpOnCast` | `28` | XP per bomb thrown at level 0. |
 | `xpPerLevel` | `3` | Extra XP per bomb per level. |
+| `thrownVelocity` | `1.5` | Speed the bomb leaves the hand at, in blocks per tick; 1.5 is a snowball's. |
+| `damageTakenBonus` | `0.25` | Extra damage enemies inside take from every source, as a fraction. Overlapping fields do not stack. |
+| `projectileDamageBonus` | `0.25` | Extra damage on the first hit of a projectile that was inside, as a fraction. Does not apply to you or your pets. |
+| `lingerTicks` | `30` | Ticks enemies keep the damage taken bonus after the field ends or they leave it. |
 
 ### Temporal Echo (`chronos-temporal-echo`)
 
@@ -294,6 +306,8 @@ A fired projectile is replayed after a delay at a reduced velocity.
 
 Hold an amethyst shard and sneak-right-click air or a permitted block. The bubble freezes projectiles and pins mobs inside it. Projectiles shared with Time Bomb resume only after both effects release them, unless projectile removal is enabled.
 
+Enemies in the bubble, other players included where PvP is allowed, take 25% more damage from every source and keep it for 1.5 seconds after the bubble ends or they leave. A projectile that was inside the bubble deals 25% more damage on its first hit, frozen ones included. The bonuses never stack across overlapping fields.
+
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `playClockSounds` | `true` | Plays the bubble sounds. |
@@ -311,6 +325,9 @@ Hold an amethyst shard and sneak-right-click air or a permitted block. The bubbl
 | `removeProjectilesOnExpire` | `false` | Deletes frozen projectiles on expiry instead of giving their motion back. |
 | `outlineParticleCount` | `10` | Outline particles requested per refresh. |
 | `outlineRefreshMillis` | `400` | Milliseconds between outline refreshes. |
+| `damageTakenBonus` | `0.25` | Extra damage enemies inside take from every source, as a fraction. Overlapping fields do not stack. |
+| `projectileDamageBonus` | `0.25` | Extra damage on the first hit of a projectile that was inside, as a fraction. Does not apply to you or your pets. |
+| `lingerTicks` | `30` | Ticks enemies keep the damage taken bonus after the field ends or they leave it. |
 | `xpOnCast` | `22` | XP per admitted cast at level 0. |
 | `xpPerLevel` | `3` | Extra XP per cast per level. |
 
@@ -335,6 +352,10 @@ Sneak and press swap-hands (F by default) to mark position, health, and hunger. 
 | `minimumCooldownMillis` | `15000` | Floor on the cooldown regardless of level. |
 | `xpOnRewind` | `18` | XP per completed rewind at level 0. |
 | `xpPerLevel` | `3` | Extra XP per rewind per level. |
+| `historyMillis` | `10000` | On modded servers: how far back a rewind runs, in milliseconds. |
+| `traceSampleMillis` | `100` | On modded servers: how often the path is recorded, in milliseconds. Lower follows it more closely. |
+| `traceTicks` | `24` | On modded servers: how long the run back takes, in ticks. |
+| `traceProtectionTicks` | `10` | On modded servers: ticks after the run back during which the player takes no damage and is not targeted. |
 
 ### Borrowed Time (`chronos-borrowed-time`)
 
@@ -456,6 +477,9 @@ Sneak while falling spends a per-airtime slow-falling budget. Each successful pu
 | `requireClock` | `true` | Requires a clock somewhere in the inventory. |
 | `xpPerPulse` | `0.3` | XP per slow falling pulse. |
 | `maxPlayersPerPass` | `512` | Learned players processed per pulse pass. |
+| `driftGravity` | `0.2` | On modded servers: share of gravity that still pulls a drifting player. Lower is floatier. |
+| `driftMaxFall` | `0.12` | On modded servers: fastest fall while drifting, in blocks per tick. |
+| `driftSoundPitch` | `0.7` | On modded servers: pitch of world sounds for a drifting player. `1` leaves sounds unchanged. |
 
 ### Deja Vu (`chronos-deja-vu`)
 

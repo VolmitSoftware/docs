@@ -20,9 +20,9 @@ These upgrades are available only after you mutate Nether (see [Mutations](/adap
 
 3 levels · 13, 13 and 16 knowledge · Replaces Lava Walker, Fire Resistance, Ashwalker and Soul Strider
 
-- **Lava strides:** in a Nether world, standing on lava or in it up to your waist pushes you the way you face, ignoring whether you look up or down, with strength 0.6, 0.75 or 0.9 at levels 1, 2 and 3, once every 400, 300 or 200 ms. Each stride costs 1 food point and grants Fire Resistance for 5 seconds. Strides stop when your food is empty, and while you fly, glide or ride. The lava stays liquid: strides carry you across it, so stop striding and you sink.
+- **Lava strides:** in any world, standing on lava or in it up to your waist pushes you the way you face, ignoring whether you look up or down, with strength 0.6, 0.75 or 0.9 at levels 1, 2 and 3, once every 400, 300 or 200 ms. Each stride costs 1 food point and grants Fire Resistance for 5 seconds. Strides stop when your food is empty, and while you fly, glide or ride. The lava stays liquid: strides carry you across it, so stop striding and you sink.
 - **Fire:** fire and burning damage is cancelled, and magma block and campfire damage is negated and puts you out.
-- **Lava swimming:** in any world, while you are in lava (in the Nether: with your head under), lava damage is cancelled, you get Fire Resistance and Night Vision so you see clearly, and moving pushes you along at 60%, 80% or 100% of water swim speed at levels 1, 2 and 3. Steep looks up or down swim you up or down. Every 10 seconds in lava costs 1 food point; with no food left, lava burns you as usual. The Night Vision is taken back when you leave the lava; Night Vision from potions or other sources is never taken.
+- **Lava swimming:** in any world, while you are in lava, lava damage is cancelled and you get Fire Resistance and Night Vision so you see clearly. With your head under, moving pushes you along at 60%, 80% or 100% of water swim speed at levels 1, 2 and 3. Steep looks up or down swim you up or down. Every 10 seconds in lava costs 1 food point; with no food left, lava burns you as usual. The Night Vision is taken back when you leave the lava; Night Vision from potions or other sources is never taken.
 - **Floating items:** from level 2, an item you drop within 2 blocks of lava cannot burn for 5 seconds and floats while it sits in lava. Other players' items and your mount are not covered.
 - **Soul ground:** walking on soul sand or soul soil does not slow you, and you move 10%, 20% or 30% faster there. This part needs a server version with the movement efficiency attribute.
 
@@ -42,6 +42,9 @@ These upgrades are available only after you mutate Nether (see [Mutations](/adap
 | `lavaMillisPerHunger` | `10000` | Time in lava that costs one food point, in milliseconds. |
 | `itemFloatLevel` | `2` | Level from which items you drop near lava float instead of burning. |
 | `itemFloatTicks` | `100` | How long a dropped item floats in lava before it can burn, in ticks. |
+| `blocksPerHunger` | `8` | On modded servers: blocks walked on solid lava per hunger charge. |
+| `sprintSwimFactor` | `1.6` | On modded servers: how much faster a sprint-swim through lava is than a plain swim. |
+| `lavaBuoyancy` | `0.15` | On modded servers: share of gravity a lava swimmer keeps, from 0 to 1. Lower floats more easily. |
 
 ### Wither King (`upgraded-nether-wither-king`)
 

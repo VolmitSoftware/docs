@@ -37,6 +37,7 @@ Personal controls: Eligible projectiles (All permitted/Bow arrows/Crossbow arrow
 | `returnShareBase` | `0.15` | Share of hitting arrows the Quiver takes back, before level scaling. |
 | `returnSharePerLevel` | `0.15` | Share of hitting arrows the Quiver takes back, added per level. |
 | `quiverStacksBase` | `1` | Stacks of 64 the Quiver holds before the level is added. |
+| `projectiles` | `["minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. |
 
 ### Hunter's Web (`upgraded-ranged-hunters-web`)
 
@@ -58,6 +59,8 @@ Hunter's Web lets you craft four Snare Arrows from four arrows and a cobweb. A S
 | `horizontalVelocityFactor` | `0.15` | Share of the target's sideways speed kept when caged. |
 | `recageMillis` | `4000` | Milliseconds before the same target can be caged again. |
 | `xpPerCage` | `8` | Skill XP for each caged natural mob or player. |
+| `cageLift` | `1.2` | On modded servers: blocks above the hit point that a caged creature hangs. |
+| `launchers` | `["*"]` | Launcher item ids or `#tags` it reacts to, modded ones included; `*` for any. A Riptide trident never counts. |
 
 ### Trueflight (`upgraded-ranged-trueflight`)
 
@@ -99,6 +102,8 @@ Personal controls: Trajectory trail (on/off); Impact marker (on/off).
 | `volleyLocksBase` | `1` | Volley locks before the level is added. |
 | `fullDrawMillis` | `1000` | Milliseconds of drawing before sweeping adds Volley locks. |
 | `volleyCooldownMillis` | `6000` | Milliseconds between Volleys. |
+| `launchers` | `["minecraft:bow"]` | Launcher item ids or `#tags` it reacts to, modded ones included; `*` for any. A Riptide trident never counts. |
+| `projectiles` | `["minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. |
 
 ## See also
 

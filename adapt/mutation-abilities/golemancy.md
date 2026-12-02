@@ -788,12 +788,12 @@ Passive: each of your golems with gold ingots in its home chest drops one at the
 
 Second slot. No cooldown.
 
-Passive: your Breaker golems (golems that mine the blocks a Breaker Node lists) clear basalt, blackstone and netherrack faster in the Nether. Each block one breaks there builds toward a bonus break, which instantly takes the nearest of those rocks its node lists, if one is close to the golem.
+Passive: your Breaker golems (golems that mine the blocks a Breaker Node lists) clear basalt, blackstone and netherrack faster. Each block one breaks builds toward a bonus break, which instantly takes the nearest of those rocks its node lists, if one is close to the golem.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fasterByLevel` | `0.25, 0.5, 0.75` | How much faster Breakers clear Nether rock in the Nether at levels 1, 2 and 3: each block they break there banks this share of one more basalt, blackstone or netherrack break. 0.25 is 25% faster. |
+| `fasterByLevel` | `0.25, 0.5, 0.75` | How much faster Breakers clear Nether rock at levels 1, 2 and 3: each block they break banks this share of one more basalt, blackstone or netherrack break. 0.25 is 25% faster. |
 | `reach` | `3` | How far from the golem a banked break reaches, in blocks. |
 
 ### Ghast Guard

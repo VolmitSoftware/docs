@@ -7,7 +7,7 @@ tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Pickaxes (`pickaxe`) gains XP from mining stone or ore and from damage dealt with a pickaxe. Its 13 adaptations add autosmelting, inventory drops, repairs, break protection, deepslate and obsidian speed, vein mining, tunnel excavation, ore detection, and extra drops at a durability cost.
+Pickaxes (`pickaxe`) gains XP from mining stone or ore and from damage dealt with a pickaxe. Its 14 adaptations add autosmelting, inventory drops, repairs, break protection, deepslate and obsidian speed, vein mining, tunnel excavation, ore detection, private ore light, and extra drops at a durability cost.
 
 ## Earning XP
 
@@ -32,7 +32,7 @@ Every adaptation has an enable switch in the bottom settings row of its level sc
 | Veinminer | Choose the sneak gesture and material preset, including HiddenOre mineral displays. |
 | Unbreakable Pact | Show a rate-limited notice at 10% remaining durability. |
 
-Deep Core, Obsidian Rush, Repair Rhythm, Stone Skin, and Gem Polish have the enable switch. Ore/mineral presets include ores, raw metals, ingots, coal, diamond, emerald, redstone, lapis, quartz, and ancient debris; the narrower gem preset excludes tools and armor. A preference never expands the adaptation's normal block or item list.
+Deep Core, Obsidian Rush, Repair Rhythm, Stone Skin, Gem Polish, and Glow Miner have the enable switch. Ore/mineral presets include ores, raw metals, ingots, coal, diamond, emerald, redstone, lapis, quartz, and ancient debris; the narrower gem preset excludes tools and armor. A preference never expands the adaptation's normal block or item list.
 
 ## Adaptations
 
@@ -255,6 +255,26 @@ Each break of a Tunnel Bore block adds one stack and refreshes Resistance. Ampli
 | `stackDurationMs` | `6000` | Milliseconds of no mining before built stacks reset. |
 | `effectDurationTicks` | `80` | Resistance duration reapplied on each qualifying break, in ticks. |
 | `maxAmplifier` | `3` | Cap on the Resistance amplifier, worth Resistance IV. |
+
+### Glow Miner (`pickaxe-glow-miner`)
+
+1 level · 6 knowledge
+
+While you wear a golden helmet, ores near you give off light that only your client sees. The server sends your client a `minecraft:light` block in each air, cave air or still water spot touching an exposed ore face; the world and other players keep the real block. Rarer ores glow brighter: coal, copper and nether quartz use `dimLight`, iron, redstone and lapis `mediumLight`, gold and nether gold `brightLight`, diamond, emerald and ancient debris `brilliantLight`. Deepslate variants match their stone ores, and modded blocks in `forge:ores` or `c:ores` are placed by name (diamond, emerald or netherite brightest, gold or platinum bright, coal, copper, tin or quartz dim, anything else medium).
+
+Range is `floor(rangeBase + rangePerSkillLevel * Pickaxes level)`, at least 1 and at most `rangeMax` (never above 24). The scan reads at most `blockReadsPerTick` blocks per tick for each player and skips unloaded chunks. It starts again only after you move a block, your range changes, or a block breaks within range, and then lights the `maxLights` brightest, nearest spots. Taking the helmet off, switching the adaptation off, leaving the world or logging out removes the light.
+
+| Key | Code default | Behavior / units |
+|-----|--------------|------------------|
+| `rangeBase` | `4` | Range in blocks at Pickaxes level 0. |
+| `rangePerSkillLevel` | `0.12` | Blocks of range added per Pickaxes level. |
+| `rangeMax` | `12` | Largest range in blocks; values above 24 count as 24. |
+| `maxLights` | `64` | Most private light blocks one player sees at once; capped at 256. |
+| `blockReadsPerTick` | `1024` | Most world blocks one player's scan reads per tick; capped at 8192. |
+| `dimLight` | `6` | Light level of coal, copper and nether quartz ore. |
+| `mediumLight` | `9` | Light level of iron, redstone and lapis ore. |
+| `brightLight` | `12` | Light level of gold and nether gold ore. |
+| `brilliantLight` | `15` | Light level of diamond, emerald and ancient debris. |
 
 ## Reference
 

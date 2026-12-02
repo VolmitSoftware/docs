@@ -32,7 +32,8 @@ Item data survives drops, chests, and restarts. Trigger, cooldown, range, and re
 | Bound eye of ender | `ENDER_EYE` | Rift: Rift Gate | Bound location |
 | Bound redstone torch | `REDSTONE_TORCH` | Architect: Wireless Redstone | Target location and face |
 | Bound snowball | `SNOWBALL` | Ranged: Web Bomb | Bound player |
-| Chalk wand | `STICK` | Architect: Chalk Line, Chalk Geometry | Tool id, world, up to 32 control points, plane |
+| Chalk wand | `STICK` | Architect: Chalk Line, Chalk Geometry | Mode, world, up to 32 control points, plane |
+| Measuring tape | `STICK` | Architect: Chalk Line | Marker, world, up to 2 clicked points |
 | Time bomb | `LINGERING_POTION` | Chronos: Time Bomb. Checked by Instant Recall | Creation timestamp |
 | Time bottle | `POTION` | Chronos: Time in a Bottle | Stored seconds |
 | Omni Tool | The visible tool | Excavation: Omni Tool | Serialized remaining tools |

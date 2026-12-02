@@ -113,7 +113,7 @@ Tab completion lists every id, every category, and `all`. Only items of enabled 
 | Ids | Items |
 |---|---|
 | `engine/experience_orb/<skill>`, `engine/knowledge_orb/<skill>` | An orb holding 10 XP or 10 knowledge of that skill, as `/adapt experience` and `/adapt knowledge` give by default |
-| `<skill>/<item>` | An item of that skill, such as `crafting/backpack`, `architect/chalk/compass`, `golemancy/rune/might/2`, or `rift/tool/anchor` |
+| `<skill>/<item>` | An item of that skill, such as `crafting/backpack`, `architect/chalk/wand`, `golemancy/rune/might/2`, or `rift/tool/anchor` |
 | `brewing/<potion>` | A potion an adaptation brews, named after its brewing recipe |
 | `mutated/<lead>/<partner namespace>/<partner>/<item>` | An item of a mutated skill's ability, such as `mutated/crafting/adapt/unarmed/hand_wraps` |
 

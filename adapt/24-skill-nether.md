@@ -15,7 +15,7 @@ Breaking a player-placed wither rose or a rejected replacement earns neither bas
 
 Every adaptation has an Enabled control at the bottom of its level screen. Personal choices are saved per player; the server can lock controls and restrict choices. Full, half and quarter settings only reduce the earned server value. Defaults retain ordinary behavior unless a shared gesture needs one adaptation to take priority.
 
-Lava Walker, Ghast Ward, Netherrack Mason, and the meal half of Crimson Feast run only in a Nether-environment world. Every other adaptation works in any dimension.
+Every adaptation works in any dimension: lava, soul sand, blazes and Nether stone count wherever they are.
 
 ### Wither Resistance (`nether-wither-resist`)
 
@@ -93,6 +93,7 @@ Personal controls: Sneak to drop through (on/off); Food reserve (No reserve/Keep
 | `cooldownMillisFactor` | `700` | Milliseconds removed from the gap across levels, floored at 100. |
 | `fireResistTicks` | `80` | Fire Resistance duration granted per stride, in ticks. |
 | `xpPerStride` | `3.5` | Nether XP per stride. |
+| `blocksPerHunger` | `8` | On modded servers: blocks walked on solid lava per hunger charge. |
 
 ### Ghast Ward (`nether-ghast-ward`)
 
@@ -281,7 +282,7 @@ Personal controls: Mounted speed (on/off); Dismount protection (on/off).
 
 4 levels · 3 knowledge, then 2 per level
 
-A right-click eats `CRIMSON_FUNGUS`, `WARPED_FUNGUS`, `CRIMSON_ROOTS`, `WARPED_ROOTS`, `NETHER_SPROUTS`, `WEEPING_VINES`, or `TWISTING_VINES` in any dimension; a full hunger bar requires sneak. Any other food eaten in a Nether-environment world grants Fire Resistance.
+A right-click eats `CRIMSON_FUNGUS`, `WARPED_FUNGUS`, `CRIMSON_ROOTS`, `WARPED_ROOTS`, `NETHER_SPROUTS`, `WEEPING_VINES`, or `TWISTING_VINES` in any dimension; a full hunger bar requires sneak. Any other food grants Fire Resistance.
 
 Personal controls: Require sneak to eat flora (on/off); Nether meal protection (on/off).
 
@@ -295,7 +296,8 @@ Personal controls: Require sneak to eat flora (on/off); Nether meal protection (
 | `resistTicksFactor` | `140` | Extra Fire Resistance ticks across levels. |
 | `eatCooldownMillis` | `350` | Milliseconds between flora bites. |
 | `xpPerFungus` | `4` | Nether XP per flora item eaten. |
-| `xpPerNetherMeal` | `3` | Nether XP for eating anything else while in the Nether. |
+| `xpPerNetherMeal` | `3` | Nether XP for eating anything else. |
+| `eatTicks` | `24` | On modded servers: ticks it takes to eat Nether flora. |
 
 ### Ashwalker (`nether-ashwalker`)
 

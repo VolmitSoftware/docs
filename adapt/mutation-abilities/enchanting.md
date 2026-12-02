@@ -747,13 +747,13 @@ Passive: when an item linked by Soulforged or Soul Link (sneak and right-click a
 
 Third slot. No cooldown.
 
-Passive: experience you collect in the Nether also charges the enchanted book in your main hand. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
+Passive: experience you collect also charges the enchanted book in your main hand. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chargePerExperience` | `2` | Charge each point of experience gives before the level multiplier; 120 charge raises one enchantment a level. |
-| `multiplierByLevel` | `1.25, 1.5, 2` | Multiplier on Nether experience charge at levels 1, 2 and 3. |
+| `multiplierByLevel` | `1.25, 1.5, 2` | Multiplier on experience charge at levels 1, 2 and 3. |
 
 ## Pickaxes
 

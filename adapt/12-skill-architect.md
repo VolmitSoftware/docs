@@ -7,7 +7,7 @@ tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Architect gains XP from placing blocks, scaled by material value. Breaking blocks advances demolition challenges but awards no Architect XP. Brickbat hits on natural mobs pay a little. Adaptations cover glass drops, temporary floors, face fills, wireless redstone, elevators, rotation, scaffolds, hand refills, bridge protection, build guides, placement undo, a portable stonecutter, and thrown blocks.
+Architect gains XP from placing blocks, scaled by material value. Breaking blocks advances demolition challenges but awards no Architect XP. Brickbat hits on natural mobs pay a little. Adaptations cover glass drops, temporary floors, face fills, wireless redstone, elevators, rotation, scaffolds, hand refills, bridge protection, build guides, placement undo, a portable stonecutter, thrown blocks, and gravity turns onto walls and ceilings.
 
 ## How you earn Architect XP
 
@@ -193,24 +193,37 @@ Personal controls: Knockback protection (on/off); Fall protection (on/off).
 <video aria-label="Third-person demonstration of Chalk Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/chalk_line.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-4 levels · 1 knowledge, then 3 per level
+2 levels · 1 knowledge, then 3 per level
 
-Each level unlocks one shaped wand and reveals its recipe in the vanilla recipe book. `S` is `STRING` and `T` is `STICK`. Left-click a block face to set the start. Right-click sets the end, a polyline vertex, or the arc endpoint. Guides are private block markers with no timer, drawn only while that wand is held, and each wand keeps its own plan. Sneak-click air clears that wand's plan.
+Chalk Line gives you two items, both crafted from the vanilla recipe book once you learn level 1. `S` is `STRING`, `T` is `STICK` and `P` is `PAPER`.
+
+| Item | Required level | Shape |
+|------|----------------|-------|
+| Chalk Wand | 1 | `S` over `T` |
+| Measuring Tape | 1 | `S` over `P` |
+
+**Chalk Wand.** One wand draws every guide shape. Swap hands (`F`) while holding it to step to the next mode, or sneak and swap hands to step back; the action bar names the new mode. Left-click a block face to set the start, then right-click to finish. Guides are private block markers with no timer, drawn only while the wand is held, and sneak-clicking the air clears the guide. A finished guide shows its length, radius or size on the action bar. Switching modes keeps the points the new mode can use, so the same two points show as a line, a circle, a sphere or a box.
+
+| Mode | Level | Points |
+|------|-------|--------|
+| Line | 1 | Start, end |
+| Polyline | 1 | Start, then one vertex per right-click |
+| Circle | 2 | Center face, radius. The circle lies flat on the clicked face's plane. |
+| Arc | 2 | Start, a point it passes through, end |
+| Sphere | 2 | Center, radius. Drawn as three rings round the center. |
+| Cube | 2 | One corner, the opposite corner. Drawn as the box's twelve edges. |
+
+**Measuring Tape.** Click a block, then a second block. The action bar shows the distance between their centers, the x, y and z differences, and the size and block count of the box they span, and a guide line joins them while you hold the tape. A third click starts a new measure. Right-click the air to read out the length or size of the chalk guide on a wand in your off hand or hotbar.
+
+Chalk wands crafted before this change turn into the Chalk Wand in the matching mode, guide kept, the first time you hold them.
 
 Personal controls: Guide color (Shape color/Aqua/Gold/Purple); Guide density (full/half/quarter).
-
-| Wand | Required level | Shape |
-|------|----------------|-------|
-| Chalk Straightedge | 1 | `S` over `T` |
-| Chalk Polyline Wand | 2 | `S ` over ` T` |
-| Chalk Circle Compass | 3 | `T` over `S` |
-| Chalk Arc Bow | 4 | `TS` |
 
 | Key | Code default | What it does |
 |-----|--------------|--------------|
 | `maxSelectionDistance` | `96` | Furthest apart in blocks two control points may be. |
-| `maxPolylineVertices` | `12` | Control vertices one polyline wand will store. |
-| `maxCircleRadius` | `15` | Largest circle radius in blocks. |
+| `maxPolylineVertices` | `12` | Control vertices one polyline guide will store. |
+| `maxCircleRadius` | `15` | Largest circle or sphere radius in blocks. |
 | `maxArcRadius` | `64` | Largest computed radius in blocks for a three-point arc. |
 | `maxGuideBlocks` | `96` | Block-display markers one guide may use. Guides that need more are refused. |
 | `renderRangeBlocks` | `64` | Furthest distance in blocks at which a held wand still draws its guide. |
@@ -307,6 +320,36 @@ Personal controls: Throw at aimed targets (on/off).
 | `flightGraceTicks` | `20` | Extra ticks a miss may fly before it drops on its own. |
 | `maxInFlight` | `64` | Most thrown blocks in the air on the server. |
 | `xpPerHit` | `3` | Architect skill XP per hit on a natural mob. |
+
+### Gravity Shift (`architect-gravity-shift`)
+
+3 levels · 6 knowledge for level 1, 20 in all
+
+Modded servers only. Turn your own gravity onto a wall or the ceiling. Level 1 turns onto a wall ahead, behind, left or right when its face is within `wallReach` blocks in the new down direction. Level 2 adds the flip onto the ceiling and reaches `flipReach` blocks. Level 3 adds Face Pick, which turns onto the face you look at up to `facePickRange` blocks away, and turns need no nearby face.
+
+Step back undoes the last turn and home returns to world gravity at any level. The default keys are Shift+Up, Shift+Down, Shift+Left and Shift+Right for the four turns. Flip, home, step back and Face Pick have no default key; bind them in the controls menu.
+
+Time off world gravity is limited to 20 seconds at level 1 and 45 at level 2, with no limit at level 3. The budget refills while you stand in world gravity, a warning plays with `warningSeconds` left, and an empty budget sends you home. Each shift costs `exhaustionPerShift` hunger exhaustion. You are also sent home when you fall `noFloorBlocks` blocks with nothing to land on, go `buildLimitMargin` blocks past the build limits, leave the world border, mount something, sleep, change worlds, die, or enter a world or region where the adaptation is not allowed. After returning, the next shift waits `cooldownMillis`. The first landing after a shift ignores 6, 12 or 24 blocks of fall by level.
+
+| Key | Code default | What it does |
+|-----|--------------|--------------|
+| `budgetSecondsLevel1` | `20` | Seconds off world gravity at level 1. |
+| `budgetSecondsLevel2` | `45` | Seconds off world gravity at level 2. |
+| `budgetSecondsLevel3` | `-1` | Seconds off world gravity at level 3. `-1` means no limit. |
+| `refillRate` | `0.5` | Budget refilled per tick spent in world gravity, as a fraction of a tick. |
+| `warningSeconds` | `3` | Seconds left when the warning plays. |
+| `exhaustionPerShift` | `1.5` | Hunger exhaustion added by each shift. |
+| `cooldownMillis` | `3000` | Milliseconds before the next shift after returning to world gravity. |
+| `wallReach` | `3` | Blocks to the face a level 1 turn needs in the new down direction. |
+| `flipReach` | `8` | Blocks to the face a level 2 turn or flip needs in the new down direction. |
+| `facePickRange` | `16` | Blocks Face Pick reaches at level 3. |
+| `graceBlocksLevel1` | `6` | Fall distance in blocks ignored on the first landing after a shift at level 1. |
+| `graceBlocksLevel2` | `12` | Fall distance ignored at level 2. |
+| `graceBlocksLevel3` | `24` | Fall distance ignored at level 3. |
+| `noFloorBlocks` | `64` | Blocks of fall off world gravity with nothing to land on before the player is sent home. |
+| `buildLimitMargin` | `16` | Blocks past the build height limits before the player is sent home. |
+| `easeTicks` | `8` | Ticks the camera and model take to turn. |
+| `disabledWorlds` | `[]` | World names where every shift is refused. |
 
 ## Reference
 

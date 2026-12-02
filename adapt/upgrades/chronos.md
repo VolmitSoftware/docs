@@ -107,6 +107,8 @@ Sneak and right-click with an amethyst shard to throw it, spending one shard. Wh
 
 Your melee hits on a target inside your own field root it with Slowness VII for 2 seconds. The same target can be rooted at most once every 3 seconds.
 
+Enemies in the field, other players included where PvP is allowed, take 25% more damage from every source and keep it for 1.5 seconds after the field ends or they leave. A projectile that was inside the field deals 25% more damage on its first hit. The bonuses never stack across overlapping fields.
+
 Creatures in the field can still jump on server versions without the jump strength attribute.
 
 | Key | Code default | What it does |
@@ -122,6 +124,9 @@ Creatures in the field can still jump on server versions without the jump streng
 | `rootTicks` | `40` | Root duration from a hit inside the field, in ticks. |
 | `rootAmplifier` | `6` | Slowness amplifier of the root. |
 | `rootCooldownMillis` | `3000` | Time before the same target can be rooted again, in milliseconds. |
+| `damageTakenBonus` | `0.25` | Extra damage enemies inside take from every source, as a fraction. Overlapping fields do not stack. |
+| `projectileDamageBonus` | `0.25` | Extra damage on the first hit of a projectile that was inside, as a fraction. Does not apply to you or your pets. |
+| `lingerTicks` | `30` | Ticks enemies keep the damage taken bonus after the field ends or they leave it. |
 
 ## See also
 

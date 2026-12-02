@@ -42,6 +42,14 @@ Passive oxygen bonus is `level * airPerLevelTics / 75`, clamped to 1, and 1 is a
 
 Water movement efficiency is `level / maxLevel`, capped at 1, and sprint-swimming also applies Dolphin's Grace for `20 + round(levelPercent * 60)` ticks. Depth Strider boots force the adaptation inactive.
 
+| Key | Code default | What it does |
+|-----|--------------|--------------|
+| `swimAccel` | `0.03` | On modded servers: speed added along the look each tick of a sprint-swim at max level. |
+| `swimCapBase` | `0.35` | On modded servers: top swim speed at level 0, in blocks per tick. |
+| `swimCapFactor` | `0.35` | On modded servers: top swim speed added at max level, in blocks per tick. |
+| `kickStrength` | `0.6` | On modded servers: speed a dolphin kick adds at max level, in blocks per tick. |
+| `kickCooldownTicks` | `30` | On modded servers: ticks between two dolphin kicks. |
+
 ### Fisher's Fantasy (`seaborne-fishers-fantasy`)
 
 <div class="adapt-demo">
@@ -128,6 +136,7 @@ Personal controls: Sneak trigger (on/off); Attack trigger (on/off); Sneak requir
 | `verticalMomentum` | `0.02` | Vertical velocity added, or set, after a teleport dash. |
 | `replaceVerticalMomentum` | `false` | True replaces current vertical velocity with `verticalMomentum` instead of adding it. |
 | `preserveSwimmingAfterDash` | `true` | Re-applies the swimming pose after a dash when the player was swimming and is still in water. |
+| `dashTicks` | `6` | On modded servers: ticks a dash takes to cover its distance. |
 
 ### Tidal Ward (`seaborne-pressure-diver`)
 
@@ -293,6 +302,8 @@ Personal controls: Jet gesture (Single sneak/Double sneak); Food reserve (No res
 | `chargeRegenMillis` | `2500` | Milliseconds to regenerate one charge. 0 or less refills instantly. |
 | `hungerCost` | `2.0` | Exhaustion added per jet. |
 | `jetXp` | `6` | Skill XP granted per jet. |
+| `jetTicks` | `8` | On modded servers: ticks each jet keeps pushing the swimmer. |
+| `jetSteer` | `0.25` | On modded servers: share of the look direction the jet turns toward each tick, from 0 to 1. |
 
 ### Brine Skin (`seaborne-brine-skin`)
 
@@ -339,7 +350,6 @@ Each strike is a real lightning bolt on the target, seen and heard like weather 
 | `strikeGapMillis` | `600` | Shortest time between two strikes by the player, which limits strikes across a crowd. Strikes on hits your own hits set off, such as Globe of Pain shares, keep a separate gap. |
 | `targetMemoryMillis` | `20000` | Time a target is remembered after the last hit; after that the next hit counts as the first again. |
 | `xpPerStrike` | `4` | Skill XP per strike on a natural mob. |
-| `strikePassiveMobs` | `false` | Whether strikes land on mobs that are not hostile: animals, villagers and mobs that only fight back. |
 | `strikePlayers` | `false` | Whether strikes land on other players where PvP is allowed. |
 
 ### Rain-Fed (`seaborne-rain-fed`)

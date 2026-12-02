@@ -315,6 +315,13 @@ A melee hit that leaves a mob at or below `woundHealthFraction` of max health st
 | `trailThickness` | `0.06` | Width of each drawn trail segment, in blocks. |
 | `displayDurationTicks` | `30` | How long each drawn segment stays visible, in ticks. |
 | `xpPerWound` | `3` | Silent Hunter XP the first time you wound a given target. |
+| `dropLingerTicks` | `540` | On modded servers: how long each blood drop stays on the ground, in ticks. |
+| `trackingReach` | `1.25` | On modded servers: how close in blocks the hunter must pass to a drop for it to count as followed. |
+| `trackingBonusPerDrop` | `0.05` | On modded servers: damage bonus gained for each drop reached in order, as a fraction. |
+| `trackingBonusMaxBase` | `0.4` | On modded servers: cap on the trail damage bonus at level 1, as a fraction. |
+| `trackingBonusMaxFactor` | `0.6` | On modded servers: cap added across levels. A total of `1.0` doubles damage. |
+| `trackingGraceTicks` | `40` | On modded servers: ticks without reaching a new drop before the bonus starts to fade. |
+| `trackingDecayPerSecond` | `0.25` | On modded servers: bonus lost per second once the hunter stops following, as a fraction. |
 
 ### Snare Line (`hunter-snare-line`)
 

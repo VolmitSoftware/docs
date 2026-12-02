@@ -246,16 +246,16 @@ While exactly one hostile mob or player is inside the engage radius, sword damag
 <video aria-label="Third-person demonstration of Whetstone Ritual" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/whetstone_ritual.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-5 levels · 5 knowledge
+3 levels · 4 knowledge for level 1, 13 in all
 
-Sneak-right-click a grindstone with a sword in the main hand to apply an `ATTACK_DAMAGE` modifier on the `sharp` slot worth `3.0 * (amplifier + 1)` health; it is not the Sharpness enchantment and not the Strength potion, and the grindstone GUI does not open. Missing XP levels plays a fail effect and aborts, and a durability cost that would break the sword aborts with no effect.
+Sneak-right-click a grindstone with a sword in the main hand to apply an `ATTACK_DAMAGE` modifier on the `sharp` slot worth `3.0 * (amplifier + 1)` health; it is not the Sharpness enchantment and not the Strength potion, and the grindstone GUI does not open. The buff lasts 30 seconds at level 1 and 30 seconds longer per level, and gains one tier per level. Missing XP levels plays a fail effect and aborts, and a durability cost that would break the sword aborts with no effect.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
-| `strengthBase` | `0` | Buff amplifier before level scaling. Amplifier 0 is one tier. |
-| `strengthFactor` | `2` | Extra amplifier tiers gained at max level. |
-| `durationTicksBase` | `200` | Buff duration in ticks, before level scaling. Floored at 40 ticks. |
-| `durationTicksFactor` | `400` | Extra buff ticks gained at max level. |
+| `strengthBase` | `0` | Buff amplifier at level 1. Amplifier 0 is one tier. |
+| `strengthPerLevel` | `1` | Amplifier tiers added per level after the first. |
+| `durationTicksBase` | `600` | Buff duration at level 1, in ticks. Floored at 40 ticks. |
+| `durationTicksPerLevel` | `600` | Buff ticks added per level after the first. |
 | `durabilityCost` | `15` | Durability taken from the sword per ritual. |
 | `xpCost` | `2` | Vanilla experience levels spent per ritual. |
 | `cooldownMillis` | `60000` | Minimum milliseconds between rituals. |
