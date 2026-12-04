@@ -58,13 +58,14 @@ Left-click one enchanted book from the cursor onto one non-book item in a contai
 
 3 levels · 2 knowledge, then 5 per level
 
-Successful paid table enchants have a chance to return up to your adaptation level in lapis, capped at the one, two or three lapis consumed by the selected offer. Keep the table open until the refund appears in your inventory; only inventory overflow drops on the ground. Creative and cancelled enchants return no lapis. The chance is `min(maxRefundChance, refundChanceBase + levelPercent * refundChanceFactor)`, with a 20000 ms cooldown between refunds.
+Successful paid table enchants have a chance to return up to your adaptation level in lapis, capped at the one, two or three lapis consumed by the selected offer. Keep the table open until the refund appears in your inventory; only inventory overflow drops on the ground. Creative and cancelled enchants return no lapis. The chance is `min(maxRefundChance, refundChanceBase + levelPercent * refundChanceFactor)`, with `cooldownMillis` between refunds.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `refundChanceBase` | `0.1` | Refund chance at level 0 progress, 0-1. |
 | `refundChanceFactor` | `0.2` | Extra refund chance added at full level, 0-1. |
 | `maxRefundChance` | `0.4` | Hard ceiling on refund chance, 0-1. |
+| `cooldownMillis` | `20000` | Milliseconds after a refund before the next one can happen. |
 
 ### XP Return (`enchanting-xp-return`)
 
@@ -75,7 +76,7 @@ Successful paid table enchants have a chance to return up to your adaptation lev
 
 7 levels · 2 knowledge, then 1 per level
 
-Each committed enchant can return one vanilla XP orb of `min(maximumXpPerEnchant, vanillaXpAtLevelOne + (level - 1) * vanillaXpPerAdditionalLevel)` points, `2 + 4 * (level - 1)` or 2 through 26 on the defaults. The amount is fixed, not a percentage of the enchant's level cost.
+Each committed enchant in survival or adventure can return one vanilla XP orb of `min(maximumXpPerEnchant, vanillaXpAtLevelOne + (level - 1) * vanillaXpPerAdditionalLevel)` points, `2 + 4 * (level - 1)` or 2 through 26 on the defaults, but never more than the XP points the enchant took. Enchants in creative or spectator return nothing.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -137,6 +138,7 @@ Offers gain `max(1, round(powerBase + levelPercent * powerFactor))` virtual book
 |-----|--------------|------------------|
 | `powerBase` | `1` | Virtual bookshelf power at level 0 progress. |
 | `powerFactor` | `5` | Virtual bookshelf power added at full level. |
+| `masterworkShelves` | `15` | Virtual bookshelves Bookshelf Attunement counts as while its skill is masterworked. |
 
 ### Grindstone Recovery (`enchanting-grindstone-recovery`)
 
@@ -227,7 +229,7 @@ Sneak-right-click an anvil block while holding an enchanted item or book in the 
 
 5 levels · 4 knowledge
 
-A credited kill of a living entity wearing or holding enchanted gear, not a `/kill` and not spawn-method dependent, pays `bonusXpPerEnchant * distinctEnchantCount` whether or not a book drops, scanning helmet, chestplate, leggings, boots, and both hands and keeping the highest level of duplicates. Drop chance is `min(maxDropChance, dropChanceBase + levelPercent * dropChanceFactor)` and book level is the source level plus `floor(levelPercent * qualityFactor)`, clamped to the enchantment maximum; player victims qualify only at this adaptation's maximum level, and normal PVP policy still applies.
+A credited kill of a living entity wearing or holding enchanted gear, not a `/kill`, not a golem's or your pet's kill of a mob, and not spawn-method dependent, pays `bonusXpPerEnchant * distinctEnchantCount` whether or not a book drops, scanning helmet, chestplate, leggings, boots, and both hands and keeping the highest level of duplicates. Drop chance is `min(maxDropChance, dropChanceBase + levelPercent * dropChanceFactor)` and book level is the source level plus `floor(levelPercent * qualityFactor)`, clamped to the enchantment maximum; player victims qualify only at this adaptation's maximum level, and normal PVP policy still applies.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|

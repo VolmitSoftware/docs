@@ -819,13 +819,13 @@ Passive: while you have Fire Resistance, sneak in lava to jet forward where you 
 <video aria-label="First-person demonstration of Lava Fishing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-nether/3-lava-fishing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3, started by a catch; a miss starts none.
 
 Passive: while you have Fire Resistance, cast your fishing rod into lava, wait a few seconds and reel in for a chance at Nether loot. It can be quartz, magma cream, gold nuggets, nether wart, glowstone dust, a blaze rod or a ghast tear, with experience orbs.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `baseChance` | `0.5` | Chance a lava cast catches something, before the level multiplier. |
 | `multiplierByLevel` | `1, 1.25, 1.5` | Times the catch chance at levels 1, 2 and 3. |
 | `waitTicks` | `100` | Ticks the bobber must sit in lava before a reel can catch. |

@@ -161,9 +161,9 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Slipstream Slide | Slide along the ground at sprint speed, keeping momentum through 1-block gaps. | 4 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6 | 19 | no |
 | Air Dash | Dash forward through the air with pure horizontal velocity. | 4 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10 | 30 | no |
 | Cat Reflexes | A chance to dodge incoming projectiles while sprinting. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
-| Super Jump | Launch a higher jump. Levels raise the apex from 1.5 to 2.5 blocks. | 4 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10 | 30 | no |
+| Super Jump | Launch a higher jump. Levels raise the apex from 1.5 to 3.75 blocks. | 4 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10 | 30 | no |
 | Wall Jump | Latch onto a wall in mid-air, then jump off it. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
-| Wind Up | Get faster the longer you sprint. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
+| Wind Up | Get faster the longer you sprint. Sneaking resets it. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 
 ### Architect
 
@@ -172,13 +172,13 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Smart Shape | Rotate directional blocks in place. | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | no |
 | Stonecutter Savant | Open a stonecutter anywhere while you carry one. | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | no |
 | Chalk Line | Craft a Chalk Wand that draws block guides as lines, polylines, circles, arcs, spheres and boxes, and a Measuring Tape that reads the distance and size between two blocks. Level 1 unlocks the wand's line and polyline modes and the tape, level 2 circles, arcs, spheres and cubes. | 2 | Utility | 2 | 1 | 0.5 | 4 | 4, 4 | 8 | no |
-| Mason's Eraser | Erase your own recent placements near-instantly with no drops. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
+| Mason's Eraser | Erase your own recent placements near-instantly; the blocks go straight back to your inventory. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Scaffolder | Place temporary scaffolds that dissolve on their own and refund the block. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Silk-Touch Glass | Pick up glass blocks intact instead of shattering them. | 1 | Utility | 2 | 2 | 1 | 6 | 6 | 6 | yes |
 | Steady Hands | Bridging over open air gives no knockback, softer falls and a steadier rhythm. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Brickbat | Throw blocks at creatures. Heavier blocks hit harder, and the block drops where it lands. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Elevator | Build fast vertical elevators. | 1 | Core | 3 | 4 | 1 | 10 | 10 | 10 | no |
-| Gravity Shift | Turn your own gravity onto a wall or the ceiling. | 3 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8 | 20 | no |
+| Gravity Shift | Turn your own gravity onto a wall or the ceiling. Needs the Adapt client mod. | 3 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8 | 20 | no |
 | Magic Foundation | Magically lay a temporary foundation beneath you. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Redstone Remote | Toggle redstone remotely. | 1 | Core | 3 | 4 | 1 | 10 | 10 | 10 | yes |
 | Supply Line | Your hand refills from shulker boxes and bundles when a stack runs out. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
@@ -188,15 +188,15 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 
 | Adaptation | Description | Max level | Tier | Base cost | Initial cost | Cost factor | Level 1 cost | Cost per level | Total cost | Permanent |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Axe Drop to Inventory | Drops from blocks you break go straight into your inventory. | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | no |
+| Axe Drop to Inventory | Logs and leaves you break with an axe go straight into your inventory. | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | no |
 | Lucy's Log-Swapper | Convert logs to another wood type. | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | yes |
 | Bark Hide | Chopping logs layers on short-lived absorption that fades once you stop working. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Leaf-Miner | Break whole clusters of leaves at once. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
-| Shield Splitter | Axe hits on blocking foes disable their shield longer and deal bonus damage. | 4 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6 | 19 | no |
+| Shield Splitter | Axe hits on blocking foes keep their shield down for at least the listed time, and hits that get past the shield deal bonus damage. | 4 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6 | 19 | no |
 | Cleave | Melee axe swings cleave extra enemies in a short frontal arc. | 3 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8 | 20 | no |
 | Sunder | Axe hits shred a target's armor and armor toughness in stacking layers that fade over time. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Throwing Axe | Hurl your axe as a spinning projectile that deals melee damage. | 4 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10 | 30 | no |
-| Axe Chop | Fell a whole tree from its base log. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
+| Axe Chop | Chop logs off the top of a trunk, more per click as you level. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 | Axe Ground Smash | Slam the ground to damage and launch nearby enemies. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 | Wood-Miner | Break whole trunks and branches at once. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 
@@ -209,12 +209,12 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Craftable Saddle | Craft a Saddle with Leather | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | yes |
 | Phalanx Crafter | Unlock two shield recipes; level 2 reinforces a shield to 1,200 durability. | 2 | Minor | 1 | 1 | 0.5 | 2 | 2, 2 | 4 | no |
 | Bastion Stance | Reduce knockback and incoming projectile damage while blocking with a shield. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
-| Interpose | Redirect part of a wounded ally's damage onto your shield. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
+| Interpose | Redirect part of a wounded ally's damage onto your shield, at a little hunger each time. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Shield Wall | While blocking, allies sheltered behind your shield take reduced projectile damage. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Shieldbearer's Resolve | When an axe disables your shield, brace with resistance and recover the shield faster. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Tempered Guard | Blocked hits can temper your gear, restoring a sliver of shield and armor durability. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Bulwark Bash | Shielded critical hits release a bash shockwave. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
-| Counter Guard | Each blocked hit builds shield stacks. Your next proc consumes stacks to reflect damage to the attacker. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
+| Counter Guard | Each blocked hit builds shield stacks. Each hit taken has a chance to spend the stacks and strike back at the attacker. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Mirror Block | Blocking with a shield can reflect incoming projectiles with reduced follow-up force. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Multi-Armor | Bind an elytra to your chestplate and swap between them on the fly. | 1 | Strong | 5 | 6 | 1 | 16 | 16 | 16 | no |
 | Perfect Guard | Blocking just before a hit lands negates it and staggers the attacker. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
@@ -234,8 +234,8 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Bottled Life | Unlocks brewing Potions of Health Boost for extra maximum hearts. | 1 | Utility | 2 | 2 | 1 | 6 | 6 | 6 | yes |
 | Bottled Resistance | Unlocks brewing Potions of Resistance, which reduce incoming damage. | 1 | Utility | 2 | 2 | 1 | 6 | 6 | 6 | yes |
 | Bottled Saturation | Unlocks brewing Potions of Saturation, which restore hunger. | 1 | Utility | 2 | 2 | 1 | 6 | 6 | 6 | yes |
-| Lingering Brew | Brewed potions last longer! | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
-| Super Heated Brew | Brewing stands work faster the hotter they are. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
+| Lingering Brew | Potions brewed in your brewing stands last longer! | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
+| Super Heated Brew | Your brewing stands work faster for each fire or lava block touching their sides or bottom. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 
 ### Chronos
 
@@ -243,16 +243,16 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 |---|---|---|---|---|---|---|---|---|---|---|
 | Deja Vu | Taking the same kind of damage again within a short window hurts less. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Pocket Watch | Drift in slow motion while falling, for a limited time each airtime. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
-| Aberrant Touch | Melee hits stack slowness at the cost of hunger, with strict PvP caps. Five stacks root the target. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
+| Aberrant Touch | Melee hits stack slowness at the cost of hunger, with strict PvP caps. Five stacks root a mob and slow a player harder. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Accelerate | Time speeds up around you, growing nearby crops and fast-forwarding furnaces and brewing stands. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Borrowed Time | Part of incoming damage is deferred and drained back once per second. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Overtime | Beneficial potion effects on you last longer. At max level, harmful effects last half as long. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
-| Temporal Echo | Projectiles replay once after a short delay at reduced strength. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
+| Temporal Echo | Arrows, snowballs, eggs and ender pearls replay once after a short delay at reduced strength. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Instant Recall | Rewind to a recent moment with health and hunger restored. Costs the clock and part of your remaining health, but never kills you. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 | Rewind | Mark a moment, then snap back to it with health and hunger restored. Each rewind costs hunger. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 | Stasis Field | A stasis bubble that freezes projectiles in midair and locks down mobs inside. Consumes the shard. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
-| Time Bomb | A crafted chrono bomb that creates a temporal field, slowing entities and freezing projectiles. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
-| Time in a Bottle | A bottle that stores time and spends it to speed up timed blocks, growing plants and young animals. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
+| Time Bomb | A crafted chrono bomb that creates a temporal field, slowing entities and freezing projectiles. It slows you too while you stand in it. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
+| Time in a Bottle | A bottle that stores time and spends it to speed up timed blocks, growing plants and young animals. Craft it from a clock, any Swiftness potion and a glass bottle. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 | Hourglass Guard | A killing blow leaves you at half a heart instead, with brief invulnerability and slowed nearby enemies. Long cooldown. | 3 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16, 21 | 54 | no |
 
 ### Crafting
@@ -264,29 +264,29 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Craftable Leather | Craft Leather from Rotten Flesh | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | yes |
 | Crafting XP | Crafting occasionally gives a small amount of vanilla XP. | 7 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2, 3, 3, 4, 4 | 20 | no |
 | Craftable Skulls | Using Materials you can Craft Mob Skulls! | 1 | Utility | 2 | 2 | 1 | 6 | 6 | 6 | yes |
-| Provisioner | Crafting or cooking food has a chance to yield bonus portions. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
-| Thrifty Hands | Crafts using at least three different materials have a chance to refund one ingredient unit. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
+| Provisioner | Crafting or cooking food has a chance to yield bonus portions. Stay near the furnace for cooked food. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
+| Thrifty Hands | Crafts using at least three different materials have a chance to refund one ingredient unit. Rare ingredients such as smithing templates and nether stars almost never come back. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Masterwork | Each tool and armor piece you craft independently rolls variable bonus durability, a minor beneficial enchantment, and a full-level attribute bonus. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Ore Reconstruction | Recraft ores from their base components! | 1 | Core | 3 | 4 | 1 | 10 | 10 | 10 | yes |
 | Portable Tables | Open an anvil, crafting table, grindstone, stonecutter, cartography table, or loom without placing it. Each open costs hunger. | 1 | Core | 3 | 4 | 1 | 10 | 10 | 10 | yes |
 | Tinkerer | Combine two damaged tools of the same type to keep their best enchantments. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | A Boutilier's Backpacks | Craft a Backpack that stores whole stacks and opens as its own container. | 1 | Strong | 5 | 6 | 1 | 16 | 16 | 16 | yes |
-| Deconstruction | Break blocks and items down into salvageable base components. | 1 | Keystone | 8 | 8 | 1 | 24 | 24 | 24 | no |
+| Deconstruction | Snip a dropped item back into half of its main material. | 1 | Keystone | 8 | 8 | 1 | 24 | 24 | 24 | no |
 
 ### Discovery
 
 | Adaptation | Description | Max level | Tier | Base cost | Initial cost | Cost factor | Level 1 cost | Cost per level | Total cost | Permanent |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Insight | Look at a creature to reveal its health, armor, and attack. Higher levels add its effects, movement, defenses, and detection range, then nearby creatures. | 5 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2, 3, 3 | 12 | no |
+| Insight | Look at a creature to reveal its health, armor, and attack. Higher levels add its effects, movement, defenses, and detection range, then nearby creatures (Adapt client). | 5 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2, 3, 3 | 12 | no |
 | Relic Appraiser | Appraise rare drops (heads, discs, armor trims, pottery sherds) for Discovery XP and XP in one random eligible skill. | 5 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2, 3, 3 | 12 | no |
 | Archaeologist | Brushing suspicious blocks can yield bonus archaeology rewards. | 6 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7, 8 | 34 | no |
 | Cartographer Pulse | Lock a compass toward a nearby structure and see a private glowing direction line. Each pulse costs hunger. | 4 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6 | 19 | no |
 | Keen Eye | Chests and spawners in your line of sight briefly appear as private glowing block displays. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Sixth Sense | A compact HUD cue names the nearest supported structure and shows its direction and distance. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Trailblazer | Your first visit to each biome or structure type grants a skill-XP burst and brief speed. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
-| Villager Attraction | Get better trades with villagers, at the cost of XP per interaction. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
+| Villager Attraction | Opening a villager's trades can get you better prices, at a cost in experience levels. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | World Armor | Passive armor depending on nearby block hardness. | 3 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5 | 13 | no |
-| Field Notes | Your first kill of each mob species pays big XP and banks a small permanent damage bonus against that species. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
+| Field Notes | Your first kill of each mob species pays big XP, and every kill banks a small permanent damage bonus against that species, up to a cap. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Better Mending | Spend your stored XP to mend the Mending item in your hand. | 6 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20, 23 | 96 | no |
 | Experimental Resistance | Consume experience to mitigate damage only when a hit would drop you below 5 hearts or kill you. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 | Polymath | Each skill you have leveled past a threshold adds a small global XP-gain bonus. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
@@ -307,15 +307,15 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Offer Reroll | Reroll an enchanting table's offers. Each reroll costs lapis and XP levels. | 4 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10 | 30 | no |
 | Tome Rebinding | Divide a multi-enchant book into single-enchant books. Lossy at low levels, lossless at max. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Echo of Knowledge | Charge an enchanted book with the XP you collect to upgrade an enchantment within vanilla caps. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
-| Quick-Click Enchant | Apply enchanted books straight onto items, with no anvil. | 7 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20, 23, 26 | 122 | no |
-| Infusion Transfer | Move one enchantment onto the base item from a sacrifice item in an anvil. | 5 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16, 21, 26, 31 | 111 | no |
+| Quick-Click Enchant | Apply new enchantments from books straight onto items, with no anvil. | 7 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20, 23, 26 | 122 | no |
+| Infusion Transfer | Move the highest enchantment that fits onto the base item from a sacrifice item in an anvil. | 5 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16, 21, 26, 31 | 111 | no |
 | Soul Link | Soul-link an enchanted item so it survives death, gated by an XP level buffer. | 5 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16, 21, 26, 31 | 111 | no |
 
 ### Excavation
 
 | Adaptation | Description | Max level | Tier | Base cost | Initial cost | Cost factor | Level 1 cost | Cost per level | Total cost | Permanent |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Shovel Drop to Inventory | Drops from blocks you break go straight into your inventory. | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | no |
+| Shovel Drop to Inventory | Drops from blocks you dig with a shovel go straight into your inventory. | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | no |
 | Grave Digger | Digging earthen ground can unearth bone loot, and rarely disturbs a hostile grave. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Hasty Excavator | Starting a block break grants steady Haste while you excavate. | 3 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5 | 13 | no |
 | Mudlark | Bonus drops from muddy blocks, plus Haste while digging in water or rain. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
@@ -359,9 +359,9 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 |---|---|---|---|---|---|---|---|---|---|---|
 | Herbalist's Myconid | Gives you the ability to craft Mycelium | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | yes |
 | Herbalist's Terralid | Gives you the ability to craft Grass Blocks | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | yes |
-| Hoe Drop to Inventory | Drops from blocks you break go straight into your inventory. | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | no |
+| Hoe Drop to Inventory | Drops from crops and plants you break with a hoe go straight into your inventory. | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | no |
 | Mushroom Maker | Gives you the ability to craft Mushroom Blocks in a Crafting Table | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | yes |
-| Spore Bloom | Spread controlled bloom patches across mycelium using mushrooms. | 5 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2, 3, 3 | 12 | no |
+| Spore Bloom | Spread controlled bloom patches across mycelium or podzol using mushrooms. | 5 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2, 3, 3 | 12 | no |
 | Webby Creator | Gives you the ability to craft Cobwebs in a Crafting Table | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | yes |
 | Bee Shepherd | Pulse growth into nearby crops and draw nearby bees toward you. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Herbalist's Hippo | Consuming food, gives you more saturation | 7 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7, 8, 9 | 43 | no |
@@ -370,7 +370,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Seed Sower | Plant nearby farmland and soul-sand plots from the seeds you hold. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Compost Cascade | Consume nearby drops, harvest and replant mature crops, compost your inventory, and spend the compost maturing nearby crops. | 6 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12, 13 | 55 | no |
 | Harvest & Replant | Harvest and replant crops in a radius. | 3 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8 | 20 | no |
-| Growth Aura | Grow nature around you in an aura | 7 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20, 23, 26 | 122 | no |
+| Growth Aura | Grow nature around you in an aura. Pauses below half hunger. | 7 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20, 23, 26 | 122 | no |
 | Hungry Shield | Take damage to your hunger before your health, covering more damage types as it levels up. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 
 ### Hunter
@@ -382,8 +382,8 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Items Drop to Inventory | Kills and blocks broken with a sword in hand send their drops straight into your inventory. | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | no |
 | Hunter's Luck | When you are struck you gain luck, at the cost of hunger | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Hunter's Speed | When you are struck you gain speed, at the cost of hunger | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
-| Snare Line | Hunter's snares root hostile mobs that cross them briefly. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
-| Trophy Skinner | Precision kills can yield bonus trophy drops and occasional mob heads. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
+| Snare Line | Hunter's snares root hostile mobs that cross them briefly. Bosses, wardens and elder guardians are immune. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
+| Trophy Skinner | Kills while sneaking or by a shot from range can yield bonus trophy drops and occasional mob heads. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Vanishing Step | When you are struck you gain invisibility, at the cost of hunger | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Adrenaline | Deal more damage the lower health you are (Melee) | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Big Game Hunter | Deal bonus damage to and reap extra drops from large and boss-class mobs. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
@@ -396,7 +396,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 
 | Adaptation | Description | Max level | Tier | Base cost | Initial cost | Cost factor | Level 1 cost | Cost per level | Total cost | Permanent |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Dead Zone | Enemies that crowd inside your spear's dead zone get shoved out, arming a riposte. | 3 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5 | 13 | no |
+| Dead Zone | While you hold a spear, an enemy that hits you from inside your dead zone is shoved out, and your next spear hit in the window is a riposte. | 3 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5 | 13 | no |
 | Heavy Frame | Plant your feet for heavy knockback resistance at the cost of speed. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Impale Pin | Spear hits at sweet range pin the target with heavy slowness. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Lunge Conductor | Your spear lunges strike harder and carry you farther. | 3 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5 | 13 | no |
@@ -421,17 +421,17 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 |---|---|---|---|---|---|---|---|---|---|---|
 | Crimson Feast | Eat nether fungi and warped flora, and gain fire resistance from any meal. | 4 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2, 3 | 9 | no |
 | Strider Bond | Ride striders faster, keep their pace out of lava, and land safely when dismounting over lava. | 4 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2, 3 | 9 | no |
-| Ashwalker | Ignore magma-block and campfire burns, and shrug off most soul-fire damage at mastery. | 3 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5 | 13 | no |
+| Ashwalker | Ignore magma-block and campfire burns, and shrug off most soul-fire damage at max level. | 3 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5 | 13 | no |
 | Blaze Leech | Fire interactions can trigger brief hunger and regeneration gains. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Magma Skin | While burning, melee attackers catch fire and your own strikes deal bonus fire damage. | 4 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6 | 19 | no |
 | Netherrack Mason | Mine netherrack, basalt, and blackstone faster with occasional bonus drops. | 4 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6 | 19 | no |
-| Soul Strider | Move at full speed across soul sand and soul soil, gaining soul-speed bursts at mastery. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
+| Soul Strider | Move at full speed across soul sand and soul soil, gaining soul-speed bursts at max level. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Wither Harvest | Wither skeletons yield extra bones and coal, with slightly improved skull odds. | 4 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6 | 19 | no |
 | Wither Resistance | Resists withering through the power of Netherite. | 3 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5 | 13 | no |
 | Fire Resistance | Resists fire by hardening your skin. | 3 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8 | 20 | no |
-| Ghast Ward | Harden against ghast blasts and wither-skeleton ranged pressure. | 6 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12, 13 | 55 | no |
+| Ghast Ward | Take less damage from ghast fireballs and explosions, and from arrows of the rare wither skeleton that carries a bow. | 6 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12, 13 | 55 | no |
 | Piglin Broker | Nearby barters can grant extra rolls and occasional premium bonus items. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
-| Lava Walker | Stride over lava at the cost of hunger. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
+| Lava Walker | Stride over lava at the cost of hunger, until your food runs out. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 | Wither Skull Throw | Throw a wither skull that explodes on impact. | 3 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14 | 36 | no |
 
 ### Pickaxe
@@ -439,7 +439,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Adaptation | Description | Max level | Tier | Base cost | Initial cost | Cost factor | Level 1 cost | Cost per level | Total cost | Permanent |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Pickaxe Drop to Inventory | Drops from blocks you break go straight into your inventory. | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | no |
-| Trophy Polish | Mining natural heads, skulls and dragon eggs grants experience. | 5 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2, 3, 3 | 12 | no |
+| Trophy Polish | Mining natural heads and skulls, such as the dragon head on an End ship, grants experience. | 5 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2, 3, 3 | 12 | no |
 | Deep Core | Deepslate mines as fast as normal stone. | 3 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5 | 13 | no |
 | Glow Miner | Nearby ores glow with light only you can see while you wear a golden helmet. | 1 | Utility | 2 | 2 | 1 | 6 | 6 | 6 | no |
 | Obsidian Rush | Mining obsidian grants a strong Haste burst. | 3 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5 | 13 | no |
@@ -451,7 +451,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Tunnel Bore | Bore out a whole tunnel face of stone at once. | 3 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14 | 36 | no |
 | Unbreakable Pact | Your pickaxe survives at 1 durability instead of breaking. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 | Pickaxe Silk-Spawner | Spawners drop when you break them. | 2 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16 | 33 | no |
-| Veinminer | Break a whole vein of ore at once. | 5 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16, 21, 26, 31 | 111 | no |
+| Veinminer | Break a whole vein of ore or connected obsidian at once. | 5 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16, 21, 26, 31 | 111 | no |
 
 ### Ranged
 
@@ -459,7 +459,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 |---|---|---|---|---|---|---|---|---|---|---|
 | Fetch Shot | Projectiles that hit dropped items pull them straight into your inventory. | 3 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2 | 6 | no |
 | Trajectory Sight | Previews a projectile's flight and where it lands. | 5 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2, 3, 3 | 12 | no |
-| Arrow Recovery | Recover Arrows after you have killed an enemy. | 8 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7, 8, 9, 10 | 53 | no |
+| Arrow Recovery | Chance to get your arrow back when it hits a creature. | 8 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7, 8, 9, 10 | 53 | no |
 | Force Shot | Shoot projectiles further, faster! | 7 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7, 8, 9 | 43 | no |
 | Lunge Shot | Arrows fired while airborne kick you backward, away from your aim. | 3 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5 | 13 | no |
 | Arrow Piercing | Adds Piercing to projectiles! Shoot through things! | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
@@ -467,25 +467,25 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Heavy Draw | Heavier projectiles fly slower but hit far harder. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Pinning Shot | Any player-fired projectile can pin targets with heavy slowness. | 6 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12, 13 | 55 | no |
 | Ricochet Bolt | Projectiles ricochet off solid blocks with chained bounces. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
-| Web Snare | Surround cobwebs around your target when you hit them! | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
+| Web Snare | Throw a crafted web snare to wrap the spot it lands in cobwebs. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Heartseeker | Your arrow curves through the air to a locked creature, weaving around obstacles. | 5 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16, 21, 26, 31 | 111 | no |
 
 ### Rift
 
 | Adaptation | Description | Max level | Tier | Base cost | Initial cost | Cost factor | Level 1 cost | Cost per level | Total cost | Permanent |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Anti-Levitation | Cancel Levitation and drift down gently with Slow Falling. | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | yes |
+| Anti-Levitation | Cancel Levitation and take no fall damage for a few seconds. | 1 | Minor | 1 | 1 | 1 | 3 | 3 | 3 | yes |
 | Easy Enderchest | Open your ender chest without placing it. | 1 | Utility | 2 | 2 | 1 | 6 | 6 | 6 | no |
 | Pearl Rebound | A thrown ender pearl bounces once before teleporting, steering toward your crosshair. Pearl landing damage is reduced. | 4 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6 | 19 | no |
 | Rift Resistance | Gain Resistance when using Ender items and abilities. | 1 | Utility | 2 | 2 | 1 | 6 | 6 | 6 | no |
 | Rift Visage | Endermen stay calm while you carry ender pearls. | 1 | Utility | 2 | 2 | 1 | 6 | 6 | 6 | yes |
-| Void Magnet | Pull nearby item drops into your ender chest first, then your inventory. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
+| Void Magnet | Pull nearby item drops into your ender chest or inventory. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Ender Taglock | Tag a target with an ender pearl, then throw the pearl to relocate only that target. You are never teleported. | 3 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14 | 36 | no |
 | Inflated Pocket Dimension | Pull matching stacks from your ender chest and store items into it. | 1 | Strong | 5 | 6 | 1 | 16 | 16 | 16 | yes |
-| Remote Access | Bind a Reliquary Portkey to a container and open it from anywhere. | 1 | Strong | 5 | 6 | 1 | 16 | 16 | 16 | no |
+| Remote Access | Craft a Reliquary Portkey, bind it to a container, and open it from anywhere. | 1 | Strong | 5 | 6 | 1 | 16 | 16 | 16 | no |
 | Rift Conduit | Link two containers so items left in one flow into the other. At max level they can be in different dimensions. | 4 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17 | 53 | no |
-| Rift Blink | Blink where you look. At level 2 a reactive blink can dodge attacks instead. Blinks cost no pearl and hurt less than one. | 5 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16, 21, 26, 31 | 111 | no |
-| Rift Gate | A recall gate that binds your location and teleports you back after a 4.25s channel. | 1 | Keystone | 8 | 8 | 1 | 24 | 24 | 24 | no |
+| Rift Blink | Blink where you look. From level 2, set Activation to Dodge attacks to blink away from hits instead. Blinks cost no pearl; they hurt like one at level 1 and less from level 2. | 5 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16, 21, 26, 31 | 111 | no |
+| Rift Gate | Craft an Ocular Anchor, bind it to where you stand, and it channels you back after 4.25s. A finished trip uses it up. | 1 | Keystone | 8 | 8 | 1 | 24 | 24 | 24 | no |
 | Void Skin | Lethal damage blinks you to a safe spot instead and grants brief resistance. Costs an ender pearl, long cooldown that shortens with level. | 4 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16, 21, 26 | 80 | no |
 
 ### Seaborne
@@ -512,7 +512,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 
 | Adaptation | Description | Max level | Tier | Base cost | Initial cost | Cost factor | Level 1 cost | Cost per level | Total cost | Permanent |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Silent Step | Core concealment for backstabs, Cutpurse, and Assassinate. Sneaking, invisibility, or a Shadow Decoy keeps you undetected. | 3 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2 | 6 | no |
+| Silent Step | Core concealment for backstabs, Cutpurse, and Assassinate. Sneaking, invisibility, or a Shadow Decoy keeps you undetected. Mobs that spot you or that you hit still fight back, and bosses, wardens and phantoms see through it. | 3 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2 | 6 | no |
 | Trap Sense | Nearby trapped chests, tripwires, hooks, pressure plates, and sculk blocks glow privately. At max level your movement no longer triggers sculk. | 4 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2, 3 | 9 | no |
 | Cutpurse | While undetected, hits on pillagers, vindicators, and piglins can steal loot without a kill. | 4 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6 | 19 | no |
 | Enderveil | Look at Endermen without angering them, no pumpkin needed. | 2 | Utility | 2 | 1 | 0.5 | 4 | 4, 4 | 8 | no |
@@ -524,7 +524,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Ghost's Armor | Slowly builds an extra armor layer while you avoid damage. It stacks on worn armor and is spent by the next hit that respects armor. | 7 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12, 13, 15 | 70 | no |
 | Shadow Decoy | Leaves a decoy with your skin and equipment that pulls nearby mob aggression. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Sneak Speed | Sneak faster with each level. The top level matches full walking speed. | 3 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8 | 20 | no |
-| Shadowmeld | Become invisible while undetected. Being detected, acting, taking damage, or standing ends it. | 4 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17 | 53 | no |
+| Shadowmeld | Become invisible after staying undetected. Acting, taking damage, or standing up ends it. | 4 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17 | 53 | no |
 | Assassinate | Strike an eligible non-boss mob for your weapon's damage times a multiplier, up to a cap. | 4 | Keystone | 7 | 6 | 0.7 | 17 | 17, 16, 21, 26 | 80 | no |
 
 ### Swords
@@ -575,7 +575,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Curse of Frailty | Enemies that dare strike you are cursed with weakness, and slowness at higher levels! | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Corpse Explosion | Mobs you kill immediately display a blood nova and damage nearby hostile mobs. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Corpse Lances | Killing an enemy launches a corpse lance at nearby mobs, tripled in damage while you wear no armor. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
-| Globe of Pain | Divide the Damage you deal based on the number of enemies around you! | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
+| Globe of Pain | Your melee hits are split across the enemies around you. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Marrow Armor | Bones in your inventory shatter to absorb part of incoming hits! | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Plague Bearer | Mobs that die poisoned or withered by you spread the affliction to nearby mobs. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Thorns | Reflect damage back to your attacker! | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
@@ -596,7 +596,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Battering Charge | Sprinting into enemies with fists or a shield deals impact damage. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Combo Chain | Consecutive unarmed hits build combo stacks that increase punch damage. | 6 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12, 13 | 55 | no |
 | Disarm | Bare-hand hits can knock the held item, and sometimes armor, off players and mobs. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
-| Grapple | Grab a mob or player and hurl it where you look. Player grapples respect PvP protection. Each throw adds exhaustion. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
+| Grapple | Grab a mob or player (not bosses) and hurl it where you look. Player grapples respect PvP protection. Each throw adds exhaustion. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Shockwave Clap | Clap a shockwave that knocks back enemies in a cone. Each clap costs hunger. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Unarmed Power | Your bare-handed strikes deal more damage. | 7 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12, 13, 15 | 70 | no |
 | Glass Cannon | Bonus Unarmed Damage the lower your armor value is | 7 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20, 23, 26 | 122 | no |

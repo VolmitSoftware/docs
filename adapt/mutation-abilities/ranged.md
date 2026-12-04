@@ -690,7 +690,7 @@ Passive: when your arrow leaves a mob or player badly hurt, it is marked with a 
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Hold a crafted snare (the Stalker's Trail trap) in your off hand and shoot a fully drawn bow to send it with the arrow. A target it hits is held in place for a moment, and if it hits a block, the snare is set there and holds the first hostile mob that steps on it.
+Hold a crafted snare (the Stalker's Trail trap) in your off hand and shoot a fully drawn bow to send it with the arrow. A target it hits is held in place for a moment, and if it hits a block, the snare is set there and holds the first hostile mob that steps on it. Bosses, wardens and elder guardians are never held.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1255,7 +1255,7 @@ Passive: each arrow hit gives the target Slowness and Weakness that grow stronge
 
 Second slot. No cooldown.
 
-Passive: when your arrow hits a mob pinned by Hunter's Web (a Snare Arrow hit cuts its movement hard), it may drop the item in its hand or its shield. Players keep their items.
+Passive: when your arrow hits a mob pinned by Hunter's Web (a Snare Arrow hit cuts its movement hard), it may lose the item in its hand or its shield, which drops only at that slot's own death drop chance. Players keep their items.
 
 | Key | Default | What it does |
 |---|---|---|

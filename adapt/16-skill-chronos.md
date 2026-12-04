@@ -42,7 +42,7 @@ Toggle defaults preserve the standard behavior. Size and rate presets default to
 
 5 levels · 6 knowledge
 
-Shapeless recipe `chronos-time-bottle` is `CLOCK` + `POTION` + `GLASS_BOTTLE`, and the potion must be `SWIFTNESS`. Carried, the bottle charges. Right-click spends stored time on furnaces, smokers, blast furnaces, brewing stands, campfires, growable blocks, or Ageable entities. Furnaces and brewing stands need container access. Campfires and growables need block-place permission. A sapling generates a tree only when nothing protects the space that tree would fill. Blocks in the server's [`blacklistedGrowables`](/adapt/01-installation-configuration#growth-blacklist) list are not grown, and the bottle spends no stored time on them.
+Shapeless recipe `chronos-time-bottle` is `CLOCK` + `POTION` + `GLASS_BOTTLE`, and the potion must be `SWIFTNESS`. The first carried bottle that is not full charges; with `chargeAllCarriedBottles` every carried bottle charges. Right-click spends stored time on furnaces, smokers, blast furnaces, brewing stands, campfires, growable blocks, or Ageable entities. Furnaces and brewing stands need container access. Campfires and growables need block-place permission. A sapling generates a tree only when nothing protects the space that tree would fill. Blocks in the server's [`blacklistedGrowables`](/adapt/01-installation-configuration#growth-blacklist) list are not grown, and the bottle spends no stored time on them.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -51,6 +51,7 @@ Shapeless recipe `chronos-time-bottle` is `CLOCK` + `POTION` + `GLASS_BOTTLE`, a
 | `maxStoredSecondsPerLevel` | `180` | Extra stored-time cap in seconds per level. |
 | `chargePerSecond` | `0.1` | Stored seconds gained per real second of carrying. |
 | `chargePerSecondPerLevel` | `0.02` | Extra stored seconds gained per real second per level. |
+| `chargeAllCarriedBottles` | `false` | Charges every carried bottle instead of only the first one that is not full. |
 | `maxPlayersPerPass` | `32` | Learned players charged in one charge pass. |
 | `baseCookTicksPerStoredSecond` | `20` | Furnace cook ticks bought per stored second at level 0. |
 | `cookTicksPerSecondPerLevel` | `3` | Extra furnace cook ticks per stored second per level. |
@@ -118,6 +119,8 @@ Shapeless recipe `chronos-time-bottle` is `CLOCK` + `POTION` + `GLASS_BOTTLE`, a
 | `accelerationTicks` | `600` | On modded servers: longest single acceleration, in ticks. |
 | `secondsPerExtraSecond` | `0.5` | On modded servers: stored seconds spent for each extra second an accelerated block runs. |
 | `xpPerAcceleratedTick` | `0.02` | On modded servers: skill XP per extra tick an accelerated block runs. |
+| `masterworkStopCostSeconds` | `20` | Masterwork: stored seconds spent to stop a creature a Chronos slow holds. |
+| `masterworkStopTicks` | `40` | Masterwork: ticks a stopped creature is held in place. |
 
 The stored-second price of one growth step is `naturalSeconds / steps`, times the profile multiplier, times `growthCostMultiplier`, times the level scale, floored at `minGrowthStepSeconds`.
 
@@ -130,7 +133,7 @@ The stored-second price of one growth step is `naturalSeconds / steps`, times th
 
 5 levels · 6 knowledge, then 7 per level
 
-Melee hits apply stacking slowness, and the stack threshold roots the target.
+Melee hits apply stacking slowness, and the stack threshold roots a mob. A player gets a shorter, weaker slow in place of the root.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -147,10 +150,14 @@ Melee hits apply stacking slowness, and the stack threshold roots the target.
 | `rootAtStacks` | `5` | Stacks on one target that trigger the root. |
 | `rootDurationTicks` | `20` | Root duration in ticks. |
 | `rootAmplifier` | `10` | Slowness amplifier used for the root. |
+| `playerRootDurationTicks` | `10` | Ticks of the heavy slow a player gets in place of the root. |
+| `playerRootAmplifier` | `3` | Slowness amplifier a player gets in place of the root; 3 is Slowness IV. |
 | `stackResetMillis` | `2500` | Milliseconds without a hit before a target's stacks clear. |
 | `cooldownMillis` | `250` | Minimum milliseconds between procs. |
 | `xpPerProc` | `4` | XP per proc at level 0. |
 | `xpPerLevel` | `1.25` | Extra XP per proc per level. |
+| `masterworkSpreadRadius` | `4` | Masterwork: radius in blocks around a rooted mob in which other hostiles take one stack of slowed time. |
+| `masterworkSpreadMaxTargets` | `8` | Masterwork: most hostiles one root spreads slowed time to. |
 
 ### Instant Recall (`chronos-instant-recall`)
 
@@ -211,6 +218,9 @@ A clock click rewinds position, health, and hunger. Inventory is not restored. R
 | `xpRepeatSourceRadius` | `3.5` | Blocks within which a start point counts as the same start point. |
 | `xpRepeatTargetRadius` | `3.5` | Blocks within which a destination counts as the same destination. |
 | `xpRepeatPenaltyMultiplier` | `0.2` | Multiplier applied to XP for a repeated route. |
+| `masterworkSlowRadius` | `5` | Masterwork: radius in blocks around the spot a recall leaves in which creatures are slowed. |
+| `masterworkSlowTicks` | `60` | Masterwork: duration of that slow, in ticks. |
+| `masterworkSlowAmplifier` | `2` | Masterwork: Slowness amplifier of that slow. |
 
 ### Time Bomb (`chronos-time-bomb`)
 
@@ -294,6 +304,8 @@ A fired projectile is replayed after a delay at a reduced velocity.
 | `cooldownMillisBase` | `5000` | Milliseconds between echoes at level 0. |
 | `cooldownMillisFactor` | `2600` | Milliseconds of cooldown removed as level rises. |
 | `xpPerEcho` | `12` | XP per echo produced. |
+| `masterworkRootTicks` | `20` | Masterwork: ticks an echo roots a creature already under slowed time. |
+| `masterworkRootAmplifier` | `10` | Masterwork: Slowness amplifier of that root where ticks do not scale. |
 
 ### Stasis Field (`chronos-stasis-field`)
 
@@ -330,6 +342,7 @@ Enemies in the bubble, other players included where PvP is allowed, take 25% mor
 | `lingerTicks` | `30` | Ticks enemies keep the damage taken bonus after the field ends or they leave it. |
 | `xpOnCast` | `22` | XP per admitted cast at level 0. |
 | `xpPerLevel` | `3` | Extra XP per cast per level. |
+| `masterworkKillExtendTicks` | `20` | Masterwork: ticks each kill inside your own field adds to it, up to the field's own limit. |
 
 ### Rewind (`chronos-rewind`)
 
@@ -429,6 +442,8 @@ An unaimed aura samples nearby blocks and advances crop growth or remaining cook
 | `cookBoostFractionPerLevel` | `0.07` | Extra skipped fraction per level. |
 | `maxCookBoostFraction` | `0.6` | Ceiling on the skipped fraction per hit. |
 | `xpPerAcceleratedBlock` | `1.2` | XP per block actually accelerated. |
+| `masterworkBabyAgeTicks` | `600` | Masterwork: ticks each pulse ages the baby animals inside the aura toward adulthood. |
+| `masterworkMaxBabiesPerPulse` | `8` | Masterwork: most baby animals one pulse ages. |
 
 ### Hourglass Guard (`chronos-hourglass-guard`)
 
@@ -456,6 +471,9 @@ Personal controls include Death-save priority: First, Normal, or Last. Only one 
 | `enemySlowAmplifier` | `2` | Slowness amplifier of that slow. |
 | `xpOnSave` | `60` | XP per save at level 0. |
 | `xpPerLevel` | `10` | Extra XP per save per level. |
+| `masterworkRewindMillis` | `4000` | Masterwork: how far back a killing blow rewinds you, in milliseconds. |
+| `masterworkSnapshotIntervalMillis` | `100` | Masterwork: milliseconds between two recorded positions on the rewind trail. |
+| `masterworkSaveHealthShare` | `0.5` | Masterwork: most health the rewind leaves, as a share of maximum health; never more than you had before the blow. |
 
 ### Pocket Watch (`chronos-pocket-watch`)
 
@@ -500,6 +518,8 @@ The same damage cause inside the memory window deals less damage, and each repea
 | `maxReductionFraction` | `0.6` | Ceiling on the absorbed fraction. |
 | `xpPerAbsorbedDamage` | `0.8` | XP per point of damage absorbed. |
 | `fxCooldownMillis` | `1500` | Minimum milliseconds between familiar-hit effects. |
+| `masterworkSlowTicks` | `40` | Masterwork: ticks the mob behind a familiar hit stays slowed. |
+| `masterworkSlowAmplifier` | `1` | Masterwork: Slowness amplifier on that mob. |
 
 ## Reference
 
@@ -513,7 +533,7 @@ The same damage cause inside the memory window deals less damage, and each repea
 | Sleeping until the night is skipped | `chronos.beds.used` |
 | Speed potion drunk, splashed, or lingering cloud applied to a player | none |
 
-Clock multipliers apply to all of these. One lingering Speed cloud pays out once.
+Clock multipliers apply to all of these. For Speed potions the clock can raise a payout only up to `speedPotionClockXpCap`. One lingering Speed cloud pays out once.
 
 Entering or leaving a bed pays nothing. When enough players sleep for the night to be skipped, including under a sleep-percentage game rule, every player asleep long enough at that moment earns `sleepThroughNightXp`. Each world day pays once. Sleeping through the night after the one you last slept through, in the same world, extends a streak that adds `sleepStreakBonusXp` per extra night, up to `sleepStreakBonusCap`; missing a night resets it to 1. The streak is saved with your Chronos data, so logging out or dying does not break it.
 
@@ -553,6 +573,7 @@ Written to `plugins/Adapt/skills/adapt/chronos.toml` on first load.
 | `speedPotionDiminishingDecay` | `0.15` | Fraction shaved per consecutive Speed payout, compounding. |
 | `speedPotionDiminishingFloor` | `0.25` | Lowest multiplier the diminishing chain can reach. |
 | `speedPotionResetWindow` | `300000` | Milliseconds without a Speed payout before the consecutive counter resets. |
+| `speedPotionClockXpCap` | `60` | Most XP a clock can raise one Speed payout to. A payout already above it without the clock keeps its unclocked amount. |
 | `survivalXPPerMinute` | `4.5` | XP per minute survived since your last death. |
 | `survivalStreakBonusPerHour` | `0.2` | Extra survival multiplier earned per continuous hour alive. |
 | `survivalStreakHourCap` | `5` | Hours counted toward the survival multiplier before it stops growing. |

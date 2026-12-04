@@ -80,6 +80,7 @@ Personal controls: Confirm binding (on/off); Confirm unbinding (on/off); Channel
 | `consumeOnUse` | `true` | When true the bound eye is consumed by a completed teleport. When false the eye survives and a 150 tick cooldown gates reuse. |
 | `requireCraftedEye` | `true` | When true only the crafted bound eye works and the recipe is registered. When false any eye of ender can be bound. |
 | `doorwayOpenTicks` | `200` | On modded servers: ticks the gate doorway stays open after the channel. |
+| `masterworkChannelShare` | `0.5` | Share of the channel a masterworked gate keeps; its arrival also skips Blindness. |
 
 ### Rift Blink (`rift-blink`)
 
@@ -132,6 +133,7 @@ Range is `baseDistance + (levelPercent * distanceFactor)`. Self-damage is `pearl
 | `minBlinkDistance` | `1.5` | Minimum accepted travel distance in blocks, at least 0.5. |
 | `allowPhasing` | `true` | Allows obstacle traversal when the effective phasing preference requests it. |
 | `verticalSearchHeight` | `6` | Extra upward search for Verticality, bounded to 0-16 blocks. |
+| `masterworkSwapTagMillis` | `30000` | How long a sneak-hit swap tag waits for the next blink, in milliseconds, for a player who masterworked Rift. |
 
 ### Anti-Levitation (`rift-descent`)
 
@@ -159,7 +161,7 @@ Personal controls: Levitation cancellation (Press sneak/Automatic).
 
 1 level · 2 knowledge
 
-An enderman does not target a player who has at least one ender pearl anywhere in the inventory.
+An enderman does not target a player who has at least one ender pearl anywhere in the inventory, unless the player hurt it or an enderman next to it.
 
 ### Ender Taglock (`rift-ender-taglock`)
 
@@ -184,9 +186,11 @@ The health cost does not knock the affected player back.
 | `largeWidthThreshold` | `1.3` | Hitbox width in blocks at or above which a target counts as large for level 2. |
 | `largeHeightThreshold` | `2.35` | Hitbox height in blocks at or above which a target counts as large for level 2. |
 | `xpOnTag` | `8` | Rift XP granted for tagging an entity. |
+| `tagXpWindowMillis` | `600000` | Milliseconds to replenish one stack of tagging XP credit, so tagging pearl after pearl stops paying. Clamped to 1000–86400000. |
 | `xpOnThrow` | `5` | Rift XP granted for throwing a tagged pearl. |
 | `xpOnTeleport` | `14` | Rift XP granted when a tagged target is relocated. |
 | `damageSender` | `true` | When true the thrower takes the pearl teleport damage. When false the teleported target takes it instead. |
+| `masterworkDazeTicks` | `40` | Ticks of Slowness and Weakness a taglocked target lands with when the thrower masterworked Rift. |
 
 ### Inflated Pocket Dimension (`rift-inflated-pocket-dimension`)
 
@@ -231,6 +235,7 @@ Personal controls: Collection control (While sneaking/Automatic collection); Pic
 | `pulseTicksBase` | `20` | Ticks between pulses before the level reduction. |
 | `pulseTicksFactor` | `12` | Ticks removed from the pulse delay at max level. |
 | `xpPerMovedItem` | `0.7` | Rift XP per collected item that was not thrown by a player. |
+| `masterworkRadiusMultiplier` | `1.5` | Multiplies the pull radius for a player who masterworked Rift; the hard radius cap still applies. |
 
 ### Void Skin (`rift-void-skin`)
 
@@ -280,6 +285,7 @@ Personal controls: Pearl rebound (on/off); Pearl damage reduction (on/off); Requ
 | `aimBiasPerLevel` | `0.15` | Extra steering fraction per level past the first. |
 | `reboundSpeed` | `1.5` | Launch speed of the rebounded pearl, in blocks per tick. Floor is 0.4. |
 | `xpOnRebound` | `6` | Rift XP granted each time a pearl rebounds. |
+| `masterworkBanks` | `2` | Surfaces a pearl banks off for a player who masterworked Rift. |
 
 ### Rift Conduit (`rift-conduit`)
 
@@ -303,6 +309,8 @@ Personal controls: Link containers (on/off); Transfer on close (on/off); Item se
 | `crossDimensionAtMax` | `true` | Allows linking containers in different worlds once the adaptation is at max level. |
 | `xpOnLink` | `30` | Rift XP granted when a new link is formed. |
 | `xpPerFlow` | `0.4` | Rift XP granted per item flowed between linked containers. |
+| `transferXpWindowMillis` | `600000` | Milliseconds to refill one stack of flow XP credit per material, so moving the same items back and forth stops paying. |
+| `masterworkHopperFlowDelayTicks` | `20` | Ticks after a hopper feeds a linked container before it flows to its partner, for an owner who masterworked Rift. |
 
 ## Reference
 

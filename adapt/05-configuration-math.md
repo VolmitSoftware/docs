@@ -150,7 +150,7 @@ XL20L7  XL40L7  XL80L7  XL100L7  XL160L7
 
 | Key | Default | What it does |
 |---|---:|---|
-| `requiredSkillLevel` | `15` | Level both skills need before they can be merged |
+| `requiredSkillLevel` | `15` | Level both skills need before they can be merged, and the level a skill needs to be masterworked |
 | `maxMutations` | `0` | Most mutations one player may hold; `0` means no limit. A skill is in one mutation only, so 24 skills allow at most 12 |
 | `sameActionSmallerShare` | `0.25` | Share of the smaller award kept when one action pays both parents of a mutated skill |
 | `rateAllowanceMultiplier` | `1.5` | Scales a mutated skill's per-skill allowance in `[xpEarningLimits]` |

@@ -53,6 +53,7 @@ Launch speed is multiplied by `1 + (levelPercent * speedFactor)`. Each hit pays 
 | `speedFactor` | `1.135` | Extra launch speed at max level, as a fraction of the normal velocity. |
 | `challengeRewardLongShotReward` | `2000` | One-time XP granted with the Long Shot advancement. |
 | `projectiles` | `["*"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. |
+| `masterworkLongShotMultiplier` | `1.5` | Damage multiplier of a Force Shot that hits from more than 30 blocks while the skill is masterworked. |
 
 ### Arrow Piercing (`ranged-piercing`)
 
@@ -68,6 +69,7 @@ Arrows gain pierce levels equal to the adaptation level, applied once at launch,
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `projectiles` | `["minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. |
+| `masterworkDamagePerPierce` | `0.15` | Damage fraction an arrow gains for each creature it has already pierced while the skill is masterworked. |
 
 ### Arrow Recovery (`ranged-recovery`)
 
@@ -112,6 +114,10 @@ Firing an arrow or trident while airborne subtracts the look direction times `le
 5 levels · 1 knowledge, then 5 per level
 
 Learning it registers a recipe of eight cobwebs around a snowball. The throw places a cobweb above the impact and on its six neighbors for `level * 20` ticks; those webs cannot be broken, exploded, or pushed by pistons, each must pass a block-place check, and webs still present at restart are removed.
+
+| Key | Code default | What it does |
+|-----|--------------|--------------|
+| `masterworkPinAmplifier` | `4` | Slowness strength of the pin on creatures caught in the webs while the skill is masterworked; each step removes 15% movement speed. |
 
 ### Trajectory Sight (`ranged-trajectory-sight`)
 
@@ -252,6 +258,7 @@ A block hit bounces the projectile and adds speed and flat damage on the next hi
 | `xpPerRicochetStep` | `2` | Extra XP per bounce already made by that projectile. |
 | `applyToAllProjectiles` | `true` | When true, snowballs and eggs bounce as well. Arrows always bounce. |
 | `projectiles` | `["minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. Snowballs and eggs also bounce while `applyToAllProjectiles` is on. |
+| `masterworkSeekRadius` | `6` | Radius around a bounce searched for a hostile to bend the arrow toward while the skill is masterworked. |
 
 ### Fetch Shot (`ranged-fetch-shot`)
 
@@ -293,6 +300,7 @@ Arrow, trident, snowball, and egg launches interpolate a speed penalty and a dam
 | `damageBonusEnd` | `1.5` | Damage bonus at max level, as a fraction of base damage. |
 | `xpPerHeavyHit` | `4` | Ranged XP granted per heavy hit landed. |
 | `projectiles` | `["minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident", "minecraft:snowball", "minecraft:egg"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. |
+| `masterworkSeekerChance` | `0.25` | Chance that a heavy hit releases a Heartseeker arrow from the struck creature toward another nearby hostile while the skill is masterworked. |
 
 ### Heartseeker (`ranged-heartseeker`)
 

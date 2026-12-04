@@ -36,6 +36,7 @@ Personal controls: Base jump assistance (on/off); Floaty hop (While sneaking/Eve
 | `gravityReductionFactor` | `0.30` | Extra gravity reduction across levels. |
 | `floatWindowTicksBase` | `20` | Float window length in ticks at level 0. |
 | `floatWindowTicksFactor` | `20` | Extra float window ticks across levels. |
+| `masterworkHeldFloatMultiplier` | `2` | Masterwork: the float window, as a multiple of the normal one, that holding sneak can stretch the hop to. |
 
 ### Rubber Soul (`kinetics-rubber-soul`)
 
@@ -97,6 +98,8 @@ Personal controls: Skating control (While sprinting/Always, sneak to brake). Arm
 | `slidePercentBase` | `0.15` | Base percentage of each surface's friction loss cancelled while sprinting. Clamped to `0`-`1`. |
 | `slidePercentFactor` | `0.8` | Additional percentage at max level. Clamped to `0` through `1 - slidePercentBase`, so the total never exceeds 100%. |
 | `sneakBrakePercent` | `1.0` | Horizontal velocity removed on a grounded sneak press. Clamped to `0`-`1`. `1.0` is a complete stop and `0` disables the brake. |
+| `masterworkHopPerSpeed` | `1.2` | Masterwork: upward speed gained per block per tick of horizontal speed a sneak brake sheds. |
+| `masterworkHopMax` | `0.42` | Masterwork: most upward speed in blocks per tick one skid hop can give. |
 
 ### Terminal Toggle (`kinetics-terminal-toggle`)
 
@@ -118,6 +121,9 @@ Personal controls: Midair mode cycle (Dive then hang/Hang then dive/Dive only/Ha
 | `gravityDeltaBase` | `0.2` | Gravity shift at level 0, as a scalar fraction. |
 | `gravityDeltaFactor` | `0.4` | Extra gravity shift across levels. |
 | `minAirTicks` | `6` | Ticks you must already be airborne before a sneak press can toggle a mode. |
+| `masterworkShockMinAirTicks` | `20` | Masterwork: airborne game ticks a dive needs before its landing releases a shockwave. |
+| `masterworkShockRadius` | `3` | Masterwork: radius in blocks of the dive landing shockwave. |
+| `masterworkShockForce` | `0.6` | Masterwork: push force of the dive landing shockwave. |
 
 ### Heavy Frame (`kinetics-heavy-frame`)
 
@@ -140,6 +146,8 @@ Personal controls: Stance control (Hold sneak/Tap to toggle stance).
 | `explosionResistFactor` | `0.5` | Extra explosion knockback resistance across levels. |
 | `speedPenaltyBase` | `0.15` | Fraction of movement speed lost while planted, at level 0. |
 | `speedPenaltyFactor` | `0.15` | Extra speed penalty across levels. |
+| `masterworkShoveForce` | `0.8` | Masterwork: force of the shove that throws a melee attacker off a planted player. |
+| `masterworkShoveCooldownMs` | `500` | Masterwork: minimum milliseconds between shoves from one planted player. |
 
 ### Mass Shift (`kinetics-mass-shift`)
 
@@ -160,6 +168,8 @@ Personal controls: Form selection (Look direction/Cycle Titan, Pocket, normal).
 | `titanScaleFactor` | `0.35` | Extra Titan scale across levels. |
 | `pocketScaleBase` | `0.25` | Scale attribute subtracted in Pocket form, at level 0. |
 | `pocketScaleFactor` | `0.25` | Extra Pocket shrink across levels. |
+| `masterworkTitanKnockbackResistance` | `0.5` | Masterwork: knockback resistance Titan form grants. |
+| `masterworkPocketFallReduction` | `0.5` | Masterwork: fraction of fall damage Pocket form removes on any block, from 0 to 1. |
 
 ### Meteor Cadence (`kinetics-meteor-cadence`)
 
@@ -183,6 +193,7 @@ Personal controls: Dive control (While sneaking/Every eligible fall).
 | `downwardAccelerationBase` | `0.2` | Downward velocity added per tick while diving, at level 0. Clamped to 2.0. |
 | `downwardAccelerationFactor` | `0.3` | Extra per-tick downward push across levels. |
 | `terminalFallSpeed` | `3.5` | Fastest downward speed this dive will push you to, in blocks per tick. Clamped to 10. |
+| `masterworkSafeFallDistance` | `64` | Masterwork: extra safe fall distance in blocks held while diving. |
 
 ### Breachwright (`kinetics-breachwright`)
 
@@ -228,6 +239,8 @@ Personal controls: Hostile targets only (on/off); Require sneak for shockwave (o
 | `minFallDistanceFactor` | `-1` | Change to that requirement across levels. Negative means higher levels need less height. |
 | `cooldownMs` | `4000` | Milliseconds between bursts. |
 | `xpPerBurst` | `8` | Kinetics XP per burst. |
+| `masterworkDamageBase` | `2` | Masterwork: damage the shockwave deals to each mob it throws at level 1. |
+| `masterworkDamageFactor` | `4` | Masterwork: additional shockwave damage at max level. |
 
 ### Quake Guard (`kinetics-quake-guard`)
 
@@ -308,6 +321,8 @@ Spear damage scales with recent horizontal speed and does not apply while riding
 | `bonusCapBase` | `0.5` | Ceiling on the bonus damage fraction at level 0. |
 | `bonusCapFactor` | `0.75` | Extra ceiling across levels. |
 | `cooldownMs` | `1500` | Milliseconds between charge bonuses. |
+| `masterworkPinTicks` | `40` | Masterwork: ticks a charge hit at the bonus cap pins its target. |
+| `masterworkPinTier` | `1` | Masterwork: slowness amplifier of the pin a capped charge hit applies. |
 
 ### Impale Pin (`kinetics-impale-pin`)
 
@@ -330,6 +345,7 @@ A spear hit inside the distance band applies Slowness. Distance is measured from
 | `durationTicksBase` | `40` | Slowness duration in ticks at level 0. The result is floored at 10. |
 | `durationTicksFactor` | `50` | Extra slowness duration in ticks across levels. |
 | `targetCooldownMs` | `2500` | Milliseconds before the same target can be pinned again. |
+| `masterworkNeighbourRadius` | `1.5` | Masterwork: radius in blocks around a pinned target in which the pin catches one more mob. |
 
 ### Lunge Conductor (`kinetics-lunge-conductor`)
 
@@ -351,6 +367,7 @@ Personal controls: Extra lunge travel (on/off).
 | `dashBoostBase` | `0.2` | Forward velocity added when the lunge resolves, at level 0. |
 | `dashBoostFactor` | `0.3` | Extra forward velocity across levels. |
 | `cooldownMs` | `2500` | Milliseconds between boosted lunges. |
+| `masterworkLift` | `0.35` | Masterwork: upward speed in blocks per tick a lunge adds. |
 
 ### Mounted Shock (`kinetics-mounted-shock`)
 
@@ -370,6 +387,8 @@ Spear hits while riding scale with the mount's speed, not the rider's, and stack
 | `bonusCapBase` | `0.4` | Ceiling on the bonus damage fraction at level 0. |
 | `bonusCapFactor` | `0.6` | Extra ceiling across levels. |
 | `cooldownMs` | `2000` | Milliseconds between boosted mounted charges. |
+| `masterworkShockRadius` | `3` | Masterwork: radius in blocks of the shockwave a mounted charge hit releases around its target. |
+| `masterworkShockForce` | `0.7` | Masterwork: push force of the mounted charge shockwave. |
 
 ### Dead Zone (`kinetics-dead-zone`)
 
@@ -458,6 +477,7 @@ Written to `plugins/Adapt/skills/adapt/kinetics.toml` on first load.
 | `fallXpCap` | `40` | Most XP one damaging fall can pay. |
 | `fallXpCooldownMs` | `30000` | Milliseconds between paid damaging falls. |
 | `fallXpRepeatRadius` | `8` | A damaging fall that lands within this many blocks of one of your last three paid landings pays nothing. |
+| `masterworkKeepRunMinSpeed` | `0.1` | Masterwork perk: slowest horizontal speed in blocks per tick a mace or spear hit puts back after the swing. |
 
 ### Challenges
 

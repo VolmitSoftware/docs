@@ -59,7 +59,7 @@ Each hit with no tool or weapon in the main hand adds a combo stack and deals bo
 
 Every combo hit also raises the target's Slowness by one level for 3 seconds. Slowness never exceeds one level below your current stack count, and tops out at Slowness II, III and IV.
 
-A sneaking bare-hand hit at full stacks is a finisher, once every 8 seconds. It spends every stack and deals bonus damage equal to the stacks spent times 0.8, 1.1 and 1.4 at levels 1, 2 and 3, gives the target Weakness I, II and II for 5 seconds, and disarms it. A finisher never also grabs for Seismic Throw. A mob drops what it holds in its main hand, or a shield from its off hand, unless it came from a spawner, egg, breeding or another farm, when the item is only taken. A player never drops anything: the item moves to a free slot of their own inventory, or swaps with the next hotbar slot when the inventory is full.
+A sneaking bare-hand hit at full stacks is a finisher, once every 8 seconds. It spends every stack and deals bonus damage equal to the stacks spent times 0.8, 1.1 and 1.4 at levels 1, 2 and 3, gives the target Weakness I, II and II for 5 seconds, and disarms it. A finisher never also grabs for Seismic Throw. A mob loses what it holds in its main hand, or a shield from its off hand. The item drops only at that slot's own death drop chance and never when the mob came from a spawner, egg, breeding or another farm; otherwise it is only taken. A player never drops anything: the item moves to a free slot of their own inventory, or swaps with the next hotbar slot when the inventory is full.
 
 | Key | Code default | What it does |
 |-----|--------------|--------------|

@@ -290,13 +290,13 @@ Passive: while you have Poison, Weakness or Slowness, Crimson Tide's thorns pass
 <video aria-label="First-person demonstration of Globe Bottling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/3-globe-bottling.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3, started by a bottled globe.
 
 Passive: when you walk over a Bone Harvest globe (a blood or bone orb your kills can drop) while carrying an empty glass bottle, it may be bottled instead of giving its buffs. A blood globe becomes a Potion of Healing and a bone globe a potion of Resistance, each using one bottle.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chanceByLevel` | `0.333, 0.5, 1` | Chance a globe is bottled at levels 1, 2 and 3. |
 | `healingTierByLevel` | `1, 1, 2` | Healing potion tier a blood globe fills at levels 1, 2 and 3. |
 | `resistanceTicks` | `1200` | Ticks of Resistance a bottled bone globe gives. |
@@ -545,7 +545,7 @@ Passive: when you kill a mob standing on dirt, grass, sand, gravel or similar gr
 
 Second slot. No cooldown.
 
-Passive: when Deathless saves you from a killing blow (leaving you at half a heart instead of dying) while you stand on soft ground at least two blocks deep, such as dirt, sand or gravel, you sink into it and the ground closes over you. A few seconds later you are lifted back out and the ground is put back as it was.
+Passive: when Deathless saves you from a killing blow (leaving you at half a heart instead of dying) while you stand on soft ground at least two blocks deep, such as dirt, sand or gravel, you sink into it and the ground closes over you. A few seconds later you are lifted back out and the ground is put back as it was. If the server stops first, the ground is put back when its chunk next loads.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -889,7 +889,7 @@ Passive: while you have Resistance, such as the Resistance Eternal Pick builds a
 
 Third slot. No cooldown.
 
-Passive: when Deathless saves you from a killing blow (leaving you at half a heart instead of dying) with blocks above you, such as underground, stone fills the open space around you. A few seconds later it turns back into what was there, and it never fills a spot where a mob or player stands.
+Passive: when Deathless saves you from a killing blow (leaving you at half a heart instead of dying) with blocks above you, such as underground, stone fills the open space around you. A few seconds later it turns back into what was there, and it never fills a spot where a mob or player stands. If the server stops first, the stone is cleared when its chunk next loads.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -908,7 +908,7 @@ TragOul leading Ranged makes the Far-Sighted Bloodbinder.
 
 First slot. Cooldown: 5 s.
 
-Passive: when you kill a mob while carrying plain arrows, one arrow shoots out of its body at the nearest other target for a share of Plague Nova's lance damage (the killing blow's damage, much more if you wear no armor). It uses one arrow, counts as your own shot and cannot be picked up.
+Passive: when you kill a mob while carrying plain arrows, one arrow shoots out of its body at the nearest other target for a share of Plague Nova's lance damage (the killing blow's damage, much more if you wear no armor, up to Corpse Lances' `maxLanceDamage`). It uses one arrow, counts as your own shot and cannot be picked up.
 
 | Key | Default | What it does |
 |---|---|---|

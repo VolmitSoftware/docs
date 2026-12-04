@@ -50,6 +50,7 @@ Left-click an elytra onto a chestplate, or the reverse, to merge them. One of th
 | Key | Code default | What it does |
 |-----|--------------|--------------|
 | `startingSlots` | `1` | Items that can be merged into one MultiArmor before level is added. The cap is this plus your level. |
+| `masterworkSwapCooldownMillis` | `250` | Wait between chestplate and elytra swaps while Blocking is masterworked, in milliseconds. |
 
 ### Chains of Mephistopheles (`blocking-chainarmorer`)
 
@@ -160,6 +161,7 @@ While blocking with a shield, an incoming projectile can be sent back at its sho
 | `minReflectedVelocitySquared` | `0.08` | Squared speed below which the incoming shot is too slow to bounce meaningfully. |
 | `fallbackReflectedSpeed` | `0.95` | Speed given to a reflected shot when the incoming velocity was under that threshold. |
 | `xpOnReflect` | `8` | Skill XP per projectile reflected. |
+| `masterworkWindowMillis` | `300` | How soon after raising the shield a shot still counts as timed while Blocking is masterworked, in milliseconds. |
 
 ### Bulwark Bash (`blocking-bulwark-bash`)
 
@@ -170,7 +172,7 @@ While blocking with a shield, an incoming projectile can be sent back at its sho
 
 5 levels · 4 knowledge
 
-With a shield in the off hand and not on cooldown, sprint, jump, and strike while falling. Only the struck entity takes bonus damage. Other entities in range are knocked back and slowed. The bash starts the shield cooldown.
+With a shield in the off hand and not on cooldown, sprint, jump, and strike while falling. Only the struck entity takes bonus damage. Other entities in range are knocked back and slowed. The bash has its own cooldown; the shield stays usable for blocking.
 
 | Key | Code default | What it does |
 |-----|--------------|--------------|
@@ -187,7 +189,7 @@ With a shield in the off hand and not on cooldown, sprint, jump, and strike whil
 | `stunTicksFactor` | `24` | Extra slowness ticks added across the full level range. |
 | `stunAmplifierBase` | `2` | Slowness amplifier at level 1. |
 | `stunAmplifierFactor` | `1` | Extra amplifier added across the full level range. |
-| `cooldownTicksBase` | `220` | Shield cooldown in ticks applied at level 1. Never less than 20. |
+| `cooldownTicksBase` | `220` | Bash cooldown in ticks at level 1. Never less than 20. |
 | `cooldownTicksFactor` | `120` | Ticks of that cooldown removed at max level. |
 | `minFallDistanceForCrit` | `0.08` | Blocks you must have fallen for the hit to count as a jump crit. |
 | `recentSprintWindowMillis` | `900` | How long after you stop sprinting the bash still counts you as sprinting. |
@@ -242,6 +244,7 @@ Raising a shield inside the parry window, facing the incoming melee or projectil
 | `minFacingAlignment` | `0.15` | How squarely you must face the attacker for the parry to count. |
 | `cooldownMillis` | `1500` | Milliseconds between successful parries. |
 | `xpOnNegate` | `14` | Skill XP per hit negated. |
+| `masterworkCooldownMillis` | `0` | Cooldown between parries while Blocking is masterworked, in milliseconds. |
 
 ### Tempered Guard (`blocking-tempered-guard`)
 
@@ -252,7 +255,7 @@ Raising a shield inside the parry window, facing the incoming melee or projectil
 
 5 levels · 3 knowledge, then 4 per level
 
-When a blocked hit spends shield durability, a roll may repair the shield first, then the first damaged armor piece.
+When a blocked hit spends shield durability, a roll may repair the shield first, then the first damaged armor piece. One repair restores at most `maxWearShareRepaired` of the durability that hit wore off the shield (rounded down, at least 1), shared between shield and armor.
 
 | Key | Code default | What it does |
 |-----|--------------|--------------|
@@ -262,6 +265,7 @@ When a blocked hit spends shield durability, a roll may repair the shield first,
 | `repairAmountBase` | `2` | Durability points restored per proc at level 1. |
 | `repairAmountFactor` | `6` | Extra durability points added across the full level range. |
 | `xpPerDurabilityRepaired` | `2.0` | Skill XP per durability point restored. |
+| `maxWearShareRepaired` | `0.75` | Most of a blocked hit's shield wear one repair can restore, shared between shield and armor. |
 
 ### Shieldbearer's Resolve (`blocking-shieldbearers-resolve`)
 
@@ -337,6 +341,7 @@ Sneak while blocking to pull part of a nearby ally's damage onto the shield inst
 | `durabilityPerDamage` | `1.0` | Shield durability spent per health point redirected, rounded up, minimum 1. |
 | `exhaustionPerRedirect` | `1.0` | Exhaustion added to you per redirect. |
 | `xpPerDamageRedirected` | `3.0` | Skill XP per health point redirected. |
+| `masterworkRangeMultiplier` | `2.0` | Multiplier on the reach while Blocking is masterworked. |
 
 ## Reference
 
@@ -356,6 +361,7 @@ Written to `plugins/Adapt/skills/adapt/blocking.toml` on first load.
 | `passiveXpForUsingShield` | `0` | Silent XP per skill interval while actively blocking after a qualifying block within 2500 ms. 0 turns it off. |
 | `blockedDamageXpMultiplier` | `6` | XP per point of damage your shield blocks. |
 | `blockedAttackMinXp` | `10` | Least XP a credited blocked hit pays. |
+| `masterworkStepHeight` | `0.45` | Extra step height in blocks behind a raised shield while Blocking is masterworked. |
 
 ### Challenges
 

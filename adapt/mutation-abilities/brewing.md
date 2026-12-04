@@ -77,7 +77,7 @@ Brewing leading Architect makes the Stonewrought Alchemist.
 
 First slot. No cooldown.
 
-Throw a splash potion you brewed at a block you placed: it seeps through the connected blocks you placed, up to a cap. Every mob or player next to one of those blocks, beyond the normal splash, gets the effects for part of the potion's length.
+Throw a splash potion you brewed at a block you placed: it seeps through the connected blocks you placed, up to a cap. Every mob or player other than you next to one of those blocks, beyond the normal splash, gets the effects for part of the potion's length.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -202,7 +202,7 @@ Drink a potion you brewed that has a harmful effect while holding a shield. Its 
 
 Second slot. No cooldown.
 
-Throw a lingering potion you brewed at your feet, then raise your shield and sneak inside the cloud. While you hold that stance, up to a time limit, the cloud keeps giving its effects at full size to every mob or player in it.
+Throw a lingering potion you brewed at your feet, then raise your shield and sneak inside the cloud. While you hold that stance, up to a time limit, the cloud keeps giving its effects at full size to every other mob or player in it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -252,7 +252,7 @@ Passive: finished potions left in a brewing stand you placed keep aging, gaining
 
 Second slot. No cooldown.
 
-Throw a splash potion you brewed and it splashes again at the same spot a moment later. The echo gives its lasting effects again, for part of their length, to every mob or player near the spot. Healing and Harming do not echo.
+Throw a splash potion you brewed and it splashes again at the same spot a moment later. The echo gives its lasting effects again, for part of their length, to every mob or player near the spot except you. Healing and Harming do not echo.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -438,7 +438,7 @@ Brewing leading Excavation makes the Earthen Alchemist.
 
 First slot. No cooldown.
 
-Throw a splash potion you brewed onto soft ground such as dirt, sand, gravel, clay or mud to soak a 3 by 3 patch. Every mob or player standing on it keeps getting a short dose of the potion's lasting effects until the patch dries. Master Distiller makes the patch last longer.
+Throw a splash potion you brewed onto soft ground such as dirt, sand, gravel, clay or mud to soak a 3 by 3 patch. Every mob or player other than you standing on it keeps getting a short dose of the potion's lasting effects until the patch dries. Master Distiller makes the patch last longer.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -612,7 +612,7 @@ Passive: every mob your splash or lingering potion reaches leaves a blood trail 
 
 Second slot. No cooldown.
 
-Throw a lingering potion you brewed onto a snare you set with Stalker's Trail: the cloud soaks into it instead of spreading. When a hostile mob steps next to that snare, the potion bursts out around it, giving its effects to every mob or player close by.
+Throw a lingering potion you brewed onto a snare you set with Stalker's Trail: the cloud soaks into it instead of spreading. When a hostile mob steps next to that snare, the potion bursts out around it, giving its effects to every mob or player close by except you.
 
 | Key | Default | What it does |
 |---|---|---|

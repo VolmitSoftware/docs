@@ -55,11 +55,11 @@ Personal controls: Ignore passive mobs (on/off), which keeps thorns off passive 
 
 3 levels · 13, 13 and 16 knowledge · Replaces Corpse Explosion, Plague Bearer and Corpse Lances
 
-Every mob you kill bursts in a blood nova that hits up to 12 hostile mobs within 5.5, 7 or 8.5 blocks at levels 1, 2 and 3. Each takes 3 damage plus 25, 35 or 45 percent of the dead mob's maximum health, at most 24. A mob struck by a nova cannot burst again for 5 seconds.
+Every mob you kill yourself bursts in a blood nova (your pets' kills do not; Pack Carrion handles those) that hits up to 12 hostile mobs within 5.5, 7 or 8.5 blocks at levels 1, 2 and 3. Each takes 3 damage plus 25, 35 or 45 percent of the dead mob's maximum health, at most 24. A mob struck by a nova cannot burst again for 5 seconds.
 
 When a mob you hit within the last 15 seconds dies with Poison or Wither on it, the effect spreads to up to 6 mobs within 11, 14 or 17 blocks, one amplifier stronger, for 7, 9 or 11 seconds. Wither is used if both are present. A spread can pass on through 3 generations.
 
-Each kill also launches a lance from the corpse at the nearest valid target within 9, 13 or 17 blocks. It lands half a second later for the killing blow's damage, tripled while you wear no armor, and chains on through 1, 2 or 3 targets with each hop at half the previous damage. Every lance that lands costs you 1 health, paid from Crimson Tide's blood first. A new chain can start at most every 5 seconds.
+Each kill also launches a lance from the corpse at the nearest valid target within 9, 13 or 17 blocks. It lands half a second later for the killing blow's damage, counted only up to the victim's max health, tripled while you wear no armor and never more than `lanceMaxDamage`, and chains on through 1, 2 or 3 targets with each hop at half the previous damage. Every lance that lands costs you 1 health, paid from Crimson Tide's blood first. A new chain can start at most every 5 seconds.
 
 Personal controls: Ignore passive mobs (on/off); Eligible target types (All permitted targets/Undead only/Arthropods only/Non-player targets).
 
@@ -84,6 +84,7 @@ Personal controls: Ignore passive mobs (on/off); Eligible target types (All perm
 | `plagueFreshnessMillis` | `15000` | How long a mob stays marked after your hit, in milliseconds. |
 | `lanceDamageMultiplier` | `1.0` | Lance damage as a multiple of the killing blow; at most 4. |
 | `lanceUnarmoredDamageMultiplier` | `3.0` | Lance damage multiplier while you wear no armor; at most 10. |
+| `lanceMaxDamage` | `24.0` | Most damage one lance deals after every multiplier. |
 | `lanceSeekerDelay` | `10` | Delay before a lance lands, in ticks; 1 to 40. |
 | `lanceSelfDamage` | `1.0` | Damage you take when a lance lands. |
 | `xpPerMobHit` | `6` | TragOul XP for each natural mob or player a nova hits. |

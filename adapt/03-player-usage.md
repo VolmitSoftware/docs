@@ -29,11 +29,17 @@ The Skills menu shows your level, knowledge and power. Each menu has **Back**, *
 
 Buying levels charges knowledge for each level between your current and selected levels. Learning an adaptation you do not hold yet also needs one free power; further levels need none. Vault currency also applies when `learningEconomy.enabled` is true. Pick a level above yours to learn up to it, or a level you own to unlearn back down. The first purchase of a `permanent` adaptation asks you to confirm.
 
-Unlearning returns the knowledge and configured Vault refund. Permanent adaptations cannot be unlearned by players. With `hardcoreNoRefunds`, unlearning returns neither knowledge nor currency.
+Unlearning returns the knowledge and configured Vault refund. Levels an admin gave for free, or that were learned in debug mode, return nothing. Permanent adaptations cannot be unlearned by players. With `hardcoreNoRefunds`, unlearning returns neither knowledge nor currency.
 
 An adaptation with prerequisites shows a **Requires:** line for each one on every level. Green lines are met. Red lines name an adaptation and level you must learn first. You cannot unlearn an adaptation below a level that another of your learned adaptations requires; the message names those adaptations so you can unlearn them first.
 
 Passive adaptations run after purchase. Active adaptations use the trigger on their skill page. Active level 0 does not run. The gates are in [Concepts](/adapt/02-concepts).
+
+## Masterwork a skill
+
+At skill level 15, or the server's mutate level, you can masterwork a skill instead of mutating it. The skill's card shows your progress, such as `Masterwork 12/15`. On the skill page, click **Masterwork**, then **Masterwork** again on the screen that opens. `/adapt masterwork skill=<skill>` does the same, and `/adapt masterwork` lists your skills and where each stands. Both need `adapt.masterwork`, which players have by default.
+
+A masterwork cannot be undone by you and cannot be combined with a mutation of that skill. It keeps your adaptations, adds the skill's perk, turns on its adaptations' masterwork effects, and raises your learned adaptations by one level, or as many as the server sets. Golemancy merges related adaptations into groups instead. Details are in [Masterwork](/adapt/02-concepts#masterwork).
 
 ## Personal settings
 

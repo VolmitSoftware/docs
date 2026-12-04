@@ -315,6 +315,8 @@ The Golemancy skill screen draws four centered rows, one per group, on a single 
 
 `gui.adaptationOrder` for `golemancy` reorders adaptations inside their own row and never moves one to another row. An adaptation you cannot use is left out without a gap, and a row with nothing left takes no space.
 
+Once you masterwork Golemancy, related adaptations merge into the masterwork groups Binding, Golems, Gathering, Logistics and Command, which are learned and leveled as one. The page shows one tile per group, in the place of its first member. See [Golemancy masterwork groups](/adapt/02-concepts#golemancy-masterwork-groups).
+
 Arrows point from each prerequisite to the adaptations it unlocks; unlabelled arrows need level 1.
 
 ![Golemancy prerequisite tree: Animus Binding leads to Node Weaving, Frost Frame, Copper Frame, Iron Frame, Bone Frame, Guardian Core, Runic Augments at level 2, Overseer, Golem Mending, and Stasis at level 2; Node Weaving leads to the Gatherer, Harvester, Lumber, Breaker, Rancher, Sorter, and Angler Cores; Masterwork needs Runic Augments level 3 and Animus Binding level 5; Bone Frame also needs TragOul's Skeletal Servant level 1](/adapt-assets/golemancy/diagrams/prerequisite-tree.png =880x)
@@ -477,6 +479,7 @@ Nodes are stored with their chunk and appear again with their settings when the 
 | `firstNodeXp` | `200` | Golemancy XP paid the first time you place each type of node. |
 | `blankNodeRecipe` | `CRC` / `RAR` / `CRC`, yields 4 | Blank Node recipe. |
 | `depositNodeRecipe` | ` X ` / ` B ` / `   ` | Deposit Node recipe. |
+| `masterworkNodeCapMultiplier` | `2` | Multiplier on `nodeCapByLevel` while you have Golemancy masterworked. Values below 1 load as 1. |
 
 ### Frost Frame (`golem-frost-frame`)
 
@@ -519,6 +522,7 @@ When a snowball from one of your bound frost golems hits the golem's target or a
 | `frostbiteWindowMillis` | `5000` | Milliseconds within which the `frostbiteHits` hits must land. |
 | `frostbiteFreezeTicks` | `100` | Ticks a Frostbite target stays fully frozen before it starts to thaw. |
 | `frostbitePerTargetCooldownMillis` | `10000` | Milliseconds before Frostbite can freeze the same target again. |
+| `masterworkFrostbiteShotRadius` | `10.0` | Blocks around a frost golem within which, while you have Golemancy masterworked, a Frostbite freeze makes it throw a bonus snowball at the nearest other hostile mob. |
 
 ### Copper Frame (`golem-copper-frame`)
 
@@ -602,6 +606,8 @@ While you are online, anyone who repairs one of your bound iron golems with an i
 | `colossusScale` | `1.0` | Scale a bound iron golem grows to in Colossus Form, from 0.36 to 1.5. Values outside that range load as the nearest limit. 1.0 is the vanilla iron golem size. |
 | `colossusAttackBonus` | `0.2` | Fraction added to a bound iron golem's total attack damage, frame bonus included, while it is in Colossus Form. 0.2 is 20% more. |
 | `colossusGrowTicks` | `20` | Ticks a bound iron golem takes to grow into Colossus Form or shrink back. |
+| `masterworkColossusSweepRadiusMultiplier` | `2.0` | Multiplier on `sweepRadius` for a bound iron golem in Colossus Form while you have Golemancy masterworked. The result is capped at 8. |
+| `masterworkColossusExtraSweepTargets` | `2` | Extra hostile mobs each Sweeping Fists punch hits for a bound iron golem in Colossus Form while you have Golemancy masterworked. Values below 0 load as 0. |
 
 ### Bone Frame (`golem-bone-frame`)
 
@@ -647,6 +653,7 @@ A bone golem works like your other bound golems, with these differences:
 | `latticeAspects` | `["swiftness", "might", "ember", "bulwark"]` | Rune aspects the Bone Lattice accepts, as aspect ids. Other runes are refused. Unknown entries are ignored with a console warning. |
 | `servantShareByLevel` | `[0.35, 0.35, 1.0]` | Share of the golem kill value that your servants' kills of hostile mobs pay into Golemancy, from level 1 upward. 1.0 pays the full value. |
 | `servantLabelRange` | `8.0` | Blocks within which your servants show status labels while you hold the Crook, a Node, a Core, or a Dormant Golem, from 1 to 64. Values outside that range load as the nearest limit. |
+| `masterworkLatticeAspects` | `["tide", "entropy"]` | Rune aspects the Bone Lattice also accepts while you have Golemancy masterworked, as aspect ids such as `tide`. |
 
 ### Guardian Core (`golem-guardian-core`)
 
@@ -707,6 +714,7 @@ With `guardWhileOwnerOffline` on in the skill configuration, your Guardians stay
 | `sentryRange` | `10.0` | Blocks within which frost Guardians shoot, from 1 to 10, the snow golem's throwing range. Values outside that range load as the nearest limit. |
 | `guardianCoreRecipe` | ` X ` / `YBY` / ` Z ` | Guardian Core recipe. |
 | `guardNodeRecipe` | ` X ` / ` B ` / `   ` | Guard Node recipe. |
+| `masterworkBulwarkMaxGuardians` | `3` | Most awake Guardians whose Bulwark Presence stacks while you have Golemancy masterworked; each one near you adds `bulwarkDamageReduction` again. Values below 1 load as 1. |
 
 ### Gatherer Core (`golem-gatherer-core`)
 
@@ -999,6 +1007,7 @@ A Rancher delivers what it carries to a Deposit Node or its home chest like any 
 | `workXpPerCull` | `1.0` | Golemancy work XP paid for each animal a Rancher culls. Values below 0 load as 0. |
 | `rancherCoreRecipe` | ` X ` / `YBY` / ` Z ` | Rancher Core recipe. |
 | `pastureNodeRecipe` | ` X ` / ` B ` / `   ` | Pasture Node recipe. |
+| `masterworkStrayReach` | `16` | Blocks past a Pasture Node's area within which, while you have Golemancy masterworked, your Ranchers find animals that wandered out of it and lead them back. 0 turns it off. |
 
 ### Sorter Core (`golem-sorter-core`)
 
@@ -1219,7 +1228,7 @@ Tiers II and III also shorten the wait before retrying a job the golem abandoned
 
 ##### Entropy rune
 
-Entropy gives Harvester, Lumber, Breaker, and Angler output a chance to double. Each eligible dropped stack gets its own roll. A successful roll adds another stack of the same items. Items collected from the ground and combat loot receive no bonus.
+Entropy gives Harvester, Lumber, Breaker, and Angler output a chance to double. Each eligible dropped stack gets its own roll. A successful roll adds another stack of the same items. Enchanted items, such as enchanted books, bows, and rods from Angler treasure, never double. Items collected from the ground and combat loot receive no bonus.
 
 Breaker bonuses exclude player-placed blocks and drops that reproduce the broken block, including Silk Touch output. Harvester bonuses exclude player-placed columns, gourds, and torchflowers. At tiers II and III, melee and projectile hits also apply Weakness, which reduces the target's melee damage.
 
@@ -1487,6 +1496,7 @@ The extra slots, health, aura, second core, and stronger runes follow your Maste
 | `tierThreeBoost` | `0.25` | Fraction added to the values of a tier 3 rune in a masterwork golem once its runes act one tier higher, from 0 to 4. 0.25 is 25% more. Values outside that range load as the nearest limit. |
 | `heartDeathDropChance` | `1.0` | Chance a masterwork golem drops its Masterwork Heart when it dies, from 0 to 1. A golem that leaves a Shattered Core keeps its Heart instead. |
 | `auraIntervalTicks` | `40` | Ticks between the gold sparkles around your awake masterwork golems, at least 1. |
+| `masterworkExtraMasterworks` | `1` | Masterwork golems you can have on top of `maxMasterworksByLevel` while you have Golemancy masterworked. Values below 0 load as 0. |
 
 ## Commands
 
@@ -1617,6 +1627,8 @@ Written to `plugins/Adapt/skills/adapt/golemancy.toml` on first load.
 | `infuseRuneTier3Xp` | `450` | Skill XP for each tier 3 rune infused. |
 | `infuseMasterworkHeartXp` | `1500` | Skill XP for each Masterwork Heart infused. |
 | `challengeInfusionsReward` | `500` | Skill XP paid by the infusion challenges. |
+| `masterworkBounceFraction` | `1.0` | Bounce height, as a multiple of the fall, when you land on one of your own golems with Golemancy masterworked. |
+| `masterworkMaxBounceHeight` | `24` | Highest bounce, in blocks, when you land on one of your own golems with Golemancy masterworked. |
 
 ### Challenges
 

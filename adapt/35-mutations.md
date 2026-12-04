@@ -13,6 +13,7 @@ A mutation merges two of your skills into one mutated skill. Open the skill menu
 
 - Both skills are at the mutate level or higher.
 - Neither skill is already in a mutation. A skill can be in one mutation only.
+- Neither skill is masterworked. See [Masterwork](/adapt/02-concepts#masterwork).
 - The server may cap how many mutations you hold. By default there is no cap, and 24 skills allow at most 12.
 - Both skills are enabled and have adaptations on this server. Kinetics cannot be mutated on Minecraft versions where it has no adaptations.
 
@@ -154,7 +155,7 @@ The abilities page of a skill covers the mutations it leads.
 
 ## Undoing a mutation
 
-Players cannot undo their own mutations. An admin can with `/adapt unmutate` or `/adapt mutation-reset`. A player in debug mode (`/adapt debug mode`) also gets an Unmutate button on the mutated skill.
+Players cannot undo their own mutations. An admin can with `/adapt unmutate`. A player in debug mode (`/adapt debug mode`) also gets an Unmutate button on the mutated skill.
 
 Undoing a mutation:
 
@@ -171,8 +172,7 @@ Tools you crafted stay in your inventory but do nothing. Placed scarecrows, shri
 | Command | Permission | Purpose |
 |---|---|---|
 | `/adapt mutate [lead] [partner]` | `adapt.mutate`, default everyone | Mutate two of your skills. A missing skill opens the menu to pick it |
-| `/adapt unmutate <player> <skill>` | `adapt.mutate.reset`, default `op` | Undo one of a player's mutations. `skill` is the mutated skill, its lead or its partner |
-| `/adapt mutation-reset [player]` | `adapt.mutate.reset`, default `op` | Undo every mutation a player holds |
+| `/adapt unmutate <skill> [player]` | `adapt.mutate.reset`, default `op` | Undo one of a player's mutations. `skill` is the mutated skill, its lead or its partner, or `all` for every mutation the player holds. `player` defaults to you |
 
 ## Configuration
 
@@ -180,7 +180,7 @@ The `[mutations]` table in the main config:
 
 | Key | Default | What it does |
 |---|---:|---|
-| `requiredSkillLevel` | `15` | The mutate level both skills need |
+| `requiredSkillLevel` | `15` | The mutate level both skills need, and the level a skill needs to be masterworked |
 | `maxMutations` | `0` | Most mutations one player may hold; `0` means no limit |
 | `sameActionSmallerShare` | `0.25` | Share of the smaller award kept when one action pays both parents |
 | `rateAllowanceMultiplier` | `1.5` | A mutated skill's XP allowance compared with a normal skill's |

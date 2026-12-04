@@ -119,7 +119,7 @@ WAL is the default because each save touches the disk fewer times and backup too
 
 Back up `adapt.db` with the server stopped, or copy it together with its `-wal` file in WAL mode. Servers on the same machine can share one SQLite file. Servers on different machines need MySQL.
 
-Switching between JSON, MySQL, and SQLite does not copy player data. A player's profile stays in the storage that wrote it.
+Switching stores converts player data on the next start: the profiles are copied into the new store and the old local store is moved to `data/archive/<store>-<time>/`. Converting into MySQL only adds players the network does not have yet; a profile already in MySQL is never overwritten by a local copy, and the console lists the players it kept.
 
 ### MySQL
 
@@ -259,6 +259,7 @@ The `[gui]` subsection, icon precedence, and menu ordering are in [06 - GUI Cust
 
 ```toml
 [effects]
+mode = "FULL"
 aestheticParticles = true
 aestheticSounds = true
 [effects.aestheticPreference]
@@ -275,6 +276,7 @@ Every particle and sound a skill or adaptation makes is either functional or aes
 
 | Key | Default | What it does |
 |---|---:|---|
+| `mode` | `FULL` | How aesthetic effects are drawn. `FULL` draws them as designed: meshes on the modded client, display-entity rigs elsewhere. `SIMPLE` draws small vanilla particles in the skill's colour plus the effect's sounds, seen by everyone nearby. `PER_PLAYER` draws the same for the player who caused the effect only; effects with no causing player show to nobody. Functional effects ignore it. Hot-reloadable |
 | `aestheticParticles` | `true` | Draws aesthetic particles. `false` hides them for everyone |
 | `aestheticSounds` | `true` | Plays aesthetic sounds and menu click sounds. `false` mutes them for everyone |
 | `aestheticPreference.playerEditable` | `true` | Lets players change their **Aesthetic effects** preference. `false` holds everyone at `defaultValue` and keeps their saved choices |
@@ -330,6 +332,16 @@ Addons can place runtime vetoes on other addons' content, see [Players and conte
 | `learningEconomy.enabled` | `false` | Charges Vault currency on learn when a provider is available |
 | `learningEconomy.moneyPerKnowledge` | `1.0` | Currency charged per knowledge point spent |
 | `learningEconomy.refundPercent` | `100.0` | Percentage of the recorded charge returned on a normal unlearn |
+
+### `[masterwork]`
+
+| Key | Default | What it does |
+|---|---:|---|
+| `masterwork.bonusLevels` | `1` | Levels every learned adaptation of a masterworked skill acts above its learned level, at no knowledge or power cost. Adaptations that give items, XP or durability stop at their max level. `0` turns the bonus off; values are clamped to 0 through 10. Golemancy gets masterwork groups instead |
+| `masterwork.announce` | `NEARBY` | Who else is told in chat when a player masterworks a skill: `OFF`, `NEARBY` (players in the same world within `announceRadius` blocks) or `SERVER` (everyone online) |
+| `masterwork.announceRadius` | `48` | Blocks within which `NEARBY` announces a masterwork, clamped to 8 through 256 |
+
+A skill can be masterworked at `mutations.requiredSkillLevel`. See [Masterwork](/adapt/02-concepts#masterwork).
 
 ### `[sql]`
 

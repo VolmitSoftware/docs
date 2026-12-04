@@ -11,7 +11,7 @@ Brewing gains XP from drinking potions and from splash hits; longer and stronger
 
 ## Earning XP
 
-Drinking a potion pays a base award plus a bonus from its custom effects and from upgraded (level II) status. Water, mundane, thick, and awkward potions are ignored. Throwing a splash pays the same base award plus a bonus for the splash's total effect power, and records how many entities the cloud caught. Both awards share one cooldown, so a stack does not pay per bottle. Placing a brewing stand records a placement-challenge stat and pays no XP.
+Drinking a potion pays a base award plus a bonus from its custom effects, capped by `drinkEffectPowerCap`, and from upgraded (level II) status. Water, mundane, thick, and awkward potions are ignored. Throwing a splash pays the same base award plus a bonus for the splash's total effect power, and records how many entities the cloud caught. Both awards share one cooldown, so a stack does not pay per bottle. Placing a brewing stand records a placement-challenge stat and pays no XP.
 
 ## Player controls
 
@@ -122,6 +122,10 @@ Menu icon: `WITHER_ROSE`.
 | `brewing-decay-1` | `WEAKNESS` | `POISONOUS_POTATO` | `WITHER` | 320 ticks (16 s) | 0 | 16 |
 | `brewing-decay-2` | `WEAKNESS` | `CRIMSON_ROOTS` | `WITHER` | 160 ticks (8 s) | 1 | 32 |
 
+| Key | Code default | What it does |
+|-----|--------------|--------------|
+| `masterworkPassRadius` | `4` | Masterwork: how far a dying mob your Decay splash withered passes its wither, in blocks. |
+
 ### Bottled Fatigue (`brewing-fatigue`)
 
 <div class="adapt-demo">
@@ -135,6 +139,11 @@ Menu icon: `SLIME_BALL`.
 |-----------|-------------|------------|--------|----------|-----------|------|
 | `brewing-fatigue-1` | `WEAKNESS` | `SLIME_BALL` | `SLOW_DIGGING` (Mining Fatigue) | 1200 ticks (60 s) | 0 | 16 |
 | `brewing-fatigue-2` | `WEAKNESS` | `SLIME_BLOCK` | `SLOW_DIGGING` | 600 ticks (30 s) | 1 | 32 |
+
+| Key | Code default | What it does |
+|-----|--------------|--------------|
+| `masterworkNoJumpMillis` | `3000` | Masterwork: how long what your Fatigue splash hits cannot jump, in milliseconds. |
+| `masterworkPerTargetMillis` | `16000` | Masterwork: time before the same target can be stopped from jumping again, in milliseconds. |
 
 ### Bottled Haste (`brewing-haste`)
 
@@ -192,6 +201,11 @@ Menu icon: `CRIMSON_FUNGUS`.
 | `brewing-nausea-1` | `AWKWARD` | `BROWN_MUSHROOM` | `CONFUSION` (Nausea) | 600 ticks (30 s) | 0 | 16 |
 | `brewing-nausea-2` | `AWKWARD` | `CRIMSON_FUNGUS` | `CONFUSION` | 300 ticks (15 s) | 1 | 32 |
 
+| Key | Code default | What it does |
+|-----|--------------|--------------|
+| `masterworkStumbleSpeed` | `0.6` | Masterwork: sideways speed a mob hit by your Nausea splash stumbles off with. |
+| `masterworkStumbleLift` | `0.2` | Masterwork: upward speed added to the stumble. |
+
 ### Bottled Resistance (`brewing-resistance`)
 
 <div class="adapt-demo">
@@ -238,6 +252,8 @@ Written to `plugins/Adapt/skills/adapt/brewing.toml` on first load.
 | `splashXP` | `100` | Flat XP paid for drinking a potion and for landing a splash potion. Despite the name it covers both. |
 | `cooldownDelay` | `2500` | Milliseconds between Brewing XP awards. |
 | `splashMultiplier` | `0.4` | Multiplier applied to a potion's summed effect power, where each effect counts as amplifier plus one times its duration in seconds. Drinking also adds this multiplier times 25, or times 50 for an upgraded potion. |
+| `drinkEffectPowerCap` | `100` | Most custom-effect power a drink counts, so lengthened potions pay at most 40 XP more than plain ones at the default multiplier. |
+| `masterworkThrowSpeedMultiplier` | `1.5` | Masterwork: how much faster a splash or lingering potion the thrower brewed leaves their hand. |
 
 ### Challenges
 

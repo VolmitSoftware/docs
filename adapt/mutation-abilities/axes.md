@@ -1237,7 +1237,7 @@ Axes leading Unarmed makes the Iron-Fisted Reaver.
 
 First slot. No cooldown.
 
-Passive: when your axe hits a target, every side target Sundering Cleave's arc strikes is shoved back and up. A mob you hit directly may also drop the item in its main hand.
+Passive: when your axe hits a target, every side target Sundering Cleave's arc strikes is shoved back and up. A mob you hit directly may also lose the item in its main hand, which drops only at that slot's own death drop chance.
 
 | Key | Default | What it does |
 |---|---|---|

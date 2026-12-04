@@ -172,7 +172,7 @@ LearnResult result = profile.learn(invocation.get(ADAPTATION), invocation.get(LE
 | `LearnOptions` | Behaviour |
 |---|---|
 | `paying()` | What a player clicking the menu gets: knowledge, power and the learning economy are charged and every rule applies |
-| `forced()` | What an admin command does: nothing is charged or refunded, and power and permanence are not checked. Requirements still apply |
+| `forced()` | What an admin command does: nothing is charged or refunded, and power and permanence are not checked. Requirements still apply. Levels it grants refund nothing when unlearned later |
 | `.quietly()` | The same, with no sound, toast or message for the player |
 
 `LearnResult` holds the `status()`, `fromLevel()`, `toLevel()` and the `knowledge()` spent or refunded. `succeeded()` is true for `LEARNED` and `UNLEARNED`. A `switch` over `LearnResult.Status` needs a `default` branch, since a minor version may add statuses.
@@ -219,7 +219,7 @@ Saved progress whose addon is not installed stays in the player's save untouched
 
 A single orphaned adaptation stands for that adaptation alone. The line that holds it, here the player's Pickaxes XP, level, knowledge and other adaptations, is never part of the orphan.
 
-`refundOrphans(namespace)` deletes the namespace's orphaned adaptations that sit inside registered lines and returns to those lines exactly the knowledge the player paid for them; levels a region grant gave return nothing. It returns the knowledge refunded. Whole orphaned lines are left for `purgeOrphans(namespace)`, which deletes every orphan of the namespace without refund, splitting mutations with a missing parent first, and returns how many it deleted. Admins do the same with [`/adapt orphans list|refund|purge`](/adapt/04-commands-permissions#orphaned-progress).
+`refundOrphans(namespace)` deletes the namespace's orphaned adaptations that sit inside registered lines and returns to those lines exactly the knowledge the player paid for them; levels a region grant or a forced grant gave return nothing. It returns the knowledge refunded. Whole orphaned lines are left for `purgeOrphans(namespace)`, which deletes every orphan of the namespace without refund, splitting mutations with a missing parent first, and returns how many it deleted. Admins do the same with [`/adapt orphans list|refund|purge`](/adapt/04-commands-permissions#orphaned-progress).
 
 ## Server settings
 

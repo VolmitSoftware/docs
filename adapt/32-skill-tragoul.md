@@ -86,6 +86,7 @@ A living attacker that damages you loses a fixed amount of health, and you are h
 |-----|--------------|------------------|
 | `drainDamageStart` | `0.5` | Health points drained from each attacker at level 1. |
 | `drainDamageEnd` | `2.0` | Health points drained at max level. Levels in between interpolate. |
+| `masterworkCursedDrainMultiplier` | `2.0` | Masterwork: drain multiplier against an attacker under Curse of Frailty. |
 
 ### Corpse Lances (`tragoul-lance`)
 
@@ -96,7 +97,7 @@ A living attacker that damages you loses a fixed amount of health, and you are h
 
 5 levels · 4 knowledge
 
-A kill launches a lance from the corpse at the nearest valid target other than you, dealing the killing blow's final damage times `seekerDamageMultiplier`, and also times `unarmoredDamageMultiplier` when you wear no armor, on a 5 second player cooldown with only one chain at a time. Search radius is `min(32, 5 + 4 x level)`, chain length is `min(6, level)` with each hop at half the previous damage, each connecting lance costs you mitigated health, and when `ignore passiveMobs` is on a nearer protected mob does not block a farther eligible target; direct attacks and player targeting stay unchanged.
+A kill launches a lance from the corpse at the nearest valid target other than you, dealing the killing blow's final damage, counted only up to the victim's max health, times `seekerDamageMultiplier`, and also times `unarmoredDamageMultiplier` when you wear no armor, never more than `maxLanceDamage`, on a 5 second player cooldown with only one chain at a time. Search radius is `min(32, 5 + 4 x level)`, chain length is `min(6, level)` with each hop at half the previous damage, each connecting lance costs you mitigated health, and when `ignore passiveMobs` is on a nearer protected mob does not block a farther eligible target; direct attacks and player targeting stay unchanged.
 
 The health cost does not knock the affected player back.
 
@@ -107,6 +108,7 @@ The health cost does not knock the affected player back.
 | `selfDamageAtFirstLevel` | `6.0` | Health points you take per connecting lance at level 1. |
 | `selfDamageAtMaxLevel` | `2.0` | Health points you take at max level. Never higher than the level-1 value. |
 | `unarmoredDamageMultiplier` | `3.0` | Extra multiplier while no armor is equipped, clamped to 1 - 10. |
+| `maxLanceDamage` | `24.0` | Most damage one lance deals after every multiplier. Pair lances start from this cap too. |
 | `ignorePassiveMobs` | `false` | Exclude passive and neutral mobs from seeking lances and chain hits. |
 
 ### Blood Pact (`tragoul-blood-pact`)
@@ -185,6 +187,7 @@ Every mob you or a servant kills damages nearby hostile mobs for a flat amount p
 | `maxTargets` | `12` | Hostile mobs damaged per nova, hard-capped at 16. |
 | `chainSuppressionMillis` | `5000` | Milliseconds a nova-damaged mob is barred from starting its own nova. |
 | `xpPerMobHit` | `6` | TragOul XP per mob the nova actually damaged. |
+| `masterworkChainDepth` | `2` | Masterwork: further nova generations a nova-killed corpse can chain through. |
 
 ### Soul Siphon (`tragoul-soul-siphon`)
 
@@ -204,6 +207,8 @@ Damage you are credited for heals you, including melee, arrows, TNT you lit, lin
 | `healCapPerSecondBase` | `2.0` | Health points per second you may heal at level percent 0. |
 | `healCapPerSecondFactor` | `6.5` | Extra per-second cap at full level percent, floored at 0.5. |
 | `xpPerHeal` | `3` | TragOul XP per siphon heal. |
+| `masterworkMaxAbsorption` | `4.0` | Masterwork: most absorption points overflow siphon healing can build up. |
+| `masterworkAbsorptionTicks` | `600` | Masterwork: ticks the raised absorption ceiling lasts after the last overflow. |
 
 ### Skeletal Servant (`tragoul-skeletal-servant`)
 
@@ -214,7 +219,7 @@ Damage you are credited for heals you, including melee, arrows, TNT you lit, lin
 
 5 levels · 5 knowledge
 
-Sneak-right-click air or a block with bones in the main hand to raise a skeleton at your feet that takes your current mark; item-use protection blocks the summon, and block-use protection blocks it on that block. Servants are tagged `adapt:tragoul_servant_owner`, do not burn in daylight, drop nothing, cannot damage you, inherit your other TragOul effects, including siphon, curse, and plague, and wear leather, chainmail, iron, or diamond, and creative mode skips the bone cost. Servants never target your tamed pets, marker armor stands, invulnerable mobs, NPCs, or Adapt minions, such as bound golems and other skeletal servants.
+Sneak-right-click air or a block with bones in the main hand to raise a skeleton at your feet that takes your current mark; item-use protection blocks the summon, and block-use protection blocks it on that block. Servants are tagged `adapt:tragoul_servant_owner`, do not burn in daylight, drop nothing, cannot damage you, inherit your other TragOul effects, including thorns, siphon, curse, servant-kill novas, and plague, which they keep after Crimson Tide or Plague Nova replaces those adaptations, and wear leather, chainmail, iron, or diamond, and creative mode skips the bone cost. Servants never target your tamed pets, marker armor stands, invulnerable mobs, NPCs, or Adapt minions, such as bound golems and other skeletal servants.
 
 Each servant takes the role of the loadout slot it fills, Servant 1 to Servant 5, one per adaptation level. A slot unlocks at the level that allows that many servants, and a new servant fills the lowest slot no living servant holds. A sixth or seventh servant from the Golemancy bonus takes the role of Servant 1 or Servant 2. Any mix works, including three of one role. Sneak-right-click one of your servants with a bone to move its slot to the next role the server allows; the servant rearms on the spot, keeps its armor and the same share of its health, and the choice is saved like the Settings tab.
 
@@ -267,7 +272,7 @@ Unlearning Skeletal Servant dismisses your ordinary servants and bound bone gole
 | `attackBonusPerLevel` | `1.0` | Health points of attack damage added to a servant per learned level. |
 | `retargetIntervalTicks` | `20` | Ticks between retarget pulses, floored at 10. |
 | `targetSearchRadius` | `12` | Blocks a servant scans for hostile mobs, capped at 24. |
-| `xpPerSummon` | `30` | TragOul XP per summon. |
+| `xpPerSummon` | `30` | TragOul XP per summon into a free pack slot. A summon that replaces the oldest servant pays none. |
 | `healthCostEnabled` | `true` | True applies the owner max-health upkeep while servants and bone golems live. |
 | `healthCostPerMinion` | `2.0` | Health points removed from your max health per living servant or bone golem. |
 | `minimumOwnerMaxHealth` | `4.0` | Lowest max health the upkeep can push you to. |
@@ -316,6 +321,8 @@ An attacker gains Weakness, and Slowness once it is unlocked; the Weakness ampli
 | `slownessAmplifier` | `0` | Amplifier of the Slowness component, clamped to 0 - 4. |
 | `perAttackerCooldownMillis` | `4000` | Milliseconds before the same attacker can be cursed again, floored at 250. |
 | `xpPerCurse` | `5` | TragOul XP per curse applied. |
+| `masterworkSpreadRadius` | `3.0` | Masterwork: radius in blocks around a cursed attacker within which hostile mobs are cursed too. |
+| `masterworkSpreadMaxTargets` | `8` | Masterwork: most extra hostile mobs one curse spreads to. |
 
 ### Death Sense (`tragoul-death-sense`)
 
@@ -405,6 +412,8 @@ Written to `plugins/Adapt/skills/adapt/tragoul.toml` on first load.
 | `damageReceivedXpMultiplier` | `14.4` | Skill XP per point of damage you take. |
 | `lowHealthSurvivalXP` | `84` | Extra skill XP when a survived hit leaves you at 8 health (4 hearts) or less. |
 | `challengeTragReward` | `500` | Knowledge paid by the TragOul challenges. |
+| `masterworkRegenerationTicks` | `80` | Masterwork perk: ticks of Regeneration I after surviving a hit at 4 hearts or less. |
+| `masterworkRegenerationCooldownMillis` | `30000` | Masterwork perk: milliseconds between two low-health Regeneration grants. |
 
 ### Challenges
 

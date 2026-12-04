@@ -23,7 +23,7 @@ Every adaptation has an Enabled control at the bottom of its level screen. Perso
 
 2 levels · 1 knowledge, then 2 per level
 
-Sneaking conceals you from observers that are not looking at you; invisibility, an active Shadow Decoy, or a Smoke Pellet cloud conceals you regardless of facing. While concealed, current hunters drop you, new targeting is suppressed, and fall damage is removed (`SAFE_FALL_DISTANCE` 1024); an undetected melee hit is a backstab, with a larger multiplier against mobs than against players.
+Sneaking conceals you from observers that are not looking at you; invisibility, an active Shadow Decoy, or a Smoke Pellet cloud conceals you regardless of facing. While concealed, current hunters drop you and new targeting is suppressed, except for mobs that detected you or that you hurt (they keep fighting back), and you can fall `safeFallBlocksPerLevel` extra blocks per level without damage. Blacklisted types see through every concealment, potions included. An undetected melee hit is a backstab, with a larger multiplier against mobs than against players.
 
 Personal controls: Private threat outlines (on/off); Private detection status (on/off).
 
@@ -46,7 +46,9 @@ Personal controls: Private threat outlines (on/off); Private detection status (o
 | `almostLookDotMargin` | `0.2` | How far below the detection threshold still counts as an almost-detect. Clamped to 0-2. |
 | `detectionLookDotThreshold` | `0.2` | Dot product of the observer's look vector toward you at or above which the observer detects you. Clamped to -1 to 1. |
 | `allMobsAffectStealthVisibility` | `true` | True lets every nearby mob, passive included, break your hidden state with line of sight. False restricts that to blacklisted types. |
-| `targetingBlacklistTypes` | `["WARDEN", "WITHER", "PHANTOM", "ENDER_DRAGON"]` | Entity types exempt from targeting suppression. These keep hunting you. |
+| `targetingBlacklistTypes` | `["WARDEN", "WITHER", "PHANTOM", "ENDER_DRAGON"]` | Entity types exempt from targeting suppression. These keep hunting you, and invisibility, decoys and smoke do not hide you from them. |
+| `safeFallBlocksPerLevel` | `2` | Extra safe fall distance in blocks per level while a Silent Step session is active. |
+| `retaliationMemoryMillis` | `10000` | Milliseconds a mob you hurt may keep targeting you while you sneak. |
 | `threatScanIntervalMillis` | `250` | Milliseconds between threat-awareness scans while sneaking. |
 | `maxTargetDropEntitiesPerScan` | `32` | Maximum mobs inspected by each target-drop scan. |
 | `maxThreatEntitiesPerScan` | `32` | Maximum mobs and players inspected by each threat-awareness scan. |
@@ -198,6 +200,8 @@ Personal controls: Decoy gesture (Release sneak/Double sneak/Empty-hand right-cl
 | `decoySwingDetectionReach` | `4.5` | Ray distance in blocks used to detect swings at the decoy. |
 | `decoySkinLayerMask` | `127` | Bitmask of visible skin layers on the fake player. |
 | `xpOnDecoy` | `18` | Skill XP granted per decoy spawned. |
+| `masterworkSmokeRadius` | `4.0` | Masterwork: radius of the smoke cloud a dissolving decoy leaves. |
+| `masterworkSmokePulses` | `6` | Masterwork: pulses of that smoke cloud, half a second each. |
 
 ### Shadowmeld (`stealth-shadowmeld`)
 
@@ -265,6 +269,7 @@ Personal controls: Eligible targets (All eligible mobs/Illagers/Piglins).
 | `lootStacksBase` | `1` | Item stacks taken per successful steal, before level scaling. |
 | `lootStacksFactor` | `2` | Extra stacks gained at max level. Minimum 1. |
 | `xpOnSteal` | `15` | Skill XP granted per successful steal. |
+| `masterworkBlindTicks` | `40` | Masterwork: ticks a robbed mob stays blinded. |
 
 ### Trap Sense (`stealth-trap-sense`)
 
@@ -309,6 +314,7 @@ Personal controls: Require sneaking (on/off); Eligible targets (All eligible mob
 | `cooldownBase` | `40000` | Milliseconds between executions, before level scaling. |
 | `cooldownFactor` | `20000` | Milliseconds removed from the cooldown at max level. Floors at 8000 ms. |
 | `xpOnExecution` | `45` | Skill XP granted per execution. |
+| `masterworkKillCooldownMillis` | `0` | Masterwork: cooldown left after a strike that kills, in milliseconds; 0 resets it fully. |
 
 ### Decoy Swap (`stealth-decoy-swap`)
 
@@ -331,6 +337,7 @@ Personal controls: Swap gesture (Double sneak/Sneak and swap hands). The alterna
 | `cooldownFactor` | `8000` | Milliseconds removed from the cooldown at max level. Floors at 2000 ms. |
 | `doubleTapWindowMillis` | `400` | Maximum milliseconds between the two sneak presses to count as a double tap. |
 | `xpOnSwap` | `12` | Skill XP granted per successful swap. |
+| `masterworkDecoyLifeTicks` | `80` | Masterwork: after a swap your decoy lasts at least this many more ticks. |
 
 ### Umbral Recovery (`stealth-umbral-recovery`)
 

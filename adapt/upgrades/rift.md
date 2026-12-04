@@ -110,7 +110,7 @@ Personal controls: Collection control (While sneaking/Automatic collection).
 
 A hit that would kill you is cancelled, one plain ender pearl is spent, and you blink to a safe spot 4 to 12 blocks away, or to the world spawn if none exists. You then gain Resistance IV for 4.5, 6 or 7.5 seconds at levels 1, 2 and 3. The escape recharges in 85, 70 or 55 seconds and shares its cooldown with Void Skin. With no plain pearl or the cooldown running, the hit lands.
 
-Endermen never target you, with or without pearls in your inventory.
+Endermen never target you, with or without pearls in your inventory, unless you hurt one of them.
 
 Pressing sneak while levitating removes Levitation and protects you from fall damage for 3 seconds. This can happen at most once every 3 seconds.
 

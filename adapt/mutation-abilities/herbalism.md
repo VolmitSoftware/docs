@@ -268,7 +268,7 @@ Passive: breaking grass can drop a spider eye, breaking a melon can drop a glist
 
 Third slot. No cooldown.
 
-Start a Spore Bloom (sneak and place a red or brown mushroom on mycelium or podzol) with a lingering potion in your off hand to use the bottle and leave its cloud over the bloom's center. Every mob and player in the cloud, you included, gets the potion's effects while it lasts.
+Start a Spore Bloom (sneak and place a red or brown mushroom on mycelium or podzol) with a lingering potion in your off hand to use the bottle and leave its cloud over the bloom's center. Every mob and player in the cloud except you gets the potion's effects while it lasts.
 
 | Key | Default | What it does |
 |---|---|---|

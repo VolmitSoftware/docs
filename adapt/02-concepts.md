@@ -59,9 +59,63 @@ maxPower  = max(0, floor(maxPowerScale * sqrt(masterLevel)) + regionPowerBonus)
 usedPower = number of learned adaptations that are not region-granted
 ```
 
-Learning a new adaptation that would exceed `maxPower` fails; raising one you already hold never needs power. If max power drops below used power, Adapt removes whole learned adaptations until used power fits, with no refund. It removes adaptations no other learned adaptation requires first, then the lowest-level ones, breaking ties by skill id and then adaptation id; removing a prerequisite also removes the adaptations whose requirement it breaks. Region grants are not removed.
+Learning a new adaptation that would exceed `maxPower` fails; raising one you already hold never needs power. If max power drops below used power, Adapt unlearns whole learned adaptations until used power fits and refunds them as a normal unlearn does: the knowledge and Vault refund of their paid levels come back, and nothing comes back under `hardcoreNoRefunds`. It removes adaptations no other learned adaptation requires first, then the lowest-level ones, breaking ties by skill id and then adaptation id; removing a prerequisite also removes and refunds the adaptations whose requirement it breaks. Region grants are not removed.
 
 `regionPowerBonus` is the current WorldGuard `adapt-power-bonus`. It is not saved. See [Protection and region policy](/adapt/08-protection-region-policy).
+
+## Masterwork
+
+A skill at `mutations.requiredSkillLevel` (15 by default) can be masterworked instead of mutated. A masterwork is permanent for the player, costs nothing, and keeps every learned adaptation. A skill in a mutation cannot be masterworked, and a masterworked skill cannot be mutated. Debug mode lifts the level requirement.
+
+A masterworked skill:
+
+- shows under its masterwork name, its own name followed by a gold fleur-de-lis. Chronos becomes Master of Time.
+- gives its masterwork perk, listed below.
+- turns on the masterwork effects of its adaptations. An adaptation's page lists its effect, dimmed until the skill is masterworked. Config keys that start with `masterwork` on each skill page tune them.
+- raises every learned adaptation `masterwork.bonusLevels` levels (1 by default) above its learned level, at no knowledge or power cost. Adaptations that give items, XP or durability stop at their max level; the others act past it. Golemancy gets masterwork groups instead of bonus levels.
+
+| Skill | Masterwork perk |
+|---|---|
+| Agility | Press jump again in mid-air for one double jump (not while Rift Blink's trigger is Double-jump), and every Wall Jump kick gives it back |
+| Architect | Right-click the air to place the block in your hand on a face up to 10 blocks away; it still uses the block |
+| Axes | Killing a creature with an axe, thrown or swung, clears Throwing Axe's cooldown |
+| Blocking | A raised shield no longer slows you, and you step up single blocks behind it |
+| Brewing | Splash and lingering potions you brewed fly half again as far when thrown |
+| Chronos | Chronos costs no hunger: Aberrant Touch and Rewind take no food, and Aberrant Touch works on an empty stomach |
+| Crafting | An open crafting table lends the first slots of your ender chest into free inventory slots; what is left goes back when it closes |
+| Discovery | Hostile mobs that have you as their target glow red for you through walls until they lose interest |
+| Enchanting | Committing an enchant clears the table cooldown, so Offer Reroll is ready again |
+| Excavation | Sprinting through soft blocks in front of you with a shovel keeps your sprint and its speed |
+| Golemancy | Landing on one of your own golems bounces you back up with no fall damage |
+| Herbalism | Hunger drains at half speed while you stand on grass, moss, dirt, mycelium or farmland |
+| Hunter | Struck boons cost no hunger and never poison you |
+| Kinetics | A mace or spear hit no longer costs your run, so charges and lunges chain |
+| Nether | With your eyes in lava you see clearly instead of through the orange fog |
+| Pickaxe | Holding any pickaxe lets you mine blocks 1.5 blocks farther away |
+| Ranged | Your arrow hits ignore the target's hurt cooldown, so piercing shots, ricochets and volleys all land |
+| Rift | Thrown ender pearls have no throw cooldown |
+| Seaborne | For 8 seconds after you leave water or rain you still count as wet |
+| Stealth | A crouched kill takes the Shadow Decoy and Decoy Swap cooldowns off |
+| Swords | A sword kill winds your next swing up at once, so the follow-up lands fully charged |
+| Taming | Your own melee hits, sweeps and arrows never hurt your own pets |
+| TragOul | Surviving a hit at 4 hearts or less gives you a few seconds of Regeneration I, at most once every 30 seconds |
+| Unarmed | Bare-handed with 3 or more Combo Chain stacks, hits no longer knock you back. Needs Combo Chain |
+
+### Golemancy masterwork groups
+
+Masterworking Golemancy merges related adaptations into groups that are learned and leveled as one:
+
+| Group | Adaptations |
+|---|---|
+| Binding | Animus Binding, Node Weaving |
+| Golems | Frost Frame, Copper Frame, Iron Frame |
+| Gathering | Harvester Core, Lumber Core, Breaker Core, Angler Core, Rancher Core |
+| Logistics | Gatherer Core, Sorter Core |
+| Command | Overseer, Golem Mending, Stasis |
+
+A group's level is the highest level among its members, and each member acts at that level or its own max level, whichever is lower. One group level costs what its dearest member charges for that level, and the group uses one power. On masterworking, each group starts at its highest member's level and raises the other members to it for free; those free levels refund nothing. Unlearning refunds only the levels that were paid for. Bone Frame, Guardian Core, Runic Augments and Masterwork stay on their own.
+
+Masterworking plays a sound, the skill's ceremony, a title and a toast for the player, and sends them a chat line. `masterwork.announce` decides who else is told in chat. See [`[masterwork]`](/adapt/01-installation-configuration#masterwork).
 
 ## Wisdom
 

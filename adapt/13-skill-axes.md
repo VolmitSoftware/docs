@@ -23,7 +23,7 @@ Every adaptation has an enable switch in the bottom settings row of its level sc
 
 | Adaptation | Personal controls |
 | --- | --- |
-| Chop | Require sneaking for right-click chopping; full, half, or quarter of learned work per activation. |
+| Chop | Require sneaking for right-click chopping, on by default so a plain click strips the log; full, half, or quarter of learned work per activation. |
 | Drop to Inventory | Collect all permitted drops, logs/stems, saplings/propagules, or apples. |
 | Ground Smash | Ignore passive mobs; require at least 5, 10, or 15 hunger before activation. |
 | Cleave | Ignore passive mobs; exclude other players from secondary hits. |
@@ -68,7 +68,7 @@ With a main-hand axe, jump, hold sneak in the air, and land while still sneaking
 
 5 levels · 2 knowledge, then 3 per level
 
-Right-click a log with a main-hand axe to remove the top log of the column above the clicked block, once per adaptation level.
+Sneak and right-click a log with a main-hand axe to remove the top log of the column above the clicked block, once per adaptation level. Without sneaking the click strips the log as usual; players can turn the sneak requirement off.
 
 | Key | Code default | What it does |
 |-----|--------------|--------------|
@@ -104,6 +104,7 @@ Sneak-break a leaf with a main-hand axe to break connected leaves of the same ty
 |-----|--------------|--------------|
 | `baseRange` | `5` | Blocks of chain radius before level is added. Effective radius is level plus this. |
 | `maxBlocks` | `128` | Hard cap on leaves taken by one chain. |
+| `masterworkReachMultiplier` | `2` | Multiplier on the leaf radius and block cap while the Axes skill is masterworked. |
 
 ### Iris Feller (`axe-iris-feller`)
 
@@ -136,6 +137,8 @@ Sneak-break a log or wood block with a main-hand axe to break matching blocks in
 |-----|--------------|--------------|
 | `maxBlocks` | `20` | Hard cap on logs taken by one chain. |
 | `baseRange` | `3` | Blocks of chain radius before level is added. Effective radius is level plus this. |
+| `masterworkMaxBlocks` | `96` | Log cap while the Axes skill is masterworked, enough for a large dark oak or jungle tree. |
+| `masterworkRange` | `32` | Search range in blocks while the Axes skill is masterworked. |
 
 ### Lucy's Log-Swapper (`axe-logswap`)
 
@@ -172,6 +175,10 @@ Left-click air with a main-hand axe to throw it. The axe leaves the inventory, a
 | `maxFlightTicks` | `80` | Ticks a thrown axe stays airborne before it is recovered automatically. |
 | `returnUnlockLevelPercent` | `1.0` | Level progress, 0 to 1, needed before thrown axes return to your hand instead of dropping. |
 | `xpPerHit` | `6` | Skill XP per thrown-axe hit on an entity. |
+| `masterworkReturnTargets` | `8` | Most creatures a returning axe strikes on its way back while the Axes skill is masterworked. |
+| `masterworkReturnDamageRatio` | `0.5` | Fraction of the throw damage each creature on the return path takes while masterworked. |
+| `masterworkReturnPathWidth` | `1.25` | How far from the line between the impact and you a creature is struck on the return, in blocks. |
+| `masterworkReturnDurabilityPerHit` | `1` | Axe durability each creature struck on the return costs while masterworked. |
 
 ### Sunder (`axe-sunder`)
 

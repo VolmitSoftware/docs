@@ -53,6 +53,10 @@ Personal controls: Require sneak to throw (on/off).
 | `ignorePassiveMobs` | `false` | Exclude passive and neutral mobs from skull explosion damage; direct projectile hits are unchanged. |
 | `baseCooldown` | `15` | Seconds between throws at level 0. |
 | `levelCooldown` | `5` | Seconds removed from the cooldown per adaptation level, floored at 1 second. |
+| `masterworkSeekRange` | `24` | How far ahead a thrown skull looks for a hostile to curve toward while Nether is masterworked, in blocks. |
+| `masterworkSeekConeDegrees` | `30` | How wide the cone in front of you is that a seeking skull picks its target from, in degrees from your aim. |
+| `masterworkSeekTurn` | `0.1` | How sharply a seeking skull turns each step, from 0 to 1. |
+| `masterworkSeekTicks` | `60` | How long a seeking skull keeps turning, in ticks. |
 
 ### Fire Resistance (`nether-fire-resist`)
 
@@ -69,6 +73,7 @@ Each burn tick is cancelled with chance `fireResistBase + fireResistFactor * lev
 |-----|--------------|------------------|
 | `fireResistBase` | `0.10` | Chance to cancel burn damage at level 0, 0 to 1. |
 | `fireResistFactor` | `0.25` | Chance added per adaptation level, 0 to 1. |
+| `masterworkLavaChanceFactor` | `0.5` | Share of the burn negate chance that also negates lava contact damage while Nether is masterworked. |
 
 ### Lava Walker (`nether-lava-walker`)
 
@@ -172,6 +177,7 @@ When a piglin barter resolves, the nearest player with this adaptation inside ra
 | `amountMultiplierBase` | `1.0` | Stack size multiplier on the duplicated item at level 0, floored at 1. |
 | `amountMultiplierFactor` | `0.5` | Extra stack multiplier across levels. The result is capped by the item's max stack size. |
 | `xpOnBoostedBarter` | `12` | Nether XP when a barter was improved. |
+| `masterworkProvokedMillis` | `30000` | Time piglins may attack you after you hit one, open a container they guard or break their gold while Nether is masterworked, in milliseconds. |
 
 ### Soul Strider (`nether-soul-strider`)
 
@@ -272,6 +278,7 @@ Personal controls: Mounted speed (on/off); Dismount protection (on/off).
 | `xpPerRide` | `2` | Nether XP per XP interval while riding. |
 | `xpIntervalMillis` | `1500` | Milliseconds between riding XP awards. |
 | `xpPerRescue` | `30` | Nether XP for a successful lava rescue. |
+| `rescueXpCooldownMillis` | `60000` | Milliseconds after a paid rescue before another rescue pays XP; the rescue itself always happens. |
 
 ### Crimson Feast (`nether-crimson-feast`)
 
@@ -298,6 +305,7 @@ Personal controls: Require sneak to eat flora (on/off); Nether meal protection (
 | `xpPerFungus` | `4` | Nether XP per flora item eaten. |
 | `xpPerNetherMeal` | `3` | Nether XP for eating anything else. |
 | `eatTicks` | `24` | On modded servers: ticks it takes to eat Nether flora. |
+| `masterworkMaxResistTicks` | `6000` | Longest Fire Resistance meals can stack up to while Nether is masterworked, in ticks. |
 
 ### Ashwalker (`nether-ashwalker`)
 
@@ -327,7 +335,7 @@ Standing on magma blocks causes no damage at any learned level, and campfire dam
 
 4 levels · 4 knowledge, then 3 per level
 
-A wither skeleton kill adds extra bones and coal, and adds a skull only when that mob did not already drop one. Spawner, trial spawner, egg and other farmed wither skeletons give no extra drops.
+A wither skeleton kill adds extra bones and coal, and adds a skull only when that mob did not already drop one. Spawner, trial spawner, egg and other farmed wither skeletons give no extra drops, and neither do kills by a golem or by your pet; Taming leading Nether pays a share for your pet's kills through Pack Harvest.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -371,6 +379,7 @@ Written to `plugins/Adapt/skills/adapt/nether.toml` on first load.
 | `netherQuartzOreXp` | `62.5` | XP for mining nether quartz ore. |
 | `netherGoldOreXp` | `52.5` | XP for mining nether gold ore. |
 | `ancientDebrisXp` | `105` | XP for mining ancient debris. |
+| `masterworkLavaSightPulseMillis` | `500` | How often a masterworked player's eyes are checked for lava to give or take back lava sight, in milliseconds. |
 
 ### Challenges
 

@@ -106,6 +106,7 @@ Hoe Drop to Inventory sends the loot to the inventory.
 | `cooldownFactor` | `30` | Ticks removed from that cooldown at full level. |
 | `bonusCooldown` | `20` | Flat ticks added to the scaled cooldown. |
 | `radiusSub` | `1` | Levels subtracted before the level becomes a block radius. |
+| `masterworkSowDelayTicks` | `8` | Ticks after a masterworked harvest sweep before its empty farmland is sown, so the sweep's own replanting lands first. |
 
 ### Hungry Shield (`herbalism-hungry-shield`)
 
@@ -332,6 +333,8 @@ Supported flowers include tulip, dandelion, poppy, blue orchid, allium, azure bl
 | `beePullStrengthBase` | `0.07` | Velocity applied to herded bees at no level progress. |
 | `beePullStrengthFactor` | `0.14` | Extra pull velocity at full level. |
 | `xpPerGrowth` | `0.9` | Herbalism skill XP per crop grown. |
+| `masterworkSwarmBees` | `3` | Most herded bees sent at a mob that targets a masterworked shepherd holding a flower. |
+| `masterworkBlindTicks` | `60` | Ticks a mob swarmed by a masterworked shepherd's bees stays blind. |
 
 ### Spore Bloom (`herbalism-spore-bloom`)
 
@@ -414,6 +417,7 @@ Written to `plugins/Adapt/skills/adapt/herbalism.toml` on first load.
 | `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
 | `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `harvest`, `eat`, `shear`, `compost`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `harvest = 0.0`. |
 | `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
+| `masterworkGroundExhaustionMultiplier` | `0.5` | Share of natural hunger drain a masterworked herbalist keeps while standing on grass, moss, dirt, mycelium or farmland. |
 
 ### Shared knobs
 

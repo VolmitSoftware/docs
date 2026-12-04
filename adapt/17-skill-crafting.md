@@ -45,6 +45,10 @@ Toggle defaults preserve the standard behavior. Size and rate presets default to
 
 Sneak-right-click a pickup-allowed dropped item with shears in the main hand to return 50 percent of the ingredient that occupies the most slots, adjusted for output count, as one or more stacks. Armor must be fully repaired, enchantments and other metadata do not hide the vanilla recipe, empty grid cells do not count, the recipe with the most occupied slots wins, a salvage worth at least as much as the source is rejected, and a denied pickup leaves the item, the shears, XP, and stats unchanged.
 
+| Key | Code default | What it does |
+|-----|--------------|--------------|
+| `masterworkSnipRadius` | `2.0` | Masterwork: radius in blocks around a snipped drop in which other salvageable drops come apart too. |
+
 ### Crafting XP (`crafting-xp`)
 
 <div class="adapt-demo">
@@ -119,6 +123,7 @@ Right-click air, left-click air, or left-click a block with the station in the m
 |-----|--------------|------------------|
 | `cooldown` | `125` | Vanilla item cooldown applied to the station item after an open, in server ticks (20 ticks = 1 second). |
 | `hungerCost` | `2` | Food points spent per open. The open is refused if your food level is below this. |
+| `masterworkCooldown` | `40` | Masterwork: reuse wait in ticks after opening a portable station; opening also costs no hunger. |
 
 ### Ore Reconstruction (`crafting-reconstruction`)
 
@@ -158,13 +163,15 @@ A completed shift-click craft pulls matching ingredients from the inventory and 
 
 5 levels · 4 knowledge, then 3 per level
 
-Taking a crafted result from a recipe using at least three different material types can return exactly one unit of one randomly chosen input material. Repeated slots of the same material count as one type, and a shift-click batch can return at most one unit per click.
+Taking a crafted result from a recipe using at least three different material types can return exactly one unit of one randomly chosen input material. Repeated slots of the same material count as one type, and a shift-click batch can return at most one unit per click. When the pick lands on a rare ingredient, such as a smithing template or nether star, it comes back only at `rareRefundChance`; otherwise a common ingredient from the recipe comes back instead, or nothing when every ingredient is rare.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `refundChanceBase` | `0.15` | Chance to refund an ingredient at level 1, 0-1. |
 | `refundChanceFactor` | `0.5` | Additional refund chance gained across the level range. |
 | `refundChanceMax` | `0.6` | Ceiling on the refund chance. |
+| `rareIngredients` | smithing templates, `nether_star`, netherite, `heart_of_the_sea`, `heavy_core`, `echo_shard`, `totem_of_undying`, `elytra` and other rare items | Ingredients refunded only rarely. Item ids; a leading `*` matches any id ending with the rest, as in `*_smithing_template`. |
+| `rareRefundChance` | `0.02` | Chance a refund that lands on a rare ingredient hands it back, 0-1. |
 
 ### Masterwork (`crafting-masterwork`)
 
@@ -189,6 +196,7 @@ Each crafted tool or armor output, wolf armor included, rolls independently, inc
 | `attributeChance` | `0.15` | Chance a full-level masterwork roll also grants an attribute bonus, 0-1. |
 | `attackDamageBonus` | `1.0` | Attack damage added by that bonus on a tool. |
 | `armorBonus` | `1.0` | Armor added by that bonus on an armor piece. |
+| `masterworkPityEvery` | `5` | Masterwork: a roll that would miss for this many committed crafts in a row is forced through instead. |
 
 ### Compactor (`crafting-compactor`)
 
@@ -265,6 +273,7 @@ Written to `plugins/Adapt/skills/adapt/crafting.toml` on first load.
 | `craftingValueXPMultiplier` | `2.0` | Multiplier applied to crafted item value for both XP and the `crafted.value` stat. |
 | `baseCraftingXP` | `1.5` | Flat XP added on top of value XP for every paying craft. |
 | `challengeCraft1kReward` | `1200` | Base knowledge reward for the Crafting challenge chains. |
+| `masterworkEnderSlots` | `9` | Masterwork perk: ender chest slots an open crafting table lends into free inventory slots. |
 
 ### Challenges
 

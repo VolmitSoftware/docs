@@ -57,7 +57,7 @@ These upgrades are available only after you mutate Nether (see [Mutations](/adap
 
 - **Skull throw:** right-click with a wither skeleton skull in your main hand to throw a wither skull. Each throw uses one skull, pays 60 skill XP and starts a cooldown of 9, 6 or 3 seconds at levels 1, 2 and 3.
 - **Wither resistance:** each tick of Wither damage has a 60%, 80% or 100% chance to be cancelled, plus 5% for each piece of netherite armor you wear.
-- **Harvest:** wither skeletons you kill drop 3, 4 or 5 extra bones and 2, 3 or 4 extra coal, and have a 14%, 19% or 25% chance to drop a skull when they did not already drop one. Each harvest pays 15 skill XP. Golem kills and spawned or otherwise farmed skeletons do not count.
+- **Harvest:** wither skeletons you kill drop 3, 4 or 5 extra bones and 2, 3 or 4 extra coal, and have a 14%, 19% or 25% chance to drop a skull when they did not already drop one. Each harvest pays 15 skill XP. Golem kills, your pets' kills and spawned or otherwise farmed skeletons do not count.
 
 Personal controls: Require sneak to throw (on/off).
 

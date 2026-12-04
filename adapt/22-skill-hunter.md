@@ -65,6 +65,7 @@ Taking a hit applies Regeneration.
 | `baseHungerDuration` | `50` | Hunger lasts 50 ticks per level. Poison lasts a flat 50 ticks. |
 | `basePoisonFromLevel` | `6` | Poison amplifier is 6 minus your level. |
 | `consumable` | `"ROTTEN_FLESH"` | Item eaten per activation when `useConsumable` is true. |
+| `masterworkLowHealthAmplifier` | `2` | Extra regeneration levels a masterworked Hunter gets when struck near death, scaled down to none at full health. |
 
 ### Vanishing Step (`hunter-invis`)
 
@@ -271,6 +272,8 @@ Melee hits on the same target add `perStackBonus * (stacks - 1)` damage after th
 | `rampCapFactor` | `6` | Extra stack cap gained across levels. |
 | `decayMillis` | `3500` | Milliseconds of no hits before the ramp resets to one stack. |
 | `xpPerRampedHit` | `2` | Silent Hunter XP per hit that actually gained a bonus. |
+| `masterworkKeptMillis` | `20000` | Milliseconds a masterworked Hunter keeps a mob's ramp stacks after switching away from it. |
+| `masterworkKeptTargets` | `4` | Mobs whose ramp stacks a masterworked Hunter keeps at once. |
 
 ### Big Game Hunter (`hunter-big-game`)
 
@@ -322,6 +325,7 @@ A melee hit that leaves a mob at or below `woundHealthFraction` of max health st
 | `trackingBonusMaxFactor` | `0.6` | On modded servers: cap added across levels. A total of `1.0` doubles damage. |
 | `trackingGraceTicks` | `40` | On modded servers: ticks without reaching a new drop before the bonus starts to fade. |
 | `trackingDecayPerSecond` | `0.25` | On modded servers: bonus lost per second once the hunter stops following, as a fraction. |
+| `masterworkWoundHealthFraction` | `0.75` | Fraction of max health a target must fall to or below to bleed when the Hunter skill is masterworked. |
 
 ### Snare Line (`hunter-snare-line`)
 
@@ -332,7 +336,7 @@ A melee hit that leaves a mob at or below `woundHealthFraction` of max health st
 
 5 levels · 6 knowledge, then 5 per level
 
-Learning it adds shaped recipe `hunter-snare` (`S S` / `SIS` / `S S`, `S` = `STRING`, `I` = `IRON_INGOT`) producing 2 tripwire hooks named Hunter's Snare and tagged `adapt:hunter-snare-item`; only a tagged item places a snare one block above a right-clicked block top and consumes one item. `Monster` entities in range are rooted, with momentum cleared, by a movement-speed multiplier of `-min(1, 0.15 * (rootAmplifier + 1))`, mobs friendly to the owner are skipped, root duration is `max(1, rootDurationTicksBase + round(levelPercent * rootDurationTicksFactor))` ticks, and charges are `max(1, chargesBase + round(levelPercent * chargesFactor))`.
+Learning it adds shaped recipe `hunter-snare` (`S S` / `SIS` / `S S`, `S` = `STRING`, `I` = `IRON_INGOT`) producing 2 tripwire hooks named Hunter's Snare and tagged `adapt:hunter-snare-item`; only a tagged item places a snare one block above a right-clicked block top and consumes one item. `Monster` entities in range are rooted (bosses, wardens and elder guardians are immune), with momentum cleared, by a movement-speed multiplier of `-min(1, 0.15 * (rootAmplifier + 1))`, mobs friendly to the owner are skipped, root duration is `max(1, rootDurationTicksBase + round(levelPercent * rootDurationTicksFactor))` ticks, and charges are `max(1, chargesBase + round(levelPercent * chargesFactor))`.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|

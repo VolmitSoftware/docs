@@ -58,6 +58,8 @@ While you are online, every animal you own gets the max-health scalar.
 | `healthBoostFactor` | `2.5` | Extra max-health multiplier added at full level percent. |
 | `healthBoostBase` | `0.57` | Max-health multiplier applied at level percent 0. Total is applied as a scalar to the pet's max health. |
 | `maxTameablesPerPass` | `128` | Loaded tameables examined per scheduler pass. |
+| `masterworkResistanceTicks` | `80` | Masterwork: ticks of Resistance I a pet gets when a hit drops it below a third of its health. |
+| `masterworkResistanceCooldownMillis` | `60000` | Masterwork: milliseconds before the same pet can get the low-health Resistance again. |
 
 ### Tame Damage (`tame-damage`)
 
@@ -75,6 +77,8 @@ While you are online, every animal you own gets the attack-damage scalar.
 | `baseDamage` | `0.08` | Attack-damage multiplier applied at level percent 0. |
 | `damageFactor` | `0.65` | Extra attack-damage multiplier added at full level percent. Total is applied as a scalar to the pet's attack damage. |
 | `maxTameablesPerPass` | `128` | Loaded tameables examined per scheduler pass. |
+| `masterworkKillDamageBonus` | `0.25` | Masterwork: extra pet attack damage, as a fraction of base damage, after the pet lands a kill. |
+| `masterworkKillBoostTicks` | `100` | Masterwork: ticks the kill damage bonus lasts on the pet. |
 
 ### Tame Regeneration (`tame-health-regeneration`)
 
@@ -111,6 +115,7 @@ Pets inside the radius gain Speed and Regeneration for as long as they stay ther
 | `effectTicks` | `80` | Duration in ticks of each speed and regeneration reapplication. |
 | `maxOwnersPerPass` | `16` | Owners refreshed per scheduler tick, hard-capped at 16. |
 | `maxTameablesPerPass` | `48` | Indexed tameables examined per scheduler tick, hard-capped at 48. |
+| `masterworkDamageBonus` | `0.2` | Masterwork: extra attack damage, as a fraction of base damage, for pets inside the aura. |
 
 ### Beast Recall (`tame-beast-recall`)
 
@@ -134,6 +139,7 @@ Sneak-right-click with a lead in the main hand to teleport the nearest owned pet
 | `hungerCost` | `2` | Food points consumed per recall. 0 disables the cost. |
 | `maxCandidatesPerActivation` | `16` | Nearby tameables inspected per recall, hard-capped at 32. |
 | `maxAffectedPerActivation` | `1` | Pets recalled per activation, hard-capped at 1. 0 disables the effect. |
+| `masterworkCooldownMultiplier` | `0.5` | Masterwork: multiplier on the recall cooldown; recalls also cost no hunger. |
 
 ### Shared Pain (`tame-shared-pain`)
 
@@ -220,6 +226,7 @@ Idle tamed wolves path to a drop, pick it up within 1.5 blocks, return to within
 | `pathfindRadius` | `9.0` | Farthest drop a wolf may physically fetch, in blocks, clamped internally to 11. Farther drops remain untouched. |
 | `fetchDeadlineMillis` | `9000` | Milliseconds a walked fetch may run before it is abandoned, clamped to 1000 - 60000. |
 | `maintenanceIntervalTicks` | `5` | Ticks between re-issuing the wolf its path, clamped to 1 - 20. |
+| `masterworkFetchWalkSpeed` | `1.5` | Masterwork: movement speed multiplier while a wolf walks a fetch, clamped to 0.1 through 4.0; every eligible drop is fetched. |
 
 ### Alpha's Command (`tame-alphas-command`)
 
@@ -242,6 +249,7 @@ With a bone in the main hand, sneak-left-click or sneak-melee to mark a target; 
 | `commandCooldownMillis` | `3000` | Milliseconds between commands for one player. |
 | `xpPerCommand` | `12` | Taming XP per successful command. |
 | `maxPets` | `12` | Pets commanded per activation, hard-capped at 24. |
+| `masterworkFocusAmplifierBonus` | `1` | Masterwork: extra focus buff tiers for commanded pets; commands also spend no bone. |
 
 ### Guardian Instinct (`tame-guardian-instinct`)
 
@@ -346,6 +354,8 @@ A killing blow on a pet is refused: the pet is set to 1 HP, made immune for the 
 | `minCooldownMillis` | `60000` | Floor on the per-pet cooldown in milliseconds. |
 | `invulnTicks` | `60` | Ticks of invulnerability after a save, with a floor of 10. |
 | `xpPerSave` | `40` | Taming XP per save. |
+| `masterworkRegenerationTicks` | `100` | Masterwork: ticks of Regeneration a pet gets when Last Breath saves it. |
+| `masterworkRegenerationAmplifier` | `1` | Masterwork: Regeneration amplifier for a saved pet, where 0 is Regeneration I. |
 
 ## Reference
 

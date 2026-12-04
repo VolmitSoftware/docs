@@ -460,7 +460,7 @@ Stealth leading Enchanting makes the Runic Shade.
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Passive: a melee hit on a mob that cannot see you (you sneak while it looks away, or you are invisible) takes the highest enchantment off its gear and gives it to you on an enchanted book. Each mob loses one enchantment at most, and at level 1 the book is one level lower.
+Passive: a melee hit on a mob that cannot see you (you sneak while it looks away, or you are invisible) takes the highest enchantment off its gear and gives it to you on an enchanted book. Each mob loses one enchantment at most, and at level 1 the book is one level lower. Gear the mob picked up off the ground, such as a dropped player item, is left alone.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -684,15 +684,12 @@ Stealth leading Hunter makes the Feral Shade.
 
 First slot. No cooldown.
 
-Passive: a melee hit on a target that cannot see you (you sneak while it looks away, or you are invisible) starts a damage ramp on it already part way up and makes it glow for a few seconds. Each further hit on it adds damage up to a cap, until you stop hitting it for a few seconds.
+Passive: a melee hit on a target that cannot see you (you sneak while it looks away, or you are invisible) starts the ramp of Apex Predator, which stands in for Predator Focus, on it already part way up and makes it glow for a few seconds. Further hits climb that same ramp as Apex Predator does. Without Apex Predator there is no ramp to start.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `startShareByLevel` | `0.5, 0.75, 1` | Share of the full ramp an ambush starts at, at levels 1, 2 and 3. |
-| `rampCap` | `6` | Most ramp stacks, as Predator Focus counts them. |
-| `perStackBonus` | `0.07` | Damage added per ramp stack, as a share of the hit. |
-| `decayMillis` | `3500` | Time without a hit on the target before the ramp lapses, in milliseconds. |
+| `startShareByLevel` | `0.5, 0.75, 1` | Share of Apex Predator's full ramp an ambush starts at, at levels 1, 2 and 3. |
 | `trailTicks` | `200` | How long the blood trail marks the target, in ticks. |
 
 ### Decoy Instinct

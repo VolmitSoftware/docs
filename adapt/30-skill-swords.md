@@ -65,6 +65,7 @@ Sword hits apply Poison at amplifier 2 for `50 * level` ticks. Poison-immune mob
 |-----|--------------|------------------|
 | `cooldown` | `5000` | Minimum milliseconds between poison applications. The effective cooldown is the larger of this and the level-scaled effect duration. |
 | `effectDuration` | `1000` | Milliseconds of effect duration granted per adaptation level. Drives the cooldown floor and the bleed visual length, and is what the menu duration line shows. |
+| `masterworkSpreadRadius` | `3` | Masterwork: blocks around a poisoned target's body that its poison passes to when it dies. |
 
 ### Bloody Blade (`sword-bloody-blade`)
 
@@ -140,6 +141,10 @@ Blocking a hit with a raised shield in either hand arms a riposte; the window st
 | `damageBonusBase` | `0.22` | Riposte bonus as a fraction of base damage, before level scaling. |
 | `damageBonusFactor` | `0.75` | Extra bonus fraction gained at max level. |
 | `xpPerBuffedDamage` | `1.8` | Skill XP per point of riposte damage dealt. |
+| `masterworkThrowSpeed` | `1.05` | Masterwork: speed the riposte throws the attacker back with. |
+| `masterworkThrowLift` | `0.35` | Masterwork: upward lift of the riposte throw. |
+| `masterworkSlowMillis` | `1500` | Masterwork: how long the riposted attacker is slowed, in milliseconds. |
+| `masterworkSlowAmplifier` | `1` | Masterwork: slowness amplifier on the riposted attacker; 0 is Slowness I. |
 
 ### Crimson Cyclone (`sword-crimson-cyclone`)
 
@@ -198,6 +203,10 @@ A sprinting sword attack lunges you forward and grants bonus entity reach for th
 | `maxSurge` | `1.1` | Hard cap on total horizontal lunge velocity. |
 | `cooldownMillis` | `350` | Minimum milliseconds between lunges. |
 | `xpPerLunge` | `6` | Skill XP per lunge. |
+| `masterworkAttackReach` | `3.0` | Masterwork: your normal attack reach in blocks; the swing lunge only fires on targets beyond it. |
+| `masterworkLungeBlocks` | `3.0` | Masterwork: extra blocks past your reach a sprinting swing lunges across. |
+| `masterworkSurgePerBlock` | `0.3` | Masterwork: lunge speed for each block between you and the target. |
+| `masterworkStopShort` | `1.5` | Masterwork: blocks short of the target the swing lunge aims to stop. |
 
 ### Blade Flow (`sword-blade-flow`)
 
@@ -248,7 +257,7 @@ While exactly one hostile mob or player is inside the engage radius, sword damag
 
 3 levels · 4 knowledge for level 1, 13 in all
 
-Sneak-right-click a grindstone with a sword in the main hand to apply an `ATTACK_DAMAGE` modifier on the `sharp` slot worth `3.0 * (amplifier + 1)` health; it is not the Sharpness enchantment and not the Strength potion, and the grindstone GUI does not open. The buff lasts 30 seconds at level 1 and 30 seconds longer per level, and gains one tier per level. Missing XP levels plays a fail effect and aborts, and a durability cost that would break the sword aborts with no effect.
+Sneak-right-click a grindstone with a sword in the main hand to add `3.0 * (amplifier + 1)` health of damage to your sword hits; axes and other weapons gain nothing. It is not the Sharpness enchantment and not the Strength potion, and the grindstone GUI does not open. The buff lasts 30 seconds at level 1 and 30 seconds longer per level, and gains one tier per level. Missing XP levels plays a fail effect and aborts, and a durability cost that would break the sword aborts with no effect.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -279,6 +288,7 @@ A kill with a sword in the main hand grants Absorption, and a later kill never r
 | `durationTicksBase` | `120` | Guard duration in ticks, before level scaling. Floored at 20 ticks. |
 | `durationTicksFactor` | `180` | Extra guard ticks gained at max level. |
 | `xpPerGuard` | `8` | Skill XP per guarded kill. |
+| `masterworkExtraTiers` | `2` | Masterwork: most absorption tiers that kills while the guard is still up stack above the normal tier. |
 
 ### Hamstring (`sword-hamstring`)
 
@@ -299,6 +309,9 @@ A sword hit slows a sprinting player or any other target at or above the flee sp
 | `durationTicksFactor` | `80` | Extra slow ticks gained at max level. |
 | `fleeSpeedThreshold` | `0.14` | Horizontal velocity at or above which a non-sprinting target counts as fleeing. |
 | `xpPerHamstring` | `5` | Skill XP per hamstring. |
+| `masterworkRootHits` | `3` | Masterwork: hamstrings on one target that root it in place. |
+| `masterworkRootTicks` | `20` | Masterwork: how long the root holds, in ticks. |
+| `masterworkRootAmplifier` | `6` | Masterwork: slowness amplifier of the root; 6 is Slowness VII. |
 
 ### Heirloom Edge (`sword-heirloom-edge`)
 
@@ -354,6 +367,8 @@ Written to `plugins/Adapt/skills/adapt/swords.toml` on first load.
 | `challengeSwordCritReward` | `500` | XP paid for `challenge_sword_crit_50`. The 500 tier pays triple. |
 | `challengeSwordHeavyReward` | `500` | XP paid for `challenge_sword_heavy_25`. The 250 tier pays triple. |
 | `killXp` | `40` | XP for killing a mob with a sword. |
+| `masterworkAttackSpeedSurge` | `9` | Masterwork: attack speed added, as a multiple of your base, after a sword kill until your next hit. |
+| `masterworkSurgeTicks` | `60` | Masterwork: most ticks the swing surge after a sword kill waits for your next hit. |
 
 ### Challenges
 

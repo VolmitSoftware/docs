@@ -469,7 +469,7 @@ Taming leading Enchanting makes the Runic Packmaster.
 
 First slot. No cooldown.
 
-Passive: when one of your pets kills a mob that wears or holds enchanted gear, the mob drops extra experience orbs for each enchantment on that gear. It may also drop an enchanted book with one of those enchantments.
+Passive: when one of your pets kills a mob that wears or holds enchanted gear, the mob drops extra experience orbs for each enchantment on that gear. It may also drop an enchanted book with one of those enchantments. Arcane Siphon itself does not run on your pets' kills of mobs.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -850,7 +850,7 @@ Passive: while you hold One Mind and Hellwalker, an idle wolf of yours wades int
 
 Third slot. No cooldown.
 
-Passive: wither skeletons your pets kill drop part of Wither King's harvest: extra bones and coal, and a chance at a skull. Works only while you hold Wither King.
+Passive: wither skeletons your pets kill drop part of Wither King's harvest: extra bones and coal, and a chance at a skull. Works only while you hold Wither King. Wither King itself does not pay for your pets' kills, so this share is all a pet kill drops.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1220,7 +1220,7 @@ Taming leading TragOul makes the Sanguine Packmaster.
 
 First slot. No cooldown.
 
-Passive: when one of your pets kills a mob, the body bursts in Plague Nova's blood nova (a blast that hurts hostile mobs around it) at part of its damage. The pet heals by part of the damage the blast deals. Works only while you hold Plague Nova.
+Passive: when one of your pets kills a mob, the body bursts in Plague Nova's blood nova (a blast that hurts hostile mobs around it) at part of its damage. The pet heals by part of the damage the blast deals. Works only while you hold Plague Nova; Plague Nova's own nova does not fire on your pets' kills.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1272,7 +1272,7 @@ Taming leading Unarmed makes the Iron-Fisted Packmaster.
 
 First slot. No cooldown.
 
-Passive: while you hold Unbroken Combo, your pets' bites may knock the held item out of a mob's hand. From level 2 each bite also slows the target, building up to a stronger Slowness, and from level 3 each pet's repeated bites on one target deal more damage with every bite.
+Passive: while you hold Unbroken Combo, your pets' bites may knock the held item out of a mob's hand; it drops only at that slot's own death drop chance. From level 2 each bite also slows the target, building up to a stronger Slowness, and from level 3 each pet's repeated bites on one target deal more damage with every bite.
 
 | Key | Default | What it does |
 |---|---|---|

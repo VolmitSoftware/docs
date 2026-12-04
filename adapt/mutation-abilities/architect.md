@@ -1171,13 +1171,15 @@ Passive: blocks you placed recently carry thorns. Once a second, every hostile m
 
 Second slot. No cooldown.
 
-Passive: while you sneak in midair with nothing under you, as when Skyhook's temporary floor (glass that forms under you while you sneak) has run out, bone blocks form under your feet instead. Every few bone blocks cost half a heart, and it stops when your health drops to a set number of hearts. The bone blocks stay.
+Passive: while you sneak in midair with nothing under you, as when Skyhook's temporary floor (glass that forms under you while you sneak) has run out, bone blocks form under your feet instead. Every few bone blocks cost half a heart, and it stops when your health drops to a set number of hearts or after `blocksPerWindow` blocks within `windowMillis`. The bone blocks stay.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `blocksPerHealthByLevel` | `4, 6, 8` | Bone blocks laid for each point of health at levels 1, 2 and 3. |
 | `stopHeartsByLevel` | `3, 2, 1` | Hearts left at which it stops at levels 1, 2 and 3. |
+| `blocksPerWindow` | `32` | Most bone blocks laid within one window. |
+| `windowMillis` | `300000` | Length of the bone block window, in milliseconds, counted from its first block. |
 
 ### Splintering Brick
 

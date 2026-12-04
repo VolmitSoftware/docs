@@ -238,4 +238,4 @@ A `MutationTool<D>` is a craftable item an upgrade or signature hands out, built
 
 Uninstalling the addon of either parent suspends the mutated line. The player's save keeps it, untouched; it counts toward nothing and is listed by `PlayerProfile.orphans()` ([Players and content](/adapt/48-api-players-content#orphaned-progress)). Installing the addon again resumes it.
 
-An admin splits a suspended line with `/adapt unmutate <player> <skill>`, which gives the parent that is still installed its line back, or through `PlayerProfile.unmutate`. `purgeOrphans(namespace)` and `/adapt orphans purge` split a suspended line first and then delete the missing parent's part.
+An admin splits a suspended line with `/adapt unmutate <skill> [player]`, which gives the parent that is still installed its line back, or through `PlayerProfile.unmutate`. `purgeOrphans(namespace)` and `/adapt orphans purge` split a suspended line first and then delete the missing parent's part.

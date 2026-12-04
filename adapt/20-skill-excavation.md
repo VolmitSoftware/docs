@@ -54,6 +54,8 @@ Starting to break any block, not only shovel blocks, adds a block-break speed mo
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `hasteDurationTicks` | `100` | Ticks the speed bonus lasts after a block break starts. Clamped to 40-600. |
+| `masterworkMaxStreakTiers` | `4` | Most extra haste tiers a masterworked unbroken dig adds, one per block dug in a row. |
+| `masterworkPauseMillis` | `1500` | Milliseconds without a dug block that end a masterworked dig streak. |
 
 ### Super-Seeing Spelunker (`excavation-spelunker`)
 
@@ -75,6 +77,9 @@ Sneak with glow berries in the main hand and one ore block in the off hand to ou
 | `maxHighlights` | `16` | Ore markers one scan may create. Clamped to 16. |
 | `highlightDurationTicks` | `100` | Ticks a marker stays visible. Clamped to 20-600. |
 | `displayViewRange` | `1.0` | Client render distance multiplier for markers. Clamped to 0.5-2.0. |
+| `masterworkCooldown` | `3.0` | Seconds between Spelunker scans while the skill is masterworked. |
+| `masterworkScanRadius` | `48` | Scan radius in blocks while the skill is masterworked, capped at 64. |
+| `masterworkMaxHighlights` | `32` | Maximum ore markers one scan creates while the skill is masterworked, capped at 32. |
 
 ### OMNI - T.O.O.L. (`excavation-omnitool`)
 
@@ -94,6 +99,7 @@ Sneak-drop the combined tool to separate its components, preserving their names,
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `startingSlots` | `1` | Component slots granted before adaptation levels are added. |
+| `masterworkSlots` | `5` | Tools an omni-tool can hold at any level while the skill is masterworked. |
 
 ### Shovel Drop to Inventory (`excavation-drop-to-inventory`)
 
@@ -130,6 +136,7 @@ Breaking a block while holding an item whose name ends in `_SHOVEL` or `_PICKAXE
 | `cooldownMillisFactor` | `1850` | Milliseconds removed from that cooldown at full level. |
 | `xpPerPing` | `8` | Flat Excavation skill XP per successful ping. |
 | `targetValueXpMultiplier` | `0.5` | Extra skill XP per point of the revealed ore's material value. |
+| `masterworkOresPerPing` | `3` | Nearest ores one ping lights while the skill is masterworked, capped at 8. |
 
 ### Tunneler (`excavation-tunneler`)
 
@@ -151,6 +158,7 @@ Supported blocks include clay, dirt, coarse dirt, rooted dirt, farmland, grass b
 | `bonusBlocksMax` | `8` | Bonus blocks broken at full level. Hard-capped at 8. |
 | `durabilityCostPerBonusBlock` | `1` | Durability points spent per bonus block. |
 | `xpPerBonusBlock` | `1.5` | Excavation skill XP per bonus block broken. |
+| `masterworkBonusBlocksMax` | `24` | Bonus blocks at maximum level while the skill is masterworked, carving up to a 5 by 5 face. |
 
 ### Treasure Hunter (`excavation-treasure-hunter`)
 
@@ -188,6 +196,12 @@ Only `FALL` damage is reduced, by `min(maxReduction, reductionBase + levelPercen
 | `reductionFactor` | `0.85` | Extra fraction removed at full level, 0-1. |
 | `maxReduction` | `1.0` | Hard ceiling on the removed fraction, 0-1. |
 | `xpPerDamagePrevented` | `3.0` | Excavation skill XP per half-heart of damage prevented. |
+| `masterworkHeaveMinPrevented` | `4.0` | Fall damage a masterworked landing must cushion before it heaves nearby hostile mobs. |
+| `masterworkHeaveRadius` | `4.0` | Radius in blocks of the masterworked landing heave. |
+| `masterworkHeaveDamageShare` | `0.5` | Share of the cushioned fall damage the heave deals to each hostile mob. |
+| `masterworkHeaveForce` | `0.9` | Horizontal push of the masterworked landing heave. |
+| `masterworkHeaveLift` | `0.35` | Upward lift of the masterworked landing heave. |
+| `masterworkHeaveSlowTicks` | `60` | Ticks of Slowness the masterworked landing heave leaves on mobs it hits. |
 
 ### Earth Mover (`excavation-earth-mover`)
 
@@ -222,6 +236,7 @@ Sneak-right-click with a shovel, in air or on a block, to damage hostile mobs, l
 | `maxCandidatesPerActivation` | `16` | Mobs inspected per wave. Clamped to 32. |
 | `maxAffectedPerActivation` | `12` | Mobs launched per wave. Clamped to 16. |
 | `maxTargetFxPerActivation` | `8` | Launched mobs that get their own particle burst. Clamped to 12. |
+| `masterworkClodCooldownCutMillis` | `2000` | Milliseconds each Clod Hurler clod that hits a mob takes off the wave's cooldown while the skill is masterworked. |
 
 ### Burrow (`excavation-burrow`)
 
@@ -245,6 +260,8 @@ Sneak-right-click a Tunneler shovel-friendly block with a shovel to dig `max(2, 
 | `cooldownMillisBase` | `14000` | Milliseconds between burrows at level 0 progress. |
 | `cooldownMillisFactor` | `7000` | Milliseconds removed from that cooldown at full level. |
 | `xpPerBlock` | `2` | Excavation skill XP per block dug. |
+| `masterworkSpringWindowMillis` | `5000` | Milliseconds after a masterworked burrow finishes that a jump at its floor still springs you to the top. |
+| `masterworkSpringCushionMillis` | `5000` | Milliseconds after a masterworked shaft spring that a fall is cushioned. |
 
 ### Grave Digger (`excavation-grave-digger`)
 
@@ -269,6 +286,8 @@ Digging `DIRT`, `GRASS_BLOCK`, `COARSE_DIRT`, `ROOTED_DIRT`, `PODZOL`, `MYCELIUM
 | `lootTable` | `["BONE:40:1:2", "BONE_MEAL:25:2:4", "ROTTEN_FLESH:20:1:2", "BONE_BLOCK:6:1:1", "SKELETON_SKULL:2:1:1"]` | Weighted drops as `MATERIAL:weight:min:max`. |
 | `xpPerLoot` | `8` | Excavation skill XP per loot drop. |
 | `xpPerGrave` | `35` | Excavation skill XP per disturbed grave. |
+| `masterworkExtraDazeTicks` | `60` | Extra ticks a grave mob stays dazed after rising while the skill is masterworked. |
+| `masterworkSlownessAmplifier` | `1` | Slowness amplifier a grave mob rises with while the skill is masterworked. |
 
 ### Mudlark (`excavation-mudlark`)
 
@@ -340,13 +359,13 @@ Personal controls: Throw when (always, sneak to activate, or sneak to suppress).
 | `maxDamage` | `14` | Most damage one throw deals. |
 | `sweetSpotBlocks` | `8` | Flight distance at which damage peaks. |
 | `closeFactor` | `0.6` | Share of full damage at point blank. |
-| `cooldownMillisAtLevelOne` | `2000` | Milliseconds between throws at level 1. |
-| `cooldownMillisAtTopLevel` | `500` | Milliseconds between throws at the top level; levels between are linear. |
 | `throwSpeed` | `1.1` | Blocks per tick before the arc. Sets the flight time. |
 | `flightGraceTicks` | `20` | Extra ticks a miss may fly before it returns on its own. |
 | `returnTicks` | `7` | Ticks the drop takes to fly back after landing. |
 | `maxInFlight` | `64` | Most flung blocks in the air on the server. |
 | `xpPerHit` | `4` | Excavation skill XP per hit on a natural mob. |
+| `masterworkBounceRange` | `6` | Blocks around a hit mob a masterworked clod looks for another hostile to bounce onto. |
+| `masterworkBounceShare` | `0.5` | Share of the clod's damage its masterworked bounce deals to the second mob. |
 
 ## Reference
 
@@ -388,6 +407,7 @@ Written to `plugins/Adapt/skills/adapt/excavation.toml` on first load.
 | `toolTagRule` | `true` | Counts items in `minecraft:shovels`, `forge:tools/shovels`, `c:shovels` or `fabric:shovels` as a shovel. |
 | `toolCapabilityRule` | `true` | Counts items the mod loader says dig as a shovel. |
 | `toolBehaviourRule` | `true` | Counts items that are the correct tool for dirt as a shovel, and pays for Excavation work broken with its correct tool. |
+| `masterworkSprintSpeedTicks` | `30` | Ticks of Speed a masterworked sprinting shovel dig in front of you gives to keep the run going. |
 
 ### Shared knobs
 

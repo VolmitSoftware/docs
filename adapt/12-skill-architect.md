@@ -32,6 +32,10 @@ Breaking a block whose material name contains `GLASS`, except `TINTED_GLASS`, wi
 
 Personal controls: Glass selection (All eligible glass/Clear glass and panes/Stained glass and panes).
 
+| Key | Code default | What it does |
+|-----|--------------|--------------|
+| `masterworkChainBlocks` | `8` | Most joined glass blocks of the same type a masterworked lift takes with the one lifted. |
+
 ### Magic Foundation (`architect-foundation`)
 
 <div class="adapt-demo">
@@ -70,6 +74,7 @@ Personal controls: Building control (Sneak to build/All eligible placements); Pl
 | `maxBlocks` | `20` | Most blocks one wand placement will fill. |
 | `useDisplayEntities` | `true` | Draws the preview with owner-only block displays instead of particles. |
 | `displayEntityViewRange` | `0.75` | View range applied to those preview display entities. |
+| `masterworkAimReach` | `12` | How far a masterworked wand aims at a face, in blocks. |
 
 ### Redstone Remote (`architect-wireless-redstone`)
 
@@ -105,6 +110,7 @@ Personal controls: Upward travel (on/off); Downward travel (on/off); Require sne
 |-----|--------------|--------------|
 | `baseDistance` | `32` | Maximum vertical distance in blocks a linked elevator pair can span, before level and multiplier scaling. |
 | `multiplier` | `1` | Extra scaling on that distance. Multiplied by the adaptation level. |
+| `masterworkDistance` | `96` | How far above or below a masterworked player's new Elevator links to another, in blocks. |
 
 ### Smart Shape (`architect-smart-shape`)
 
@@ -123,6 +129,7 @@ Personal controls: Block families (All eligible orientations/Facing blocks/Signs
 |-----|--------------|--------------|
 | `minXpPerRotate` | `0.4` | Floor on the skill XP paid for one rotation. |
 | `xpPerOrientationOption` | `0.16` | Skill XP paid per orientation the block could take, so richer block states pay more. |
+| `masterworkRunBlocks` | `16` | Most joined blocks in the same state a masterworked turn takes with the one turned. |
 
 ### Scaffolder (`architect-scaffolder`)
 
@@ -228,6 +235,7 @@ Personal controls: Guide color (Shape color/Aqua/Gold/Purple); Guide density (fu
 | `maxGuideBlocks` | `96` | Block-display markers one guide may use. Guides that need more are refused. |
 | `renderRangeBlocks` | `64` | Furthest distance in blocks at which a held wand still draws its guide. |
 | `xpPerGuide` | `3` | Skill XP paid whenever a complete guide is drafted or extended. |
+| `masterworkClickReach` | `48` | How far a masterworked Chalk Wand or Measuring Tape picks a block when the air is clicked, in blocks. |
 
 ### Mason's Eraser (`architect-demolition`)
 
@@ -248,6 +256,7 @@ Personal controls: Require sneaking (on/off); Block selection (All eligible bloc
 | `maxWindowSeconds` | `60` | Seconds a placement stays erasable at max level. |
 | `maxTrackedPerPlayer` | `64` | Recent placements tracked per player. The oldest are dropped past this. |
 | `xpPerDemolish` | `1` | Skill XP paid per erased block. |
+| `masterworkChainBlocks` | `16` | Most touching fresh placements of the same block a masterworked erase takes with the one erased. |
 
 ### Stonecutter Savant (`architect-stonecutter-savant`)
 
@@ -325,9 +334,9 @@ Personal controls: Throw at aimed targets (on/off).
 
 3 levels · 6 knowledge for level 1, 20 in all
 
-Modded servers only. Turn your own gravity onto a wall or the ceiling. Level 1 turns onto a wall ahead, behind, left or right when its face is within `wallReach` blocks in the new down direction. Level 2 adds the flip onto the ceiling and reaches `flipReach` blocks. Level 3 adds Face Pick, which turns onto the face you look at up to `facePickRange` blocks away, and turns need no nearby face.
+Modded servers only. Turn your own gravity onto a wall or the ceiling with Shift+Up, Shift+Down, Shift+Left and Shift+Right, which turn onto the wall ahead, behind, left or right. Two turns the same way reach the ceiling. Level 1 needs the face within `wallReach` blocks in the new down direction, level 2 within `wallReachLevel2` blocks, and level 3 needs no nearby face.
 
-Step back undoes the last turn and home returns to world gravity at any level. The default keys are Shift+Up, Shift+Down, Shift+Left and Shift+Right for the four turns. Flip, home, step back and Face Pick have no default key; bind them in the controls menu.
+The turn toward the world floor returns you to world gravity at any level and needs no face. From the ceiling, turn onto a wall first.
 
 Time off world gravity is limited to 20 seconds at level 1 and 45 at level 2, with no limit at level 3. The budget refills while you stand in world gravity, a warning plays with `warningSeconds` left, and an empty budget sends you home. Each shift costs `exhaustionPerShift` hunger exhaustion. You are also sent home when you fall `noFloorBlocks` blocks with nothing to land on, go `buildLimitMargin` blocks past the build limits, leave the world border, mount something, sleep, change worlds, die, or enter a world or region where the adaptation is not allowed. After returning, the next shift waits `cooldownMillis`. The first landing after a shift ignores 6, 12 or 24 blocks of fall by level.
 
@@ -341,8 +350,7 @@ Time off world gravity is limited to 20 seconds at level 1 and 45 at level 2, wi
 | `exhaustionPerShift` | `1.5` | Hunger exhaustion added by each shift. |
 | `cooldownMillis` | `3000` | Milliseconds before the next shift after returning to world gravity. |
 | `wallReach` | `3` | Blocks to the face a level 1 turn needs in the new down direction. |
-| `flipReach` | `8` | Blocks to the face a level 2 turn or flip needs in the new down direction. |
-| `facePickRange` | `16` | Blocks Face Pick reaches at level 3. |
+| `wallReachLevel2` | `8` | Blocks to the face a level 2 turn needs in the new down direction. |
 | `graceBlocksLevel1` | `6` | Fall distance in blocks ignored on the first landing after a shift at level 1. |
 | `graceBlocksLevel2` | `12` | Fall distance ignored at level 2. |
 | `graceBlocksLevel3` | `24` | Fall distance ignored at level 3. |
@@ -367,6 +375,7 @@ Written to `plugins/Adapt/skills/adapt/architect.toml` on first load.
 | `challengePlace1kReward` | `1750` | Skill XP paid for every Architect challenge. The larger tier of the demolish, value-placed, demolish-value, and high-build pairs pays double this. |
 | `xpValueMultiplier` | `1.5` | Multiplier applied to a placed block's value before it is added to `blocks.placed.value` and folded into the XP payout. |
 | `xpBase` | `3` | Flat skill XP added to the scaled block value before integrity and adjacency multipliers. |
+| `masterworkPlaceReach` | `10` | Farthest a masterworked Architect places the held block by right-clicking the air, in blocks. |
 
 ### Challenges
 

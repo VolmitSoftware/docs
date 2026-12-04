@@ -37,13 +37,15 @@ Commands name skills and adaptations by id: `swords`, `rift`, `herbalism/luck`, 
 | `/adapt claim-skill <skill> <level> [player]` | `adapt.determine` | Set a skill to level 0–100 |
 | `/adapt claim-adaptation <adaptation> <level> [force=false] [player]` | `adapt.determine` | Set an adaptation level |
 | `/adapt mutate [lead] [partner]` | `adapt.mutate` | Merge two of your skills into a mutated skill. See [Mutations](/adapt/35-mutations) |
-| `/adapt unmutate <player> <skill>` | `adapt.mutate.reset` | Remove one of a player's mutations; both parent skills come back. `skill` is the mutated skill, its lead or its partner. See [Mutations](/adapt/35-mutations#undoing-a-mutation) |
-| `/adapt mutation-reset [player]` | `adapt.mutate.reset` | Remove all of a player's mutations, each as `unmutate` does |
+| `/adapt unmutate <skill> [player]` | `adapt.mutate.reset` | Remove one of a player's mutations; both parent skills come back. `skill` is the mutated skill, its lead or its partner, or `all` for every mutation. `player` defaults to you. See [Mutations](/adapt/35-mutations#undoing-a-mutation) |
+| `/adapt masterwork [skill] [player]` | `adapt.masterwork` | Masterwork one of your skills; players cannot undo it. Without `skill`, lists your skills and where each stands. Naming another player needs `adapt.masterwork.reset`. See [Masterwork](/adapt/02-concepts#masterwork) |
+| `/adapt masterwork preview <skill> [player]` | `adapt.masterwork.reset` | Play a skill's masterwork ceremony, title and toast without masterworking it or announcing it |
+| `/adapt unmasterwork <skill> [player]` | `adapt.masterwork.reset` | Remove a masterwork, or every masterwork with `all`. `player` defaults to you |
 | `/adapt pack offer` | `adapt.pack` | Send yourself the Adapt resource pack again. Not on Fabric, Forge, or NeoForge for 1.20.1 or 1.21.1. See [Book menus](/adapt/54-book-menus) |
 
 Boosts stack. The final XP multiplier is limited to `0.01`–`1000`.
 
-`force=true` on `claim-adaptation` skips power, knowledge, and permanence checks but never prerequisites: a level whose `requires` entries the player has not met is always refused. Lowering an adaptation that another learned adaptation requires is refused unless `force=true`; a forced change also removes the adaptations whose requirement it breaks, then any that required those.
+`force=true` on `claim-adaptation` skips power, knowledge, and permanence checks but never prerequisites: a level whose `requires` entries the player has not met is always refused. Levels given with `force=true`, or learned in debug mode, cost nothing and refund nothing when the player unlearns them later; that survives restarts. Lowering an adaptation that another learned adaptation requires is refused unless `force=true`; a forced change also removes the adaptations whose requirement it breaks, then any that required those.
 
 ## Clearing data
 
@@ -73,7 +75,7 @@ Progress a player saved in an addon's content stays in their save when the addon
 
 These commands require `adapt.orphans` (default `op`) and run from a player or the console. Without `player` they act on every online player.
 
-`refund` returns exactly the knowledge the player paid for each adaptation; levels a region grant gave return nothing. It leaves whole orphaned skill lines for `purge`. `purge` splits a mutation with a missing parent before deleting it.
+`refund` returns exactly the knowledge the player paid for each adaptation; levels a region grant or a forced grant gave return nothing. It leaves whole orphaned skill lines for `purge`. `purge` splits a mutation with a missing parent before deleting it.
 {.is-warning}
 
 ## Configuration
@@ -127,7 +129,7 @@ Items that only exist for something in a world are not given: Dormant Golems and
 
 ## Permissions
 
-Most command permissions default to operators. `adapt.effects`, `adapt.theme`, `adapt.mutate`, `adapt.pack`, `adapt.language.self`, and `volmit.language.self` are available to players by default.
+Most command permissions default to operators. `adapt.effects`, `adapt.theme`, `adapt.mutate`, `adapt.masterwork`, `adapt.pack`, `adapt.language.self`, and `volmit.language.self` are available to players by default.
 
 | Permission | Purpose |
 |---|---|
@@ -143,7 +145,9 @@ Most command permissions default to operators. `adapt.effects`, `adapt.theme`, `
 | `adapt.mutate` | Merge your own skills |
 | `adapt.pack` | Ask for the Adapt resource pack |
 | `adapt.pack.optional` | Get the Adapt resource pack as optional while `pack.required` is on; default `false` |
-| `adapt.mutate.reset` | Remove a player's mutations with `unmutate` or `mutation-reset`; default `op` |
+| `adapt.mutate.reset` | Remove a player's mutations with `unmutate`; default `op` |
+| `adapt.masterwork` | Masterwork your own skills |
+| `adapt.masterwork.reset` | Remove anyone's masterworks, masterwork skills for another player, and preview the ceremony; default `op` |
 | `adapt.clear` | Clear or reset profiles |
 | `adapt.orphans` | List, refund, and delete progress of missing addons; default `op` |
 | `adapt.golemancy.admin` | List, release, and wake other players' golems, and manage node returns; node returns also require operator status |

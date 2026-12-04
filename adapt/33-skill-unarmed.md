@@ -55,6 +55,7 @@ A sprinting punch with the main hand exactly `AIR` adds `baseDamage + levelPerce
 |-----|--------------|------------------|
 | `baseDamage` | `0.2` | Share of your fist added at level percent 0. |
 | `damageFactor` | `0.55` | Extra fraction at full level percent. |
+| `masterworkShieldLockTicks` | `40` | Ticks a masterworked sprint punch keeps a blocking player's shield down. |
 
 ### Unarmed Power (`unarmed-power`)
 
@@ -70,6 +71,7 @@ While neither hand holds a melee tool, attack damage gains a `MULTIPLY_SCALAR_1`
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `damageFactor` | `2.57` | Attack-damage multiplier reached at full level percent. |
+| `masterworkAttackSpeedBonus` | `0.25` | Attack speed multiplier a masterworked player gains bare-handed; 0.25 recharges punches 25% faster. |
 
 ### Glass Cannon (`unarmed-glass-cannon`)
 
@@ -87,6 +89,10 @@ With no armor, your fist becomes `fist * (maxDamageFactor + level * maxDamagePer
 | `perLevelBonusMultiplier` | `0.25` | Flat health points of bonus damage per learned level, added in both branches. |
 | `maxDamageFactor` | `2.0` | Damage multiplier at zero armor before the per-level term. |
 | `maxDamagePerLevelMultiplier` | `0.15` | Extra zero-armor multiplier per learned level. |
+| `masterworkShatterRange` | `3.5` | Radius in blocks of the masterwork shatter around an armorless kill. |
+| `masterworkShatterForce` | `0.8` | Knockback of the masterwork shatter. |
+| `masterworkShatterUpwardForce` | `0.3` | Upward part of the masterwork shatter knockback. |
+| `masterworkShatterMaxTargets` | `8` | Most enemies one masterwork shatter hits. |
 
 ### Battering Charge (`unarmed-battering-charge`)
 
@@ -97,7 +103,7 @@ With no armor, your fist becomes `fist * (maxDamageFactor + level * maxDamagePer
 
 5 levels · 4 knowledge
 
-A sprinting hit with empty hands, or with a shield in either hand, adds flat damage and knockback along your look; the movement sample must be under 750 ms old, so a sprint flag while standing still does not count. A shield shows the cooldown on that item, fists use an internal cooldown, and riding disables the charge.
+A sprinting hit with empty hands, or with a shield in either hand, adds flat damage and knockback along your look; the movement sample must be under 750 ms old, so a sprint flag while standing still does not count. A shield shows the cooldown on that item, fists use an internal cooldown, and riding disables the charge. With the Adapt client mod and arming turned on, each arming also readies one lunge dash: the next sprinting attack within three seconds spends it.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -142,7 +148,7 @@ Only the main hand is checked: consecutive punches add stacks of bonus damage, a
 
 5 levels · 5 knowledge, then 4 per level
 
-A bare-hand hit can knock the target's main-hand item to the ground, or an off-hand shield if the main hand is empty. Players never lose armor, and skeletal servants are never disarmed.
+A bare-hand hit can knock the target's main-hand item away, or an off-hand shield if the main hand is empty. A player's item always drops. A mob's item drops only at that slot's own death drop chance and is otherwise lost, so a disarm never yields more than a kill. Players never lose armor, and skeletal servants are never disarmed.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -174,6 +180,7 @@ Bare-hand hits apply Slowness, and Weakness once it is unlocked, raising the cur
 | `maxWeaknessAmplifier` | `1` | Highest Weakness amplifier once unlocked. |
 | `weaknessDurationTicks` | `50` | Ticks of Weakness applied per strike. |
 | `xpPerStrike` | `3.1` | Unarmed XP per strike. |
+| `masterworkSpreadRadius` | `4` | Radius in blocks a masterworked pressured victim's effects jump to the nearest enemy. |
 
 ### Shockwave Clap (`unarmed-shockwave-clap`)
 
@@ -202,6 +209,7 @@ With both hands free of tools, sneak and left-click air or a block to shove enti
 | `maxCandidatesPerActivation` | `16` | Nearby living entities inspected per clap, hard-capped at 32. |
 | `maxAffectedPerActivation` | `12` | Targets knocked back per clap, hard-capped at 16 and by the candidate limit. |
 | `maxTargetFxPerActivation` | `8` | Knocked-back targets that get their own cloud particles, hard-capped at 12. |
+| `masterworkDamage` | `2` | Damage a masterworked clap deals to every enemy it pushes. |
 
 ### Iron Fists (`unarmed-iron-fists`)
 
@@ -248,6 +256,11 @@ With both hands free of tools, sneak-punch to grab a target, then punch again or
 | `xpPerHurl` | `32` | Unarmed XP per throw. |
 | `maxHoldMassBase` | `40` | On modded servers: heaviest creature a hold can lift at level 1. |
 | `maxHoldMassFactor` | `80` | On modded servers: holdable mass added at max level. |
+| `masterworkLandingRange` | `2.5` | Radius in blocks of the masterwork shockwave where a hurled creature lands. |
+| `masterworkLandingForce` | `0.7` | Knockback of the masterwork landing shockwave. |
+| `masterworkLandingUpwardForce` | `0.3` | Upward part of the masterwork landing shockwave knockback. |
+| `masterworkLandingMaxTargets` | `8` | Most enemies one masterwork landing shockwave pushes. |
+| `masterworkMaxFlightTicks` | `60` | Longest a masterwork hurl is followed for its landing, in ticks. |
 
 ### Second Wind (`unarmed-second-wind`)
 
@@ -290,6 +303,8 @@ With both hands completely empty, after the combat lockout, sneak and stand stil
 | `combatLockoutMillis` | `8000` | Milliseconds after any combat before meditation can resume. |
 | `stationaryEpsilonSquared` | `0.01` | Squared blocks of drift per pulse still treated as standing still. |
 | `xpPerPulse` | `1.2` | Silent Unarmed XP per pulse. |
+| `masterworkCombatLockoutMillis` | `2000` | Milliseconds after combat before a masterworked player's meditation can resume. |
+| `masterworkStationaryEpsilonSquared` | `0.04` | Maximum squared movement distance still considered stationary for a masterworked player. |
 
 ## Reference
 
@@ -312,6 +327,8 @@ Written to `plugins/Adapt/skills/adapt/unarmed.toml` on first load.
 | `challengeUnarmedKillsReward` | `750` | Knowledge paid by the kill challenges. |
 | `challengeUnarmedCritReward` | `750` | Knowledge paid by the falling-hit challenges. |
 | `challengeUnarmedHeavyReward` | `750` | Knowledge paid by the heavy-hit challenges. |
+| `masterworkPerkMinStacks` | `3` | Combo Chain stacks a masterworked player needs for hits to stop knocking them back. |
+| `masterworkPerkTicks` | `10` | Ticks the masterwork knockback immunity lasts after each hit taken. |
 
 ### Challenges
 

@@ -55,6 +55,9 @@ A right-click on a vanilla ore with a main-hand pickaxe that has neither Silk To
 | `breakChance` | `0.25` | Chance the chiselled block breaks normally, 0-1. Level does not change it. |
 | `damagePerBlockBase` | `1` | Durability charged on every chisel. |
 | `damageFactorInverseMultiplier` | `2` | Extra durability charged at level 1, falling to 0 at max level. |
+| `masterworkVeinGlowTicks` | `300` | Ticks the rest of a vein glows after a masterworked chisel tap reads it. |
+| `masterworkVeinMaxBlocks` | `32` | Most vein blocks a masterworked chisel tap reads, not counting the tapped ore. |
+| `masterworkVeinRadius` | `8` | Farthest a read vein block may be from the tapped ore, in blocks. |
 
 ### Veinminer (`pickaxe-veinminer`)
 
@@ -71,6 +74,8 @@ Sneak-breaking ore, obsidian, or ancient debris with a pickaxe also breaks conne
 |-----|--------------|------------------|
 | `baseRange` | `2` | Blocks added to the vein search radius. Radius is level plus this value. |
 | `maxBlocks` | `64` | Cap on blocks collected by one vein, counting the block you broke. |
+| `masterworkNextVeinRadius` | `6` | Blocks around a finished masterworked vein searched for the next vein of the same ore. |
+| `masterworkNextVeinGlowTicks` | `100` | Ticks the next vein glows after a masterworked vein finishes. |
 
 ### Autosmelt (`pickaxe-autosmelt`)
 
@@ -198,6 +203,7 @@ A durability hit that would break the pickaxe stops at 1 remaining durability, i
 |-----|--------------|------------------|
 | `ignoreChancePerLevel` | `0.04` | Chance per level to cancel a durability hit outright, 0-1. |
 | `maxIgnoreChance` | `0.25` | Cap on the ignore chance, 0-1. |
+| `masterworkSpareMinimumDurability` | `10` | Durability a spare pickaxe needs left to swap into a masterworked hand the pact just held. |
 
 ### Repair Rhythm (`pickaxe-repair-rhythm`)
 
@@ -314,6 +320,7 @@ Written to `plugins/Adapt/skills/adapt/pickaxe.toml` on first load.
 | `toolTagRule` | `true` | Counts items in `minecraft:pickaxes`, `forge:tools/pickaxes`, `c:pickaxes` or `fabric:pickaxes` as a pickaxe. |
 | `toolCapabilityRule` | `true` | Counts items the mod loader says dig as a pickaxe. |
 | `toolBehaviourRule` | `true` | Counts items that are the correct tool for stone as a pickaxe, and pays for Pickaxes work broken with its correct tool. |
+| `masterworkReach` | `1.5` | Blocks of extra reach a masterworked player gets while holding a pickaxe. |
 
 ### Challenges
 

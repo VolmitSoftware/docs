@@ -38,8 +38,10 @@ Adapt has 24 skills. Each page lists XP sources, adaptations, and the keys in `s
 | [Unarmed](/adapt/33-skill-unarmed) | Fighting without a melee weapon | Punch damage, charges, combos, disarms, grapples, and meditation |
 {.dense}
 
-330 adaptation types are declared. `axe-iris-feller` registers only when the Iris tree-feller service is available.
+335 adaptation types are declared. `axe-iris-feller` registers only when the Iris tree-feller service is available.
 
 Merging two skills unlocks upgraded adaptations: [Mutations](/adapt/35-mutations).
+
+A skill can instead be masterworked for a perk and stronger adaptations: [Masterwork](/adapt/02-concepts#masterwork).
 
 Progression rules: [Concepts](/adapt/02-concepts).

@@ -30,6 +30,7 @@ Passive oxygen bonus is `level * airPerLevelTics / 75`, clamped to 1, and 1 is a
 |-----|--------------|------------------|
 | `airPerLevelTics` | `19` | Air ticks saved per level out of a 75 tick drowning pulse. The resulting fraction becomes the oxygen bonus attribute. |
 | `nightVisionFromLevel` | `2` | First level that also gives Night Vision while in water. `0` gives it at every level. |
+| `masterworkNightVisionLingerTicks` | `600` | With Seaborne masterworked, ticks Night Vision stays after you surface; 20 ticks are one second. |
 
 ### Dolphin's Grace (`seaborne-speed`)
 
@@ -137,6 +138,7 @@ Personal controls: Sneak trigger (on/off); Attack trigger (on/off); Sneak requir
 | `replaceVerticalMomentum` | `false` | True replaces current vertical velocity with `verticalMomentum` instead of adding it. |
 | `preserveSwimmingAfterDash` | `true` | Re-applies the swimming pose after a dash when the player was swimming and is still in water. |
 | `dashTicks` | `6` | On modded servers: ticks a dash takes to cover its distance. |
+| `masterworkGraceTicks` | `60` | With Seaborne masterworked, ticks of Dolphin's Grace each surge gives you; 20 ticks are one second. |
 
 ### Tidal Ward (`seaborne-pressure-diver`)
 
@@ -351,6 +353,7 @@ Each strike is a real lightning bolt on the target, seen and heard like weather 
 | `targetMemoryMillis` | `20000` | Time a target is remembered after the last hit; after that the next hit counts as the first again. |
 | `xpPerStrike` | `4` | Skill XP per strike on a natural mob. |
 | `strikePlayers` | `false` | Whether strikes land on other players where PvP is allowed. |
+| `masterworkArcRadius` | `4` | With Seaborne masterworked, how far a strike arcs to a second hostile, in blocks. |
 
 ### Rain-Fed (`seaborne-rain-fed`)
 
@@ -417,6 +420,7 @@ Written to `plugins/Adapt/skills/adapt/seaborne.toml` on first load.
 | `seaCreatureMaxHealthXpMultiplier` | `5.0` | Extra sea creature kill XP per point of the victim's maximum health. |
 | `waterBreathingSwimXpBonusMultiplier` | `1.0` | Extra passive swim XP multiplier while moving in water with Water Breathing or Conduit Power. `1.0` doubles the award, `0` disables the bonus. |
 | `treasureCaughtXp` | `250` | XP for reeling in treasure: enchanted books, name tags, nautilus shells, saddles, or an enchanted bow or rod. |
+| `masterworkWetLingerMillis` | `8000` | Time a player with Seaborne masterworked still counts as wet after leaving water or rain, in milliseconds. |
 
 ### Challenges
 

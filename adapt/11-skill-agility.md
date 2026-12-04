@@ -40,6 +40,7 @@ Personal controls: Maximum speed (full/half/quarter).
 | `walkSpeedLerpPerTick` | `0.45` | How quickly the applied modifier eases toward its target each tick, 0-1. |
 | `maxWalkSpeed` | `0.35` | Walk-speed ceiling measured against the 0.2 vanilla base. The relative bonus is capped at maxWalkSpeed / 0.2 - 1. |
 | `movementVelocityThreshold` | `0.015` | Minimum horizontal speed before top-speed ticks count toward the milestone stat. |
+| `masterworkSneakCarryMillis` | `1500` | Milliseconds a masterworked run keeps its built-up speed after a sneak press drops the sprint. |
 
 ### Wall Jump (`agility-wall-jump`)
 
@@ -81,6 +82,7 @@ Personal controls: Jump control (Sneak and jump/Every jump); Jump height (full/h
 |-----|--------------|--------------|
 | `minimumJumpHeight` | `1.5` | Jump apex in blocks at level 1. Values below the vanilla jump height are clamped up. |
 | `maximumJumpHeight` | `3.75` | Jump apex in blocks at the configured maximum level, three times the vanilla jump. |
+| `masterworkLandingGraceMillis` | `5000` | Milliseconds after a masterworked Super Jump within which its landing takes no fall damage. |
 
 ### Armor-Up (`agility-armor-up`)
 
@@ -333,6 +335,7 @@ Written to `plugins/Adapt/skills/adapt/agility.toml` on first load.
 | `jumpXpPassive` | `0.3` | Skill XP per pulse while moving upward off the ground, scaled by elapsed time. |
 | `climbXpPassive` | `0.8` | Skill XP per pulse while climbing, scaled by elapsed time. |
 | `moveXpPassive` | `0.15` | Skill XP per eligible block travelled on foot, paid once per pulse. |
+| `masterworkAirJumpHeight` | `1.25` | Apex in blocks of the masterwork air jump, measured from where it is pressed. |
 
 ### Challenges
 

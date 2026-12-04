@@ -318,7 +318,7 @@ Craft a Clockwork Edge sword or axe. While you have Frozen Moment, its hits on m
 
 Third slot. No cooldown.
 
-Passive: when you take a craft from the same recipe as your last one within a few seconds, some of the materials it used come back to your inventory. Each repeat restarts the timer, and only recipes made from several different materials count.
+Passive: when you take a craft from the same recipe as your last one within a few seconds, some of the materials it used come back to your inventory. Each repeat restarts the timer, and only recipes made from several different materials count. Rare materials such as nether stars and smithing templates come back only at `rareRefundChance`; otherwise a common material comes back in their place.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -326,6 +326,8 @@ Passive: when you take a craft from the same recipe as your last one within a fe
 | `refundByLevel` | `1, 1, 2` | Ingredients handed back per repeat at levels 1, 2 and 3. |
 | `windowMillisByLevel` | `10000, 20000, 30000` | How long a craft is remembered at levels 1, 2 and 3, in milliseconds. |
 | `minimumMaterials` | `3` | Different materials a recipe needs before repeats refund, as Thrifty Hands asks. |
+| `rareIngredients` | smithing templates, `nether_star`, netherite, `heart_of_the_sea`, `heavy_core`, `echo_shard`, `totem_of_undying`, `elytra` and other rare items | Ingredients refunded only rarely. Item ids; a leading `*` matches any id ending with the rest, as in `*_smithing_template`. |
+| `rareRefundChance` | `0.02` | Chance a refund that lands on a rare ingredient hands it back; otherwise a common ingredient comes back instead. |
 
 ## Discovery
 
@@ -1023,7 +1025,7 @@ Passive: a sword you craft that comes out with Grand Artisan's Masterwork bonus 
 
 Second slot. Cooldown: 1 min.
 
-Sneak and right-click with a sword while holding a grindstone in your off hand to get Whetstone Ritual's sharpening (bonus attack damage for a while) without placing the grindstone. It gives a share of the ritual's bonus and costs no durability or experience levels.
+Sneak and right-click with a sword while holding a grindstone in your off hand to get Whetstone Ritual's sharpening (bonus damage on sword hits for a while) without placing the grindstone. It gives a share of the ritual's bonus and costs no durability or experience levels.
 
 | Key | Default | What it does |
 |---|---|---|

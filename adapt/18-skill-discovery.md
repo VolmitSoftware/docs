@@ -61,6 +61,8 @@ Bonus armor scales with the hardness of the surrounding blocks, including stone 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `maxPlayersPerPass` | `16` | Players whose surroundings are sampled per scheduler pass. |
+| `masterworkHitArmor` | `3` | Masterwork: armor points World Armor gains for a few seconds after you take a hit. |
+| `masterworkHitArmorTicks` | `120` | Masterwork: how long the extra armor after a hit lasts, in ticks. |
 
 ### Experimental Resistance (`discovery-xp-resist`)
 
@@ -81,6 +83,7 @@ A hit that would fall below `triggerHealthThreshold` after armor, or kill, spend
 | `levelCostAdd` | `12` | Base vanilla level cost per save before the amplifier and drain. |
 | `amplifier` | `1.0` | Multiplier on the base level cost. |
 | `triggerHealthThreshold` | `10.0` | Health in points below which a hit is treated as critical (2 points = 1 heart). |
+| `masterworkShakeOffRadius` | `8.0` | Masterwork: radius in blocks within which mobs targeting you lose track of you when Experimental Resistance saves you. |
 
 ### Villager Attraction (`discovery-villager-att`)
 
@@ -185,6 +188,9 @@ With [Gloss entity overlays](/gloss/20-entity-overlays) enabled, look directly a
 | `xpPerInspection` | `3` | Discovery XP per inspection. |
 | `xpCooldownMs` | `10000` | Milliseconds between inspection XP grants for one player. |
 | `maxPlayersPerPass` | `32` | Viewers refreshed per scheduler tick, capped internally at 32. |
+| `masterworkStudyMillis` | `2000` | Masterwork: how long a look must stay on one creature to mark it, in milliseconds. |
+| `masterworkMarkMillis` | `20000` | Masterwork: how long a studied creature stays marked, in milliseconds. |
+| `masterworkStudyBonusMultiplier` | `2` | Masterwork: Field Notes bonus multiplier against a studied creature. |
 
 ### Trailblazer (`discovery-trailblazer`)
 
@@ -282,6 +288,9 @@ The action-bar center shows `{symbol} {structure} {direction} {distance}m` (N, N
 | `detectionRangeFactor` | `452` | Additional detection radius in blocks across the level range, reaching 500 at max level with the default ceiling. |
 | `maxDetectionRange` | `500` | Configured ceiling for the search and HUD radius. Runtime hard-capped at 500 blocks. |
 | `pulseIntervalMillis` | `4000` | Minimum milliseconds between structure searches for one player. Runtime-clamped to 2000-60000. A new search waits for the previous search to finish. Cached HUD guidance refreshes every 2000 ms. |
+| `masterworkRevealRange` | `24` | Masterwork: how far from you chests and spawners inside the reached structure are outlined, in blocks. |
+| `masterworkRevealLimit` | `12` | Masterwork: most chests and spawners outlined on entering the structure. |
+| `masterworkRevealTicks` | `160` | Masterwork: how long the outlines last, in ticks. |
 
 ### Keen Eye (`discovery-keen-eye`)
 
@@ -303,6 +312,7 @@ Chests and spawners in the forward view cone show a private glowing outline.
 | `viewConeCos` | `0.55` | Minimum cosine of the angle between your look direction and the container for it to glimmer. |
 | `maxHighlightsPerScan` | `6` | Containers highlighted per scan, capped internally at 8. |
 | `scanIntervalMillis` | `1500` | Milliseconds between line-of-sight scans for one player. |
+| `maxRememberedGlimmers` | `2048` | Chests and spawners remembered per player, in the player save, as already counted toward the glimmer milestones; the oldest are forgotten past this. |
 
 ## Reference
 
@@ -323,10 +333,12 @@ Each discovery pays once. The record is kept per player per key.
 | Looking at a block in a new biome | biome key | `discoverBiomeXP` | `discovery.biomes` |
 | Changing world, 15 ticks after arrival | world identity plus seed | `discoverWorldXP` | none |
 | The dimension of a newly seen world | `World.Environment` | `discoverEnvironmentXP` | none |
-| Collecting vanilla experience | not a discovery | the raw vanilla amount | none |
+| Collecting vanilla experience | not a discovery | the raw vanilla amount, up to `orbXpPerWindow` per `orbXpWindowSeconds` | none |
 | Entering a chunk for the first time | world plus chunk position | `discoverChunkXP` | none |
 | Opening a naturally generated loot container before anyone else | not a discovery | `discoverLootContainerXP` | none |
 | Completing a non-Adapt advancement with a display | not a discovery | `advancementTaskXP`, `advancementGoalXP`, or `advancementChallengeXP` by frame | none |
+
+Vanilla experience pays Discovery XP point for point, but each player gets at most `orbXpPerWindow` points of it in any rolling `orbXpWindowSeconds` window; the rest of a large dump, such as furnace output stored up for a long time or an XP farm, pays nothing. Normal mining, smelting and combat stay well under the cap.
 
 Each player remembers the chunks they have entered in 32 by 32 chunk regions, up to 1,024 regions (about a million chunks). Past that, the oldest regions are forgotten and their chunks pay again.
 
@@ -375,6 +387,10 @@ Written to `plugins/Adapt/skills/adapt/discovery.toml` on first load.
 | `itemScanSlotsPerTick` | `2048` | Most container and inventory slots read for one player per tick while looking for new item types. |
 | `containerRescanSeconds` | `300` | Seconds after a container has been read to the end before reopening it reads it again. |
 | `inventorySweepMillis` | `1000` | Milliseconds between checks of each player's own inventory for new item types. |
+| `orbXpWindowSeconds` | `60` | Length of the rolling window over which vanilla experience pays Discovery XP. |
+| `orbXpPerWindow` | `250` | Most vanilla experience points per player per window that pay Discovery XP; `0` removes the limit. |
+| `masterworkHuntedRange` | `32` | Masterwork: how far from you a mob targeting you glows red, in blocks. |
+| `masterworkMaxHunted` | `16` | Masterwork: most hunting mobs marked at once per player. |
 
 ### Challenges
 
