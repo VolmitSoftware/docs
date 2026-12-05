@@ -253,7 +253,9 @@ Written to `plugins/Adapt/skills/adapt/brewing.toml` on first load.
 | `cooldownDelay` | `2500` | Milliseconds between Brewing XP awards. |
 | `splashMultiplier` | `0.4` | Multiplier applied to a potion's summed effect power, where each effect counts as amplifier plus one times its duration in seconds. Drinking also adds this multiplier times 25, or times 50 for an upgraded potion. |
 | `drinkEffectPowerCap` | `100` | Most custom-effect power a drink counts, so lengthened potions pay at most 40 XP more than plain ones at the default multiplier. |
-| `masterworkThrowSpeedMultiplier` | `1.5` | Masterwork: how much faster a splash or lingering potion the thrower brewed leaves their hand. |
+| `masterworkMixRadius` | `6.0` | Masterwork: blocks around the creature a set-off mix spreads both brews. |
+| `masterworkMixMillis` | `5000` | Masterwork: milliseconds a set-off mix's stronger effects last. |
+| `masterworkMixWindowMillis` | `3000` | Masterwork: milliseconds a creature counts as under a brew that acts at once, such as Harming. |
 
 ### Challenges
 

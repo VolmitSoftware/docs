@@ -375,7 +375,7 @@ Written to `plugins/Adapt/skills/adapt/architect.toml` on first load.
 | `challengePlace1kReward` | `1750` | Skill XP paid for every Architect challenge. The larger tier of the demolish, value-placed, demolish-value, and high-build pairs pays double this. |
 | `xpValueMultiplier` | `1.5` | Multiplier applied to a placed block's value before it is added to `blocks.placed.value` and folded into the XP payout. |
 | `xpBase` | `3` | Flat skill XP added to the scaled block value before integrity and adjacency multipliers. |
-| `masterworkPlaceReach` | `10` | Farthest a masterworked Architect places the held block by right-clicking the air, in blocks. |
+| `masterworkPlanSide` | `16` | Longest side, in blocks, of a Chalk Line rectangle that Master Plan fills or turns. |
 
 ### Challenges
 

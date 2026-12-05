@@ -578,6 +578,10 @@ Written to `plugins/Adapt/skills/adapt/chronos.toml` on first load.
 | `survivalStreakBonusPerHour` | `0.2` | Extra survival multiplier earned per continuous hour alive. |
 | `survivalStreakHourCap` | `5` | Hours counted toward the survival multiplier before it stops growing. |
 | `challengeChronosReward` | `500` | Base knowledge reward for the Chronos challenge chain. |
+| `masterworkStopRadius` | `8.0` | Masterwork: blocks around the player Stop the Clock freezes creatures and projectiles. |
+| `masterworkStopMillis` | `3000` | Masterwork: milliseconds Stop the Clock holds its freeze. |
+| `masterworkStopCostSeconds` | `20.0` | Masterwork: stored seconds Stop the Clock takes from a Time in a Bottle. |
+| `masterworkStopCooldownMillis` | `45000` | Masterwork: milliseconds between two uses of Stop the Clock. |
 
 A `speedPotionBaseXP` of exactly `45` is rewritten to `120` on load.
 

@@ -273,7 +273,7 @@ Written to `plugins/Adapt/skills/adapt/crafting.toml` on first load.
 | `craftingValueXPMultiplier` | `2.0` | Multiplier applied to crafted item value for both XP and the `crafted.value` stat. |
 | `baseCraftingXP` | `1.5` | Flat XP added on top of value XP for every paying craft. |
 | `challengeCraft1kReward` | `1200` | Base knowledge reward for the Crafting challenge chains. |
-| `masterworkEnderSlots` | `9` | Masterwork perk: ender chest slots an open crafting table lends into free inventory slots. |
+| `masterworkWorkshopRange` | `8` | Blocks from you within which a recipe book click at a crafting table takes ingredients from containers (Workshop). |
 
 ### Challenges
 

@@ -327,8 +327,9 @@ Written to `plugins/Adapt/skills/adapt/unarmed.toml` on first load.
 | `challengeUnarmedKillsReward` | `750` | Knowledge paid by the kill challenges. |
 | `challengeUnarmedCritReward` | `750` | Knowledge paid by the falling-hit challenges. |
 | `challengeUnarmedHeavyReward` | `750` | Knowledge paid by the heavy-hit challenges. |
-| `masterworkPerkMinStacks` | `3` | Combo Chain stacks a masterworked player needs for hits to stop knocking them back. |
-| `masterworkPerkTicks` | `10` | Ticks the masterwork knockback immunity lasts after each hit taken. |
+| `masterworkFrontalBlock` | `0.5` | Masterwork: share of frontal damage a bare-handed sneak blocks. `0.5` halves the hit. |
+| `masterworkDeflectMillis` | `300` | Masterwork: how long after starting a sneak a projectile is deflected, in milliseconds. |
+| `masterworkDeflectStacks` | `2` | Masterwork: Combo Chain stacks a deflect adds. |
 
 ### Challenges
 

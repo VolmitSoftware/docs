@@ -336,6 +336,9 @@ Written to `plugins/Adapt/skills/adapt/agility.toml` on first load.
 | `climbXpPassive` | `0.8` | Skill XP per pulse while climbing, scaled by elapsed time. |
 | `moveXpPassive` | `0.15` | Skill XP per eligible block travelled on foot, paid once per pulse. |
 | `masterworkAirJumpHeight` | `1.25` | Apex in blocks of the masterwork air jump, measured from where it is pressed. |
+| `masterworkFlowMillis` | `3000` | Masterwork: milliseconds a different Agility move has to follow the last to add a Flow stack, and how long Flow outlasts your last step. |
+| `masterworkFlowStacks` | `5` | Masterwork: most Flow stacks; at this many, Agility moves have no cooldown. |
+| `masterworkFlowSpeedPerStack` | `0.06` | Masterwork: share of move speed each Flow stack adds. |
 
 ### Challenges
 

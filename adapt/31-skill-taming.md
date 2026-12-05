@@ -381,6 +381,8 @@ Written to `plugins/Adapt/skills/adapt/taming.toml` on first load.
 | `breedXp` | `40` | XP for breeding two animals. |
 | `breedPairCooldownMs` | `300000` | Milliseconds before the same two parents can pay breeding XP again. |
 | `petKillMaxHealthXpMultiplier` | `1` | Extra pet kill XP per point of the victim's maximum health. |
+| `masterworkPackRange` | `32.0` | Masterwork: blocks from the owner Alpha's Command gathers every combat pet. |
+| `masterworkPackLeap` | `0.9` | Masterwork: speed in blocks per tick a commanded pet leaps at the mark with. |
 
 ### Challenges
 

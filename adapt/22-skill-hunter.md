@@ -373,6 +373,8 @@ Written to `plugins/Adapt/skills/adapt/hunter.toml` on first load.
 | `killsChallengeReward` | `500` | Base XP paid by the kill-count challenges. Some tiers pay 2x or 5x this. |
 | `bossKillReward` | `1000` | Base XP paid by the boss challenges. The 10-boss tier pays 5x this. |
 | `killFlatXp` | `30` | Flat XP added to every kill reward. |
+| `masterworkRushStacks` | `2` | Masterwork: most levels Bloodrush adds to Struck boons. |
+| `masterworkRushMillis` | `8000` | Masterwork: how long Bloodrush lasts after a hit taken or dealt, in milliseconds. |
 
 ### Shared knobs
 

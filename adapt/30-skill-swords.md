@@ -367,8 +367,8 @@ Written to `plugins/Adapt/skills/adapt/swords.toml` on first load.
 | `challengeSwordCritReward` | `500` | XP paid for `challenge_sword_crit_50`. The 500 tier pays triple. |
 | `challengeSwordHeavyReward` | `500` | XP paid for `challenge_sword_heavy_25`. The 250 tier pays triple. |
 | `killXp` | `40` | XP for killing a mob with a sword. |
-| `masterworkAttackSpeedSurge` | `9` | Masterwork: attack speed added, as a multiple of your base, after a sword kill until your next hit. |
-| `masterworkSurgeTicks` | `60` | Masterwork: most ticks the swing surge after a sword kill waits for your next hit. |
+| `masterworkParryWindowMillis` | `250` | Masterwork: how long before a melee hit lands a sword swing parries it, in milliseconds. |
+| `masterworkParryCooldownMillis` | `2000` | Masterwork: wait between two parries, in milliseconds. |
 
 ### Challenges
 

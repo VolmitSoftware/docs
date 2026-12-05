@@ -321,6 +321,7 @@ Written to `plugins/Adapt/skills/adapt/enchanting.toml` on first load.
 | `enchantPowerXPMultiplier` | `45` | Skill XP granted per point of applied enchantment power. |
 | `cooldownDelay` | `5250` | Minimum milliseconds between XP awards from enchanting. |
 | `challengeEnchantReward` | `2500` | Base knowledge reward for the Enchanting milestones. |
+| `masterworkAnvilCostCap` | `30` | Highest level cost your anvil jobs can reach once prior work is taken off. At 40 or more, vanilla refuses jobs that reach 40 again. |
 
 ### Shared knobs
 

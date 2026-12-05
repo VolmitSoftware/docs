@@ -320,7 +320,7 @@ Written to `plugins/Adapt/skills/adapt/pickaxe.toml` on first load.
 | `toolTagRule` | `true` | Counts items in `minecraft:pickaxes`, `forge:tools/pickaxes`, `c:pickaxes` or `fabric:pickaxes` as a pickaxe. |
 | `toolCapabilityRule` | `true` | Counts items the mod loader says dig as a pickaxe. |
 | `toolBehaviourRule` | `true` | Counts items that are the correct tool for stone as a pickaxe, and pays for Pickaxes work broken with its correct tool. |
-| `masterworkReach` | `1.5` | Blocks of extra reach a masterworked player gets while holding a pickaxe. |
+| `masterworkReach` | `3.0` | Blocks of extra reach a masterworked player gets while holding a pickaxe. |
 
 ### Challenges
 

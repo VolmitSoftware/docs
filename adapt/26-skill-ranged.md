@@ -371,6 +371,8 @@ Written to `plugins/Adapt/skills/adapt/ranged.toml` on first load.
 | `challengeRangedKillsReward` | `500` | Base XP reward for the ranged-kills challenge chain. |
 | `challengeRangedLongshotReward` | `500` | Base XP reward for the longshot challenge chain. |
 | `killXp` | `40` | XP for a kill made with a bow or crossbow in hand. |
+| `masterworkFocusMillis` | `1500` | Masterwork: milliseconds a full draw is held before the shot is Focused. |
+| `masterworkFocusPierce` | `2` | Masterwork: extra targets a Focused shot pierces. |
 
 ### Challenges
 

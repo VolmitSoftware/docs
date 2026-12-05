@@ -420,7 +420,9 @@ Written to `plugins/Adapt/skills/adapt/seaborne.toml` on first load.
 | `seaCreatureMaxHealthXpMultiplier` | `5.0` | Extra sea creature kill XP per point of the victim's maximum health. |
 | `waterBreathingSwimXpBonusMultiplier` | `1.0` | Extra passive swim XP multiplier while moving in water with Water Breathing or Conduit Power. `1.0` doubles the award, `0` disables the bonus. |
 | `treasureCaughtXp` | `250` | XP for reeling in treasure: enchanted books, name tags, nautilus shells, saddles, or an enchanted bow or rod. |
-| `masterworkWetLingerMillis` | `8000` | Time a player with Seaborne masterworked still counts as wet after leaving water or rain, in milliseconds. |
+| `masterworkSquallMillis` | `60000` | Masterwork: how long a called squall lasts, in milliseconds. |
+| `masterworkSquallRadius` | `12.0` | Masterwork: blocks from the caller a squall counts as rain. |
+| `masterworkSquallCooldownMillis` | `300000` | Masterwork: milliseconds between two squalls. |
 
 ### Challenges
 

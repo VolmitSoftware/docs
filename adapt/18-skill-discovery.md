@@ -389,8 +389,9 @@ Written to `plugins/Adapt/skills/adapt/discovery.toml` on first load.
 | `inventorySweepMillis` | `1000` | Milliseconds between checks of each player's own inventory for new item types. |
 | `orbXpWindowSeconds` | `60` | Length of the rolling window over which vanilla experience pays Discovery XP. |
 | `orbXpPerWindow` | `250` | Most vanilla experience points per player per window that pay Discovery XP; `0` removes the limit. |
-| `masterworkHuntedRange` | `32` | Masterwork: how far from you a mob targeting you glows red, in blocks. |
-| `masterworkMaxHunted` | `16` | Masterwork: most hunting mobs marked at once per player. |
+| `masterworkStudiedRange` | `24` | How far from you a Studied creature glows for you through walls, in blocks. |
+| `masterworkMaxStudiedGlows` | `16` | Most Studied creatures glowing at once for one player, nearest first. |
+| `masterworkFightGapMillis` | `30000` | Milliseconds a Studied creature must go without hitting you before its next hit starts a new fight and deals nothing. |
 
 ### Challenges
 

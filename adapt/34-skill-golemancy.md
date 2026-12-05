@@ -315,7 +315,7 @@ The Golemancy skill screen draws four centered rows, one per group, on a single 
 
 `gui.adaptationOrder` for `golemancy` reorders adaptations inside their own row and never moves one to another row. An adaptation you cannot use is left out without a gap, and a row with nothing left takes no space.
 
-Once you masterwork Golemancy, related adaptations merge into the masterwork groups Binding, Golems, Gathering, Logistics and Command, which are learned and leveled as one. The page shows one tile per group, in the place of its first member. See [Golemancy masterwork groups](/adapt/02-concepts#golemancy-masterwork-groups).
+Once you masterwork Golemancy, related adaptations merge into the masterwork groups Binding, Golems, Gathering, Logistics and Command, which are learned and leveled as one, and each group gives a perk of its own. The page shows one tile per group, in the place of its first member. See [Golemancy masterwork groups](/adapt/02-concepts#golemancy-masterwork-groups).
 
 Arrows point from each prerequisite to the adaptations it unlocks; unlabelled arrows need level 1.
 
@@ -523,6 +523,9 @@ When a snowball from one of your bound frost golems hits the golem's target or a
 | `frostbiteFreezeTicks` | `100` | Ticks a Frostbite target stays fully frozen before it starts to thaw. |
 | `frostbitePerTargetCooldownMillis` | `10000` | Milliseconds before Frostbite can freeze the same target again. |
 | `masterworkFrostbiteShotRadius` | `10.0` | Blocks around a frost golem within which, while you have Golemancy masterworked, a Frostbite freeze makes it throw a bonus snowball at the nearest other hostile mob. |
+| `masterworkApexSlowRadius` | `4.0` | Blocks around each of your awake frost golems within which hostile mobs are slowed while you have the Golems group (Apex Forms), from 0 to 16. 0 turns the aura off. |
+| `masterworkApexSlowTicks` | `30` | Ticks of Slowness I each Apex Forms pulse gives the hostile mobs it reaches. Values below 1 load as 1. |
+| `masterworkApexPulseMillis` | `1000` | Milliseconds between Apex Forms pulses. Values below 250 load as 250. |
 
 ### Copper Frame (`golem-copper-frame`)
 
@@ -565,6 +568,7 @@ Bound copper golems never turn into statues as they oxidize. Each oxidation stag
 | `overdriveSeconds` | `60` | Seconds of Speed II and faster work that Static Overdrive gives. |
 | `overdriveCooldownSeconds` | `300` | Seconds after a Static Overdrive starts before the same golem can be overdriven again. |
 | `overdriveWorkIntervalMultiplier` | `0.5` | Multiplier on a bound copper golem's work interval while Static Overdrive lasts. 0.5 makes it work twice as fast; 1 leaves it unchanged. |
+| `masterworkApexHitCooldownSeconds` | `20` | Seconds after a bound copper golem's own hit starts Static Overdrive, while you have the Golems group (Apex Forms), before its hits can start it again. Values below 1 load as 1. |
 
 ### Iron Frame (`golem-iron-frame`)
 
@@ -1398,6 +1402,10 @@ Shift-right-click a shattered golem in the Roster GUI to release it for good. It
 | `rebornLevel` | `5` | Level at which a golem rebuilt from its Shattered Core keeps its copper oxidation stage and wax and gains Resistance. |
 | `rebornResistanceSeconds` | `10` | Seconds of Resistance a reborn golem gains. Values below 0 load as 0, which gives none. |
 | `rebornResistanceAmplifier` | `1` | Amplifier of the Resistance a reborn golem gains. 0 is Resistance I and 1 is Resistance II. Values load between 0 and 255. |
+| `masterworkFieldRepairRadius` | `16` | Blocks from you within which a golem gets Field Repair while you have the Command group, from 0 to 64. |
+| `masterworkFieldRepairThreshold` | `0.30` | Share of its maximum health a golem must drop below for Field Repair, from 0 to 1. 0.3 is 30%. |
+| `masterworkFieldRepairFraction` | `0.40` | Share of its maximum health Field Repair heals at once, from 0 to 1, paid with the repair items you carry at their usual heal per item. 0.4 is 40%. |
+| `masterworkFieldRepairCooldownSeconds` | `30` | Seconds before the same golem can get Field Repair again. Values below 1 load as 1. |
 
 ### Stasis (`golem-stasis`)
 
@@ -1627,8 +1635,12 @@ Written to `plugins/Adapt/skills/adapt/golemancy.toml` on first load.
 | `infuseRuneTier3Xp` | `450` | Skill XP for each tier 3 rune infused. |
 | `infuseMasterworkHeartXp` | `1500` | Skill XP for each Masterwork Heart infused. |
 | `challengeInfusionsReward` | `500` | Skill XP paid by the infusion challenges. |
-| `masterworkBounceFraction` | `1.0` | Bounce height, as a multiple of the fall, when you land on one of your own golems with Golemancy masterworked. |
-| `masterworkMaxBounceHeight` | `24` | Highest bounce, in blocks, when you land on one of your own golems with Golemancy masterworked. |
+| `masterworkPresenceRange` | `24` | Blocks from you within which your golems work faster, hit harder and share your beneficial potion effects (Artificer's Presence). |
+| `masterworkPresenceBonus` | `0.25` | How much faster golems near you work, and how much more damage their hits deal. 0.25 is 25%; 0 turns both off. |
+| `masterworkPresencePulseTicks` | `20` | Ticks between shares of your beneficial potion effects with golems near you. A shared effect lasts this long plus half a second, never longer than you have it. |
+| `masterworkLinkedNodesCount` | `3` | Binding group, Linked Nodes: nodes of its kind past its work radius that a golem also works when nothing within its radius needs work. Values below 0 count as 0; 0 turns the perk off. |
+| `masterworkLinkedNodesRange` | `96` | Binding group, Linked Nodes: farthest a linked node may be from the golem's home, in blocks. While a golem works a linked node, its leash is measured from that node. |
+| `masterworkWideFieldsScale` | `1.5` | Gathering group, Wide Fields: how many times larger on each axis a harvest, lumber, breaker, pasture or fishing node's work area is, clamped to 1 through 4. Stored areas and the area editor keep their own sizes. 1 turns the perk off. |
 
 ### Challenges
 

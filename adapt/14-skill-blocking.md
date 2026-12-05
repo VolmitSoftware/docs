@@ -361,7 +361,8 @@ Written to `plugins/Adapt/skills/adapt/blocking.toml` on first load.
 | `passiveXpForUsingShield` | `0` | Silent XP per skill interval while actively blocking after a qualifying block within 2500 ms. 0 turns it off. |
 | `blockedDamageXpMultiplier` | `6` | XP per point of damage your shield blocks. |
 | `blockedAttackMinXp` | `10` | Least XP a credited blocked hit pays. |
-| `masterworkStepHeight` | `0.45` | Extra step height in blocks behind a raised shield while Blocking is masterworked. |
+| `masterworkRiposteMillis` | `3000` | Masterwork: how long a Perfect Guard keeps the Riposte open, in milliseconds. |
+| `masterworkWallAreaMultiplier` | `2.0` | Masterwork: how many times more area Shield Wall covers during a Riposte. |
 
 ### Challenges
 

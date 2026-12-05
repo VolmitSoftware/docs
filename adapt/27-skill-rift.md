@@ -340,6 +340,9 @@ Written to `plugins/Adapt/skills/adapt/rift.toml` on first load.
 | `chorusTeleportXpCooldown` | `10000` | Milliseconds between paid chorus fruit teleports. |
 | `shulkerKillMaxHealthXpMultiplier` | `3` | XP per point of maximum health for killing a shulker. |
 | `endermiteKillMaxHealthXpMultiplier` | `3` | XP per point of maximum health for killing an endermite. |
+| `masterworkBlinkCharges` | `3` | Masterwork: Rift Blink charges a masterworked player holds. |
+| `masterworkBlinkLineDamage` | `4.0` | Masterwork: damage a blink deals to each creature on its line. |
+| `masterworkBlinkGlowTicks` | `60` | Masterwork: ticks a creature on a blink's line glows. |
 
 ### Challenges
 

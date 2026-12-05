@@ -379,7 +379,9 @@ Written to `plugins/Adapt/skills/adapt/nether.toml` on first load.
 | `netherQuartzOreXp` | `62.5` | XP for mining nether quartz ore. |
 | `netherGoldOreXp` | `52.5` | XP for mining nether gold ore. |
 | `ancientDebrisXp` | `105` | XP for mining ancient debris. |
-| `masterworkLavaSightPulseMillis` | `500` | How often a masterworked player's eyes are checked for lava to give or take back lava sight, in milliseconds. |
+| `masterworkLavaSightPulseMillis` | `500` | How often a masterworked player is checked for lava to give or take back Lavaborn, in milliseconds. |
+| `masterworkLavaSwimSpeed` | `0.2` | Masterwork: speed in blocks per tick a masterworked player swims under lava. `0.2` matches swimming in water. |
+| `masterworkLavaHungerMultiplier` | `2.0` | Masterwork: how many times faster hunger drains while a masterworked player's eyes are under lava. |
 
 ### Challenges
 

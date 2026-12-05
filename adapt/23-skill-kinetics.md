@@ -477,7 +477,11 @@ Written to `plugins/Adapt/skills/adapt/kinetics.toml` on first load.
 | `fallXpCap` | `40` | Most XP one damaging fall can pay. |
 | `fallXpCooldownMs` | `30000` | Milliseconds between paid damaging falls. |
 | `fallXpRepeatRadius` | `8` | A damaging fall that lands within this many blocks of one of your last three paid landings pays nothing. |
-| `masterworkKeepRunMinSpeed` | `0.1` | Masterwork perk: slowest horizontal speed in blocks per tick a mace or spear hit puts back after the swing. |
+| `masterworkMomentumSpeed` | `8.0` | Masterwork: horizontal speed in blocks per second above which movement stores Momentum. |
+| `masterworkMomentumMax` | `100.0` | Masterwork: most Momentum a player can store. |
+| `masterworkMomentumPerBlock` | `2.5` | Masterwork: Momentum stored per block covered above the Momentum speed. |
+| `masterworkMomentumDamage` | `0.6` | Masterwork: share of extra damage a mace or spear hit deals at full Momentum. |
+| `masterworkMomentumKnockback` | `0.6` | Masterwork: push in blocks per tick a full-Momentum hit adds to the target. |
 
 ### Challenges
 

@@ -294,6 +294,11 @@ Written to `plugins/Adapt/skills/adapt/axes.toml` on first load.
 | `toolTagRule` | `true` | Counts items in `minecraft:axes`, `forge:tools/axes`, `c:axes` or `fabric:axes` as an axe. |
 | `toolCapabilityRule` | `true` | Counts items the mod loader says dig as an axe. |
 | `toolBehaviourRule` | `true` | Counts items that are the correct tool for an oak log as an axe, and pays for Axes work broken with its correct tool. |
+| `masterworkChainHits` | `3` | Masterwork: axe hits on one target that make a Heavy Blow. |
+| `masterworkChainMillis` | `4000` | Masterwork: longest gap between hits of a Heavy Blow chain, in milliseconds. |
+| `masterworkLaunchLift` | `0.55` | Masterwork: upward speed a Heavy Blow launches its target with. |
+| `masterworkLaunchPush` | `0.35` | Masterwork: speed a Heavy Blow pushes its target away with. |
+| `masterworkArcMultiplier` | `2.0` | Masterwork: multiple of the Cleave arc a Heavy Blow swings, up to a full circle. |
 
 ### Challenges
 

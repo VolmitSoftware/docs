@@ -412,8 +412,8 @@ Written to `plugins/Adapt/skills/adapt/tragoul.toml` on first load.
 | `damageReceivedXpMultiplier` | `14.4` | Skill XP per point of damage you take. |
 | `lowHealthSurvivalXP` | `84` | Extra skill XP when a survived hit leaves you at 8 health (4 hearts) or less. |
 | `challengeTragReward` | `500` | Knowledge paid by the TragOul challenges. |
-| `masterworkRegenerationTicks` | `80` | Masterwork perk: ticks of Regeneration I after surviving a hit at 4 hearts or less. |
-| `masterworkRegenerationCooldownMillis` | `30000` | Masterwork perk: milliseconds between two low-health Regeneration grants. |
+| `masterworkSpiritMultiplier` | `2.0` | Masterwork: how many times longer the Last Rites spirit lasts. |
+| `masterworkKillHealthFraction` | `0.5` | Masterwork: share of max health a kill made as a spirit returns the player at. |
 
 ### Challenges
 
