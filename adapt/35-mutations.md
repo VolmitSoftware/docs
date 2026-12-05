@@ -13,7 +13,7 @@ A mutation merges two of your skills into one mutated skill. Open the skill menu
 
 - Both skills are at the mutate level or higher.
 - Neither skill is already in a mutation. A skill can be in one mutation only.
-- Neither skill is masterworked. See [Masterwork](/adapt/02-concepts#masterwork).
+- Neither skill is masterworked. A masterworked skill can never be mutated, and after a mutation neither parent skill can ever be masterworked. See [Masterwork](/adapt/02-concepts#masterwork).
 - The server may cap how many mutations you hold. By default there is no cap, and 24 skills allow at most 12.
 - Both skills are enabled and have adaptations on this server. Kinetics cannot be mutated on Minecraft versions where it has no adaptations.
 
@@ -31,6 +31,10 @@ A mutation merges two of your skills into one mutated skill. Open the skill menu
 The skill you start from leads. The mutated skill takes the partner's adjective, the lead's noun, and the lead's icon and colour: Swords leading Stealth becomes Silent Duelist. The lead's upgrades are listed first, and the order decides which abilities you get: Stealth leading Swords is another mutation with its own.
 
 ## What you lose
+
+The Mutate screen shows this before you confirm, with a `Cost` line for the levels and knowledge the higher skill gives up.
+
+- Both skills lose the masterwork path for good.
 
 - Every adaptation you learned in either skill is unlearned, permanent ones included. Its knowledge goes back to its skill and its power slot is freed. Money paid through an economy plugin is not refunded.
 - The mutated skill starts with the XP, level and knowledge of the skill that had less XP. The other skill's XP and knowledge are gone.

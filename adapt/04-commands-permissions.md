@@ -40,7 +40,7 @@ Commands name skills and adaptations by id: `swords`, `rift`, `herbalism/luck`, 
 | `/adapt unmutate <skill> [player]` | `adapt.mutate.reset` | Remove one of a player's mutations; both parent skills come back. `skill` is the mutated skill, its lead or its partner, or `all` for every mutation. `player` defaults to you. See [Mutations](/adapt/35-mutations#undoing-a-mutation) |
 | `/adapt masterwork [skill] [player]` | `adapt.masterwork` | Masterwork one of your skills; players cannot undo it. Without `skill`, lists your skills and where each stands. Naming another player needs `adapt.masterwork.reset`. See [Masterwork](/adapt/02-concepts#masterwork) |
 | `/adapt masterwork preview <skill> [player]` | `adapt.masterwork.reset` | Play a skill's masterwork ceremony, title and toast without masterworking it or announcing it |
-| `/adapt unmasterwork <skill> [player]` | `adapt.masterwork.reset` | Remove a masterwork, or every masterwork with `all`. `player` defaults to you |
+| `/adapt unmasterwork <skill> [player]` | `adapt.masterwork` | Remove a masterwork, or every masterwork with `all`. A player must be in debug mode; naming another player also needs `adapt.masterwork.reset`. `player` defaults to you |
 | `/adapt pack offer` | `adapt.pack` | Send yourself the Adapt resource pack again. Not on Fabric, Forge, or NeoForge for 1.20.1 or 1.21.1. See [Book menus](/adapt/54-book-menus) |
 
 Boosts stack. The final XP multiplier is limited to `0.01`–`1000`.
@@ -147,7 +147,7 @@ Most command permissions default to operators. `adapt.effects`, `adapt.theme`, `
 | `adapt.pack.optional` | Get the Adapt resource pack as optional while `pack.required` is on; default `false` |
 | `adapt.mutate.reset` | Remove a player's mutations with `unmutate`; default `op` |
 | `adapt.masterwork` | Masterwork your own skills |
-| `adapt.masterwork.reset` | Remove anyone's masterworks, masterwork skills for another player, and preview the ceremony; default `op` |
+| `adapt.masterwork.reset` | Masterwork skills for another player, preview the ceremony, and in debug mode remove another player's masterworks; default `op` |
 | `adapt.clear` | Clear or reset profiles |
 | `adapt.orphans` | List, refund, and delete progress of missing addons; default `op` |
 | `adapt.golemancy.admin` | List, release, and wake other players' golems, and manage node returns; node returns also require operator status |

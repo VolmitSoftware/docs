@@ -65,7 +65,25 @@ Learning a new adaptation that would exceed `maxPower` fails; raising one you al
 
 ## Masterwork
 
-A skill at `mutations.requiredSkillLevel` (15 by default) can be masterworked instead of mutated. A masterwork is permanent for the player, costs nothing, and keeps every learned adaptation. A skill in a mutation cannot be masterworked, and a masterworked skill cannot be mutated. Debug mode lifts the level requirement.
+A skill at `mutations.requiredSkillLevel` (15 by default) can be masterworked instead of mutated. Debug mode lifts the level requirement.
+
+Each skill takes one path only, and the choice is permanent for the player:
+
+- A masterworked skill can never be mutated, as lead or as partner.
+- A skill in a mutation can never be masterworked. That covers both parent skills and the mutated skill.
+
+Once a skill has taken one path, its menus show the other as closed and say which choice closed it. `/adapt masterwork` and `/adapt mutate` refuse for the same reason.
+
+| | Masterwork | Mutation |
+|---|---|---|
+| Skill level needed | `requiredSkillLevel` on the skill | `requiredSkillLevel` on both skills |
+| Knowledge spent | 0 | 0 to mutate; each upgrade level then costs knowledge |
+| Learned adaptations | Kept | All unlearned in both skills, their knowledge refunded |
+| Levels and knowledge | Kept | The merged skill starts from the lower skill. The higher skill's extra levels and knowledge are lost |
+
+The masterwork page and the Mutate screen show these costs with your own numbers before you confirm.
+
+A masterworked skill's adaptations stay yours to manage. You can still open each one, change its settings, learn and unlearn it, and raise it with knowledge.
 
 A masterworked skill:
 

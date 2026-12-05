@@ -39,7 +39,11 @@ Passive adaptations run after purchase. Active adaptations use the trigger on th
 
 At skill level 15, or the server's mutate level, you can masterwork a skill instead of mutating it. The skill's card shows your progress, such as `Masterwork 12/15`. On the skill page, click **Masterwork**, then **Masterwork** again on the screen that opens. `/adapt masterwork skill=<skill>` does the same, and `/adapt masterwork` lists your skills and where each stands. Both need `adapt.masterwork`, which players have by default.
 
-A masterwork cannot be undone by you and cannot be combined with a mutation of that skill. It keeps your adaptations, adds the skill's perk, turns on its adaptations' masterwork effects, and raises your learned adaptations by one level, or as many as the server sets. Golemancy merges related adaptations into groups instead. Details are in [Masterwork](/adapt/02-concepts#masterwork).
+A skill can be masterworked or mutated, never both, and you cannot undo either. Masterworking closes mutation for that skill for good, and a skill in a mutation can never be masterworked. The page lists the cost above the button: the skill level it needs and 0 knowledge. After that the skill page still shows Mutate, greyed out, with `Closed by masterwork`.
+
+Your adaptations stay fully usable after a masterwork: open them, change their settings, learn, unlearn and level them as before. On the masterwork page, clicking an adaptation opens it.
+
+A masterwork It keeps your adaptations, adds the skill's perk, turns on its adaptations' masterwork effects, and raises your learned adaptations by one level, or as many as the server sets. Golemancy merges related adaptations into groups instead. Details are in [Masterwork](/adapt/02-concepts#masterwork).
 
 ## Personal settings
 
