@@ -13,12 +13,13 @@ The root command is `/react` (alias `/re`). Use `/react help [page]` or `/react 
 
 | Permission | Default | Description |
 |------------|---------|-------------|
-| `react.use` | op | Use React administration commands |
+| `react.use` | op | In-game monitor, maps, help, and the native React client's viewer role |
+| `react.admin` | op | Administer React from the command system, including configuration, actions, and web pairings |
 | `react.debugdump` | op | Save and optionally upload diagnostic reports |
 | `react.update` | op | Receive React update notices and see React in `/volmit plugins updates`. See [Update notifications](/volmlib/api/github-releases) |
 | `react.language.self` | true | Choose or reset your React language; also requires `volmit.language.self` |
 | `volmit.language.self` | true | Shared requirement for personal language selection |
-| `react.*` | op | All React commands. Includes `react.use` and `react.shorthands.*` |
+| `react.*` | op | All React commands. Includes `react.use`, `react.admin`, and `react.shorthands.*` |
 | `react.shorthands.*` | op | All shorthand commands when tweak enabled |
 | `react.shorthands.gms` | op | `/gms` |
 | `react.shorthands.gmsp` | op | `/gmsp` |
@@ -34,7 +35,9 @@ Additional permission:
 |------------|------|
 | `react.configurator` | Required (or op) for `/react config gui` |
 
-The root gate for other commands, except `debugdump`, is `react.use`, `react.*`, or operator status. Personal language selection requires both `react.language.self` and `volmit.language.self`, each granted by default (`true`). Denying either permission blocks the personal picker, direct locale selection, and `self reset`. Server language selection and `language update` accept `react.use` or `volmit.language.admin` (operator by default).
+Administrative commands require `react.admin`, `react.*`, or operator status. Diagnostic reports can also be delegated with `react.debugdump`. Personal language selection requires both `react.language.self` and `volmit.language.self`, each granted by default (`true`). Denying either permission blocks the personal picker, direct locale selection, and `self reset`. Server language selection and `language update` accept React administrative permission or `volmit.language.admin`.
+
+When upgrading to 2.3.0, grant `react.admin` to staff who used `react.use` for administration. Keep `react.use` for the native React client. Mods with a permission provider expose the admin permission as `react:admin`.
 
 Feature and tweak bypass nodes appear in config. Examples: `react.bypass.projectile-limit`, `react.secret.adapt.bypass`, `react.secret.iris.bypass`.
 
@@ -45,8 +48,8 @@ Feature and tweak bypass nodes appear in config. Examples: `react.bypass.project
 | `language` | `languages` | both | Open the clickable language picker |
 | `language self <locale\|reset>` | | player | Select or reset your personal React language |
 | `language server <locale>` | | both | Change the React server default |
-| `language server edit [locale]` | | player | Edit one locale's messages without changing language selections; requires `react.use` or `volmit.language.admin` |
-| `language update` | | both | Check the React repository and merge changed translations into installed catalogs; requires `react.use` or `volmit.language.admin` |
+| `language server edit [locale]` | | player | Edit a locale's messages. Requires React administrative permission or `volmit.language.admin` |
+| `language update` | | both | Merge updated translation catalogs. Requires React administrative permission or `volmit.language.admin` |
 | `debugdump [upload=true]` | | both | Save a diagnostic report, uploading by default |
 | `monitor` | `m`, `mon` | player | Toggle action-bar monitor |
 | `monitoring-only` | `monitor-only`, `monitoring-mode`, `mo` | both | Toggle runtime-only suppression of gameplay features and every tweak while leaving monitoring, statistics, maps, actions, and commands available |
@@ -169,7 +172,7 @@ The pack folder is also scanned every three seconds. Invalid changed files retai
 | `tokens` | Each token's id, label, role or scopes, expiry, last use, the browser it paired from and its open sockets |
 | `revoke <id>` | Revoke a token, or `all`. Its sockets close at once and its next request is refused. A link not opened yet is cancelled the same way |
 
-All `/react web` subcommands need `react.use`. Options of `pair` are keyed: `/react web pair label=laptop role=viewer`.
+All `/react web` subcommands require React administrative permission. Pairing options use names such as `label=laptop` and `role=viewer`.
 
 | Option | Default | Meaning |
 |--------|---------|---------|
@@ -193,6 +196,12 @@ All `/react web` subcommands need `react.use`. Options of `pair` are keyed: `/re
 | `console:execute` | Running console commands |
 
 Only `admin` and the console scopes reach the console, run a console command, or teleport a player; treat an admin pairing like console access. Viewer and operator sessions can select a heatmap square and copy its coordinates but get no player list or teleport control. Every accepted change is written to `plugins/React/web/audit.log` and announced to online operators with the token label, role, and what changed.
+
+## Validation and load testing
+
+`/react test run` runs the read-only validation checks on Bukkit servers. `react test run full=true` adds live lifecycle, action, and map checks from the console on an empty non-Folia server. Run full validation on a staging instance.
+
+`react test loadtest confirm=true players=20 duration=5` compares two runs in a disposable world. It requires the console on an empty non-Folia server. Use 1–1,000 synthetic players and 1–600 seconds per pass. React cleans up the temporary world at the end. Each report is written to `plugins/React/test-reports/`.
 
 ## Shorthand commands (tweak `shorthands`)
 
