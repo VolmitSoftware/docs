@@ -2,7 +2,7 @@
 title: "Inscribe: Integrations and diagnostics"
 description: "Economy, debug reports, release notices, and metrics"
 published: true
-date: 2026-11-02T00:00:00.000Z
+date: 2026-11-17T00:00:00.000Z
 tags: "inscribe, integrations, diagnostics"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
@@ -18,11 +18,11 @@ Refused payments leave items unchanged. Both menus recheck their session after a
 
 ## Debug reports
 
-Run `/inscribe debug dump` for a local report, or `/inscribe debug version` for the installed version.
+Run `/inscribe debug dump` for a report, or `/inscribe debug version` for the installed version.
 
 Reports include server and plugin versions, scheduler, hot reload settings, merge and repair-cost options, prices, rule count, active menus, queued actions, language-source state, update settings, and bStats state.
 
-Uploads require both `debug.uploadEnabled = true` (the default) and an explicit `/inscribe debug dump upload=true`. Otherwise the command writes only to `plugins/Inscribe/debug/`. Uploads go to mclo.gs through the shared diagnostic service.
+`/inscribe debug dump` saves a report under `plugins/Inscribe/debug/` and uploads it to mclo.gs by default. Use `upload=false` for a local-only report, or set `debug.uploadEnabled = false` to block all uploads. Uploads go through the shared diagnostic service.
 
 ## Release notifications
 

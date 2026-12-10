@@ -2,7 +2,7 @@
 title: System and updates
 description: Open Administration > System & Updates for system health and application updates
 published: true
-date: 2026-11-06T00:00:00.000Z
+date: 2026-11-16T09:00:00.000Z
 tags: ascendant, discord, updates, deployment
 editor: markdown
 dateCreated: 2026-11-01T00:00:00.000Z
@@ -39,3 +39,18 @@ Health collects independent readings with bounded timeouts. One failed reading b
 Health does not call Discord, GitHub or marketplaces. Saved provider credentials are marked unverified; their presence does not confirm validity or permissions. Detail links open the existing configuration and history pages. The page does not retry failed jobs, send alerts, publish releases or change settings.
 
 Local sample review sessions can use fictional community records while showing actual local disk and engine readings. The banner distinguishes that mixed view. This dashboard cannot report its own outage while stopped; external VPS monitoring remains separate.
+
+## Channels Ascendant can't view
+
+Since 16 November 2026, Discord leaves out channels the bot can't view when the dashboard loads a server's channels, so channel pickers list only channels Ascendant can view. The bot still learns about those hidden channels over its live connection and reports their IDs with its heartbeat.
+
+When a saved channel is not in a picker's list, the picker keeps the saved ID and labels it:
+
+| Label | Meaning |
+| --- | --- |
+| **Hidden from Ascendant** | The channel exists, but Ascendant lacks View Channel there. Give Ascendant View Channel on it, then reload channels. |
+| **Deleted channel** or **Deleted category** | The bot is connected and does not know the channel, so it no longer exists. Choose another one. |
+| **Missing channel** | The bot heartbeat is stale or missing, so the dashboard can't tell which case applies. |
+
+Single-channel pickers also show this explanation below the field. Saving keeps the saved ID until you choose another channel. Ascendant reports at most 1,000 hidden channels; any beyond that show as deleted.
+

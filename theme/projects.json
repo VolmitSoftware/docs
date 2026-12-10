@@ -1,290 +1,5 @@
 [
   {
-    "name": "Axion",
-    "path": "axion",
-    "href": "/axion",
-    "description": "Sign-directed mining, harvesting, and item collection",
-    "mark": "A",
-    "color": "#f28c45",
-    "group": "Plugins",
-    "sections": [
-      {
-        "title": "Start here",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Overview",
-                "href": "/axion/00-overview"
-              },
-              {
-                "title": "Installation",
-                "href": "/axion/01-installation"
-              },
-              {
-                "title": "Commands and permissions",
-                "href": "/axion/02-commands-permissions"
-              },
-              {
-                "title": "Configuration",
-                "href": "/axion/03-configuration"
-              },
-              {
-                "title": "Languages",
-                "href": "/axion/04-languages"
-              },
-              {
-                "title": "Shared language guide",
-                "href": "/languages"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Reference",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Machines and routes",
-                "href": "/axion/05-machines-routes"
-              },
-              {
-                "title": "Integrations",
-                "href": "/axion/06-integrations"
-              },
-              {
-                "title": "Diagnostics",
-                "href": "/axion/07-diagnostics"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "name": "Bastion",
-    "path": "bastion",
-    "href": "/bastion",
-    "description": "Land claims, protection rules, and child plots for rent or sale",
-    "mark": "B",
-    "group": "Plugins",
-    "sections": [
-      {
-        "title": "Start here",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Installation",
-                "href": "/bastion/01-installation"
-              },
-              {
-                "title": "Commands and permissions",
-                "href": "/bastion/02-commands"
-              },
-              {
-                "title": "Integrations and languages",
-                "href": "/bastion/03-integrations-languages"
-              },
-              {
-                "title": "Protection settings",
-                "href": "/bastion/04-protection-settings"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Reference",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Claim welcome messages",
-                "href": "/bastion/05-claim-welcome-messages"
-              },
-              {
-                "title": "Notification inbox",
-                "href": "/bastion/06-notification-inbox"
-              },
-              {
-                "title": "Public directory",
-                "href": "/bastion/07-public-directory"
-              },
-              {
-                "title": "Capabilities",
-                "href": "/bastion/08-feature-map"
-              },
-              {
-                "title": "Java integration",
-                "href": "/bastion/09-api"
-              },
-              {
-                "title": "Shared language guide",
-                "href": "/languages"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "name": "Cache",
-    "path": "cache",
-    "href": "/cache",
-    "description": "Kits, keys, and crates with an in-game editor",
-    "mark": "C",
-    "group": "Plugins",
-    "sections": [
-      {
-        "title": "Start here",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Installation and compatibility",
-                "href": "/cache/01-installation-compatibility"
-              },
-              {
-                "title": "Commands and permissions",
-                "href": "/cache/02-commands-permissions"
-              },
-              {
-                "title": "Kits and rewards",
-                "href": "/cache/03-kits-rewards"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Reference",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Keys and displays",
-                "href": "/cache/04-keys-displays"
-              },
-              {
-                "title": "Configuration and languages",
-                "href": "/cache/05-configuration-languages"
-              },
-              {
-                "title": "Delivery and recovery",
-                "href": "/cache/06-delivery-recovery"
-              },
-              {
-                "title": "Feature reference",
-                "href": "/cache/07-feature-map"
-              },
-              {
-                "title": "Developer API",
-                "href": "/cache/08-api"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "name": "GlacialRush",
-    "path": "glacialrush",
-    "href": "/glacialrush",
-    "description": "Three-faction conquest arenas, equipment kits, and combat tools",
-    "mark": "G",
-    "group": "Plugins",
-    "sections": [
-      {
-        "title": "Start here",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Operator guide",
-                "href": "/glacialrush/01-operator-guide"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "name": "Inscribe",
-    "path": "inscribe",
-    "href": "/inscribe",
-    "description": "Enchantment extraction and enchanted-book application",
-    "mark": "I",
-    "group": "Plugins",
-    "sections": [
-      {
-        "title": "Start here",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Installation",
-                "href": "/inscribe/01-installation"
-              },
-              {
-                "title": "Enchantment transfers",
-                "href": "/inscribe/02-enchantment-transfers"
-              },
-              {
-                "title": "Configuration",
-                "href": "/inscribe/03-configuration"
-              },
-              {
-                "title": "Commands and permissions",
-                "href": "/inscribe/04-commands-permissions"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Reference",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Languages and editors",
-                "href": "/inscribe/05-languages-editors"
-              },
-              {
-                "title": "Integrations and diagnostics",
-                "href": "/inscribe/06-integrations-diagnostics"
-              },
-              {
-                "title": "Capabilities",
-                "href": "/inscribe/07-feature-map"
-              },
-              {
-                "title": "Shared language guide",
-                "href": "/languages"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
     "name": "Iris",
     "path": "iris",
     "href": "/iris",
@@ -1424,65 +1139,6 @@
     ]
   },
   {
-    "name": "Foundation",
-    "path": "foundation",
-    "href": "/foundation",
-    "description": "Homes, moderation, utilities, kits, and economy",
-    "icon": "/home-assets/foundation.png",
-    "color": "#a8a29e",
-    "group": "Plugins",
-    "sections": [
-      {
-        "title": "Start here",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Overview",
-                "href": "/foundation/00-overview"
-              },
-              {
-                "title": "Installation and configuration",
-                "href": "/foundation/01-installation-configuration"
-              },
-              {
-                "title": "Commands and permissions",
-                "href": "/foundation/02-commands-permissions"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Reference",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Modules and behavior",
-                "href": "/foundation/03-modules-features"
-              },
-              {
-                "title": "Operations, storage, and recovery",
-                "href": "/foundation/04-operations-safety"
-              },
-              {
-                "title": "Integrations and service APIs",
-                "href": "/foundation/05-integrations-api"
-              },
-              {
-                "title": "Languages",
-                "href": "/languages"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
     "name": "ByteCompanions",
     "path": "bytecompanions",
     "href": "/bytecompanions",
@@ -1750,169 +1406,11 @@
     ]
   },
   {
-    "name": "SkyPrime",
-    "path": "skyprime",
-    "href": "/skyprime",
-    "description": "Shared-grid survival islands, teams, and progression",
-    "icon": "/home-assets/skyprime.png",
-    "color": "#7dd3fc",
-    "group": "Plugins",
-    "sections": [
-      {
-        "title": "Start here",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Installation and configuration",
-                "href": "/skyprime/01-installation-configuration"
-              },
-              {
-                "title": "Commands and permissions",
-                "href": "/skyprime/02-commands-permissions"
-              },
-              {
-                "title": "Islands and progression",
-                "href": "/skyprime/03-islands-progression"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Reference",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Starter templates",
-                "href": "/skyprime/06-starter-templates"
-              },
-              {
-                "title": "Island research",
-                "href": "/skyprime/08-research"
-              },
-              {
-                "title": "Events and boosters",
-                "href": "/skyprime/09-events-boosters"
-              },
-              {
-                "title": "Island contracts",
-                "href": "/skyprime/10-contracts"
-              },
-              {
-                "title": "Favorites and ratings",
-                "href": "/skyprime/11-favorites-ratings"
-              },
-              {
-                "title": "Island activity history",
-                "href": "/skyprime/12-activity-history"
-              },
-              {
-                "title": "Island specializations",
-                "href": "/skyprime/13-specializations"
-              },
-              {
-                "title": "Island gamerules",
-                "href": "/skyprime/14-gamerules"
-              },
-              {
-                "title": "Operations and recovery",
-                "href": "/skyprime/04-operations-recovery"
-              },
-              {
-                "title": "Placeholders and API",
-                "href": "/skyprime/90-placeholders-api"
-              },
-              {
-                "title": "Languages",
-                "href": "/languages"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "name": "Static",
-    "path": "static",
-    "href": "/static",
-    "description": "Player statistics, profiles, and rankings",
-    "icon": "/home-assets/static.png",
-    "color": "#cbd5e1",
-    "group": "Plugins",
-    "sections": [
-      {
-        "title": "Start here",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Installation and configuration",
-                "href": "/static/01-installation-configuration"
-              },
-              {
-                "title": "Commands and languages",
-                "href": "/static/02-commands-languages"
-              },
-              {
-                "title": "Statistics",
-                "href": "/static/03-statistics"
-              },
-              {
-                "title": "History and records",
-                "href": "/static/05-history-records"
-              },
-              {
-                "title": "Milestones and seasons",
-                "href": "/static/06-milestones-seasons"
-              },
-              {
-                "title": "Dashboard and privacy",
-                "href": "/static/07-dashboard-privacy"
-              },
-              {
-                "title": "Tracking modules",
-                "href": "/static/08-tracking-modules"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Reference",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Compatibility and operations",
-                "href": "/static/04-compatibility-operations"
-              },
-              {
-                "title": "API and placeholders",
-                "href": "/static/90-api-placeholders"
-              },
-              {
-                "title": "Languages",
-                "href": "/languages"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
     "name": "GamemodeSwitcher",
     "path": "gamemodeswitcher",
     "href": "/gamemodeswitcher",
     "description": "Gamemode gestures, a selector menu, and commands",
-    "icon": "/home-assets/gamemodeswitcher.png",
+    "icon": "/home-assets/gamemodeswitcher.jpg",
     "color": "#bef264",
     "group": "Plugins",
     "sections": [
@@ -1945,60 +1443,10 @@
     ]
   },
   {
-    "name": "Titles",
-    "path": "titles",
-    "href": "/titles",
-    "description": "Cosmetic titles, collections, and timed grants",
-    "mark": "TI",
-    "group": "Plugins",
-    "sections": [
-      {
-        "title": "Operator reference",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Installation and configuration",
-                "href": "/titles/01-installation-configuration"
-              },
-              {
-                "title": "Commands and permissions",
-                "href": "/titles/02-commands-permissions"
-              },
-              {
-                "title": "Languages and catalog translations",
-                "href": "/titles/03-languages"
-              },
-              {
-                "title": "Compatibility and integrations",
-                "href": "/titles/04-compatibility-integrations"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Developer reference",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Public API and operation history",
-                "href": "/titles/05-public-api"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
     "name": "Brimstone",
     "path": "brimstone",
     "href": "/brimstone",
-    "description": "TNT launchers with seven effects, recipes, and fuel costs",
+    "description": "TNT launchers with twenty effects, recipes, and fuel costs",
     "icon": "/home-assets/brimstone.png",
     "color": "#ff6b6b",
     "group": "Plugins",
@@ -2058,6 +1506,14 @@
               {
                 "title": "Feature map",
                 "href": "/brimstone/08-feature-map"
+              },
+              {
+                "title": "Troubleshooting",
+                "href": "/brimstone/09-troubleshooting"
+              },
+              {
+                "title": "Developers",
+                "href": "/brimstone/10-developers"
               }
             ]
           }
@@ -2066,12 +1522,11 @@
     ]
   },
   {
-    "name": "Impulse",
-    "path": "impulse",
-    "href": "/impulse",
-    "description": "Dispenser machines for farming, collection, and construction",
-    "mark": "I",
-    "color": "#e69a68",
+    "name": "Inscribe",
+    "path": "inscribe",
+    "href": "/inscribe",
+    "description": "Enchantment extraction and enchanted-book application",
+    "icon": "/home-assets/inscribe.png",
     "group": "Plugins",
     "sections": [
       {
@@ -2081,38 +1536,20 @@
             "title": "",
             "links": [
               {
-                "title": "Overview",
-                "href": "/impulse/00-overview"
+                "title": "Installation",
+                "href": "/inscribe/01-installation"
               },
               {
-                "title": "Installation",
-                "href": "/impulse/01-installation"
+                "title": "Enchantment transfers",
+                "href": "/inscribe/02-enchantment-transfers"
+              },
+              {
+                "title": "Configuration",
+                "href": "/inscribe/03-configuration"
               },
               {
                 "title": "Commands and permissions",
-                "href": "/impulse/02-commands-permissions"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Configuration and use",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Configuration",
-                "href": "/impulse/03-configuration"
-              },
-              {
-                "title": "Languages",
-                "href": "/impulse/04-languages"
-              },
-              {
-                "title": "Machines",
-                "href": "/impulse/05-machines"
+                "href": "/inscribe/04-commands-permissions"
               }
             ]
           }
@@ -2125,48 +1562,20 @@
             "title": "",
             "links": [
               {
-                "title": "Integrations",
-                "href": "/impulse/06-integrations"
+                "title": "Languages and editors",
+                "href": "/inscribe/05-languages-editors"
               },
               {
-                "title": "Diagnostics",
-                "href": "/impulse/07-diagnostics"
+                "title": "Integrations and diagnostics",
+                "href": "/inscribe/06-integrations-diagnostics"
               },
               {
-                "title": "Feature reference",
-                "href": "/impulse/08-feature-map"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "name": "Husk",
-    "path": "husk",
-    "href": "/husk",
-    "description": "Template for multiversion Bukkit plugins and Fabric, Forge, and NeoForge mods",
-    "mark": "H",
-    "group": "Developer tools",
-    "sections": [
-      {
-        "title": "Documentation",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "01 - Building",
-                "href": "/husk/01-building"
+                "title": "Capabilities",
+                "href": "/inscribe/07-feature-map"
               },
               {
-                "title": "02 - Developing a project",
-                "href": "/husk/02-development"
-              },
-              {
-                "title": "03 - Running the example",
-                "href": "/husk/03-runtime"
+                "title": "Shared language guide",
+                "href": "/languages"
               }
             ]
           }
@@ -2309,7 +1718,7 @@
     "path": "optics",
     "href": "/optics",
     "description": "Portal geometry, shape masks and projection math library",
-    "mark": "OP",
+    "icon": "/home-assets/optics.png",
     "group": "Developer tools",
     "sections": [
       {
@@ -2456,6 +1865,38 @@
               {
                 "title": "13 - Project builds",
                 "href": "/servermultiplexor/13-project-builds"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Husk",
+    "path": "husk",
+    "href": "/husk",
+    "description": "Template for multiversion Bukkit plugins and Fabric, Forge, and NeoForge mods",
+    "icon": "/home-assets/husk.png",
+    "group": "Developer tools",
+    "sections": [
+      {
+        "title": "Documentation",
+        "groups": [
+          {
+            "title": "",
+            "links": [
+              {
+                "title": "01 - Building",
+                "href": "/husk/01-building"
+              },
+              {
+                "title": "02 - Developing a project",
+                "href": "/husk/02-development"
+              },
+              {
+                "title": "03 - Running the example",
+                "href": "/husk/03-runtime"
               }
             ]
           }

@@ -2,7 +2,7 @@
 title: "Brimstone: Diagnostics"
 description: "Status, debug reports, bStats, update notices, and console messages"
 published: true
-date: 2026-11-05T00:00:00.000Z
+date: 2026-11-26T00:00:00.000Z
 tags: "brimstone, diagnostics, bstats"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
@@ -12,21 +12,25 @@ This page covers how to check Brimstone's state, what its reports contain, the o
 
 ## Status
 
-`/brimstone status` shows five lines:
+`/brimstone status` shows six lines, and a seventh for players:
 
 | Line | Content |
 |---|---|
 | Configuration | Whether launches are enabled, the server language, and whether hot reload is on |
 | Effects | Configured launchers, active owned TNT, and active secondary effects |
+| World | Placed launchers in loaded chunks and blocks waiting to regenerate |
 | Services | Crafting, bStats, and update notices |
 | Compatibility | Java 25 and the supported Minecraft range, and Folia region or Bukkit main-thread scheduling |
-| Integrations | WorldGuard as ready, absent, degraded, or disabled, and whether other protection plugins are checked |
+| Integrations | WorldGuard as ready, absent, degraded, or disabled, whether other protection plugins are checked, and whether CoreProtect and PlaceholderAPI are attached |
+| You | Your cooldown, your active TNT against `limits.tntPerPlayer`, and your launches this session |
 
 The startup log ends with `Brimstone ready in <n> ms with <scheduler> scheduling and <n> TNT types.`. `/brimstone version` and `/brimstone debug version` print the installed version.
 
 ## Debug reports
 
 `/brimstone debug dump` saves a report under `plugins/Brimstone/debug/`. To upload one to mclo.gs, run `/brimstone debug dump upload=true`. `debug.uploadEnabled` defaults to on; set it to `false` to refuse uploads. A report uploads only when an operator asks for one.
+
+`/volmit plugins debug` writes a combined report for every installed Volmit plugin, and it includes Brimstone.
 
 Brimstone adds these entries to the shared report:
 
@@ -86,4 +90,5 @@ Set `metrics.enabled = false` in `brimstone.toml` or `/brimstone config` to stop
 - [Installation *Requirements and first start*](/brimstone/01-installation)
 - [Configuration *The `debug`, `metrics`, and `general` settings*](/brimstone/03-configuration)
 - [Integrations *WorldGuard, other protection plugins, and suite metrics*](/brimstone/06-integrations)
+- [Troubleshooting *Common problems and what to check*](/brimstone/09-troubleshooting)
 {.links-list}

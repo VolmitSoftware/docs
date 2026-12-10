@@ -110,7 +110,7 @@ The first-join and login editors list managed worlds, show the current destinati
 
 Access denial messages support `{world}` and `{permission}`. `rift.access.bypass` bypasses the permission requirement. Rift respects cancelled teleport events and checks destination access.
 
-A configured respawn world must be managed. If it is loaded, Rift considers its spawn instead of the server-selected respawn. Admission checks access, capacity, and cross-world entry restrictions, selecting an accessible loaded fallback if necessary. Same-world residents are not displaced by a lowered player limit, and departure restrictions do not block respawn. This setting does not load worlds.
+A configured respawn world must be managed. If it is loaded, Rift considers its spawn instead of the server-selected respawn. A player's working bed, respawn anchor, or spawn point set with `/spawnpoint` still takes priority, as in vanilla. The respawn world applies when the player has none or its block is missing. Admission checks access, capacity, and cross-world entry restrictions, selecting an accessible loaded fallback if necessary. Same-world residents are not displaced by a lowered player limit, and departure restrictions do not block respawn. This setting does not load worlds.
 
 Tags are operator labels. Use them with `/rift list tag=<tag>` and `/rift check-all tag=<tag>`.
 

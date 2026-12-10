@@ -52,6 +52,7 @@ The void generator uses `THE_VOID` biomes and a small bedrock spawn platform. Ex
 
 | Command | Permission | Effect |
 |---|---|---|
+| `/rift worlds` | `rift.list` | Open the world browser menu |
 | `/rift list [page] [tag] [group]` | `rift.list` | Browse known worlds and quarantine |
 | `/rift info <name>` | `rift.info` | Inspect one world |
 | `/rift check <name> [page]` | `rift.check` | Run read-only readiness checks |
@@ -62,9 +63,22 @@ The void generator uses `THE_VOID` biomes and a small bedrock spawn platform. Ex
 | `/rift policy edit [name]` | `rift.policy` | Open the 54-slot world-policy editor |
 | `/rift policy show <name>` | `rift.policy` | Inspect a saved policy profile |
 
-Pages default to 1, tags to `all`, and grouping to false. For example, `/rift check-all tag=resource group=true` checks worlds carrying that tag. `editor` is an alias for `config`. There is no reload command; valid file changes hot-load.
+`browse` and `gui` are aliases for `worlds`. Pages default to 1, tags to `all`, and grouping to false. For example, `/rift check-all tag=resource group=true` checks worlds carrying that tag. `editor` is an alias for `config`. There is no reload command; valid file changes hot-load.
 
 See [World policies](/rift/05-world-policies) for the policy mutation commands.
+
+### World browser
+
+`/rift worlds` opens a 54-slot menu of every loaded, managed, and discovered world. Each icon shows the world's state, player count and limit, environment, generator, tags, and startup and protection flags. Loaded worlds glint. Missing world files show as a barrier.
+
+- Left-click a loaded world to teleport to its spawn. Right-click any world to open its page.
+- The hopper cycles the filter between all, loaded, unloaded, and quarantined worlds. The name tag cycles operator tags.
+- The sapling opens world creation: choose the environment, generator, and type, then type the name in chat. The seed is random; use `/rift create` to choose one.
+- The comparator opens `/rift config`.
+
+A world's page offers teleport, load or unload, import, the policy editor, startup loading, protection, and the players present. Quarantine and unmanage sit on a separate row and open a confirmation screen; confirming there replaces the repeated `/rift delete` command. Quarantine entries restore with one click.
+
+Opening the browser needs `rift.list`. Each button appears only for players with that action's permission, and every click checks the permission again. Actions that change a world are hidden while an operation is running on it, and the menu refreshes in place until queued work finishes. Primary worlds cannot be unloaded, unmanaged, or quarantined from the menu, and protected worlds cannot be unmanaged or quarantined. Import from the menu uses the vanilla generator; use `/rift import` for another one.
 
 ## Languages and diagnostics
 

@@ -2,7 +2,7 @@
 title: "ByteCompanions: Configuration"
 description: "Every config.toml setting with its default, the in-game editor controls, and hot reload"
 published: true
-date: 2026-11-01T00:00:00.000Z
+date: 2026-11-26T00:00:00.000Z
 tags: "bytecompanions, configuration"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
@@ -18,11 +18,11 @@ Keys are written as `section.key`. A TOML table `[general]` with `enabled = true
 |---|---|---|
 | `general.enabled` | `true` | Master switch for companion visuals and gameplay bonuses. When false every world behaves like a hidden and bonus-disabled world; saved selections, progression, and particles return when it is turned back on. |
 | `general.language` | `"en_US"` | Server default locale stored as the directly editable `languages/<locale>.toml` file; a repository locale or a custom name of 2 to 32 letters, digits, `_` or `-`. See [Languages](/bytecompanions/04-languages). |
-| `general.updateNotifications` | `true` | Notify operators and players with `bytecompanions.update` about newer GitHub releases on join. Checks run once at startup; nothing is downloaded. |
+| `general.updateNotifications` | `true` | Notify operators and players with `bytecompanions.update` about newer GitHub releases on join. Checks once in the background when the plugin starts; `/volmit plugins updates` can check again after a 5-minute cooldown. Nothing is downloaded or installed. |
 | `general.autoLoadCompanions` | `true` | Load the companion definitions from the `companions` folder when the runtime starts. When false nobody can equip a companion. |
-| `general.companionLimits.maxTotalPerPlayer` | `2` | Maximum companions one player may equip at once; `-1` removes the limit. Lowering it keeps companions already equipped. |
-| `general.companionLimits.perModel.fullBody` | `1` | Maximum full-body companions one player may equip at once; `-1` removes the limit. |
-| `general.companionLimits.perModel.headOnly` | `1` | Maximum head-only companions one player may equip at once; `-1` removes the limit. |
+| `general.companionLimits.maxTotalPerPlayer` | `2` | Maximum companions one player may equip at once; `0` blocks equipping and `-1` removes the limit. Lowering it keeps companions already equipped. |
+| `general.companionLimits.perModel.fullBody` | `1` | Maximum full-body companions one player may equip at once; `0` blocks them and `-1` removes the limit. |
+| `general.companionLimits.perModel.headOnly` | `1` | Maximum head-only companions one player may equip at once; `0` blocks them and `-1` removes the limit. |
 
 ## metrics
 
@@ -59,7 +59,7 @@ Keys are written as `section.key`. A TOML table `[general]` with `enabled = true
 | Setting | Default | What it changes |
 |---|---|---|
 | `storage.backend` | `"json"` | Storage backend for player companions, collections, progression, and particle choices: `json`, `sqlite`, `h2`, or `mysql`. Data is not moved between backends; switching changes where new writes go and the old data stays in place. |
-| `storage.pool.connectionTimeoutMillis` | `5000` | SQL backends only.  Milliseconds to wait for a pooled connection; `0` uses the driver default, otherwise at least 250. |
+| `storage.pool.connectionTimeoutMillis` | `5000` | SQL backends only. Milliseconds to wait for a pooled connection; `0` uses 30000, otherwise at least 250. |
 | `storage.pool.maxLifetimeMillis` | `1800000` | Maximum lifetime of a pooled connection; `0` disables retirement, otherwise at least 30000. |
 | `storage.pool.maxPoolSize` | `10` | Maximum simultaneous database connections, at least 1. |
 | `storage.pool.minIdle` | `1` | Idle connections kept open, from 0 to `maxPoolSize`. |
@@ -107,6 +107,16 @@ World names must match exactly and must not be blank.
 | Setting | Default | What it changes |
 |---|---|---|
 | `menus.rightClickDashboard` | `true` | Open the companion dashboard when its owner right-clicks it with the main hand. |
+
+## presence
+
+| Setting | Default | What it changes |
+|---|---|---|
+| `presence.hideWhenInvisible` | `true` | Hide a player's companions while the player is invisible. |
+| `presence.combatHideSeconds` | `0` | Seconds to hide a player's companions after combat damage, from 0 to 300. 0 turns it off. |
+| `presence.levelNametag` | `true` | Show the level after the nametag of companions that level up. Players can turn it off with `/bytecompanions nametag off`. |
+| `presence.chatBubbles` | `true` | Show a short line above a companion when it levels up or eats a treat. |
+| `presence.bubbleSeconds` | `4` | Seconds a speech line stays, from 1 to 30. |
 
 ## collections
 

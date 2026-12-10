@@ -2,7 +2,7 @@
 title: "ByteCompanions: Installation"
 description: "Requirements, platform notes, first start, file locations, updating, and uninstalling"
 published: true
-date: 2026-11-01T00:00:00.000Z
+date: 2026-11-18T00:00:00.000Z
 tags: "bytecompanions, installation"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
@@ -28,7 +28,7 @@ Native adapters are selected by family. Minecraft 26.1 and 26.2 share one Paper 
 
 | Platform | Difference |
 |---|---|
-| Spigot | The general experience pickup buff (`vanilla.experience`) and the general `experience` booster channel need Paper events. With buffs or boosters enabled on Spigot, those entries must stay disabled or the file is rejected. The four source-specific experience channels work. Item names, lore, and inventory titles use Bukkit string conversion, so hover text and translatable components become plain colored text. |
+| Spigot | The general experience pickup buff (`vanilla.experience`) and the general `experience` booster channel need Paper events. With buffs or boosters enabled on Spigot, those entries must be left out or disabled, or the file is rejected. The four source-specific experience channels work. Item names, lore, and inventory titles use Bukkit string conversion, so hover text and translatable components become plain colored text. |
 | Folia and Canvas | Money costs need a Vault economy provider whose plugin declares Folia support. Without one, money purchases are unavailable; item and free costs still work. |
 
 Paper, Purpur, and Leaf behave the same.

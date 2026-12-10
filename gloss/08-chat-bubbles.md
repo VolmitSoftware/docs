@@ -2,7 +2,7 @@
 title: "Chat Bubbles"
 description: "Show a player's chat above their head"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-11-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
@@ -307,7 +307,7 @@ The enabled switch affects both the highlighted token and the full highlighted m
 
 `filters` contains ordered RE2 `match` expressions and literal `replace` strings. Dollar signs and backslashes in replacements remain literal. Filtering applies before formatting; an empty result cancels the message. `throttle` provides `repeatWindowTicks`, `maxRepeats`, and `minIntervalTicks`.
 
-Use `/ch list` and `/ch <channel>` to choose a channel, `/msg <player> <message>` for direct messages, and `/r <message>` to reply.
+Use `/ch list` and `/ch <channel>` to choose a channel, `/msg <player> <message>` (also `/tell` and `/w`) for direct messages, and `/r <message>` to reply. These private message commands exist only while `[features] channels` is on. When another plugin, such as Foundation or EssentialsX, already registers one of them, that command belongs to the other plugin and Gloss's direct channel is not used for it. Gloss also leaves `/r` when it leaves `/msg`. See [Configuration](/gloss/02-configuration).
 
 Direct messages use `channels/private.json`. In its format and hover card, `sender.*` describes
 the sender, `recipient.*` describes the intended recipient in both copies, and `viewer.*` describes

@@ -2,7 +2,7 @@
 title: "Holograms"
 description: "Create, edit, position, and format persistent Gloss holograms"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-12-05T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
@@ -123,7 +123,7 @@ For multiple pages, replace `lines` with `pages`. Each page needs a unique `id` 
 ]
 ```
 
-Use `/gloss hologram page id=spawn page=next player=Alex`, `page=prev`, or an exact page id. `actions` accepts up to 32 [actions](/gloss/12-actions); a hologram with actions creates an interaction box. `hitbox.width` defaults to `1.2`, `height` to `0.35`, and `perLine` to `false`. Width and height must be positive and at most `64`.
+Use `/gloss hologram page id=spawn page=next player=Alex`, `page=prev`, or an exact page id. `actions` accepts up to 32 [actions](/gloss/12-actions); a hologram with actions creates an interaction box. Left and right clicks on the box both run its actions, filtered by each action's `trigger`. `hitbox.width` defaults to `1.2`, `height` to `0.35`, and `perLine` to `false`. Width and height must be positive and at most `64`.
 
 ## Conditional variants
 

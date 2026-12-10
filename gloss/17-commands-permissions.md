@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Quick reference for Gloss commands and permissions"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-11-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
@@ -122,7 +122,9 @@ See [Data Files & Hot Reload](/gloss/03-data-files) for pack authoring and file 
 | `/gloss channel list` / `/gloss channel info <id>` | `gloss.channels` | Inspect channels |
 | `/gloss channel reset [name=*]` | `gloss.channels.reset` | Restore shipped channels |
 | `/ch <channel>` / `/ch list` | `gloss.chat.channel` | Select or list available channels |
-| `/msg <player> <message>` / `/r <message>` | `gloss.chat.msg` | Send or reply to a private message |
+| `/msg <player> <message>` (`/tell`, `/w`) / `/r <message>` | `gloss.chat.msg` | Send or reply to a private message |
+
+Gloss registers `/msg`, `/tell`, `/w` and `/r` only while `[features] channels` is on. A label that another plugin already registers belongs to that plugin, and that plugin's permissions apply. Gloss also leaves `/r` when it leaves `/msg`. See [Configuration](/gloss/02-configuration).
 
 `gloss.chat.mention` lets a sender trigger mention highlighting and sound. `gloss.chat.item` lets a sender use the channel's held-item token. Both default to true. Nametag and nameplate assignment permissions are the arbitrary nodes configured in `select.permission` and `variants[].permission`; they do not grant administration commands.
 

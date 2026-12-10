@@ -2,7 +2,7 @@
 title: "Rift: Feature Audit and Roadmap"
 description: "Implemented features and remaining work in recommended order"
 published: true
-date: 2026-10-16T00:00:00.000Z
+date: 2026-11-26T00:00:00.000Z
 tags: "rift, features, roadmap, audit"
 editor: markdown
 dateCreated: 2026-10-13T00:00:00.000Z
@@ -23,6 +23,7 @@ This checklist separates implemented features from proposed work. Reference-plug
 - [x] Player limits, cross-world entry/exit restrictions, and first-join/login destinations with numeric and world-selection editors.
 - [x] Optional cached PlaceholderAPI world counts, per-world state, generators, and active operations.
 - [x] 54-slot config, policy, and language editors with appropriate toggle, choice, and numeric controls.
+- [x] World browser menu with filters, teleport, lifecycle actions, confirmed quarantine and unmanage, and guided creation.
 - [x] Hot-loaded settings, profiles, and languages; personal locale preferences; English plus 17 translations.
 - [x] Translation downloads pinned to a published Git revision and installed on demand.
 - [x] Director help, hidden version alias, nested debug commands, and shared Volmit diagnostic menus.
@@ -60,6 +61,10 @@ The existing shared command, language, config, debug, update, feedback, and metr
 15. [ ] Extend policies with visibility and finer entity-spawn controls where needed.
 16. [ ] Add optional Chunky integration for pregeneration progress, cancellation, and preventing unload while generation runs.
 17. [ ] Consider confirmed regeneration with recoverable original storage after cloning, backups, and rollback have been verified.
+18. [ ] Add per-world Nether and End portal linking, so portals in a managed world lead to its chosen partner worlds. Fall back to vanilla routing when a partner is missing or unloaded, and apply entry policies at the destination.
+19. [ ] Add per-world hunger, advancement, and time-lock policies, plus a display alias used in menus, messages, and placeholders. Hidden worlds stay out of lists and completion for players without a view permission, and a per-world whitelist adds named players on top of the entry permission.
+20. [ ] Add optional entry fees charged through an installed economy plugin, with a bypass permission, a refund when the teleport fails, and no charge for respawns or evacuation.
+21. [ ] Add a read-only preview and confirmed import of Multiverse worlds and their supported properties, reporting every setting that has no Rift equivalent. Never change Multiverse's files.
 
 Inventory separation, economy ownership, cross-server transfers, automatic permanent deletion, and a built-in pregenerator are outside the default scope. Rift must not take over another plugin's dimensions without an explicit ownership contract.
 

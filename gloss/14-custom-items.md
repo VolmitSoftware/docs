@@ -2,13 +2,14 @@
 title: "Custom Items & Item Providers"
 description: "Use items from supported plugins in Gloss menus and panels"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-11-25T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
 ---
 Gloss menus and panels can show items from ten supported item plugins. The resulting icon keeps the
-model, name, lore, and data components supplied by that plugin.
+model and data components supplied by that plugin. In inventory menus, `name` and `lore` replace the
+plugin's own name and lore when set.
 
 ## The `customItem` icon
 
@@ -20,7 +21,9 @@ are the JSON keys.
   "type": "customItem",
   "provider": "itemsadder",
   "item": "myitems:ruby",
-  "count": 1
+  "count": 1,
+  "name": "&cRuby Shop",
+  "lore": ["&7Costs 5 coins", "&7Click to buy"]
 }
 ```
 
@@ -31,9 +34,16 @@ are the JSON keys.
 | `item` | string | yes | Not applicable | The provider's own id, passed through verbatim with case preserved |
 | `count` | int | no | `0`, rendered as `1` | Stack size. The icon applies `count > 0 ? count : 1` |
 | `style` | object | no | icon defaults | The shared display-style block every icon type accepts |
+| `name` | string | no | the provider's name | Inventory slot name. Supports colors and expressions |
+| `lore` | string array | no | the provider's lore | Inventory slot lore. A non-empty list replaces every provider lore line. Supports colors and expressions |
 
 `item` is passed to the provider with its case preserved, and the provider decides how namespaces
 and letter case work. It is the same key the vanilla `item` icon uses.
+
+`name` and `lore` change only what the inventory slot shows. They use the same text and expression
+context as vanilla `item` icons, so one provider item can carry different text in each menu. A
+holographic menu shows only the item model, and the `give` and `take` actions use the provider's
+unchanged item.
 
 ### Setting one by command
 

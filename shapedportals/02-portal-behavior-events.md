@@ -2,7 +2,7 @@
 title: "Shaped Portals: Portal behavior and troubleshooting"
 description: "How portals are created, saved, repaired, and protected"
 published: true
-date: 2026-11-02T00:00:00.000Z
+date: 2026-11-26T00:00:00.000Z
 tags: "shapedportals, portals, events, persistence"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -84,7 +84,7 @@ Edit these messages under `[portal.failure]` in `languages/<locale>.toml` or in 
 | A frame fails on Folia | Keep the full shape inside one currently owned region |
 | Missing portal blocks come back | This is normal repair behavior while the frame is valid and the cells are replaceable |
 | A portal disappears | Check for a broken frame or occupied interior, then inspect the console for persistence or region errors |
-| Changes are not being repaired | Check integrity is enabled and the portal's chunks are loaded |
+| Changes are not being repaired | Check integrity is enabled. `/sp status` counts portals waiting for unloaded chunks or, on Folia, spanning more than one region |
 | Teleport refuses to move you | Check the portal still exists, its world is available, a safe landing exists, and no plugin cancelled the move |
 | The destination portal is a rectangle | This is normal: vanilla creates destination portals and decides where they go |
 {.dense}

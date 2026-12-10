@@ -2,7 +2,7 @@
 title: "Components & Hitboxes"
 description: "Build menu buttons, toggles, forms, lists, tabs, and their click areas"
 published: true
-date: 2026-11-05T00:00:00.000Z
+date: 2026-12-05T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
@@ -318,6 +318,8 @@ Gloss accepts uncancelled main-hand clicks:
 | Right click, not sneaking | `RIGHT_CLICK_AIR`, `RIGHT_CLICK_BLOCK` | `right_click` |
 | Left click, sneaking | `LEFT_CLICK_AIR`, `LEFT_CLICK_BLOCK` | `shift_left_click` |
 | Right click, sneaking | `RIGHT_CLICK_AIR`, `RIGHT_CLICK_BLOCK` | `shift_right_click` |
+
+A right click with an empty main hand that hits no block sends nothing to the server, so it cannot reach a component; left clicks and right clicks while holding an item always can.
 
 Off-hand and physical interactions are ignored. Solid blocks between the player and the component block the click; passable blocks, fluids and entities do not. An accepted menu click does not also perform the vanilla interaction.
 

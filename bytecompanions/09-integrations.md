@@ -2,7 +2,7 @@
 title: "ByteCompanions: Integrations"
 description: "PlaceholderAPI keys, WorldGuard flags, Vault costs, Nexo and ItemsAdder items, and WorldEdit"
 published: true
-date: 2026-10-15T00:00:00.000Z
+date: 2026-11-16T00:00:00.000Z
 tags: "bytecompanions, integrations, placeholderapi, worldguard"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
@@ -25,6 +25,14 @@ ByteCompanions declares PlaceholderAPI, WorldGuard, WorldEdit, Vault, Nexo, and 
 | `%bytecompanions_player-total%` | Number of registered companions the player has `bytecompanions.companion.<id>` for |
 | `%bytecompanions_has-equipped.<id>%` | `true` when the player has that companion equipped |
 | `%bytecompanions_has-unlocked.<id>%` | `true` when the player has `bytecompanions.companion.<id>` and the ID is registered |
+| `%bytecompanions_level.<id>%` | The player's level with that companion, `0` without progression |
+| `%bytecompanions_xp.<id>%` | The player's XP with that companion |
+| `%bytecompanions_progress.<id>%` | Progress toward the next level as a percentage, `100` at the top level |
+| `%bytecompanions_nickname.<id>%` | The player's name for that companion, or `---` when none is set |
+| `%bytecompanions_variant.<id>%` | The selected outfit ID, or `---` for the default |
+| `%bytecompanions_booster-time%` | Time left on the player's longest running personal booster, such as `1h 20m`, or `---` |
+| `%bytecompanions_loadouts%` | Number of saved loadouts |
+| `%bytecompanions_unlocks%` | Number of active stored unlocks, timed ones included until they end |
 | `%bytecompanions_available%` | `true` while the plugin runtime is active |
 
 Unknown keys return nothing, so PlaceholderAPI leaves them unchanged; a key that fails inside the plugin returns `---`. Permission values come from a snapshot refreshed on the player's thread every 20 ticks, so a permission change can take up to one second to show in an asynchronous request. Offline players without a session return the empty, zero, or `false` values.
@@ -53,9 +61,11 @@ The flags register while the plugin loads, so installing or removing WorldGuard 
 
 | | |
 |---|---|
-| Enables | Money costs for upgrades and boosters through a registered economy provider |
-| Without it | Purchases with a `money` cost are unavailable; item-only and free costs still work |
-| Gated by | A `cost.money` value in `features/progression.toml` |
+| Enables | Money costs for upgrades and boosters, and companion purchases from the dashboard |
+| Without it | Purchases with a `money` cost are unavailable; item-only and free costs still work, and the Buy button reports that the shop is closed |
+| Gated by | A `cost.money` value in `features/progression.toml`, or a `[shop]` section in a companion file |
+
+A companion with a `[shop]` section shows a Buy button on its dashboard to players who do not own it and have `bytecompanions.command.buy`. Confirming charges the price and stores the unlock, permanent or for `shop.duration`. If the unlock cannot be saved, the charge is refunded; a failed refund is logged at `SEVERE` with the player and amount so staff can pay it back.
 
 On Folia and Canvas the plugin that registers the economy service must declare Folia support, or money purchases stay unavailable. A provider that fails after a possible withdrawal leaves the purchase for review; see [Progression and boosters](/bytecompanions/07-progression-and-boosters#administration-and-payment-review).
 

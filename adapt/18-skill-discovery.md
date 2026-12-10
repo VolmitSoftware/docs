@@ -337,7 +337,7 @@ Each discovery pays once. The record is kept per player per key.
 | Right-clicking a player | that player's UUID | `discoverPlayerXP` | none |
 | Active potion effect on an entity you right-click | effect type plus roman amplifier | `discoverPotionXP` | none |
 | Looking at a block in a new biome | biome key | `discoverBiomeXP` | `discovery.biomes` |
-| Changing world, 15 ticks after arrival | world identity plus seed | `discoverWorldXP` | none |
+| Changing world, 15 ticks after Adapt notices the change (on Folia, within 10 ticks of arrival) | world identity plus seed | `discoverWorldXP` | none |
 | The dimension of a newly seen world | `World.Environment` | `discoverEnvironmentXP` | none |
 | Collecting vanilla experience | not a discovery | the raw vanilla amount, up to `orbXpPerWindow` per `orbXpWindowSeconds` | none |
 | Entering a chunk for the first time | world plus chunk position | `discoverChunkXP` | none |

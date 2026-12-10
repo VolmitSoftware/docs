@@ -2,7 +2,7 @@
 title: "Inscribe: Configuration"
 description: "Typed TOML settings, validation, hot reload, and in-game editing"
 published: true
-date: 2026-11-05T00:00:00.000Z
+date: 2026-11-17T00:00:00.000Z
 tags: "inscribe, configuration"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
@@ -21,15 +21,15 @@ Configuration lives at `plugins/Inscribe/inscribe.toml`. Open `/inscribe config`
 | `hotReload.pollIntervalMillis` | `1000` | Milliseconds between file checks, limited to 250 through 60000 |
 | `hotReload.cooldownMillis` | `1500` | Milliseconds a changed file must stay unchanged before it applies, limited to 250 through 60000 |
 | `hotReload.notifyOperators` | `true` | Show applied or rejected file changes in the action bar of players with `inscribe.config` |
-| `debug.uploadEnabled` | `true` | Permit explicitly requested diagnostic uploads |
+| `debug.uploadEnabled` | `true` | Allow `/inscribe debug dump` to upload reports to mclo.gs. `false` blocks all uploads |
 | `transfers.allowCreative` | `false` | Permit creative-mode transfers |
 | `transfers.allowUnsafe` | `false` | Preserve levels above vanilla maximums. Compatibility and conflicts stay enforced |
 | `transfers.mergeEqualLevels` | `true` | A book level equal to the item's level raises it by one, up to the vanilla maximum |
 | `transfers.increaseRepairCost` | `true` | Applying a book raises the item's repair cost like an anvil |
 | `transfers.extractionMaterials` | `[]` | Item materials that allow extraction. Empty allows every eligible item |
 | `transfers.applicationMaterials` | `[]` | Item materials that accept books. Empty allows every compatible item |
-| `transfers.bookName` | `""` | Extracted-book name with `&` color codes and `%player%`. Empty keeps the vanilla name |
-| `transfers.bookLore` | `[]` | Extracted-book lore lines with `&` color codes and `%player%`. Empty adds no lore |
+| `transfers.bookName` | `""` | Extracted-book name with MiniMessage and `%player%`. Empty keeps the vanilla name |
+| `transfers.bookLore` | `[]` | Extracted-book lore lines with MiniMessage and `%player%`. Empty adds no lore |
 | `pricing.currency` | `EXPERIENCE` | Raw experience points, or `MONEY`, which requires Vault |
 | `pricing.extractionCost` | `100` | Default cost per selected enchantment |
 | `pricing.extractionCostPerLevel` | `false` | Multiply extraction cost by the enchantment level |

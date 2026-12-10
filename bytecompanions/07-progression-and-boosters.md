@@ -2,7 +2,7 @@
 title: "ByteCompanions: Progression and boosters"
 description: "Companion levels, upgrade tracks, XP sources, costs, boosters, and reviewing uncertain purchases"
 published: true
-date: 2026-10-18T00:00:00.000Z
+date: 2026-11-26T00:00:00.000Z
 tags: "bytecompanions, progression, boosters"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
@@ -69,6 +69,18 @@ The cooldown is per player and source. An empty `allowed-worlds` list allows eve
 
 Mining counts ore blocks that drop experience; placed ores and ores moved by pistons are marked in chunk data and excluded. Mob kills need a player-caused kill, original experience, and a recorded natural, chunk generation, or raid spawn. Fishing needs a caught item with experience. Cancelled events award nothing. Boosted companion XP keeps its fraction to six decimal places across restarts; menus show whole numbers. Administrative grants are whole amounts without boosters.
 
+Treats are items that feed XP to the holder's equipped companions when right-clicked:
+
+```toml
+[treats.cookie]
+name = "<gold>Companion Cookie"
+material = "COOKIE"
+xp = 25
+companions = []
+```
+
+`xp` is 1 to 1000000 per companion. `companions` limits a treat to some companion IDs; empty means every companion with progression. `/bytecompanions treat give <player> <treat> [amount]` gives them. One right-click uses one item and gives each eligible equipped companion the XP, with the permission XP bonus and boosters applied. Treats are never eaten or placed as their base item.
+
 `serverRules.bonusDisabledWorlds` and a WorldGuard `bytecompanions-bonuses` deny flag suspend automatic XP and bonuses at the player's location. Purchased upgrades, levels, and activations are kept, and booster timers keep running.
 
 ## Costs
@@ -127,7 +139,7 @@ Server boosters use real elapsed time, including downtime. Saved activations kee
 | `/bytecompanions transactions resolve <transaction> cancel` | Closes the record without granting it | Console or player |
 {.dense}
 
-Every purchase is journaled before money or items move. If the economy provider fails after it may have withdrawn money, or a failure happens after items were taken, the purchase is held for review and the player cannot buy again until it is resolved. A purchase that stops before payment starts, for example because the player left or the server restarted, is cancelled automatically and does not need review. Transaction IDs are the UUIDs that `transactions list` prints. Neither resolution charges or refunds; settle money or items with your economy tools first, then resolve the record.
+Every purchase is journaled before money or items move. If the economy provider fails after it may have withdrawn money, or a failure happens after items were taken, the purchase is held for review and the player cannot buy again until it is resolved. A purchase that stops before payment starts, for example because the player left or the server restarted, is cancelled automatically and does not need review. Transaction IDs are the UUIDs that `transactions list` prints. Neither resolution charges or refunds; settle money or items with your economy tools first, then resolve the record. A record that is already granted or cancelled keeps its outcome, and the command says so.
 
 ## Related pages
 

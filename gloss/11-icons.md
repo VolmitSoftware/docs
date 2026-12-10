@@ -2,7 +2,7 @@
 title: "Icons"
 description: "Use text, images, items, blocks, heads, and entities as menu icons"
 published: true
-date: 2026-11-05T00:00:00.000Z
+date: 2026-12-05T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
@@ -201,7 +201,7 @@ Animated images use the same pixel mapping, so the two-tick minimum caps them at
 
 Item ids must be lowercase namespaced keys, such as `diamond_sword` or `minecraft:diamond_sword`. Unknown or malformed ids use the missing icon without breaking the rest of the menu. Item icons that are not blocks draw with their inventory model, so a `trident`, `shield` or `spyglass` keeps the size of other items. Blocks keep their full model. Item icons draw on the center of their collision plane, 0.05 blocks below the component's position. A flat item with a count above 1 rises 0.09 blocks to leave room for its count. Block-shaped items and player heads do not rise. A count above 1 adds a stack badge. `countFormat` defaults to `&f&l{count}` and accepts colors, expressions, and the `{count}` token; an empty format hides its text. Custom-item icons use the same setting.
 
-Inventory item, player-head, and block icons accept `name` and a `lore` string array. Both use the inventory entry’s text and expression context. Omitted names preserve the normal item name.
+Inventory item, custom-item, player-head, and block icons accept `name` and a `lore` string array. Both use the inventory entry’s text and expression context. Omitted names preserve the normal item name.
 
 A material that reports `isBlock()` renders as a block model, except for `BARRIER`, `LIGHT`, `HOPPER`, `TURTLE_EGG`, grass (`grass` / `short_grass`), `TALL_GRASS`, `GLASS_PANE` and the sixteen stained glass panes, `POPPY` and `DANDELION`, which stay flat.
 
@@ -226,6 +226,8 @@ The `player` value is trimmed and run through the viewer-aware text pipeline. In
 A result is eligible for a profile request only when it is 1–16 ASCII letters, digits or underscores. An invalid name or unresolved placeholder uses `[playerHeads] unknownFallbackItem` without making an outbound request, as does `[playerHeads] enabled = false`. See [Configuration](/gloss/02-configuration).
 
 A literal name stops refreshing once it resolves; dynamic or unresolved names follow `refreshTicks`.
+
+A resolved profile with no skin keeps its owner only when its id is a Mojang account id. An offline-mode player without a skin draws the default head without an owner, so neither the server nor the client asks Mojang for a profile that cannot exist.
 
 `playerHead` is configured in JSON or the web editor. The `seticon` command has no player-head type, and the public `HoloIcon` API has no player-head factory.
 

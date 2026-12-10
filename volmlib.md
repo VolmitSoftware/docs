@@ -2,7 +2,7 @@
 title: "VolmLib"
 description: "The shared library behind the Volmit Software plugin suite"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-11-26T00:00:00.000Z
 tags: "volmlib"
 editor: markdown
 dateCreated: 2026-08-12T00:00:00.000Z

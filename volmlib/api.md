@@ -2,7 +2,7 @@
 title: "VolmLib API"
 description: "VolmLib documentation: API overview for plugin developers"
 published: true
-date: 2026-10-28T00:00:00.000Z
+date: 2026-12-09T00:00:00.000Z
 tags: "volmlib, api"
 editor: markdown
 dateCreated: 2026-08-12T00:00:00.000Z
@@ -19,7 +19,7 @@ For the shared build script, concurrency controls, and tests-only runs, see [Wor
 | `util.scheduling` | Paper/Folia-safe global, region, and entity tasks |
 | `util.parallel` | Batched background work and executor lifecycle |
 | `util.event` | Shared permission-check interaction events |
-| `util.bukkit` | Inventory-view access, experience awards, and entity initialization |
+| `util.bukkit` | Inventory-view access, experience awards, entity initialization, and world-change notices |
 | `util.bukkit.papi` | PlaceholderAPI expansions and snapshot stores |
 | `util.director` | Commands, help, and completion |
 | `util.localization` | Message catalogs, on-demand translations, and player language preferences |
