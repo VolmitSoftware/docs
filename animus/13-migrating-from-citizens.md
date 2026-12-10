@@ -80,7 +80,7 @@ A label uses 1-32 lowercase letters, digits, `_` or `-`, and each copy needs a d
 | `/npc create <name>` | `/animus create <id> name=<name>`: spawns where you stand, facing your way |
 | `/npc select <id>` | `/animus select <id>`, or click the NPC with the wand (`/animus tools wand`) |
 | `/npc list` | `/animus list` |
-| `/npc remove` | `/animus delete <npc>`; `/animus rollback` restores it |
+| `/npc remove` | `/animus delete <npc>`; `/animus undo` restores it |
 | `/npc copy` | `/animus clone <npc> <id>` |
 | `/npc spawn`, `/npc despawn` | `/animus spawn <npc>`, `/animus despawn <npc>` |
 | `/npc skin <player>` | `/animus npc skin <npc> <player>`, also from the console |

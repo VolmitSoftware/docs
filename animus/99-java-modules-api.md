@@ -14,7 +14,7 @@ The API comes in two artifacts. `animus-api` (package `art.arcane.animus.api`, J
 
 Two examples show the API in use:
 
-- The [example plugin](https://github.com/VolmitSoftware/Animus/tree/master/examples/plugins/npc-demo) is a Bukkit plugin built on the public API alone. It makes a temporary NPC that walks and talks, cancels left clicks, counts right clicks in its own definition module, and saves a persistent NPC to sit on.
+- The [example plugin](https://github.com/VolmitSoftware/Animus/tree/master/examples/plugins/npc-demo) is a Bukkit plugin built on the public API alone. It makes a temporary NPC that walks and talks, cancels left clicks, counts right clicks in its own definition module, saves a persistent NPC to sit on and finds it again after a restart, and keeps players from hurting either NPC.
 - The [reference module](https://github.com/VolmitSoftware/Animus/tree/master/examples/modules/reference) is a Java module. It registers a `reference:hello` action and counts interactions. It registers no protection or economy hook, because only one module can provide each and an example that claimed one would keep a real provider from enabling.
 
 ## Depending on the API
@@ -79,6 +79,8 @@ public final class Greeter extends JavaPlugin {
 `BukkitNpcs` converts between Bukkit types and the service's own: `location(Location)` and `location(NpcLocation)` (when the world is loaded), and `item(ItemStack)` for an `ItemSpec` with the stack's id, count and components.
 
 `AnimusNpcs` also looks NPCs up at once, from any thread: by id (`byKey`), by UUID (`byUuid`), by display name ignoring case and colours (`byName`), and all of them in id order (`all`). Each `NpcInfo` holds the UUID, id, folder, display name and whether it is spawned. Temporary NPCs are included. These answers come from the loaded definitions, not from where an NPC stands now; `npcs.state(npc)` gives that.
+
+On every platform, Java modules included, `npcs.definitions().byName(name)` finds NPCs by display name the same way and answers through the service: at most 100 `Summary` entries in id order, or `INVALID` for a blank name.
 
 ## Creating and editing NPCs
 
@@ -164,8 +166,12 @@ A `Flag` names one value in behavior state, the same values `animus:set-flag` an
 ```java
 Flag greeted = Flag.relationship("town", "greeted", npc, player.getUniqueId());
 npcs.setFlag(greeted, Optional.of("true"));
-npcs.flag(greeted).thenAccept(value -> ...);   // Optional.of("true"), or empty when unset or expired
+npcs.flag(greeted).thenAccept(read -> {
+    Optional<String> value = read.value().orElse(Optional.empty());   // Optional.of("true"), or empty when unset or expired
+});
 ```
+
+`flag` answers an `Outcome<Optional<String>>`: `OK` with the value, or `OK` with an empty value when the flag is unset or expired.
 
 `Flag.npc`, `Flag.player`, `Flag.relationship` and `Flag.global` pick the scope. Values are JSON (`true`, `3`, `"gold"`, lists and objects within the behavior value bounds); `null` is refused, and an empty value unsets the flag. Flags are saved as behaviors save them.
 
@@ -193,8 +199,13 @@ Every hook is optional:
 | `spawned(npc)` | The NPC became active: it spawned, loaded with its chunk or came back after dying | The NPC's thread |
 | `clicked(npc, player, attack)` | A player clicked the NPC and no `VirtualNpcInteractionEvent` listener cancelled it, after the click's behavior trigger, whether or not a behavior used the click | The clicking player's thread |
 | `ticked(npc)` | Every tick interval while the NPC is active | The NPC's thread |
+| `despawned(npc)` | The NPC stopped being active: it despawned, unloaded with its chunk, was deleted or was replaced by another UUID. A deleted NPC's hook gets the data it showed last | The NPC's thread |
+| `changed(npc, previous)` | A save gave the NPC this module's data or changed it, from the service, commands, the web editor or an import. `previous` is the data before, or empty when the NPC did not carry the key, as for a new NPC. Several saves within one tick arrive as one call | The main thread, or the global region thread on Folia, in the tick after the save |
+| `removed(npc)` | The NPC lost this module's data, or the NPC itself was deleted or ended; the context holds the data it had | As `changed` |
 
-Each hook gets an `NpcModules.Context`: the NPC, its id, whether it is temporary, and the module's data as it was when the hook was called. Hooks must not wait on a service result; start the work and return. A hook that throws is reported in the console once a minute and does not stop the others.
+Each hook gets an `NpcModules.Context`: the NPC, its id, whether it is temporary, and the module's data as it was when the hook was called. Hooks must not wait on a service result; start the work and return. A hook that throws is reported in the console once a minute and does not stop the others or the server tick.
+
+Loading definitions at startup, or reloading them unchanged, calls no `changed` hook. On Folia, `removed` and `despawned` for a deleted NPC run on different threads, in either order.
 
 Changing only a plugin module's data leaves the live NPC as it is: it is not shown again, and its route, seats and runtime changes carry on. Data for a key no plugin has registered is kept unchanged, so it survives while its plugin is missing.
 
@@ -228,8 +239,12 @@ Events live in `art.arcane.animus.bukkit.event`. `getNpcId()` is the NPC's UUID 
 |---|---|---|
 | `VirtualNpcInteractionEvent` | A player clicks or hits an NPC, after reach and sight checks | Stops the click: no behavior trigger, module click hook, shop, GUI, ride or seat, and no damage from the player's hit |
 | `VirtualNpcDamageEvent` | An NPC is about to damage a player or mob | Stops the hit; `setDamage` changes it |
-| `VirtualNpcDamagedByMobEvent` | A mob controlled by `/animus combat mob` is about to damage an NPC | Stops the hit |
+| `VirtualNpcDamagedEvent` | An NPC is about to lose health, whatever the cause: a player, mob or NPC hit, a projectile, a potion, an explosion, fire, lava or a fall. Carries the cause, the attacker's UUID and type (`player`, `mob` or `npc`) when there is one, and the amount after armor | Stops the damage: health, knockback, death and drops stay as they were; `setDamage` changes the amount |
+| `VirtualNpcDamagedByMobEvent` | A mob controlled by `/animus combat mob` is about to damage an NPC, before armor | Stops the hit |
 | `VirtualNpcDialogueChoiceEvent` | A player clicks a conversation answer, before the behavior hears it | Drops the answer, so the `dialogue_choice` trigger does not fire; the prompt is used up either way |
+| `VirtualNpcCreateEvent` | A saved or temporary NPC was created, or one took over an id under a new UUID | Not cancellable |
+| `VirtualNpcChangeEvent` | A saved or temporary NPC's definition changed | Not cancellable |
+| `VirtualNpcRemoveEvent` | A saved NPC was deleted or a temporary one ended | Not cancellable |
 | `VirtualNpcSpawnEvent` | An NPC becomes active, or comes back after dying | Not cancellable |
 | `VirtualNpcDespawnEvent` | An active NPC is despawned, deleted or replaced by another UUID | Not cancellable |
 | `VirtualNpcDeathEvent` | An NPC's health reaches zero; carries the killer when known | Not cancellable |
@@ -240,7 +255,9 @@ Events live in `art.arcane.animus.bukkit.event`. `getNpcId()` is the NPC's UUID 
 | `VirtualNpcItemDropEvent` | A player or mob drops an item within three blocks of an NPC, or throws it into its hitbox | Not cancellable |
 | `VirtualNpcLeashEvent` | A player leading a mob right-clicks an NPC (`TIE`), or a mob on a lead is led within three blocks (`PASS`) | Not cancellable |
 
-Events fire on the thread that owns the NPC: the main thread on Paper and Spigot, and the NPC's region on Folia. The interaction, conversation answer and `TIE` lead events fire on the player's thread, and the projectile event on the projectile's. The projectile, contact, vehicle, item and lead events are what Animus [senses](/animus/07-behaviors#sensed-triggers) around an NPC, since the server reports nothing about a body that is only packets: each fires once per entity, and only while a player is near the NPC. While a plugin listens for the contact, vehicle, item or lead events, every NPC a player is near is looked at, within the `entity` budgets of `[behaviors.triggers]`. Spawn, despawn and death events are marked asynchronous if they ever fire off a server thread. No world entity stands behind an NPC, so read positions from the event, as an `NpcPosition` with `toLocation()`.
+Events fire on the thread that owns the NPC: the main thread on Paper and Spigot, and the NPC's region on Folia. The interaction, conversation answer and `TIE` lead events fire on the player's thread, the projectile event on the projectile's, `VirtualNpcDamageEvent` on the thread of the player or mob being hit, and `VirtualNpcDamagedByMobEvent` on the mob's. The create, change and remove events fire on the main thread, or the global region thread on Folia, in the tick after the save: several saves of one NPC within a tick arrive as one change, and startup fires none. The projectile, contact, vehicle, item and lead events are what Animus [senses](/animus/07-behaviors#sensed-triggers) around an NPC, since the server reports nothing about a body that is only packets: each fires once per entity, and only while a player is near the NPC. While a plugin listens for the contact, vehicle, item or lead events, every NPC a player is near is looked at, within the `entity` budgets of `[behaviors.triggers]`. Spawn, despawn and death events are marked asynchronous if they ever fire off a server thread. No world entity stands behind an NPC, so the spawn, death and waypoint events carry its position as an `NpcPosition`; `toLocation()` gives a Bukkit `Location` while that world is loaded.
+
+`VirtualNpcDamagedEvent` fires last, after protection, the NPC's `animus:health` sources, its invulnerability and armor. The interaction event for a player's hit and `VirtualNpcDamagedByMobEvent` for a controlled mob's fire earlier, and the damaged event still follows them.
 
 ## Platforms
 
@@ -283,6 +300,10 @@ A module's NPC service is `context.npcs()`. Its temporary NPCs and definition mo
     });
 }
 ```
+
+### Building the jar
+
+Compile against `animus-api` with `compileOnly` and leave its classes out of the jar. The `main` class must be public, implement `TrustedModule` and have a public constructor without arguments. Any library besides the JDK and the API, Gson included, goes into the jar as plain classes, since a jar inside the jar is refused. Leave out `module-info.class`, the `META-INF/versions/` folder, a `Multi-Release` or `Class-Path` line in the jar manifest, and classes in the `art.arcane.animus`, `java`, `javax`, `jdk` and `sun` packages; each refuses the jar. The reference module's `build.py` builds such a jar with `javac` alone.
 
 ### Archive limits
 
@@ -354,13 +375,28 @@ Trigger events carry no payload.
 
 Handlers run on two bounded module workers with a deadline. A call holds its slot until the handler and its synchronous result listeners finish, including after a timeout. There is no per-module fairness or forced preemption.
 
+`context.scheduler().submit(work)` runs other work of the module on the same workers, slots and deadline. The work gets a `Cancellation` to check now and then, and returns a JSON object as text, which the stage answers as `OK`. A throw or a null answer gives `FAILED`, text that is not a JSON object `INVALID`, full slots `BUSY`, and a suspended or stopped module `UNAVAILABLE`. Work past `modules.invocationTimeoutMillis` gives `TIMED_OUT` and suspends the module. The workers own no player, entity or block; use `npcs.run` for work beside an NPC.
+
 ## Definitions
 
 `npcs().definitions()` reads and replaces whole definitions, saved and temporary, against a token. Snapshots are immutable and carry a revision and hash token; a temporary NPC's token is its in-memory revision and the hash of its JSON. A replacement is the whole NPC file as JSON, keeping the UUID, readable id and folder, and names the revision it was based on. Animus validates it before writing, raises the revision and keeps unmodified unknown module settings. A stale token is a conflict.
 
 A replacement may spawn an NPC or change a live one. Before it is written, Animus checks that the server can show it, as the web editor does when it spawns an NPC; a definition it could not show answers `INVALID` with the reason (code `activation-refused`), and nothing is saved. A dormant replacement, or one that changes only the revision or plugin module data, is written without that check.
 
-`resolve(id)` finds the handle of the NPC with a readable id such as `guard`, for a module configured by id. `list(group, page)` pages through NPCs in id order, 100 per page, each with its handle, id, folder and whether it is spawned; pass `Optional.of("world/town")` for one folder or `Optional.empty()` for all. Both use the same file queue as reads.
+`find(npc)` reads an NPC's definition: its handle, id, folder, token and JSON, or `NOT_FOUND`. `validate(edit)` checks a replacement without saving it and answers `OK` with an empty list when `apply` would take it, `CONFLICT` for a stale token, or `INVALID` with one diagnostic per problem. `apply(edit)` runs the same checks and the [definition module](#definition-modules) validators, then saves in the same step on the file queue, so an edit made in between answers `CONFLICT` rather than being overwritten. It answers the saved definition with its new token, and a live NPC shows it at once.
+
+```java
+DefinitionService definitions = npcs.definitions();
+definitions.find(npc).thenCompose(read -> {
+    if (read.status() != Outcome.Status.OK) return CompletableFuture.completedFuture(read);
+    DefinitionSnapshot current = read.value().orElseThrow();
+    JsonObject json = JsonParser.parseString(current.json()).getAsJsonObject();
+    json.addProperty("name", "&6Captain");
+    return definitions.apply(new DefinitionEdit(npc, current.token(), json.toString()));
+});
+```
+
+`resolve(id)` finds the handle of the NPC with a readable id such as `guard`, for a module configured by id. `list(group, page)` pages through NPCs in id order, 100 per page, each with its handle, id, folder and whether it is spawned; pass `Optional.of("world/town")` for one folder or `Optional.empty()` for all. `byName(name)` finds NPCs by display name, ignoring case and colour codes, at most 100 in id order. All three use the same file queue as reads.
 
 Commands, imports and API edits share one file queue, so each validation and save completes before the next starts. API results are delivered on separate workers. Blocking both result workers uses up the shared admission budget and causes `BUSY` answers, but cannot stall a save in progress. A timeout or cancellation of a module action does not undo a definition edit that already saved; check the accepted revision when recovering from an interrupted action.
 
@@ -377,7 +413,7 @@ Commands, imports and API edits share one file queue, so each validation and sav
 
 1.3 broke the minor rule once: `ModuleContext.definitions()` became `ModuleContext.npcs().definitions()`. A module built against 1.2 or earlier that reads definitions needs a rebuild; one that does not still loads. Bukkit plugins built against the 1.2 `animus-bukkit-api` keep working, since `AnimusNpcs` only gained `service`.
 
-Interaction notices, import converters and integration hooks require API 1.1. `BLOCK_USE`, `DefinitionService.resolve` and `list`, and `minimumMinor` require API 1.2. The NPC service, definition modules, edits that spawn NPCs and the cancellable conversation answer event require API 1.3.
+Interaction notices, import converters and integration hooks require API 1.1. `BLOCK_USE`, `DefinitionService.resolve` and `list`, and `minimumMinor` require API 1.2. The NPC service, definition modules, edits that spawn NPCs and the cancellable conversation answer event require API 1.3. The `despawned`, `changed` and `removed` module hooks, `DefinitionService.byName`, the damaged, create, change and remove events, and `getNpcKey` on `VirtualNpcInteractionEvent`, `VirtualNpcDamageEvent`, `VirtualNpcDamagedByMobEvent` and `VirtualNpcDialogueChoiceEvent` require API 1.4; an older engine answers `byName` with `UNAVAILABLE` and never calls the new hooks.
 
 ## Interaction notices
 

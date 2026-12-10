@@ -135,7 +135,7 @@ A command that lends permissions also needs each lent node held by the owner. A 
 
 Feature modules can name their own nodes, such as a `permission` on `animus:riding`, `animus:hire`, a shop, a shop entry or a GUI. Animus does not declare those nodes, so operators hold them (on mod servers, permission level 2 and above) and everyone else needs them granted by your permission plugin.
 
-On mod servers, "Operators" means permission level 2 or higher, and `animus.status`, `animus.build.donate` and `animus.seat` are open to everyone. A permission mod can grant any node through the vanilla permission formed by replacing the node's first dot with a colon: `animus.admin` is `animus:admin` and `animus.ride.town` is `animus:ride.town`. `animus:admin` grants every management node, as on Paper.
+On mod servers, "Operators" means permission level 2 or higher, and `animus.status`, `animus.build.donate`, `animus.quests.use` and `animus.seat` are open to everyone. A permission mod can grant any node through the vanilla permission formed by replacing the node's first dot with a colon: `animus.admin` is `animus:admin` and `animus.ride.town` is `animus:ride.town`. `animus:admin` grants every management node, as on Paper.
 
 ## Status and NPC management
 
