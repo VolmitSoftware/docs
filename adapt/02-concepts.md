@@ -106,7 +106,7 @@ A masterworked skill:
 | Excavation | Loaded Ground: each block you dig with a shovel adds 1 Earth, up to 64. Earth Mover and Burrow spend 16 Earth in place of their cooldown |
 | Golemancy | Artificer's Presence: your golems within 24 blocks of you work 25% faster, hit 25% harder and share your beneficial potion effects for as long as you have them. Each masterwork group also has its own perk, listed under Golemancy masterwork groups |
 | Herbalism | Harvest Moon: breaking a ripe crop with a hoe also harvests up to 128 ripe crops of its kind joined to it. Each is replanted with a seed from its own drops and costs the hoe 1 durability, and every 7 spare seeds grow the least grown crop of the field one stage |
-| Hunter | Bloodrush: each hit you take raises your Struck boons one level, up to 2 levels, for 8 seconds; hitting back refreshes the timer. Struck boons also cost no hunger and never poison you |
+| Hunter | Bloodrush: each hit you take raises your Struck boons one level, up to 2 levels, for 8 seconds; hitting back refreshes the timer. |
 | Kinetics | Perpetual Motion: moving faster than 8 blocks a second stores Momentum, up to 100. Your next mace or spear hit spends it for up to 60% more damage and extra knockback. Stored Momentum shows on the client and pack HUD, or above the hotbar without them |
 | Nether | Lavaborn: you swim in lava as you would in water, it never burns you, and you see clearly in it. Hunger drains twice as fast while your eyes are under lava |
 | Pickaxe | Deep Reach: a pickaxe mines blocks 3 blocks farther away. Veinminer and Tunnel Bore start from that far block, and its drops come to you |

@@ -57,6 +57,7 @@ Personal controls: Require sneak to throw (on/off).
 | `masterworkSeekConeDegrees` | `30` | How wide the cone in front of you is that a seeking skull picks its target from, in degrees from your aim. |
 | `masterworkSeekTurn` | `0.1` | How sharply a seeking skull turns each step, from 0 to 1. |
 | `masterworkSeekTicks` | `60` | How long a seeking skull keeps turning, in ticks. |
+| `witherboundRadius` | `8` | Witherbound Mastery: blocks around a mob that dies withered by you that its Wither spreads to. |
 
 ### Fire Resistance (`nether-fire-resist`)
 
@@ -99,6 +100,7 @@ Personal controls: Sneak to drop through (on/off); Food reserve (No reserve/Keep
 | `fireResistTicks` | `80` | Fire Resistance duration granted per stride, in ticks. |
 | `xpPerStride` | `3.5` | Nether XP per stride. |
 | `blocksPerHunger` | `8` | On modded servers: blocks walked on solid lava per hunger charge. |
+| `masterworkFireResistTicks` | `200` | Masterwork: ticks of Fire Resistance each lava step grants. |
 
 ### Ghast Ward (`nether-ghast-ward`)
 
@@ -119,6 +121,8 @@ Ghast fireballs, other explosions, and wither-skeleton arrows deal less damage, 
 | `explosionReductionBase` | `0.08` | Fraction of explosion damage removed at level 0, 0 to 1. |
 | `explosionReductionFactor` | `0.42` | Extra explosion reduction across levels. |
 | `maxExplosionReduction` | `0.65` | Ceiling on explosion reduction. |
+| `fireproofKnockbackFactor` | `0.5` | Fireproof Mastery: share of a warded fireball's knockback that is left; 0.5 is half. |
+| `fireproofKnockbackWindowMillis` | `500` | Fireproof Mastery: milliseconds after a warded fireball hit during which its blast knockback is cut. |
 | `witherSkeletonReductionBase` | `0.1` | Fraction of wither skeleton arrow damage removed at level 0, 0 to 1. |
 | `witherSkeletonReductionFactor` | `0.4` | Extra arrow reduction across levels. |
 | `maxWitherSkeletonReduction` | `0.55` | Ceiling on arrow reduction. |
@@ -362,7 +366,7 @@ Written to `plugins/Adapt/skills/adapt/nether.toml` on first load.
 | `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `ore`, `kill`, `wither`, `rose`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `ore = 0.0`. |
 | `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
 | `enabled` | `true` | Turns the whole Nether skill on or off. |
-| `witherDamageXp` | `26.0` | XP for taking a tick of Wither effect damage that did not come from a block source. |
+| `witherDamageXp` | `26.0` | XP for taking a tick of Wither effect damage within 40 seconds of a wither skeleton hit or a Wither skull. Withering from a wither rose or a potion pays nothing. |
 | `witherDamageXpCooldown` | `1500` | Milliseconds between wither-damage XP awards. |
 | `witherAttackXp` | `15` | XP for landing a melee hit on a Wither boss. |
 | `witherAttackXpCooldown` | `1500` | Milliseconds between wither-attack XP awards. |

@@ -149,6 +149,7 @@ Melee hits apply stacking slowness, and the stack threshold roots a mob. A playe
 | `minimumFoodLevel` | `4` | Food level required for the touch to proc at all. |
 | `rootAtStacks` | `5` | Stacks on one target that trigger the root. |
 | `rootDurationTicks` | `20` | Root duration in ticks. |
+| `masteryStillPointStacks` | `2` | Mastery Still Point: stacks one hit adds to a mob inside your own Stasis Field. |
 | `rootAmplifier` | `10` | Slowness amplifier used for the root. |
 | `playerRootDurationTicks` | `10` | Ticks of the heavy slow a player gets in place of the root. |
 | `playerRootAmplifier` | `3` | Slowness amplifier a player gets in place of the root; 3 is Slowness IV. |
@@ -368,6 +369,7 @@ Sneak and press swap-hands (F by default) to mark position, health, and hunger. 
 | `historyMillis` | `10000` | On modded servers: how far back a rewind runs, in milliseconds. |
 | `traceSampleMillis` | `100` | On modded servers: how often the path is recorded, in milliseconds. Lower follows it more closely. |
 | `traceTicks` | `24` | On modded servers: how long the run back takes, in ticks. |
+| `backstepWindowMillis` | `3000` | Backstep Mastery: milliseconds after a rewind in which another press goes back where you were. |
 | `traceProtectionTicks` | `10` | On modded servers: ticks after the run back during which the player takes no damage and is not targeted. |
 
 ### Borrowed Time (`chronos-borrowed-time`)
@@ -513,6 +515,7 @@ The same damage cause inside the memory window deals less damage, and each repea
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `memoryWindowMillis` | `8000` | Milliseconds a damage cause stays familiar. |
+| `masteryBorrowedHoursMemoryMillis` | `10000` | Mastery Borrowed Hours: milliseconds after an Hourglass Guard save during which every damage type counts as familiar. |
 | `baseReductionFraction` | `0.15` | Fraction of a repeated hit absorbed at level 0. |
 | `reductionFractionPerLevel` | `0.09` | Extra absorbed fraction per level. |
 | `maxReductionFraction` | `0.6` | Ceiling on the absorbed fraction. |
@@ -582,6 +585,8 @@ Written to `plugins/Adapt/skills/adapt/chronos.toml` on first load.
 | `masterworkStopMillis` | `3000` | Masterwork: milliseconds Stop the Clock holds its freeze. |
 | `masterworkStopCostSeconds` | `20.0` | Masterwork: stored seconds Stop the Clock takes from a Time in a Bottle. |
 | `masterworkStopCooldownMillis` | `45000` | Masterwork: milliseconds between two uses of Stop the Clock. |
+| `capstoneStopRadius` | `10.0` | Capstone: blocks around the player Stop the Clock freezes once the Capstone is bought. |
+| `capstoneStopMillis` | `4000` | Capstone: milliseconds Stop the Clock holds its freeze once the Capstone is bought. |
 
 A `speedPotionBaseXP` of exactly `45` is rewritten to `120` on load.
 

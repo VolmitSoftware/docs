@@ -285,6 +285,7 @@ Personal controls: Rebound bounce (on/off); Landing cushion (on/off).
 | `fallReliefFactor` | `0.4` | Extra fall relief across levels. |
 | `windowTicksBase` | `40` | Rebound window length in ticks at level 0. |
 | `windowTicksFactor` | `30` | Extra window length in ticks across levels. |
+| `skyfallChains` | `3` | Skyfall Mastery: smashes in a row during the bounce that keep your fall height. |
 
 ### Phalanx Reach (`kinetics-phalanx-reach`)
 
@@ -323,6 +324,7 @@ Spear damage scales with recent horizontal speed and does not apply while riding
 | `cooldownMs` | `1500` | Milliseconds between charge bonuses. |
 | `masterworkPinTicks` | `40` | Masterwork: ticks a charge hit at the bonus cap pins its target. |
 | `masterworkPinTier` | `1` | Masterwork: slowness amplifier of the pin a capped charge hit applies. |
+| `chargerDashMillis` | `1200` | Charger Mastery: milliseconds after a lunge in which spear hits are scored at the lunge's dash speed. |
 
 ### Impale Pin (`kinetics-impale-pin`)
 
@@ -346,6 +348,7 @@ A spear hit inside the distance band applies Slowness. Distance is measured from
 | `durationTicksFactor` | `50` | Extra slowness duration in ticks across levels. |
 | `targetCooldownMs` | `2500` | Milliseconds before the same target can be pinned again. |
 | `masterworkNeighbourRadius` | `1.5` | Masterwork: radius in blocks around a pinned target in which the pin catches one more mob. |
+| `pikemanShoveMillis` | `2500` | Pikeman Mastery: milliseconds between shoves of a pinned enemy inside your spear's dead zone. |
 
 ### Lunge Conductor (`kinetics-lunge-conductor`)
 
@@ -447,7 +450,7 @@ Written to `plugins/Adapt/skills/adapt/kinetics.toml` on first load.
 | `launchMinDeltaY` | `0.6` | Upward movement in blocks, from a standstill or a fall, needed to count as a launch. |
 | `motionRewardCooldownMs` | `1000` | Milliseconds between bounce or launch rewards. |
 | `motionRewardMinDistance` | `1.5` | Horizontal blocks you must cover between bounce or launch rewards, which is what stops a fixed bounce farm. |
-| `kbDealtBaseXp` | `6` | XP for knockback you deal at vanilla base magnitude. Scales with actual magnitude. |
+| `kbDealtBaseXp` | `6` | XP for knockback you deal at vanilla base magnitude. Scales with actual magnitude. Pushing spawner, egg or bred mobs, your own pets, minions or armor stands pays nothing. |
 | `kbTakenBaseXp` | `3` | XP for knockback you take at vanilla base magnitude. Scales with actual magnitude. |
 | `kbMinMagnitude` | `0.25` | Knockback vector length below which nothing is paid. |
 | `kbXpCap` | `24` | Maximum XP from one knockback event. |
@@ -482,6 +485,7 @@ Written to `plugins/Adapt/skills/adapt/kinetics.toml` on first load.
 | `masterworkMomentumPerBlock` | `2.5` | Masterwork: Momentum stored per block covered above the Momentum speed. |
 | `masterworkMomentumDamage` | `0.6` | Masterwork: share of extra damage a mace or spear hit deals at full Momentum. |
 | `masterworkMomentumKnockback` | `0.6` | Masterwork: push in blocks per tick a full-Momentum hit adds to the target. |
+| `capstoneMomentumFadeMillis` | `4000` | Capstone: milliseconds of standing still after which stored Momentum fades. |
 
 ### Challenges
 

@@ -660,7 +660,7 @@ Passive: while you hold Wildgrowth, your sitting pets make the crops around them
 
 Second slot. No cooldown.
 
-Passive: while you hold Harvest Moon and ride a mount you own, ripe crops it walks over are harvested and replanted, in a row that widens with level. From level 2 the harvest goes straight into your inventory.
+Passive: while you hold Harvest Moon and ride a mount you own, ripe crops it walks over are harvested and replanted, in a row that widens with level. Each replant takes one seed from the harvest, or from your inventory when the harvest has none; with no seed the ground is left bare. From level 2 the harvest goes straight into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|

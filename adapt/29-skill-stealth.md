@@ -402,6 +402,9 @@ Written to `plugins/Adapt/skills/adapt/stealth.toml` on first load.
 | `masterworkDecoyStrikeShare` | `0.4` | Masterwork: share of the owner's attack damage a Shadow Decoy strike deals. |
 | `masterworkDecoyStrikeMillis` | `1000` | Masterwork: milliseconds between two decoy strikes on the same mob. |
 | `masterworkDecoyStrikeReach` | `3.5` | Masterwork: blocks from the decoy a drawn mob can be struck. |
+| `masteryNightcloakSpeedup` | `2.0` | Mastery Nightcloak: how many times faster Shadowmeld returns after you attack. |
+| `masteryKnifeWorkHideMillis` | `2000` | Mastery Knife Work: how long an Assassinate kill hides you, in milliseconds. |
+| `capstoneDecoys` | `2` | Capstone: how many Shadow Decoys stand at once. |
 
 ### Challenges
 

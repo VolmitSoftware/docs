@@ -97,7 +97,7 @@ Press sneak with gunpowder in either hand to throw a smoke cloud where you look,
 
 Second slot. No cooldown.
 
-Passive: while you sneak, breaking a tripwire, pressure plate, sculk sensor, sculk shrieker or empty trapped chest takes it as an item without triggering it. Only a few traps count until you stand up and sneak again.
+Passive: while you sneak, breaking a tripwire, pressure plate or empty trapped chest takes it as an item without triggering it, and a sculk sensor or sculk shrieker too when your tool has Silk Touch. Only a few traps count until you stand up and sneak again.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -848,13 +848,13 @@ Stealth leading Pickaxes makes the Deep Shade.
 
 First slot. No cooldown.
 
-Sneak and break a tripwire, tripwire hook or pressure plate with a pickaxe to take it as an item without triggering it. From level 2 empty trapped chests work too, and at level 3 sculk sensors and sculk shriekers.
+Sneak and break a tripwire, tripwire hook or pressure plate with a pickaxe to take it as an item without triggering it. From level 2 empty trapped chests work too, and at level 3 sculk sensors and sculk shriekers when the pickaxe has Silk Touch.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chestsFromLevel` | `2` | Level from which empty trapped chests are lifted too. |
-| `sculkFromLevel` | `3` | Level from which sculk sensors and shriekers are lifted too. |
+| `sculkFromLevel` | `3` | Level from which sculk sensors and shriekers are lifted too, with a Silk Touch pickaxe. |
 
 ### Sneak Rations
 

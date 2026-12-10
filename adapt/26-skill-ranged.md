@@ -64,7 +64,7 @@ Launch speed is multiplied by `1 + (levelPercent * speedFactor)`. Each hit pays 
 
 5 levels · 8 knowledge, then 3 per level
 
-Arrows gain pierce levels equal to the adaptation level, applied once at launch, and each launch pays 5 Ranged XP. `ranged.piercing.extra-hits` counts only the second and later hits of an arrow.
+Arrows gain pierce levels equal to the adaptation level, applied once at launch. An arrow that passes through one creature into another pays 5 Ranged XP. `ranged.piercing.extra-hits` counts only the second and later hits of an arrow.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -87,6 +87,7 @@ An arrow fired from a bow without Infinity, on hitting a living target, can retu
 | `hitChance` | `[10, 20, 30, 40, 50, 60, 70, 80]` | Recovery chance per level, in percent. Entry index is the level, clamped to the last entry. |
 | `launchers` | `["*"]` | Launcher item ids or `#tags` it reacts to, modded ones included; `*` for any. A Riptide trident never counts. |
 | `projectiles` | `["minecraft:arrow"]` | Projectile entity or item ids or `#tags` it changes, such as `minecraft:trident` or `#minecraft:arrows`; `*` for any. Tipped and spectral arrows keep their effects. Infinity and creative shots are never recovered. |
+| `masterworkReturnRange` | `8` | Masterwork: an arrow that sticks in a block within this many blocks of the shooter flies back to the inventory. Arrows farther away stay for normal pickup. |
 
 ### Lunge Shot (`ranged-lunge-shot`)
 
@@ -361,7 +362,7 @@ Written to `plugins/Adapt/skills/adapt/ranged.toml` on first load.
 | `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
 | `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `shoot`, `combat`, `kill`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `shoot = 0.0`. |
 | `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
-| `shootXP` | `5` | XP granted per arrow, spectral arrow, or trident launched. |
+| `shootXP` | `5` | XP granted when an arrow, spectral arrow, or trident hits a creature. An arrow that hits nothing pays nothing. |
 | `cooldownDelay` | `1250` | Milliseconds between XP awards from shots and hits. |
 | `hitDamageXPMultiplier` | `1.75` | XP granted per point of projectile damage dealt. |
 | `hitDistanceXPMultiplier` | `1.2` | XP granted per block of distance between shooter and target on a hit. |
@@ -373,6 +374,9 @@ Written to `plugins/Adapt/skills/adapt/ranged.toml` on first load.
 | `killXp` | `40` | XP for a kill made with a bow or crossbow in hand. |
 | `masterworkFocusMillis` | `1500` | Masterwork: milliseconds a full draw is held before the shot is Focused. |
 | `masterworkFocusPierce` | `2` | Masterwork: extra targets a Focused shot pierces. |
+| `capstoneFocusMillis` | `750` | Capstone: milliseconds a full draw is held before the shot is Focused once the Capstone is bought. |
+| `masteryLongDrawHoldMillis` | `750` | Long Draw: milliseconds a full draw is held before the shot flies straight and Heavy Draw stops slowing it. |
+| `masteryHobblingCooldownMillis` | `5000` | Hobbling Shots: milliseconds between two sure pins, and between two sure levitations. |
 
 ### Challenges
 

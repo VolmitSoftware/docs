@@ -321,6 +321,12 @@ Written to `plugins/Adapt/skills/adapt/pickaxe.toml` on first load.
 | `toolCapabilityRule` | `true` | Counts items the mod loader says dig as a pickaxe. |
 | `toolBehaviourRule` | `true` | Counts items that are the correct tool for stone as a pickaxe, and pays for Pickaxes work broken with its correct tool. |
 | `masterworkReach` | `3.0` | Blocks of extra reach a masterworked player gets while holding a pickaxe. |
+| `veinbreakerGap` | `1` | Veinbreaker Mastery: blocks of stone between two ores of the same vein that Veinminer jumps. |
+| `borerBonusTicks` | `100` | Borer Mastery: ticks the Deep Core and Obsidian Rush speed boosts last longer. |
+| `oreReaderGlowMillis` | `60000` | Ore Reader Mastery: how long a Quarry Sense scan widens Glow Miner's range, in milliseconds. |
+| `oreReaderRangeFactor` | `2.0` | Ore Reader Mastery: what a Quarry Sense scan multiplies Glow Miner's range by. |
+| `capstoneReach` | `5.0` | Capstone on mod loaders: blocks of extra reach while holding a pickaxe, in place of the masterwork reach. |
+| `capstoneVeinminerRange` | `2` | Capstone on Bukkit servers: blocks added to the Veinminer range. |
 
 ### Challenges
 

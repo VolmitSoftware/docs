@@ -409,6 +409,11 @@ Written to `plugins/Adapt/skills/adapt/excavation.toml` on first load.
 | `toolBehaviourRule` | `true` | Counts items that are the correct tool for dirt as a shovel, and pays for Excavation work broken with its correct tool. |
 | `masterworkEarthMax` | `64` | Masterwork: most Earth a player can load. |
 | `masterworkEarthCost` | `16` | Masterwork: Earth one Earth Mover or Burrow spends in place of its cooldown. |
+| `dowserOutlineMillis` | `20000` | Dowser Mastery: how long Seismic Ping outlines the nearest ore's whole vein, in milliseconds. |
+| `dowserVeinBlocks` | `64` | Dowser Mastery: most blocks of one vein Seismic Ping outlines. |
+| `gravediggersLotResistanceMillis` | `4000` | Gravedigger's Lot Mastery: how long Resistance lasts after you disturb a grave, in milliseconds. |
+| `gravediggersLotResistanceAmplifier` | `0` | Gravedigger's Lot Mastery: Resistance amplifier; 0 is Resistance I. |
+| `capstoneDamage` | `4.0` | Capstone: damage the dirt or cobblestone a melee hit flings adds to the hit. |
 
 ### Shared knobs
 

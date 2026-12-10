@@ -179,6 +179,7 @@ A falling sword swing adds cyclone damage to that hit, damages other living enti
 | `maxCandidatesPerActivation` | `16` | Maximum living entities inspected per activation. Hard cap 32. |
 | `maxAffectedPerActivation` | `12` | Maximum targets damaged per activation, including the primary. Hard cap 16. |
 | `maxTargetFxPerActivation` | `9` | Maximum targets that get individual spark effects. Hard cap 12. |
+| `masterworkRadiusMultiplier` | `1.25` | Masterwork: multiplies the cyclone radius. Hunger and durability are still paid. |
 
 ### Lunge Strike (`sword-lunge-strike`)
 
@@ -269,6 +270,7 @@ Sneak-right-click a grindstone with a sword in the main hand to add `3.0 * (ampl
 | `xpCost` | `2` | Vanilla experience levels spent per ritual. |
 | `cooldownMillis` | `60000` | Minimum milliseconds between rituals. |
 | `skillXpOnRitual` | `14` | Skill XP per ritual. |
+| `masterworkDurationMultiplier` | `2.0` | Masterwork: multiplies how long the sharpening lasts. Levels and durability are still paid. |
 
 ### Crescent Guard (`sword-crescent-guard`)
 
@@ -369,6 +371,7 @@ Written to `plugins/Adapt/skills/adapt/swords.toml` on first load.
 | `killXp` | `40` | XP for killing a mob with a sword. |
 | `masterworkParryWindowMillis` | `250` | Masterwork: how long before a melee hit lands a sword swing parries it, in milliseconds. |
 | `masterworkParryCooldownMillis` | `2000` | Masterwork: wait between two parries, in milliseconds. |
+| `capstoneParryWindowMillis` | `350` | Capstone: the parry window once the Capstone is bought, in milliseconds. |
 
 ### Challenges
 

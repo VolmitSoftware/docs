@@ -123,7 +123,7 @@ Right-click air, left-click air, or left-click a block with the station in the m
 |-----|--------------|------------------|
 | `cooldown` | `125` | Vanilla item cooldown applied to the station item after an open, in server ticks (20 ticks = 1 second). |
 | `hungerCost` | `2` | Food points spent per open. The open is refused if your food level is below this. |
-| `masterworkCooldown` | `40` | Masterwork: reuse wait in ticks after opening a portable station; opening also costs no hunger. |
+| `masterworkCooldown` | `40` | Masterwork: reuse wait in ticks after opening a portable station. |
 
 ### Ore Reconstruction (`crafting-reconstruction`)
 
@@ -274,6 +274,8 @@ Written to `plugins/Adapt/skills/adapt/crafting.toml` on first load.
 | `baseCraftingXP` | `1.5` | Flat XP added on top of value XP for every paying craft. |
 | `challengeCraft1kReward` | `1200` | Base knowledge reward for the Crafting challenge chains. |
 | `masterworkWorkshopRange` | `8` | Blocks from you within which a recipe book click at a crafting table takes ingredients from containers (Workshop). |
+| `productionLineFurnaces` | `3` | Production Line Mastery: how many touching furnaces, the opened one included, a shift-clicked stack splits across. |
+| `capstoneWorkshopRange` | `16` | Capstone: Workshop's reach for containers once the Capstone is bought, in blocks. |
 
 ### Challenges
 

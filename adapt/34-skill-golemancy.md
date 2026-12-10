@@ -376,6 +376,7 @@ A Companion golem, bound with a Blank Animus Core, follows you by default. Its G
 | `titheCopperByLevel` | `[2, 2, 1, 1, 1]` | Experience levels to bind a copper golem, from level 1 upward. |
 | `titheIronByLevel` | `[3, 3, 2, 2, 1]` | Experience levels to bind an iron golem, from level 1 upward. |
 | `builderExclusiveSeconds` | `300` | Seconds after a golem is built during which only its builder can bind it. 0 lets anyone bind it at once. |
+| `masterworkRitualMultiplier` | `0.5` | Multiplier on the ritual length while Golemancy is masterworked, from 0 to 1. |
 | `allowBindingVillageGolems` | `false` | Lets players bind iron golems that no player built. |
 | `crookRecipe` | ` A ` / `RHR` / ` C ` | Artificer's Crook recipe. |
 | `blankCoreRecipe` | `ARA` / `RPR` / `ARA` | Blank Animus Core recipe. |
@@ -716,6 +717,10 @@ With `guardWhileOwnerOffline` on in the skill configuration, your Guardians stay
 | `lastStandAmplifier` | `1` | Resistance amplifier Last Stand gives. 0 is Resistance I and 1 is Resistance II. Values above 3 count as 3. |
 | `lastStandCooldownMillis` | `60000` | Milliseconds after Last Stand triggers before it can trigger again on the same Guardian. |
 | `sentryRange` | `10.0` | Blocks within which frost Guardians shoot, from 1 to 10, the snow golem's throwing range. Values outside that range load as the nearest limit. |
+| `masteryBodyguardsRadius` | `8.0` | Bodyguards Mastery: blocks from a creature you hit within which your awake Guardians and skeletal servants count as near it. |
+| `masteryBodyguardsSlow` | `0.2` | Bodyguards Mastery: fraction of its movement speed a creature you hit near your guards loses, from 0 to 1. 0.2 is 20% slower. |
+| `masteryBodyguardsSlowTicks` | `60` | Bodyguards Mastery: ticks the slow lasts after each hit. |
+| `masteryBodyguardsAttackMillis` | `10000` | Bodyguards Mastery: milliseconds your Guardians near the creature stay on it before they go back to their own targets. |
 | `guardianCoreRecipe` | ` X ` / `YBY` / ` Z ` | Guardian Core recipe. |
 | `guardNodeRecipe` | ` X ` / ` B ` / `   ` | Guard Node recipe. |
 | `masterworkBulwarkMaxGuardians` | `3` | Most awake Guardians whose Bulwark Presence stacks while you have Golemancy masterworked; each one near you adds `bulwarkDamageReduction` again. Values below 1 load as 1. |
@@ -1638,6 +1643,7 @@ Written to `plugins/Adapt/skills/adapt/golemancy.toml` on first load.
 | `masterworkPresenceRange` | `24` | Blocks from you within which your golems work faster, hit harder and share your beneficial potion effects (Artificer's Presence). |
 | `masterworkPresenceBonus` | `0.25` | How much faster golems near you work, and how much more damage their hits deal. 0.25 is 25%; 0 turns both off. |
 | `masterworkPresencePulseTicks` | `20` | Ticks between shares of your beneficial potion effects with golems near you. A shared effect lasts this long plus half a second, never longer than you have it. |
+| `capstonePresenceRange` | `48` | Capstone: blocks from you within which Artificer's Presence reaches your golems once the Capstone is bought. |
 | `masterworkLinkedNodesCount` | `3` | Binding group, Linked Nodes: nodes of its kind past its work radius that a golem also works when nothing within its radius needs work. Values below 0 count as 0; 0 turns the perk off. |
 | `masterworkLinkedNodesRange` | `96` | Binding group, Linked Nodes: farthest a linked node may be from the golem's home, in blocks. While a golem works a linked node, its leash is measured from that node. |
 | `masterworkWideFieldsScale` | `1.5` | Gathering group, Wide Fields: how many times larger on each axis a harvest, lumber, breaker, pasture or fishing node's work area is, clamped to 1 through 4. Stored areas and the area editor keep their own sizes. 1 turns the perk off. |

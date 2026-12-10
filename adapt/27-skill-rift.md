@@ -11,7 +11,7 @@ Rift (`rift`) gains XP from teleporting, throwing ender pearls or eyes of ender,
 
 ## Earning XP
 
-Every teleport increments `rift.teleports`. Teleport XP is cooldown-gated. Throwing an ender pearl or an eye of ender pays immediately, with no cooldown. Damage to endermen, endermites, and the ender dragon pays per point of final damage after mitigation, capped at remaining health. Each target supplies up to its maximum health in Rift damage credit over ten minutes. Destroying an end crystal pays flat XP. Enderman kills and ender-dragon damage feed their own challenge chains.
+Every teleport increments `rift.teleports`. Teleport XP is cooldown-gated. Throwing an ender pearl or an eye of ender pays immediately, with no cooldown. Damage to endermen, endermites, and the ender dragon pays per point of final damage after mitigation, capped at remaining health. Each target supplies up to its maximum health in Rift damage credit over ten minutes. Destroying an end crystal pays flat XP, except a crystal a player placed. Enderman kills and ender-dragon damage feed their own challenge chains.
 
 ## Adaptations
 
@@ -35,6 +35,7 @@ Right-clicking air with an eye of ender or an ender pearl in the main hand grant
 | `amplitude` | `1` | Resistance amplifier granted, so 1 means Resistance II. |
 | `duration` | `80` | Resistance duration in ticks. |
 | `activationCooldownMillis` | `4000` | Milliseconds between right-click-air activations and the XP they grant. |
+| `blinkstriderResistanceTicks` | `60` | Blinkstrider Mastery: ticks of Resistance every rift teleport gives. |
 
 ### Remote Access (`rift-access`)
 
@@ -263,6 +264,8 @@ Personal controls: Death-save priority (First/Normal/Last); Plain pearl reserve 
 | `searchRadius` | `9` | Horizontal search radius for a safe blink spot, in blocks. |
 | `minRadius` | `4` | Shortest horizontal blink distance, in blocks. |
 | `xpOnEscape` | `40` | Rift XP granted when an escape triggers. |
+| `masterworkResistanceMultiplier` | `2.0` | Multiplies the Resistance time after an escape for a player who masterworked Rift; the escape still costs a pearl. |
+| `lastDoorInvisibleTicks` | `200` | Last Door Mastery: ticks of Invisibility an escape gives. |
 
 ### Pearl Rebound (`rift-pearl-rebound`)
 
@@ -329,7 +332,7 @@ Written to `plugins/Adapt/skills/adapt/rift.toml` on first load.
 | `throwEnderEyeXP` | `30` | XP granted per eye of ender thrown. |
 | `teleportXP` | `15` | XP granted per teleport, subject to the teleport cooldown. |
 | `teleportXPCooldown` | `60000` | Milliseconds between teleport XP awards. The stat still counts every teleport. |
-| `destroyEndCrystalXP` | `250` | XP granted for destroying an end crystal. |
+| `destroyEndCrystalXP` | `250` | XP granted for destroying an end crystal no player placed. |
 | `damageEndermanXPMultiplier` | `4` | XP per point of damage dealt to endermen. |
 | `damageEndermiteXPMultiplier` | `2` | XP per point of damage dealt to endermites. |
 | `damageEnderdragonXPMultiplier` | `8` | XP per point of damage dealt to the ender dragon. |

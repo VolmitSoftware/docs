@@ -122,6 +122,7 @@ Sneak-right-click an enchanting table with the main hand, or sneak-right-click a
 | `cooldownTicksFactor` | `220` | Ticks removed from the cooldown at full level. |
 | `xpLevelCost` | `1` | Vanilla XP levels charged per reroll, flat at all levels. |
 | `xpGainOnReroll` | `15` | Enchanting skill XP granted per successful reroll. |
+| `masterworkReach` | `16` | Masterwork: how far away, in blocks, a table you look at can be rerolled by sneak-right-clicking air. The XP level cost still applies. |
 
 ### Bookshelf Attunement (`enchanting-bookshelf-attunement`)
 
@@ -322,6 +323,7 @@ Written to `plugins/Adapt/skills/adapt/enchanting.toml` on first load.
 | `cooldownDelay` | `5250` | Minimum milliseconds between XP awards from enchanting. |
 | `challengeEnchantReward` | `2500` | Base knowledge reward for the Enchanting milestones. |
 | `masterworkAnvilCostCap` | `30` | Highest level cost your anvil jobs can reach once prior work is taken off. At 40 or more, vanilla refuses jobs that reach 40 again. |
+| `capstoneAnvilCostCap` | `20` | Capstone: the highest level cost your anvil jobs can reach once the Capstone is bought. |
 
 ### Shared knobs
 

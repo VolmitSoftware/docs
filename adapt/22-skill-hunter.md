@@ -284,7 +284,7 @@ Melee hits on the same target add `perStackBonus * (stacks - 1)` damage after th
 
 5 levels · 7 knowledge, then 6 per level
 
-Melee damage increases against `RAVAGER`, `IRON_GOLEM`, `WARDEN`, `WITHER`, `ENDER_DRAGON`, and `ELDER_GUARDIAN`. A credited kill of a natural one of those mobs can add extra drops rolled from its own loot table; items it carried are never copied, and farmed mobs and player-built withers add nothing.
+Melee damage increases against `RAVAGER`, `IRON_GOLEM`, `WARDEN`, `WITHER`, `ENDER_DRAGON`, and `ELDER_GUARDIAN`. A credited kill of a natural one of those mobs can add extra drops rolled from its own loot table; items it carried are never copied, and farmed mobs and player-built withers add nothing. A masterworked Hunter also gets the damage bonus against `HOGLIN`, `ZOGLIN`, `PIGLIN_BRUTE`, `GHAST`, `EVOKER`, `POLAR_BEAR`, and `BREEZE`; the extra drops stay limited to the six mobs above.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -375,6 +375,10 @@ Written to `plugins/Adapt/skills/adapt/hunter.toml` on first load.
 | `killFlatXp` | `30` | Flat XP added to every kill reward. |
 | `masterworkRushStacks` | `2` | Masterwork: most levels Bloodrush adds to Struck boons. |
 | `masterworkRushMillis` | `8000` | Masterwork: how long Bloodrush lasts after a hit taken or dealt, in milliseconds. |
+| `capstoneKnockbackStacks` | `2` | Capstone: Bloodrush stacks from which your hits knock creatures back farther. |
+| `capstoneKnockbackFactor` | `2.0` | Capstone: what the knockback of your hits is multiplied by at those stacks. |
+| `masteryCorneredHealth` | `0.6` | Mastery Cornered: share of max health below which your own hits fire your Struck boons. |
+| `masteryTrophyHunterMaxHealth` | `50.0` | Mastery Trophy Hunter: max health from which any mob takes Big Game Hunter's bonus damage. |
 
 ### Shared knobs
 

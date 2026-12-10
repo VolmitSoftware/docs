@@ -102,7 +102,7 @@ Personal controls: Require sneak to activate (on/off).
 
 1 level · 1 knowledge
 
-Shaped recipe `XXX` / `XYX` / `XXX`, where X is any block in the vanilla `WOOL` tag and Y is `ENDER_PEARL`. A pair stacked in range links on its own. Jump on the lower block goes up. Sneak on the upper block goes down. The elevator block is found up to 2 blocks below the feet. The trip is refused without enough headroom or when the target is outside build height. Advancement `challenge_architect_elevator_penthouse` is granted on a single trip of 50 blocks or more. With the defaults the maximum trip is 32 blocks, so it cannot be earned unless `baseDistance` or `multiplier` is raised.
+Shaped recipe `XXX` / `XYX` / `XXX`, where X is any block in the vanilla `WOOL` tag and Y is `ENDER_PEARL`. A pair stacked in range links on its own. Jump on the lower block goes up. Sneak on the upper block goes down. The elevator block is found up to 2 blocks below the feet. The trip is refused without enough headroom, when the target is outside build height, or when protection denies you use of the target elevator. Advancement `challenge_architect_elevator_penthouse` is granted on a single trip of 50 blocks or more. With the defaults the maximum trip is 32 blocks, so it cannot be earned unless `baseDistance` or `multiplier` is raised.
 
 Personal controls: Upward travel (on/off); Downward travel (on/off); Require sneak for ascent (on/off).
 
@@ -140,7 +140,7 @@ Personal controls: Block families (All eligible orientations/Facing blocks/Signs
 
 5 levels · 2 knowledge, then 4 per level
 
-Sneak-placed blocks become scaffolds, expire, and return the placed item with its metadata. Shulker boxes retain their current contents; other containers return their contents as separate items. If the owner disconnects before receiving the refund, the items drop at the scaffold. Breaking one clears the mark instead. A scaffold whose material changed before expiry is left in place.
+Sneak-placed blocks become scaffolds, expire, and return the placed item with its metadata. Shulker boxes retain their current contents; other containers return their contents as separate items. If the owner disconnects before receiving the refund, the items drop at the scaffold. Breaking one clears the mark instead. A scaffold whose material changed before expiry is left in place. A cake or other block eaten from since placement dissolves without a refund.
 
 Personal controls: Scaffold control (Sneak-place/All eligible placements); Block selection (All eligible blocks/Wood and planks/Stone and bricks/Glass). Wood means planks, logs, wood, stems and hyphae; stone means materials whose names contain stone, brick or deepslate; glass means glass materials. The server material allowlist still applies. Selecting armed placement enables eligible placement without holding sneak.
 
@@ -246,7 +246,7 @@ Personal controls: Guide color (Shape color/Aqua/Gold/Purple); Guide density (fu
 
 5 levels · 2 knowledge, then 4 per level
 
-The player's own recent placements break instantly for that player only, return the placed item plus the block's contents, and drop nothing and no XP. Overflow that does not fit falls at the player's feet. Making paths, tilling soil, and stripping logs do not count as placements; their tools are not returned.
+The player's own recent placements break instantly for that player only, return the placed item plus the block's contents, and drop nothing and no XP. Overflow that does not fit falls at the player's feet. Making paths, tilling soil, and stripping logs do not count as placements; their tools are not returned. A cake or other block eaten from since placement breaks normally.
 
 Personal controls: Require sneaking (on/off); Block selection (All eligible blocks/Wood and planks/Stone and bricks/Glass). Wood includes planks, logs, wood, stems and hyphae; stone includes stone, brick and deepslate families; glass includes glass materials.
 
@@ -257,6 +257,7 @@ Personal controls: Require sneaking (on/off); Block selection (All eligible bloc
 | `maxTrackedPerPlayer` | `64` | Recent placements tracked per player. The oldest are dropped past this. |
 | `xpPerDemolish` | `1` | Skill XP paid per erased block. |
 | `masterworkChainBlocks` | `16` | Most touching fresh placements of the same block a masterworked erase takes with the one erased. |
+| `siteStoresRowBlocks` | `64` | Site Stores Mastery: most touching fresh placements, of any block, an erase takes with the one erased. |
 
 ### Stonecutter Savant (`architect-stonecutter-savant`)
 
@@ -376,6 +377,10 @@ Written to `plugins/Adapt/skills/adapt/architect.toml` on first load.
 | `xpValueMultiplier` | `1.5` | Multiplier applied to a placed block's value before it is added to `blocks.placed.value` and folded into the XP payout. |
 | `xpBase` | `3` | Flat skill XP added to the scaled block value before integrity and adjacency multipliers. |
 | `masterworkPlanSide` | `16` | Longest side, in blocks, of a Chalk Line rectangle that Master Plan fills or turns. |
+| `capstonePlanSide` | `24` | Capstone: longest side, in blocks, of a Chalk Line rectangle Master Plan fills or turns. |
+| `highSteelRange` | `10` | High Steel Mastery: how far, in blocks, you may stand from your temporary scaffolds and foundations to keep them standing past their timer. |
+| `highSteelCheckTicks` | `20` | High Steel Mastery: ticks between checks of whether you are still in range of a held temporary block. |
+| `highSteelMaxHoldSeconds` | `300` | High Steel Mastery: most seconds one temporary scaffold or foundation stands past its timer, however close you stay. `0` turns the hold off. |
 
 ### Challenges
 

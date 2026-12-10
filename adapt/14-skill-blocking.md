@@ -83,7 +83,11 @@ Adds `blocking-saddlecrafter`: five `LEATHER` shaped `I I` over `III`. `permanen
 
 1 level · 1 knowledge
 
-Adds `blocking-horsearmorerleather`, `blocking-horsearmoreriron`, `blocking-horsearmorergold`, and `blocking-horsearmorerdiamond`: a center `SADDLE` ringed by eight `LEATHER`, `IRON_INGOT`, `GOLD_INGOT`, or `DIAMOND`. `permanent` defaults to `true`, so learning it cannot be undone. No adaptation-specific config keys.
+Adds `blocking-horsearmorerleather`, `blocking-horsearmoreriron`, `blocking-horsearmorergold`, and `blocking-horsearmorerdiamond`: a center `SADDLE` ringed by eight `LEATHER`, `IRON_INGOT`, `GOLD_INGOT`, or `DIAMOND`. `permanent` defaults to `true`, so learning it cannot be undone.
+
+| Key | Code default | What it does |
+|-----|--------------|--------------|
+| `masteryArmorerReduction` | `0.45` | Mastery Armorer: share of damage a mount no longer takes while its rider holds a raised shield. |
 
 ### Counter Guard (`blocking-counter-guard`)
 
@@ -197,6 +201,7 @@ With a shield in the off hand and not on cooldown, sprint, jump, and strike whil
 | `maxCandidatesPerActivation` | `16` | Nearby living entities inspected per bash. |
 | `maxAffectedPerActivation` | `12` | Targets actually affected per bash, primary included. |
 | `maxTargetFxPerActivation` | `6` | Affected targets that get their own impact particles. |
+| `masteryShieldsmithResistanceTicks` | `60` | Mastery Shieldsmith: how long a shield bash gives Resistance, in ticks. |
 
 ### Shield Wall (`blocking-shield-wall`)
 
@@ -245,6 +250,7 @@ Raising a shield inside the parry window, facing the incoming melee or projectil
 | `cooldownMillis` | `1500` | Milliseconds between successful parries. |
 | `xpOnNegate` | `14` | Skill XP per hit negated. |
 | `masterworkCooldownMillis` | `0` | Cooldown between parries while Blocking is masterworked, in milliseconds. |
+| `masteryTurnaboutWindowMillis` | `100` | Mastery Turnabout: how much longer the Perfect Guard timing window is, in milliseconds. |
 
 ### Tempered Guard (`blocking-tempered-guard`)
 
@@ -363,6 +369,9 @@ Written to `plugins/Adapt/skills/adapt/blocking.toml` on first load.
 | `blockedAttackMinXp` | `10` | Least XP a credited blocked hit pays. |
 | `masterworkRiposteMillis` | `3000` | Masterwork: how long a Perfect Guard keeps the Riposte open, in milliseconds. |
 | `masterworkWallAreaMultiplier` | `2.0` | Masterwork: how many times more area Shield Wall covers during a Riposte. |
+| `capstoneRiposteMillis` | `4000` | Capstone: how long a Perfect Guard keeps the Riposte open, in milliseconds. |
+| `capstoneRiposteStepMillis` | `500` | Capstone: how much longer each Counter Guard strike keeps the Riposte open, in milliseconds. |
+| `capstoneRiposteMaxMillis` | `6000` | Capstone: longest a Riposte can stay open with counters, in milliseconds. |
 
 ### Challenges
 

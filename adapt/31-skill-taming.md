@@ -139,7 +139,7 @@ Sneak-right-click with a lead in the main hand to teleport the nearest owned pet
 | `hungerCost` | `2` | Food points consumed per recall. 0 disables the cost. |
 | `maxCandidatesPerActivation` | `16` | Nearby tameables inspected per recall, hard-capped at 32. |
 | `maxAffectedPerActivation` | `1` | Pets recalled per activation, hard-capped at 1. 0 disables the effect. |
-| `masterworkCooldownMultiplier` | `0.5` | Masterwork: multiplier on the recall cooldown; recalls also cost no hunger. |
+| `masterworkCooldownMultiplier` | `0.5` | Masterwork: multiplier on the recall cooldown. |
 
 ### Shared Pain (`tame-shared-pain`)
 
@@ -383,6 +383,12 @@ Written to `plugins/Adapt/skills/adapt/taming.toml` on first load.
 | `petKillMaxHealthXpMultiplier` | `1` | Extra pet kill XP per point of the victim's maximum health. |
 | `masterworkPackRange` | `32.0` | Masterwork: blocks from the owner Alpha's Command gathers every combat pet. |
 | `masterworkPackLeap` | `0.9` | Masterwork: speed in blocks per tick a commanded pet leaps at the mark with. |
+| `masteryPackStrengthReach` | `8.0` | Pack Strength Mastery: blocks between two pets that the leader aura passes across. |
+| `masteryWhistleCallPets` | `6` | Whistle Call Mastery: most pets one Beast Recall brings. |
+| `masteryWhistleCallBondMillis` | `5000` | Whistle Call Mastery: how long each recalled pet holds Battle Bond's buffs, in milliseconds. |
+| `capstonePackHeal` | `8.0` | Capstone: health every pet of the pack regains when your Alpha's Command mark dies; 2 is one heart. |
+| `masteryOathboundResistanceMillis` | `3000` | Oathbound Mastery: how long a pet that took your share of a hit holds Resistance, in milliseconds. |
+| `masteryOathboundResistanceAmplifier` | `0` | Oathbound Mastery: amplifier of that Resistance; 0 is Resistance I, and values above 3 count as 3. |
 
 ### Challenges
 

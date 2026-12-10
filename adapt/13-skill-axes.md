@@ -58,6 +58,7 @@ With a main-hand axe, jump, hold sneak in the air, and land while still sneaking
 | `forceBase` | `0.27` | Launch velocity applied at level 1. |
 | `cooldownTicksBase` | `80` | Cooldown in ticks at max level. |
 | `cooldownTicksInverseLevelMultiplier` | `225` | Extra cooldown ticks at level 1, removed as you level. |
+| `masteryIronbarkBoostPerHeart` | `0.2` | Mastery Ironbark: extra smash radius and damage for each Bark Hide heart spent, as a fraction. |
 
 ### Axe Chop (`axe-chop`)
 
@@ -121,6 +122,7 @@ Registers only when Iris is installed. Sneak-break a naturally generated Iris tr
 |-----|--------------|--------------|
 | `hungerCost` | `2` | Hunger points reserved per log and spent only after that log actually comes out. Clamped to 0 through 20. 0 disables the cost. |
 | `cooldownSeconds` | `30` | Seconds before another fell can be accepted. 0 disables the cooldown. |
+| `masterworkCooldownSeconds` | `15` | Masterwork: cooldown in seconds after Iris accepts a tree-felling request. |
 
 ### Wood-Miner (`axe-wood-veinminer`)
 
@@ -139,6 +141,7 @@ Sneak-break a log or wood block with a main-hand axe to break matching blocks in
 | `baseRange` | `3` | Blocks of chain radius before level is added. Effective radius is level plus this. |
 | `masterworkMaxBlocks` | `96` | Log cap while the Axes skill is masterworked, enough for a large dark oak or jungle tree. |
 | `masterworkRange` | `32` | Search range in blocks while the Axes skill is masterworked. |
+| `masteryWoodsmanReach` | `4` | Mastery Woodsman: extra blocks the Wood-Miner and Leaf-Miner reach. |
 
 ### Lucy's Log-Swapper (`axe-logswap`)
 
@@ -200,6 +203,8 @@ Each axe hit strips armor and a share of armor toughness, stacking up to the cap
 | `maxStacksFactor` | `3` | Extra stack cap added across the full level range. |
 | `durationTicks` | `120` | Ticks before the whole stack expires. Every fresh hit restarts this. |
 | `xpPerStack` | `3` | Skill XP per stack applied. |
+| `masteryArmorBreakerDamageBonus` | `0.15` | Mastery Armor Breaker: extra axe damage while a full shred's bonus lasts, as a fraction. |
+| `masteryArmorBreakerMillis` | `4000` | Mastery Armor Breaker: how long the bonus of a full shred lasts, in milliseconds. |
 
 ### Cleave (`axe-cleave`)
 
@@ -299,6 +304,7 @@ Written to `plugins/Adapt/skills/adapt/axes.toml` on first load.
 | `masterworkLaunchLift` | `0.55` | Masterwork: upward speed a Heavy Blow launches its target with. |
 | `masterworkLaunchPush` | `0.35` | Masterwork: speed a Heavy Blow pushes its target away with. |
 | `masterworkArcMultiplier` | `2.0` | Masterwork: multiple of the Cleave arc a Heavy Blow swings, up to a full circle. |
+| `capstoneChainMillis` | `6000` | Capstone: longest gap between hits of a Heavy Blow chain, in milliseconds. |
 
 ### Challenges
 

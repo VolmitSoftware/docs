@@ -306,6 +306,7 @@ Personal controls: Jet gesture (Single sneak/Double sneak); Food reserve (No res
 | `jetXp` | `6` | Skill XP granted per jet. |
 | `jetTicks` | `8` | On modded servers: ticks each jet keeps pushing the swimmer. |
 | `jetSteer` | `0.25` | On modded servers: share of the look direction the jet turns toward each tick, from 0 to 1. |
+| `masterworkBurstForceMultiplier` | `1.25` | Masterwork: multiplier on jet burst force. |
 
 ### Brine Skin (`seaborne-brine-skin`)
 
@@ -375,6 +376,7 @@ Natural regeneration and the Hunger effect still drain food, and every ability t
 | `graceFromLevel` | `3` | First level that keeps the player fed after drying off. |
 | `graceMillisAtFirstLevel` | `5000` | Grace in milliseconds at that level. |
 | `graceMillisAtTopLevel` | `15000` | Grace in milliseconds at the top level. |
+| `masterworkHealPerMinute` | `2` | Masterwork: health points healed each minute while wet. |
 
 ## Reference
 
@@ -423,6 +425,13 @@ Written to `plugins/Adapt/skills/adapt/seaborne.toml` on first load.
 | `masterworkSquallMillis` | `60000` | Masterwork: how long a called squall lasts, in milliseconds. |
 | `masterworkSquallRadius` | `12.0` | Masterwork: blocks from the caller a squall counts as rain. |
 | `masterworkSquallCooldownMillis` | `300000` | Masterwork: milliseconds between two squalls. |
+| `deepdiverWetMillis` | `15000` | Deepdiver Mastery: how long you count as wet after leaving water, in milliseconds. |
+| `tideguardLingerMillis` | `20000` | Tideguard Mastery: how long Brine Skin's regeneration and Rain-Fed's free hunger last after you dry off, in milliseconds. |
+| `stormlordSoakMillis` | `8000` | Stormlord Mastery: how long a Tidecaller surge keeps the creatures around you soaked, in milliseconds. |
+| `stormlordSoakRadius` | `5.0` | Stormlord Mastery: blocks around you a Tidecaller surge soaks creatures. |
+| `capstoneSquallStepMillis` | `5000` | Capstone: how much longer each of your lightning strikes keeps your squall up, in milliseconds. |
+| `capstoneSquallMaxMillis` | `120000` | Capstone: the longest a squall can last, in milliseconds. |
+| `capstoneSquallCooldownMillis` | `240000` | Capstone: milliseconds between two squalls. |
 
 ### Challenges
 

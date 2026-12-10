@@ -46,6 +46,7 @@ Each positive vanilla XP award requests 5 Discovery XP, then requests `amount * 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `xpGainedMultiplier` | `8` | Scales the XP handed to the randomly chosen skill line. |
+| `scholarPicks` | `5` | Scholar Mastery: how many skills you can pick that Experimental Unity never feeds, at most 5. |
 
 ### World Armor (`discovery-world-armor`)
 
@@ -63,6 +64,8 @@ Bonus armor scales with the hardness of the surrounding blocks, including stone 
 | `maxPlayersPerPass` | `16` | Players whose surroundings are sampled per scheduler pass. |
 | `masterworkHitArmor` | `3` | Masterwork: armor points World Armor gains for a few seconds after you take a hit. |
 | `masterworkHitArmorTicks` | `120` | Masterwork: how long the extra armor after a hit lasts, in ticks. |
+| `survivorArmor` | `3` | Survivor Mastery: armor points World Armor adds while you are in cover. |
+| `survivorHoldMillis` | `7000` | Survivor Mastery: how long World Armor holds after you leave cover, in milliseconds. |
 
 ### Experimental Resistance (`discovery-xp-resist`)
 
@@ -168,6 +171,7 @@ Sneak-right-click with a compass in the main hand to point it at the nearest sel
 | `cooldownMillisFactor` | `14000` | Milliseconds removed from that cooldown across the level range. |
 | `xpPerPulse` | `25` | Discovery XP per successful pulse. |
 | `hungerCost` | `2` | Food points spent per pulse. The pulse is refused below this food level. |
+| `masterworkSearchRangeMultiplier` | `1.5` | Masterwork: multiplier on the structure search range. |
 
 ### Insight (`discovery-insight`)
 
@@ -191,6 +195,7 @@ With [Gloss entity overlays](/gloss/20-entity-overlays) enabled, look directly a
 | `masterworkStudyMillis` | `2000` | Masterwork: how long a look must stay on one creature to mark it, in milliseconds. |
 | `masterworkMarkMillis` | `20000` | Masterwork: how long a studied creature stays marked, in milliseconds. |
 | `masterworkStudyBonusMultiplier` | `2` | Masterwork: Field Notes bonus multiplier against a studied creature. |
+| `readingLingerMillis` | `3000` | Milliseconds a species still counts as being read after Insight last showed one of its creatures. |
 
 ### Trailblazer (`discovery-trailblazer`)
 
@@ -228,6 +233,7 @@ The first kill of a mob species pays a skill XP bounty, and later kills of that 
 | `firstKillXpBase` | `120` | Skill XP for a first kill of a species at level 0. |
 | `firstKillXpFactor` | `240` | Additional first-kill XP unlocked across the level range. |
 | `bonusPerKill` | `0.15` | Damage bonus banked against a species per kill, until the cap. |
+| `fieldGuideProgressFactor` | `2.0` | Field Guide Mastery: what a kill banks is multiplied by this while Insight is reading that species. |
 | `perSpeciesCapBase` | `0.5` | Cap on the banked bonus per species at level 0. |
 | `perSpeciesCapFactor` | `2.5` | Additional per-species cap unlocked across the level range. |
 
@@ -392,6 +398,8 @@ Written to `plugins/Adapt/skills/adapt/discovery.toml` on first load.
 | `masterworkStudiedRange` | `24` | How far from you a Studied creature glows for you through walls, in blocks. |
 | `masterworkMaxStudiedGlows` | `16` | Most Studied creatures glowing at once for one player, nearest first. |
 | `masterworkFightGapMillis` | `30000` | Milliseconds a Studied creature must go without hitting you before its next hit starts a new fight and deals nothing. |
+| `capstoneStudiedRange` | `32` | Capstone: how far from you a Studied creature glows for you through walls, in blocks. |
+| `capstoneCritMultiplier` | `1.5` | Capstone: damage multiplier of your first hit on a Studied creature in each fight; 1.5 is the vanilla critical hit. |
 
 ### Challenges
 
