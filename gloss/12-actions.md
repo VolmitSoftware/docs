@@ -2,7 +2,7 @@
 title: "Actions"
 description: "Author menu actions, input flows, screen notices, item transactions, state, and world effects"
 published: true
-date: 2026-11-05T00:00:00.000Z
+date: 2026-12-05T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
@@ -136,7 +136,7 @@ Input widths are 1–1024. The combined input length budget is 16,000 characters
 A `prompt` action accepts `kind` (`sign`, `anvil`, or `chat`), `label`, `initial`, `var`, `then`,
 and `timeoutTicks`. The label describes the requested input; the initial value seeds the sign or
 anvil editor, or appears as a clickable chat suggestion. A sign uses the first four newline-separated
-initial lines and closes without an answer when the player changes worlds or respawns. The next prompt can open immediately. The anvil uses the label as its window title.
+initial lines and closes without an answer when the player changes worlds or respawns. The next prompt can open immediately. The anvil uses the label as its window title, and an empty or omitted `initial` opens it with an empty rename box.
 
 The answer is written to `var` when set and is available as `input.value` to the `then` actions.
 Provide a variable or at least one continuation action. The prompt ends the current action chain;

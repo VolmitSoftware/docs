@@ -2,7 +2,7 @@
 title: "Brimstone: Installation"
 description: "Requirements, first start, file locations, updating, and removal"
 published: true
-date: 2026-11-05T00:00:00.000Z
+date: 2026-11-26T00:00:00.000Z
 tags: "brimstone, installation"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
@@ -18,7 +18,7 @@ This page covers what Brimstone needs, what happens on first start, where its fi
 | Java | 25 or newer |
 | Server software | Spigot, Paper, Purpur, Leaf, Folia, and Canvas |
 | Network | Needed on first start to download runtime libraries |
-| Optional plugin | [WorldGuard](/brimstone/06-integrations) |
+| Optional plugins | [WorldGuard, CoreProtect, PlaceholderAPI, and React](/brimstone/06-integrations) |
 
 The same jar runs on every listed platform. On Folia and Canvas, Brimstone uses region and entity scheduling. On any other Minecraft version or an older Java release, it stops before downloading libraries and logs the version it found.
 
@@ -45,6 +45,7 @@ All paths are relative to `plugins/Brimstone/`.
 | `languages/.upstream/` | Last downloaded copy of each repository locale, managed by the plugin |
 | `languages/language-preferences.properties` | Saved personal language choices |
 | `debug/` | Local diagnostic reports |
+| `.libs/` | Downloaded runtime libraries; delete it to download them again on the next start |
 
 ## Updating
 
@@ -61,4 +62,5 @@ Stop the server and delete `Brimstone.jar`. Delete `plugins/Brimstone/` as well 
 - [Configuration *Every setting and how file changes apply*](/brimstone/03-configuration)
 - [Brimstone languages *Language files and custom locales*](/brimstone/04-languages)
 - [Diagnostics *Status, reports, and console messages*](/brimstone/07-diagnostics)
+- [Troubleshooting *Startup problems and other common issues*](/brimstone/09-troubleshooting)
 {.links-list}

@@ -1,14 +1,14 @@
 ---
 title: "Brimstone: Integrations"
-description: "WorldGuard rules, other protection plugins, and the Volmit suite service"
+description: "WorldGuard rules, other protection plugins, CoreProtect, PlaceholderAPI, React, events, and the Volmit suite service"
 published: true
-date: 2026-11-07T00:00:00.000Z
-tags: "brimstone, integrations, worldguard, claims"
+date: 2026-11-26T00:00:00.000Z
+tags: "brimstone, integrations, worldguard, claims, coreprotect, placeholderapi, react"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
 ---
 
-Brimstone needs no other plugin. WorldGuard and other protection plugins limit where TNT effects work, and a local service lets other Volmit plugins read Brimstone's state. Brimstone adds no PlaceholderAPI keys.
+Brimstone needs no other plugin. WorldGuard and other protection plugins limit where TNT effects work, CoreProtect records the blocks Brimstone changes, PlaceholderAPI shows its counts, and a local service lets other Volmit plugins and React read its state. `/brimstone status` shows which of these are attached.
 
 ## WorldGuard
 
@@ -53,6 +53,45 @@ Only listeners at `MONITOR` priority are skipped, so logging and reward plugins 
 
 The player must be online for the check. If the player leaves while their TNT is still in flight, its later effects are denied. A protection plugin that throws an exception during the check also denies the effect, and the console logs it once.
 
+## CoreProtect
+
+When CoreProtect is installed with its API enabled at version 9 or newer, Brimstone logs every block its launchers break, the fire `napalm` places, and the blocks regeneration puts back, under the launching player's name. CoreProtect lookups and rollbacks then work for Brimstone damage like any other player edit. Brimstone attaches and detaches as CoreProtect enables and disables. An older or disabled API logs one console warning and nothing is recorded.
+
+## PlaceholderAPI
+
+With PlaceholderAPI installed, Brimstone registers the `brimstone` expansion. Values that cannot be read yet, such as before startup finishes, show `---`.
+
+| Placeholder | Value |
+|---|---|
+| `%brimstone_player.cooldown%` | Seconds left on the player's launch cooldown, one decimal |
+| `%brimstone_player.active-tnt%` | The player's live launched TNT |
+| `%brimstone_player.tnt-limit%` | `limits.tntPerPlayer` |
+| `%brimstone_player.launches%` | The player's launches this session |
+| `%brimstone_player.launching%` | `true` or `false`, from the player's launching toggle |
+| `%brimstone_server.active-tnt%` | Live launched TNT on the server |
+| `%brimstone_server.active-secondary%` | Live secondary effects on the server |
+| `%brimstone_server.types%` | Configured launchers |
+| `%brimstone_server.launches-enabled%` | `true` or `false`, from `general.enabled` |
+| `%brimstone_server.regeneration-pending%` | Blocks waiting to regenerate |
+| `%brimstone_server.placed-launchers%` | Placed launchers in loaded chunks |
+{.dense}
+
+## React
+
+The jar carries a React integration pack at `react/brimstone-runtime.toml`. Copy it into React's pack folder to show Brimstone's active TNT, active secondary effects, launch and rejection rates, suppressed particles, placed launchers, and pending regeneration in React. The pack reads the suite service metrics below, so it needs no placeholders and no trust setting.
+
+## Events for developers
+
+Other plugins can listen for two cancellable Bukkit events in `com.volmit.brimstone.api`.
+
+| Event | Fires | Carries |
+|---|---|---|
+| `BrimstoneLaunchEvent` | After all checks pass, before the TNT spawns | Player, launcher ID, effect, `LaunchSource` (`HAND`, `DISPENSER`, or `PLACED`), location, and a velocity that listeners may change |
+| `BrimstoneDetonateEvent` | When launcher TNT is about to explode | TNT entity, owner, launcher ID, effect, radius, and location |
+{.dense}
+
+Cancelling a launch spends nothing: a hand launch keeps the launcher and fuel, a placed launcher drops its item, and a dispenser keeps its launcher. Cancelling a detonation removes the TNT without an explosion or effect. Add `softdepend: [Brimstone]` and compile against the Brimstone jar; these classes are kept unshrunk.
+
 ## Volmit suite service
 
 Brimstone registers the shared `IntegrationServiceContract` with Bukkit's service manager under plugin ID `brimstone`. It supports protocols `1.0` and `1.1` and advertises `handshake`, `heartbeat`, `metrics`, `readiness`, and `effect-diagnostics`. The service is local: it requires no other plugin, starts no polling task, and sends nothing over the network.
@@ -76,15 +115,18 @@ Consumers discover the metric descriptors and request the keys they need. Unknow
 | `brimstone.particles-requested` | Requested particle budget |
 | `brimstone.particles-granted` | Granted particle budget |
 | `brimstone.particles-suppressed` | Ungranted particle budget |
+| `brimstone.placed-launchers` | Placed launchers in loaded chunks |
+| `brimstone.regeneration-pending` | Blocks waiting to regenerate |
 | `brimstone.launch-rejections.<reason>` | Launch rejections for one reason |
 | `brimstone.quota-rejections.<reason>` | Quota rejections for one reason |
 | `brimstone.secondary-suppressions.<reason>` | Child spawn suppressions for one reason |
 {.dense}
 
-Reason suffixes use lowercase hyphenated names, such as `fuel`, `tnt-player`, and `unloaded-chunk`. The service publishes 45 descriptors in total. Counters follow the [session lifetime](/brimstone/07-diagnostics#session-counters) of debug reports.
+Reason suffixes use lowercase hyphenated names, such as `fuel`, `spectator`, `toggled`, `tnt-player`, and `unloaded-chunk`. Each metric and each reason has its own descriptor. Counters follow the [session lifetime](/brimstone/07-diagnostics#session-counters) of debug reports.
 
 ## Related pages
 
 - [Configuration *The `access` settings*](/brimstone/03-configuration)
 - [Diagnostics *Session counters and console messages*](/brimstone/07-diagnostics)
+- [Developers *Building from source and the supported API*](/brimstone/10-developers)
 {.links-list}

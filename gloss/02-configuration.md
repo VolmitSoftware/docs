@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Configure Gloss features, rendering, the web editor, previews, and integrations"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-11-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-18T00:00:00.000Z
@@ -151,6 +151,8 @@ startup requires a server restart.
 | `channels` | `false` | Chat channel formats, mentions, and notification sounds from `channels/` |
 
 `motd`, `connections`, `nametags`, `nameplates`, and `channels` default to disabled.
+
+Gloss registers the private message commands `/msg`, `/tell`, `/w` and `/r` only while `channels` is on. Even then, Gloss leaves each label that another plugin already registers to that plugin, and also leaves `/r` when it leaves `/msg`. Gloss decides once every plugin has enabled, so plugins that load after Gloss are included. The vanilla `/msg`, `/tell` and `/w` do not count, and Gloss replaces them. A startup line names the labels Gloss registers and the plugin holding each label it leaves. A label Gloss leaves is registered under neither its bare name nor `gloss:`. On Spigot, turning `channels` on or off while the server runs applies to these commands immediately. On Paper, Purpur and Folia it applies after a restart. `/ch` is always registered.
 
 Gloss extracts bundled documents only for enabled features. Enabling most features later extracts their
 defaults on reload; previews require the restart noted above. See [Getting Started](/gloss/01-getting-started).

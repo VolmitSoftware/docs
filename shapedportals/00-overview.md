@@ -2,7 +2,7 @@
 title: "Shaped Portals: Getting started"
 description: "Build a portal, look up commands, and check permissions"
 published: true
-date: 2026-11-01T00:00:00.000Z
+date: 2026-11-26T00:00:00.000Z
 tags: "shapedportals, portals, commands, permissions"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -60,7 +60,7 @@ Use `/shapedportals`, `/shapedportal`, or `/sp`.
 | Command | What it does | Run from |
 |---|---|---|
 | `/sp` | Open command help | Player or console |
-| `/sp status` | Show portal counts and creation statistics | Player or console |
+| `/sp status` | Show portal counts, waiting repair checks, and creation statistics | Player or console |
 | `/sp config` | Open the in-game configuration and language editor | Player |
 | `/sp language` | Open the language controls | Player or console |
 | `/sp language self <locale\|reset>` | Select or reset your personal ShapedPortals language | Player |

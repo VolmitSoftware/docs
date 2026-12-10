@@ -2,7 +2,7 @@
 title: "Cross-Server Networking"
 description: "Codes, trust, handoff, transfer modes, and doctor"
 published: true
-date: 2026-10-29T19:18:51.000Z
+date: 2026-11-26T21:10:00.000Z
 tags: "wormholes"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -72,10 +72,12 @@ plugins/Wormholes/
 | Action | Storage impact |
 |--------|----------------|
 | Import code | Saves the route and the trusted key |
-| `/wormholes server remove <name>` | Deletes route and trusted key. Drops remote portal registry entries for that peer |
+| `/wormholes server remove <name>` | Deletes route and trusted key. Drops remote portal registry entries for that peer and the portal announcements this server relays on its behalf |
 | TOFU re-trust | Online peer that still has this server may re-register if `trust-on-first-use` remains true. Remove on **both** servers to fully forget |
 
 Peers are **not** configured as `[[peers]]` inside `wormholes.toml`.
+
+Changing `server-name` keeps the server's key. A peer that trusts the same key under both names never sends announcements from the earlier name to the new one, and the renamed server drops copies of its own earlier announcements without logging them. Remove the earlier name on each peer with `/wormholes server remove <old-name>` after moving its portals with `/wh admin portals rename-server`.
 
 ## Trust on first use
 

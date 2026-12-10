@@ -2,13 +2,13 @@
 title: "Brimstone: Overview"
 description: "What Brimstone does and the first things to try"
 published: true
-date: 2026-11-07T00:00:00.000Z
+date: 2026-11-18T00:00:00.000Z
 tags: "brimstone, overview"
 editor: markdown
 dateCreated: 2026-11-02T00:00:00.000Z
 ---
 
-Brimstone adds custom TNT items called launchers. A player holds one, left-clicks the air, and throws primed TNT that plays one of twelve effects and explodes with the radius and fire setting of that launcher.
+Brimstone adds custom TNT items called launchers. A player holds one, left-clicks the air, and throws primed TNT that plays one of twenty effects and explodes with the radius and fire setting of that launcher. Launchers can also be placed as blocks, fired from dispensers, and set off with a remote detonator.
 
 Each launch costs the launcher item and its fuel, and it must pass permissions, world rules, the cooldown, and entity limits. Launchers can be crafted from ordinary TNT or given by command.
 
@@ -22,7 +22,8 @@ Each launch costs the launcher item and its fuel, and it must pass permissions, 
 
 | Command | What it does | Run from |
 |---|---|---|
-| `/brimstone list` | List configured launcher IDs | Player or console |
+| `/brimstone list` | List launchers with their effects | Player or console |
+| `/brimstone menu` | Browse launchers and your own toggles | Player |
 | `/brimstone give <id> <player> [amount]` | Give launchers to an online player | Player or console |
 | `/brimstone status` | Show the version, launcher count, and active effects | Player or console |
 | `/brimstone clear` | Remove owned TNT and secondary effects | Player or console |

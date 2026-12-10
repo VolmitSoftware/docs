@@ -2,7 +2,7 @@
 title: Ascendant
 description: Discord community management and plugin publishing
 published: true
-date: 2026-11-07T22:00:00.000Z
+date: 2026-11-18T12:00:00.000Z
 tags: ascendant, discord
 editor: markdown
 dateCreated: 2026-10-28T00:00:00.000Z
@@ -21,7 +21,7 @@ Ascendant combines a Discord community bot, administration dashboard and Scribe 
 - [Pet equipment *Adventure accessories and cosmetic appearances*](/ascendant/07-pet-equipment)
 - [Plugin workspace *Releases, feedback, support and metrics by plugin*](/ascendant/08-plugin-workspace)
 - [Achievements *Permanent badges and milestone rewards*](/ascendant/09-achievements)
-- [Beta build history, storage and downloads *Build numbers, GitHub changes, retention, quotas and download totals*](/ascendant/10-beta-storage-reporting)
+- [Beta build history, storage and downloads *Build numbers, GitHub changes, retention, quotas and downloads by plugin and member*](/ascendant/10-beta-storage-reporting)
 - [Alerts and analytics *Category routing, escalation and release annotations*](/ascendant/11-alerts-analytics)
 - [Message library *Saved templates, previews and revision history*](/ascendant/12-message-library)
 - [Self-role panels *Community choices, eligibility and temporary roles*](/ascendant/13-self-role-panels)
@@ -46,4 +46,6 @@ Ascendant combines a Discord community bot, administration dashboard and Scribe 
 - [System and updates *Health readings and the reviewed update workflow*](/ascendant/28-system-updates)
 - [Temporary voice *Member-created voice rooms with owner controls*](/ascendant/29-temporary-voice)
 - [Downloads and usage *Store downloads, weekly history, bStats usage and missing data on the Overview*](/ascendant/30-downloads-and-usage)
+- [Docs and versions */docs wiki search and /version release details in Discord*](/ascendant/31-docs-and-versions)
+- [Release downloads *Free and premium plugin JARs in a Discord downloads panel, with purchase verification*](/ascendant/32-release-downloads)
 {.links-list}

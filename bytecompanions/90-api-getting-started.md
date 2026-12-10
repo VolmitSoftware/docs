@@ -2,7 +2,7 @@
 title: "ByteCompanions: API getting started"
 description: "Compiling a plugin against the public API, reading player state, and listening to companion events"
 published: true
-date: 2026-11-01T00:00:00.000Z
+date: 2026-11-26T00:00:00.000Z
 tags: "bytecompanions, api"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
@@ -69,8 +69,17 @@ All events live in `com.volmit.bytecompanions.api.bukkit.event` and fire on the 
 | `CompanionDespawnEvent` | A companion's visual is removed | No |
 | `CompanionSelectionChangedEvent` | After a batch selection change, such as using a loadout; carries `previousIds()` | No |
 | `CompanionPlayerInteractEvent` | A player clicked a companion, only with `performance.dispatchInteractEvent` on | No |
+| `CompanionUnlockEvent` | After a stored unlock is saved, from a purchase, an unlock item, or a command; carries `node()`, `durationMillis()` and `source()` | No |
+| `CompanionLevelUpEvent` | After a saved XP change raises a companion's level; carries `previousLevel()` and `level()` | No |
+| `CompanionXpGainEvent` | Before gameplay or a treat gives a companion XP; carries `source()` and a settable `amount()` | Yes |
 
 `CompanionPlayerInteractEvent` fires on the companion owner's thread, which may differ from the clicking player's. Read the clicker from the immutable `actor()` snapshot; `player()` is live and must be used on that player's own thread. `CompanionSelectionChangedEvent` can precede the database write, so it is not a receipt that the selection was saved.
+
+`CompanionUnlockEvent.node()` is the permission suffix, such as `companion.bee` or `variant.bee.gold`. `durationMillis()` is 0 for a permanent unlock. `source()` is `PURCHASE`, `ITEM`, `COMMAND`, or `MYSTERY_BOX`. One XP award that crosses several levels fires `CompanionLevelUpEvent` once.
+
+`CompanionXpGainEvent.source()` is `BLOCK_BREAK`, `MOB_KILL`, `FISHING`, or `TREAT`. Changing `amount()` changes the base XP before permission and booster bonuses; zero or less gives nothing, like cancelling. Command grants do not fire it.
+
+A custom movement animation can implement `PinnedMovementAnimation` to place a companion at an exact point every tick, as the hat formation does. Its `pin(context)` returns the world position, and the companion faces the owner's body direction.
 
 `Companion.behavior()` exposes the cosmetic actions: `act(CompanionAction)` with `PET`, `WAVE`, `SIT`, `STAY`, or `CALL` returns `APPLIED`, `COOLDOWN`, or `DISABLED`; `mode()` reports `FOLLOW`, `STAY`, or `SIT`.
 

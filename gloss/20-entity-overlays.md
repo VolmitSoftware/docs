@@ -2,7 +2,7 @@
 title: "Entity Overlays"
 description: "Show nearby entity health, names, combat attributes, React counts, and Adapt Insight"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-12-05T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-09-05T20:00:00.000Z
@@ -50,7 +50,7 @@ The shared engine also requires `[features] holograms = true` in `gloss.toml`. I
 | `snapshotReadLimit` | `4096` | Maximum distinct captured variable/function reads per entity, `16` to `65536` |
 | `includePlayers` | `true` | Include other visible players. While `[features] nameplates` is on, nameplates draw the pane for players and this setting has no effect |
 | `overrideNametag` | `false` | Hide native mob nametags for Java viewers while their Gloss overlay is visible; the mob's stored name is preserved |
-| `verticalOffset` | `0.35` | Offset above entity height, `-2` to `8` blocks |
+| `verticalOffset` | `0.35` | Offset above entity height, `-2` to `8` blocks. Gloss adds `0.25` while the entity keeps a vanilla name tag, so the pane sits above the tag |
 | `healthSegments` | `10` | Segments per health bar, `1` to `40` |
 | `hitHighlightMs` | `750` | Hit highlight duration, `0` to `10000` milliseconds |
 | `blacklistWorlds` | `[]` | Exact world names to exclude |
@@ -79,6 +79,8 @@ Expressions and `show` conditions can read `entity.name`, `entity.named`, `entit
 When EcoMobs is enabled, `{name}` and `entity.name` use the EcoMobs display name for its mobs, including its resolved mob placeholders and colors. `entity.named` recognizes that name, so the default name row works without changing its condition. Other entities use their Bukkit custom name. EcoMobs is optional and requires no additional Gloss setting.
 
 Set `overrideNametag` to `true` at the document root to replace a mob's native tag with the configured Gloss pane. Its native tag returns when the pane is hidden, the display budget refuses it, the viewer leaves overlay range, or the option is disabled. Each viewer is handled independently, and name changes continue to update normally. This setting applies to mobs; player nameplates retain their own controls. Bedrock viewers keep native tags.
+
+A pane that leaves a vanilla name tag in place is raised `0.25` blocks above `verticalOffset` so the two do not overlap. This applies to every player pane drawn by this document and to named mobs while `overrideNametag` is `false`.
 
 To leave native tags visible and show a Gloss species name only for unnamed mobs, replace the name row with:
 

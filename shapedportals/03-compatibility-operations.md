@@ -2,7 +2,7 @@
 title: "Shaped Portals: Compatibility and operations"
 description: "Server requirements, Folia limits, React integration, and server checks"
 published: true
-date: 2026-11-01T00:00:00.000Z
+date: 2026-11-26T00:00:00.000Z
 tags: "shapedportals, compatibility, java, folia"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -40,7 +40,7 @@ The plugin declares API 26.1 and emits Java 25 bytecode. Builds compile against 
 
 Creation needs the whole shape to belong to one active region. This is not the same as a one-chunk size limit.
 
-Integrity checks skip unloaded chunks. Administrative teleport commands can prepare destination and nearby landing chunks, then check them on their owning regions.
+Integrity checks wait while any of a portal's chunks is unloaded and, on Folia, while the portal spans more than one region. `/sp status` counts both, and diagnostic reports list the portals that span regions. Administrative teleport commands can prepare destination and nearby landing chunks, then check them on their owning regions.
 
 ## Native portal compatibility
 

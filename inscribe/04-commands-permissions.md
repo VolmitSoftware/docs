@@ -2,7 +2,7 @@
 title: "Inscribe: Commands and permissions"
 description: "Commands and access for players and operators"
 published: true
-date: 2026-11-02T00:00:00.000Z
+date: 2026-11-17T00:00:00.000Z
 tags: "inscribe, commands, permissions"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
@@ -17,7 +17,7 @@ Run `/inscribe` or its alias `/ins` for paginated help. Help and completion show
 | `/inscribe status` | Settings, prices, open menus, services, and compatibility | `inscribe.command` |
 | `/inscribe debug` | Diagnostic command help | `inscribe.command` or `inscribe.debug` |
 | `/inscribe debug version`, `/inscribe version` | Installed plugin version | `inscribe.command` |
-| `/inscribe debug dump [upload=false]` | Save a report, and upload it only when requested and allowed | `inscribe.debug` |
+| `/inscribe debug dump [upload=true]` | Save a report and upload it, unless `upload=false` or uploads are disabled | `inscribe.debug` |
 | `/inscribe language` | Language controls | Personal or administrative language access |
 | `/inscribe language self <locale>` | Set your language | `inscribe.language.self` and `volmit.language.self` |
 | `/inscribe language self reset` | Follow the server language | Personal language access |

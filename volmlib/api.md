@@ -2,7 +2,7 @@
 title: "VolmLib API"
 description: "VolmLib documentation: API overview for plugin developers"
 published: true
-date: 2026-10-28T00:00:00.000Z
+date: 2026-12-09T00:00:00.000Z
 tags: "volmlib, api"
 editor: markdown
 dateCreated: 2026-08-12T00:00:00.000Z
@@ -19,7 +19,7 @@ For the shared build script, concurrency controls, and tests-only runs, see [Wor
 | `util.scheduling` | Paper/Folia-safe global, region, and entity tasks |
 | `util.parallel` | Batched background work and executor lifecycle |
 | `util.event` | Shared permission-check interaction events |
-| `util.bukkit` | Inventory-view access, experience awards, and entity initialization |
+| `util.bukkit` | Inventory-view access, experience awards, entity initialization, and world-change notices |
 | `util.bukkit.papi` | PlaceholderAPI expansions and snapshot stores |
 | `util.director` | Commands, help, and completion |
 | `util.localization` | Message catalogs, on-demand translations, and player language preferences |
@@ -54,7 +54,7 @@ Presentation plugins create one `ProjectionViewAccess(plugin)` and close it when
 
 `art.arcane.volmlib.util.plugin.SplashScreenSupport` supplies `javaMajorVersion()`, `startupDate()`, `releaseTrain(String version)`, and `serverVersionWithoutMcSuffix(String serverVersion)`. Pass the platform's server description explicitly; Bukkit callers can pass `Bukkit.getVersion()`. The server helper removes a trailing Minecraft version description beginning with ` (MC:`. `colorizeArt(row, fill, edge)` paints one row of block-letter banner art: `fill` goes before each run of `█` and `edge` before each run of the other glyphs, while spaces keep the current colour. The colours are inserted as given, so legacy codes, MiniMessage tags and ANSI escapes all work.
 
-These helpers are available in both `volmlib-shared` and the Bukkit-free `volmlib-localization` artifact. Mod loaders can use the localization artifact for splash, typed configuration, and atomic file APIs without bundling Bukkit classes. The [Husk template](/husk) demonstrates these APIs across the supported server platforms.
+These helpers are available in both `volmlib-shared` and the Bukkit-free `volmlib-localization` artifact. Mod loaders can use the localization artifact for splash, typed configuration, and atomic file APIs without bundling Bukkit classes. The Husk template demonstrates these APIs across the supported server platforms.
 
 ## File replacement
 
@@ -205,6 +205,10 @@ The transfer API supplies no persistence, scheduling, precision policy, retry or
 ## Experience awards
 
 Call `BukkitExperience.award(player, points)` on the player's owning thread to grant positive vanilla experience. It publishes one `PlayerExpChangeEvent`, then grants and returns its final positive amount. Zero or negative inputs publish no event; a listener that sets the amount to zero or below suppresses the grant. The helper does not schedule work or apply Mending. Use ordinary balance setters and deduction or refund methods for bookkeeping, so restoring a balance does not publish a reward.
+
+## World changes
+
+`PlayerWorldChanges.listen(plugin, (player, previous) -> ...)` calls back once each time an online player ends up in a different world, with the world they left. On Paper and Spigot it follows `PlayerChangedWorldEvent`. Folia does not fire that event, so there it checks each online player's world every 10 ticks on the player's own thread, which also catches command, portal and respawn moves. Call `close()` when the owning feature shuts down.
 
 ## Entity initialization
 
