@@ -173,7 +173,7 @@ Pick a project to open its documentation.
       <li class="ma-0">
         <a href="/brimstone" class="d-flex align-center">
           <img src="/home-assets/brimstone.png" alt="" width="52" height="52" class="mr-4" style="object-fit:contain">
-          <span><strong class="title">Brimstone</strong><span class="d-block text--secondary">TNT launchers with seven effects, recipes, and fuel costs</span></span>
+          <span><strong class="title">Brimstone</strong><span class="d-block text--secondary">TNT launchers with twenty effects, recipes, and fuel costs</span></span>
         </a>
       </li>
     </ul>

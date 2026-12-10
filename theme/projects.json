@@ -1446,7 +1446,7 @@
     "name": "Brimstone",
     "path": "brimstone",
     "href": "/brimstone",
-    "description": "TNT launchers with seven effects, recipes, and fuel costs",
+    "description": "TNT launchers with twenty effects, recipes, and fuel costs",
     "icon": "/home-assets/brimstone.png",
     "color": "#ff6b6b",
     "group": "Plugins",
