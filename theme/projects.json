@@ -1,67 +1,5 @@
 [
   {
-    "name": "Inscribe",
-    "path": "inscribe",
-    "href": "/inscribe",
-    "description": "Enchantment extraction and enchanted-book application",
-    "mark": "I",
-    "group": "Plugins",
-    "sections": [
-      {
-        "title": "Start here",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Installation",
-                "href": "/inscribe/01-installation"
-              },
-              {
-                "title": "Enchantment transfers",
-                "href": "/inscribe/02-enchantment-transfers"
-              },
-              {
-                "title": "Configuration",
-                "href": "/inscribe/03-configuration"
-              },
-              {
-                "title": "Commands and permissions",
-                "href": "/inscribe/04-commands-permissions"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Reference",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Languages and editors",
-                "href": "/inscribe/05-languages-editors"
-              },
-              {
-                "title": "Integrations and diagnostics",
-                "href": "/inscribe/06-integrations-diagnostics"
-              },
-              {
-                "title": "Capabilities",
-                "href": "/inscribe/07-feature-map"
-              },
-              {
-                "title": "Shared language guide",
-                "href": "/languages"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
     "name": "Iris",
     "path": "iris",
     "href": "/iris",
@@ -1472,7 +1410,7 @@
     "path": "gamemodeswitcher",
     "href": "/gamemodeswitcher",
     "description": "Gamemode gestures, a selector menu, and commands",
-    "icon": "/home-assets/gamemodeswitcher.png",
+    "icon": "/home-assets/gamemodeswitcher.jpg",
     "color": "#bef264",
     "group": "Plugins",
     "sections": [
@@ -1584,30 +1522,60 @@
     ]
   },
   {
-    "name": "Husk",
-    "path": "husk",
-    "href": "/husk",
-    "description": "Template for multiversion Bukkit plugins and Fabric, Forge, and NeoForge mods",
-    "mark": "H",
-    "group": "Developer tools",
+    "name": "Inscribe",
+    "path": "inscribe",
+    "href": "/inscribe",
+    "description": "Enchantment extraction and enchanted-book application",
+    "icon": "/home-assets/inscribe.png",
+    "group": "Plugins",
     "sections": [
       {
-        "title": "Documentation",
+        "title": "Start here",
         "groups": [
           {
             "title": "",
             "links": [
               {
-                "title": "01 - Building",
-                "href": "/husk/01-building"
+                "title": "Installation",
+                "href": "/inscribe/01-installation"
               },
               {
-                "title": "02 - Developing a project",
-                "href": "/husk/02-development"
+                "title": "Enchantment transfers",
+                "href": "/inscribe/02-enchantment-transfers"
               },
               {
-                "title": "03 - Running the example",
-                "href": "/husk/03-runtime"
+                "title": "Configuration",
+                "href": "/inscribe/03-configuration"
+              },
+              {
+                "title": "Commands and permissions",
+                "href": "/inscribe/04-commands-permissions"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Reference",
+        "groups": [
+          {
+            "title": "",
+            "links": [
+              {
+                "title": "Languages and editors",
+                "href": "/inscribe/05-languages-editors"
+              },
+              {
+                "title": "Integrations and diagnostics",
+                "href": "/inscribe/06-integrations-diagnostics"
+              },
+              {
+                "title": "Capabilities",
+                "href": "/inscribe/07-feature-map"
+              },
+              {
+                "title": "Shared language guide",
+                "href": "/languages"
               }
             ]
           }
@@ -1750,7 +1718,7 @@
     "path": "optics",
     "href": "/optics",
     "description": "Portal geometry, shape masks and projection math library",
-    "mark": "OP",
+    "icon": "/home-assets/optics.png",
     "group": "Developer tools",
     "sections": [
       {
@@ -1897,6 +1865,38 @@
               {
                 "title": "13 - Project builds",
                 "href": "/servermultiplexor/13-project-builds"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Husk",
+    "path": "husk",
+    "href": "/husk",
+    "description": "Template for multiversion Bukkit plugins and Fabric, Forge, and NeoForge mods",
+    "icon": "/home-assets/husk.png",
+    "group": "Developer tools",
+    "sections": [
+      {
+        "title": "Documentation",
+        "groups": [
+          {
+            "title": "",
+            "links": [
+              {
+                "title": "01 - Building",
+                "href": "/husk/01-building"
+              },
+              {
+                "title": "02 - Developing a project",
+                "href": "/husk/02-development"
+              },
+              {
+                "title": "03 - Running the example",
+                "href": "/husk/03-runtime"
               }
             ]
           }

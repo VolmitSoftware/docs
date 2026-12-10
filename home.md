@@ -24,9 +24,6 @@ Installation, configuration, commands, and reference material for Volmit plugins
 
 Pick a project to open its documentation.
 
-- [Inscribe *Enchantment extraction and enchanted-book application*](/inscribe)
-{.links-list}
-
 <div class="layout wrap">
   <div class="flex xs12 sm6 md4 pa-2">
     <ul class="links-list ma-0">
@@ -162,7 +159,7 @@ Pick a project to open its documentation.
     <ul class="links-list ma-0">
       <li class="ma-0">
         <a href="/gamemodeswitcher" class="d-flex align-center">
-          <img src="/home-assets/gamemodeswitcher.png" alt="" width="52" height="52" class="mr-4" style="object-fit:contain">
+          <img src="/home-assets/gamemodeswitcher.jpg" alt="" width="52" height="52" class="mr-4" style="object-fit:contain">
           <span>
             <strong class="title">GamemodeSwitcher</strong>
             <span class="d-block text--secondary">Gamemode gestures, a selector menu, and commands</span>
@@ -177,6 +174,16 @@ Pick a project to open its documentation.
         <a href="/brimstone" class="d-flex align-center">
           <img src="/home-assets/brimstone.png" alt="" width="52" height="52" class="mr-4" style="object-fit:contain">
           <span><strong class="title">Brimstone</strong><span class="d-block text--secondary">TNT launchers with seven effects, recipes, and fuel costs</span></span>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <div class="flex xs12 sm6 md4 pa-2">
+    <ul class="links-list ma-0">
+      <li class="ma-0">
+        <a href="/inscribe" class="d-flex align-center">
+          <img src="/home-assets/inscribe.png" alt="" width="52" height="52" class="mr-4" style="object-fit:contain">
+          <span><strong class="title">Inscribe</strong><span class="d-block text--secondary">Enchantment extraction and enchanted-book application</span></span>
         </a>
       </li>
     </ul>
@@ -201,8 +208,6 @@ Pick a project to open its documentation.
 </div>
 
 ## Developer tools
-
-[Husk](/husk) provides a template for multiversion Bukkit plugins and Fabric, Forge, and NeoForge mods.
 
 <div class="layout wrap">
   <div class="flex xs12 sm6 pa-2">
@@ -235,7 +240,7 @@ Pick a project to open its documentation.
     <ul class="links-list ma-0">
       <li class="ma-0">
         <a href="/optics" class="d-flex align-center">
-          <span class="project-mark mr-4" aria-hidden="true">OP</span>
+          <img src="/home-assets/optics.png" alt="" width="52" height="52" class="mr-4" style="object-fit:contain">
           <span>
             <strong class="title">Optics</strong>
             <span class="d-block text--secondary">Portal geometry, shape masks and projection math library</span>
@@ -252,6 +257,19 @@ Pick a project to open its documentation.
           <span>
             <strong class="title">Multiplexor</strong>
             <span class="d-block text--secondary">Local and Pterodactyl servers, remote profiling, and gameplay tools</span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <div class="flex xs12 sm6 pa-2">
+    <ul class="links-list ma-0">
+      <li class="ma-0">
+        <a href="/husk" class="d-flex align-center">
+          <img src="/home-assets/husk.png" alt="" width="52" height="52" class="mr-4" style="object-fit:contain">
+          <span>
+            <strong class="title">Husk</strong>
+            <span class="d-block text--secondary">Template for multiversion Bukkit plugins and Fabric, Forge, and NeoForge mods</span>
           </span>
         </a>
       </li>
