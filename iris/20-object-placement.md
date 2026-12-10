@@ -2,7 +2,7 @@
 title: "Object Placement"
 description: "Iris documentation: Object Placement"
 published: true
-date: 2026-11-04T12:00:00.000Z
+date: 2026-12-08T12:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -164,6 +164,17 @@ By default a placement is surface-only, unlimited in height, unlimited in slope,
 ```
 
 These are engine-internal Y values: 0 to (dimension height), not world Y. In a `-64..320` dimension, world Y 0 is internal Y 64.
+
+**Ground blocks.** Add `allowedGroundBlocks` to a biome or region `objects[]` entry or its `object-placer` snippet. Iris checks the generated terrain material at the selected column before translation. Use block IDs such as `minecraft:grass_block`. Iris matches all states of each listed block.
+
+```json
+{
+  "place": ["trees/custom/oak"],
+  "allowedGroundBlocks": ["minecraft:grass_block", "minecraft:dirt"]
+}
+```
+
+This entry skips exposed stone, even in a biome that also has grass. The filter checks one column per attempt. An empty list allows any ground material. Water placements check the ground below the water. The filter applies to ordinary surface scatter. Cave, floating, upper-dimension, and sapling placements use their own anchor rules. `forcePlace: true` and `fromBottom: true` bypass the filter.
 
 **Slope.** `slopeCondition` gates on the terrain slope sampled around the anchor column.
 
@@ -383,6 +394,7 @@ Candidate blocks are shuffled, so which ones get marked varies per placement. `m
 | `slopeCondition` | `0` / `10` | Terrain steepness window. The default pair disables the check outright |
 | `forbiddenCollisions` | `[]` | Object keys already in the world that veto this placement when they fall inside its bounding box |
 | `allowedCollisions` | `[]` | Keys exempted from the veto above |
+| `allowedGroundBlocks` | `[]` | Block types allowed at the starting column for surface scatter |
 | `requireSurfaceSupport` | `true` | Whether to refuse to bridge or roof a carved opening |
 | `surfaceSupportBuffer` | `2` (0..16) | How far past the footprint the ground must stay solid and un-carved |
 | `surfaceSupportDepth` | `2` (1..16) | How thick that un-carved ground must be under each column |

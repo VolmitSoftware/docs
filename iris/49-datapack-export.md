@@ -2,7 +2,7 @@
 title: "Datapack Export"
 description: "Compile an Iris pack into a vanilla worldgen datapack for Minecraft 26.3 and later"
 published: true
-date: 2026-11-04T00:00:00.000Z
+date: 2026-12-08T12:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-28T00:00:00.000Z
@@ -136,6 +136,7 @@ Each diagnostic names one of the limits below. The table lists every difference 
 | Decoration | `DEPOSIT_SCOPE` | Deposits with `placementScope: ABOVE_TERRAIN` also generate inside overhangs and floating terrain within their height band |
 | Decoration | `DEPOSIT_SIZE` | Deposit clumps export at their average size. A clump holds at most 64 blocks, and a deposit places at most 256 clumps per chunk |
 | Objects | `WIDE_OBJECT` | Objects up to 32 blocks wide export as features. Wider objects export as single-piece structures that generate at most once per chunk for each `objects[]` entry, on a chunk-aligned grid, without the `requireSurfaceSupport` check |
+| Objects | `OBJECT_GROUND_BLOCKS` | Surface objects that export as features can use `allowedGroundBlocks` with vanilla block IDs. Export skips filtered objects that require structures and filtered entries with no vanilla block IDs |
 | Objects | `OBJECT_VARIANT` | Rotations other than multiples of 90 degrees, scale variations, and warps export as up to 32 pre-built variants |
 | Objects | | [Procedural objects](/iris/17-procedural-objects) export as their pre-built `variants`. Procedural tree roots do not check for caves or Minecraft structures below them. Trees wider than 32 blocks keep their built roots |
 | Objects | `OBJECT_VACUUM` | Vacuum terrain shaping is not exported. Objects in a vacuum mode place at their center height |

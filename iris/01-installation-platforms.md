@@ -2,7 +2,7 @@
 title: "Installation & Platforms"
 description: "Iris documentation: Installation & Platforms"
 published: true
-date: 2026-11-01T00:00:00.000Z
+date: 2026-12-04T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -22,7 +22,7 @@ Read this before [02 - Getting Started](/iris/02-getting-started). If Iris is al
 | Java | 21 for Minecraft 1.21.1 mods; 25 for 26.x |
 | Minecraft (plugin) | 26.1.2, 26.2 and 26.3; one plugin jar supports all three |
 | Minecraft (mod) | 1.21.1, 26.1.2, 26.2 and 26.3; separate jars for each game version and loader |
-| Fabric Loader | 0.19.5+ |
+| Fabric Loader | 0.20.1+ |
 | Forge | 52.x for 1.21.1; 64.x for 26.1.2; 65.x for 26.2; 66.x for 26.3 |
 | NeoForge | 21.1.x for 1.21.1; 26.1.2.x for 26.1.2; 26.2.0.x for 26.2; 26.3.0.65-beta or newer for 26.3 |
 | Network | Outbound HTTP or HTTPS for pack downloads, external datapack downloads and fresh Bukkit library and native noise downloads. Retain `plugins/Iris/cache/libraries/`, `plugins/Iris/cache/natives/` and the server's `libraries/` folder for offline restarts; upgrades may require new downloads. Mod jars include their required libraries and native noise kernels |
@@ -30,7 +30,7 @@ Read this before [02 - Getting Started](/iris/02-getting-started). If Iris is al
 Before you replace an existing installation:
 
 1. Run `java -version` **on the server**. Confirm the server process uses Java 21 for 1.21.1 or Java 25 for 26.x.
-2. Match the jar label to the platform and Minecraft version you run. For example, `Iris v4.3.3 [CraftBukkit] 26.1.2-26.3.jar` supports the three listed plugin versions. Each mod jar names its loader, Minecraft version and loader version, such as `Iris v4.3.3 [Fabric] 26.2+0.19.5.jar`, `Iris v4.3.3 [Forge] 26.1.2+64.1.4.jar` or `Iris v4.3.3 [NeoForge] 26.2+26.2.0.89.jar`.
+2. Match the jar label to the platform and Minecraft version you run. For example, `Iris v4.3.3 [CraftBukkit] 26.1.2-26.3.jar` supports the three listed plugin versions. Each mod jar names its loader, Minecraft version and loader version, such as `Iris v4.3.3 [Fabric] 26.2+0.20.1.jar`, `Iris v4.3.3 [Forge] 26.1.2+64.1.5.jar` or `Iris v4.3.3 [NeoForge] 26.2+26.2.0.95.jar`.
 3. Stop the server cleanly.
 4. Back up the Iris jar/mod, the Iris data directory, and every Iris world you intend to keep.
 
