@@ -1584,6 +1584,38 @@
     ]
   },
   {
+    "name": "Husk",
+    "path": "husk",
+    "href": "/husk",
+    "description": "Template for multiversion Bukkit plugins and Fabric, Forge, and NeoForge mods",
+    "mark": "H",
+    "group": "Developer tools",
+    "sections": [
+      {
+        "title": "Documentation",
+        "groups": [
+          {
+            "title": "",
+            "links": [
+              {
+                "title": "01 - Building",
+                "href": "/husk/01-building"
+              },
+              {
+                "title": "02 - Developing a project",
+                "href": "/husk/02-development"
+              },
+              {
+                "title": "03 - Running the example",
+                "href": "/husk/03-runtime"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "BileTools",
     "path": "biletools",
     "href": "/biletools",

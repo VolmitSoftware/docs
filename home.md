@@ -202,6 +202,8 @@ Pick a project to open its documentation.
 
 ## Developer tools
 
+[Husk](/husk) provides a template for multiversion Bukkit plugins and Fabric, Forge, and NeoForge mods.
+
 <div class="layout wrap">
   <div class="flex xs12 sm6 pa-2">
     <ul class="links-list ma-0">

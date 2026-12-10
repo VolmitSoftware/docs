@@ -54,7 +54,7 @@ Presentation plugins create one `ProjectionViewAccess(plugin)` and close it when
 
 `art.arcane.volmlib.util.plugin.SplashScreenSupport` supplies `javaMajorVersion()`, `startupDate()`, `releaseTrain(String version)`, and `serverVersionWithoutMcSuffix(String serverVersion)`. Pass the platform's server description explicitly; Bukkit callers can pass `Bukkit.getVersion()`. The server helper removes a trailing Minecraft version description beginning with ` (MC:`. `colorizeArt(row, fill, edge)` paints one row of block-letter banner art: `fill` goes before each run of `█` and `edge` before each run of the other glyphs, while spaces keep the current colour. The colours are inserted as given, so legacy codes, MiniMessage tags and ANSI escapes all work.
 
-These helpers are available in both `volmlib-shared` and the Bukkit-free `volmlib-localization` artifact. Mod loaders can use the localization artifact for splash, typed configuration, and atomic file APIs without bundling Bukkit classes. The Husk template demonstrates these APIs across the supported server platforms.
+These helpers are available in both `volmlib-shared` and the Bukkit-free `volmlib-localization` artifact. Mod loaders can use the localization artifact for splash, typed configuration, and atomic file APIs without bundling Bukkit classes. The [Husk template](/husk) demonstrates these APIs across the supported server platforms.
 
 ## File replacement
 
