@@ -2510,7 +2510,39 @@
           && Array.isArray(group.links) && group.links.every(validLink)));
   }
 
+  function applyFavicons() {
+    const icons = [
+      ['icon', '16x16', '/home-assets/favicon-16.png'],
+      ['icon', '32x32', '/home-assets/favicon-32.png'],
+      ['icon', '192x192', '/home-assets/favicon-192.png'],
+      ['apple-touch-icon', '180x180', '/home-assets/favicon-180.png']
+    ];
+    for (const link of document.head.querySelectorAll('link[rel~="icon"], link[rel="apple-touch-icon"], link[rel="mask-icon"]')) {
+      if (!link.dataset.volmitFavicon) {
+        link.remove();
+      }
+    }
+    for (const [rel, sizes, href] of icons) {
+      const url = new URL(href, scriptUrl.origin);
+      url.search = scriptUrl.search;
+      let link = document.head.querySelector('link[data-volmit-favicon="' + rel + '-' + sizes + '"]');
+      if (!link) {
+        link = document.createElement('link');
+        link.dataset.volmitFavicon = rel + '-' + sizes;
+        document.head.appendChild(link);
+      }
+      link.rel = rel;
+      link.type = 'image/png';
+      link.setAttribute('sizes', sizes);
+      link.href = url.href;
+    }
+  }
+
   async function start() {
+    applyFavicons();
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', applyFavicons, { once: true });
+    }
     setColorMode(colorMode, null, false);
     if (reservedPaths.has(normalizedPath().split('/')[0])) {
       resumePageObserver();

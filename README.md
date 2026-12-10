@@ -2,7 +2,7 @@
 title: "Repository readme"
 description: "How this documentation repository is structured"
 published: true
-date: 2026-11-08T00:00:00.000Z
+date: 2026-12-09T00:00:00.000Z
 tags: "meta"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -62,7 +62,7 @@ In Wiki.js **Administration > Theme > Head HTML Injection**, include one stylesh
 <script src="/theme/minimal-brutalism.js?v=graphite-20261019-video"></script>
 ```
 
-Keep the script in the head without `defer` or `async` so navigation initialization starts before the first page render. Preserve unrelated head content such as favicon settings. The theme uses system fonts and a local subset of Lucide 0.468.0 SVG icons. The license is in `theme/lucide-LICENSE.txt`.
+Keep the script in the head without `defer` or `async` so navigation initialization starts before the first page render. The script replaces the Wiki.js favicons with the Volmit icon from `home-assets/favicon-16.png`, `favicon-32.png`, `favicon-180.png`, and `favicon-192.png`. The theme uses system fonts and a local subset of Lucide 0.468.0 SVG icons. The license is in `theme/lucide-LICENSE.txt`.
 
 ### Navigation and layout
 

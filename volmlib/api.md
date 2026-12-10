@@ -206,10 +206,6 @@ The transfer API supplies no persistence, scheduling, precision policy, retry or
 
 Call `BukkitExperience.award(player, points)` on the player's owning thread to grant positive vanilla experience. It publishes one `PlayerExpChangeEvent`, then grants and returns its final positive amount. Zero or negative inputs publish no event; a listener that sets the amount to zero or below suppresses the grant. The helper does not schedule work or apply Mending. Use ordinary balance setters and deduction or refund methods for bookkeeping, so restoring a balance does not publish a reward.
 
-## World changes
-
-`PlayerWorldChanges.listen(plugin, (player, previous) -> ...)` calls back once each time an online player ends up in a different world, with the world they left. On Paper and Spigot it follows `PlayerChangedWorldEvent`. Folia does not fire that event, so there it checks each online player's world every 10 ticks on the player's own thread, which also catches command, portal and respawn moves. Call `close()` when the owning feature shuts down.
-
 ## Entity initialization
 
 `BukkitEntitySpawns.spawn(region, location, entityType, initializer)` calls the server's public spawn method with an initializer that runs before the entity enters the world. It resolves the Bukkit callback on 1.20.1 and the Java callback on newer APIs without linking callers to the removed callback type. This permits private displays to set visibility and persistence before being added. Call it on the region's owning thread; it does not schedule work or prevent chunk loading on behalf of the caller.
