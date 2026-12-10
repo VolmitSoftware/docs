@@ -2,7 +2,7 @@
 title: "07 - Gameplay checks"
 description: "Mineflayer setup, scenarios, viewer feeds, reports, and scenario APIs"
 published: true
-date: 2026-10-25T07:51:09.130Z
+date: 2026-12-10T19:09:11Z
 tags: "servermultiplexor, testing"
 editor: markdown
 dateCreated: 2026-09-21T00:00:00.000Z
@@ -22,20 +22,20 @@ Installation applies inventory corrections to the pinned Mineflayer and Prismari
 
 Smithing windows use the template, base item, addition, and result layout for Minecraft 1.20 and newer, with player storage starting after those four slots. Installation validates both dependency versions and expected source before applying corrections. Repeated installation accepts the same corrections; conflicting handlers or unexpected dependency contents stop installation for review.
 
-The harness pins [Mineflayer commit `f603758e`](https://github.com/PrismarineJS/mineflayer/commit/f603758e4228a7e61d1337526e6066e79308b976), which identifies itself as version 4.38.0 and requires Node 22+. Check a specific target with `gameplay doctor --version <version> --json`, then verify it with an actual connection and scenario assertions. Gameplay results prove protocol-visible behavior. They do not prove client rendering, resource packs, sound, camera behavior, client mods, or human feel.
+The harness requires Node 22+. For a source checkout, run `gameplay setup` to initialize the pinned submodules and install the VolmitSoftware Mineflayer fork. For a release executable, extract the matching `multiplexor-v<version>-gameplay.tar.gz` into the Multiplexor workspace before running setup. [Mineflayer fork](https://github.com/VolmitSoftware/mineflayer/tree/multiplexor-26.4)
 
-The installed data resolves 1.21.11 to protocol 774 and 26.1.2 to 26.1/protocol 775. It provides no usable 26.2/26.3 definitions; newer-version metadata alone does not supply packet codecs. Use an isolated target on a version the installed data supports.
+The fork supports Minecraft 26.4 (protocol 778). Use `gameplay doctor --version 26.4 --json` to check the installation. The `native-26-4` scenario requires an isolated operator bot and checks block placement, digging, sign editing, container transfers, and entity metadata. Run it with `gameplay run native-26-4 <instance> --version 26.4` to open the live viewer, or add `--no-viewer` for a headless run. Setup generates 26.4 textures and models from the checksum-verified Mojang client. To reuse a local 26.4 client jar, set `PRISMARINE_VIEWER_CLIENT_JAR` to its path before setup. The viewer lists models and effects it cannot draw in `node_modules/prismarine-viewer/public/textures/26.4/coverage.json` under the gameplay harness.
 
 ### Target-version diagnostics
 
-Without `--version`, doctor checks only Node and the pinned dependency installation. With a target version, it also resolves Minecraft data, checks Mineflayer's tested-version list and constructs the client packet serializers/deserializers for handshaking, status, login, configuration when present, and play. The check uses the same packet overrides as the gameplay runner. It does not open a connection, start a server or install dependencies.
+Without `--version`, doctor checks only Node and the pinned dependency installation. With a target version, it also resolves Minecraft data, checks Mineflayer's tested-version list and constructs the client packet serializers/deserializers for handshaking, status, login, configuration when present, and play. The Prismarine Viewer check reports the asset version for the target in `assetVersion`, or `null` when no assets match. It does not open a connection, start a server or install dependencies.
 
 The JSON result contains `status`, `checks`, `dependencyStatus`, and `protocolCapability`. `protocolCapability` records the requested/resolved versions, protocol number, package versions, available data, Mineflayer test declaration, individual codec results and errors. An unavailable target can therefore report healthy dependencies while failing the protocol check. Dependency-loading or lookup failures remain structured errors and set `dependencyFailure` to true.
 
 Exit code 0 means all requested offline checks passed; 1 means an installation or target-capability check failed. The Node command returns 2 for invalid arguments or an unhandled command failure, while argument errors caught earlier by the launcher, such as a missing `--version` value, return 1. A supported result is an offline capability check, not proof of login or gameplay.
 
 ```powershell
-.\start.ps1 --consumer plugin gameplay doctor --version 26.3 --json
+.\start.ps1 --consumer plugin gameplay doctor --version 26.4 --json
 ```
 
 ## Viewer and run ownership
