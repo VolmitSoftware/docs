@@ -434,8 +434,8 @@
 #root .v-application:has(.contents) .directory-footer span { display: block; margin-top: 2px; color: var(--volmit-muted); font-size: 12px; }
 #root .v-application:has(.contents) .directory-footer > div { display: flex; gap: 24px; }
 #root .v-application:has(.contents) .directory-footer > div a { color: var(--volmit-muted); font-size: 12px; }
-#root .v-application:has(.contents) .directory-footer { flex-wrap: wrap; }
-#root .v-application:has(.contents) .directory-stores { display: flex; flex-wrap: wrap; flex-basis: 100%; align-items: center; gap: 8px 24px; padding-top: 16px; border-top: 1px solid var(--volmit-line); }
+#root .v-application:has(.contents) .directory-footer { flex-wrap: wrap; row-gap: 16px; }
+#root .v-application:has(.contents) .directory-stores { display: flex; flex-wrap: wrap; flex-basis: 100%; align-items: center; gap: 8px 18px; padding-top: 14px; border-top: 1px solid var(--volmit-line); }
 #root .v-application:has(.contents) .directory-stores span { margin: 0; font-size: 12px; }
 #root .v-application:has(.contents) .directory-stores a { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; }
 #root .v-application:has(.contents) .directory-stores .store-icon { display: block; flex: none; width: 14px; height: 14px; margin: 0; color: inherit; background: currentColor; -webkit-mask: var(--store-icon) center / contain no-repeat; mask: var(--store-icon) center / contain no-repeat; }
