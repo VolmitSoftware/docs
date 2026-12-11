@@ -1755,9 +1755,9 @@
     stores.append(element('span', null, 'Download from'));
     for (const [name, href, icon] of [
       ['SpigotMC', 'https://www.spigotmc.org/resources/authors/volmitsoftware.81187/', 'spigotmc.svg'],
-      ['Hangar', 'https://hangar.papermc.io/VolmitSoftware', 'hangar.svg'],
       ['BuiltByBit', 'https://builtbybit.com/store/volmitsoftware.745/', 'builtbybit.svg'],
       ['MCModels', 'https://mcmodels.net/vendors/248/volmitsoftware', 'mcmodels.png'],
+      ['Hangar', 'https://hangar.papermc.io/VolmitSoftware', 'hangar.svg'],
       ['CurseForge', 'https://www.curseforge.com/members/volmitsoftware/projects', 'curseforge.svg'],
       ['Modrinth', 'https://modrinth.com/organization/volmitsoftware', 'modrinth.svg']
     ]) {

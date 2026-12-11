@@ -315,7 +315,7 @@ Pick a project to open its documentation.
   </div>
 </div>
 
-Download from: [SpigotMC](https://www.spigotmc.org/resources/authors/volmitsoftware.81187/) · [Hangar](https://hangar.papermc.io/VolmitSoftware) · [BuiltByBit](https://builtbybit.com/store/volmitsoftware.745/) · [MCModels](https://mcmodels.net/vendors/248/volmitsoftware) · [CurseForge](https://www.curseforge.com/members/volmitsoftware/projects) · [Modrinth](https://modrinth.com/organization/volmitsoftware)
+Download from: [SpigotMC](https://www.spigotmc.org/resources/authors/volmitsoftware.81187/) · [BuiltByBit](https://builtbybit.com/store/volmitsoftware.745/) · [MCModels](https://mcmodels.net/vendors/248/volmitsoftware) · [Hangar](https://hangar.papermc.io/VolmitSoftware) · [CurseForge](https://www.curseforge.com/members/volmitsoftware/projects) · [Modrinth](https://modrinth.com/organization/volmitsoftware)
 {.text-center}
 
 Official sponsor [QualityNode server hosting](https://qualitynode.com/)
