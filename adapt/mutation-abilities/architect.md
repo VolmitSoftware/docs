@@ -579,7 +579,7 @@ Sneak and right-click the top of farmland holding seeds, a carrot or a potato, o
 
 Second slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3.
 
-Left-click the air holding sweet berries or a cobweb to throw one, as Brickbat (punch a mob with a block in hand to throw the block at it) throws blocks. A mob it hits is stopped, and a berry bush or cobweb appears at its feet and traps it for a moment before vanishing. Each throw uses one item.
+Left-click the air holding sweet berries or a cobweb to throw one, as Brickbat (punch a mob with a block in hand to throw the block at it) throws blocks. A mob it hits is stopped, and a berry bush or cobweb appears at its feet and traps it for a moment before vanishing. The bush cannot be picked or broken while it holds. Each throw uses one item.
 
 | Key | Default | What it does |
 |---|---|---|

@@ -138,6 +138,7 @@ Only the main hand is checked: consecutive punches add stacks of bonus damage, a
 | `comboWindowMillisFactor` | `1400` | Extra window milliseconds at full level percent, floored at 250. |
 | `missResetGraceMillis` | `280` | Milliseconds after a hit during which a whiffed swing does not break the chain. |
 | `xpPerBonusDamage` | `4.1` | Unarmed XP per point of combo bonus damage dealt. |
+| `masteryRushdownOpeningStacks` | `3` | Mastery Rushdown: combo stacks a sprinting first punch starts at. |
 
 ### Disarm (`unarmed-disarm`)
 
@@ -148,12 +149,12 @@ Only the main hand is checked: consecutive punches add stacks of bonus damage, a
 
 5 levels · 5 knowledge, then 4 per level
 
-A bare-hand hit can knock the target's main-hand item away, or an off-hand shield if the main hand is empty. A player's item always drops. A mob's item drops only at that slot's own death drop chance and is otherwise lost, so a disarm never yields more than a kill. Players never lose armor, and skeletal servants are never disarmed.
+A bare-hand hit can knock the target's main-hand item away, or an off-hand shield if the main hand is empty. A player's item always drops. A mob's item drops only at that slot's own death drop chance and is otherwise lost, so a disarm never yields more than a kill. Armor knocked off a mob follows the same rule. A Backpack whose window is open is never knocked away. Players never lose armor, and skeletal servants are never disarmed.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `allowDisarmPlayers` | `true` | False limits disarms to mobs. |
-| `mobArmorDropChance` | `0.5` | Chance a successful disarm on a mob also knocks off one worn armor piece, 0-1. |
+| `mobArmorDropChance` | `0.5` | Chance a successful disarm on a mob also knocks off one worn armor piece, 0-1. The piece drops only at that slot's death drop chance and is otherwise lost. |
 | `chanceBase` | `0.04` | Disarm chance per hit at level percent 0, 0-1. |
 | `chanceFactor` | `0.18` | Extra chance at full level percent, capped at 1. |
 | `pickupDelayTicks` | `60` | Ticks before anyone can pick the knocked item back up. |
@@ -261,6 +262,7 @@ With both hands free of tools, sneak-punch to grab a target, then punch again or
 | `masterworkLandingUpwardForce` | `0.3` | Upward part of the masterwork landing shockwave knockback. |
 | `masterworkLandingMaxTargets` | `8` | Most enemies one masterwork landing shockwave pushes. |
 | `masterworkMaxFlightTicks` | `60` | Longest a masterwork hurl is followed for its landing, in ticks. |
+| `masteryWrestlerWeaknessAmplifier` | `0` | Mastery Wrestler: Weakness amplifier on a grabbed player while held; 0 is Weakness I. |
 
 ### Second Wind (`unarmed-second-wind`)
 
@@ -283,6 +285,7 @@ A direct bare-hand kill on a non-player mob restores hunger and saturation and s
 | `regenAmplifier` | `0` | Amplifier of the Regeneration burst. |
 | `cooldownMillis` | `3000` | Milliseconds between triggers. |
 | `xpPerSecondWind` | `18` | Unarmed XP per trigger. |
+| `masterworkComboExtensionMillis` | `2000` | Masterwork: milliseconds a bare-hand kill holds the Combo Chain window open past its usual length, until the next hit. Needs Combo Chain. |
 
 ### Meditation (`unarmed-meditation`)
 
@@ -327,8 +330,9 @@ Written to `plugins/Adapt/skills/adapt/unarmed.toml` on first load.
 | `challengeUnarmedKillsReward` | `750` | Knowledge paid by the kill challenges. |
 | `challengeUnarmedCritReward` | `750` | Knowledge paid by the falling-hit challenges. |
 | `challengeUnarmedHeavyReward` | `750` | Knowledge paid by the heavy-hit challenges. |
-| `masterworkPerkMinStacks` | `3` | Combo Chain stacks a masterworked player needs for hits to stop knocking them back. |
-| `masterworkPerkTicks` | `10` | Ticks the masterwork knockback immunity lasts after each hit taken. |
+| `masterworkFrontalBlock` | `0.5` | Masterwork: share of frontal damage a bare-handed sneak blocks. `0.5` halves the hit. |
+| `masterworkDeflectMillis` | `300` | Masterwork: how long after starting a sneak a projectile is deflected, in milliseconds. |
+| `masterworkDeflectStacks` | `2` | Masterwork: Combo Chain stacks a deflect adds. |
 
 ### Challenges
 

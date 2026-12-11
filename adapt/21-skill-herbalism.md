@@ -80,6 +80,7 @@ Each toggle has its own server policy under `[playerPreferences.growable-<plant>
 | `maxFoodCost` | `0.4` | Food points per age step at no level progress. |
 | `radiusFactor` | `18` | Aura radius in blocks at full level. |
 | `strengthFactor` | `0.75` | Age steps granted per adaptation level on a successful hit. |
+| `masterworkRadiusMultiplier` | `1.25` | Masterwork: multiplier on the aura radius. |
 
 ### Harvest & Replant (`herbalism-replant`)
 
@@ -368,6 +369,7 @@ Sneak-placing `RED_MUSHROOM` or `BROWN_MUSHROOM` on `MYCELIUM` or `PODZOL` cance
 | `cooldownMillisBase` | `1700` | Milliseconds between blooms at no level progress. |
 | `cooldownMillisFactor` | `1100` | Milliseconds removed from that cooldown at full level. |
 | `xpPerMushroomPlaced` | `1.4` | Herbalism skill XP per block the bloom converts. |
+| `masterworkSpreadSpeedMultiplier` | `2` | Masterwork: multiplier on the blocks a masterworked bloom converts each pulse; the bloom covers the same ground, only faster. |
 
 ## Reference
 
@@ -376,15 +378,15 @@ Sneak-placing `RED_MUSHROOM` or `BROWN_MUSHROOM` on `MYCELIUM` or `PODZOL` cance
 | What you do | XP awarded | Cooldown-gated |
 |---|---|---|
 | Eat food (not a potion) | `foodConsumeXP` | Yes |
-| Shear an entity | `shearXP` | No |
+| Shear an entity | `shearXP`, once per animal per `shearRepeatMillis` | No |
 | Harvest or break a crop | `harvestPerAgeXP` × crop age × anti-farm multipliers | No |
 | Plant a crop | Same formula, but a new seed is age 0, so this pays nothing | No |
-| Use a composter | See below | No |
+| Use a composter | See below | Yes |
 
 Only `Ageable` blocks pay — breaking a non-crop block awards nothing. `plantCropSeedsXP` is what
 actually pays for replanting, and only Harvest & Replant uses it.
 
-Composter XP is checked one tick after the interaction. If the composter level rose, or dropped from above zero to zero, the award is `composterBaseXP + (newLevel * composterLevelXPMultiplier) + (newLevel == 0 ? composterEmptyBonus : composterNonZeroLevelBonus)`.
+Composter XP is checked one tick after the interaction, at most once per `composterXpCooldown`. If the composter level rose, or dropped from above zero to zero, the award is `composterBaseXP + (newLevel * composterLevelXPMultiplier) + (newLevel == 0 ? composterEmptyBonus : composterNonZeroLevelBonus)`.
 
 ### Skill configuration defaults
 
@@ -396,12 +398,14 @@ Written to `plugins/Adapt/skills/adapt/herbalism.toml` on first load.
 | `harvestXpCooldown` | `3500` | Minimum milliseconds between XP awards for eating. Harvesting has no cooldown. |
 | `foodConsumeXP` | `35` | Skill XP for eating one non-potion item. |
 | `shearXP` | `35` | Skill XP for one shear. |
+| `shearRepeatMillis` | `300000` | Milliseconds before shearing the same animal pays again. |
 | `harvestPerAgeXP` | `5.0` | Skill XP per age step of the harvested or placed crop. |
 | `plantCropSeedsXP` | `4.0` | Skill XP that Harvest & Replant pays for each crop it replants. |
 | `composterBaseXP` | `2.5` | Flat skill XP for a composter interaction that changed its level. |
 | `composterLevelXPMultiplier` | `1.25` | Extra skill XP per compost level the composter now holds. |
 | `composterNonZeroLevelBonus` | `25` | Bonus skill XP when the composter ends above level zero. |
 | `composterEmptyBonus` | `5` | Bonus skill XP when the composter empties after producing bone meal. |
+| `composterXpCooldown` | `10000` | Minimum milliseconds between composter XP awards. |
 | `challengeEat100Reward` | `1250` | Knowledge reward for `challenge_eat_100`. |
 | `challengeEat1kReward` | `4000` | Knowledge reward for `challenge_eat_1000`. The 10000 tier pays this times 5. |
 | `challengeHarvest100Reward` | `1250` | Knowledge reward for `challenge_harvest_100`. |
@@ -417,7 +421,13 @@ Written to `plugins/Adapt/skills/adapt/herbalism.toml` on first load.
 | `xpMultiplier` | `1.0` | Scales every gameplay XP award of this skill before anti-farming rules and boosts. `2` doubles it, `0.5` halves it, `0` stops it. Orb and admin XP is not scaled. |
 | `xpSources` | `{}` | Multiplier per XP source, on top of `xpMultiplier`; `0` stops a source. Source names: `harvest`, `eat`, `shear`, `compost`, `general` for unlabelled XP, and the id of an adaptation or upgrade without `adapt:` for the XP it pays. Example: `[xpSources]` then `harvest = 0.0`. |
 | `xpProtections` | all `"inherit"` | Per-skill overrides of the XP anti-farming rules: `all`, `freshness`, `novelty`, `earningLimits`, `placedBlocks`, `repeatBlocks`, `spawnedMobs`, `combatBudget`, `itemTransfer`, `upgradeXpCap`. Each is `"inherit"` (follow `xpProtections` in `adapt.toml`), `"on"` (apply for this skill even when the global switch is off) or `"off"`. A rule left at inherit takes `all`. `repeatBlocks` is the same-spot decay that pays less each time one block spot is mined again; `"off"` pays that skill full block XP at a stone generator. |
-| `masterworkGroundExhaustionMultiplier` | `0.5` | Share of natural hunger drain a masterworked herbalist keeps while standing on grass, moss, dirt, mycelium or farmland. |
+| `masterworkSweepCrops` | `128` | Most ripe crops one Harvest Moon sweep harvests and replants, besides the one broken. |
+| `masterworkFieldScanLimit` | `512` | Most crops of one field, ripe or not, that a Harvest Moon sweep looks at. Lower values cap the work of one break. |
+| `masterworkSeedsPerStage` | `7` | Spare seeds a Harvest Moon sweep composts to grow the least grown crop of the field one stage. 0 turns composting off. |
+| `tendedGroundReach` | `5` | Tended Ground: farthest block a flower holder's Growth Aura works where they look. |
+| `fieldHandCascadeReach` | `4` | Field Hand: blocks added to the Compost Cascade radius. |
+| `foragersTableResistanceSeconds` | `5` | Forager's Table: seconds of Resistance I a Hungry Hippo meal gives when it runs past full. |
+| `capstoneSweepCrops` | `192` | Long Rows: most ripe crops one Harvest Moon sweep harvests and replants, besides the one broken. |
 
 ### Shared knobs
 

@@ -64,6 +64,7 @@ Personal controls: Wall jump control (Hold then release sneak/Tap to latch and j
 | `backwardIntentDotThreshold` | `0.35` | How directly your steering must oppose your facing, as a dot product, to count as a backward release. |
 | `inputMovementThreshold` | `0.0025` | Minimum horizontal movement in one move event before it is recorded as a steering input. |
 | `inputWindowMs` | `450` | How long a recorded steering input stays valid, in milliseconds. |
+| `freerunnerGrabs` | `2` | Freerunner Mastery: wall grabs added to Wall Jump's own before you must land. |
 
 ### Super Jump (`agility-super-jump`)
 
@@ -147,6 +148,7 @@ Personal controls: Food reserve (No reserve/Keep 4 food/Keep 8 food).
 | `maxReduction` | `0.8` | Hard cap on the absorbed fraction regardless of level. |
 | `inputWindowMillisBase` | `450` | How long a crouch input stays armed before landing, in milliseconds, before level scaling. |
 | `inputWindowMillisFactor` | `350` | Extra armed window in milliseconds granted at max level. |
+| `masterworkInputWindowMultiplier` | `2.0` | Multiplier on the armed window while Agility is masterworked. |
 | `hungerPerDamageBase` | `1.4` | Food points charged per point of damage absorbed, at the lowest level. |
 | `hungerPerDamageReduction` | `0.75` | How much of that food cost is removed across the level range. |
 | `cooldownTicksBase` | `22` | Ticks between rolls at the lowest level. 20 ticks = 1 second. |
@@ -206,6 +208,8 @@ Personal controls: Dash trigger (Left click/While sneaking/Empty hand); Dash spe
 | `debounceMillis` | `250` | Minimum milliseconds between dash inputs, to swallow double clicks. |
 | `hungerCost` | `2` | Saturation, then food points, charged per dash. |
 | `xpPerDash` | `3` | Skill XP paid per successful dash. |
+| `momentumLineCharges` | `2` | Momentum Line Mastery: dash charges held at any level. |
+| `momentumLineRefund` | `1` | Momentum Line Mastery: dashes a Slipstream Slide gives back for your next take-off. |
 
 ### Cat Reflexes (`agility-cat-reflexes`)
 
@@ -288,6 +292,7 @@ Sprint and sprint-jump exhaustion is reduced. Walking, attacks, and swimming kee
 | `drainReductionFactor` | `0.45` | Extra fraction removed at max level. |
 | `maxDrainReduction` | `0.6` | Hard cap on the removed fraction regardless of level. |
 | `xpPerSaturationSaved` | `0.6` | Skill XP paid per unit of exhaustion saved. |
+| `masterworkSpeedTicks` | `40` | Masterwork: ticks of Speed I kept on you while sprinting. |
 
 ### Kip-Up (`agility-kip-up`)
 
@@ -336,6 +341,12 @@ Written to `plugins/Adapt/skills/adapt/agility.toml` on first load.
 | `climbXpPassive` | `0.8` | Skill XP per pulse while climbing, scaled by elapsed time. |
 | `moveXpPassive` | `0.15` | Skill XP per eligible block travelled on foot, paid once per pulse. |
 | `masterworkAirJumpHeight` | `1.25` | Apex in blocks of the masterwork air jump, measured from where it is pressed. |
+| `masterworkFlowMillis` | `3000` | Masterwork: milliseconds a different Agility move has to follow the last to add a Flow stack, and how long Flow outlasts your last step. |
+| `masterworkFlowStacks` | `5` | Masterwork: most Flow stacks; at this many, Agility moves have no cooldown. |
+| `masterworkFlowSpeedPerStack` | `0.06` | Masterwork: share of move speed each Flow stack adds. |
+| `masteryLongStrideMillis` | `2000` | Long Stride Mastery: milliseconds Wind Up's built-up speed and Armor-Up's plating outlast a stopped sprint. |
+| `capstoneFlowStacks` | `7` | Capstone: most Flow stacks once the Capstone is bought. |
+| `capstoneFlowMillis` | `5000` | Capstone: the Flow window once the Capstone is bought, in milliseconds. |
 
 ### Challenges
 

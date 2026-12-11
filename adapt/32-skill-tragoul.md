@@ -87,6 +87,7 @@ A living attacker that damages you loses a fixed amount of health, and you are h
 | `drainDamageStart` | `0.5` | Health points drained from each attacker at level 1. |
 | `drainDamageEnd` | `2.0` | Health points drained at max level. Levels in between interpolate. |
 | `masterworkCursedDrainMultiplier` | `2.0` | Masterwork: drain multiplier against an attacker under Curse of Frailty. |
+| `bloodReserveDrainPerSecond` | `2.0` | Blood Reserve: most drain taken past full health banked as absorption each second. Drain from farmed mobs, minions and your own pets is never banked. |
 
 ### Corpse Lances (`tragoul-lance`)
 
@@ -109,6 +110,7 @@ The health cost does not knock the affected player back.
 | `selfDamageAtMaxLevel` | `2.0` | Health points you take at max level. Never higher than the level-1 value. |
 | `unarmoredDamageMultiplier` | `3.0` | Extra multiplier while no armor is equipped, clamped to 1 - 10. |
 | `maxLanceDamage` | `24.0` | Most damage one lance deals after every multiplier. Pair lances start from this cap too. |
+| `masteryCharnelBlastedFactor` | `2.0` | Mastery Charnel: what a lance's damage is multiplied by on a mob a corpse blast already hit. |
 | `ignorePassiveMobs` | `false` | Exclude passive and neutral mobs from seeking lances and chain hits. |
 
 ### Blood Pact (`tragoul-blood-pact`)
@@ -209,6 +211,7 @@ Damage you are credited for heals you, including melee, arrows, TNT you lit, lin
 | `xpPerHeal` | `3` | TragOul XP per siphon heal. |
 | `masterworkMaxAbsorption` | `4.0` | Masterwork: most absorption points overflow siphon healing can build up. |
 | `masterworkAbsorptionTicks` | `600` | Masterwork: ticks the raised absorption ceiling lasts after the last overflow. |
+| `masteryBloodReserveMaxAbsorption` | `20.0` | Mastery Blood Reserve: most absorption points overflow lifesteal can build up. |
 
 ### Skeletal Servant (`tragoul-skeletal-servant`)
 
@@ -301,6 +304,7 @@ A hit at or above the trigger consumes one bone from your inventory and removes 
 | `internalCooldownMillisBase` | `4000` | Milliseconds between absorbs at level percent 0. |
 | `internalCooldownMillisFactor` | `2000` | Milliseconds removed at full level percent, floored at 500. |
 | `xpPerAbsorb` | `8` | TragOul XP per absorbed hit. |
+| `masteryHexedHideAbsorbFactor` | `2.0` | Mastery Hexed Hide: what the absorbed share of a hit is multiplied by when the attacker is under the curse. |
 
 ### Curse of Frailty (`tragoul-curse-of-frailty`)
 
@@ -412,8 +416,8 @@ Written to `plugins/Adapt/skills/adapt/tragoul.toml` on first load.
 | `damageReceivedXpMultiplier` | `14.4` | Skill XP per point of damage you take. |
 | `lowHealthSurvivalXP` | `84` | Extra skill XP when a survived hit leaves you at 8 health (4 hearts) or less. |
 | `challengeTragReward` | `500` | Knowledge paid by the TragOul challenges. |
-| `masterworkRegenerationTicks` | `80` | Masterwork perk: ticks of Regeneration I after surviving a hit at 4 hearts or less. |
-| `masterworkRegenerationCooldownMillis` | `30000` | Masterwork perk: milliseconds between two low-health Regeneration grants. |
+| `masterworkSpiritMultiplier` | `2.0` | Masterwork: how many times longer the Last Rites spirit lasts. |
+| `masterworkKillHealthFraction` | `0.5` | Masterwork: share of max health a kill made as a spirit returns the player at. |
 
 ### Challenges
 

@@ -52,9 +52,9 @@ A handler at a lower priority may change the event instead, such as `event.setAm
 | Setting | Default | Effect |
 |---|---|---|
 | `priority` | `NORMAL` | `LOWEST`, `LOW`, `NORMAL`, `HIGH`, `HIGHEST`, `MONITOR`, run lowest first. `MONITOR` handlers observe the final state and must not change it |
-| `ignoreCancelled` | `true` | Set to `false` for a handler that must see cancelled events |
+| `ignoreCancelled` | `true` | Set to `false` for a listener that must see cancelled events; components use `@ReceiveCancelledEvents` |
 
-A handler of a skill or adaptation does not receive a cancelled event, whatever `ignoreCancelled` says, unless the method is also marked `@ReceiveCancelledEvents`. `PlayerInteractEvent` is the exception: Bukkit posts clicks in the air already cancelled, so a component's interact handler always receives cancelled interactions, and without the annotation it only skips those whose block or item use was denied. An adaptation's move and jump handlers only run for online players who learned it, unless marked `@RunsWithoutLearnedAdaptation`.
+A handler of a skill, adaptation or signature takes cancelled events through `@ReceiveCancelledEvents`, not `@Handle(ignoreCancelled = false)`: Adapt refuses to load a component that declares the flag without the annotation and names the method in the console. Without the annotation a component handler skips cancelled events. `PlayerInteractEvent` is the exception: Bukkit posts clicks in the air already cancelled, so a component's interact handler always receives cancelled interactions, and without the annotation it only skips those whose block or item use was denied. An adaptation's move and jump handlers only run for online players who learned it, unless marked `@RunsWithoutLearnedAdaptation`.
 
 Events are mutable objects built for one dispatch. Change their fields and cancelled flag inside the handler, and never keep an event after the handler returns.
 

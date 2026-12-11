@@ -253,7 +253,15 @@ Written to `plugins/Adapt/skills/adapt/brewing.toml` on first load.
 | `cooldownDelay` | `2500` | Milliseconds between Brewing XP awards. |
 | `splashMultiplier` | `0.4` | Multiplier applied to a potion's summed effect power, where each effect counts as amplifier plus one times its duration in seconds. Drinking also adds this multiplier times 25, or times 50 for an upgraded potion. |
 | `drinkEffectPowerCap` | `100` | Most custom-effect power a drink counts, so lengthened potions pay at most 40 XP more than plain ones at the default multiplier. |
-| `masterworkThrowSpeedMultiplier` | `1.5` | Masterwork: how much faster a splash or lingering potion the thrower brewed leaves their hand. |
+| `masterworkMixRadius` | `6.0` | Masterwork: blocks around the creature a set-off mix spreads both brews. |
+| `masterworkMixMillis` | `5000` | Masterwork: milliseconds a set-off mix's stronger effects last. |
+| `masterworkMixWindowMillis` | `3000` | Masterwork: milliseconds a creature counts as under a brew that acts at once, such as Harming. |
+| `poisonersRackCloudRadius` | `3` | Poisoner's Rack: blocks around a harmful brew's splash its cloud reaches. |
+| `poisonersRackCloudMillis` | `4000` | Poisoner's Rack: milliseconds a harmful brew's cloud stays. |
+| `poisonersRackDoseFraction` | `0.25` | Poisoner's Rack: share of the brew's time a creature walking into the cloud gets. |
+| `tonicRackDurationBonus` | `0.25` | Tonic Rack: share of its brewed time a drunk Absorption, Life, Resistance or Haste tonic runs longer. |
+| `capstoneSameBrewRadius` | `6` | Capstone: blocks around the creature the same brew twice spreads. |
+| `capstoneSameBrewLevels` | `1` | Capstone: levels the same brew twice adds to its effects. |
 
 ### Challenges
 

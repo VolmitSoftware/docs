@@ -71,7 +71,7 @@ When entity counts exceed soft caps, this feature removes lowest-priority eligib
 
 | Field | Type | Default | Description |
 |---|---|---|---|
-| `enabled` | boolean | `true` | Enables or disables this feature. |
+| `enabled` | boolean | `false` | Opt in to removing entities when counts exceed configured soft caps. Existing settings are preserved. |
 | `skipCustomMobs` | boolean | `false` | Skip custom mobs. |
 | `protectNamedEntities` | boolean | `true` | Protect entities with nonblank custom names. Disable to make them eligible for trimming. |
 | `playerMobBlockDistance` | int | `32` | Player proximity radius (blocks). |

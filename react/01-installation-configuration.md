@@ -8,22 +8,32 @@ editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 
-React supports Paper, Purpur, and Folia on Java 25.
+| Platform | Minecraft | Java | Jar |
+|---|---|---|---|
+| Paper, Purpur, Folia, Spigot | 26.1.2, 26.2, 26.3 | 25 | CraftBukkit |
+| Velocity, BungeeCord | Proxy with separate backend installations | 25 | CraftBukkit |
+| Fabric, Forge, NeoForge | 1.20.1 | 17 | Matching loader. NeoForge uses the Forge jar at this version |
+| Fabric, Forge, NeoForge | 1.21.1 | 21 | Matching loader |
+| Fabric, Forge, NeoForge | 26.1.2, 26.2, 26.3 | 25 | Matching loader |
 
-The same jar supports Minecraft 26.1.2, 26.2, and 26.3. Folia is supported on 26.1.2 and 26.2.
+Spigot has [reduced feature support](/react/14-nms-bridges-platform-notes#spigot-servers). Download the jar for your Minecraft version and loader from the [React distribution workflow](https://github.com/VolmitSoftware/React/actions/workflows/react-distributions.yml).
 
 ## Install
 
 Install the selected distribution jar as the only React jar. Each build automatically selects the smaller ordinary or XZ package. If it selects XZ, startup verifies and extracts the bundled runtime to `plugins/React/cache/runtime/`, which must be writable. Later starts reuse the verified cache. Extraction needs no network access. Downloads for other libraries and language files still apply.
 
-1. Put `React v<version> [CraftBukkit] 26.1.2-26.3.jar` in `plugins/`.
+1. Put the CraftBukkit jar in `plugins/` for a Bukkit server or proxy. Put a loader-specific jar in `mods/` for a modded server or client.
 2. Start the server once. React initializes its command system and creates the default configuration files.
-3. Grant operators `react.use` or `react.*`.
-4. Open [React Web](https://react.volmitsoftware.com/) or edit the TOML files under `plugins/React/`.
+3. Grant `react.use` for monitoring or `react.admin` for delegated administration. Server operators and the console already have administrative access.
+4. To connect [React Web](https://react.volmitsoftware.com/) to a remote host, [set up HTTPS or a relay](#connecting-the-server) before pairing.
 
 PlaceholderAPI and the other Volmit plugins are optional.
 
 To update React, stop the server, replace its jar, and restart. Keep `plugins/React/` in place. Saved metric history carries over.
+
+Starting with React 2.3.0, staff who previously administered React through `react.use` need `react.admin` for those commands. Keep `react.use` on accounts that use the native React client. On a fresh install, React Web listens on loopback and the entity trimmer starts disabled. Existing `listenAddress` and entity trimmer settings are preserved.
+
+If you previously delegated `react.use`, review existing pairings with `/react web tokens` and revoke any grants you did not authorize.
 
 ## Files
 
@@ -117,7 +127,7 @@ Set `instrumentation = "ALWAYS"` to record continuous plugin-cost history, inclu
 
 The sidebar lists the open server's pages in three groups: **Monitor** (Overview, Performance, Activity, Map, Incidents), **Operate** (Console, Actions) and **Configure** (Tuning, Plugins). Below them, **Home**, **Servers**, **Alerts** and **Settings** cover every paired server. The switcher at the top of the sidebar picks a server, **All servers** or **Pair a server**. On a phone the sidebar opens from the menu button in the top bar.
 
-React Web opens on **Home**. It leads with **Continue**: each paired server once, with its state (**Online**, **Checking**, **Not reachable** or **Pairing ended**), its players, TPS and open incidents, **Open**, which goes to the server's Overview, and a **...** menu with **Forget server**. When a server's live connection drops, its row says **Checking** and keeps its last players, TPS and incidents, dimmed, until the server answers again; one unanswered check makes it **Not reachable**. Right after a restart, while the server has not measured TPS yet, the row keeps the earlier numbers dimmed. Below the list are the **Pairing link** field and the command that makes a link, with a copy button. With nothing paired, Home holds only those two.
+React Web opens on **Home**. It leads with **Continue**, where each paired server shows its state (**Online**, **Checking**, **Not reachable** or **Pairing ended**), players, TPS, and incidents. **Open** goes to the server's Overview. The **...** menu includes **Forget server**. When a server loses its live connection, its row says **Checking** and dims the last available values. An unanswered check changes its state to **Not reachable**. After a restart, the earlier values stay dimmed until the server measures TPS again. The pairing form includes the command, a **Pairing link** field, and connection setup help.
 
 A server's state reads the same everywhere: **Online**, **Checking** or **Not reachable** for the connection (beside each page title, in the server switcher and on Home), and **Healthy**, **Warning** or **Critical** for how it runs.
 
@@ -144,7 +154,7 @@ When pairing fails, the card says what happened in one sentence and the next ste
 - The link was already used, expired, was revoked or is not a pairing link: run `/react web pair` again and paste the new link into **New link**.
 - The server does not accept React Web's address: add the page's origin to `allowedOrigins` in `plugins/React/web.toml`, then press **Pair** again.
 - The server did not answer: check that it is running, then press **Pair** again.
-- The browser blocked the connection to your server, as it can when an `https` page reaches a local or LAN address: allow local network access for the site in the browser's site settings, then press **Pair** again.
+- A remote plain-HTTP address needs an [HTTPS reverse proxy or secure relay](#connecting-the-server). If the browser blocked access to a local address, allow local network access for the site, then press **Pair** again.
 - A different server answered (run pair again on the server you want), or the server is busy (wait a few seconds).
 
 When the pairing is three days or less from its end, its row on Home says "Pairing ends in n days unless used.", counted to the nearest day, and in hours (`h`) on its last day. When the server revokes the token or it expires, the server's pages and its row on Home say "Pairing ended." with a **New link** field and **Pair**; the new link pairs the same entry again, keeping its name and tags. Pairing a server that is already listed works the same way: each server is listed once.
@@ -172,7 +182,7 @@ Treat an admin pairing like console access. See [commands](/react/02-commands-pe
 
 React Web reaches a server in one of two ways, and a pairing link carries each one that is on. React Web uses the direct listener when it answers, else the relay, and switches when one drops. After the direct listener drops, React Web tries it again after 1, 2 and then every 5 seconds for a minute, then every 15 seconds, and moves back to it as soon as it answers. After a server restart, an open page is live again within a quarter of a second of the server answering.
 
-**Direct listener.** The server listens on port `9696`. A browser accepts a plain `http://` address only for `127.0.0.1` or `localhost`, so a direct connection from another machine needs HTTPS: put a TLS proxy in front of the listener and set `advertisedUrl` to its public `https://` address. Only pages from `allowedOrigins` may use the listener; by default that is the hosted React Web. A page from another origin is refused, and React Web names the setting to change.
+**Direct listener.** On a fresh install, the server listens on `127.0.0.1:9696`. For a remote connection from hosted React Web, put a TLS reverse proxy in front of the listener and set `advertisedUrl` to the proxy's public `https://` address. If the proxy or network peer runs on another host, bind React to a private interface it can reach. Only pages from `allowedOrigins` may use the listener. The hosted React Web origin is allowed by default. A page from another origin is refused, and React Web names the setting to change.
 
 **Relay.** The server opens an outbound connection to a relay, so no port has to be opened and it works behind NAT. Set `relayEnabled = true` and `relayUrl` to a relay you run (`react-web/relay` in the React repository). The connection opens at the first `/react web pair`, not before, so a server nobody paired makes no outbound connection; after that it opens at every start while a pairing exists, and `/react web status` shows `relay waits for the first pairing` until then. When the relay restarts, the server is back on it within a quarter of a second of the relay coming up, for outages up to about 45 seconds. The server signs a random challenge from React Web with its key, so React Web can check that the relay reached the server it paired with. The relay operator can still read the requests it forwards.
 
@@ -181,7 +191,7 @@ React Web reaches a server in one of two ways, and a pairing link carries each o
 | Key | Default | Purpose |
 |---|---:|---|
 | `listenerEnabled` | `true` | Enable direct HTTP and WebSocket access |
-| `listenAddress` | `::` | Listening interface; use `0.0.0.0` when IPv6 is unavailable |
+| `listenAddress` | `127.0.0.1` | Interface for the HTTP listener. Use a specific private address when a trusted peer on another host needs access |
 | `port` | `9696` | Preferred port |
 | `advertisedUrl` | empty | Public direct address a pairing link carries |
 | `allowedOrigins` | the hosted React Web | Browser origins that may use the listener: `scheme://host[:port]`, plain `http` only on loopback |

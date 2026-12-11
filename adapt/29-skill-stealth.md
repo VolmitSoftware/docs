@@ -399,6 +399,12 @@ Written to `plugins/Adapt/skills/adapt/stealth.toml` on first load.
 | `challengeStealthArrows500Reward` | `5000` | XP paid for `challenge_stealth_arrows_500`. |
 | `unawareOpenerXp` | `75` | XP for the first melee hit on a mob that is not targeting you. |
 | `unseenOpenerBonusXp` | `100` | Extra XP for that first hit when you are sneaking and the mob is not looking at you. |
+| `masterworkDecoyStrikeShare` | `0.4` | Masterwork: share of the owner's attack damage a Shadow Decoy strike deals. |
+| `masterworkDecoyStrikeMillis` | `1000` | Masterwork: milliseconds between two decoy strikes on the same mob. |
+| `masterworkDecoyStrikeReach` | `3.5` | Masterwork: blocks from the decoy a drawn mob can be struck. |
+| `masteryNightcloakSpeedup` | `2.0` | Mastery Nightcloak: how many times faster Shadowmeld returns after you attack. |
+| `masteryKnifeWorkHideMillis` | `2000` | Mastery Knife Work: how long an Assassinate kill hides you, in milliseconds. |
+| `capstoneDecoys` | `2` | Capstone: how many Shadow Decoys stand at once. |
 
 ### Challenges
 

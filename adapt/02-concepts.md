@@ -65,7 +65,25 @@ Learning a new adaptation that would exceed `maxPower` fails; raising one you al
 
 ## Masterwork
 
-A skill at `mutations.requiredSkillLevel` (15 by default) can be masterworked instead of mutated. A masterwork is permanent for the player, costs nothing, and keeps every learned adaptation. A skill in a mutation cannot be masterworked, and a masterworked skill cannot be mutated. Debug mode lifts the level requirement.
+A skill at `mutations.requiredSkillLevel` (15 by default) can be masterworked instead of mutated. Debug mode lifts the level requirement.
+
+Each skill takes one path only, and the choice is permanent for the player:
+
+- A masterworked skill can never be mutated, as lead or as partner.
+- A skill in a mutation can never be masterworked. That covers both parent skills and the mutated skill.
+
+Once a skill has taken one path, its menus show the other as closed and say which choice closed it. `/adapt masterwork` and `/adapt mutate` refuse for the same reason.
+
+| | Masterwork | Mutation |
+|---|---|---|
+| Skill level needed | `requiredSkillLevel` on the skill | `requiredSkillLevel` on both skills |
+| Knowledge spent | 0 | 0 to mutate; each upgrade level then costs knowledge |
+| Learned adaptations | Kept | All unlearned in both skills, their knowledge refunded |
+| Levels and knowledge | Kept | The merged skill starts from the lower skill. The higher skill's extra levels and knowledge are lost |
+
+The masterwork page and the Mutate screen show these costs with your own numbers before you confirm.
+
+A masterworked skill's adaptations stay yours to manage. You can still open each one, change its settings, learn and unlearn it, and raise it with knowledge.
 
 A masterworked skill:
 
@@ -76,42 +94,42 @@ A masterworked skill:
 
 | Skill | Masterwork perk |
 |---|---|
-| Agility | Press jump again in mid-air for one double jump (not while Rift Blink's trigger is Double-jump), and every Wall Jump kick gives it back |
-| Architect | Right-click the air to place the block in your hand on a face up to 10 blocks away; it still uses the block |
-| Axes | Killing a creature with an axe, thrown or swung, clears Throwing Axe's cooldown |
-| Blocking | A raised shield no longer slows you, and you step up single blocks behind it |
-| Brewing | Splash and lingering potions you brewed fly half again as far when thrown |
-| Chronos | Chronos costs no hunger: Aberrant Touch and Rewind take no food, and Aberrant Touch works on an empty stomach |
-| Crafting | An open crafting table lends the first slots of your ender chest into free inventory slots; what is left goes back when it closes |
-| Discovery | Hostile mobs that have you as their target glow red for you through walls until they lose interest |
-| Enchanting | Committing an enchant clears the table cooldown, so Offer Reroll is ready again |
-| Excavation | Sprinting through soft blocks in front of you with a shovel keeps your sprint and its speed |
-| Golemancy | Landing on one of your own golems bounces you back up with no fall damage |
-| Herbalism | Hunger drains at half speed while you stand on grass, moss, dirt, mycelium or farmland |
-| Hunter | Struck boons cost no hunger and never poison you |
-| Kinetics | A mace or spear hit no longer costs your run, so charges and lunges chain |
-| Nether | With your eyes in lava you see clearly instead of through the orange fog |
-| Pickaxe | Holding any pickaxe lets you mine blocks 1.5 blocks farther away |
-| Ranged | Your arrow hits ignore the target's hurt cooldown, so piercing shots, ricochets and volleys all land |
-| Rift | Thrown ender pearls have no throw cooldown |
-| Seaborne | For 8 seconds after you leave water or rain you still count as wet |
-| Stealth | A crouched kill takes the Shadow Decoy and Decoy Swap cooldowns off |
-| Swords | A sword kill winds your next swing up at once, so the follow-up lands fully charged |
-| Taming | Your own melee hits, sweeps and arrows never hurt your own pets |
-| TragOul | Surviving a hit at 4 hearts or less gives you a few seconds of Regeneration I, at most once every 30 seconds |
-| Unarmed | Bare-handed with 3 or more Combo Chain stacks, hits no longer knock you back. Needs Combo Chain |
+| Agility | Flow State: each different Agility move made within 3 seconds of the last adds a Flow stack, up to 5, each worth 6% move speed. At 5 stacks Agility moves have no cooldown. Flow ends 3 seconds after you stop moving. You also keep one double jump in mid-air (not while Rift Blink's trigger is Double-jump), and every Wall Jump kick gives it back |
+| Architect | Master Plan: a Chalk Line rectangle up to 16x16 is a canvas. Sneak-right-click with the chalk wand and a block in your off hand to fill it from your inventory, one block per spot, and Smart Shape on any block inside turns every block in it |
+| Axes | Heavy Blow: land 3 axe hits on one target, each within 4 seconds of the last, and the third becomes a blow that launches the target and swings twice the Cleave arc |
+| Blocking | Guard Chain: a Perfect Guard opens a 3-second Riposte. During it Counter Guard always strikes back, Mirror Block reflects every shot, and Shield Wall covers twice the area. A masterworked Perfect Guard slows its attacker without weakening it, so weak attackers still land the hits the Riposte answers |
+| Brewing | Volatile Mix: when a splash or lingering potion you brewed lands on a creature already under a different brew of yours, both go off. Both spread 6 blocks around it and act one level stronger for 5 seconds |
+| Chronos | Stop the Clock: right-click Time in a Bottle at the air with no block in reach, or press the Stop the Clock key (B by default on the client mod), to freeze every creature and projectile within 8 blocks for 3 seconds. Costs 20 stored seconds and has a 45-second cooldown, shown on the client and pack HUD. A refused stop says why above the hotbar |
+| Crafting | Workshop: clicking a recipe in the recipe book at a crafting table or Portable Table takes what your inventory lacks from your ender chest, the Backpacks you carry and containers within 8 blocks |
+| Discovery | Naturalist: a species whose Field Notes bonus is at its cap is Studied. Insight reads it in full at once, you see it through walls within 24 blocks, and its first hit on you in each fight deals nothing. A fight ends after 30 seconds without a hit from that creature |
+| Enchanting | Steady Anvil: anvils never refuse your work as too expensive. Prior work on an item adds nothing, and the level cost stops at 30 |
+| Excavation | Loaded Ground: each block you dig with a shovel adds 1 Earth, up to 64. Earth Mover and Burrow spend 16 Earth in place of their cooldown |
+| Golemancy | Artificer's Presence: your golems within 24 blocks of you work 25% faster, hit 25% harder and share your beneficial potion effects for as long as you have them. Each masterwork group also has its own perk, listed under Golemancy masterwork groups |
+| Herbalism | Harvest Moon: breaking a ripe crop with a hoe also harvests up to 128 ripe crops of its kind joined to it. Each is replanted with a seed from its own drops and costs the hoe 1 durability, and every 7 spare seeds grow the least grown crop of the field one stage |
+| Hunter | Bloodrush: each hit you take raises your Struck boons one level, up to 2 levels, for 8 seconds; hitting back refreshes the timer. |
+| Kinetics | Perpetual Motion: moving faster than 8 blocks a second stores Momentum, up to 100. Your next mace or spear hit spends it for up to 60% more damage and extra knockback. Stored Momentum shows on the client and pack HUD, or above the hotbar without them |
+| Nether | Lavaborn: you swim in lava as you would in water, it never burns you, and you see clearly in it. Hunger drains twice as fast while your eyes are under lava |
+| Pickaxe | Deep Reach: a pickaxe mines blocks 3 blocks farther away. Veinminer and Tunnel Bore start from that far block, and its drops come to you |
+| Ranged | Called Shot: hold a full draw for 1.5 seconds to Focus. The Focused shot always pins, pierces 2 more targets, and homes in as Heartseeker does |
+| Rift | Riftwalker: Rift Blink holds 3 charges and never hurts you. Creatures on a blink's line take 4 damage and glow for 3 seconds |
+| Seaborne | Squall: sneak and raise a trident to call a squall for 60 seconds. Within 12 blocks of you it counts as rain for you and other players. 5-minute cooldown |
+| Stealth | Living Shadow: your Shadow Decoy strikes the mobs it has drawn for 40% of your weapon damage, and a Decoy Swap leaves a Smoke Pellet cloud at both ends |
+| Swords | Parry: swing your sword up to 250 ms before a melee hit lands to cancel the hit and arm Riposte Window. 2-second cooldown |
+| Taming | Pack Mind: Alpha's Command sends every combat pet within 32 blocks leaping at the mark, and the pack keeps Battle Bond for as long as the command lasts |
+| TragOul | Lichform: the Last Rites spirit lasts twice as long, and a kill made as a spirit brings you back at 50% health |
+| Unarmed | Iron Body: sneaking bare-handed blocks 50% of damage from the front. Starting a sneak up to 300 ms before a projectile lands deflects it and adds 2 Combo Chain stacks |
 
 ### Golemancy masterwork groups
 
-Masterworking Golemancy merges related adaptations into groups that are learned and leveled as one:
+Masterworking Golemancy merges related adaptations into groups that are learned and leveled as one. Each group also gives a perk of its own:
 
-| Group | Adaptations |
-|---|---|
-| Binding | Animus Binding, Node Weaving |
-| Golems | Frost Frame, Copper Frame, Iron Frame |
-| Gathering | Harvester Core, Lumber Core, Breaker Core, Angler Core, Rancher Core |
-| Logistics | Gatherer Core, Sorter Core |
-| Command | Overseer, Golem Mending, Stasis |
+| Group | Adaptations | Group perk |
+|---|---|---|
+| Binding | Animus Binding, Node Weaving | Linked Nodes: when nothing within its work radius needs work, a golem goes on to the nearest of up to 3 more nodes of its kind within 96 blocks of its home |
+| Golems | Frost Frame, Copper Frame, Iron Frame | Apex Forms: frost golems give hostile mobs within 4 blocks Slowness I, and a copper golem's own hit starts Static Overdrive, once every 20 seconds |
+| Gathering | Harvester Core, Lumber Core, Breaker Core, Angler Core, Rancher Core | Wide Fields: harvest, lumber, breaker, pasture and fishing nodes work an area 50% larger on each axis |
+| Logistics | Gatherer Core, Sorter Core | Overflow Lines: cargo with nowhere else to go is moved to the nearest container that already holds it, and Gatherers also empty hoppers and chest minecarts in their area |
+| Command | Overseer, Golem Mending, Stasis | Field Repair: a golem within 16 blocks of you that drops below 30% health is healed 40% of its maximum health at once from the repair items you carry, once every 30 seconds per golem |
 
 A group's level is the highest level among its members, and each member acts at that level or its own max level, whichever is lower. One group level costs what its dearest member charges for that level, and the group uses one power. On masterworking, each group starts at its highest member's level and raises the other members to it for free; those free levels refund nothing. Unlearning refunds only the levels that were paid for. Bone Frame, Guardian Core, Runic Augments and Masterwork stay on their own.
 
