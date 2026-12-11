@@ -431,6 +431,10 @@
 #root .v-application:has(.contents) .directory-footer span { display: block; margin-top: 2px; color: var(--volmit-muted); font-size: 12px; }
 #root .v-application:has(.contents) .directory-footer > div { display: flex; gap: 24px; }
 #root .v-application:has(.contents) .directory-footer > div a { color: var(--volmit-muted); font-size: 12px; }
+#root .v-application:has(.contents) .directory-footer { flex-wrap: wrap; }
+#root .v-application:has(.contents) .directory-stores { display: flex; flex-wrap: wrap; flex-basis: 100%; align-items: baseline; gap: 8px 24px; padding-top: 16px; border-top: 1px solid var(--volmit-line); }
+#root .v-application:has(.contents) .directory-stores span { margin: 0; font-size: 12px; }
+#root .v-application:has(.contents) .directory-stores a { font-size: 12px; }
 #root .v-application:has(.contents) .directory-empty { padding: 44px 24px; border: 1px solid var(--volmit-line); border-radius: var(--volmit-radius-panel); background: var(--volmit-surface); text-align: center; }
 #root .v-application:has(.contents) .directory-empty h3 { margin: 0 0 8px; font-size: 20px; }
 #root .v-application:has(.contents) .directory-empty p { margin: 0 0 20px; color: var(--volmit-muted); font-size: 14px; }
@@ -608,6 +612,7 @@
   #root .v-application:has(.contents) .directory-card { padding: 19px 16px; min-height: 104px; gap: 14px; }
   #root .v-application:has(.contents) .directory-footer { display: block; margin-top: 24px; padding-top: 20px; }
   #root .v-application:has(.contents) .directory-footer > div { flex-wrap: wrap; margin-top: 20px; gap: 20px; }
+  #root .v-application:has(.contents) .directory-stores { margin-top: 20px; }
   #root .v-application:has(.contents) .project-dialog { border-radius: var(--volmit-radius-panel); }
   #root .v-application:has(.contents) .picker-heading { padding: 20px 20px 16px; }
   #root .v-application:has(.contents) .picker-search { margin: 0 20px 16px; }

@@ -1747,7 +1747,10 @@
     languages.append(element('strong', null, 'Languages & translations'), element('span', null, 'Messages and language settings shared across the plugins.'));
     const resources = element('div');
     resources.append(link('Source on GitHub', 'https://github.com/VolmitSoftware'), link('Contribute to the docs', '/contributing'));
-    footer.append(languages, resources);
+    const stores = element('nav', 'directory-stores');
+    stores.setAttribute('aria-label', 'Plugin stores');
+    stores.append(element('span', null, 'Download from'), link('SpigotMC', 'https://www.spigotmc.org/resources/authors/volmitsoftware.81187/'), link('Hangar', 'https://hangar.papermc.io/VolmitSoftware'), link('BuiltByBit', 'https://builtbybit.com/store/volmitsoftware.745/'), link('MCModels', 'https://mcmodels.net/vendors/248/volmitsoftware'), link('CurseForge', 'https://www.curseforge.com/members/volmitsoftware/projects'), link('Modrinth', 'https://modrinth.com/organization/volmitsoftware'));
+    footer.append(languages, resources, stores);
     home.append(intro, browser, footer);
     main.querySelector('.v-main__wrap').append(home);
     main.classList.add('volmit-home-page');
