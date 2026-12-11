@@ -20,6 +20,9 @@ Installation, configuration, commands, and reference material for Volmit plugins
 [View on GitHub](https://github.com/VolmitSoftware)
 {.text-center}
 
+Official sponsor [QualityNode](https://qualitynode.com/)
+{.text-center}
+
 ## Choose a plugin
 
 Pick a project to open its documentation.
@@ -313,4 +316,7 @@ Pick a project to open its documentation.
 </div>
 
 Download from: [SpigotMC](https://www.spigotmc.org/resources/authors/volmitsoftware.81187/) · [Hangar](https://hangar.papermc.io/VolmitSoftware) · [BuiltByBit](https://builtbybit.com/store/volmitsoftware.745/) · [MCModels](https://mcmodels.net/vendors/248/volmitsoftware) · [CurseForge](https://www.curseforge.com/members/volmitsoftware/projects) · [Modrinth](https://modrinth.com/organization/volmitsoftware)
+{.text-center}
+
+Official sponsor [QualityNode server hosting](https://qualitynode.com/)
 {.text-center}
