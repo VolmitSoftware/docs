@@ -40,7 +40,7 @@ An invalid configuration prevents the runtime from starting and preserves the fi
 The example stores only `config.json`. It writes nothing to worlds, entities, or player data.
 
 1. Stop the server.
-2. Delete the jar: `Husk v<version> [CraftBukkit] 1.20.1-26.3.jar` from `plugins/`, or the loader jar, such as `Husk v<version> [Fabric] 26.3+0.19.5.jar`, from `mods/`.
+2. Delete the jar: `Husk v<version> [CraftBukkit] 1.20.1-26.4.jar` from `plugins/`, or the loader jar, such as `Husk v<version> [Fabric] 26.4+0.20.1.jar`, from `mods/`.
 3. Delete `plugins/Husk/` on Spigot, Paper, or Folia, or `config/husk/` on Fabric, Forge, or NeoForge.
 4. If a client has the mod jar for single-player, remove it from that client's `mods/` folder and delete `config/husk/` in the same game directory.
 

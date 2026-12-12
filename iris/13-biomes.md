@@ -2,7 +2,7 @@
 title: "Biomes"
 description: "Iris documentation: Biomes"
 published: true
-date: 2026-11-02T09:30:00.000Z
+date: 2026-12-10T12:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -35,7 +35,7 @@ column (x, z)
 
 - **Height is relative to `fluidHeight`, not to Y=0.** `min: 4, max: 10` means "4 to 10 blocks above the water line". Negative values put the natural surface under water. See [36 - Hydrology](/iris/36-rivers) for rivers and ponds.
 - **A biome has no `type` field.** `carving/drip` is a cave biome only because a region put it in `caveBiomes`. The same file placed in `landBiomes` would generate as land.
-- **The role can be corrected after height is known.** If a land biome height lands below the water line, Iris swaps in a sea biome from the same region. If it lands in the shore band, a shore biome. A "land" biome with a negative generator will simply never render as itself.
+- **The role can be corrected after height is known.** If a land biome height lands below the water line, Iris swaps in a sea biome from the same region. If it lands in the shore band, a shore biome. A land biome whose generator `min` values add up to less than `0`, such as a swamp, keeps its own biome down to that depth instead. See [12 - Regions](/iris/12-regions#the-shore-band).
 
 ### Bounded underground ownership
 
@@ -233,7 +233,7 @@ Type: `IrisBiomeGeneratorLink`, available as the `generator-layer` snippet.
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|
 | `generator` | string | `"default"` | Load key under `generators/`. A missing or blank key resolves to `default`. An unresolvable key falls back to an empty generator, which contributes zero height. |
-| `min` | int -2032..2032 | `0` | Bottom of this link height band, in blocks relative to `fluidHeight`. Required. |
+| `min` | int -2032..2032 | `0` | Bottom of this link height band, in blocks relative to `fluidHeight`. Required. A land biome whose links' `min` values add up to less than `0` keeps its own biome below the water line; see [12 - Regions](/iris/12-regions#land-biomes-below-the-water-line). |
 | `max` | int -2032..2032 | `0` | Top of the band. Required. |
 
 Each link clamps its generator output to 0..1 and maps it into `min`..`max`. Multiple links add, so a biome's total band is the sum of its links' bands. The final column height is clamped to the dimension's usable range.
@@ -446,6 +446,8 @@ A floating target does not need to be listed in a region. Iris registers every b
 | `bottomObjectMode` | `INHERIT_ONLY` | `INHERIT_ONLY` places nothing on the underside. `MERGE` and `REPLACE` behave identically because there is no inherited bottom set. |
 | `bottomObjectOverrides` | `[]` | Placements flipped 180 degrees around X and set flush against the lowest solid face. Directional blocks (stairs, doors, slabs) will not survive the flip. Use logs, leaves, stone, ice or glass. |
 | `color` | `null` | Studio visualization color. |
+
+A [ground filter](/iris/20-object-placement#ground-filter) on an island object checks the island's own blocks: the top block for top objects, including `extraObjects`, and the underside block for `bottomObjectOverrides`. `floatingObjects` have no ground and ignore it.
 
 ```json
 {

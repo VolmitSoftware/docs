@@ -2,7 +2,7 @@
 title: "Animus: Rigs and Animations"
 description: "Bone rigs, keyframe animations, playback commands, resource pack layout and sampling rules"
 published: true
-date: 2026-11-09T00:00:00.000Z
+date: 2026-12-10T00:00:00.000Z
 tags: "animus, rigs, animations, resource-pack, blockbench"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -162,7 +162,7 @@ This writes:
 - `pack/out/pack/`: the same files as a folder, for merging into an existing server pack.
 - `pack/out/documents/`: rigs and animations made from models. Copy them into `rigs/` and `animations/`.
 
-The zip holds stored entries in sorted path order, each dated 1980-01-01 00:00, so the same files always give the same bytes and the same hash. `pack.mcmeta` is `{"pack": {"description": "Animus rig models", "min_format": 84, "max_format": 97}}`, covering 26.1.2 (84), 26.2 (88) and 26.3 (97).
+The zip holds stored entries in sorted path order, each dated 1980-01-01 00:00, so the same files always give the same bytes and the same hash. `pack.mcmeta` is `{"pack": {"description": "Animus rig models", "min_format": 84, "max_format": 104}}`, covering 26.1.2 (84), 26.2 (88), 26.3 (97) and 26.4 (104).
 
 Animus does not host the pack. Serve the zip through your own resource pack URL, or merge the folder into the pack your server already sends.
 

@@ -2,7 +2,7 @@
 title: "Installation & Configuration"
 description: "Install React, configure automatic reloads, connect React Web, and uninstall React"
 published: true
-date: 2026-11-05T00:00:00.000Z
+date: 2026-12-10T00:00:00.000Z
 tags: "react"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -10,11 +10,11 @@ dateCreated: 2026-08-09T00:00:00.000Z
 
 | Platform | Minecraft | Java | Jar |
 |---|---|---|---|
-| Paper, Purpur, Folia, Spigot | 26.1.2, 26.2, 26.3 | 25 | CraftBukkit |
+| Paper, Purpur, Folia, Spigot | 26.1.2, 26.2, 26.3, 26.4 | 25 | CraftBukkit |
 | Velocity, BungeeCord | Proxy with separate backend installations | 25 | CraftBukkit |
 | Fabric, Forge, NeoForge | 1.20.1 | 17 | Matching loader. NeoForge uses the Forge jar at this version |
 | Fabric, Forge, NeoForge | 1.21.1 | 21 | Matching loader |
-| Fabric, Forge, NeoForge | 26.1.2, 26.2, 26.3 | 25 | Matching loader |
+| Fabric, Forge, NeoForge | 26.1.2, 26.2, 26.3, 26.4 | 25 | Matching loader |
 
 Spigot has [reduced feature support](/react/14-nms-bridges-platform-notes#spigot-servers). Download the jar for your Minecraft version and loader from the [React distribution workflow](https://github.com/VolmitSoftware/React/actions/workflows/react-distributions.yml).
 
@@ -235,7 +235,7 @@ React keeps its configuration, metric history, React Web pairings, and per-playe
 
 ### Remove React
 
-1. Stop the server and delete `React v<version> [CraftBukkit] 26.1.2-26.3.jar` from `plugins/`. React has no proxy plugin or client mod.
+1. Stop the server and delete `React v<version> [CraftBukkit] 26.1.2-26.4.jar` from `plugins/`. React has no proxy plugin or client mod.
 2. Delete `plugins/React/`. It holds the configuration, language files and per-player language choices, metric history, incident records, per-player settings, the React Web server identity and tokens in `web/`, captured profiles, benchmark results, diagnostic reports, the runtime cache, and downloaded libraries.
 3. Remove `%react_…%` placeholders from other plugins' configuration. Without React, PlaceholderAPI leaves them unreplaced.
 4. Leave `plugins/bStats/` in place unless no remaining plugin on the server uses bStats. That folder is shared.

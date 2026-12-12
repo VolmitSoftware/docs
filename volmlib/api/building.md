@@ -148,7 +148,7 @@ Keep these declarations limited to implementation packages. Public contracts and
 
 ## Parallel builds and tests
 
-Multiplexor's `--jobs`, `--memory`, and `--workers` limits apply across selected targets. Each target declares its memory and worker requirements. Set `sandbox: 'per-target'` and `parallelTargets: true` in its project declaration to permit targets from that project to overlap. Local composite build outputs and Gradle user homes remain separate for each target. See [Build isolation and limits](/servermultiplexor/13-project-builds#build-isolation-and-limits).
+Multiplexor's `--jobs`, `--memory`, and `--workers` limits apply across selected targets. Each target declares its memory and worker requirements. Independent targets from the same project can run together as soon as the shared budget allows. Local composite build outputs and Gradle user homes remain separate for each target. See [Build isolation and limits](/servermultiplexor/13-project-builds#build-isolation-and-limits).
 
 Use an individual project's wrapper for standalone tasks:
 

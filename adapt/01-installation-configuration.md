@@ -18,10 +18,10 @@ Startup fills missing player-preference policies and writes adaptation settings 
 
 | | |
 |---|---|
-| Plugin server | Paper, Purpur, Folia, or Spigot. Minecraft 26.1.2 through 26.3 |
-| Mod server | Fabric, Forge, or NeoForge on Minecraft 26.1.2 through 26.3 or 1.21.1, or Fabric or Forge on 1.20.1 |
+| Plugin server | Paper, Purpur, Folia, or Spigot. Minecraft 26.1.2 through 26.4 |
+| Mod server | Fabric, Forge, or NeoForge on Minecraft 26.1.2 through 26.4 or 1.21.1, or Fabric or Forge on 1.20.1 |
 | Java | 25. A mod server needs the Java of its Minecraft version: 21 for 1.21.1, 17 for 1.20.1 |
-| Plugin jar | `Adapt v<version> [CraftBukkit] 26.1.2-26.3.jar` in each backend `plugins/` folder |
+| Plugin jar | `Adapt v<version> [CraftBukkit] 26.1.2-26.4.jar` in each backend `plugins/` folder |
 | Mod jar | `Adapt v<version> [<loader>] <minecraft>+<loader version>.jar` in the server's `mods/` folder |
 | Command | `/adapt`; each subcommand needs its own permission, see [Commands & Permissions](/adapt/04-commands-permissions). `adapt.use.*` defaults to true |
 
@@ -29,7 +29,7 @@ The same mod jar is the client mod. What a player needs depends on the server:
 
 | Server | Player |
 |---|---|
-| Paper, Purpur, Folia, or Spigot, or Fabric, Forge, or NeoForge on 26.1.2 through 26.3 | Nothing. Adapt offers a resource pack for book menus on every join; a player who declines it gets chest menus unless the server requires the pack. See [Book menus](/adapt/54-book-menus). Players with the client mod get its own book menus and HUD |
+| Paper, Purpur, Folia, or Spigot, or Fabric, Forge, or NeoForge on 26.1.2 through 26.4 | Nothing. Adapt offers a resource pack for book menus on every join; a player who declines it gets chest menus unless the server requires the pack. See [Book menus](/adapt/54-book-menus). Players with the client mod get its own book menus and HUD |
 | Fabric, Forge, or NeoForge on 1.21.1 or 1.20.1 | The Adapt client mod for book menus and HUD, with all art built in. Without it, chest menus and the action bar. These servers offer no resource pack |
 
 On a mod server, the files this page places under `plugins/Adapt/` are under `config/adapt/`.
@@ -69,7 +69,7 @@ Pickaxes, Axes and Excavation each decide whether a held item is their tool by a
 1. Is the item on the skill's `excludedTools`? Then it never counts.
 2. Is it on `extraTools`? Then it counts.
 3. Is it in one of the tool's item tags, for a pickaxe `minecraft:pickaxes`, `forge:tools/pickaxes`, `c:pickaxes` or `fabric:pickaxes`? Turned off by `toolTagRule = false`.
-4. Does the mod loader say it digs as that tool? Forge answers on 1.20.1 through 26.2 and NeoForge on 1.21.1. Fabric, plugin servers, Forge 26.3 and NeoForge 26.x have no such answer. Turned off by `toolCapabilityRule = false`.
+4. Does the mod loader say it digs as that tool? Forge answers on 1.20.1 through 26.2 and NeoForge on 1.21.1. Fabric, plugin servers, Forge 26.3 and 26.4, and NeoForge 26.x have no such answer. Turned off by `toolCapabilityRule = false`.
 5. Does it actually mine the tool's reference block, stone for a pickaxe, an oak log for an axe, dirt for a shovel? This finds modded drills and hammers that carry no tags. Turned off by `toolBehaviourRule = false`.
 6. Is it a vanilla tool of that kind?
 
@@ -469,7 +469,7 @@ Removing Adapt deletes every player's skills, knowledge, and learned adaptations
 ### Remove Adapt
 
 1. Stop every backend that runs Adapt. With SQL storage, stop every server that shares the schema.
-2. Delete `Adapt v<version> [CraftBukkit] 26.1.2-26.3.jar` from each backend's `plugins/` folder, or the Adapt jar from a mod server's `mods/` folder. Players who installed the client mod can remove it from their own `mods/` folder.
+2. Delete `Adapt v<version> [CraftBukkit] 26.1.2-26.4.jar` from each backend's `plugins/` folder, or the Adapt jar from a mod server's `mods/` folder. Players who installed the client mod can remove it from their own `mods/` folder.
 3. Delete `plugins/Adapt/` (`config/adapt/` on a mod server) on each backend. It holds the configuration, language files and per-player language choices, local player profiles, the advancement store, per-world block data, diagnostic reports, the runtime cache, downloaded libraries, and, where the server offers the pack, the resource pack cache and export.
 4. With `sql.enabled = true` and `sql.type = "MYSQL"`, drop Adapt's tables from the `sql.database` schema. An SQLite file is removed with the folder in step 3:
 

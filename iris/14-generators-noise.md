@@ -2,7 +2,7 @@
 title: "Generators, Noise & Expressions"
 description: "Iris documentation: Generators, Noise & Expressions"
 published: true
-date: 2026-11-03T18:00:00.000Z
+date: 2026-12-10T12:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -73,7 +73,7 @@ If you want a new generator to be its own independent layer, give it an interpol
 
 ### Step 3 — the biome maps it into blocks
 
-The biome link clamps the generator output to 0..1 and lerps it into `min`..`max`, in blocks relative to the dimension `fluidHeight`. Negative bands put the surface under water. See [13 - Biomes](/iris/13-biomes).
+The biome link clamps the generator output to 0..1 and lerps it into `min`..`max`, in blocks relative to the dimension `fluidHeight`. Negative bands put the surface under water. See [13 - Biomes](/iris/13-biomes). A land biome whose links' `min` values add up to less than `0` keeps its own biome under that shallow water; see [12 - Regions](/iris/12-regions#land-biomes-below-the-water-line).
 
 Generators control shape and smoothing radius; biomes control the height range. Share one generator across many biomes, then vary `min` and `max` per biome to create continuous terrain across height bands.
 

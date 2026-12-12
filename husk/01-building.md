@@ -14,13 +14,14 @@ Run the included Gradle wrapper with JDK 25. Install JDK 17 and JDK 21 alongside
 
 | Minecraft | Java runtime | Fabric Loader | Forge | NeoForge |
 |---|---|---|---|---|
-| 1.20.1 | 17 | 0.19.5 | 1.20.1-47.4.28 | Use the Forge jar |
-| 1.21.1 | 21 | 0.19.5 | 1.21.1-52.1.20 | 21.1.262 |
-| 26.1.2 | 25 | 0.19.5 | 26.1.2-64.1.4 | 26.1.2.116 |
-| 26.2 | 25 | 0.19.5 | 26.2-65.1.3 | 26.2.0.89 |
-| 26.3 | 25 | 0.19.5 | 26.3-66.0.8 | 26.3.0.33-beta |
+| 1.20.1 | 17 | 0.20.1 | 1.20.1-47.4.28 | Use the Forge jar |
+| 1.21.1 | 21 | 0.20.1 | 1.21.1-52.1.20 | 21.1.268 |
+| 26.1.2 | 25 | 0.20.1 | 26.1.2-64.1.5 | 26.1.2.130 |
+| 26.2 | 25 | 0.20.1 | 26.2-65.1.5 | 26.2.0.95 |
+| 26.3 | 25 | 0.20.1 | 26.3-66.1.9 | 26.3.0.119 |
+| 26.4 | 25 | 0.20.1 | 26.4-67.0.0 | 26.4.0.4-beta |
 
-The Bukkit-family distribution supports these five exact Minecraft releases on Spigot, Paper, and available Folia releases. The range in its filename does not include intervening Minecraft versions. Forge is required for every target; NeoForge 1.20.1 uses the Forge 1.20.1 artifact. `gradle/targets.json` defines the mod dependency versions; `minecraftVersion` in `gradle.properties` selects the default target for individual loader tasks.
+The Bukkit-family distribution supports these six exact Minecraft releases on Spigot, Paper, and available Folia releases. The range in its filename does not include intervening Minecraft versions. Forge is required for every target; NeoForge 1.20.1 uses the Forge 1.20.1 artifact. `gradle/targets.json` defines the mod dependency versions; `minecraftVersion` in `gradle.properties` selects the default target for individual loader tasks.
 
 ## Build commands
 
@@ -34,7 +35,7 @@ The Bukkit-family distribution supports these five exact Minecraft releases on S
 ./gradlew targets
 ```
 
-`build` and `buildAll` build and check the entire matrix, then collect fifteen distributable jars in `build/distributions/`. `buildBukkit` builds and checks the Bukkit artifact. `fabricJar`, `forgeJar`, and `neoforgeJar` select the default Minecraft target; append `1_20_1`, `1_21_1`, `26_1_2`, `26_2`, or `26_3` to select an explicit target. `buildFabric`, `buildForge`, and `buildNeoForge` build every target for one loader. `neoforgeJar1_20_1` builds the shared Forge artifact. `checkAll` runs the complete build gate.
+`build` and `buildAll` build and check the entire matrix, then collect eighteen distributable jars in `build/distributions/`. `buildBukkit` builds and checks the Bukkit artifact. `fabricJar`, `forgeJar`, and `neoforgeJar` select the default Minecraft target; append `1_20_1`, `1_21_1`, `26_1_2`, `26_2`, `26_3`, or `26_4` to select an explicit target. `buildFabric`, `buildForge`, and `buildNeoForge` build every target for one loader. `neoforgeJar1_20_1` builds the shared Forge artifact. `checkAll` runs the complete build gate.
 
 `build/artifacts.json` records each distribution filename, byte size, and SHA-256 digest. Aggregate loader tasks keep their included VolmLib outputs separate for each loader and target.
 
@@ -49,12 +50,12 @@ Use `build` or the root loader tasks for distributable jars. Fabric 1.20.1/1.21.
 Each loader stores its outputs under `adapters/<loader>/build/<minecraft>/`. Bukkit outputs are under `bukkit/build/libs/`. The artifact names follow the Volmit convention:
 
 ```none
-Husk v0.1.0 [CraftBukkit] 1.20.1-26.3.jar
+Husk v0.1.0 [CraftBukkit] 1.20.1-26.4.jar
 Husk v0.1.0 [Forge] 1.20.1+47.4.28.jar
-Husk v0.1.0 [NeoForge] 1.21.1+21.1.262.jar
-Husk v0.1.0 [Fabric] 26.3+0.19.5.jar
-Husk v0.1.0 [Forge] 26.3+66.0.8.jar
-Husk v0.1.0 [NeoForge] 26.3+26.3.0.33.jar
+Husk v0.1.0 [NeoForge] 1.21.1+21.1.268.jar
+Husk v0.1.0 [Fabric] 26.4+0.20.1.jar
+Husk v0.1.0 [Forge] 26.4+67.0.0.jar
+Husk v0.1.0 [NeoForge] 26.4+26.4.0.4.jar
 ```
 
 Build commands retain artifacts in the project's build directories. After registering the source workspace, run `projects build husk --all-targets` from Multiplexor to build the targets in separate source copies. Select `--target fabric-26.3` to build one target. Export and server delivery use named destinations with a preview; see [Project builds](/servermultiplexor/13-project-builds).

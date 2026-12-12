@@ -10,7 +10,7 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 <nav class="doc-breadcrumb" aria-label="Breadcrumb"><a href="/shapedportals">Shaped Portals</a><span aria-hidden="true">/</span><span aria-current="page">Compatibility and diagnostics</span></nav>
 
-Shaped Portals supports Bukkit-compatible Minecraft 26.1 through 26.3 servers on Java 25. It does not require a client mod or resource pack.
+Shaped Portals supports Bukkit-compatible Minecraft 26.1 through 26.4 servers on Java 25. It does not require a client mod or resource pack.
 
 - [Requirements](#platform-matrix)
 - [Java](#java-runtime-floors)
@@ -24,7 +24,7 @@ Shaped Portals supports Bukkit-compatible Minecraft 26.1 through 26.3 servers on
 
 | Platform | Requirement or limit |
 |---|---|
-| Spigot, Paper, and compatible servers | Minecraft 26.1 through 26.3 |
+| Spigot, Paper, and compatible servers | Minecraft 26.1 through 26.4 |
 | Folia | Supported; a portal cannot cross independently owned regions |
 | Client | No mod or resource pack required |
 
@@ -32,9 +32,9 @@ Shaped Portals supports Bukkit-compatible Minecraft 26.1 through 26.3 servers on
 
 | Minecraft server range | Java requirement |
 |---|---|
-| 26.1 to 26.3 | Java 25 |
+| 26.1 to 26.4 | Java 25 |
 
-The plugin declares API 26.1 and emits Java 25 bytecode. Builds compile against Spigot 26.1, Paper 26.1.2, Spigot 26.2, and Paper 26.3 APIs. Earlier Minecraft versions and releases after 26.3 are outside this distribution's support range.
+The plugin declares API 26.1 and emits Java 25 bytecode. Builds compile against Spigot 26.1, Paper 26.1.2, Spigot 26.2, Paper 26.3, Paper 26.4, and Spigot 26.4 APIs. Earlier Minecraft versions and releases after 26.4 are outside this distribution's support range.
 
 ## Folia and chunk loading
 

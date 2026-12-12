@@ -2,7 +2,7 @@
 title: "Animus: Building"
 description: "NPCs that build schematics block by block, with scaffolding, materials and undo"
 published: true
-date: 2026-11-10T00:00:00.000Z
+date: 2026-12-10T00:00:00.000Z
 tags: "animus, building, schematics, builder"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-11-05T00:00:00.000Z
 
 An NPC can build a schematic block by block. It walks to each block with its normal [navigation](/animus/05-movement-mounts-riding), faces it, swings its arm with the block in its hand and places it, and nearby players hear the block's place sound. A door, bed, tall flower or double chest goes down whole, never one half at a time. To reach blocks high above the ground, the NPC puts up [scaffolding](#scaffolding), climbs it and takes it down again. Several NPCs can share one build. Builds are saved, so they continue after a restart, and every block a build changes can be undone.
 
-Builds run on Spigot, Paper and Folia 26.1.2, 26.2 and 26.3, and on Fabric, NeoForge and Forge servers for the same versions. On Folia a build works in region turns; see [Folia builds](/animus/15-folia#builds).
+Builds run on Spigot and Paper 26.1.2, 26.2, 26.3 and 26.4, on Folia 26.1.2, 26.2 and 26.3, and on Fabric, NeoForge and Forge servers for 26.1.2 to 26.4. On Folia a build works in region turns; see [Folia builds](/animus/15-folia#builds).
 
 ## Schematic files
 

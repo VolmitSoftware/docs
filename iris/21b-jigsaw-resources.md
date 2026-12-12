@@ -277,7 +277,7 @@ Output is written under `<Iris data>/packs/exports/`. Wait for the export's comp
 
 `output` is one direct artifact name: 1-128 characters, starting with a letter, number, `_`, or `-`, then only letters, numbers, `.`, `_`, or `-`. Whitespace, leading `.`, absolute paths, slashes, nested paths, and traversal names are rejected. `format=zip` adds `.zip` when needed. The destination is replaced atomically only when `replace=true`; an existing output is otherwise rejected.
 
-The command emits a datapack matching the running 26.2 or 26.3 server, with template pools, compressed structure-template NBT, one jigsaw worldgen structure, and one random-spread structure set. On Minecraft 1.21.1 it uses pack format 48 and writes one maximum distance, `maxSizeChunks x 16`, for both axes, because that vanilla format cannot express separate limits; API exports on 1.21.1 must likewise pass equal horizontal and vertical maximum distances. Iris native structure generation retains separate vertical limits on 1.21.1.
+The command emits a datapack matching the running 26.2, 26.3 or 26.4 server, with template pools, compressed structure-template NBT, one jigsaw worldgen structure, and one random-spread structure set. On Minecraft 1.21.1 it uses pack format 48 and writes one maximum distance, `maxSizeChunks x 16`, for both axes, because that vanilla format cannot express separate limits; API exports on 1.21.1 must likewise pass equal horizontal and vertical maximum distances. Iris native structure generation retains separate vertical limits on 1.21.1.
 
 | Vanilla setting | Export default |
 |---|---|

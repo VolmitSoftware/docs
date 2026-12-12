@@ -2,7 +2,7 @@
 title: "Apertures and Crossing"
 description: "Optics cell apertures, geometry descriptors, crossing queries and arrival policies"
 published: true
-date: 2026-10-12T01:06:17.000Z
+date: 2026-12-11T00:00:00.000Z
 tags: "optics, api"
 editor: markdown
 dateCreated: 2026-10-11T16:00:00.000Z
@@ -61,6 +61,21 @@ Dimensions must be 1..65535 per edge, with at most 1048576 cells. Depth is 0..65
 | `hasFidelity`, `lightingPolicyType` | Read the encoded policy |
 
 Blackout policies are off, shell, or shell plus buried cells. Air policy either projects air or keeps real cells. Fidelity bits identify display entities, lighting, weather and sounds. These fields select host behavior rather than perform output themselves.
+
+## Aperture coating
+
+`ApertureCoating(opacity, sheen, rgb)` is a color laid over the view an aperture shows. The surface shows `(1 - alpha) * view + alpha * rgb`. With `c` the cosine between the view ray and the aperture normal and `g = (1 - |c|)^5`:
+
+- a mirror uses `alpha = opacity * (1 - sheen * g)`, so the reflection gains at grazing angles;
+- any other aperture uses `alpha = opacity + (1 - opacity) * sheen * g`, so the tint thickens at grazing angles.
+
+| Field | Range | Default | Meaning |
+|---|---|---|---|
+| `opacity` | 0..1 | `0` | Share of the color seen head-on |
+| `sheen` | 0..1 | `0` | How far `alpha` moves at grazing angles: toward 0 on a mirror, toward 1 elsewhere |
+| `rgb` | `0x000000`..`0xFFFFFF` | `0x000000` | Color laid over the view |
+
+The constructor clamps both fractions, replaces non-finite values with the defaults and masks `rgb` to 24 bits. `valid` checks raw values without clamping. `NONE` holds the defaults. `isNone(mirror)` is true when the coating changes nothing: a mirror with no opacity, or another aperture with neither opacity nor sheen. `alpha(cosine, mirror)` returns `alpha` for one view angle; a non-finite cosine counts as head-on. `withOpacity`, `withSheen` and `withRgb` return a coating with one field replaced. ClientView sends the coating with each [Portal](/optics/10-clientview-and-client-geometry#message-reference) descriptor.
 
 ## Polygon and boundary outputs
 

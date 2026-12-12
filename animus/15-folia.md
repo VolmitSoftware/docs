@@ -2,7 +2,7 @@
 title: "Animus: Folia"
 description: "How saved NPCs run on Folia regions, what differs from Paper, and the stationary preview command"
 published: true
-date: 2026-11-09T00:00:00.000Z
+date: 2026-12-10T00:00:00.000Z
 tags: "animus, folia, regions, compatibility"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z

@@ -47,10 +47,21 @@ The supplied status command reads cached configuration. When adding world or ent
 
 ## Add or change a Minecraft target
 
-Add a target entry in `gradle/targets.json` with matching Fabric API modules, Fabric Loader, Forge, Forge loader range, NeoForge, and `javaVersion` values. Every target must declare Forge support and `forgeRuntimeMappings`: `srg` for 1.20.1, or `official` for 1.21.1 and 26.x. Set `obfuscated` to `true` when the upstream Minecraft target needs development mappings. Minecraft 1.20.1 uses `neoforgeUsesForge: true` instead of a separate NeoForge dependency. The target key is the exact Minecraft version. It drives the generated supported-version list, Gradle task matrix, mod metadata, and output directories.
+Add a target entry in `gradle/targets.json` with matching Fabric API modules, Fabric Loader, Forge, Forge loader range, NeoForge, `javaVersion`, and `overlays` values. Every target must declare Forge support and `forgeRuntimeMappings`: `srg` for 1.20.1, or `official` for 1.21.1 and 26.x. Set `obfuscated` to `true` when the upstream Minecraft target needs development mappings. Minecraft 1.20.1 uses `neoforgeUsesForge: true` instead of a separate NeoForge dependency. The target key is the exact Minecraft version. It drives the generated supported-version list, Gradle task matrix, mod metadata, and output directories.
 
-Keep common source in `src/main`. When a target needs a different implementation, put the replacement at the same relative path under `src/versions/<minecraft>/java` or `src/versions/<minecraft>/resources`. Shared mod overrides belong under `adapters/mod-common`; loader overrides belong under that loader. Targets with a common API can set `sourceFamily` and share replacements under `src/families/<family>/java` or `src/families/<family>/resources`. Exact-version overrides take precedence over family overrides; within each level, loader overrides take precedence over shared overrides. All overrides replace the corresponding main source/resource.
+`src/main` in `adapters/mod-common` and in each loader module always has the shape of the newest supported Minecraft release, currently 26.4. Older targets reach their own shape through overlays. The `overlays` list of each target names folders under `src/`, each written `versions/<name>` or `families/<name>`, in order with the most specific last. A file in an overlay replaces the file at the same relative path in `src/main`, under `java` or `resources`, and a later overlay replaces an earlier one. Shared mod overlays belong under `adapters/mod-common`; loader overlays belong under that loader, and within the same overlay a loader file replaces the shared one. Overlay folders that hold no files need not exist. The newest target has an empty list. The supplied chains are:
+
+| Minecraft | `overlays` |
+|---|---|
+| 1.20.1 | `versions/26.3`, `families/mapped`, `versions/1.20.1` |
+| 1.21.1 | `versions/26.3`, `families/mapped`, `versions/1.21.1` |
+| 26.1.2 | `versions/26.3`, `versions/26.1.2` |
+| 26.2 | `versions/26.3`, `versions/26.2` |
+| 26.3 | `versions/26.3` |
+| 26.4 | none |
+
+When a new Minecraft release changes an API, update the file in `src/main` to the new shape and move the old file to `src/versions/<previous newest>`. Every older target already chains through that folder, so only the new target entry and the moved files change.
 
 Update the Bukkit API baseline, supported artifact range, and plugin API version when changing the Bukkit target range. Add any required version-specific Bukkit implementations before declaring support. Running `./gradlew build` compiles the Bukkit sources against each declared Spigot API and produces each mod target with its own dependencies.
 
-The supplied 1.20.1 and 1.21.1 targets use official Minecraft mappings for development. Fabric distributions are remapped to intermediary names. Forge 1.20.1 distributions use SRG names; Forge 1.21.1 distributions retain Mojang names. Minecraft 26.x targets use unobfuscated toolchains. Keep Minecraft API differences in the supplied family or version overrides; shared game-independent behavior stays in the core.
+The supplied 1.20.1 and 1.21.1 targets use official Minecraft mappings for development. Fabric distributions are remapped to intermediary names. Forge 1.20.1 distributions use SRG names; Forge 1.21.1 distributions retain Mojang names. Minecraft 26.x targets use unobfuscated toolchains. Keep Minecraft API differences in the overlay folders; shared game-independent behavior stays in the core.

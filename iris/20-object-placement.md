@@ -2,7 +2,7 @@
 title: "Object Placement"
 description: "Iris documentation: Object Placement"
 published: true
-date: 2026-12-08T12:00:00.000Z
+date: 2026-12-10T12:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -165,16 +165,7 @@ By default a placement is surface-only, unlimited in height, unlimited in slope,
 
 These are engine-internal Y values: 0 to (dimension height), not world Y. In a `-64..320` dimension, world Y 0 is internal Y 64.
 
-**Ground blocks.** Add `allowedGroundBlocks` to a biome or region `objects[]` entry or its `object-placer` snippet. Iris checks the generated terrain material at the selected column before translation. Use block IDs such as `minecraft:grass_block`. Iris matches all states of each listed block.
-
-```json
-{
-  "place": ["trees/custom/oak"],
-  "allowedGroundBlocks": ["minecraft:grass_block", "minecraft:dirt"]
-}
-```
-
-This entry skips exposed stone, even in a biome that also has grass. The filter checks one column per attempt. An empty list allows any ground material. Water placements check the ground below the water. The filter applies to ordinary surface scatter. Cave, floating, upper-dimension, and sapling placements use their own anchor rules. `forcePlace: true` and `fromBottom: true` bypass the filter.
+**Ground blocks.** `groundWhitelist` and `groundBlacklist` limit which block the object may rest on. See [Ground filter](#ground-filter) below.
 
 **Slope.** `slopeCondition` gates on the terrain slope sampled around the anchor column.
 
@@ -188,7 +179,96 @@ The default (`0` to `10`) is treated as "no condition" and skips the check entir
 
 Overlapping surface and cave objects on the main terrain use a repeatable placement order for the same pack and seed, including parallel chunk generation. Empty collision lists permit overlaps without making their result depend on which chunk generates first.
 
-**Overrides.** `forcePlace: true` (JSON also accepts `"force"`) skips the usual placement gates. Those gates are the slope check, the carving-anchor check, surface support, the water exclusion, underwater rejection, fluid-height and cave-height checks, `clamp`, the bedrock guard, and the collision lists. A forced placement also ignores river, pond and lake water: it places at any coordinate, even in the middle of a river, and its blocks write through the water, except in the cells of cave pools and grottos ([4. Surface support](#4-surface-support)). It does **not** skip the native-structure veto. An object whose blocks would land inside a vanilla or datapack structure piece is always rejected, forced or not.
+**Overrides.** `forcePlace: true` (JSON also accepts `"force"`) skips the usual placement gates. Those gates are the slope check, the carving-anchor check, surface support, the water exclusion, underwater rejection, fluid-height and cave-height checks, `clamp`, the bedrock guard, and the collision lists. A forced placement also ignores river, pond and lake water: it places at any coordinate, even in the middle of a river, and its blocks write through the water, except in the cells of cave pools and grottos ([4. Surface support](#4-surface-support)). It does **not** skip the native-structure veto or the ground filter. An object whose blocks would land inside a vanilla or datapack structure piece is always rejected, forced or not.
+
+### Ground filter
+
+`groundWhitelist` and `groundBlacklist` decide which block an object may rest on. Iris checks the block under the object's origin and drops the attempt when that block is not on the whitelist or is on the blacklist. The filter applies with or without `forcePlace`.
+
+Prerequisites: a working placement from the tutorial above and a Studio or disposable world with fresh chunks.
+
+1. Add the filter to the placement. This flower patch grows on grass and the dirt family, but not on coarse or rooted dirt:
+
+```json
+{
+  "place": ["clutter/wildflowers1", "clutter/wildflowers2"],
+  "chance": 0.3,
+  "density": 4,
+  "mode": "PAINT",
+  "groundWhitelist": ["minecraft:grass_block", "#minecraft:dirt"],
+  "groundBlacklist": ["minecraft:coarse_dirt", "minecraft:rooted_dirt"]
+}
+```
+
+2. Validate the pack and hotload Studio.
+3. Fly into fresh chunks. The patches appear on grass, dirt, podzol and the other blocks in the `#minecraft:dirt` tag, and never on coarse dirt, rooted dirt, stone or sand.
+
+A lily pad cluster that floats on water only:
+
+```json
+{
+  "place": ["clutter/lilypad-cluster"],
+  "chance": 0.4,
+  "density": 3,
+  "onwater": true,
+  "groundWhitelist": ["minecraft:water"]
+}
+```
+
+A seabed rock that needs sand, gravel or clay under its whole footprint:
+
+```json
+{
+  "place": ["clutter/seabed-rock1"],
+  "chance": 0.2,
+  "density": 2,
+  "underwater": true,
+  "groundWhitelist": ["minecraft:sand", "minecraft:gravel", "minecraft:clay"],
+  "groundFilterFootprint": true
+}
+```
+
+**Entries.** Both lists take three kinds of entry:
+
+- A block ID such as `minecraft:grass_block`. A bare name such as `water` is read as `minecraft:water`. Every state of the block matches.
+- A block state such as `minecraft:farmland[moisture=7]`. The listed properties must match; unlisted properties can hold any value.
+- A block tag written with `#`, such as `#minecraft:dirt`. Every block in the tag matches.
+
+An empty whitelist allows any block. The blacklist wins when a block is on both lists.
+
+**Which block is checked.** The block depends on how the object is placed:
+
+| Placement | Block checked |
+|---|---|
+| Surface, in every height, stilt, vacuum and `PAINT` mode | The top terrain block of the column |
+| `onwater: true` | The fluid surface block: water, or lava in a lava sea |
+| `underwater: true`, alone or with `onwater` | The floor block under the fluid, such as sand or gravel |
+| Cave floor anchors | The cave floor block under the object |
+| `CEILING_HANG` and other objects hung from a ceiling | The ceiling block above the object |
+| Floating island top objects, including `extraObjects` | The island's top block |
+| Floating island underside objects (`bottomObjectOverrides`) | The island's underside block above the object |
+| `mode: FLOATING`, `fromBottom: true`, `STRUCTURE_PIECE`, island `floatingObjects` | Nothing. These have no ground and ignore the filter |
+
+An `onwater` whitelist must list the fluid, because a whitelist of land blocks never matches the water surface. An `underwater` whitelist must list floor blocks, because a whitelist of only `minecraft:water` never matches the floor.
+
+**Footprint.** `groundFilterFootprint: true` checks every column the object covers, canopy included, instead of only the origin. Each column is checked against its own resting block, so over a mix of land and water a column on land checks the land and a column over water checks its own surface. The object is rejected if any column fails.
+
+With footprint checking and a `warp` on the placement, Iris checks the columns the warped blocks land on, for every warp style, including noise styles, image maps and expressions. Ground beside the object where no block lands does not reject it. Without footprint checking only the origin is checked and the warp is not considered.
+
+**Columns with no ground.** A column with only open air below the object has no ground. A whitelist rejects such a column; a blacklist on its own accepts it. On a floating island with footprint checking, a column that hangs past the island edge has no ground, so a whitelist keeps the object away from the edge while a blacklist alone does not.
+
+**Datapack export.** An exported datapack checks only the origin column of surface placements. See [49 - Datapack Export](/iris/49-datapack-export#limits).
+
+**Log messages.** Iris writes these warnings to the console when a filter cannot work as written. A warning names the placement by its object list, as `place=<objects>`, or for a procedural object by its family and `name`, such as `coral=<name>`, `tree=<name>`, `fungus=<name>`, `crystal=<name>`, `formation=<name>` or `ruin=<name>`.
+
+| Message | Meaning |
+|---|---|
+| `Ground filter ignored: <placement> mode=...` | The placement uses `FLOATING` or `fromBottom`, which have no ground. The filter is not applied |
+| `Ground filter never matches: <placement> underwater objects rest on the floor, whitelist=...` | An `underwater` placement whose whitelist holds only fluids. It never places |
+| `Ground filter never matches: <placement> onwater objects rest on the fluid surface, whitelist=...` | An `onwater` placement whose whitelist holds no fluid. It never places |
+| `Ground filter rejects the fluid: <placement> onwater objects rest on the fluid surface, blacklist=...` | An `onwater` placement that blacklists the fluid it rests on |
+| `Ground filter tag #... has no blocks on this platform` | The tag does not exist on this server or loader, so it matches nothing |
+| `Ground filter skipped: ... cannot report terrain` | The placement target cannot report its blocks, so the object places without the filter |
 
 ## 4. Surface support
 
@@ -394,11 +474,13 @@ Candidate blocks are shuffled, so which ones get marked varies per placement. `m
 | `slopeCondition` | `0` / `10` | Terrain steepness window. The default pair disables the check outright |
 | `forbiddenCollisions` | `[]` | Object keys already in the world that veto this placement when they fall inside its bounding box |
 | `allowedCollisions` | `[]` | Keys exempted from the veto above |
-| `allowedGroundBlocks` | `[]` | Block types allowed at the starting column for surface scatter |
+| `groundWhitelist` | `[]` | Block IDs, block states or `#` tags the object may rest on. Empty allows any block. See [Ground filter](#ground-filter) |
+| `groundBlacklist` | `[]` | Block IDs, block states or `#` tags the object may not rest on. Wins over the whitelist |
+| `groundFilterFootprint` | `false` | Checks the ground under every column the object covers, or its warped blocks land on, instead of only under the origin |
 | `requireSurfaceSupport` | `true` | Whether to refuse to bridge or roof a carved opening |
 | `surfaceSupportBuffer` | `2` (0..16) | How far past the footprint the ground must stay solid and un-carved |
 | `surfaceSupportDepth` | `2` (1..16) | How thick that un-carved ground must be under each column |
-| `forcePlace` | `false` | Skips every gate above plus the water exclusion, the flat-water rule, the block rule for water and the bedrock guard. Never skips the native-structure veto |
+| `forcePlace` | `false` | Skips every gate above except the ground filter, plus the water exclusion, the flat-water rule, the block rule for water and the bedrock guard. Never skips the native-structure veto |
 | `heightmap` | unset | Substitutes a noise field for terrain height when resolving Y |
 
 ### Terrain fit

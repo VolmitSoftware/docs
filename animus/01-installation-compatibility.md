@@ -2,7 +2,7 @@
 title: "Animus: Installation and Compatibility"
 description: "Requirements, installation, data folder layout and platform differences"
 published: true
-date: 2026-11-15T00:00:00.000Z
+date: 2026-12-10T00:00:00.000Z
 tags: "animus, installation, compatibility, paper, spigot, folia, fabric, neoforge, forge"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -12,7 +12,7 @@ dateCreated: 2026-11-05T00:00:00.000Z
 
 | | |
 |---|---|
-| Minecraft | 26.1.2, 26.2 and 26.3 |
+| Minecraft | 26.1.2, 26.2, 26.3 and 26.4 |
 | Java | 25 |
 | Plugin servers | Paper, Spigot and Folia |
 | Mod servers | Fabric, NeoForge and Forge, dedicated server. Experimental |
@@ -35,7 +35,7 @@ Optional plugins on Paper, Spigot and Folia:
 ## Install on Paper, Spigot or Folia
 
 1. Stop the server.
-2. Put `Animus v0.1.0 [CraftBukkit] 26.1.2-26.3.jar` in `plugins/`. The same jar runs on Paper, Spigot and Folia for every supported Minecraft version.
+2. Put `Animus v0.1.0 [CraftBukkit] 26.1.2-26.4.jar` in `plugins/`. The same jar runs on Paper, Spigot and Folia for every supported Minecraft version.
 3. Start the server. Animus creates `plugins/Animus/` and writes a default `config.toml`.
 4. Run `/animus status` to check that it started.
 

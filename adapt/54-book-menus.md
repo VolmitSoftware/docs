@@ -8,7 +8,7 @@ editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
 ---
 
-On Paper, Purpur, Folia, and Spigot, and on Fabric, Forge, and NeoForge servers for Minecraft 26.1.2 to 26.3, Adapt builds a resource pack and offers it to players whose Java client has no Adapt mod. With the pack loaded, the Skills, skill, adaptation, and Mutate menus open as book pages in each skill's theme, with animated page art. Other Adapt menus open on a plain ledger page. A player who declines the pack, or whose client cannot load it, keeps the chest menus, unless `pack.required` is on.
+On Paper, Purpur, Folia, and Spigot, and on Fabric, Forge, and NeoForge servers for Minecraft 26.1.2 to 26.4, Adapt builds a resource pack and offers it to players whose Java client has no Adapt mod. With the pack loaded, the Skills, skill, adaptation, and Mutate menus open as book pages in each skill's theme, with animated page art. Other Adapt menus open on a plain ledger page. A player who declines the pack, or whose client cannot load it, keeps the chest menus, unless `pack.required` is on.
 
 Settings are the `pack` keys in `adapt.toml`. The keys that build, host and schedule the pack apply on restart; `reofferAfterDecline`, the nudge, menu item, mod, prompt, `required`, `uiSounds` and `hud` keys apply when the file is saved. What players see and click is in [Book menus for players](/adapt/55-book-menus-players).
 
@@ -18,12 +18,12 @@ Settings are the `pack` keys in `adapt.toml`. The keys that build, host and sche
 
 | Server | Book menus | Typed input, such as Search |
 |---|---|---|
-| Paper, Purpur, or Folia, Minecraft 26.1.2 to 26.3 | Through the pack | A dialog over the page |
-| Spigot, Minecraft 26.1.2 to 26.3 | Through the pack | Typed in chat. `cancel` stops |
-| Fabric, Forge, or NeoForge, Minecraft 26.1.2 to 26.3 | Through the pack | A dialog over the page |
+| Paper, Purpur, or Folia, Minecraft 26.1.2 to 26.4 | Through the pack | A dialog over the page |
+| Spigot, Minecraft 26.1.2 to 26.4 | Through the pack | Typed in chat. `cancel` stops |
+| Fabric, Forge, or NeoForge, Minecraft 26.1.2 to 26.4 | Through the pack | A dialog over the page |
 | Fabric, Forge, or NeoForge, Minecraft 1.20.1 or 1.21.1 | Through the Adapt client mod only | Handled by the client mod |
 
-Adapt builds one pack for 26.1.2 through 26.3 clients. Fabric, Forge, and NeoForge servers for 1.20.1 and 1.21.1 have no pack, no pack prompt, no `/adapt pack` command, and no pack folder, since those clients cannot load the pack, and nothing on this page applies to them. A player without the client mod on such a server gets the chest menus and the action bar.
+Adapt builds one pack for 26.1.2 through 26.4 clients. Fabric, Forge, and NeoForge servers for 1.20.1 and 1.21.1 have no pack, no pack prompt, no `/adapt pack` command, and no pack folder, since those clients cannot load the pack, and nothing on this page applies to them. A player without the client mod on such a server gets the chest menus and the action bar.
 
 Full pages draw over the player's inventory rows while a page is open. If a plugin server's build cannot open those windows, Adapt logs `Pack canvas windows are not available on this server build; pack menus use plain chests` once. Pages then use the chest rows only, and the player's inventory shows below the page.
 

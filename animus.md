@@ -2,7 +2,7 @@
 title: "Animus"
 description: "JSON-defined NPCs with behaviors, navigation, combat, shops, GUIs, and a web editor"
 published: true
-date: 2026-11-12T00:00:00.000Z
+date: 2026-12-10T00:00:00.000Z
 tags: "animus, npc, bukkit, paper, spigot, folia, fabric, neoforge, forge"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -14,7 +14,7 @@ Animus manages NPCs. Each NPC is a JSON definition file that you can edit by han
 
 | | |
 |---|---|
-| Minecraft | 26.1.2, 26.2, and 26.3 |
+| Minecraft | 26.1.2, 26.2, 26.3, and 26.4 |
 | Server software | Paper, Spigot, Folia; Fabric, NeoForge, and Forge as an experimental server-side mod |
 | Java | 25 or newer |
 | Main command | `/animus`; `/animus gui` opens the in-game menu |

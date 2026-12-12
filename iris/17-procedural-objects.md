@@ -2,7 +2,7 @@
 title: "Procedural Objects"
 description: "Iris documentation: Procedural Objects"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-12-10T12:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -62,6 +62,9 @@ Every family supports these placement fields. Defaults differ per family and are
 | `translate` | zero | XYZ offset. A negative Y sinks the object into the ground |
 | `stiltSettings` | unset | Configuration for `STILT`, `MIN_STILT`, `FAST_STILT`, `FAST_MIN_STILT`, `CENTER_STILT`, `ERODE_STILT`, `ORGANIC_STILT` |
 | `vacuumSettings` | unset | Configuration for `VACUUM`, `VACUUM_HIGH`, `VACUUM_FAST`, `VACUUM_ORGANIC`, `VACUUM_WAVY` |
+| `groundWhitelist` | `[]` | Block IDs, block states or `#` tags the object may rest on, checked under its origin (the trunk for trees). Empty allows any block. See [Ground filter](/iris/20-object-placement#ground-filter) |
+| `groundBlacklist` | `[]` | Block IDs, block states or `#` tags the object may not rest on. Wins over the whitelist |
+| `groundFilterFootprint` | `false` | Checks both lists under every column the object covers, canopy included, instead of only under its origin |
 | `surfaceSupportBuffer` | `3` (formations only) | Solid ground required around the footprint. Iris uses the larger of this and the dimension `objectSurfaceSupportBuffer` |
 
 Only `CARVING_ONLY` entries take the cave path. Those search the chunk for an anchor using the active cave profile's `defaultObjectAnchor`, `anchorScanStep`, `anchorSearchAttempts`, and `objectMinDepthBelowSurface`; an entry that finds no anchor is skipped for that attempt. Dry entries reject water, explicit lava, and ordinary carved cells at or below the dimension cave-lava height. Set `underwater: true` only when a procedural object is intentionally allowed to anchor in cave fluid. The profile's `defaultObjectPlaceMode` overrides the entry `mode`, but only when the entry left `mode` at the default `CENTER_HEIGHT`. See [15 - Caves & Carving](/iris/15-caves-carving).

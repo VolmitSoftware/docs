@@ -20,7 +20,7 @@ See [Cooperative plugin reload](/volmlib/api/reloading) for the method signature
 
 ## Native Paper author contract
 
-Experimental native runtime loading is available only on Paper 26.3 build 142, with regionized threading disabled. The server must identify itself as Paper, and its required runtime capabilities must be available. Other builds and forks require a restart for native plugins.
+Experimental native runtime loading is available only on Paper 26.4 build 58, with regionized threading disabled. The server must identify itself as Paper, and its required runtime capabilities must be available. Other builds and forks require a restart for native plugins.
 
 Declare the capabilities your plugin actually supports in `paper-plugin.yml`:
 

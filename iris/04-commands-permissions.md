@@ -131,7 +131,7 @@ An empty result means the whole pack generates on this version. Detail: [25 - Pa
 
 Anyone can open `/iris` help. Commands that change state require gamemaster level 2.
 
-Tree feller defaults to gamemaster level. Fabric 26.1.2, 26.2 and 26.3 use `irisworldgen:treefeller`; Fabric 1.21.1 uses the bundled Fabric Permissions API with `irisworldgen.treefeller`. Forge and NeoForge also use `irisworldgen.treefeller`.
+Tree feller defaults to gamemaster level. Fabric 26.1.2, 26.2, 26.3 and 26.4 use `irisworldgen:treefeller`; Fabric 1.21.1 uses the bundled Fabric Permissions API with `irisworldgen.treefeller`. Forge and NeoForge also use `irisworldgen.treefeller`.
 
 ---
 

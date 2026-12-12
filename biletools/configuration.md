@@ -68,7 +68,7 @@ These keys belong in the target plugin's `paper-plugin.yml`, not in `biletools.y
 
 | Key | Meaning |
 |---|---|
-| `biletools.runtime-load` | Opt into experimental native loading on Paper 26.3 build 142 |
+| `biletools.runtime-load` | Opt into experimental native loading on Paper 26.4 build 58 |
 | `biletools.runtime-bootstrap` | Declare a repeatable runtime bootstrapper; required if `bootstrapper` is present |
 | `biletools.runtime-classpath` | Declare repeatable runtime classpath setup; required if `loader` is present |
 

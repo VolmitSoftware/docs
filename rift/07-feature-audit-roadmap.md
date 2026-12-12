@@ -12,7 +12,7 @@ This checklist separates implemented features from proposed work. Reference-plug
 
 ## Implemented
 
-- [x] Minecraft 26.1 through 26.3 release lines on Java 25 or newer.
+- [x] Minecraft 26.1 through 26.4 release lines on Java 25 or newer.
 - [x] Create, import, load, unload, unmanage, quarantine, and restore.
 - [x] Separate `rift` dimension namespace, duplicate-create handling, protection, operation locks, and missing-profile retirement.
 - [x] Vanilla, void, and external Bukkit generators.

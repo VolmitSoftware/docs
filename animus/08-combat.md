@@ -2,7 +2,7 @@
 title: "Animus: Combat"
 description: "The combat module: target rules, weapons, guards, protection and limits"
 published: true
-date: 2026-11-12T00:00:00.000Z
+date: 2026-12-10T00:00:00.000Z
 tags: "animus, combat, guards, worldguard, sentinel"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-11-05T00:00:00.000Z
 
 An NPC fights when its definition enables `modules["animus:combat"]`. The NPC body stays virtual: it is never a world entity, it never appears as an attacker in Bukkit events, and only server-side rules decide what it does.
 
-Combat runs on Spigot and Paper 26.1.2, 26.2 and 26.3, and on Fabric, NeoForge and Forge servers, where no protection adapter is installed and mob control is unavailable; see [mod servers](/animus/16-mod-servers). On Folia each combat NPC runs on the region that owns it; see [Folia](/animus/15-folia) for what differs there.
+Combat runs on Spigot and Paper 26.1.2, 26.2, 26.3 and 26.4, and on Fabric, NeoForge and Forge servers, where no protection adapter is installed and mob control is unavailable; see [mod servers](/animus/16-mod-servers). On Folia each combat NPC runs on the region that owns it; see [Folia](/animus/15-folia) for what differs there.
 
 ## Health and death
 
@@ -69,7 +69,7 @@ After a respawn delay it comes back at full health at its next point and walks b
 
 ### Projectiles and the environment
 
-Arrows, spectral and tipped arrows, tridents, snowballs, eggs, small and large fireballs, wither skulls and splash or lingering potions fired by a player or a mob strike a killable NPC's body, which follows its `scale`. Each tick, every such projectile's last move is tested against nearby NPC bodies. A hit counts as a `projectiles` hit by the shooter, so protection, `attackerPermission`, hurt feedback and kill credit follow the shooter. Any other NPC, and one whose `sources` leave out `projectiles`, lets every projectile fly through its body; a behavior's [`hit_by_projectile`](/animus/07-behaviors#sensed-triggers) trigger still sees it, with `context.stopped` false.
+Arrows, spectral and tipped arrows, tridents, snowballs, eggs, small and large fireballs, wither skulls, splash or lingering potions and, on 26.4 servers, ice balls fired by a player or a mob strike a killable NPC's body, which follows its `scale`. Each tick, every such projectile's last move is tested against nearby NPC bodies. A hit counts as a `projectiles` hit by the shooter, so protection, `attackerPermission`, hurt feedback and kill credit follow the shooter. Any other NPC, and one whose `sources` leave out `projectiles`, lets every projectile fly through its body; a behavior's [`hit_by_projectile`](/animus/07-behaviors#sensed-triggers) trigger still sees it, with `context.stopped` false.
 
 | Projectile | Damage | Afterwards |
 | --- | --- | --- |

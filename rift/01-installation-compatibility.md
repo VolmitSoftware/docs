@@ -8,13 +8,13 @@ editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
-Rift supports Paper for Minecraft 26.1 through 26.3, including patch releases, on Java 25 or newer. Folia has the lifecycle restrictions below.
+Rift supports Paper for Minecraft 26.1 through 26.4, including patch releases, on Java 25 or newer. Folia has the lifecycle restrictions below.
 
 ## Requirements and installation
 
 | Component | Requirement |
 |---|---|
-| Server | Paper 26.1, 26.2, or 26.3, including patch releases |
+| Server | Paper 26.1, 26.2, 26.3, or 26.4, including patch releases |
 | Java | 25 or newer |
 | VolmLib | Included in the Rift distribution; no separate plugin required |
 | External generator | Optional; required when a world uses its generator |

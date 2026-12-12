@@ -144,7 +144,7 @@ To manage the timeouts yourself, set the corresponding options to `false` and re
 
 | Key | Default | Takes effect | Use |
 |-----|---------|--------------|-----|
-| `configureSpigotTimeoutTime` | `true` | **Restart** | Raises `settings.timeout-time` to at least `300` seconds in the Spigot configuration selected by `--spigot-settings` (default `spigot.yml`) |
+| `configureSpigotTimeoutTime` | `true` | **Restart** | Raises the server watchdog timeout to at least `300` seconds. On Spigot and on Paper 26.3 and older this is `settings.timeout-time` in the Spigot configuration selected by `--spigot-settings` (default `spigot.yml`). Paper 26.4 has no `spigot.yml`, so Iris raises `watchdog.timeout-seconds` in `paper-global.yml` instead |
 | `configurePaperWatchdogDelay` | `true` | **Restart** | Raises `watchdog.early-warning-delay` to at least `180000` milliseconds in `paper-global.yml` under `--paper-settings-directory` (default `config/`). The warning interval is unchanged |
 
 ## `generator`
@@ -152,7 +152,7 @@ To manage the timeouts yourself, set the corresponding options to `false` and re
 | Key | Default | Takes effect | Use |
 |-----|---------|--------------|-----|
 | `generationTransitionWidthBlocks` | `256` | Next generation activation | Width of terrain-height and water-level transitions beside saved chunks. Range: 16–8192 blocks. Existing transitions keep their recorded width |
-| `defaultWorldType` | `"overworld"` | Live | **Bukkit only.** Pack used when a world or Studio command omits one, or `bukkit.yml` uses the bare `Iris` generator. Mod loaders use `modded.json`'s `defaultPack` |
+| `defaultWorldType` | `"overworld"` | Live | **Bukkit only.** Pack used when a world or Studio command omits one, or a world generator entry uses the bare `Iris` generator. Mod loaders use `modded.json`'s `defaultPack` |
 | `preventLeafDecay` | `true` | **Restart** | Makes generated leaves persistent. Separate from the dimension's `preventLeafDecay` pack setting |
 
 Transitions change only new chunks. The new terrain keeps its local shape as its height meets the saved boundary. Cave openings and physical biome matching use only the first four blocks beside that boundary. The remaining band uses the new pack's materials and biomes.

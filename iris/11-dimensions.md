@@ -2,7 +2,7 @@
 title: "Dimensions"
 description: "Iris documentation: Dimensions"
 published: true
-date: 2026-11-04T00:00:00.000Z
+date: 2026-12-10T12:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -92,7 +92,7 @@ Height settings use either absolute world Y or a height measured from the build 
 - `caveLavaHeight` is **height above the build floor**. World Y = `caveLavaHeight + dimensionHeight.min`. The default 8 with a min of -64 puts the cave lava ceiling at world Y -56.
 - Bedrock is placed at world Y `dimensionHeight.min`.
 
-Biome generator heights are relative to sea level. A biome generator entry with `min` 4 / `max` 10 produces terrain 4 to 10 blocks above `fluidHeight`. Iris clamps the result to the dimension height range.
+Biome generator heights are relative to sea level. A biome generator entry with `min` 4 / `max` 10 produces terrain 4 to 10 blocks above `fluidHeight`. Iris clamps the result to the dimension height range. How the resulting height picks land, shore, or sea biomes is described in [12 - Regions](/iris/12-regions#the-shore-band).
 
 ```json
 {

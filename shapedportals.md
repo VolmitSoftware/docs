@@ -43,7 +43,7 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 | | |
 |---|---|
-| Server software | Bukkit-compatible Minecraft 26.1 through 26.3 servers, including Paper and Folia |
+| Server software | Bukkit-compatible Minecraft 26.1 through 26.4 servers, including Paper and Folia |
 | Java | 25 |
 | Main command | `/shapedportals` (`/shapedportal`, `/sp`) |
 | Config file | `plugins/ShapedPortals/shapedportals.toml` |

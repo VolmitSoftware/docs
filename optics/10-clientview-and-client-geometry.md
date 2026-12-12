@@ -2,7 +2,7 @@
 title: "ClientView and Client Geometry"
 description: "Optics wire protocol, sessions, capabilities, plates, mesh sections and client helpers"
 published: true
-date: 2026-10-20T04:05:04.911Z
+date: 2026-12-11T00:00:00.000Z
 tags: "optics, api"
 editor: markdown
 dateCreated: 2026-10-11T16:00:00.000Z
@@ -12,7 +12,7 @@ ClientView streams portal geometry and captured content to a compatible consumer
 
 ## Client and renderer requirements
 
-The current wire version is **10**, from `ViewStreamLimits.WIRE_VERSION`. The handshake requires matching wire and Minecraft data versions. A client brand identifies a handshake category, but does not establish renderer compatibility.
+The current wire version is **12**, from `ViewStreamLimits.WIRE_VERSION`. The handshake requires matching wire and Minecraft data versions. A client brand identifies a handshake category, but does not establish renderer compatibility.
 
 An unmodified Minecraft client does not decode ClientView messages. A host can use ordinary server output for blocks, entities or display geometry without this protocol. A compatible client must negotiate capabilities before the host sends their content.
 
@@ -105,7 +105,7 @@ A `ViewStreamSession` has a `ViewStreamSessionState`: `VANILLA`, `PENDING` or `C
 | Direction | Message records | Purpose |
 |---|---|---|
 | Server to client | `Offer`, `Accept`, `Decline` | Negotiate the session |
-| Server to client | `Palette`, `Portal`, `PortalDrop` | Define state ids and revisioned geometry, or retire a portal key |
+| Server to client | `Palette`, `Portal`, `PortalDrop` | Define state ids and revisioned geometry with its coating and view style, or retire a portal key |
 | Server to client | `PortalAffine` | Update a portal's affine pose, destination mapping and raw shape without replacing its destination mesh |
 | Server to client | `PlateBegin`, `PlateBricks`, `PlateEnd` | Transfer a revisioned plate |
 | Server to client | `PlatePatch` | Apply full, sparse or clear brick changes |
@@ -123,6 +123,8 @@ A `ViewStreamSession` has a `ViewStreamSessionState`: `VANILLA`, `PENDING` or `C
 
 `BrickMiss.Plate` contains portal key, plate revision and a missing-brick bitset. `MeshCoordinate` and `MeshClaim` identify resident sections or content-hash claims. Generation, revision and sequence fields belong to their current context.
 
+`Portal` carries an [ApertureCoating](/optics/05-apertures-and-crossing#aperture-coating) followed by a [ViewStyle](#view-styles). `ViewStreamEndpoints.coating(observer, portal)` and `ViewStreamEndpoints.style(observer, portal)` supply them for every endpoint and are read again whenever the geometry revision changes. Both default to `NONE`. The session sends `NONE` for a coating or style that changes nothing. The codec rejects a coating or style outside its valid range.
+
 `EntityFrame` can update the present-id set independently of its snapshots. `Atmosphere` flags identify time, weather, restore and sky-darkness fields. `Environment` carries the complete `EnvironmentState` value.
 
 ## Animated affine views
@@ -136,6 +138,27 @@ Implement `ViewStreamScene.affine(O observer, UUID endpoint, int key, long tick,
 The host samples its timelines and sends changed poses or masks. The client does not execute a timeline program. Keep the static portal descriptor and destination mesh generation stable during animation. Position, rotation, independent axis scale, shear and reflection then change the view while retaining its destination terrain. Shape changes update the aperture geometry. Drop a vanished portal instead of sending a singular visible pose.
 
 Affine samples require a consumer that implements the negotiated protocol and a host that supplies matching transport, destination content and rendering. For an unmodified client, the host must provide its own block/entity/display output or another supported fallback.
+
+## View styles
+
+`ViewStyle(gridColumns, gridRows, filter, frameRatio, maxHz, hold, trailHalfLife)` in `render` describes how a consumer shows an aperture's view: as a grid of cells, captured on a cadence, held, or trailing earlier captures. The view is captured into a surface spanning the aperture's bounding rectangle and drawn from it every frame.
+
+| Field | Range | Default | Meaning |
+|---|---|---|---|
+| `gridColumns`, `gridRows` | 0..`MAX_GRID` (512) | `0` | Cell grid. No grid unless both are positive |
+| `filter` | `NEAREST`, `SMOOTH` | `NEAREST` | Hard cells, or linear between cell centres |
+| `frameRatio` | `MIN_FRAME_RATIO` (1/1024)..1 | `1` | Share of frames that capture |
+| `maxHz` | `0`, or `MIN_HZ` (0.05)..`MAX_HZ` (240) | `0` | Captures per second at most. `0` is no cap |
+| `hold` | boolean | `false` | Keep the current capture until released |
+| `trailHalfLife` | 0..`MAX_TRAIL_HALF_LIFE` (30) seconds | `0` | Seconds for a capture to cover half of what was there. `0` replaces it |
+
+The constructor clamps each field into range, treats a null filter as `NEAREST`, replaces non-finite values with the defaults and turns a non-positive `maxHz` into `0`. `valid` checks raw values without clamping, with the filter as its ordinal. `NONE` holds the defaults. `isNone()` is true when the aperture shows its live view: no grid, every frame, no cap, no hold and no trail. The filter alone changes nothing. `grid()` is true when both grid sizes are positive. `trailWeight(seconds)` returns the weight a capture taken that long after the previous one is blended over it with: `1 - 2^(-seconds / trailHalfLife)`, or `1` without a trail. `surfaceSize(width, height)` returns the surface texels for an aperture rectangle: the grid, or the rectangle's aspect with its longer side at `MAX_SURFACE` (512). The `with` methods return a style with one field replaced.
+
+`CaptureClock` paces the captures of a view by a frame ratio and a rate cap. Each new frame earns the ratio in frame credit and the time since the previous frame times the cap in time credit. A frame is due when both hold a whole capture, and a capture spends one from each. Credit carries the remainder, so captures keep their phase (30 Hz at 40 fps captures 3 of every 4 frames), and holds less than two captures, so a stall owes one capture and no more. Both credits are integers scaled by the exact binary value of the parameter, so they do not drift however long the clock runs.
+
+`configure(frameRatio, maxHz)` sets both values. A change resets the clock, and invalid values mean every frame. `due(frame, nanos, paused)` answers whether a frame captures, and `captured(frame, nanos)` records a capture. `reset()` forgets every frame seen; use it for a level change, a resize or a style change.
+
+The clock never throws. The first query after construction, `reset()` or a parameter change is due. A frame number or clock that goes backwards resets the clock. Every query in one frame returns the first answer, and a second capture in one frame spends nothing. Paused frames earn nothing: pass `paused` for every frame drawn while the game is paused, and the time those frames span earns nothing either.
 
 ## Framing, codecs and limits
 

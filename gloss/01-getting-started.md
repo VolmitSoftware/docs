@@ -2,7 +2,7 @@
 title: "Getting Started"
 description: "Install Gloss, check its files, and choose which features to enable"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-12-10T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-18T00:00:00.000Z
@@ -16,9 +16,9 @@ Settings are `plugins/Gloss/gloss.toml`. Display content is JSON under `plugins/
 
 | Item | Value |
 |---|---|
-| Server | Paper or Spigot API-compatible servers, including Folia. Minecraft 26.1.2 through 26.3 |
+| Server | Paper or Spigot API-compatible servers, including Folia. Minecraft 26.1.2 through 26.4 |
 | Java | 25 |
-| Jar | `Gloss v<version> [CraftBukkit] 26.1.2-26.3.jar` |
+| Jar | `Gloss v<version> [CraftBukkit] 26.1.2-26.4.jar` |
 | Optional | PlaceholderAPI, Vault, and supported item plugins |
 
 Paper-derived forks use their advertised Paper API compatibility. Features requiring a client protocol or a Paper-only API are available only when that capability exists; see [Velocity](/gloss/27-velocity) and [Bedrock viewers](/gloss/02-configuration#bedrock-viewers).
@@ -110,7 +110,7 @@ While Gloss is still installed:
 Remove Gloss:
 
 4. Stop every server and proxy that runs Gloss.
-5. Delete `Gloss v<version> [CraftBukkit] 26.1.2-26.3.jar` from `plugins/` on each server and each Velocity proxy.
+5. Delete `Gloss v<version> [CraftBukkit] 26.1.2-26.4.jar` from `plugins/` on each server and each Velocity proxy.
 6. Delete what Gloss created:
 
 | Location | Contents |

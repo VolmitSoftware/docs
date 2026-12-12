@@ -20,8 +20,8 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 | Pack | Role and regional slots | Declared biome rarity | Relative biome weight |
 |------|-------------------------|-----------------------|-----------------------|
-| Overworld | `frozen` (1/5 slots; region rarity 1, weight `1/1`); `tundra` (1/5 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
-| Underworld | `frozen` (1/5 slots; region rarity 1, weight `1/1`); `tundra` (1/5 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
+| Overworld | `frozen` (1/6 slots; region rarity 1, weight `1/1`); `tundra` (1/6 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
+| Underworld | `frozen` (1/6 slots; region rarity 1, weight `1/1`); `tundra` (1/6 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
 
 ## Terrain and generator
 

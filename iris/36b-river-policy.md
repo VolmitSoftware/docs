@@ -2,7 +2,7 @@
 title: "Hydrology Policy"
 description: "hydrologyPolicy: rainfall, pond density, climate zones and their wetness bounds, where streams and ponds may form, the fluid of an area's streams, rivers, ponds, lakes and cave pools, and the biomes along the water"
 published: true
-date: 2026-11-02T23:00:00.000Z
+date: 2026-12-10T12:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -89,7 +89,7 @@ A list of water decorators written like `tiers[].decorators` and `ponds.decorato
 
 ### Shore biomes
 
-Shore biomes are an option that `shoreBiomeWidth` turns on. The width defaults to `0`, so a policy that only lists `shoreBiomes` places nothing. With a width, `shoreBiomes` places a biome on the dry ground along the water: every column within `shoreBiomeWidth` blocks of a channel, pond or lake whose ground is at or above the local water surface. The band stops at `31` blocks. Water columns and the ground beyond the band keep their natural biome. When several biomes are listed, one is chosen per 64-block patch, so a long bank changes beach type in coherent stretches rather than block by block.
+Shore biomes are an option that `shoreBiomeWidth` turns on. The width defaults to `0`, so a policy that only lists `shoreBiomes` places nothing. With a width, `shoreBiomes` places a biome on the dry ground along the water: every column within `shoreBiomeWidth` blocks of a channel, pond or lake whose ground is at or above the local water surface. The band stops at `31` blocks. Water columns, the ground beyond the band, and land biomes whose generator `min` values add up to less than `0` (see [12 - Regions](/iris/12-regions#land-biomes-below-the-water-line)) keep their natural biome. When several biomes are listed, one is chosen per 64-block patch, so a long bank changes beach type in coherent stretches rather than block by block.
 
 The width is a separate value from the list, so a dimension can set `shoreBiomeWidth` once and let every region supply its own `shoreBiomes`. A region or biome with `shoreBiomeWidth: 0` keeps the inherited list but places none of it.
 

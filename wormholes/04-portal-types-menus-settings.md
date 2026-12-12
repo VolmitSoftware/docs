@@ -2,7 +2,7 @@
 title: "Portal Types, Menus, and Settings"
 description: "Types, menus, travel, access, costs, and cosmetics"
 published: true
-date: 2026-10-29T19:18:51.000Z
+date: 2026-12-11T00:00:00.000Z
 tags: "wormholes"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -18,6 +18,8 @@ Each frame portal has menus for type, orientation, destination, settings, cost, 
 | `renderMode` | `VENTICULAR` | PanOptic / Venticular cycle |
 | `mirrorMode` | `false` | Set from type menu |
 | `mirrorRotation` | `0°` | Floor and ceiling mirrors: 90° steps. Wall mirrors: 0° / 180° for every player, including the client mod |
+| `coating` | opacity `0.0`, sheen `0.0`, color `0x000000` | Settings menu **Coating**. A mirror shows opacity as Reflectance, `100`% by default. Copied by Settings sync. See [Coating](/wormholes/05-projection-modes-settings#coating) |
+| `style` | off: grid `0` × `0`, filter `NEAREST`, frame ratio `1.0`, Hz cap `0`, hold off, trail `0` | Settings menu **Style**. Copied by Settings sync. See [Styles](/wormholes/05-projection-modes-settings#styles) |
 | `permissionMode` | `BLACKLIST` | See Access |
 | `outgoingTraversalsEnabled` | `true` | Travel mode `BOTH` |
 | `incomingTraversalsEnabled` | `true` | Travel mode `BOTH` |
@@ -260,6 +262,8 @@ is still ON/OFF for all types
 | Blackout | Left-click toggles the background and right-click opens the color picker (16 concrete colors). On a native screen, use the toggle and the **Colors** button |
 | Ambient particles | Left-click cycles the style and right-click opens the RGB/dye color menu. On a native screen, click the value to cycle and use the **Colors** button |
 | Surface skin | Menu control for skin display/clear (in-world apply in `03`) |
+| Coating | Opens the coating menu. A mirror shows Reflectance and other portals show Opacity; both show Sheen. Percentages change by 5 per click or 25 while shifting, the Color RGB channels by 8 or 32, and 16 dye presets set the color. See [Coating](/wormholes/05-projection-modes-settings#coating) |
+| Style | Opens the style menu. Grid columns and Grid rows change by 1 per click or 16 while shifting, Frame ratio by 5% or 25%, Hz cap by 1 or 10, and Trail by 0.5 or 5 seconds. Filter cycles Nearest / Smooth and Hold toggles on and off. See [Styles](/wormholes/05-projection-modes-settings#styles) |
 | Aperture shape | Left-click cycles the presets, right-click rotates the shape 45°, shift-right-click resets to `full`. A native screen uses a preset list with **Rotate** and **Reset** buttons. See [Aperture shape](#aperture-shape) |
 | Activation range | ±8 / ±32 steps. Below 8 snaps to global (`0`) |
 | Render mode | Cycle PanOptic / Venticular |

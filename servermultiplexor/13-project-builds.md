@@ -198,7 +198,7 @@ Initialization recognizes these resource descriptors within a root or module:
 
 Modules with Java, Kotlin, Scala, or Groovy sources and no runtime descriptor become library targets. Nested projects with their own wrapper are set up separately. Target declarations retain candidate directories; scanning keeps only directories belonging to configured Gradle projects and resolves their actual project paths, including renamed paths. Unincluded example and source folders are omitted from the registered targets.
 
-Generated declarations use a separate sandbox for each target and allow targets to run in parallel within the build budget. During scanning, Gradle supplies the configured Java toolchain or source compatibility, the enabled archive task, and its exact output path. `--java <major>` supplies an explicit Java requirement. Each target includes its available `check` task and archive task: `remapJar` for Fabric, or `shadowJar`/`jar` for other modules, with the matching Forge reobfuscation task when present. Targets reserve 4096 MiB and two workers; edit their declarations to change those requirements.
+Multiplexor gives each target its own workspace. Targets can start together once their dependencies have succeeded and the shared job, memory, and worker budgets have room. During scanning, Gradle supplies the configured Java toolchain or source compatibility, the enabled archive task, and its exact output path. `--java <major>` supplies an explicit Java requirement. Each target includes its available `check` task and archive task: `remapJar` for Fabric, or `shadowJar`/`jar` for other modules, with the matching Forge reobfuscation task when present. Targets reserve 4096 MiB and two workers; edit their declarations to change those requirements.
 
 Literal exact Minecraft versions from Fabric descriptors are retained. Other compatibility values require review in `minecraftVersions`; an empty list permits any version during delivery. Projects with custom packaging, version matrices, multiple runtime platforms in one module, local composite dependencies, or additional source inputs require explicit declarations for those settings. Use pure build/check tasks and keep delivery separate from Gradle tasks.
 
@@ -217,8 +217,6 @@ ext.multiplexor = [
     schema: 1,
     id: 'example',
     name: 'Example',
-    sandbox: 'per-target',
-    parallelTargets: true,
     sourceDependencies: ['volmlib'],
     sourceInputs: ['docs/example'],
     targets: [[
@@ -246,8 +244,6 @@ Set the map during configuration, `afterEvaluate`, or `gradle.projectsEvaluated`
 | `schema` | `1` |
 | `id`, target `id` | Stable lowercase identifiers using letters, digits, dots, underscores, or hyphens; first character is a letter or digit |
 | `name` | Display name |
-| `sandbox` | `per-target` allows independently isolated targets; `project` runs at most one target from this project at a time |
-| `parallelTargets` | Must be `true` with `per-target` to overlap targets from this project; `false` serializes them |
 | `sourceDependencies` | Registered project IDs whose sources must be captured and copied with this project, including their transitive dependencies |
 | `sourceInputs` | Optional unique file or directory paths relative to the registered source root; paths must stay below that root and cannot overlap project directories or other inputs |
 | `tasks`, `arguments` | Explicit Gradle tasks and optional arguments; use pure build/check tasks |

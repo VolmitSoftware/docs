@@ -9,7 +9,7 @@ dateCreated: 2026-08-27T00:00:00.000Z
 ---
 Underground cave roots, authored rooms and the dimension-level Deep Dark carving band shared by both built-in packs.
 
-This family has **49 child-only reachable variants**. Those variants are documented with the parent pages that reach them.
+This family has **50 child-only reachable variants**. Those variants are documented with the parent pages that reach them.
 
 Both packs disable standalone aquifers in their dimension and region cave profiles. Cave pools on the cave floors, and the rivers, ponds and lakes above the caves, are water in Overworld and lava in Underworld. Authored rooms retain their configured water or lava, including Overworld ochre hollows and sulfur chambers. Deep lava retains its separate controls.
 
@@ -33,6 +33,7 @@ Both packs disable standalone aquifers in their dimension and region cave profil
 | [Frost Vaults](/iris/biomes/carving/frost-vaults) | `carving/frost-vaults` | Subterrain | Dimension feature |
 | [Glacial](/iris/biomes/carving/glacial) | `carving/glacial` | Cave | Frozen, Tundra |
 | [Ice](/iris/biomes/carving/ice) | `carving/ice` | Cave | Frozen, Tundra |
+| [Ice Caves](/iris/biomes/carving/ice-caves) | `carving/ice-caves` | Cave | Frozen, Tundra |
 | [Ice Lite](/iris/biomes/carving/ice-lite) | `carving/ice-lite` | Cave | Frozen, Tundra |
 | [Ice Ravine](/iris/biomes/carving/ice-ravine) | `carving/ice-ravine` | Cave | Frozen |
 | [Jungle](/iris/biomes/carving/jungle) | `carving/jungle` | Cave | Tropical |

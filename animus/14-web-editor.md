@@ -2,7 +2,7 @@
 title: "Animus: Web Editor"
 description: "Pairing the web editor with a server and what it edits"
 published: true
-date: 2026-11-11T00:00:00.000Z
+date: 2026-12-10T00:00:00.000Z
 tags: "animus, editor, web, pairing"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -413,7 +413,7 @@ Text, expression and id fields complete as you type, and so does the Code view. 
 | An id | Items, blocks, sounds, particles, entity types, effects and worlds; routes, recordings, animations, skins, shops and GUIs in the workspace; flag and quest names the workspace already uses |
 | The first word of a command | The paired server's commands |
 
-Offline, game ids come from the bundled Minecraft 26.3 lists. Paired, they come from the server, modded entries included. A name the server would refuse is underlined: an unknown variable or function, a placeholder the field does not fill, a tag shown as text, or an id missing from a complete list. Hover the underline to read why. On an NPC paired with a server, a body, world, combat mob type or ridden entity type the server's lists do not have is an error at its field, such as "Lama is not a body on this server.", and the header shows the problem instead of Valid until it is fixed.
+Offline, game ids come from the bundled Minecraft 26.4 lists. Paired, they come from the server, modded entries included. A name the server would refuse is underlined: an unknown variable or function, a placeholder the field does not fill, a tag shown as text, or an id missing from a complete list. Hover the underline to read why. On an NPC paired with a server, a body, world, combat mob type or ridden entity type the server's lists do not have is an error at its field, such as "Lama is not a body on this server.", and the header shows the problem instead of Valid until it is fixed.
 
 ### On a phone
 

@@ -2,7 +2,7 @@
 title: "Projection Modes and Settings"
 description: "Projection ON/OFF, PanOptic vs Venticular, budgets, render, and ClientView"
 published: true
-date: 2026-10-29T19:18:51.000Z
+date: 2026-12-11T00:00:00.000Z
 tags: "wormholes"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -496,6 +496,34 @@ Blackout has no effect on mirrors. Reflections do not intercept local clicks or 
 Otherwise mirrors are streamed views built from the current client world. Unavailable contents arrive from the server; matching native peers avoid resending contents supplied locally. Local block, lighting, and block-entity updates refresh the reflection, and placed and removed blocks take priority over neighboring section refreshes, including during busy frames. Directional block models, including mushroom cap and stem faces, follow the mirror rotation; sloped water surfaces retain their reflected shading with shaders enabled. Entities and the player's own reflection follow the mirror's full rotation, and the player sees their own reflection unless `self-reflection = false`.
 
 With `client-recursion` enabled at both ends, mirrors, linked portals, and active dimensional doors visible inside a streamed view show their own destinations across worlds, including repeated reflections. Each nested aperture retains its own viewpoint and recursion depth. A streamed mirror chain stops after four reflections, including the first mirror. Linked portals follow each portal's recursion depth up to three nested steps. Each primary view has at most 16 nested views.
+
+### Coating
+
+Every portal and mirror has a coating: a color laid over the view through the opening, which tints a portal like a window or dims a mirror's reflection. Edit it from the **Coating** control in the portal's [Settings menu](/wormholes/04-portal-types-menus-settings#settings-menu). A mirror's coating menu shows Reflectance, Sheen, and Color; every other portal shows Opacity, Sheen, and Color.
+
+| Value | Default | Effect |
+|-------|---------|--------|
+| Opacity | `0`% | Portals other than mirrors. 0–100. How strongly the color covers the view. `0` leaves the view clear, and `100` shows only the color. |
+| Reflectance | `100`% | Mirrors. 0–100. Share of the reflection the surface shows; the rest is the color. `100` is a full mirror. |
+| Sheen | `0`% | 0–100. Changes the coating at shallow viewing angles. On a mirror, the reflection returns toward full strength. On other portals, the color thickens toward solid. `0` looks the same from every angle. |
+| Color | `#000000` | Color laid over the view. |
+
+The defaults leave the view unchanged. The coating draws for players with the client mod on Minecraft 26.1.2 to 26.4, including while a shader pack is active. Players without the mod, clients using `renderer = "block-packets"`, and the client mod for Minecraft 1.20.1 see the plain portal.
+
+### Styles
+
+A style changes how the view through a portal or mirror is drawn. Edit it from the **Style** control in the portal's [Settings menu](/wormholes/04-portal-types-menus-settings#settings-menu). The view can be shown as a grid of cells, refreshed less often than every frame, frozen with Hold, or blended over time with Trail. Between refreshes the last picture stays fixed to the portal surface and keeps its place as the player moves. Lower refresh rates also reduce rendering work for that portal.
+
+| Value | Default | Effect |
+|-------|---------|--------|
+| Grid columns, Grid rows | Off (`0`) | 0–512 each. Shows the view as a grid with this many cells across and down. The grid applies only when both are set. |
+| Filter | Nearest | Nearest draws each cell as one solid color. Smooth blends between neighboring cells. Filter changes nothing on its own. |
+| Frame ratio | `100`% | 1–100. Share of rendered frames that refresh the view. |
+| Hz cap | Off (`0`) | 1–240. Most refreshes per second. With a Frame ratio below `100`%, the view refreshes only when both allow it. |
+| Hold | Off | Freezes the view on its current picture until Hold is turned off. |
+| Trail | Off (`0`) | 0–30 seconds. Each refresh blends over the previous picture instead of replacing it. The value is the time a new picture takes to cover half of the old one. |
+
+The default style leaves the view unchanged. Styles draw for players with the client mod on Minecraft 26.1.2 to 26.4. A styled portal shows its normal live view while a shader pack is active, while the player is within two blocks of it or crossing it, and while the portal animates by moving, turning, or changing size. Players without the mod, clients using `renderer = "block-packets"`, and the client mod for Minecraft 1.20.1 see the plain portal.
 
 ### Streamed views
 

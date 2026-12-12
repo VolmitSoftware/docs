@@ -12,7 +12,7 @@ dateCreated: 2026-08-09T00:00:00.000Z
 
 | | |
 |---|---|
-| Runtime JVM | Java 17+; Minecraft 26.1 through 26.3 requires Java 25 |
+| Runtime JVM | Java 17+; Minecraft 26.1 through 26.4 requires Java 25 |
 | Compile target | Bukkit/Paper API 1.20.1 |
 | `api-version` | `1.20` |
 
@@ -24,7 +24,7 @@ Run `./gradlew build` (or `.\gradlew.bat build` on Windows) with Java 25. A sibl
 
 | Runtime | Support | Notes |
 |---|---|---|
-| Paper | Primary | Minecraft 1.20.1 through 26.3; public PluginManager load path |
+| Paper | Primary | Minecraft 1.20.1 through 26.4; public PluginManager load path |
 | Purpur | Primary | Paper-family. Same load and unload paths |
 | Leaf | Primary | Paper-family fork. Treated like Paper |
 | Folia | Supported | GlobalRegionScheduler only. Hot-reload is best-effort |
@@ -72,7 +72,7 @@ BileTools stores nothing in worlds, chunks, or player data. Plugin jars it loade
 1. Keep any archived jars you need. With `archive-plugins` enabled, BileTools copies each plugin jar into `plugins/BileTools/library/<plugin>/<version>.jar` at startup and before `/bile uninstall` deletes it. `/bile library` lists them.
 2. If another server pushes jars to this one, remove this server from that server's `remote-deploy.master.master-deploy-to` list.
 3. Stop the server or proxy.
-4. Delete `BileTools v<version> [CraftBukkit] 1.20.1-26.3.jar` from `plugins/` on every server and Velocity proxy that has it.
+4. Delete `BileTools v<version> [CraftBukkit] 1.20.1-26.4.jar` from `plugins/` on every server and Velocity proxy that has it.
 5. Delete the folders BileTools created:
 
 | Location | Contents |

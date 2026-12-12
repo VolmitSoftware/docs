@@ -2,7 +2,7 @@
 title: "Regions"
 description: "Iris documentation: Regions"
 published: true
-date: 2026-11-02T09:08:50.000Z
+date: 2026-12-10T12:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -25,20 +25,48 @@ Array order affects adjacency. Nearby entries tend to become neighbors in the wo
 
 ### The shore band
 
-The dimension `fluidHeight` and the region's shore-height settings determine where sea, shore, and land biomes appear along the coast.
+The dimension `fluidHeight` and the region's shore-height settings determine where sea, shore, and land biomes appear along the coast. Once a column's surface height is known, Iris checks it against this table and, when the biome's list does not match the height, picks a replacement from the matching list of the same region.
 
 | Column height (relative to `fluidHeight`) | Resulting role |
 |---|---|
-| below `fluidHeight` | sea |
-| exactly `fluidHeight` | shore |
+| below `fluidHeight - 1` | sea |
 | `fluidHeight - 1` up to `fluidHeight + shoreHeight` | shore |
 | above `fluidHeight + shoreHeight` | land |
+
+A land biome column inside the shore band becomes a shore biome, and a land biome column below it becomes a sea biome. A sea biome column lifted above the shore band becomes a land biome. When the region lists no biome of the needed type, the column keeps its biome. Land biomes whose generators reach below the water line follow a separate rule, described in [Land biomes below the water line](#land-biomes-below-the-water-line).
 
 `shoreHeightMin` and `shoreHeightMax` set the vertical beach band. `shoreHeightZoom` controls how quickly its height varies along the coast: lower values give frequent changes, while higher values give longer, more uniform stretches.
 
 Flat coastlines with a high `shoreHeightMax` produce wide beaches. Steep cliffs cross the same height band quickly, leaving narrow beaches. Set `shoreMinimumWidth` above zero to widen the band according to the local slope and preserve more beach across steep ground.
 
 Renaming a region, changing `landBiomeZoom`, or changing the number of land biomes can also alter the shore-height pattern.
+
+### Land biomes below the water line
+
+Swamps, marshes, and mangroves are land biomes whose ground sits partly under shallow water. A land biome reaches below the water line when the `min` values of all its [generator links](/iris/13-biomes#height-generators) add up to less than `0`. That sum is the lowest surface the biome's own generators can produce, in blocks relative to `fluidHeight`.
+
+```json
+{
+  "name": "Swamp",
+  "generators": [
+    { "generator": "flat", "min": -2, "max": 1 },
+    { "generator": "plain", "min": -1, "max": 3 }
+  ]
+}
+```
+
+The `min` values of this swamp add up to `-3`. Every column whose surface is at `fluidHeight - 3` or higher stays swamp, however high the column is. The shore band and the sea list do not replace it there.
+
+A swamp column deeper than `fluidHeight - 3` is only that deep because the terrain blends toward a deeper neighbour, so it becomes a sea biome from the region's `seaBiomes`. When the region lists no sea biomes, the column keeps the swamp, but the swamp's surface objects and surface decorators are not placed there. Sea floor and sea surface decorators and the swamp's `seaLayers` still apply.
+
+| Summed `min` of the biome's generators | Coast behaviour |
+|---|---|
+| `0` or higher | Follows the shore band table. Coasts get beaches from `shoreBiomes` |
+| below `0` | Keeps its own biome down to `fluidHeight` plus the sum. No beach where it meets the ocean, and the biome continues under shallow water |
+
+To keep beaches on a plains-like land biome, keep its summed `min` at `0` or above.
+
+Child biomes use their own `generators`, not their parent's. A child with no generators of its own follows the shore band table. Hydrology [shore biomes](/iris/36b-river-policy#shore-biomes) along rivers, ponds, and lakes are not placed on land biomes with a negative summed `min` either.
 
 ## Add a region
 
@@ -101,7 +129,7 @@ For steep coastlines, set `shoreMinimumWidth` or adjust the terrain slope in the
 
 ## Land-only dimensions
 
-`seaBiomes` and `shoreBiomes` are optional in the schema. Leaving them empty is only safe when no column can ever land at or below `fluidHeight`. That means every biome in the region uses positive generator `min` values. The dimension `landChance` must also keep the continental noise on land. Otherwise the sea or shore role has an empty candidate list at those columns. When a declared land, sea, or shore pool loses every candidate to version content exclusions, the region is excluded from the dimension. Declare compatible alternatives or block fallbacks to keep that region available on older targets.
+`seaBiomes` and `shoreBiomes` are optional in the schema. Leave them empty for a region whose terrain stays above `fluidHeight`: every biome in the region uses positive generator `min` values, and the dimension `landChance` keeps the continental noise on land. A column in such a region that still reaches the shore band or the water line keeps its land biome. When a declared land, sea, or shore pool loses every candidate to version content exclusions, the region is excluded from the dimension. Declare compatible alternatives or block fallbacks to keep that region available on older targets.
 
 ```json
 {
@@ -139,8 +167,8 @@ For steep coastlines, set `shoreMinimumWidth` or adjust the terrain slope in the
 | Field | Type | Required | What it does |
 |-------|------|----------|--------------|
 | `landBiomes` | string[] | Yes | Candidates for columns whose height ends up above the shore band. This is the list that defines the character of the region. |
-| `seaBiomes` | string[] | No | Candidates for columns below the water line. Empty is only valid if no column in this region can ever fall below `fluidHeight`. |
-| `shoreBiomes` | string[] | No | Candidates for the vertical band around the water line. Usually beaches and stony shores. |
+| `seaBiomes` | string[] | No | Candidates for columns below the water line. When empty, those columns keep their land biome. See [Land-only dimensions](#land-only-dimensions). |
+| `shoreBiomes` | string[] | No | Candidates for the vertical band around the water line. Usually beaches and stony shores. Land biomes with a negative summed generator `min` never take a shore biome; see [Land biomes below the water line](#land-biomes-below-the-water-line). |
 | `caveBiomes` | string[] | No | Candidates for the biome used underground for layers, decorators and cave-anchored structures. Omitted or empty lists use the surface biome for biome queries and saved generation history, unless a dimension carving band selects another biome. |
 
 Packs without caves, including superflat packs, can omit `caveBiomes`. This fallback does not enable cave generation or add entries to the cave decoration and structure pools.

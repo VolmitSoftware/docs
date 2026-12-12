@@ -136,7 +136,7 @@ Confirm with `/iris world status`, which lists each loaded Iris level with its p
 
 Alias `import`. It requires the managed dimension directory to already exist on disk, then registers the world with the server.
 
-This one is **player-origin only**. The console cannot run it. On a headless server, load worlds by having them registered in `bukkit.yml` (which create already does) and restarting, or run it as a player.
+This one is **player-origin only**. The console cannot run it. On a headless server, either run it as a player or rely on the world generator registration that create already writes, and restart. Paper 26.4 keeps that registration in `config/paper-global.yml` under `world-generators`; Spigot and Paper 26.3 or older keep it in `bukkit.yml`.
 
 Modded worlds created with `/iris create` or `/iris world enable` are already injected. Teleport instead.
 

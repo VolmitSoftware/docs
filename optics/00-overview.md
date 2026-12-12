@@ -2,7 +2,7 @@
 title: "Optics Overview"
 description: "Build Optics and understand its packages, API guarantees, and integration boundaries"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-12-11T00:00:00.000Z
 tags: "optics, api"
 editor: markdown
 dateCreated: 2026-10-08T12:00:00.000Z
@@ -32,7 +32,7 @@ Build from the repository root with `./gradlew build`. `./gradlew test` runs the
 | `shape` | `Shape` and its presets, `ShapeDescriptor`, `PlaneShape`, `ShapeRaster`, `ShapeMesh`, `Outline`, `ShapeRasterCache` |
 | `animation` | `Easing`, `Clip`, `Tween`, `Track`, `Sequence`, `Loop`, `Timeline`, `Animator`, `TimeSource`, `Interpolators` |
 | `portal` | `PortalDefinition`, `PortalBuilder`, `PortalLink`, `PortalRegistry`, `PortalDirectory`, `PortalCrossing`, `PortalTracks` |
-| `aperture` | Cell apertures, `ApertureDescriptor`, `AperturePolygon`, `SizeRatio`, `Endpoint`, `EndpointDirectory`, observer geometry and boundary samples |
+| `aperture` | Cell apertures, `ApertureDescriptor`, `AperturePolygon`, `ApertureCoating`, `SizeRatio`, `Endpoint`, `EndpointDirectory`, observer geometry and boundary samples |
 | `crossing` | `PlaneCrossing`, `Pose`, `PoseTransform`, `ArrivalOrientation`, `LookTransfer`, `OrientationRule`, `MomentumRule`, `ScaleRule`, `GravityFrame`, `TravellerState`, `TravellerTransform` |
 | `claim` | Block claims, claim sets, blackout shells and the world output they write to |
 | `scan`, `volume` | Cell scans, frustums, view volumes, level of detail, gaze scheduling and resample cadence |
@@ -44,6 +44,7 @@ Build from the repository root with `./gradlew build`. `./gradlew test` runs the
 | `view` | Block and section views, section caches, world change tracking and `AffineProjection` for host-sampled aperture transforms |
 | `stream` | The ClientView stream protocol: handshake, sessions, codecs, plates, bricks, entity frames and environment state |
 | `client` | Client-side cell rules, sweeps, mesh plans and light sampling |
+| `render` | Client renderer detection and render path choice, `ViewResolution`, `ViewStyle` and `CaptureClock` for [view styles](/optics/10-clientview-and-client-geometry#view-styles), frame counters and projection tables |
 | `spi` | `OpticsScheduler`, `OpticsMetrics`, `ScaleAccess` and `GravityAccess`, the hooks a host implements |
 
 Packages under `internal` are implementation detail and are not API.

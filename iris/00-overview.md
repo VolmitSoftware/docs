@@ -34,12 +34,12 @@ One plugin jar covers the Bukkit family. Each mod loader has its own jar for eac
 
 | Platform | Artifact | Minecraft | What is different |
 |---|---|---|---|
-| Paper / Purpur / Leaf / Canvas | plugin jar | 26.1.2 – 26.3 | Nothing. This is the reference plugin target |
-| Spigot / CraftBukkit | plugin jar | 26.1.2 – 26.3 | Managed `iris:*` creation and generation. Exact vanilla-slot `/iris replace` is unavailable |
-| Folia | plugin jar | 26.1.2 – 26.3 | `/iris create` creates managed worlds without a restart. See [01 - Installation & Platforms](/iris/01-installation-platforms) and [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle) |
-| Fabric | mod jar | 1.21.1, 26.1.2, 26.2, 26.3 | Server worldgen plus an optional client HUD. Requires Fabric Loader 0.20.1+ |
-| Forge | mod jar | 1.21.1, 26.1.2, 26.2, 26.3 | Same. Forge 52.x, 64.x, 65.x or 66.x, matching the Minecraft version |
-| NeoForge | mod jar | 1.21.1, 26.1.2, 26.2, 26.3 | Same. NeoForge 21.1.x, 26.1.2.x, 26.2.0.x, or 26.3.0.65-beta or newer |
+| Paper / Purpur / Leaf / Canvas | plugin jar | 26.1.2 – 26.4 | Nothing. This is the reference plugin target |
+| Spigot / CraftBukkit | plugin jar | 26.1.2 – 26.4 | Managed `iris:*` creation and generation. Exact vanilla-slot `/iris replace` is unavailable |
+| Folia | plugin jar | 26.1.2 – 26.3 | Folia has no 26.4 build yet; the same jar covers it once one exists. `/iris create` creates managed worlds without a restart. See [01 - Installation & Platforms](/iris/01-installation-platforms) and [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle) |
+| Fabric | mod jar | 1.21.1, 26.1.2, 26.2, 26.3, 26.4 | Server worldgen plus an optional client HUD. Requires Fabric Loader 0.20.1+ |
+| Forge | mod jar | 1.21.1, 26.1.2, 26.2, 26.3, 26.4 | Same. Forge 52.x, 64.x, 65.x, 66.x or 67.x, matching the Minecraft version |
+| NeoForge | mod jar | 1.21.1, 26.1.2, 26.2, 26.3, 26.4 | Same. NeoForge 21.1.x, 26.1.2.x, 26.2.0.x, 26.3.0.65-beta or newer, or 26.4.0.4-beta or newer |
 
 Use `/iris`, `/ir`, or `/irs`. Most commands require `iris.all`; survival tree felling uses `iris.treefeller`.
 

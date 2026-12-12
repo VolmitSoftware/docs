@@ -24,15 +24,15 @@ While Iris is still installed:
 
 1. Stop pregeneration with `/iris pregen stop` and close Studio with `/iris studio close`. Players with an open Jigsaw Studio run `/iris jigsaw close`.
 2. Run `/iris datapack list` and write down the id of each installed datapack. You delete those folders later.
-3. Remove each Iris world. `/iris worlds` lists the loaded ones by their Bukkit names, such as `world_iris_example_world`. Every `bukkit.yml` entry with an `Iris` generator names a registered one, loaded or not.
+3. Remove each Iris world. `/iris worlds` lists the loaded ones by their Bukkit names, such as `world_iris_example_world`. Every world generator entry with an `Iris` generator names a registered one, loaded or not. On Paper 26.4 these entries are under `world-generators` in `config/paper-global.yml`; on Spigot and Paper 26.3 or older they are under `worlds` in `bukkit.yml`.
 
    ```none
    /iris remove example_world
    ```
 
-   `/iris remove` accepts the plain name, `iris:example_world`, or the Bukkit name. It moves players out, unloads the world, deletes its folder, and removes its entries from `bukkit.yml`, the Iris world registry, and Multiverse-Core. Wait for each result before removing the next world. `DELETE_QUEUED` means the folder is deleted at the next startup; delete it by hand in the next procedure instead.
+   `/iris remove` accepts the plain name, `iris:example_world`, or the Bukkit name. It moves players out, unloads the world, deletes its folder, and removes its entries from the world generator registration (`paper-global.yml` or `bukkit.yml`), the Iris world registry, and Multiverse-Core. Wait for each result before removing the next world. `DELETE_QUEUED` means the folder is deleted at the next startup; delete it by hand in the next procedure instead.
 4. If `/iris worlds` lists your main world, `<level-name>_nether`, or `<level-name>_the_end` as an Iris world, `/iris replace` made Iris its generator. `/iris remove` refuses these worlds. Handle them after you stop the server; see [Main world, Nether, and End](#main-world-nether-and-end).
-5. In `plugins/Iris/iris.json`, set `autoConfiguration.configureSpigotTimeoutTime` and `autoConfiguration.configurePaperWatchdogDelay` to `false`, then restart once with Iris installed. Iris restores its recorded original timeout values from `plugins/Iris/server-timeouts.json`, preserving any timeout you changed after Iris's adjustment. Wait for startup to finish and check the console for restoration errors before deleting the data folder. The restored values apply at the following startup. If no original is recorded, set your intended values yourself: `settings.timeout-time` in `spigot.yml` is in seconds, and `watchdog.early-warning-delay` in `config/paper-global.yml` is in milliseconds. Custom launch paths are described in [Configuration](/iris/03-configuration#autoconfiguration).
+5. In `plugins/Iris/iris.json`, set `autoConfiguration.configureSpigotTimeoutTime` and `autoConfiguration.configurePaperWatchdogDelay` to `false`, then restart once with Iris installed. Iris restores its recorded original timeout values from `plugins/Iris/server-timeouts.json`, preserving any timeout you changed after Iris's adjustment. Wait for startup to finish and check the console for restoration errors before deleting the data folder. The restored values apply at the following startup. If no original is recorded, set your intended values yourself: the watchdog timeout is in seconds (`settings.timeout-time` in `spigot.yml`, or `watchdog.timeout-seconds` in `config/paper-global.yml` on Paper 26.4), and `watchdog.early-warning-delay` in `config/paper-global.yml` is in milliseconds. Custom launch paths are described in [Configuration](/iris/03-configuration#autoconfiguration).
 
 ### Remove the plugin and its files
 
@@ -40,13 +40,21 @@ While Iris is still installed:
 2. Delete the Iris jar from `plugins/`.
 3. Remove every `-javaagent` option that points to Iris's `agent.jar`, including absolute paths. Check the startup script, hosting panel's Java options, service configuration, Java argument files, `JAVA_TOOL_OPTIONS`, and `JDK_JAVA_OPTIONS`. The JVM does not start while an agent option names a missing file. Also remove options you added only for Iris, such as `-XX:+EnableDynamicAgentLoading`, `--enable-native-access=ALL-UNNAMED`, `-Diris.durability`, and `-Diris.strictContent`.
 4. Delete the files and folders in the table below.
-5. In `bukkit.yml`, delete each entry under `worlds:` whose `generator` is `Iris` or starts with `Iris:`:
+5. Delete each world generator entry whose `generator` is `Iris` or starts with `Iris:`. On Spigot and Paper 26.3 or older, these are under `worlds:` in `bukkit.yml`:
 
    ```yaml
    worlds:
      world_iris_example_world:
        generator: Iris:overworld
        seed: 1337
+   ```
+
+   On Paper 26.4, they are under `world-generators:` in `config/paper-global.yml`:
+
+   ```yaml
+   world-generators:
+     world_iris_example_world:
+       generator: Iris:overworld
    ```
 
 6. If Multiverse-Core is installed, remove any remaining entry whose generator starts with `Iris:`. Edit its `worlds.yml` while the server is stopped, or run `/mv remove <world>` after it starts. Worlds removed with `/iris remove` have no entry left.
@@ -69,7 +77,7 @@ While Iris is still installed:
 `/iris replace` makes Iris generate the main world, `<level-name>_nether`, or `<level-name>_the_end` in place. Their folders stay under `<level-root>/dimensions/minecraft/`. After you remove the plugin, choose one:
 
 - **Start over.** Restore the backup you made before running `/iris replace`, or delete `<level-root>` so the server creates a new world. Deleting `<level-root>` also deletes player data and everything else in that folder.
-- **Keep the terrain.** Remove the world's `bukkit.yml` entry as in step 5. Delete the `iris/` and `mantle-hydrology/` folders inside its dimension folder, such as `<level-root>/dimensions/minecraft/overworld/`. They hold Iris generation data, and a later Iris installation refuses to start while a vanilla dimension has an `iris/` folder but no `Iris` generator in `bukkit.yml`. Keep `<level-root>/datapacks/iris/`, which defines the custom biomes stored in the existing chunks and, when `general.adjustVanillaHeight` was on, the height of the vanilla dimensions. Delete its `data/iris/dimension/` folder, which defines the Iris worlds you removed.
+- **Keep the terrain.** Remove the world's generator entry as in step 5. Delete the `iris/` and `mantle-hydrology/` folders inside its dimension folder, such as `<level-root>/dimensions/minecraft/overworld/`. They hold Iris generation data, and a later Iris installation refuses to start while a vanilla dimension has an `iris/` folder but no `Iris` generator entry. Keep `<level-root>/datapacks/iris/`, which defines the custom biomes stored in the existing chunks and, when `general.adjustVanillaHeight` was on, the height of the vanilla dimensions. Delete its `data/iris/dimension/` folder, which defines the Iris worlds you removed.
 
   The server generates new chunks with vanilla terrain, so the terrain changes abruptly where new chunks meet Iris terrain.
 
@@ -105,7 +113,7 @@ While Iris is still installed:
 3. If you used `/iris world mainworld`, complete [Main world preset](#main-world-preset) before you delete `config/irisworldgen/`.
 4. Delete the files and folders in the table below.
 5. Delete external datapacks that you placed in `<level-root>/datapacks/` only for a custom Iris pack.
-6. Remove the tree feller permission node from your permissions mod: `irisworldgen:treefeller` on Fabric 26.1.2, 26.2, and 26.3, or `irisworldgen.treefeller` on Fabric 1.21.1, Forge, and NeoForge.
+6. Remove the tree feller permission node from your permissions mod: `irisworldgen:treefeller` on Fabric 26.1.2, 26.2, 26.3, and 26.4, or `irisworldgen.treefeller` on Fabric 1.21.1, Forge, and NeoForge.
 
 | Delete | Contents |
 |---|---|
@@ -154,7 +162,7 @@ Joining a multiplayer server does not copy packs, settings, or world data to the
 
 When only the jar is deleted, Iris files and world registrations stay behind:
 
-- **Bukkit-family servers.** The server generates vanilla terrain into new chunks of a main world, Nether, or End that Iris generated. Iris worlds, the `iris` datapack, and the Iris entries in `bukkit.yml` and Multiverse-Core stay in place. Complete the steps above to remove them.
+- **Bukkit-family servers.** The server generates vanilla terrain into new chunks of a main world, Nether, or End that Iris generated. Iris worlds, the `iris` datapack, and the Iris entries in `bukkit.yml` (or `paper-global.yml` on Paper 26.4) and Multiverse-Core stay in place. Complete the steps above to remove them.
 - **Fabric, Forge, and NeoForge.** Nothing creates the Iris dimensions at startup, and their folders stay in the save. A save whose main world came from `/iris world mainworld` or an `IRIS:` World Type cannot be loaded. Dimensions that `/iris replace` regenerated keep their Iris terrain; turn replacements off with Iris installed, as described above.
 
 ## Starting fresh

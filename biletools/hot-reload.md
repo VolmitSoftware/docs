@@ -44,7 +44,7 @@ Plugins retaining static state, private threads, server-internal references, or 
 
 ## Experimental native Paper loading
 
-Native runtime loading is limited to the exact Paper 26.3 build 142 runtime. Other Paper builds, forks, Spigot, and Folia do not use this path. This is an experimental capability gate, not a compatibility guarantee for every plugin on that build.
+Native runtime loading is limited to the exact Paper 26.4 build 58 runtime. Other Paper builds, forks, Spigot, and Folia do not use this path. This is an experimental capability gate, not a compatibility guarantee for every plugin on that build.
 
 The plugin author opts in through `paper-plugin.yml`:
 
