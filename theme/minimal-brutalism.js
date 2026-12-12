@@ -1656,6 +1656,9 @@
     const title = element('h1', null, 'Documentation');
     title.id = 'directory-title';
     heading.append(element('p', 'directory-eyebrow', 'Volmit Software'), title, element('p', 'directory-description', 'Installation, configuration, commands, and APIs for every Volmit project.'));
+    const sponsor = element('p', 'directory-sponsor', 'Official sponsor ');
+    sponsor.append(link('QualityNode', 'https://qualitynode.com/'));
+    heading.append(sponsor);
     intro.append(heading, link('Community support', 'https://volmitsoftware.com/discord', 'community-link'));
     const browser = element('section', 'project-browser');
     browser.setAttribute('aria-labelledby', 'projects-title');
@@ -1747,7 +1750,28 @@
     languages.append(element('strong', null, 'Languages & translations'), element('span', null, 'Messages and language settings shared across the plugins.'));
     const resources = element('div');
     resources.append(link('Source on GitHub', 'https://github.com/VolmitSoftware'), link('Contribute to the docs', '/contributing'));
-    footer.append(languages, resources);
+    const stores = element('nav', 'directory-stores');
+    stores.setAttribute('aria-label', 'Plugin stores');
+    stores.append(element('span', null, 'Download from'));
+    for (const [name, href, icon] of [
+      ['SpigotMC', 'https://www.spigotmc.org/resources/authors/volmitsoftware.81187/', 'spigotmc.svg'],
+      ['BuiltByBit', 'https://builtbybit.com/store/volmitsoftware.745/', 'builtbybit.svg'],
+      ['MCModels', 'https://mcmodels.net/vendors/248/volmitsoftware', 'mcmodels.png'],
+      ['Hangar', 'https://hangar.papermc.io/VolmitSoftware', 'hangar.svg'],
+      ['CurseForge', 'https://www.curseforge.com/members/volmitsoftware/projects', 'curseforge.svg'],
+      ['Modrinth', 'https://modrinth.com/organization/volmitsoftware', 'modrinth.svg']
+    ]) {
+      const store = link('', href);
+      const mark = element('span', 'store-icon');
+      mark.setAttribute('aria-hidden', 'true');
+      mark.style.setProperty('--store-icon', 'url("/home-assets/stores/' + icon + '")');
+      store.append(mark, name);
+      stores.append(store);
+    }
+    const hosting = element('p', 'directory-hosting', 'Official sponsor ');
+    hosting.append(link('QualityNode server hosting', 'https://qualitynode.com/'));
+    stores.append(hosting);
+    footer.append(languages, resources, stores);
     home.append(intro, browser, footer);
     main.querySelector('.v-main__wrap').append(home);
     main.classList.add('volmit-home-page');

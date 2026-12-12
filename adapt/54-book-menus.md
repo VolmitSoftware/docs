@@ -2,7 +2,7 @@
 title: "Book Menus"
 description: "Serve the Adapt resource pack so vanilla clients get book menus"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-12-09T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
@@ -131,7 +131,7 @@ Adapt reads the folder at start and whenever the pack content changes while the 
 | `pack.port` | `8164` | TCP port of the listener. `0` picks a free port at each start |
 | `pack.publicUrl` | `""` | Base address players download from, such as `http://play.example.com:8164`. Blank uses the bind address, or this machine's address when binding `0.0.0.0`. When that address is private, players connecting from the internet are not offered the pack |
 | `pack.externalUrl` | `""` | Address of a pack you host yourself. `{sha1}` is replaced with the pack hash. While set, players always download from it and the listener stays closed |
-| `pack.releaseUrl` | `"https://github.com/VolmitSoftware/Adapt/releases/download/ResourcePack/Adapt.Pack.v{version}.zip"` | Address of the published pack. `{version}` is replaced with the Adapt version. Blank always hosts the pack on this server |
+| `pack.releaseUrl` | `"https://packs.volmitsoftware.com/adapt/Adapt.Pack.v{version}.zip"` | Address of the published pack. `{version}` is replaced with the Adapt version. Blank always hosts the pack on this server |
 | `pack.promptKey` | `"adapt.pack.prompt"` | Message key of the prompt text while `pack.strongPrompt` is off. An unknown key uses `adapt.pack.prompt` |
 | `pack.export` | `true` | Writes the pack to `pack/export/` when its hash differs from the export already there |
 | `pack.merged` | `false` | Players get Adapt's files inside another pack. Adapt still builds and exports the pack, but neither serves nor offers it. See [Merged packs](#merged-packs) |
@@ -154,13 +154,13 @@ Players download the pack over HTTP, separately from the Minecraft connection. A
 This is the default. Every Adapt release publishes its stock pack at:
 
 ```none
-https://github.com/VolmitSoftware/Adapt/releases/download/ResourcePack/Adapt.Pack.v<version>.zip
+https://packs.volmitsoftware.com/adapt/Adapt.Pack.v<version>.zip
 ```
 
 A server whose pack is the stock one sends players there, so it opens no port and needs no setup. Adapt still builds its own pack, or uses a [pack zip](#pack-zip), and offers the published address only when the two are identical. The client checks the SHA-1, so a wrong or outdated file is never applied. The log shows:
 
 ```none
-Players download the Adapt pack from https://github.com/VolmitSoftware/Adapt/releases/download/ResourcePack/Adapt.Pack.v<version>.zip.
+Players download the Adapt pack from https://packs.volmitsoftware.com/adapt/Adapt.Pack.v<version>.zip.
 ```
 
 The pack differs from the published one on a server with addon skills or addon art, and on a server where a built-in skill is turned off. Such a server hosts its own pack on the built-in listener.

@@ -2,7 +2,7 @@
 title: Volmit Software
 description: Documentation for Volmit Software Minecraft plugins and developer tools
 published: true
-date: 2026-12-09T00:00:00.000Z
+date: 2026-12-10T00:00:00.000Z
 tags: index
 editor: markdown
 dateCreated: 2026-07-31T23:34:19.060Z
@@ -18,6 +18,9 @@ Installation, configuration, commands, and reference material for Volmit plugins
 [Explore the plugins](#choose-a-plugin) ·
 [Join Discord](https://volmitsoftware.com/discord) ·
 [View on GitHub](https://github.com/VolmitSoftware)
+{.text-center}
+
+Official sponsor [QualityNode](https://qualitynode.com/)
 {.text-center}
 
 ## Choose a plugin
@@ -311,3 +314,9 @@ Pick a project to open its documentation.
     </ul>
   </div>
 </div>
+
+Download from: [SpigotMC](https://www.spigotmc.org/resources/authors/volmitsoftware.81187/) · [BuiltByBit](https://builtbybit.com/store/volmitsoftware.745/) · [MCModels](https://mcmodels.net/vendors/248/volmitsoftware) · [Hangar](https://hangar.papermc.io/VolmitSoftware) · [CurseForge](https://www.curseforge.com/members/volmitsoftware/projects) · [Modrinth](https://modrinth.com/organization/volmitsoftware)
+{.text-center}
+
+Official sponsor [QualityNode server hosting](https://qualitynode.com/)
+{.text-center}
