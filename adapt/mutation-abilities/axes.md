@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Axes"
 description: "The abilities of every mutation Axes leads"
 published: true
-date: 2026-12-15T22:07:45.438Z
+date: 2026-12-15T22:15:53.865Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -13,11 +13,11 @@ Choose a partner below to see the three abilities you get when **Axes** leads a 
 
 Each ability's settings are in `adaptations/adapt/mutated/axes/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/axes/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
-## Agility
+## Agility {#agility .pt-4 .pt-md-0}
 
 Axes leading Agility makes the **Fleet Reaver**. [Swap lead to Agility](/adapt/mutation-abilities/agility#axes)
 
-[← Iron-Fisted Mason](/adapt/mutation-abilities/architect#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Reaver →](/adapt/mutation-abilities/axes#architect)
+[← Previous](/adapt/mutation-abilities/architect#unarmed "Iron-Fisted Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#architect "Stonewrought Reaver")
 
 ### Momentum Smash
 
@@ -74,11 +74,11 @@ Passive: when your axe hits a target that already carries several shred stacks f
 | `holdMillisByLevel` | `3000, 4000, 5000` | How long the top speed holds at levels 1, 2 and 3, in milliseconds. |
 | `speedAmplifier` | `1` | Speed effect amplifier that stands for Wind Up's top stage; 1 is Speed II. |
 
-## Architect
+## Architect {#architect .pt-4 .pt-md-0}
 
 Axes leading Architect makes the **Stonewrought Reaver**. [Swap lead to Architect](/adapt/mutation-abilities/architect#axes)
 
-[← Fleet Reaver](/adapt/mutation-abilities/axes#agility) · [All mutations](/adapt/mutation-abilities) · [Shielded Reaver →](/adapt/mutation-abilities/axes#blocking)
+[← Previous](/adapt/mutation-abilities/axes#agility "Fleet Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#blocking "Shielded Reaver")
 
 ### Timber Frame
 
@@ -129,11 +129,11 @@ Passive: when you fell a tree with Timberfall (sneak and break a log with an axe
 | `lengthByLevel` | `6, 9, 12` | Longest bridge in blocks at levels 1, 2 and 3. |
 | `delayTicks` | `3` | Ticks after the fell before the bridge is laid, once the logs are in. |
 
-## Blocking
+## Blocking {#blocking .pt-4 .pt-md-0}
 
 Axes leading Blocking makes the **Shielded Reaver**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#axes)
 
-[← Stonewrought Reaver](/adapt/mutation-abilities/axes#architect) · [All mutations](/adapt/mutation-abilities) · [Distilled Reaver →](/adapt/mutation-abilities/axes#brewing)
+[← Previous](/adapt/mutation-abilities/axes#architect "Stonewrought Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#brewing "Distilled Reaver")
 
 ### Axe and Board
 
@@ -185,11 +185,11 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 | `returnSpeed` | `1` | Return speed of the bouncing axe in blocks per tick. |
 | `guardCap` | `5` | Most Counter Guard stacks catches can build. |
 
-## Brewing
+## Brewing {#brewing .pt-4 .pt-md-0}
 
 Axes leading Brewing makes the **Distilled Reaver**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#axes)
 
-[← Shielded Reaver](/adapt/mutation-abilities/axes#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Reaver →](/adapt/mutation-abilities/axes#chronos)
+[← Previous](/adapt/mutation-abilities/axes#blocking "Shielded Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#chronos "Timeless Reaver")
 
 ### Flask Axe
 
@@ -240,11 +240,11 @@ Passive: your axe hits on a target carrying shred stacks from Sundering Cleave c
 | `cutPerStackByLevel` | `0.1, 0.15, 0.2` | Share of each good effect's remaining time a hit takes at levels 1, 2 and 3. |
 | `clearLevel` | `2` | Level from which a hit at full Sunder stacks clears the longest good effect. |
 
-## Chronos
+## Chronos {#chronos .pt-4 .pt-md-0}
 
 Axes leading Chronos makes the **Timeless Reaver**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#axes)
 
-[← Distilled Reaver](/adapt/mutation-abilities/axes#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Reaver →](/adapt/mutation-abilities/axes#crafting)
+[← Previous](/adapt/mutation-abilities/axes#brewing "Distilled Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#crafting "Forged Reaver")
 
 ### Hanging Moment
 
@@ -298,11 +298,11 @@ Passive: when a hit breaks your last Bark Hide stack, part of the damage left af
 | `deferByLevel` | `0.3, 0.4, 0.5` | Share of the rest of the hit deferred at levels 1, 2 and 3. |
 | `paybackPulses` | `6` | Pulses the deferred damage is paid back over. |
 
-## Crafting
+## Crafting {#crafting .pt-4 .pt-md-0}
 
 Axes leading Crafting makes the **Forged Reaver**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#axes)
 
-[← Timeless Reaver](/adapt/mutation-abilities/axes#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Reaver →](/adapt/mutation-abilities/axes#discovery)
+[← Previous](/adapt/mutation-abilities/axes#chronos "Timeless Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#discovery "Wayfaring Reaver")
 
 ### Salvage Sunder
 
@@ -352,11 +352,11 @@ Combine two axes of the same kind into one, the vanilla repair craft, and the ne
 | `extraStacksByLevel` | `1, 2, 3` | Extra Sunder stacks a marked axe can add past the cap at levels 1, 2 and 3. |
 | `durationTicks` | `120` | Ticks the extra stacks last after the last hit that added one. |
 
-## Discovery
+## Discovery {#discovery .pt-4 .pt-md-0}
 
 Axes leading Discovery makes the **Wayfaring Reaver**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#axes)
 
-[← Forged Reaver](/adapt/mutation-abilities/axes#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Reaver →](/adapt/mutation-abilities/axes#enchanting)
+[← Previous](/adapt/mutation-abilities/axes#crafting "Forged Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#enchanting "Runic Reaver")
 
 ### Clearing Sight
 
@@ -410,11 +410,11 @@ Passive: logs and leaves around you give you bonus armor, more the thicker the t
 | `reach` | `4` | Blocks around you sampled in each direction. |
 | `intervalMillis` | `2000` | Milliseconds between samples for one player. |
 
-## Enchanting
+## Enchanting {#enchanting .pt-4 .pt-md-0}
 
 Axes leading Enchanting makes the **Runic Reaver**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#axes)
 
-[← Wayfaring Reaver](/adapt/mutation-abilities/axes#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Reaver →](/adapt/mutation-abilities/axes#excavation)
+[← Previous](/adapt/mutation-abilities/axes#discovery "Wayfaring Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#excavation "Earthen Reaver")
 
 ### Borrowed Edge
 
@@ -463,11 +463,11 @@ Passive: when a Worldsplitter throw (left-click the air with an axe) would break
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `returnMillisByLevel` | `4000, 3000, 2000` | How long before the saved axe comes back at levels 1, 2 and 3, in milliseconds. |
 
-## Excavation
+## Excavation {#excavation .pt-4 .pt-md-0}
 
 Axes leading Excavation makes the **Earthen Reaver**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#axes)
 
-[← Runic Reaver](/adapt/mutation-abilities/axes#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Reaver →](/adapt/mutation-abilities/axes#golemancy)
+[← Previous](/adapt/mutation-abilities/axes#enchanting "Runic Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#golemancy "Clockwork Reaver")
 
 ### Stump Puller
 
@@ -521,11 +521,11 @@ Passive: your axe digs dirt, grass, podzol, mycelium and mud at a share of the s
 | `hasteTicks` | `20` | Ticks the Haste lasts after each dig starts. |
 | `maxHaste` | `50` | Highest Haste amplifier the speed may reach. |
 
-## Golemancy
+## Golemancy {#golemancy .pt-4 .pt-md-0}
 
 Axes leading Golemancy makes the **Clockwork Reaver**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#axes)
 
-[← Earthen Reaver](/adapt/mutation-abilities/axes#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Reaver →](/adapt/mutation-abilities/axes#herbalism)
+[← Previous](/adapt/mutation-abilities/axes#excavation "Earthen Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#herbalism "Verdant Reaver")
 
 ### Iron Echo Slam
 
@@ -578,11 +578,11 @@ Passive: each log you break with an axe gives your nearest golem some absorption
 | `golemRange` | `16` | Blocks around you the golem is found in. |
 | `holdTicks` | `1200` | Ticks the plating's ceiling lasts after the last log. |
 
-## Herbalism
+## Herbalism {#herbalism .pt-4 .pt-md-0}
 
 Axes leading Herbalism makes the **Verdant Reaver**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#axes)
 
-[← Clockwork Reaver](/adapt/mutation-abilities/axes#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Reaver →](/adapt/mutation-abilities/axes#hunter)
+[← Previous](/adapt/mutation-abilities/axes#golemancy "Clockwork Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#hunter "Feral Reaver")
 
 ### Forest Keeper
 
@@ -636,11 +636,11 @@ Left-click with an axe to pick the ripe sweet berries, cocoa pods and glow berri
 | `radius` | `3` | Cone reach in blocks without Sundering Cleave. |
 | `halfArcDegrees` | `45` | Half the cone's width in degrees without Sundering Cleave. |
 
-## Hunter
+## Hunter {#hunter .pt-4 .pt-md-0}
 
 Axes leading Hunter makes the **Feral Reaver**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#axes)
 
-[← Verdant Reaver](/adapt/mutation-abilities/axes#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Reaver →](/adapt/mutation-abilities/axes#kinetics)
+[← Previous](/adapt/mutation-abilities/axes#herbalism "Verdant Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#kinetics "Kinetic Reaver")
 
 ### Tracking Throw
 
@@ -690,11 +690,11 @@ Passive: when Sundering Cleave's arc (the side targets each axe hit also strikes
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `damageByLevel` | `1, 2, 3` | Extra damage a cleaved mob already on a trail takes at levels 1, 2 and 3. |
 
-## Kinetics
+## Kinetics {#kinetics .pt-4 .pt-md-0}
 
 Axes leading Kinetics makes the **Kinetic Reaver**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#axes)
 
-[← Feral Reaver](/adapt/mutation-abilities/axes#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Reaver →](/adapt/mutation-abilities/axes#nether)
+[← Previous](/adapt/mutation-abilities/axes#hunter "Feral Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#nether "Infernal Reaver")
 
 ### Bouncing Hatchet
 
@@ -752,11 +752,11 @@ Passive: each Bark Hide stack you carry (two hearts of absorption from breaking 
 | `capByLevel` | `0.4, 0.6, 0.8` | Most knockback resistance at levels 1, 2 and 3. |
 | `holdTicks` | `200` | Ticks the resistance holds after the last chop or hit refreshed it. |
 
-## Nether
+## Nether {#nether .pt-4 .pt-md-0}
 
 Axes leading Nether makes the **Infernal Reaver**. [Swap lead to Nether](/adapt/mutation-abilities/nether#axes)
 
-[← Kinetic Reaver](/adapt/mutation-abilities/axes#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Reaver →](/adapt/mutation-abilities/axes#pickaxes)
+[← Previous](/adapt/mutation-abilities/axes#kinetics "Kinetic Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#pickaxes "Deep Reaver")
 
 ### Stem Feller
 
@@ -811,11 +811,11 @@ Passive: while you carry Bark Hide stacks, fire and burning hurt your health dir
 | `baseCut` | `0.2` | Cut used when Ghast Ward is not registered, as a share of the hit. |
 | `maxCut` | `0.8` | Largest share of a fireball or blast the cut may take. |
 
-## Pickaxes
+## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
 Axes leading Pickaxes makes the **Deep Reaver**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#axes)
 
-[← Infernal Reaver](/adapt/mutation-abilities/axes#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Reaver →](/adapt/mutation-abilities/axes#ranged)
+[← Previous](/adapt/mutation-abilities/axes#nether "Infernal Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#ranged "Far-Sighted Reaver")
 
 ### Floor Breaker
 
@@ -868,11 +868,11 @@ Passive: when one axe hit and Sundering Cleave's arc together strike two or more
 | `stackMillis` | `8000` | Milliseconds a stack lasts after the last cleave that added one. |
 | `effectTicks` | `160` | Ticks the resistance lasts after each stack. |
 
-## Ranged
+## Ranged {#ranged .pt-4 .pt-md-0}
 
 Axes leading Ranged makes the **Far-Sighted Reaver**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#axes)
 
-[← Deep Reaver](/adapt/mutation-abilities/axes#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Reaver →](/adapt/mutation-abilities/axes#rift)
+[← Previous](/adapt/mutation-abilities/axes#pickaxes "Deep Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#rift "Rifted Reaver")
 
 ### Ranger's Hatchet
 
@@ -928,11 +928,11 @@ Passive: when your axe hits a mob or player that has Levitation, such as one cag
 | `slamSpeed` | `1.5` | Downward speed of the slam, in blocks per tick. |
 | `maxWaitTicks` | `60` | Most ticks to wait for the mob to land before the slam is dropped. |
 
-## Rift
+## Rift {#rift .pt-4 .pt-md-0}
 
 Axes leading Rift makes the **Rifted Reaver**. [Swap lead to Rift](/adapt/mutation-abilities/rift#axes)
 
-[← Far-Sighted Reaver](/adapt/mutation-abilities/axes#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Reaver →](/adapt/mutation-abilities/axes#seaborne)
+[← Previous](/adapt/mutation-abilities/axes#ranged "Far-Sighted Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#seaborne "Tidal Reaver")
 
 ### Homing Hatchet
 
@@ -983,11 +983,11 @@ Passive: when your axe hits a mob or player that is blocking with a shield, the 
 | `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `blocksByLevel` | `2, 3, 4` | Blocks the blocker is blinked back at levels 1, 2 and 3. |
 
-## Seaborne
+## Seaborne {#seaborne .pt-4 .pt-md-0}
 
 Axes leading Seaborne makes the **Tidal Reaver**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#axes)
 
-[← Rifted Reaver](/adapt/mutation-abilities/axes#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Reaver →](/adapt/mutation-abilities/axes#stealth)
+[← Previous](/adapt/mutation-abilities/axes#rift "Rifted Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#stealth "Silent Reaver")
 
 ### Tidebound Axe
 
@@ -1041,11 +1041,11 @@ Passive: each log you break with an axe while in water or rain adds absorption t
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `wardPerLogByLevel` | `1, 1.5, 2` | Ward points added per log at levels 1, 2 and 3. |
 
-## Stealth
+## Stealth {#stealth .pt-4 .pt-md-0}
 
 Axes leading Stealth makes the **Silent Reaver**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#axes)
 
-[← Tidal Reaver](/adapt/mutation-abilities/axes#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Reaver →](/adapt/mutation-abilities/axes#swords)
+[← Previous](/adapt/mutation-abilities/axes#seaborne "Tidal Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#swords "Bladed Reaver")
 
 ### Silent Hatchet
 
@@ -1098,11 +1098,11 @@ When a mob starts targeting you while you hold an axe, hit it within a moment wi
 | `meldTicks` | `60` | Ticks of Shadowmeld concealment the splinters give you. |
 | `maxTracked` | `256` | Most mobs remembered as having spotted someone at once. |
 
-## Swords
+## Swords {#swords .pt-4 .pt-md-0}
 
 Axes leading Swords makes the **Bladed Reaver**. [Swap lead to Swords](/adapt/mutation-abilities/swords#axes)
 
-[← Silent Reaver](/adapt/mutation-abilities/axes#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Reaver →](/adapt/mutation-abilities/axes#taming)
+[← Previous](/adapt/mutation-abilities/axes#stealth "Silent Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#taming "Wild Reaver")
 
 ### Red Arc
 
@@ -1154,11 +1154,11 @@ Passive: each axe hit adds a stack of attack speed, up to a cap. The stacks rese
 | `capByLevel` | `3, 4, 5` | Most stacks at levels 1, 2 and 3. |
 | `windowMillis` | `3000` | Milliseconds a stack holds after the last axe hit. |
 
-## Taming
+## Taming {#taming .pt-4 .pt-md-0}
 
 Axes leading Taming makes the **Wild Reaver**. [Swap lead to Taming](/adapt/mutation-abilities/taming#axes)
 
-[← Bladed Reaver](/adapt/mutation-abilities/axes#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Reaver →](/adapt/mutation-abilities/axes#tragoul)
+[← Previous](/adapt/mutation-abilities/axes#swords "Bladed Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#tragoul "Sanguine Reaver")
 
 ### Fetch the Hatchet
 
@@ -1217,11 +1217,11 @@ Passive: every few logs you break with an axe give your nearest pet two hearts o
 | `petRange` | `16` | Blocks around you the pet is found in. |
 | `holdTicks` | `1200` | Ticks the coat's ceiling lasts after the last stack. |
 
-## TragOul
+## TragOul {#tragoul .pt-4 .pt-md-0}
 
 Axes leading TragOul makes the **Sanguine Reaver**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#axes)
 
-[← Wild Reaver](/adapt/mutation-abilities/axes#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Reaver →](/adapt/mutation-abilities/axes#unarmed)
+[← Previous](/adapt/mutation-abilities/axes#taming "Wild Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#unarmed "Iron-Fisted Reaver")
 
 ### Blood Cleave
 
@@ -1279,11 +1279,11 @@ Passive: when a heavy hit lands on you and you carry no bones for Deathless to s
 | `absorbByLevel` | `0.3, 0.4, 0.5` | Share of the hit the spent bark takes at levels 1, 2 and 3. |
 | `heavyHit` | `6` | Damage a hit must reach to count as heavy. |
 
-## Unarmed
+## Unarmed {#unarmed .pt-4 .pt-md-0}
 
 Axes leading Unarmed makes the **Iron-Fisted Reaver**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#axes)
 
-[← Sanguine Reaver](/adapt/mutation-abilities/axes#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Bulwark →](/adapt/mutation-abilities/blocking#agility)
+[← Previous](/adapt/mutation-abilities/axes#tragoul "Sanguine Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#agility "Fleet Bulwark")
 
 ### Haft Shove
 

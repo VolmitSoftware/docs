@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Brewing"
 description: "The abilities of every mutation Brewing leads"
 published: true
-date: 2026-12-15T22:07:45.438Z
+date: 2026-12-15T22:15:53.865Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -13,11 +13,11 @@ Choose a partner below to see the three abilities you get when **Brewing** leads
 
 Each ability's settings are in `adaptations/adapt/mutated/brewing/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/brewing/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
-## Agility
+## Agility {#agility .pt-4 .pt-md-0}
 
 Brewing leading Agility makes the **Fleet Alchemist**. [Swap lead to Agility](/adapt/mutation-abilities/agility#brewing)
 
-[← Iron-Fisted Bulwark](/adapt/mutation-abilities/blocking#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Alchemist →](/adapt/mutation-abilities/brewing#architect)
+[← Previous](/adapt/mutation-abilities/blocking#unarmed "Iron-Fisted Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#architect "Stonewrought Alchemist")
 
 ### Fleetfoot Draught
 
@@ -69,11 +69,11 @@ Throw a splash potion you brewed that carries Slowness or Mining Fatigue: every 
 | `noJumpMillisByLevel` | `2000, 3000, 4000` | How long targets cannot jump at levels 1, 2 and 3, in milliseconds. |
 | `perTargetMillisByLevel` | `20000, 16000, 12000` | Time before the same target can be hobbled again, at levels 1, 2 and 3, in milliseconds. |
 
-## Architect
+## Architect {#architect .pt-4 .pt-md-0}
 
 Brewing leading Architect makes the **Stonewrought Alchemist**. [Swap lead to Architect](/adapt/mutation-abilities/architect#brewing)
 
-[← Fleet Alchemist](/adapt/mutation-abilities/brewing#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Alchemist →](/adapt/mutation-abilities/brewing#axes)
+[← Previous](/adapt/mutation-abilities/brewing#agility "Fleet Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#axes "Cleaving Alchemist")
 
 ### Seeping Splash
 
@@ -125,11 +125,11 @@ Sneak and place a block while you have Haste from a potion you brewed and drank.
 | `extraBlocksByLevel` | `4, 8, 12` | Extra blocks each fill places at levels 1, 2 and 3. |
 | `hasteSpentTicksByLevel` | `60, 40, 20` | Ticks of Haste each fill burns at levels 1, 2 and 3. |
 
-## Axes
+## Axes {#axes .pt-4 .pt-md-0}
 
 Brewing leading Axes makes the **Cleaving Alchemist**. [Swap lead to Axes](/adapt/mutation-abilities/axes#brewing)
 
-[← Stonewrought Alchemist](/adapt/mutation-abilities/brewing#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Alchemist →](/adapt/mutation-abilities/brewing#blocking)
+[← Previous](/adapt/mutation-abilities/brewing#architect "Stonewrought Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#blocking "Shielded Alchemist")
 
 ### Splitting Draught
 
@@ -182,11 +182,11 @@ Passive: every mob or player standing in a lingering potion cloud you threw, exc
 | `capShareByLevel` | `0.5, 0.75, 1` | Share of Sunder's stack cap the cloud can reach at levels 1, 2 and 3. |
 | `toughnessRatio` | `0.5` | Share of each stack's armor shred also taken from toughness. |
 
-## Blocking
+## Blocking {#blocking .pt-4 .pt-md-0}
 
 Brewing leading Blocking makes the **Shielded Alchemist**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#brewing)
 
-[← Cleaving Alchemist](/adapt/mutation-abilities/brewing#axes) · [All mutations](/adapt/mutation-abilities) · [Timeless Alchemist →](/adapt/mutation-abilities/brewing#chronos)
+[← Previous](/adapt/mutation-abilities/brewing#axes "Cleaving Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#chronos "Timeless Alchemist")
 
 ### Coated Rim
 
@@ -233,11 +233,11 @@ Passive: when an axe hit knocks down your raised shield or your shield breaks, t
 |---|---|---|
 | `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 
-## Chronos
+## Chronos {#chronos .pt-4 .pt-md-0}
 
 Brewing leading Chronos makes the **Timeless Alchemist**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#brewing)
 
-[← Shielded Alchemist](/adapt/mutation-abilities/brewing#blocking) · [All mutations](/adapt/mutation-abilities) · [Forged Alchemist →](/adapt/mutation-abilities/brewing#crafting)
+[← Previous](/adapt/mutation-abilities/brewing#blocking "Shielded Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#crafting "Forged Alchemist")
 
 ### Cellar Aging
 
@@ -287,11 +287,11 @@ Passive: when Second Chance saves you from a killing hit, the first potion you b
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `lingeringByLevel` | `1, 1.5, 2` | How many times as long the potion's effects run, at levels 1, 2 and 3. |
 
-## Crafting
+## Crafting {#crafting .pt-4 .pt-md-0}
 
 Brewing leading Crafting makes the **Forged Alchemist**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#brewing)
 
-[← Timeless Alchemist](/adapt/mutation-abilities/brewing#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Alchemist →](/adapt/mutation-abilities/brewing#discovery)
+[← Previous](/adapt/mutation-abilities/brewing#chronos "Timeless Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#discovery "Wayfaring Alchemist")
 
 ### Batch Brewing
 
@@ -338,11 +338,11 @@ Right-click the air with a brewing stand item in your main hand to open the last
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `reachByLevel` | `32, 64, 128` | Farthest your stand can be at levels 1, 2 and 3, in blocks. |
 
-## Discovery
+## Discovery {#discovery .pt-4 .pt-md-0}
 
 Brewing leading Discovery makes the **Wayfaring Alchemist**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#brewing)
 
-[← Forged Alchemist](/adapt/mutation-abilities/brewing#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Alchemist →](/adapt/mutation-abilities/brewing#enchanting)
+[← Previous](/adapt/mutation-abilities/brewing#crafting "Forged Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#enchanting "Runic Alchemist")
 
 ### Seer's Draught
 
@@ -391,11 +391,11 @@ Passive: brewing stands you placed in the Nether, deserts or badlands brew faste
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `fasterByLevel` | `0.1, 0.2, 0.3` | How much faster stands brew in hot biomes at levels 1, 2 and 3. |
 
-## Enchanting
+## Enchanting {#enchanting .pt-4 .pt-md-0}
 
 Brewing leading Enchanting makes the **Runic Alchemist**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#brewing)
 
-[← Wayfaring Alchemist](/adapt/mutation-abilities/brewing#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Alchemist →](/adapt/mutation-abilities/brewing#excavation)
+[← Previous](/adapt/mutation-abilities/brewing#discovery "Wayfaring Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#excavation "Earthen Alchemist")
 
 ### Enchanted Vials
 
@@ -444,11 +444,11 @@ Throw a splash potion you brewed that carries Healing or Regeneration onto items
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chanceByLevel` | `0.4, 0.7, 1` | Chance to wash each curse at levels 1, 2 and 3. |
 
-## Excavation
+## Excavation {#excavation .pt-4 .pt-md-0}
 
 Brewing leading Excavation makes the **Earthen Alchemist**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#brewing)
 
-[← Runic Alchemist](/adapt/mutation-abilities/brewing#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Alchemist →](/adapt/mutation-abilities/brewing#golemancy)
+[← Previous](/adapt/mutation-abilities/brewing#enchanting "Runic Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#golemancy "Clockwork Alchemist")
 
 ### Soaked Ground
 
@@ -500,11 +500,11 @@ Drink a Haste potion you brewed with a shovel in your main hand. While its Haste
 | `durabilityPerBlock` | `1` | Shovel durability each extra block costs. |
 | `fallbackBonusBlocks` | `4` | Extra blocks per dig when Tunneler is disabled. |
 
-## Golemancy
+## Golemancy {#golemancy .pt-4 .pt-md-0}
 
 Brewing leading Golemancy makes the **Clockwork Alchemist**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#brewing)
 
-[← Earthen Alchemist](/adapt/mutation-abilities/brewing#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Alchemist →](/adapt/mutation-abilities/brewing#herbalism)
+[← Previous](/adapt/mutation-abilities/brewing#excavation "Earthen Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#herbalism "Verdant Alchemist")
 
 ### Tonic Golem
 
@@ -552,11 +552,11 @@ Throw a splash potion you brewed that carries Wither or Haste at your copper gol
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `holdMillisByLevel` | `600000, 1200000, 1800000` | How long the new stage holds before weathering resumes, at levels 1, 2 and 3, in milliseconds. |
 
-## Herbalism
+## Herbalism {#herbalism .pt-4 .pt-md-0}
 
 Brewing leading Herbalism makes the **Verdant Alchemist**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#brewing)
 
-[← Clockwork Alchemist](/adapt/mutation-abilities/brewing#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Alchemist →](/adapt/mutation-abilities/brewing#hunter)
+[← Previous](/adapt/mutation-abilities/brewing#golemancy "Clockwork Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#hunter "Feral Alchemist")
 
 ### Wild Ingredients
 
@@ -605,11 +605,11 @@ Right-click a brewing stand you placed with bone meal to fuel it in place of bla
 | `brewsByLevel` | `2, 3, 4` | Brews of fuel one bone meal gives at levels 1, 2 and 3. |
 | `fullFuel` | `20` | Most fuel a stand holds, in brews, as a full blaze powder load. |
 
-## Hunter
+## Hunter {#hunter .pt-4 .pt-md-0}
 
 Brewing leading Hunter makes the **Feral Alchemist**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#brewing)
 
-[← Verdant Alchemist](/adapt/mutation-abilities/brewing#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Alchemist →](/adapt/mutation-abilities/brewing#kinetics)
+[← Previous](/adapt/mutation-abilities/brewing#herbalism "Verdant Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#kinetics "Kinetic Alchemist")
 
 ### Scent Brew
 
@@ -661,11 +661,11 @@ Passive: Regeneration and Resistance that your abilities give you the moment you
 | `longerByLevel` | `0.25, 0.4, 0.6` | How much longer the buffs last at levels 1, 2 and 3. |
 | `windowMillis` | `150` | How soon after a hit a buff counts as Hunter's, in milliseconds. |
 
-## Kinetics
+## Kinetics {#kinetics .pt-4 .pt-md-0}
 
 Brewing leading Kinetics makes the **Kinetic Alchemist**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#brewing)
 
-[← Feral Alchemist](/adapt/mutation-abilities/brewing#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Alchemist →](/adapt/mutation-abilities/brewing#nether)
+[← Previous](/adapt/mutation-abilities/brewing#hunter "Feral Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#nether "Infernal Alchemist")
 
 ### Concussion Flask
 
@@ -716,11 +716,11 @@ Drink a potion you brewed with a mace or spear in your main hand to resist knock
 | `braceMillisByLevel` | `10000, 15000, 20000` | How long the brace lasts at levels 1, 2 and 3, in milliseconds. |
 | `fallbackResistance` | `0.6` | Knockback resistance when Heavy Frame is disabled. |
 
-## Nether
+## Nether {#nether .pt-4 .pt-md-0}
 
 Brewing leading Nether makes the **Infernal Alchemist**. [Swap lead to Nether](/adapt/mutation-abilities/nether#brewing)
 
-[← Kinetic Alchemist](/adapt/mutation-abilities/brewing#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Alchemist →](/adapt/mutation-abilities/brewing#pickaxes)
+[← Previous](/adapt/mutation-abilities/brewing#kinetics "Kinetic Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#pickaxes "Deep Alchemist")
 
 ### Soulfire Distillery
 
@@ -771,11 +771,11 @@ Drink a potion you brewed while you are on fire to put the fire out at once. The
 | `burnSecondsPerRegenSecondByLevel` | `2, 1.5, 1` | Seconds of burn that make one second of Regeneration, at levels 1, 2 and 3. |
 | `maxRegenerationTicks` | `400` | Longest Regeneration one drink gives, in ticks. |
 
-## Pickaxes
+## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
 Brewing leading Pickaxes makes the **Deep Alchemist**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#brewing)
 
-[← Infernal Alchemist](/adapt/mutation-abilities/brewing#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Alchemist →](/adapt/mutation-abilities/brewing#ranged)
+[← Previous](/adapt/mutation-abilities/brewing#nether "Infernal Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#ranged "Far-Sighted Alchemist")
 
 ### Prospector's Draught
 
@@ -824,11 +824,11 @@ Passive: redstone dust from redstone ore you mine is marked as yours. When you u
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `addedMultiplierByLevel` | `1.15, 1.3, 1.5` | How many times the usual added length your own redstone gives, at levels 1, 2 and 3. |
 
-## Ranged
+## Ranged {#ranged .pt-4 .pt-md-0}
 
 Brewing leading Ranged makes the **Far-Sighted Alchemist**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#brewing)
 
-[← Deep Alchemist](/adapt/mutation-abilities/brewing#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Alchemist →](/adapt/mutation-abilities/brewing#rift)
+[← Previous](/adapt/mutation-abilities/brewing#pickaxes "Deep Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#rift "Rifted Alchemist")
 
 ### Stand Fletching
 
@@ -878,11 +878,11 @@ Passive: when Arrow Recovery gives you back an arrow from a mob or player that y
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chanceByLevel` | `0.25, 0.4, 0.6` | Chance a recovered arrow comes back tipped, at levels 1, 2 and 3. |
 
-## Rift
+## Rift {#rift .pt-4 .pt-md-0}
 
 Brewing leading Rift makes the **Rifted Alchemist**. [Swap lead to Rift](/adapt/mutation-abilities/rift#brewing)
 
-[← Far-Sighted Alchemist](/adapt/mutation-abilities/brewing#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Alchemist →](/adapt/mutation-abilities/brewing#seaborne)
+[← Previous](/adapt/mutation-abilities/brewing#ranged "Far-Sighted Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#seaborne "Tidal Alchemist")
 
 ### Bottled Blink
 
@@ -932,11 +932,11 @@ Passive: Rift Resistance, the hidden Resistance you get after a Phase Step blink
 | `multiplierByLevel` | `2, 3, 4` | How many times as long Rift Resistance lasts at levels 1, 2 and 3. |
 | `longestTicks` | `600` | Longest Rift Resistance can be stretched to, in ticks. |
 
-## Seaborne
+## Seaborne {#seaborne .pt-4 .pt-md-0}
 
 Brewing leading Seaborne makes the **Tidal Alchemist**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#brewing)
 
-[← Rifted Alchemist](/adapt/mutation-abilities/brewing#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Alchemist →](/adapt/mutation-abilities/brewing#stealth)
+[← Previous](/adapt/mutation-abilities/brewing#rift "Rifted Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#stealth "Silent Alchemist")
 
 ### Cold Steep
 
@@ -987,11 +987,11 @@ Throw a splash potion you brewed that carries Blindness or Darkness into water. 
 | `blindMillisByLevel` | `4000, 6000, 8000` | How long the ink blinds at levels 1, 2 and 3, in milliseconds. |
 | `splashRadius` | `4` | Radius of a plain splash the ink grows from, in blocks. |
 
-## Stealth
+## Stealth {#stealth .pt-4 .pt-md-0}
 
 Brewing leading Stealth makes the **Silent Alchemist**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#brewing)
 
-[← Tidal Alchemist](/adapt/mutation-abilities/brewing#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Alchemist →](/adapt/mutation-abilities/brewing#swords)
+[← Previous](/adapt/mutation-abilities/brewing#seaborne "Tidal Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#swords "Bladed Alchemist")
 
 ### Veil Cloud
 
@@ -1040,11 +1040,11 @@ Passive: when a brew finishes in a brewing stand you placed in the dark, the ext
 | `bonusByLevel` | `0.2, 0.35, 0.5` | Extra share of Lingering Brew's added length at levels 1, 2 and 3. |
 | `darkLight` | `4` | Highest light level that counts as darkness. |
 
-## Swords
+## Swords {#swords .pt-4 .pt-md-0}
 
 Brewing leading Swords makes the **Bladed Alchemist**. [Swap lead to Swords](/adapt/mutation-abilities/swords#brewing)
 
-[← Silent Alchemist](/adapt/mutation-abilities/brewing#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Alchemist →](/adapt/mutation-abilities/brewing#taming)
+[← Previous](/adapt/mutation-abilities/brewing#stealth "Silent Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#taming "Wild Alchemist")
 
 ### Cutting Splash
 
@@ -1097,11 +1097,11 @@ Kill a mob or player with a sword in your main hand to add time to every effect 
 | `extraTicksByLevel` | `60, 100, 160` | Ticks added to each of your brewed effects per sword kill, at levels 1, 2 and 3. |
 | `longestTicks` | `12000` | Longest an effect can be stretched to, in ticks. |
 
-## Taming
+## Taming {#taming .pt-4 .pt-md-0}
 
 Brewing leading Taming makes the **Wild Alchemist**. [Swap lead to Taming](/adapt/mutation-abilities/taming#brewing)
 
-[← Bladed Alchemist](/adapt/mutation-abilities/brewing#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Alchemist →](/adapt/mutation-abilities/brewing#tragoul)
+[← Previous](/adapt/mutation-abilities/brewing#swords "Bladed Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#tragoul "Sanguine Alchemist")
 
 ### Pet Tonic
 
@@ -1151,11 +1151,11 @@ Passive: when Blood Bond saves one of your pets from a killing hit, a Healing or
 | `healByLevel` | `4, 8, 12` | Health the potion gives the saved pet at levels 1, 2 and 3. |
 | `perPetMillisByLevel` | `180000, 120000, 60000` | Time before the same pet can be dosed again, at levels 1, 2 and 3, in milliseconds. |
 
-## TragOul
+## TragOul {#tragoul .pt-4 .pt-md-0}
 
 Brewing leading TragOul makes the **Sanguine Alchemist**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#brewing)
 
-[← Wild Alchemist](/adapt/mutation-abilities/brewing#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Alchemist →](/adapt/mutation-abilities/brewing#unarmed)
+[← Previous](/adapt/mutation-abilities/brewing#taming "Wild Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#unarmed "Iron-Fisted Alchemist")
 
 ### Sanguine Distill
 
@@ -1205,11 +1205,11 @@ Passive: the Regeneration, Resistance, Fire Resistance, Absorption and Night Vis
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `longerByLevel` | `0.25, 0.5, 0.75` | How much longer Blood Pact's effects last at levels 1, 2 and 3. |
 
-## Unarmed
+## Unarmed {#unarmed .pt-4 .pt-md-0}
 
 Brewing leading Unarmed makes the **Iron-Fisted Alchemist**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#brewing)
 
-[← Sanguine Alchemist](/adapt/mutation-abilities/brewing#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Timekeeper →](/adapt/mutation-abilities/chronos#agility)
+[← Previous](/adapt/mutation-abilities/brewing#tragoul "Sanguine Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/chronos#agility "Fleet Timekeeper")
 
 ### Knuckle Tonic
 

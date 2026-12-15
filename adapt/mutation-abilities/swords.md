@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Swords"
 description: "The abilities of every mutation Swords leads"
 published: true
-date: 2026-12-15T22:07:45.438Z
+date: 2026-12-15T22:15:53.865Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -13,11 +13,11 @@ Choose a partner below to see the three abilities you get when **Swords** leads 
 
 Each ability's settings are in `adaptations/adapt/mutated/swords/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/swords/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
-## Agility
+## Agility {#agility .pt-4 .pt-md-0}
 
 Swords leading Agility makes the **Fleet Duelist**. [Swap lead to Agility](/adapt/mutation-abilities/agility#swords)
 
-[← Iron-Fisted Shade](/adapt/mutation-abilities/stealth#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Duelist →](/adapt/mutation-abilities/swords#architect)
+[← Previous](/adapt/mutation-abilities/stealth#unarmed "Iron-Fisted Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#architect "Stonewrought Duelist")
 
 ### Sky Duel
 
@@ -66,11 +66,11 @@ Passive: while you fight with a sword in a Duelist's Verdict duel (exactly one h
 | `maxArmorByLevel` | `2, 3, 4` | Most Armor-Up armor held through a duel, at levels 1, 2 and 3. |
 | `checkTicks` | `10` | Ticks between checks that top the held armor up and see whether the duel ended. |
 
-## Architect
+## Architect {#architect .pt-4 .pt-md-0}
 
 Swords leading Architect makes the **Stonewrought Duelist**. [Swap lead to Architect](/adapt/mutation-abilities/architect#swords)
 
-[← Fleet Duelist](/adapt/mutation-abilities/swords#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Duelist →](/adapt/mutation-abilities/swords#axes)
+[← Previous](/adapt/mutation-abilities/swords#agility "Fleet Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#axes "Cleaving Duelist")
 
 ### Clearing Cut
 
@@ -123,11 +123,11 @@ Sneak and right-click the air with a sword while you carry a stonecutter to do W
 | `durabilityCost` | `15` | Sword durability one sharpening costs; Whetstone Ritual's default cost. |
 | `ritualCooldownMillis` | `60000` | Time before the next sharpening of any kind, in milliseconds; Whetstone Ritual's default delay. |
 
-## Axes
+## Axes {#axes .pt-4 .pt-md-0}
 
 Swords leading Axes makes the **Cleaving Duelist**. [Swap lead to Axes](/adapt/mutation-abilities/axes#swords)
 
-[← Stonewrought Duelist](/adapt/mutation-abilities/swords#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Duelist →](/adapt/mutation-abilities/swords#blocking)
+[← Previous](/adapt/mutation-abilities/swords#architect "Stonewrought Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#blocking "Shielded Duelist")
 
 ### Guardbreaker
 
@@ -175,11 +175,11 @@ Passive: each kill with a sword hit adds a stack of Bark Hide (two hearts of abs
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `maxStacksByLevel` | `2, 3, 4` | Most Bark Hide stacks sword kills build, at levels 1, 2 and 3; Bark Hide's own cap still holds. |
 
-## Blocking
+## Blocking {#blocking .pt-4 .pt-md-0}
 
 Swords leading Blocking makes the **Shielded Duelist**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#swords)
 
-[← Cleaving Duelist](/adapt/mutation-abilities/swords#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Duelist →](/adapt/mutation-abilities/swords#brewing)
+[← Previous](/adapt/mutation-abilities/swords#axes "Cleaving Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#brewing "Distilled Duelist")
 
 ### Deflecting Edge
 
@@ -236,11 +236,11 @@ Passive: when your sword hit kills a mob or player while you hold a shield in yo
 | `repairByLevel` | `5, 10, 15` | Shield durability repaired per kill at levels 1, 2 and 3. |
 | `cooldownCutMillisByLevel` | `1000, 2000, 3000` | Shield cooldown taken off per kill at levels 1, 2 and 3, in milliseconds. |
 
-## Brewing
+## Brewing {#brewing .pt-4 .pt-md-0}
 
 Swords leading Brewing makes the **Distilled Duelist**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#swords)
 
-[← Shielded Duelist](/adapt/mutation-abilities/swords#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Duelist →](/adapt/mutation-abilities/swords#chronos)
+[← Previous](/adapt/mutation-abilities/swords#blocking "Shielded Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#chronos "Timeless Duelist")
 
 ### Coated Edge
 
@@ -291,11 +291,11 @@ Passive: each Machete swing (left-click with a sword, which cuts plants in front
 | `chanceByLevel` | `0.05, 0.1, 0.15` | Chance per cut plant to turn up an ingredient at levels 1, 2 and 3. |
 | `maxPlantsPerSwing` | `8` | Most cobwebs, canes and stems one swing cuts. |
 
-## Chronos
+## Chronos {#chronos .pt-4 .pt-md-0}
 
 Swords leading Chronos makes the **Timeless Duelist**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#swords)
 
-[← Distilled Duelist](/adapt/mutation-abilities/swords#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Duelist →](/adapt/mutation-abilities/swords#crafting)
+[← Previous](/adapt/mutation-abilities/swords#brewing "Distilled Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#crafting "Forged Duelist")
 
 ### Stolen Second
 
@@ -350,11 +350,11 @@ Passive: in a duel (exactly one hostile mob or player near you, with Duelist's V
 | `weakerPerRepeatByLevel` | `0.1, 0.15, 0.2` | How much weaker each repeat of the same attack is, at levels 1, 2 and 3. |
 | `maxRepeats` | `3` | Most repeats that add up; later repeats stay at this many. |
 
-## Crafting
+## Crafting {#crafting .pt-4 .pt-md-0}
 
 Swords leading Crafting makes the **Forged Duelist**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#swords)
 
-[← Timeless Duelist](/adapt/mutation-abilities/swords#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Duelist →](/adapt/mutation-abilities/swords#discovery)
+[← Previous](/adapt/mutation-abilities/swords#chronos "Timeless Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#discovery "Wayfaring Duelist")
 
 ### Strip the Fallen
 
@@ -402,11 +402,11 @@ Passive: when your sword kills a skeleton, zombie or creeper that was already at
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chanceByLevel` | `0.05, 0.1, 0.15` | Chance an Executioner's Edge kill drops the head, at levels 1, 2 and 3. |
 
-## Discovery
+## Discovery {#discovery .pt-4 .pt-md-0}
 
 Swords leading Discovery makes the **Wayfaring Duelist**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#swords)
 
-[← Forged Duelist](/adapt/mutation-abilities/swords#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Duelist →](/adapt/mutation-abilities/swords#enchanting)
+[← Previous](/adapt/mutation-abilities/swords#crafting "Forged Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#enchanting "Runic Duelist")
 
 ### Storied Blade
 
@@ -456,11 +456,11 @@ Passive: in a duel (exactly one hostile mob or player near you, with Duelist's V
 | `pierceByLevel` | `0.1, 0.15, 0.2` | Share of the foe's armor ignored once pierced, at levels 1, 2 and 3. |
 | `resetMillis` | `5000` | Milliseconds without a hit after which the hit count starts over. |
 
-## Enchanting
+## Enchanting {#enchanting .pt-4 .pt-md-0}
 
 Swords leading Enchanting makes the **Runic Duelist**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#swords)
 
-[← Wayfaring Duelist](/adapt/mutation-abilities/swords#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Duelist →](/adapt/mutation-abilities/swords#excavation)
+[← Previous](/adapt/mutation-abilities/swords#discovery "Wayfaring Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#excavation "Earthen Duelist")
 
 ### Stolen Runes
 
@@ -513,11 +513,11 @@ Passive: when your Tempest Flow stacks (attack speed built by sword hits) lapse 
 | `chargeThreshold` | `120` | Charge needed to raise one enchantment a level; match Echo of Knowledge. |
 | `flowWindowMillis` | `4500` | Milliseconds a flow run lasts after the last hit; match Tempest Flow's window. |
 
-## Excavation
+## Excavation {#excavation .pt-4 .pt-md-0}
 
 Swords leading Excavation makes the **Earthen Duelist**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#swords)
 
-[← Runic Duelist](/adapt/mutation-abilities/swords#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Duelist →](/adapt/mutation-abilities/swords#golemancy)
+[← Previous](/adapt/mutation-abilities/swords#enchanting "Runic Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#golemancy "Clockwork Duelist")
 
 ### Trench Machete
 
@@ -569,11 +569,11 @@ Passive: your riposte (the next sword hit after a hit lands on your raised shiel
 | `slowMillisByLevel` | `1000, 2000, 3000` | How long the attacker is slowed at levels 1, 2 and 3, in milliseconds. |
 | `slowAmplifier` | `1` | Slowness amplifier; 0 is Slowness I. |
 
-## Golemancy
+## Golemancy {#golemancy .pt-4 .pt-md-0}
 
 Swords leading Golemancy makes the **Clockwork Duelist**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#swords)
 
-[← Earthen Duelist](/adapt/mutation-abilities/swords#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Duelist →](/adapt/mutation-abilities/swords#herbalism)
+[← Previous](/adapt/mutation-abilities/swords#excavation "Earthen Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#herbalism "Verdant Duelist")
 
 ### Second Duel
 
@@ -624,11 +624,11 @@ Passive: when your Lunge Strike (a sword hit while sprinting, which pushes you f
 | `maxGolems` | `3` | Most golems that strike with one lunge. |
 | `fallbackAttack` | `7` | Attack damage for a golem with no attack attribute. |
 
-## Herbalism
+## Herbalism {#herbalism .pt-4 .pt-md-0}
 
 Swords leading Herbalism makes the **Verdant Duelist**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#swords)
 
-[← Clockwork Duelist](/adapt/mutation-abilities/swords#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Duelist →](/adapt/mutation-abilities/swords#hunter)
+[← Previous](/adapt/mutation-abilities/swords#golemancy "Clockwork Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#hunter "Feral Duelist")
 
 ### Reaping Machete
 
@@ -678,11 +678,11 @@ Passive: a sword kill on a mob standing on grass or farmland makes the crops aro
 | `radiusByLevel` | `3, 4, 5` | Radius around the body in which crops grow, in blocks, at levels 1, 2 and 3. |
 | `maxCrops` | `48` | Most crops one kill grows. |
 
-## Hunter
+## Hunter {#hunter .pt-4 .pt-md-0}
 
 Swords leading Hunter makes the **Feral Duelist**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#swords)
 
-[← Verdant Duelist](/adapt/mutation-abilities/swords#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Duelist →](/adapt/mutation-abilities/swords#kinetics)
+[← Previous](/adapt/mutation-abilities/swords#herbalism "Verdant Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#kinetics "Kinetic Duelist")
 
 ### Bleeding Track
 
@@ -736,11 +736,11 @@ Passive: your riposte (the next sword hit after a hit lands on your raised shiel
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `fillByLevel` | `0.5, 0.75, 1` | Share of the focus stack cap the riposte fills at levels 1, 2 and 3. |
 
-## Kinetics
+## Kinetics {#kinetics .pt-4 .pt-md-0}
 
 Swords leading Kinetics makes the **Kinetic Duelist**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#swords)
 
-[← Feral Duelist](/adapt/mutation-abilities/swords#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Duelist →](/adapt/mutation-abilities/swords#nether)
+[← Previous](/adapt/mutation-abilities/swords#hunter "Feral Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#nether "Infernal Duelist")
 
 ### Plunging Cut
 
@@ -797,11 +797,11 @@ Swing a sword (left-click) at the top of a jump to throw a gust that pushes the 
 | `apexSpeed` | `0.12` | Most vertical speed that still counts as the top of the jump. |
 | `maxPushed` | `12` | Most creatures one gust pushes. |
 
-## Nether
+## Nether {#nether .pt-4 .pt-md-0}
 
 Swords leading Nether makes the **Infernal Duelist**. [Swap lead to Nether](/adapt/mutation-abilities/nether#swords)
 
-[← Kinetic Duelist](/adapt/mutation-abilities/swords#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Duelist →](/adapt/mutation-abilities/swords#pickaxes)
+[← Previous](/adapt/mutation-abilities/swords#kinetics "Kinetic Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#pickaxes "Deep Duelist")
 
 ### Cinder Cyclone
 
@@ -856,11 +856,11 @@ Passive: a Lunge Strike (a sword hit while sprinting, which pushes you forward) 
 | `landingTicksBase` | `10` | Ticks before a short stride is set down on the far bank. |
 | `landingTicksPerBlock` | `2` | Ticks added per block of distance before the stride is set down. |
 
-## Pickaxes
+## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
 Swords leading Pickaxes makes the **Deep Duelist**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#swords)
 
-[← Infernal Duelist](/adapt/mutation-abilities/swords#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Duelist →](/adapt/mutation-abilities/swords#ranged)
+[← Previous](/adapt/mutation-abilities/swords#nether "Infernal Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#ranged "Far-Sighted Duelist")
 
 ### Stone Splitter
 
@@ -916,11 +916,11 @@ Sneak and right-click a grindstone holding a pickaxe to do Whetstone Ritual on i
 | `durabilityCost` | `15` | Pickaxe durability one sharpening costs; Whetstone Ritual's default cost. |
 | `ritualCooldownMillis` | `60000` | Time before the next sharpening of any kind, in milliseconds; Whetstone Ritual's default delay. |
 
-## Ranged
+## Ranged {#ranged .pt-4 .pt-md-0}
 
 Swords leading Ranged makes the **Far-Sighted Duelist**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#swords)
 
-[← Deep Duelist](/adapt/mutation-abilities/swords#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Duelist →](/adapt/mutation-abilities/swords#rift)
+[← Previous](/adapt/mutation-abilities/swords#pickaxes "Deep Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#rift "Rifted Duelist")
 
 ### Marked Cut
 
@@ -968,11 +968,11 @@ Passive: when your sword kills a target that was already at low health (Duelist'
 | `arrowsByLevel` | `1, 2, 3` | Most arrows one kill pulls back, at levels 1, 2 and 3. |
 | `memoryMillis` | `60000` | How long an arrow you shot counts as stuck in a creature, in milliseconds. |
 
-## Rift
+## Rift {#rift .pt-4 .pt-md-0}
 
 Swords leading Rift makes the **Rifted Duelist**. [Swap lead to Rift](/adapt/mutation-abilities/rift#swords)
 
-[← Far-Sighted Duelist](/adapt/mutation-abilities/swords#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Duelist →](/adapt/mutation-abilities/swords#seaborne)
+[← Previous](/adapt/mutation-abilities/swords#ranged "Far-Sighted Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#seaborne "Tidal Duelist")
 
 ### Rift Lunge
 
@@ -1023,11 +1023,11 @@ Passive: your riposte (the next sword hit after a hit lands on your raised shiel
 | `cooldownMillisByLevel` | `8000, 8000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `blocksBehindByLevel` | `2, 3, 4` | Blocks past the target you land at levels 1, 2 and 3. |
 
-## Seaborne
+## Seaborne {#seaborne .pt-4 .pt-md-0}
 
 Swords leading Seaborne makes the **Tidal Duelist**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#swords)
 
-[← Rifted Duelist](/adapt/mutation-abilities/swords#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Duelist →](/adapt/mutation-abilities/swords#stealth)
+[← Previous](/adapt/mutation-abilities/swords#rift "Rifted Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#stealth "Silent Duelist")
 
 ### Whirlpool Cyclone
 
@@ -1082,11 +1082,11 @@ Passive: your riposte (the next sword hit after a hit lands on your raised shiel
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `healByLevel` | `1, 2, 3` | Health restored by a wet riposte at levels 1, 2 and 3; two points make one heart. |
 
-## Stealth
+## Stealth {#stealth .pt-4 .pt-md-0}
 
 Swords leading Stealth makes the **Silent Duelist**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#swords)
 
-[← Tidal Duelist](/adapt/mutation-abilities/swords#seaborne) · [All mutations](/adapt/mutation-abilities) · [Wild Duelist →](/adapt/mutation-abilities/swords#taming)
+[← Previous](/adapt/mutation-abilities/swords#seaborne "Tidal Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#taming "Wild Duelist")
 
 ### Unseen Blade
 
@@ -1140,11 +1140,11 @@ Passive: in a duel (exactly one hostile mob or player near you), Duelist's Verdi
 | `extraThresholdByLevel` | `0.1, 0.15, 0.2` | Share of max health added to the finishing threshold at levels 1, 2 and 3. |
 | `executionThreshold` | `0.3` | Executioner's Edge's own finishing threshold as a share of max health; keep it at Duelist's Verdict's value. |
 
-## Taming
+## Taming {#taming .pt-4 .pt-md-0}
 
 Swords leading Taming makes the **Wild Duelist**. [Swap lead to Taming](/adapt/mutation-abilities/taming#swords)
 
-[← Silent Duelist](/adapt/mutation-abilities/swords#stealth) · [All mutations](/adapt/mutation-abilities) · [Sanguine Duelist →](/adapt/mutation-abilities/swords#tragoul)
+[← Previous](/adapt/mutation-abilities/swords#stealth "Silent Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#tragoul "Sanguine Duelist")
 
 ### Blood Scent
 
@@ -1195,11 +1195,11 @@ Passive: when a mob or player hits one of your pets near you, your Riposte Windo
 | `radiusByLevel` | `6, 8, 10` | Blocks from you a struck pet may be at levels 1, 2 and 3. |
 | `windowMillisByLevel` | `2000, 3000, 4000` | How long the riposte stays armed at levels 1, 2 and 3, in milliseconds. |
 
-## TragOul
+## TragOul {#tragoul .pt-4 .pt-md-0}
 
 Swords leading TragOul makes the **Sanguine Duelist**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#swords)
 
-[← Wild Duelist](/adapt/mutation-abilities/swords#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Duelist →](/adapt/mutation-abilities/swords#unarmed)
+[← Previous](/adapt/mutation-abilities/swords#taming "Wild Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#unarmed "Iron-Fisted Duelist")
 
 ### Reaping Cyclone
 
@@ -1254,11 +1254,11 @@ Passive: when Deathless spends a bone from your inventory to absorb part of a hi
 | `allStacks` | `99` | Kept stack count at or above which the stat line reads as all stacks. |
 | `flowWindowMillis` | `4500` | Milliseconds the restored stacks last without a new hit; match Tempest Flow's window. |
 
-## Unarmed
+## Unarmed {#unarmed .pt-4 .pt-md-0}
 
 Swords leading Unarmed makes the **Iron-Fisted Duelist**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#swords)
 
-[← Sanguine Duelist](/adapt/mutation-abilities/swords#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Packmaster →](/adapt/mutation-abilities/taming#agility)
+[← Previous](/adapt/mutation-abilities/swords#tragoul "Sanguine Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#agility "Fleet Packmaster")
 
 ### Pommel Strike
 

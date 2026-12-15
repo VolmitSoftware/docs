@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Taming"
 description: "The abilities of every mutation Taming leads"
 published: true
-date: 2026-12-15T22:07:45.438Z
+date: 2026-12-15T22:15:53.865Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -13,11 +13,11 @@ Choose a partner below to see the three abilities you get when **Taming** leads 
 
 Each ability's settings are in `adaptations/adapt/mutated/taming/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/taming/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
-## Agility
+## Agility {#agility .pt-4 .pt-md-0}
 
 Taming leading Agility makes the **Fleet Packmaster**. [Swap lead to Agility](/adapt/mutation-abilities/agility#taming)
 
-[← Iron-Fisted Duelist](/adapt/mutation-abilities/swords#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Packmaster →](/adapt/mutation-abilities/taming#architect)
+[← Previous](/adapt/mutation-abilities/swords#unarmed "Iron-Fisted Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#architect "Stonewrought Packmaster")
 
 ### Light Footed Pack
 
@@ -78,11 +78,11 @@ Passive: when one of your pets kills a mob, you gain Speed for a few seconds and
 | `dashStrength` | `0.9` | Forward push of the dash. |
 | `dashLift` | `0.2` | Upward lift of the dash. |
 
-## Architect
+## Architect {#architect .pt-4 .pt-md-0}
 
 Taming leading Architect makes the **Stonewrought Packmaster**. [Swap lead to Architect](/adapt/mutation-abilities/architect#taming)
 
-[← Fleet Packmaster](/adapt/mutation-abilities/taming#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Packmaster →](/adapt/mutation-abilities/taming#axes)
+[← Previous](/adapt/mutation-abilities/taming#agility "Fleet Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#axes "Cleaving Packmaster")
 
 ### Safe Footing
 
@@ -138,11 +138,11 @@ Passive: while you hold One Mind and either Skyhook or Wrecking Hand, block item
 | `tripMillis` | `15000` | Longest one trip may take before it is given up, in milliseconds. |
 | `maxTrips` | `3` | Most trips running for one player at a time. |
 
-## Axes
+## Axes {#axes .pt-4 .pt-md-0}
 
 Taming leading Axes makes the **Cleaving Packmaster**. [Swap lead to Axes](/adapt/mutation-abilities/axes#taming)
 
-[← Stonewrought Packmaster](/adapt/mutation-abilities/taming#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Packmaster →](/adapt/mutation-abilities/taming#blocking)
+[← Previous](/adapt/mutation-abilities/taming#architect "Stonewrought Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#blocking "Shielded Packmaster")
 
 ### Sundering Bite
 
@@ -195,11 +195,11 @@ Passive: when Blood Bond moves part of a hit you take onto your pets, your Bark 
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `soakByLevel` | `2, 3, 4` | Shared damage one Bark Hide stack soaks before it breaks, at levels 1, 2 and 3. |
 
-## Blocking
+## Blocking {#blocking .pt-4 .pt-md-0}
 
 Taming leading Blocking makes the **Shielded Packmaster**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#taming)
 
-[← Cleaving Packmaster](/adapt/mutation-abilities/taming#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Packmaster →](/adapt/mutation-abilities/taming#brewing)
+[← Previous](/adapt/mutation-abilities/taming#axes "Cleaving Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#brewing "Distilled Packmaster")
 
 ### Living Shields
 
@@ -251,11 +251,11 @@ Passive: when Blood Bond saves one of your pets from death, the pet is set down 
 | `distance` | `2` | How far behind you the pet is set down, in blocks. |
 | `delayTicks` | `3` | Ticks after the save the pet is moved, so it lands after Last Breath's own recall. |
 
-## Brewing
+## Brewing {#brewing .pt-4 .pt-md-0}
 
 Taming leading Brewing makes the **Distilled Packmaster**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#taming)
 
-[← Shielded Packmaster](/adapt/mutation-abilities/taming#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Packmaster →](/adapt/mutation-abilities/taming#chronos)
+[← Previous](/adapt/mutation-abilities/taming#blocking "Shielded Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#chronos "Timeless Packmaster")
 
 ### Dosed Bite
 
@@ -306,11 +306,11 @@ Passive: while you hold Blood Bond, when someone else's harmful splash potion hi
 | `cutByLevel` | `0.5, 0.75, 1` | Share of the splash's effect time taken off the pet, at levels 1, 2 and 3. |
 | `leapStrength` | `0.8` | Strength of the pet's leap. |
 
-## Chronos
+## Chronos {#chronos .pt-4 .pt-md-0}
 
 Taming leading Chronos makes the **Timeless Packmaster**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#taming)
 
-[← Distilled Packmaster](/adapt/mutation-abilities/taming#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Packmaster →](/adapt/mutation-abilities/taming#crafting)
+[← Previous](/adapt/mutation-abilities/taming#brewing "Distilled Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#crafting "Forged Packmaster")
 
 ### Pack Debt
 
@@ -361,11 +361,11 @@ Passive: while you hold Alpha, a pet that leaves your aura keeps the aura's Spee
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `lingerTicksByLevel` | `100, 200, 300` | Ticks the aura's effects linger at levels 1, 2 and 3. |
 
-## Crafting
+## Crafting {#crafting .pt-4 .pt-md-0}
 
 Taming leading Crafting makes the **Forged Packmaster**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#taming)
 
-[← Timeless Packmaster](/adapt/mutation-abilities/taming#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Packmaster →](/adapt/mutation-abilities/taming#discovery)
+[← Previous](/adapt/mutation-abilities/taming#chronos "Timeless Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#discovery "Wayfaring Packmaster")
 
 ### Saddlebag Pets
 
@@ -418,11 +418,11 @@ Passive: when a pet wearing Masterwork body armor leaps in front of a shot for y
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `durabilityByLevel` | `10, 8, 6` | Armor durability spent per shot at levels 1, 2 and 3. |
 
-## Discovery
+## Discovery {#discovery .pt-4 .pt-md-0}
 
 Taming leading Discovery makes the **Wayfaring Packmaster**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#taming)
 
-[← Forged Packmaster](/adapt/mutation-abilities/taming#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Packmaster →](/adapt/mutation-abilities/taming#enchanting)
+[← Previous](/adapt/mutation-abilities/taming#crafting "Forged Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#enchanting "Runic Packmaster")
 
 ### Pedigree Breeding
 
@@ -475,11 +475,11 @@ Passive: while you hold Explorer's Luck and ride a mount you own, any Speed effe
 | `speedCapByLevel` | `0, 1` | Highest Speed amplifier the mount gets at levels 1 and 2, 0 for Speed I; level 3 matches your reward. |
 | `holdTicks` | `40` | Ticks each refresh of the mount's Speed lasts. |
 
-## Enchanting
+## Enchanting {#enchanting .pt-4 .pt-md-0}
 
 Taming leading Enchanting makes the **Runic Packmaster**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#taming)
 
-[← Wayfaring Packmaster](/adapt/mutation-abilities/taming#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Packmaster →](/adapt/mutation-abilities/taming#excavation)
+[← Previous](/adapt/mutation-abilities/taming#discovery "Wayfaring Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#excavation "Earthen Packmaster")
 
 ### Pet Siphon
 
@@ -533,11 +533,11 @@ Passive: when a pet leaps in front of a shot for you through Blood Bond, it take
 | `cutPerLevelByLevel` | `0.02, 0.03, 0.04` | Share of the pet's damage cut per Protection level on your armor, at levels 1, 2 and 3. |
 | `maxCut` | `0.8` | Largest share of the pet's damage the Protection cuts. |
 
-## Excavation
+## Excavation {#excavation .pt-4 .pt-md-0}
 
 Taming leading Excavation makes the **Earthen Packmaster**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#taming)
 
-[← Runic Packmaster](/adapt/mutation-abilities/taming#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Packmaster →](/adapt/mutation-abilities/taming#golemancy)
+[← Previous](/adapt/mutation-abilities/taming#enchanting "Runic Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#golemancy "Clockwork Packmaster")
 
 ### Truffle Hound
 
@@ -591,11 +591,11 @@ Passive: when a pet leaps in front of a shot for you through Blood Bond, it kick
 | `clodDamageByLevel` | `2, 3, 4` | Damage of the clod at levels 1, 2 and 3. |
 | `reach` | `32` | Farthest shooter the clod reaches, in blocks. |
 
-## Golemancy
+## Golemancy {#golemancy .pt-4 .pt-md-0}
 
 Taming leading Golemancy makes the **Clockwork Packmaster**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#taming)
 
-[← Earthen Packmaster](/adapt/mutation-abilities/taming#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Packmaster →](/adapt/mutation-abilities/taming#herbalism)
+[← Previous](/adapt/mutation-abilities/taming#excavation "Earthen Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#herbalism "Verdant Packmaster")
 
 ### Pack of Iron
 
@@ -657,11 +657,11 @@ Passive: while you hold Grand Overseer, when Blood Bond saves one of your pets f
 | `healSeconds` | `10` | Seconds the mending lasts. |
 | `delayTicks` | `3` | Ticks after the save the pet is sent, so it lands after Last Breath's own recall. |
 
-## Herbalism
+## Herbalism {#herbalism .pt-4 .pt-md-0}
 
 Taming leading Herbalism makes the **Verdant Packmaster**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#taming)
 
-[← Clockwork Packmaster](/adapt/mutation-abilities/taming#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Packmaster →](/adapt/mutation-abilities/taming#hunter)
+[← Previous](/adapt/mutation-abilities/taming#golemancy "Clockwork Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#hunter "Feral Packmaster")
 
 ### Pasture Watch
 
@@ -714,11 +714,11 @@ Passive: when one of your pets near you takes a hit, it eats one crop from your 
 | `petGapMillisByLevel` | `10000, 8000, 6000` | Time before the same pet eats again, at levels 1, 2 and 3, in milliseconds. |
 | `reach` | `24` | Farthest a hurt pet can be from you to eat, in blocks. |
 
-## Hunter
+## Hunter {#hunter .pt-4 .pt-md-0}
 
 Taming leading Hunter makes the **Feral Packmaster**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#taming)
 
-[← Verdant Packmaster](/adapt/mutation-abilities/taming#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Packmaster →](/adapt/mutation-abilities/taming#kinetics)
+[← Previous](/adapt/mutation-abilities/taming#herbalism "Verdant Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#kinetics "Kinetic Packmaster")
 
 ### Hound's Quarry
 
@@ -771,11 +771,11 @@ Passive: while you hold Blood Frenzy, when Blood Bond saves one of your pets fro
 | `millisByLevel` | `6000, 8000, 10000` | How long the Adrenaline lasts at levels 1, 2 and 3, in milliseconds. |
 | `healthShare` | `0.5` | Health share the Adrenaline counts you at. |
 
-## Kinetics
+## Kinetics {#kinetics .pt-4 .pt-md-0}
 
 Taming leading Kinetics makes the **Kinetic Packmaster**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#taming)
 
-[← Feral Packmaster](/adapt/mutation-abilities/taming#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Packmaster →](/adapt/mutation-abilities/taming#nether)
+[← Previous](/adapt/mutation-abilities/taming#hunter "Feral Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#nether "Infernal Packmaster")
 
 ### Bouncing Pack
 
@@ -833,11 +833,11 @@ Passive: while you hold Blood Bond, a shot that no pet leapt in front of gets a 
 | `dashStrength` | `1.4` | Strength of the pet's dash toward you. |
 | `gapMillis` | `1000` | Time between two far intercepts, in milliseconds. |
 
-## Nether
+## Nether {#nether .pt-4 .pt-md-0}
 
 Taming leading Nether makes the **Infernal Packmaster**. [Swap lead to Nether](/adapt/mutation-abilities/nether#taming)
 
-[← Kinetic Packmaster](/adapt/mutation-abilities/taming#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Packmaster →](/adapt/mutation-abilities/taming#pickaxes)
+[← Previous](/adapt/mutation-abilities/taming#kinetics "Kinetic Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#pickaxes "Deep Packmaster")
 
 ### Hoglin Tamer
 
@@ -893,11 +893,11 @@ Passive: wither skeletons your pets kill drop part of Wither King's harvest: ext
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `shareByLevel` | `0.5, 0.75, 1` | Share of your Wither Harvest bonus bones, coal and skull chance at levels 1, 2 and 3. |
 
-## Pickaxes
+## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
 Taming leading Pickaxes makes the **Deep Packmaster**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#taming)
 
-[← Infernal Packmaster](/adapt/mutation-abilities/taming#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Packmaster →](/adapt/mutation-abilities/taming#ranged)
+[← Previous](/adapt/mutation-abilities/taming#nether "Infernal Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#ranged "Far-Sighted Packmaster")
 
 ### Stonebacked Pets
 
@@ -957,11 +957,11 @@ Passive: when one of your pets kills a mob deep underground, you gain a stack, a
 | `effectTicks` | `100` | Ticks the Resistance lasts after each pet kill. |
 | `belowY` | `50` | Height below which a kill counts as below ground. |
 
-## Ranged
+## Ranged {#ranged .pt-4 .pt-md-0}
 
 Taming leading Ranged makes the **Far-Sighted Packmaster**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#taming)
 
-[← Deep Packmaster](/adapt/mutation-abilities/taming#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Packmaster →](/adapt/mutation-abilities/taming#rift)
+[← Previous](/adapt/mutation-abilities/taming#pickaxes "Deep Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#rift "Rifted Packmaster")
 
 ### Llama Artillery
 
@@ -1016,11 +1016,11 @@ Passive: each mob one of your pets kills charges your next arrows, and each char
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `arrowsByLevel` | `1, 2, 3` | Arrows charged by one pet kill at levels 1, 2 and 3; a new kill refills, it does not add. |
 
-## Rift
+## Rift {#rift .pt-4 .pt-md-0}
 
 Taming leading Rift makes the **Rifted Packmaster**. [Swap lead to Rift](/adapt/mutation-abilities/rift#taming)
 
-[← Far-Sighted Packmaster](/adapt/mutation-abilities/taming#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Packmaster →](/adapt/mutation-abilities/taming#seaborne)
+[← Previous](/adapt/mutation-abilities/taming#ranged "Far-Sighted Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#seaborne "Tidal Packmaster")
 
 ### Blinking Pets
 
@@ -1079,11 +1079,11 @@ Passive: when Blood Bond saves one of your pets from death, the pet is sent on t
 | `petGapMillisByLevel` | `300000, 180000, 120000` | Time before the same pet is sent home again, at levels 1, 2 and 3, in milliseconds. |
 | `delayTicks` | `3` | Ticks after the save the pet is sent, so it lands after Last Breath's own recall. |
 
-## Seaborne
+## Seaborne {#seaborne .pt-4 .pt-md-0}
 
 Taming leading Seaborne makes the **Tidal Packmaster**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#taming)
 
-[← Rifted Packmaster](/adapt/mutation-abilities/taming#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Packmaster →](/adapt/mutation-abilities/taming#stealth)
+[← Previous](/adapt/mutation-abilities/taming#rift "Rifted Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#stealth "Silent Packmaster")
 
 ### Sea Legs
 
@@ -1139,11 +1139,11 @@ Passive: when one of your pets kills a mob while the pet or the mob is in water,
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `ticksByLevel` | `100, 160, 240` | Duration of both effects at levels 1, 2 and 3, in ticks. |
 
-## Stealth
+## Stealth {#stealth .pt-4 .pt-md-0}
 
 Taming leading Stealth makes the **Silent Packmaster**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#taming)
 
-[← Tidal Packmaster](/adapt/mutation-abilities/taming#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Packmaster →](/adapt/mutation-abilities/taming#swords)
+[← Previous](/adapt/mutation-abilities/taming#seaborne "Tidal Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#swords "Bladed Packmaster")
 
 ### Flanking Pack
 
@@ -1195,11 +1195,11 @@ Passive: while you hold Phantom Decoy, when a pet leaps in front of a shot for y
 | `cloudTicksByLevel` | `40, 60, 80` | Ticks you stay hidden at levels 1, 2 and 3. |
 | `loseRadius` | `16` | Radius in which mobs hunting you lose track of you, in blocks. |
 
-## Swords
+## Swords {#swords .pt-4 .pt-md-0}
 
 Taming leading Swords makes the **Bladed Packmaster**. [Swap lead to Swords](/adapt/mutation-abilities/swords#taming)
 
-[← Silent Packmaster](/adapt/mutation-abilities/taming#stealth) · [All mutations](/adapt/mutation-abilities) · [Sanguine Packmaster →](/adapt/mutation-abilities/taming#tragoul)
+[← Previous](/adapt/mutation-abilities/taming#stealth "Silent Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#tragoul "Sanguine Packmaster")
 
 ### Blade Pack
 
@@ -1256,11 +1256,11 @@ Sneak and right-click a grindstone while holding a bone to sharpen every pet of 
 | `sharpTicks` | `12000` | How long the sharpening lasts, in ticks. |
 | `radius` | `24` | Radius around you in which pets are sharpened, in blocks. |
 
-## TragOul
+## TragOul {#tragoul .pt-4 .pt-md-0}
 
 Taming leading TragOul makes the **Sanguine Packmaster**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#taming)
 
-[← Bladed Packmaster](/adapt/mutation-abilities/taming#swords) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Packmaster →](/adapt/mutation-abilities/taming#unarmed)
+[← Previous](/adapt/mutation-abilities/taming#swords "Bladed Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#unarmed "Iron-Fisted Packmaster")
 
 ### Pack Carrion
 
@@ -1310,11 +1310,11 @@ Passive: each bite from your pets gives the target Weakness for a few seconds. F
 | `weaknessTicksByLevel` | `40, 60, 80` | Weakness ticks a bite gives at levels 1, 2 and 3. |
 | `slownessLevel` | `3` | Ability level from which bites also give Slowness. |
 
-## Unarmed
+## Unarmed {#unarmed .pt-4 .pt-md-0}
 
 Taming leading Unarmed makes the **Iron-Fisted Packmaster**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#taming)
 
-[← Sanguine Packmaster](/adapt/mutation-abilities/taming#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Bloodbinder →](/adapt/mutation-abilities/tragoul#agility)
+[← Previous](/adapt/mutation-abilities/taming#tragoul "Sanguine Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/tragoul#agility "Fleet Bloodbinder")
 
 ### Brawling Pack
 

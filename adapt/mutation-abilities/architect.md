@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Architect"
 description: "The abilities of every mutation Architect leads"
 published: true
-date: 2026-12-15T22:07:45.438Z
+date: 2026-12-15T22:15:53.865Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -13,11 +13,11 @@ Choose a partner below to see the three abilities you get when **Architect** lea
 
 Each ability's settings are in `adaptations/adapt/mutated/architect/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/architect/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
-## Agility
+## Agility {#agility .pt-4 .pt-md-0}
 
 Architect leading Agility makes the **Fleet Mason**. [Swap lead to Agility](/adapt/mutation-abilities/agility#architect)
 
-[← Iron-Fisted Runner](/adapt/mutation-abilities/agility#unarmed) · [All mutations](/adapt/mutation-abilities) · [Cleaving Mason →](/adapt/mutation-abilities/architect#axes)
+[← Previous](/adapt/mutation-abilities/agility#unarmed "Iron-Fisted Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#axes "Cleaving Mason")
 
 ### Handhold Masonry
 
@@ -74,11 +74,11 @@ Passive: during a Slipstream slide (sneak while sprinting to slide low), blocks 
 | `reach` | `3` | Blocks ahead of you the slide looks for your blocks. |
 | `slideSpeed` | `0.35` | Least ground speed in blocks per tick that counts as a slide. |
 
-## Axes
+## Axes {#axes .pt-4 .pt-md-0}
 
 Architect leading Axes makes the **Cleaving Mason**. [Swap lead to Axes](/adapt/mutation-abilities/axes#architect)
 
-[← Fleet Mason](/adapt/mutation-abilities/architect#agility) · [All mutations](/adapt/mutation-abilities) · [Shielded Mason →](/adapt/mutation-abilities/architect#blocking)
+[← Previous](/adapt/mutation-abilities/architect#agility "Fleet Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#blocking "Shielded Mason")
 
 ### Sawyer's Fill
 
@@ -127,11 +127,11 @@ Passive: every few logs you place while sneaking over open air give you a layer 
 | `absorptionPerStack` | `2` | Absorption health each stack gives. |
 | `maxStacks` | `2` | Most stacks kept at once. |
 
-## Blocking
+## Blocking {#blocking .pt-4 .pt-md-0}
 
 Architect leading Blocking makes the **Shielded Mason**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#architect)
 
-[← Cleaving Mason](/adapt/mutation-abilities/architect#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Mason →](/adapt/mutation-abilities/architect#brewing)
+[← Previous](/adapt/mutation-abilities/architect#axes "Cleaving Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#brewing "Distilled Mason")
 
 ### Mirrored Masonry
 
@@ -183,11 +183,11 @@ Passive: each hit your raised shield blocks adds a guard stack, up to a cap, and
 | `maxStacks` | `5` | Most guard stacks blocked hits build. |
 | `knockback` | `0.6` | Knockback speed the returned brick adds, in blocks per tick. |
 
-## Brewing
+## Brewing {#brewing .pt-4 .pt-md-0}
 
 Architect leading Brewing makes the **Distilled Mason**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#architect)
 
-[← Shielded Mason](/adapt/mutation-abilities/architect#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Mason →](/adapt/mutation-abilities/architect#chronos)
+[← Previous](/adapt/mutation-abilities/architect#blocking "Shielded Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#chronos "Timeless Mason")
 
 ### Tinctured Mortar
 
@@ -241,11 +241,11 @@ Passive: a brewing stand you place inside a room closed in on every side, floor 
 | `recheckMillis` | `10000` | How long a room found sealed is trusted before it is checked again, in milliseconds. |
 | `maxStands` | `256` | Most brewing stands tracked on the server. |
 
-## Chronos
+## Chronos {#chronos .pt-4 .pt-md-0}
 
 Architect leading Chronos makes the **Timeless Mason**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#architect)
 
-[← Distilled Mason](/adapt/mutation-abilities/architect#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Mason →](/adapt/mutation-abilities/architect#crafting)
+[← Previous](/adapt/mutation-abilities/architect#brewing "Distilled Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#crafting "Forged Mason")
 
 ### Build Memory
 
@@ -297,11 +297,11 @@ Passive: each Master Builder face fill (sneak while placing a block onto the sam
 | `layersByLevel` | `1, 2, 3` | Echo layers after each fill at levels 1, 2 and 3. |
 | `layerDelayMillis` | `2000` | Time between echo layers, in milliseconds. |
 
-## Crafting
+## Crafting {#crafting .pt-4 .pt-md-0}
 
 Architect leading Crafting makes the **Forged Mason**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#architect)
 
-[← Timeless Mason](/adapt/mutation-abilities/architect#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Mason →](/adapt/mutation-abilities/architect#discovery)
+[← Previous](/adapt/mutation-abilities/architect#chronos "Timeless Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#discovery "Wayfaring Mason")
 
 ### Cutting on the Fly
 
@@ -354,11 +354,11 @@ Passive: with Wrecking Hand's quick break, blocks you placed moments ago break a
 | `ageMillisByLevel` | `3600000, 21600000, 86400000` | Oldest placement refunded at levels 1, 2 and 3, in milliseconds. |
 | `eraserWindowMillis` | `60000` | Age below which Mason's Eraser handles a placement itself, in milliseconds. |
 
-## Discovery
+## Discovery {#discovery .pt-4 .pt-md-0}
 
 Architect leading Discovery makes the **Wayfaring Mason**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#architect)
 
-[← Forged Mason](/adapt/mutation-abilities/architect#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Mason →](/adapt/mutation-abilities/architect#enchanting)
+[← Previous](/adapt/mutation-abilities/architect#crafting "Forged Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#enchanting "Runic Mason")
 
 ### Built Bulwark
 
@@ -412,11 +412,11 @@ Passive: when a Brickbat (punch a mob with a block in hand to throw it) throw ki
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `extraRollsByLevel` | `0.5, 1, 1.5` | Extra loot rolls at levels 1, 2 and 3; a fraction is the chance of one more. |
 
-## Enchanting
+## Enchanting {#enchanting .pt-4 .pt-md-0}
 
 Architect leading Enchanting makes the **Runic Mason**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#architect)
 
-[← Wayfaring Mason](/adapt/mutation-abilities/architect#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Mason →](/adapt/mutation-abilities/architect#excavation)
+[← Previous](/adapt/mutation-abilities/architect#discovery "Wayfaring Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#excavation "Earthen Mason")
 
 ### Library Wing
 
@@ -466,11 +466,11 @@ Passive: with Wrecking Hand, breaking a block you placed recently with an Effici
 | `efficiencyByLevel` | `1, 2, 3` | Efficiency level the tool needs at levels 1, 2 and 3. |
 | `windowMillis` | `60000` | How long a placement can be erased this way, in milliseconds. |
 
-## Excavation
+## Excavation {#excavation .pt-4 .pt-md-0}
 
 Architect leading Excavation makes the **Earthen Mason**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#architect)
 
-[← Runic Mason](/adapt/mutation-abilities/architect#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Mason →](/adapt/mutation-abilities/architect#golemancy)
+[← Previous](/adapt/mutation-abilities/architect#enchanting "Runic Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#golemancy "Clockwork Mason")
 
 ### Ground Sourced
 
@@ -522,11 +522,11 @@ Passive: when you finish a Chalk Wand guide (Master Builder's guide only you see
 | `maxMarkers` | `48` | Most ore blocks lit by one survey. |
 | `maxGuideCells` | `96` | Most guide cells searched; longer guides are sampled evenly. |
 
-## Golemancy
+## Golemancy {#golemancy .pt-4 .pt-md-0}
 
 Architect leading Golemancy makes the **Clockwork Mason**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#architect)
 
-[← Earthen Mason](/adapt/mutation-abilities/architect#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Mason →](/adapt/mutation-abilities/architect#herbalism)
+[← Previous](/adapt/mutation-abilities/architect#excavation "Earthen Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#herbalism "Verdant Mason")
 
 ### Mason's Golem
 
@@ -578,11 +578,11 @@ Passive: when one of your golems has fallen a few blocks, or is dropping toward 
 | `holdMillisByLevel` | `10000, 15000, 20000` | How long the scaffold holds at levels 1, 2 and 3, in milliseconds. |
 | `fallBlocks` | `4` | Fall height in blocks that counts as a fall worth catching. |
 
-## Herbalism
+## Herbalism {#herbalism .pt-4 .pt-md-0}
 
 Architect leading Herbalism makes the **Verdant Mason**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#architect)
 
-[← Clockwork Mason](/adapt/mutation-abilities/architect#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Mason →](/adapt/mutation-abilities/architect#hunter)
+[← Previous](/adapt/mutation-abilities/architect#golemancy "Clockwork Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#hunter "Feral Mason")
 
 ### Garden Wand
 
@@ -629,11 +629,11 @@ Passive: plants you break drop themselves, as if cut with shears: leaves and gra
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 
-## Hunter
+## Hunter {#hunter .pt-4 .pt-md-0}
 
 Architect leading Hunter makes the **Feral Mason**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#architect)
 
-[← Verdant Mason](/adapt/mutation-abilities/architect#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Mason →](/adapt/mutation-abilities/architect#kinetics)
+[← Previous](/adapt/mutation-abilities/architect#herbalism "Verdant Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#kinetics "Kinetic Mason")
 
 ### Pitfall Scaffolds
 
@@ -686,11 +686,11 @@ Passive: with Apex Predator, each Brickbat throw (punch a mob with a block in ha
 | `decayMillis` | `6000` | How long focus lasts between hits, in milliseconds. |
 | `markTicks` | `100` | Ticks a brick-wounded mob stays marked with Blood Trail. |
 
-## Kinetics
+## Kinetics {#kinetics .pt-4 .pt-md-0}
 
 Architect leading Kinetics makes the **Kinetic Mason**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#architect)
 
-[← Feral Mason](/adapt/mutation-abilities/architect#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Mason →](/adapt/mutation-abilities/architect#nether)
+[← Previous](/adapt/mutation-abilities/architect#hunter "Feral Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#nether "Infernal Mason")
 
 ### Bounce Pad
 
@@ -742,11 +742,11 @@ Passive: for a few seconds after you land a mace smash (a mace hit while falling
 | `bracedMillisByLevel` | `20000, 30000, 40000` | How long a braced block holds at levels 1, 2 and 3, in milliseconds. |
 | `windowMillis` | `3000` | How long after a smash placed blocks are braced, in milliseconds. |
 
-## Nether
+## Nether {#nether .pt-4 .pt-md-0}
 
 Architect leading Nether makes the **Infernal Mason**. [Swap lead to Nether](/adapt/mutation-abilities/nether#architect)
 
-[← Kinetic Mason](/adapt/mutation-abilities/architect#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Mason →](/adapt/mutation-abilities/architect#pickaxes)
+[← Previous](/adapt/mutation-abilities/architect#kinetics "Kinetic Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#pickaxes "Deep Mason")
 
 ### Lava Footing
 
@@ -796,11 +796,11 @@ Passive: with Brimstone, when a ghast fireball hits you, the next few blocks you
 | `proofMillisByLevel` | `10000, 15000, 20000` | How long the blocks stay blast proof at levels 1, 2 and 3, in milliseconds. |
 | `windowMillis` | `2000` | How long after the fireball your placements count, in milliseconds. |
 
-## Pickaxes
+## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
 Architect leading Pickaxes makes the **Deep Mason**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#architect)
 
-[← Infernal Mason](/adapt/mutation-abilities/architect#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Mason →](/adapt/mutation-abilities/architect#ranged)
+[← Previous](/adapt/mutation-abilities/architect#nether "Infernal Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#ranged "Far-Sighted Mason")
 
 ### Face Carver
 
@@ -849,11 +849,11 @@ Passive: with Wrecking Hand's quick break, blocks you placed moments ago break a
 | `blocksPerMinuteByLevel` | `16, 32, 64` | Most blocks fired a minute at levels 1, 2 and 3. |
 | `windowMillis` | `60000` | How long a placement counts for the kiln, in milliseconds; keep it near Mason's Eraser's window. |
 
-## Ranged
+## Ranged {#ranged .pt-4 .pt-md-0}
 
 Architect leading Ranged makes the **Far-Sighted Mason**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#architect)
 
-[← Deep Mason](/adapt/mutation-abilities/architect#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Mason →](/adapt/mutation-abilities/architect#rift)
+[← Previous](/adapt/mutation-abilities/architect#pickaxes "Deep Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#rift "Rifted Mason")
 
 ### Masonry Bolt
 
@@ -904,11 +904,11 @@ Passive: when an arrow you shoot hits a Target block you placed, the Redstone Re
 | `reachByLevel` | `32, 64, 96` | Farthest a remote's bound block may be from you at levels 1, 2 and 3, in blocks. |
 | `remotesByLevel` | `1, 2, 3` | Most remotes one hit fires at levels 1, 2 and 3. |
 
-## Rift
+## Rift {#rift .pt-4 .pt-md-0}
 
 Architect leading Rift makes the **Rifted Mason**. [Swap lead to Rift](/adapt/mutation-abilities/rift#architect)
 
-[← Far-Sighted Mason](/adapt/mutation-abilities/architect#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Mason →](/adapt/mutation-abilities/architect#seaborne)
+[← Previous](/adapt/mutation-abilities/architect#ranged "Far-Sighted Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#seaborne "Tidal Mason")
 
 ### Far Elevator
 
@@ -956,11 +956,11 @@ Hold an ender pearl in your off hand and right-click the air with a block to pla
 | `reachByLevel` | `12, 16, 20` | Farthest a rift placement reaches at levels 1, 2 and 3, in blocks. |
 | `blocksPerPearlByLevel` | `16, 32, 64` | Blocks placed per ender pearl at levels 1, 2 and 3. |
 
-## Seaborne
+## Seaborne {#seaborne .pt-4 .pt-md-0}
 
 Architect leading Seaborne makes the **Tidal Mason**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#architect)
 
-[← Rifted Mason](/adapt/mutation-abilities/architect#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Mason →](/adapt/mutation-abilities/architect#stealth)
+[← Previous](/adapt/mutation-abilities/architect#rift "Rifted Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#stealth "Silent Mason")
 
 ### Dry Caisson
 
@@ -1012,11 +1012,11 @@ Passive: an Elevator ride (crafted blocks you jump on to go up and sneak on to g
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `waterByLevel` | `16, 24, 32` | Longest water ride that refills your air at levels 1, 2 and 3, in blocks. |
 
-## Stealth
+## Stealth {#stealth .pt-4 .pt-md-0}
 
 Architect leading Stealth makes the **Silent Mason**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#architect)
 
-[← Tidal Mason](/adapt/mutation-abilities/architect#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Mason →](/adapt/mutation-abilities/architect#swords)
+[← Previous](/adapt/mutation-abilities/architect#seaborne "Tidal Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#swords "Bladed Mason")
 
 ### Hide Wall
 
@@ -1070,11 +1070,11 @@ Passive: when a Brickbat (punch a mob with a block in hand to throw it) throw mi
 | `lureByLevel` | `6, 8, 10` | How far the noise lures hostiles at levels 1, 2 and 3, in blocks. |
 | `maxLured` | `8` | Most hostiles one throw lures. |
 
-## Swords
+## Swords {#swords .pt-4 .pt-md-0}
 
 Architect leading Swords makes the **Bladed Mason**. [Swap lead to Swords](/adapt/mutation-abilities/swords#architect)
 
-[← Silent Mason](/adapt/mutation-abilities/architect#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Mason →](/adapt/mutation-abilities/architect#taming)
+[← Previous](/adapt/mutation-abilities/architect#stealth "Silent Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#taming "Wild Mason")
 
 ### Sharp Masonry
 
@@ -1130,11 +1130,11 @@ Passive: iron bars you place hurt any hostile mob touching them and make it blee
 | `perMobMillis` | `3000` | Time before the same mob can be cut again, in milliseconds. |
 | `maxBarsChecked` | `64` | Most of your newest bars checked each round. |
 
-## Taming
+## Taming {#taming .pt-4 .pt-md-0}
 
 Architect leading Taming makes the **Wild Mason**. [Swap lead to Taming](/adapt/mutation-abilities/taming#architect)
 
-[← Bladed Mason](/adapt/mutation-abilities/architect#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Mason →](/adapt/mutation-abilities/architect#tragoul)
+[← Previous](/adapt/mutation-abilities/architect#swords "Bladed Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#tragoul "Sanguine Mason")
 
 ### Hod Carrier
 
@@ -1189,11 +1189,11 @@ Passive: while you carry a Chalk Wand with a drawn circle (a Master Builder guid
 | `diameterByLevel` | `6, 10, 16` | Widest circle that holds pets at levels 1, 2 and 3, in blocks across. |
 | `strayReach` | `12` | How far outside the circle a stray pet is still brought back, in blocks. |
 
-## TragOul
+## TragOul {#tragoul .pt-4 .pt-md-0}
 
 Architect leading TragOul makes the **Sanguine Mason**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#architect)
 
-[← Wild Mason](/adapt/mutation-abilities/architect#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Mason →](/adapt/mutation-abilities/architect#unarmed)
+[← Previous](/adapt/mutation-abilities/architect#taming "Wild Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#unarmed "Iron-Fisted Mason")
 
 ### Thorned Masonry
 
@@ -1249,11 +1249,11 @@ Passive: when a block you throw with Brickbat (punch a mob with a block in hand 
 | `sharedRatio` | `0.3` | Share of the brick's own hit each splinter carries. |
 | `radius` | `4` | Blocks around the struck creature splinters reach. |
 
-## Unarmed
+## Unarmed {#unarmed .pt-4 .pt-md-0}
 
 Architect leading Unarmed makes the **Iron-Fisted Mason**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#architect)
 
-[← Sanguine Mason](/adapt/mutation-abilities/architect#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Reaver →](/adapt/mutation-abilities/axes#agility)
+[← Previous](/adapt/mutation-abilities/architect#tragoul "Sanguine Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#agility "Fleet Reaver")
 
 ### Knuckle Eraser
 

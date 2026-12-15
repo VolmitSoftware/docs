@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Ranged"
 description: "The abilities of every mutation Ranged leads"
 published: true
-date: 2026-12-15T22:07:45.438Z
+date: 2026-12-15T22:15:53.865Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -13,11 +13,11 @@ Choose a partner below to see the three abilities you get when **Ranged** leads 
 
 Each ability's settings are in `adaptations/adapt/mutated/ranged/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/ranged/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
-## Agility
+## Agility {#agility .pt-4 .pt-md-0}
 
 Ranged leading Agility makes the **Fleet Marksman**. [Swap lead to Agility](/adapt/mutation-abilities/agility#ranged)
 
-[← Iron-Fisted Delver](/adapt/mutation-abilities/pickaxe#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Marksman →](/adapt/mutation-abilities/ranged#architect)
+[← Previous](/adapt/mutation-abilities/pickaxe#unarmed "Iron-Fisted Delver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#architect "Stonewrought Marksman")
 
 ### Air Draw
 
@@ -72,11 +72,11 @@ Passive: if you start drawing a bow while sprinting, the arrow flies faster, mor
 | `sprintSpeed` | `0.2` | Least running speed, in blocks per tick, that counts as a sprint shot. |
 | `topSpeed` | `0.4` | Running speed, in blocks per tick, that gives the full bonus, Wind Up's top speed. |
 
-## Architect
+## Architect {#architect .pt-4 .pt-md-0}
 
 Ranged leading Architect makes the **Stonewrought Marksman**. [Swap lead to Architect](/adapt/mutation-abilities/architect#ranged)
 
-[← Fleet Marksman](/adapt/mutation-abilities/ranged#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Marksman →](/adapt/mutation-abilities/ranged#axes)
+[← Previous](/adapt/mutation-abilities/ranged#agility "Fleet Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#axes "Cleaving Marksman")
 
 ### Bank Shot Walls
 
@@ -125,11 +125,11 @@ Hold ladders or scaffolding in your off hand and shoot the side of a block: a co
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `rungsByLevel` | `6, 10, 14` | Most ladders or scaffolds one arrow lays at levels 1, 2 and 3. |
 
-## Axes
+## Axes {#axes .pt-4 .pt-md-0}
 
 Ranged leading Axes makes the **Cleaving Marksman**. [Swap lead to Axes](/adapt/mutation-abilities/axes#ranged)
 
-[← Stonewrought Marksman](/adapt/mutation-abilities/ranged#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Marksman →](/adapt/mutation-abilities/ranged#blocking)
+[← Previous](/adapt/mutation-abilities/ranged#architect "Stonewrought Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#blocking "Shielded Marksman")
 
 ### Splitting Arrows
 
@@ -184,11 +184,11 @@ Passive: a fully drawn arrow that hits a log or nether stem knocks logs off the 
 | `logsByLevel` | `1, 2, 3` | Logs knocked off per arrow at levels 1, 2 and 3. |
 | `maxTrunk` | `32` | Most trunk blocks climbed to find the top. |
 
-## Blocking
+## Blocking {#blocking .pt-4 .pt-md-0}
 
 Ranged leading Blocking makes the **Shielded Marksman**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#ranged)
 
-[← Cleaving Marksman](/adapt/mutation-abilities/ranged#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Marksman →](/adapt/mutation-abilities/ranged#brewing)
+[← Previous](/adapt/mutation-abilities/ranged#axes "Cleaving Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#brewing "Distilled Marksman")
 
 ### Pavise Archer
 
@@ -241,11 +241,11 @@ Passive: when a mob or player hits you while you hold up a shield, arrows you sh
 | `turnDegreesPerTick` | `12` | Largest turn of the arrow per tick, in degrees. |
 | `seekTicks` | `60` | Ticks the arrow keeps seeking after it leaves the bow. |
 
-## Brewing
+## Brewing {#brewing .pt-4 .pt-md-0}
 
 Ranged leading Brewing makes the **Distilled Marksman**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#ranged)
 
-[← Shielded Marksman](/adapt/mutation-abilities/ranged#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Marksman →](/adapt/mutation-abilities/ranged#chronos)
+[← Previous](/adapt/mutation-abilities/ranged#blocking "Shielded Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#chronos "Timeless Marksman")
 
 ### Vial Arrow
 
@@ -298,11 +298,11 @@ Passive: when your arrow hit lifts a mob or player with Levitation, as a Snare A
 | `stretchByLevel` | `1.25, 1.5, 2` | How many times their remaining time harmful effects last after the lift, at levels 1, 2 and 3. |
 | `perTargetTicks` | `200` | Ticks before the same creature can be stretched again. |
 
-## Chronos
+## Chronos {#chronos .pt-4 .pt-md-0}
 
 Ranged leading Chronos makes the **Timeless Marksman**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#ranged)
 
-[← Distilled Marksman](/adapt/mutation-abilities/ranged#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Marksman →](/adapt/mutation-abilities/ranged#crafting)
+[← Previous](/adapt/mutation-abilities/ranged#brewing "Distilled Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#crafting "Forged Marksman")
 
 ### Replayed Shot
 
@@ -359,11 +359,11 @@ Passive: each arrow hit on a mob or player pinned by Hunter's Web (a Snare Arrow
 | `maxSlownessAmplifier` | `3` | Highest slowness amplifier the stacks build to before the root. |
 | `slownessTicks` | `60` | Ticks of slowness each stack gives at least. |
 
-## Crafting
+## Crafting {#crafting .pt-4 .pt-md-0}
 
 Ranged leading Crafting makes the **Forged Marksman**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#ranged)
 
-[← Timeless Marksman](/adapt/mutation-abilities/ranged#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Marksman →](/adapt/mutation-abilities/ranged#discovery)
+[← Previous](/adapt/mutation-abilities/ranged#chronos "Timeless Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#discovery "Wayfaring Marksman")
 
 ### Quiver Craft
 
@@ -414,11 +414,11 @@ Shoot a bow with a bundle holding plain arrows in your off hand to fire extra ar
 | `extraDamageShare` | `0.4` | Share of the shot's damage each extra arrow deals. |
 | `spreadDegrees` | `5` | Angle between the shot and each pair of extra arrows, in degrees. |
 
-## Discovery
+## Discovery {#discovery .pt-4 .pt-md-0}
 
 Ranged leading Discovery makes the **Wayfaring Marksman**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#ranged)
 
-[← Forged Marksman](/adapt/mutation-abilities/ranged#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Marksman →](/adapt/mutation-abilities/ranged#enchanting)
+[← Previous](/adapt/mutation-abilities/ranged#crafting "Forged Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#enchanting "Runic Marksman")
 
 ### Scout Arrow
 
@@ -470,11 +470,11 @@ Passive: an arrow that hits suspicious sand or suspicious gravel turns it into p
 | `cooldownMillisByLevel` | `10000, 7000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `rareChance` | `0.15` | Chance the find is one of Archaeologist's rare rewards. |
 
-## Enchanting
+## Enchanting {#enchanting .pt-4 .pt-md-0}
 
 Ranged leading Enchanting makes the **Runic Marksman**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#ranged)
 
-[← Wayfaring Marksman](/adapt/mutation-abilities/ranged#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Marksman →](/adapt/mutation-abilities/ranged#excavation)
+[← Previous](/adapt/mutation-abilities/ranged#discovery "Wayfaring Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#excavation "Earthen Marksman")
 
 ### Disenchanting Shot
 
@@ -525,11 +525,11 @@ Shoot a fully drawn arrow into an enchanting table near you to reroll its enchan
 | `lapisCost` | `1` | Lapis lazuli each reroll costs. |
 | `levelCost` | `1` | Experience levels each reroll costs. |
 
-## Excavation
+## Excavation {#excavation .pt-4 .pt-md-0}
 
 Ranged leading Excavation makes the **Earthen Marksman**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#ranged)
 
-[← Runic Marksman](/adapt/mutation-abilities/ranged#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Marksman →](/adapt/mutation-abilities/ranged#golemancy)
+[← Previous](/adapt/mutation-abilities/ranged#enchanting "Runic Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#golemancy "Clockwork Marksman")
 
 ### Digging Shot
 
@@ -581,11 +581,11 @@ Passive: when your arrow hits soft ground such as dirt, sand, gravel or mud, a c
 | `reach` | `12` | Blocks around the bounce searched for a hostile mob. |
 | `clodSpeed` | `1.2` | Speed of a clod, in blocks per tick. |
 
-## Golemancy
+## Golemancy {#golemancy .pt-4 .pt-md-0}
 
 Ranged leading Golemancy makes the **Clockwork Marksman**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#ranged)
 
-[← Earthen Marksman](/adapt/mutation-abilities/ranged#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Marksman →](/adapt/mutation-abilities/ranged#herbalism)
+[← Previous](/adapt/mutation-abilities/ranged#excavation "Earthen Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#herbalism "Verdant Marksman")
 
 ### Spotter Shot
 
@@ -639,11 +639,11 @@ Passive: when a mob or player hits one of your golems, your next arrow hit on th
 | `windowTicksByLevel` | `60, 80, 100` | Ticks after the golem is hit in which the arrow avenges it, at levels 1, 2 and 3. |
 | `doubledForce` | `0.5` | Extra damage of the avenging arrow, Force Shot's push doubled. |
 
-## Herbalism
+## Herbalism {#herbalism .pt-4 .pt-md-0}
 
 Ranged leading Herbalism makes the **Verdant Marksman**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#ranged)
 
-[← Clockwork Marksman](/adapt/mutation-abilities/ranged#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Marksman →](/adapt/mutation-abilities/ranged#hunter)
+[← Previous](/adapt/mutation-abilities/ranged#golemancy "Clockwork Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#hunter "Feral Marksman")
 
 ### Bramble Arrow
 
@@ -691,11 +691,11 @@ Passive: arrows you shoot from a bow while standing on farmland fly faster, whic
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `speedBonusByLevel` | `0.1, 0.2, 0.3` | Extra arrow speed from farmland at levels 1, 2 and 3. |
 
-## Hunter
+## Hunter {#hunter .pt-4 .pt-md-0}
 
 Ranged leading Hunter makes the **Feral Marksman**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#ranged)
 
-[← Verdant Marksman](/adapt/mutation-abilities/ranged#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Marksman →](/adapt/mutation-abilities/ranged#kinetics)
+[← Previous](/adapt/mutation-abilities/ranged#herbalism "Verdant Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#kinetics "Kinetic Marksman")
 
 ### Blood Fletching
 
@@ -752,11 +752,11 @@ Passive: repeated arrow hits on the same mob or player build stacks, and each st
 | `maxStacksByLevel` | `3, 4, 5` | Most stacks arrows build at levels 1, 2 and 3. |
 | `perStackBonus` | `0.07` | Extra damage per stack, as Predator Focus adds. |
 
-## Kinetics
+## Kinetics {#kinetics .pt-4 .pt-md-0}
 
 Ranged leading Kinetics makes the **Kinetic Marksman**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#ranged)
 
-[← Feral Marksman](/adapt/mutation-abilities/ranged#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Marksman →](/adapt/mutation-abilities/ranged#nether)
+[← Previous](/adapt/mutation-abilities/ranged#hunter "Feral Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#nether "Infernal Marksman")
 
 ### Plunging Shot
 
@@ -813,11 +813,11 @@ Passive: when your arrow hit lifts a mob or player with Levitation, as a Snare A
 | `crackTicks` | `100` | Ticks the armor stays cracked. |
 | `landingTicks` | `400` | Ticks after the lift in which a landing still counts. |
 
-## Nether
+## Nether {#nether .pt-4 .pt-md-0}
 
 Ranged leading Nether makes the **Infernal Marksman**. [Swap lead to Nether](/adapt/mutation-abilities/nether#ranged)
 
-[← Kinetic Marksman](/adapt/mutation-abilities/ranged#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Marksman →](/adapt/mutation-abilities/ranged#pickaxes)
+[← Previous](/adapt/mutation-abilities/ranged#kinetics "Kinetic Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#pickaxes "Deep Marksman")
 
 ### Skull Arrow
 
@@ -870,11 +870,11 @@ Hold a gold ingot in your off hand and shoot a piglin: the arrow deals no damage
 | `ingotsPerShot` | `1` | Gold ingots one shot hands over. |
 | `barterTicks` | `300` | Ticks the handed ingot's barter is still sent to you. |
 
-## Pickaxes
+## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
 Ranged leading Pickaxes makes the **Deep Marksman**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#ranged)
 
-[← Infernal Marksman](/adapt/mutation-abilities/ranged#nether) · [All mutations](/adapt/mutation-abilities) · [Rifted Marksman →](/adapt/mutation-abilities/ranged#rift)
+[← Previous](/adapt/mutation-abilities/ranged#nether "Infernal Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#rift "Rifted Marksman")
 
 ### Mining Arrow
 
@@ -923,11 +923,11 @@ Right-click with a bow while there are blocks above your head, such as undergrou
 | `outlineTicks` | `60` | Ticks an outline stays. |
 | `maxOutlines` | `24` | Most ore outlines one draw shows. |
 
-## Rift
+## Rift {#rift .pt-4 .pt-md-0}
 
 Ranged leading Rift makes the **Rifted Marksman**. [Swap lead to Rift](/adapt/mutation-abilities/rift#ranged)
 
-[← Deep Marksman](/adapt/mutation-abilities/ranged#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Tidal Marksman →](/adapt/mutation-abilities/ranged#seaborne)
+[← Previous](/adapt/mutation-abilities/ranged#pickaxes "Deep Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#seaborne "Tidal Marksman")
 
 ### Arrow Pearl
 
@@ -977,11 +977,11 @@ Passive: your arrows hit endermen instead of letting them teleport away. A hit e
 | `anchorTicksByLevel` | `60, 80, 100` | Ticks a struck enderman stays anchored at levels 1, 2 and 3. |
 | `driftAllowed` | `4` | Blocks an anchored enderman may move before it is pulled back. |
 
-## Seaborne
+## Seaborne {#seaborne .pt-4 .pt-md-0}
 
 Ranged leading Seaborne makes the **Tidal Marksman**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#ranged)
 
-[← Rifted Marksman](/adapt/mutation-abilities/ranged#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Marksman →](/adapt/mutation-abilities/ranged#stealth)
+[← Previous](/adapt/mutation-abilities/ranged#rift "Rifted Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#stealth "Silent Marksman")
 
 ### Wet Fletching
 
@@ -1038,11 +1038,11 @@ Passive: an arrow you shoot from a bow at a low angle skips off water when it co
 | `skipLift` | `0.7` | Share of its downward speed a skip turns upward. |
 | `flightTicks` | `80` | Ticks an arrow is watched for water after it leaves the bow. |
 
-## Stealth
+## Stealth {#stealth .pt-4 .pt-md-0}
 
 Ranged leading Stealth makes the **Silent Marksman**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#ranged)
 
-[← Tidal Marksman](/adapt/mutation-abilities/ranged#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Marksman →](/adapt/mutation-abilities/ranged#swords)
+[← Previous](/adapt/mutation-abilities/ranged#seaborne "Tidal Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#swords "Bladed Marksman")
 
 ### Silent Shot
 
@@ -1097,11 +1097,11 @@ Passive: when a mob starts targeting you, your next arrow hit on it within a few
 | `pinTicks` | `120` | Ticks the pin lasts, Pinning Shot's full length. |
 | `horizontalVelocityFactor` | `0.15` | Share of its sideways speed the pinned mob keeps. |
 
-## Swords
+## Swords {#swords .pt-4 .pt-md-0}
 
 Ranged leading Swords makes the **Bladed Marksman**. [Swap lead to Swords](/adapt/mutation-abilities/swords#ranged)
 
-[← Silent Marksman](/adapt/mutation-abilities/ranged#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Marksman →](/adapt/mutation-abilities/ranged#taming)
+[← Previous](/adapt/mutation-abilities/ranged#stealth "Silent Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#taming "Wild Marksman")
 
 ### Barbed Arrows
 
@@ -1155,11 +1155,11 @@ Passive: when your arrow hit lifts a mob or player with Levitation, as a Snare A
 | `bonusDamageByLevel` | `2, 3, 4` | Extra damage of the falling swing at levels 1, 2 and 3. |
 | `liftTicks` | `100` | Ticks after the lift in which the swing counts. |
 
-## Taming
+## Taming {#taming .pt-4 .pt-md-0}
 
 Ranged leading Taming makes the **Wild Marksman**. [Swap lead to Taming](/adapt/mutation-abilities/taming#ranged)
 
-[← Bladed Marksman](/adapt/mutation-abilities/ranged#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Marksman →](/adapt/mutation-abilities/ranged#tragoul)
+[← Previous](/adapt/mutation-abilities/ranged#swords "Bladed Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#tragoul "Sanguine Marksman")
 
 ### Marking Shot
 
@@ -1214,11 +1214,11 @@ Draw a bow while your tamed parrot is off your shoulder within a few blocks of y
 | `parrotReach` | `4` | Blocks from you within which your parrot must be. |
 | `maxOutlines` | `12` | Most hostiles outlined at once. |
 
-## TragOul
+## TragOul {#tragoul .pt-4 .pt-md-0}
 
 Ranged leading TragOul makes the **Sanguine Marksman**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#ranged)
 
-[← Wild Marksman](/adapt/mutation-abilities/ranged#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Marksman →](/adapt/mutation-abilities/ranged#unarmed)
+[← Previous](/adapt/mutation-abilities/ranged#taming "Wild Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#unarmed "Iron-Fisted Marksman")
 
 ### Marrow Arrows
 
@@ -1276,11 +1276,11 @@ Passive: while your health is low, every arrow hit you land gives the target Wea
 | `weaknessAmplifier` | `0` | Weakness amplifier, where 0 is Weakness I. |
 | `woundedShare` | `0.5` | Your health share below which the curse rides your arrows. |
 
-## Unarmed
+## Unarmed {#unarmed .pt-4 .pt-md-0}
 
 Ranged leading Unarmed makes the **Iron-Fisted Marksman**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#ranged)
 
-[← Sanguine Marksman](/adapt/mutation-abilities/ranged#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Voidwalker →](/adapt/mutation-abilities/rift#agility)
+[← Previous](/adapt/mutation-abilities/ranged#tragoul "Sanguine Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#agility "Fleet Voidwalker")
 
 ### Softening Shot
 

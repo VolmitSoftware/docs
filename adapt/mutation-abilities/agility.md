@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Agility"
 description: "The abilities of every mutation Agility leads"
 published: true
-date: 2026-12-15T22:07:45.438Z
+date: 2026-12-15T22:15:53.865Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -13,11 +13,11 @@ Choose a partner below to see the three abilities you get when **Agility** leads
 
 Each ability's settings are in `adaptations/adapt/mutated/agility/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/agility/adapt/architect/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
-## Architect
+## Architect {#architect .pt-4 .pt-md-0}
 
 Agility leading Architect makes the **Stonewrought Runner**. [Swap lead to Architect](/adapt/mutation-abilities/architect#agility)
 
-[← Sanguine Brawler](/adapt/mutation-abilities/unarmed#tragoul) · [All mutations](/adapt/mutation-abilities) · [Cleaving Runner →](/adapt/mutation-abilities/agility#axes)
+[← Previous](/adapt/mutation-abilities/unarmed#tragoul "Sanguine Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#axes "Cleaving Runner")
 
 ### Running Bridge
 
@@ -72,11 +72,11 @@ Passive: inside scaffolding, look up to climb fast and look down to slide down, 
 | `lookDegrees` | `30` | Pitch in degrees past which looking up climbs and looking down slides. |
 | `topOutTicks` | `10` | Least ticks between two top-outs. |
 
-## Axes
+## Axes {#axes .pt-4 .pt-md-0}
 
 Agility leading Axes makes the **Cleaving Runner**. [Swap lead to Axes](/adapt/mutation-abilities/axes#agility)
 
-[← Stonewrought Runner](/adapt/mutation-abilities/agility#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Runner →](/adapt/mutation-abilities/agility#blocking)
+[← Previous](/adapt/mutation-abilities/agility#architect "Stonewrought Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#blocking "Shielded Runner")
 
 ### Splitting Dash
 
@@ -132,11 +132,11 @@ Passive: make Untouchable's recovery jump (jump right after a mob or player hits
 | `shieldTicksByLevel` | `60, 80, 100` | Ticks a struck shield stays down at levels 1, 2 and 3. |
 | `windowTicks` | `40` | Ticks after the jump the next axe hit is armed. |
 
-## Blocking
+## Blocking {#blocking .pt-4 .pt-md-0}
 
 Agility leading Blocking makes the **Shielded Runner**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#agility)
 
-[← Cleaving Runner](/adapt/mutation-abilities/agility#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Runner →](/adapt/mutation-abilities/agility#brewing)
+[← Previous](/adapt/mutation-abilities/agility#axes "Cleaving Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#brewing "Distilled Runner")
 
 ### Kite Shield
 
@@ -192,11 +192,11 @@ Start Slipstream's slide (sneak while sprinting to slide low along the ground) w
 | `sweepTicks` | `30` | Ticks of the slide that can tackle. |
 | `reach` | `1.4` | How close a mob must come to be tackled, in blocks. |
 
-## Brewing
+## Brewing {#brewing .pt-4 .pt-md-0}
 
 Agility leading Brewing makes the **Distilled Runner**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#agility)
 
-[← Shielded Runner](/adapt/mutation-abilities/agility#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Runner →](/adapt/mutation-abilities/agility#chronos)
+[← Previous](/adapt/mutation-abilities/agility#blocking "Shielded Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#chronos "Timeless Runner")
 
 ### Running Dose
 
@@ -247,11 +247,11 @@ Passive: while you sprint, a splash potion someone else throws can miss you, at 
 | `knownBonusByLevel` | `0.1, 0.15, 0.2` | Extra chance against harmful brews once you hold Witch's Shelf, at levels 1, 2 and 3. |
 | `burstBehind` | `3` | How far behind you the dodged bottle bursts, in blocks. |
 
-## Chronos
+## Chronos {#chronos .pt-4 .pt-md-0}
 
 Agility leading Chronos makes the **Timeless Runner**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#agility)
 
-[← Distilled Runner](/adapt/mutation-abilities/agility#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Runner →](/adapt/mutation-abilities/agility#crafting)
+[← Previous](/adapt/mutation-abilities/agility#brewing "Distilled Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#crafting "Forged Runner")
 
 ### Wall Stasis
 
@@ -304,11 +304,11 @@ Passive: when Untouchable makes a projectile miss you while you sprint, you reme
 | `memoryTicksByLevel` | `80, 100, 120` | Ticks a shooter is remembered at levels 1, 2 and 3. |
 | `maxRemembered` | `16` | Shooters remembered before old ones are forgotten. |
 
-## Crafting
+## Crafting {#crafting .pt-4 .pt-md-0}
 
 Agility leading Crafting makes the **Forged Runner**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#agility)
 
-[← Timeless Runner](/adapt/mutation-abilities/agility#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Runner →](/adapt/mutation-abilities/agility#discovery)
+[← Previous](/adapt/mutation-abilities/agility#chronos "Timeless Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#discovery "Wayfaring Runner")
 
 ### Tailored Stride
 
@@ -359,11 +359,11 @@ Passive: Untouchable's recovery jump is a jump right after a mob or player hits 
 | `armorTicks` | `100` | Ticks the burst lasts. |
 | `durabilityCost` | `50` | Durability burned from the Masterwork piece. |
 
-## Discovery
+## Discovery {#discovery .pt-4 .pt-md-0}
 
 Agility leading Discovery makes the **Wayfaring Runner**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#agility)
 
-[← Forged Runner](/adapt/mutation-abilities/agility#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Runner →](/adapt/mutation-abilities/agility#enchanting)
+[← Previous](/adapt/mutation-abilities/agility#crafting "Forged Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#enchanting "Runic Runner")
 
 ### Bearing Dash
 
@@ -421,11 +421,11 @@ Passive: look at a mob or player to study it for a while. Its projectiles can th
 | `lookRange` | `24` | Farthest a creature can be and still be studied, in blocks. |
 | `maxRemembered` | `32` | Studied creatures remembered before old ones are forgotten. |
 
-## Enchanting
+## Enchanting {#enchanting .pt-4 .pt-md-0}
 
 Agility leading Enchanting makes the **Runic Runner**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#agility)
 
-[← Wayfaring Runner](/adapt/mutation-abilities/agility#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Runner →](/adapt/mutation-abilities/agility#excavation)
+[← Previous](/adapt/mutation-abilities/agility#discovery "Wayfaring Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#excavation "Earthen Runner")
 
 ### Roadworn Runes
 
@@ -477,11 +477,11 @@ Passive: each level of Projectile Protection on your leggings and boots adds to 
 | `chancePerLevelByLevel` | `0.03, 0.05, 0.07` | Extra sidestep chance per Projectile Protection level at levels 1, 2 and 3. |
 | `xpByLevel` | `1, 2, 3` | Experience dropped per sidestep at levels 1, 2 and 3. |
 
-## Excavation
+## Excavation {#excavation .pt-4 .pt-md-0}
 
 Agility leading Excavation makes the **Earthen Runner**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#agility)
 
-[← Runic Runner](/adapt/mutation-abilities/agility#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Runner →](/adapt/mutation-abilities/agility#golemancy)
+[← Previous](/adapt/mutation-abilities/agility#enchanting "Runic Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#golemancy "Clockwork Runner")
 
 ### Sand Swimmer
 
@@ -533,11 +533,11 @@ Jump right after a mob or player hits you in melee, standing on soft ground such
 | `clodDamage` | `1` | Damage the clod deals. |
 | `range` | `10` | Farthest the attacker can be for the clod to reach, in blocks. |
 
-## Golemancy
+## Golemancy {#golemancy .pt-4 .pt-md-0}
 
 Agility leading Golemancy makes the **Clockwork Runner**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#agility)
 
-[← Earthen Runner](/adapt/mutation-abilities/agility#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Runner →](/adapt/mutation-abilities/agility#herbalism)
+[← Previous](/adapt/mutation-abilities/agility#excavation "Earthen Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#herbalism "Verdant Runner")
 
 ### Iron Springboard
 
@@ -592,11 +592,11 @@ Passive: land on top of one of your golems, or right where it stands, and you ta
 | `golemShareByLevel` | `0.3, 0.2, 0.1` | Share of the fall damage the golem takes at levels 1, 2 and 3. |
 | `catchBlocks` | `3` | How far above the golem's head you can be and still be caught, in blocks. |
 
-## Herbalism
+## Herbalism {#herbalism .pt-4 .pt-md-0}
 
 Agility leading Herbalism makes the **Verdant Runner**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#agility)
 
-[← Clockwork Runner](/adapt/mutation-abilities/agility#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Runner →](/adapt/mutation-abilities/agility#hunter)
+[← Previous](/adapt/mutation-abilities/agility#golemancy "Clockwork Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#hunter "Feral Runner")
 
 ### Running Harvest
 
@@ -647,11 +647,11 @@ Passive: while your food bar is full and you sprint, each step of Slipstream's r
 | `fullFood` | `20` | Food level that counts as full. |
 | `sampleTicks` | `5` | Ticks between checks while you sprint. |
 
-## Hunter
+## Hunter {#hunter .pt-4 .pt-md-0}
 
 Agility leading Hunter makes the **Feral Runner**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#agility)
 
-[← Verdant Runner](/adapt/mutation-abilities/agility#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Runner →](/adapt/mutation-abilities/agility#kinetics)
+[← Previous](/adapt/mutation-abilities/agility#herbalism "Verdant Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#kinetics "Kinetic Runner")
 
 ### Run It Down
 
@@ -710,11 +710,11 @@ Passive: after you hit a mob in melee, land a sprint jump right beside it within
 | `memoryTicks` | `100` | Ticks a hit mob stays your quarry. |
 | `landingBlocks` | `2` | Farthest from the quarry you can land, in blocks. |
 
-## Kinetics
+## Kinetics {#kinetics .pt-4 .pt-md-0}
 
 Agility leading Kinetics makes the **Kinetic Runner**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#agility)
 
-[← Feral Runner](/adapt/mutation-abilities/agility#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Runner →](/adapt/mutation-abilities/agility#nether)
+[← Previous](/adapt/mutation-abilities/agility#hunter "Feral Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#nether "Infernal Runner")
 
 ### Sideways Smash
 
@@ -772,11 +772,11 @@ Passive: when Untouchable's roll saves you from a fall (a fall up to a set heigh
 | `diveBlocks` | `4` | Least fall, in blocks, that counts as a dive. |
 | `knockbackResistance` | `0.6` | Knockback resistance while braced, from 0 to 1. |
 
-## Nether
+## Nether {#nether .pt-4 .pt-md-0}
 
 Agility leading Nether makes the **Infernal Runner**. [Swap lead to Nether](/adapt/mutation-abilities/nether#agility)
 
-[← Kinetic Runner](/adapt/mutation-abilities/agility#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Runner →](/adapt/mutation-abilities/agility#pickaxes)
+[← Previous](/adapt/mutation-abilities/agility#kinetics "Kinetic Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#pickaxes "Deep Runner")
 
 ### Ember Skim
 
@@ -837,11 +837,11 @@ Passive: when an explosion hurts you, leaving the ground right after, by jumping
 | `windowTicks` | `15` | Ticks after the blast a jump still rides it. |
 | `jumpVelocity` | `0.2` | Least upward speed leaving the ground that counts as a jump, in blocks per tick. |
 
-## Pickaxes
+## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
 Agility leading Pickaxes makes the **Deep Runner**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#agility)
 
-[← Infernal Runner](/adapt/mutation-abilities/agility#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Runner →](/adapt/mutation-abilities/agility#ranged)
+[← Previous](/adapt/mutation-abilities/agility#nether "Infernal Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#ranged "Far-Sighted Runner")
 
 ### Breaching Dash
 
@@ -894,11 +894,11 @@ Start sprinting within a few seconds of breaking stone or a harder block with a 
 | `graceTicks` | `60` | Ticks after the last break a sprint still counts. |
 | `stoneHardness` | `1.5` | Least block hardness that counts as stone. |
 
-## Ranged
+## Ranged {#ranged .pt-4 .pt-md-0}
 
 Agility leading Ranged makes the **Far-Sighted Runner**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#agility)
 
-[← Deep Runner](/adapt/mutation-abilities/agility#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Runner →](/adapt/mutation-abilities/agility#rift)
+[← Previous](/adapt/mutation-abilities/agility#pickaxes "Deep Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#rift "Rifted Runner")
 
 ### Arrow Pitons
 
@@ -954,11 +954,11 @@ Passive: when Untouchable makes a projectile miss you while you sprint, its shoo
 | `turnPerTick` | `0.35` | How much of the turn toward the target an arrow makes each tick, from 0 to 1. |
 | `minSpeed` | `1.5` | Least speed a seeking arrow keeps, in blocks per tick. |
 
-## Rift
+## Rift {#rift .pt-4 .pt-md-0}
 
 Agility leading Rift makes the **Rifted Runner**. [Swap lead to Rift](/adapt/mutation-abilities/rift#agility)
 
-[← Far-Sighted Runner](/adapt/mutation-abilities/agility#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Runner →](/adapt/mutation-abilities/agility#seaborne)
+[← Previous](/adapt/mutation-abilities/agility#ranged "Far-Sighted Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#seaborne "Tidal Runner")
 
 ### Phase Dash
 
@@ -1008,11 +1008,11 @@ Passive: when Untouchable makes a projectile miss you (it can while you sprint),
 | `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `blinkBlocksByLevel` | `2, 3, 4` | Farthest blink to the side at levels 1, 2 and 3, in blocks. |
 
-## Seaborne
+## Seaborne {#seaborne .pt-4 .pt-md-0}
 
 Agility leading Seaborne makes the **Tidal Runner**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#agility)
 
-[← Rifted Runner](/adapt/mutation-abilities/agility#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Runner →](/adapt/mutation-abilities/agility#stealth)
+[← Previous](/adapt/mutation-abilities/agility#rift "Rifted Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#stealth "Silent Runner")
 
 ### Skipping Stone
 
@@ -1066,11 +1066,11 @@ Jump right after a mob or player hits you while you stand in water, and Untoucha
 | `inkRadius` | `4` | Radius of the ink cloud, in blocks. |
 | `blindTicks` | `40` | Ticks the ink blinds. |
 
-## Stealth
+## Stealth {#stealth .pt-4 .pt-md-0}
 
 Agility leading Stealth makes the **Silent Runner**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#agility)
 
-[← Tidal Runner](/adapt/mutation-abilities/agility#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Runner →](/adapt/mutation-abilities/agility#swords)
+[← Previous](/adapt/mutation-abilities/agility#seaborne "Tidal Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#swords "Bladed Runner")
 
 ### Blur Sprint
 
@@ -1119,11 +1119,11 @@ When Untouchable saves you from a fall, a moving double takes your place at the 
 | `unseenTicksByLevel` | `20, 30, 40` | Ticks you stay unseen and the decoy stands, at levels 1, 2 and 3. |
 | `hunterRadius` | `16` | Radius in which hunters are drawn to the decoy, in blocks. |
 
-## Swords
+## Swords {#swords .pt-4 .pt-md-0}
 
 Agility leading Swords makes the **Bladed Runner**. [Swap lead to Swords](/adapt/mutation-abilities/swords#agility)
 
-[← Silent Runner](/adapt/mutation-abilities/agility#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Runner →](/adapt/mutation-abilities/agility#taming)
+[← Previous](/adapt/mutation-abilities/agility#stealth "Silent Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#taming "Wild Runner")
 
 ### Wall Spring Cut
 
@@ -1183,11 +1183,11 @@ After a mob hits you in melee, jump toward it at once for Untouchable's recovery
 | `maxRange` | `8` | Farthest the attacker can be for the jump to count as toward it, in blocks. |
 | `aimCos` | `0.5` | Cosine of the widest angle between the jump and the attacker. |
 
-## Taming
+## Taming {#taming .pt-4 .pt-md-0}
 
 Agility leading Taming makes the **Wild Runner**. [Swap lead to Taming](/adapt/mutation-abilities/taming#agility)
 
-[← Bladed Runner](/adapt/mutation-abilities/agility#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Runner →](/adapt/mutation-abilities/agility#tragoul)
+[← Previous](/adapt/mutation-abilities/agility#swords "Bladed Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#tragoul "Sanguine Runner")
 
 ### Saddle Drop
 
@@ -1241,11 +1241,11 @@ Press jump while riding a mount that stands on the ground, such as a horse, llam
 | `extraBlocksByLevel` | `1, 2, 3` | Blocks added to the mount's leap at levels 1, 2 and 3. |
 | `baseBlocks` | `1.5` | Height of the leap before the level's extra blocks, in blocks. |
 
-## TragOul
+## TragOul {#tragoul .pt-4 .pt-md-0}
 
 Agility leading TragOul makes the **Sanguine Runner**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#agility)
 
-[← Wild Runner](/adapt/mutation-abilities/agility#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Runner →](/adapt/mutation-abilities/agility#unarmed)
+[← Previous](/adapt/mutation-abilities/agility#taming "Wild Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#unarmed "Iron-Fisted Runner")
 
 ### Bloodline Dash
 
@@ -1300,11 +1300,11 @@ Passive: if you are sneaking when you land from a fall too high for Untouchable'
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `absorbedByLevel` | `0.1, 0.2, 0.3` | Share of the fall a bone takes off at levels 1, 2 and 3. |
 
-## Unarmed
+## Unarmed {#unarmed .pt-4 .pt-md-0}
 
 Agility leading Unarmed makes the **Iron-Fisted Runner**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#agility)
 
-[← Sanguine Runner](/adapt/mutation-abilities/agility#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Mason →](/adapt/mutation-abilities/architect#agility)
+[← Previous](/adapt/mutation-abilities/agility#tragoul "Sanguine Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#agility "Fleet Mason")
 
 ### Flying Kick
 

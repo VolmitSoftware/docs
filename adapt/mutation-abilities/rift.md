@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Rift"
 description: "The abilities of every mutation Rift leads"
 published: true
-date: 2026-12-15T22:07:45.438Z
+date: 2026-12-15T22:15:53.865Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -13,11 +13,11 @@ Choose a partner below to see the three abilities you get when **Rift** leads a 
 
 Each ability's settings are in `adaptations/adapt/mutated/rift/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/rift/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
-## Agility
+## Agility {#agility .pt-4 .pt-md-0}
 
 Rift leading Agility makes the **Fleet Voidwalker**. [Swap lead to Agility](/adapt/mutation-abilities/agility#rift)
 
-[← Iron-Fisted Marksman](/adapt/mutation-abilities/ranged#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Voidwalker →](/adapt/mutation-abilities/rift#architect)
+[← Previous](/adapt/mutation-abilities/ranged#unarmed "Iron-Fisted Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#architect "Stonewrought Voidwalker")
 
 ### Running Blink
 
@@ -69,11 +69,11 @@ Passive: after Voidborn saves you from a killing hit (an ender pearl teleports y
 | `launchSpeed` | `0.5` | Horizontal speed of a plain Kip-Up launch before the multiplier. |
 | `speedBurstTicks` | `40` | How long the Kip-Up speed burst lasts after the launch, in ticks. |
 
-## Architect
+## Architect {#architect .pt-4 .pt-md-0}
 
 Rift leading Architect makes the **Stonewrought Voidwalker**. [Swap lead to Architect](/adapt/mutation-abilities/architect#rift)
 
-[← Fleet Voidwalker](/adapt/mutation-abilities/rift#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Voidwalker →](/adapt/mutation-abilities/rift#axes)
+[← Previous](/adapt/mutation-abilities/rift#agility "Fleet Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#axes "Cleaving Voidwalker")
 
 ### Landing Pad
 
@@ -122,11 +122,11 @@ Passive: when Voidborn saves you from a killing hit (an ender pearl teleports yo
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `holdTicksByLevel` | `60, 80, 100` | How long the glass box stands, in ticks, at levels 1, 2 and 3. |
 
-## Axes
+## Axes {#axes .pt-4 .pt-md-0}
 
 Rift leading Axes makes the **Cleaving Voidwalker**. [Swap lead to Axes](/adapt/mutation-abilities/axes#rift)
 
-[← Stonewrought Voidwalker](/adapt/mutation-abilities/rift#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Voidwalker →](/adapt/mutation-abilities/rift#blocking)
+[← Previous](/adapt/mutation-abilities/rift#architect "Stonewrought Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#blocking "Shielded Voidwalker")
 
 ### Splitting Arrival
 
@@ -183,11 +183,11 @@ Sneak and left-click a log while holding a plain ender pearl to tag that tree wi
 | `radius` | `7` | Log search radius around the tagged log and the trunk top, in blocks. |
 | `trunkHeight` | `32` | Tallest trunk followed up from the tagged log, in blocks. |
 
-## Blocking
+## Blocking {#blocking .pt-4 .pt-md-0}
 
 Rift leading Blocking makes the **Shielded Voidwalker**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#rift)
 
-[← Cleaving Voidwalker](/adapt/mutation-abilities/rift#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Voidwalker →](/adapt/mutation-abilities/rift#brewing)
+[← Previous](/adapt/mutation-abilities/rift#axes "Cleaving Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#brewing "Distilled Voidwalker")
 
 ### Blink Bulwark
 
@@ -237,11 +237,11 @@ Passive: arrows your raised shield blocks are moved into your ender chest once t
 | `tridentLevel` | `3` | Level from which stopped tridents are pulled too. |
 | `settleTicks` | `10` | Ticks a stopped projectile gets to bounce and settle before it is pulled. |
 
-## Brewing
+## Brewing {#brewing .pt-4 .pt-md-0}
 
 Rift leading Brewing makes the **Distilled Voidwalker**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#rift)
 
-[← Shielded Voidwalker](/adapt/mutation-abilities/rift#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Voidwalker →](/adapt/mutation-abilities/rift#chronos)
+[← Previous](/adapt/mutation-abilities/rift#blocking "Shielded Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#chronos "Timeless Voidwalker")
 
 ### Arrival Splash
 
@@ -287,11 +287,11 @@ Passive: splash and lingering potions you throw bounce off walls instead of brea
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `reboundsByLevel` | `1, 1, 2` | Walls a thrown potion rebounds off before it breaks, at levels 1, 2 and 3. |
 
-## Chronos
+## Chronos {#chronos .pt-4 .pt-md-0}
 
 Rift leading Chronos makes the **Timeless Voidwalker**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#rift)
 
-[← Distilled Voidwalker](/adapt/mutation-abilities/rift#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Voidwalker →](/adapt/mutation-abilities/rift#crafting)
+[← Previous](/adapt/mutation-abilities/rift#brewing "Distilled Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#crafting "Forged Voidwalker")
 
 ### Blink Wake
 
@@ -342,11 +342,11 @@ Passive: a mob you send with Ender Taglock (sneak and hit it holding an ender pe
 | `holdTicksByLevel` | `20, 40, 60` | How long the mob is held after it arrives, at levels 1, 2 and 3, in ticks. |
 | `arrivalWaitTicks` | `60` | Longest the hold waits for the taglocked mob to arrive after the pearl lands, in ticks. |
 
-## Crafting
+## Crafting {#crafting .pt-4 .pt-md-0}
 
 Rift leading Crafting makes the **Forged Voidwalker**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#rift)
 
-[← Timeless Voidwalker](/adapt/mutation-abilities/rift#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Voidwalker →](/adapt/mutation-abilities/rift#discovery)
+[← Previous](/adapt/mutation-abilities/rift#chronos "Timeless Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#discovery "Wayfaring Voidwalker")
 
 ### Void Compactor
 
@@ -395,11 +395,11 @@ Passive: when a tool, weapon or piece of armor breaks, a share of the main mater
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `shareByLevel` | `0.25, 0.4, 0.5` | Share of the main crafting material returned at levels 1, 2 and 3. |
 
-## Discovery
+## Discovery {#discovery .pt-4 .pt-md-0}
 
 Rift leading Discovery makes the **Wayfaring Voidwalker**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#rift)
 
-[← Forged Voidwalker](/adapt/mutation-abilities/rift#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Voidwalker →](/adapt/mutation-abilities/rift#enchanting)
+[← Previous](/adapt/mutation-abilities/rift#crafting "Forged Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#enchanting "Runic Voidwalker")
 
 ### Waystones
 
@@ -446,11 +446,11 @@ Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into 
 | `bonusRadiusByLevel` | `2, 4, 6` | Blocks added to your Void Magnet's radius at levels 1, 2 and 3. |
 | `maxDropsPerPulse` | `16` | Most drops one pulse pulls. |
 
-## Enchanting
+## Enchanting {#enchanting .pt-4 .pt-md-0}
 
 Rift leading Enchanting makes the **Runic Voidwalker**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#rift)
 
-[← Wayfaring Voidwalker](/adapt/mutation-abilities/rift#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Voidwalker →](/adapt/mutation-abilities/rift#excavation)
+[← Previous](/adapt/mutation-abilities/rift#discovery "Wayfaring Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#excavation "Earthen Voidwalker")
 
 ### Lapis Rift
 
@@ -500,11 +500,11 @@ Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into 
 | `deathDropGuardMillis` | `300000` | Milliseconds after a player dies during which gear near the death spot is never ground. |
 | `deathDropRadius` | `8` | Blocks from a recent player death within which gear is never ground. |
 
-## Excavation
+## Excavation {#excavation .pt-4 .pt-md-0}
 
 Rift leading Excavation makes the **Earthen Voidwalker**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#rift)
 
-[← Runic Voidwalker](/adapt/mutation-abilities/rift#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Voidwalker →](/adapt/mutation-abilities/rift#golemancy)
+[← Previous](/adapt/mutation-abilities/rift#enchanting "Runic Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#golemancy "Clockwork Voidwalker")
 
 ### Crater Landing
 
@@ -556,11 +556,11 @@ Passive: when an ender pearl lands you on soft ground (dirt, grass, sand, gravel
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `reductionByLevel` | `0.5, 0.75, 1` | Share of ender pearl damage taken away at levels 1, 2 and 3. |
 
-## Golemancy
+## Golemancy {#golemancy .pt-4 .pt-md-0}
 
 Rift leading Golemancy makes the **Clockwork Voidwalker**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#rift)
 
-[← Earthen Voidwalker](/adapt/mutation-abilities/rift#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Voidwalker →](/adapt/mutation-abilities/rift#herbalism)
+[← Previous](/adapt/mutation-abilities/rift#excavation "Earthen Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#herbalism "Verdant Voidwalker")
 
 ### Retinue Rift
 
@@ -608,11 +608,11 @@ Sneak and right-click one of your golems with a Reliquary Portkey (Remote Access
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `golemsByLevel` | `1, 2, 3` | Golems you can keep bound at levels 1, 2 and 3; binding another forgets the oldest. |
 
-## Herbalism
+## Herbalism {#herbalism .pt-4 .pt-md-0}
 
 Rift leading Herbalism makes the **Verdant Voidwalker**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#rift)
 
-[← Clockwork Voidwalker](/adapt/mutation-abilities/rift#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Voidwalker →](/adapt/mutation-abilities/rift#hunter)
+[← Previous](/adapt/mutation-abilities/rift#golemancy "Clockwork Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#hunter "Feral Voidwalker")
 
 ### Chorus Orchard
 
@@ -665,11 +665,11 @@ Passive: when a hit would kill you and you carry no plain ender pearl, Voidborn 
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `fruitByLevel` | `3, 2, 1` | Chorus fruit spent in place of one ender pearl, at levels 1, 2 and 3. |
 
-## Hunter
+## Hunter {#hunter .pt-4 .pt-md-0}
 
 Rift leading Hunter makes the **Feral Voidwalker**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#rift)
 
-[← Verdant Voidwalker](/adapt/mutation-abilities/rift#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Voidwalker →](/adapt/mutation-abilities/rift#kinetics)
+[← Previous](/adapt/mutation-abilities/rift#herbalism "Verdant Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#kinetics "Kinetic Voidwalker")
 
 ### Predator Blink
 
@@ -721,11 +721,11 @@ Passive: when Voidborn saves you from a killing hit (an ender pearl teleports yo
 | `reactionTicks` | `60` | How long each reaction lasts at full strength, in ticks. |
 | `maxAmplifier` | `2` | Highest effect amplifier a reaction gives, whatever its level. |
 
-## Kinetics
+## Kinetics {#kinetics .pt-4 .pt-md-0}
 
 Rift leading Kinetics makes the **Kinetic Voidwalker**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#rift)
 
-[← Feral Voidwalker](/adapt/mutation-abilities/rift#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Voidwalker →](/adapt/mutation-abilities/rift#nether)
+[← Previous](/adapt/mutation-abilities/rift#hunter "Feral Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#nether "Infernal Voidwalker")
 
 ### Arrival Shock
 
@@ -787,11 +787,11 @@ Passive: when you end Levitation with Voidborn (sneak while levitating) while ho
 | `acceleration` | `0.35` | Downward velocity added each tick while diving, in blocks per tick. |
 | `terminalFallSpeed` | `3.5` | Fastest fall speed the dive itself produces, in blocks per tick. |
 
-## Nether
+## Nether {#nether .pt-4 .pt-md-0}
 
 Rift leading Nether makes the **Infernal Voidwalker**. [Swap lead to Nether](/adapt/mutation-abilities/nether#rift)
 
-[← Kinetic Voidwalker](/adapt/mutation-abilities/rift#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Voidwalker →](/adapt/mutation-abilities/rift#pickaxes)
+[← Previous](/adapt/mutation-abilities/rift#kinetics "Kinetic Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#pickaxes "Deep Voidwalker")
 
 ### Shortcut Through Hell
 
@@ -841,11 +841,11 @@ Passive: an ender pearl you throw that lands in lava bounces back up off the sur
 | `minLift` | `0.6` | Least upward speed a pearl leaves the lava with. |
 | `landingRadius` | `4` | How far from a final lava landing the nearest solid block is looked for, in blocks. |
 
-## Pickaxes
+## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
 Rift leading Pickaxes makes the **Deep Voidwalker**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#rift)
 
-[← Infernal Voidwalker](/adapt/mutation-abilities/rift#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Voidwalker →](/adapt/mutation-abilities/rift#ranged)
+[← Previous](/adapt/mutation-abilities/rift#nether "Infernal Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#ranged "Far-Sighted Voidwalker")
 
 ### Burrowing Pearl
 
@@ -895,11 +895,11 @@ Passive: when Voidborn saves you from a killing hit (an ender pearl teleports yo
 | `stacksByLevel` | `2, 3, 4` | Stone Skin stacks granted at levels 1, 2 and 3; each is one Resistance level, at most 4. |
 | `durationTicks` | `200` | How long the stacks last, in ticks. |
 
-## Ranged
+## Ranged {#ranged .pt-4 .pt-md-0}
 
 Rift leading Ranged makes the **Far-Sighted Voidwalker**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#rift)
 
-[← Deep Voidwalker](/adapt/mutation-abilities/rift#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Tidal Voidwalker →](/adapt/mutation-abilities/rift#seaborne)
+[← Previous](/adapt/mutation-abilities/rift#pickaxes "Deep Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#seaborne "Tidal Voidwalker")
 
 ### Quiver Rift
 
@@ -950,11 +950,11 @@ Passive: ender pearls you throw bounce off blocks a few more times, after Phase 
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `extraReboundsByLevel` | `1, 1, 2` | Rebounds added to a thrown pearl at levels 1, 2 and 3. |
 
-## Seaborne
+## Seaborne {#seaborne .pt-4 .pt-md-0}
 
 Rift leading Seaborne makes the **Tidal Voidwalker**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#rift)
 
-[← Far-Sighted Voidwalker](/adapt/mutation-abilities/rift#ranged) · [All mutations](/adapt/mutation-abilities) · [Silent Voidwalker →](/adapt/mutation-abilities/rift#stealth)
+[← Previous](/adapt/mutation-abilities/rift#ranged "Far-Sighted Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#stealth "Silent Voidwalker")
 
 ### Deep Blink
 
@@ -1003,11 +1003,11 @@ Passive: when you start to drown, you teleport straight up to the nearest open a
 | `cooldownMillisByLevel` | `90000, 60000, 45000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `maxRiseByLevel` | `8, 16, 24` | Most blocks searched upward for air at levels 1, 2 and 3. |
 
-## Stealth
+## Stealth {#stealth .pt-4 .pt-md-0}
 
 Rift leading Stealth makes the **Silent Voidwalker**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#rift)
 
-[← Tidal Voidwalker](/adapt/mutation-abilities/rift#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Voidwalker →](/adapt/mutation-abilities/rift#swords)
+[← Previous](/adapt/mutation-abilities/rift#seaborne "Tidal Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#swords "Bladed Voidwalker")
 
 ### Ghost Wake
 
@@ -1057,11 +1057,11 @@ Passive: when Voidborn saves you from a killing hit (an ender pearl teleports yo
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `fadeTicksByLevel` | `40, 60, 80` | How long you stay melded after a save, in ticks, at levels 1, 2 and 3. |
 
-## Swords
+## Swords {#swords .pt-4 .pt-md-0}
 
 Rift leading Swords makes the **Bladed Voidwalker**. [Swap lead to Swords](/adapt/mutation-abilities/swords#rift)
 
-[← Silent Voidwalker](/adapt/mutation-abilities/rift#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Voidwalker →](/adapt/mutation-abilities/rift#taming)
+[← Previous](/adapt/mutation-abilities/rift#stealth "Silent Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#taming "Wild Voidwalker")
 
 ### Through Cut
 
@@ -1115,11 +1115,11 @@ Passive: a mob you hit with a sword while it has Witherblade's Wither (your swor
 | `reach` | `16` | Farthest a bleeding creature can be, in blocks, and still be dragged. |
 | `closest` | `1.5` | Closest a creature is dragged to you, in blocks. |
 
-## Taming
+## Taming {#taming .pt-4 .pt-md-0}
 
 Rift leading Taming makes the **Wild Voidwalker**. [Swap lead to Taming](/adapt/mutation-abilities/taming#rift)
 
-[← Bladed Voidwalker](/adapt/mutation-abilities/rift#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Voidwalker →](/adapt/mutation-abilities/rift#tragoul)
+[← Previous](/adapt/mutation-abilities/rift#swords "Bladed Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#tragoul "Sanguine Voidwalker")
 
 ### Pack Step
 
@@ -1168,11 +1168,11 @@ Passive: when Voidborn saves you from a killing hit (an ender pearl teleports yo
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `radiusByLevel` | `16, 24, 32` | Farthest a pet can be from where you were hit, in blocks, at levels 1, 2 and 3. |
 
-## TragOul
+## TragOul {#tragoul .pt-4 .pt-md-0}
 
 Rift leading TragOul makes the **Sanguine Voidwalker**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#rift)
 
-[← Wild Voidwalker](/adapt/mutation-abilities/rift#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Voidwalker →](/adapt/mutation-abilities/rift#unarmed)
+[← Previous](/adapt/mutation-abilities/rift#taming "Wild Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#unarmed "Iron-Fisted Voidwalker")
 
 ### Servant Gate
 
@@ -1221,11 +1221,11 @@ Passive: Bone Harvest globes (blood or bone globes your kills can drop, giving a
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `bankAfterMillisByLevel` | `5000, 4000, 3000` | Milliseconds a globe lies uncollected before it goes to the ender chest, at levels 1, 2 and 3. |
 
-## Unarmed
+## Unarmed {#unarmed .pt-4 .pt-md-0}
 
 Rift leading Unarmed makes the **Iron-Fisted Voidwalker**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#rift)
 
-[← Sanguine Voidwalker](/adapt/mutation-abilities/rift#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Tidecaller →](/adapt/mutation-abilities/seaborne#agility)
+[← Previous](/adapt/mutation-abilities/rift#tragoul "Sanguine Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#agility "Fleet Tidecaller")
 
 ### Blink Jab
 

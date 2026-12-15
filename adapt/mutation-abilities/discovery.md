@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Discovery"
 description: "The abilities of every mutation Discovery leads"
 published: true
-date: 2026-12-15T22:07:45.438Z
+date: 2026-12-15T22:15:53.865Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -13,11 +13,11 @@ Choose a partner below to see the three abilities you get when **Discovery** lea
 
 Each ability's settings are in `adaptations/adapt/mutated/discovery/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/discovery/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
-## Agility
+## Agility {#agility .pt-4 .pt-md-0}
 
 Discovery leading Agility makes the **Fleet Seeker**. [Swap lead to Agility](/adapt/mutation-abilities/agility#discovery)
 
-[← Iron-Fisted Artisan](/adapt/mutation-abilities/crafting#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Seeker →](/adapt/mutation-abilities/discovery#architect)
+[← Previous](/adapt/mutation-abilities/crafting#unarmed "Iron-Fisted Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#architect "Stonewrought Seeker")
 
 ### Lookout Pulse
 
@@ -74,11 +74,11 @@ Passive: when a fall would leave you at low health or kill you, you land in a ro
 | `reduction` | `0.5` | Share of the fall the roll takes away. |
 | `proneTicks` | `10` | Ticks you stay low after the roll. |
 
-## Architect
+## Architect {#architect .pt-4 .pt-md-0}
 
 Discovery leading Architect makes the **Stonewrought Seeker**. [Swap lead to Architect](/adapt/mutation-abilities/architect#discovery)
 
-[← Fleet Seeker](/adapt/mutation-abilities/discovery#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Seeker →](/adapt/mutation-abilities/discovery#axes)
+[← Previous](/adapt/mutation-abilities/discovery#agility "Fleet Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#axes "Cleaving Seeker")
 
 ### Pulse Chalk Line
 
@@ -129,11 +129,11 @@ Passive: the first time you enter a biome or structure type, Skyhook's floor (th
 | `cooldownMillisByLevel` | `120000, 90000, 60000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `refillByLevel` | `0.5, 0.75, 1` | Share of the block budget refilled at levels 1, 2 and 3. |
 
-## Axes
+## Axes {#axes .pt-4 .pt-md-0}
 
 Discovery leading Axes makes the **Cleaving Seeker**. [Swap lead to Axes](/adapt/mutation-abilities/axes#discovery)
 
-[← Stonewrought Seeker](/adapt/mutation-abilities/discovery#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Seeker →](/adapt/mutation-abilities/discovery#blocking)
+[← Previous](/adapt/mutation-abilities/discovery#architect "Stonewrought Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#blocking "Shielded Seeker")
 
 ### Timber Survey
 
@@ -189,11 +189,11 @@ Passive: when Experimental Resistance saves you (it spends experience levels to 
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `levelsPerStackByLevel` | `2, 3, 4` | Levels of the save's price one Bark Hide stack covers at levels 1, 2 and 3. |
 
-## Blocking
+## Blocking {#blocking .pt-4 .pt-md-0}
 
 Discovery leading Blocking makes the **Shielded Seeker**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#discovery)
 
-[← Cleaving Seeker](/adapt/mutation-abilities/discovery#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Seeker →](/adapt/mutation-abilities/discovery#brewing)
+[← Previous](/adapt/mutation-abilities/discovery#axes "Cleaving Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#brewing "Distilled Seeker")
 
 ### Read the Strike
 
@@ -247,11 +247,11 @@ Passive: when Experimental Resistance saves you (it spends experience levels to 
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `durabilityByLevel` | `50, 40, 30` | Shield durability one save costs at levels 1, 2 and 3. |
 
-## Brewing
+## Brewing {#brewing .pt-4 .pt-md-0}
 
 Discovery leading Brewing makes the **Distilled Seeker**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#discovery)
 
-[← Shielded Seeker](/adapt/mutation-abilities/discovery#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Seeker →](/adapt/mutation-abilities/discovery#chronos)
+[← Previous](/adapt/mutation-abilities/discovery#blocking "Shielded Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#chronos "Timeless Seeker")
 
 ### Local Remedy
 
@@ -299,11 +299,11 @@ Passive: your first kill of a kind of mob, while you have Explorer's Luck, has a
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chanceByLevel` | `0.3, 0.5, 0.7` | Chance of the ingredient at levels 1, 2 and 3. |
 
-## Chronos
+## Chronos {#chronos .pt-4 .pt-md-0}
 
 Discovery leading Chronos makes the **Timeless Seeker**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#discovery)
 
-[← Distilled Seeker](/adapt/mutation-abilities/discovery#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Seeker →](/adapt/mutation-abilities/discovery#crafting)
+[← Previous](/adapt/mutation-abilities/discovery#brewing "Distilled Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#crafting "Forged Seeker")
 
 ### First Sight Mark
 
@@ -356,11 +356,11 @@ Right-click with a clock while looking at a spawner or trial spawner to stop it 
 | `stallMillisByLevel` | `30000, 60000, 90000` | How long the spawner stops at levels 1, 2 and 3, in milliseconds. |
 | `spawnRadius` | `6` | Distance from the spawner within which its spawns are stopped, in blocks. |
 
-## Crafting
+## Crafting {#crafting .pt-4 .pt-md-0}
 
 Discovery leading Crafting makes the **Forged Seeker**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#discovery)
 
-[← Timeless Seeker](/adapt/mutation-abilities/discovery#chronos) · [All mutations](/adapt/mutation-abilities) · [Runic Seeker →](/adapt/mutation-abilities/discovery#enchanting)
+[← Previous](/adapt/mutation-abilities/discovery#chronos "Timeless Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#enchanting "Runic Seeker")
 
 ### Novel Craft
 
@@ -412,11 +412,11 @@ Sneak and right-click while holding gear you found in a structure's loot chest t
 | `experienceByLevel` | `5, 8, 12` | Experience points per appraised piece at levels 1, 2 and 3. |
 | `materialShareByLevel` | `0.5, 0.75, 1` | Share of the materials given back at levels 1, 2 and 3. |
 
-## Enchanting
+## Enchanting {#enchanting .pt-4 .pt-md-0}
 
 Discovery leading Enchanting makes the **Runic Seeker**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#discovery)
 
-[← Forged Seeker](/adapt/mutation-abilities/discovery#crafting) · [All mutations](/adapt/mutation-abilities) · [Earthen Seeker →](/adapt/mutation-abilities/discovery#excavation)
+[← Previous](/adapt/mutation-abilities/discovery#crafting "Forged Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#excavation "Earthen Seeker")
 
 ### Lorekeeper
 
@@ -465,11 +465,11 @@ Passive: look at a mob or player and your action bar lists the enchantments on i
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `gazeRange` | `24` | Farthest a creature's gear can be read from, in blocks. |
 
-## Excavation
+## Excavation {#excavation .pt-4 .pt-md-0}
 
 Discovery leading Excavation makes the **Earthen Seeker**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#discovery)
 
-[← Runic Seeker](/adapt/mutation-abilities/discovery#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Seeker →](/adapt/mutation-abilities/discovery#golemancy)
+[← Previous](/adapt/mutation-abilities/discovery#enchanting "Runic Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#golemancy "Clockwork Seeker")
 
 ### Buried Lead
 
@@ -527,11 +527,11 @@ Passive: while you stand in a hole or shaft you dug yourself through dirt, sand,
 | `shaftMemoryMillis` | `600000` | How long a dig still counts, in milliseconds. |
 | `rememberedDigs` | `64` | Most digs remembered per player. |
 
-## Golemancy
+## Golemancy {#golemancy .pt-4 .pt-md-0}
 
 Discovery leading Golemancy makes the **Clockwork Seeker**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#discovery)
 
-[← Earthen Seeker](/adapt/mutation-abilities/discovery#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Seeker →](/adapt/mutation-abilities/discovery#herbalism)
+[← Previous](/adapt/mutation-abilities/discovery#excavation "Earthen Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#herbalism "Verdant Seeker")
 
 ### Shared Field Notes
 
@@ -586,11 +586,11 @@ Look at a hostile mob for a moment and your golems near you go after it for a wh
 | `holdMillis` | `10000` | How long golems keep after the creature, in milliseconds. |
 | `gazeRange` | `24` | Farthest a creature can be marked from, in blocks. |
 
-## Herbalism
+## Herbalism {#herbalism .pt-4 .pt-md-0}
 
 Discovery leading Herbalism makes the **Verdant Seeker**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#discovery)
 
-[← Clockwork Seeker](/adapt/mutation-abilities/discovery#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Seeker →](/adapt/mutation-abilities/discovery#hunter)
+[← Previous](/adapt/mutation-abilities/discovery#golemancy "Clockwork Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#hunter "Feral Seeker")
 
 ### Botanist's Atlas
 
@@ -642,11 +642,11 @@ Sneak and right-click with a compass while holding a sapling, seeds or another w
 | `sampleStep` | `16` | Blocks between the read spots, at least 4. |
 | `lineTicks` | `80` | How long the direction line shows, in ticks. |
 
-## Hunter
+## Hunter {#hunter .pt-4 .pt-md-0}
 
 Discovery leading Hunter makes the **Feral Seeker**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#discovery)
 
-[← Verdant Seeker](/adapt/mutation-abilities/discovery#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Seeker →](/adapt/mutation-abilities/discovery#kinetics)
+[← Previous](/adapt/mutation-abilities/discovery#herbalism "Verdant Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#kinetics "Kinetic Seeker")
 
 ### Studied Prey
 
@@ -700,11 +700,11 @@ Passive: with Hunter's Luck, taking damage raises your luck for a while, at a hu
 | `multiplierByLevel` | `1.5, 2, 3` | Rare find chance multiplier at levels 1, 2 and 3. |
 | `rareChanceWithoutArchaeologist` | `0.04` | Rare find chance used when you have not learned Archaeologist. |
 
-## Kinetics
+## Kinetics {#kinetics .pt-4 .pt-md-0}
 
 Discovery leading Kinetics makes the **Kinetic Seeker**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#discovery)
 
-[← Feral Seeker](/adapt/mutation-abilities/discovery#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Seeker →](/adapt/mutation-abilities/discovery#nether)
+[← Previous](/adapt/mutation-abilities/discovery#hunter "Feral Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#nether "Infernal Seeker")
 
 ### Pulse Leap
 
@@ -761,11 +761,11 @@ Passive: when you land from a fall in a biome you have not discovered yet, part 
 | `burstMultiplierByLevel` | `1.25, 1.5, 2` | Speed burst length multiplier at levels 1, 2 and 3. |
 | `speedBonus` | `0.4` | Movement speed added during the burst, as a share. |
 
-## Nether
+## Nether {#nether .pt-4 .pt-md-0}
 
 Discovery leading Nether makes the **Infernal Seeker**. [Swap lead to Nether](/adapt/mutation-abilities/nether#discovery)
 
-[← Kinetic Seeker](/adapt/mutation-abilities/discovery#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Seeker →](/adapt/mutation-abilities/discovery#pickaxes)
+[← Previous](/adapt/mutation-abilities/discovery#kinetics "Kinetic Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#pickaxes "Deep Seeker")
 
 ### Ember Eye
 
@@ -839,11 +839,11 @@ Look at lava for a moment and a line only you see marks the shortest straight cr
 | `foodPerBlock` | `0.25` | Food a Lava Walker crossing costs per block of lava, for the estimate shown. |
 | `lineTicks` | `100` | How long the crossing line shows, in ticks. |
 
-## Pickaxes
+## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
 Discovery leading Pickaxes makes the **Deep Seeker**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#discovery)
 
-[← Infernal Seeker](/adapt/mutation-abilities/discovery#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Seeker →](/adapt/mutation-abilities/discovery#ranged)
+[← Previous](/adapt/mutation-abilities/discovery#nether "Infernal Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#ranged "Far-Sighted Seeker")
 
 ### Prospector's Eye
 
@@ -900,11 +900,11 @@ Passive: each Eternal Pick stack you carry (gained by mining natural blocks, fad
 | `perStackByLevel` | `0.1, 0.15, 0.2` | World Armor raised per Stone Skin stack at levels 1, 2 and 3, as a share. |
 | `maxStacks` | `5` | Most Stone Skin stacks counted. |
 
-## Ranged
+## Ranged {#ranged .pt-4 .pt-md-0}
 
 Discovery leading Ranged makes the **Far-Sighted Seeker**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#discovery)
 
-[← Deep Seeker](/adapt/mutation-abilities/discovery#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Seeker →](/adapt/mutation-abilities/discovery#rift)
+[← Previous](/adapt/mutation-abilities/discovery#pickaxes "Deep Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#rift "Rifted Seeker")
 
 ### Studied Target
 
@@ -957,11 +957,11 @@ Passive: a mob you kill with a shot from far away counts twice for Explorer's Lu
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `distanceByLevel` | `30, 25, 20` | Distance a kill needs at levels 1, 2 and 3, in blocks. |
 
-## Rift
+## Rift {#rift .pt-4 .pt-md-0}
 
 Discovery leading Rift makes the **Rifted Seeker**. [Swap lead to Rift](/adapt/mutation-abilities/rift#discovery)
 
-[← Far-Sighted Seeker](/adapt/mutation-abilities/discovery#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Seeker →](/adapt/mutation-abilities/discovery#seaborne)
+[← Previous](/adapt/mutation-abilities/discovery#ranged "Far-Sighted Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#seaborne "Tidal Seeker")
 
 ### Seeker's Eye
 
@@ -1012,11 +1012,11 @@ Passive: when Voidborn saves you from a killing blow (using an ender pearl) but 
 | `reachByLevel` | `300, 600, 1000` | Farthest Atlas structure used at levels 1, 2 and 3, in blocks. |
 | `windowMillis` | `1000` | How soon after the lethal hit the spawn blink is caught, in milliseconds. |
 
-## Seaborne
+## Seaborne {#seaborne .pt-4 .pt-md-0}
 
 Discovery leading Seaborne makes the **Tidal Seeker**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#discovery)
 
-[← Rifted Seeker](/adapt/mutation-abilities/discovery#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Seeker →](/adapt/mutation-abilities/discovery#stealth)
+[← Previous](/adapt/mutation-abilities/discovery#rift "Rifted Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#stealth "Silent Seeker")
 
 ### Seafloor Survey
 
@@ -1071,11 +1071,11 @@ Passive: while you are in water or rain, Better Mending (sneak and left-click wi
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `multiplierByLevel` | `1.25, 1.5, 2` | Repair per experience point multiplier at levels 1, 2 and 3. |
 
-## Stealth
+## Stealth {#stealth .pt-4 .pt-md-0}
 
 Discovery leading Stealth makes the **Silent Seeker**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#discovery)
 
-[← Tidal Seeker](/adapt/mutation-abilities/discovery#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Seeker →](/adapt/mutation-abilities/discovery#swords)
+[← Previous](/adapt/mutation-abilities/discovery#seaborne "Tidal Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#swords "Bladed Seeker")
 
 ### Unseen Study
 
@@ -1126,11 +1126,11 @@ Passive: when Experimental Resistance saves you (it spends experience levels to 
 | `cloudSecondsByLevel` | `2, 3, 4` | How long the cloud lasts at levels 1, 2 and 3, in seconds. |
 | `radius` | `3` | Radius of the cloud in blocks. |
 
-## Swords
+## Swords {#swords .pt-4 .pt-md-0}
 
 Discovery leading Swords makes the **Bladed Seeker**. [Swap lead to Swords](/adapt/mutation-abilities/swords#discovery)
 
-[← Silent Seeker](/adapt/mutation-abilities/discovery#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Seeker →](/adapt/mutation-abilities/discovery#taming)
+[← Previous](/adapt/mutation-abilities/discovery#stealth "Silent Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#taming "Wild Seeker")
 
 ### Studied Strike
 
@@ -1184,11 +1184,11 @@ Passive: while exactly one hostile mob or player is near you, World Armor (bonus
 | `multiplierByLevel` | `1.5, 1.75, 2` | World Armor multiplier in a duel at levels 1, 2 and 3. |
 | `engageRadius` | `8` | Radius in which foes count toward the duel, in blocks. |
 
-## Taming
+## Taming {#taming .pt-4 .pt-md-0}
 
 Discovery leading Taming makes the **Wild Seeker**. [Swap lead to Taming](/adapt/mutation-abilities/taming#discovery)
 
-[← Bladed Seeker](/adapt/mutation-abilities/discovery#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Seeker →](/adapt/mutation-abilities/discovery#tragoul)
+[← Previous](/adapt/mutation-abilities/discovery#swords "Bladed Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#tragoul "Sanguine Seeker")
 
 ### Pack Scouts
 
@@ -1245,11 +1245,11 @@ Passive: when one of your pets kills a mob, it can count as your own kill for Ex
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `shareByLevel` | `0.5, 0.75, 1` | Chance a pet kill counts as yours at levels 1, 2 and 3, so on average its share of a kill. |
 
-## TragOul
+## TragOul {#tragoul .pt-4 .pt-md-0}
 
 Discovery leading TragOul makes the **Sanguine Seeker**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#discovery)
 
-[← Wild Seeker](/adapt/mutation-abilities/discovery#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Seeker →](/adapt/mutation-abilities/discovery#unarmed)
+[← Previous](/adapt/mutation-abilities/discovery#taming "Wild Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#unarmed "Iron-Fisted Seeker")
 
 ### Blood Ledger
 
@@ -1299,11 +1299,11 @@ Passive: the first time you enter each kind of structure, a skeleton servant tha
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `lifetimeTicksByLevel` | `600, 900, 1200` | How long the servant stays at levels 1, 2 and 3, in ticks. |
 
-## Unarmed
+## Unarmed {#unarmed .pt-4 .pt-md-0}
 
 Discovery leading Unarmed makes the **Iron-Fisted Seeker**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#discovery)
 
-[← Sanguine Seeker](/adapt/mutation-abilities/discovery#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Runesmith →](/adapt/mutation-abilities/enchanting#agility)
+[← Previous](/adapt/mutation-abilities/discovery#tragoul "Sanguine Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#agility "Fleet Runesmith")
 
 ### Stone Knuckles
 

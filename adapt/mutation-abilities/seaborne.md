@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Seaborne"
 description: "The abilities of every mutation Seaborne leads"
 published: true
-date: 2026-12-15T22:07:45.438Z
+date: 2026-12-15T22:15:53.865Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -13,11 +13,11 @@ Choose a partner below to see the three abilities you get when **Seaborne** lead
 
 Each ability's settings are in `adaptations/adapt/mutated/seaborne/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/seaborne/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
-## Agility
+## Agility {#agility .pt-4 .pt-md-0}
 
 Seaborne leading Agility makes the **Fleet Tidecaller**. [Swap lead to Agility](/adapt/mutation-abilities/agility#seaborne)
 
-[← Iron-Fisted Voidwalker](/adapt/mutation-abilities/rift#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Tidecaller →](/adapt/mutation-abilities/seaborne#architect)
+[← Previous](/adapt/mutation-abilities/rift#unarmed "Iron-Fisted Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#architect "Stonewrought Tidecaller")
 
 ### Surface Breach
 
@@ -76,11 +76,11 @@ Passive: while rain falls on you, a Skyrunner air dash (left-click the air while
 | `watchTicks` | `10` | Ticks after the dash that a mob can still be reached. |
 | `dashSpeed` | `0.6` | Speed in blocks per tick that marks the click as a dash. |
 
-## Architect
+## Architect {#architect .pt-4 .pt-md-0}
 
 Seaborne leading Architect makes the **Stonewrought Tidecaller**. [Swap lead to Architect](/adapt/mutation-abilities/architect#seaborne)
 
-[← Fleet Tidecaller](/adapt/mutation-abilities/seaborne#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Tidecaller →](/adapt/mutation-abilities/seaborne#axes)
+[← Previous](/adapt/mutation-abilities/seaborne#agility "Fleet Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#axes "Cleaving Tidecaller")
 
 ### Wet Masonry
 
@@ -133,11 +133,11 @@ Passive: when you fish in a pond you built, water closed in on every side and be
 | `maximumWater` | `128` | Most water blocks checked; a bigger body of water is open water, not a pond. |
 | `vanillaXp` | `2` | Vanilla XP dropped with each bonus catch. |
 
-## Axes
+## Axes {#axes .pt-4 .pt-md-0}
 
 Seaborne leading Axes makes the **Cleaving Tidecaller**. [Swap lead to Axes](/adapt/mutation-abilities/axes#seaborne)
 
-[← Stonewrought Tidecaller](/adapt/mutation-abilities/seaborne#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Tidecaller →](/adapt/mutation-abilities/seaborne#blocking)
+[← Previous](/adapt/mutation-abilities/seaborne#architect "Stonewrought Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#blocking "Shielded Tidecaller")
 
 ### Breaching Trident
 
@@ -191,11 +191,11 @@ Passive: in water, your axe ignores part of the underwater mining slowdown on lo
 | `fullBonus` | `0.8` | Submerged mining speed of the full bonus; 0.8 cancels the underwater penalty. |
 | `boostTicks` | `40` | Ticks each boost lasts after a swing. |
 
-## Blocking
+## Blocking {#blocking .pt-4 .pt-md-0}
 
 Seaborne leading Blocking makes the **Shielded Tidecaller**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#seaborne)
 
-[← Cleaving Tidecaller](/adapt/mutation-abilities/seaborne#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Tidecaller →](/adapt/mutation-abilities/seaborne#brewing)
+[← Previous](/adapt/mutation-abilities/seaborne#axes "Cleaving Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#brewing "Distilled Tidecaller")
 
 ### Ram Jet
 
@@ -251,11 +251,11 @@ Passive: while you swim with a shield in your off hand, projectiles shot by mobs
 | `arcByLevel` | `60, 90, 120` | Width of the front arc that is guarded at levels 1, 2 and 3, in degrees. |
 | `durabilityPerBlock` | `2` | Shield durability each block costs. |
 
-## Brewing
+## Brewing {#brewing .pt-4 .pt-md-0}
 
 Seaborne leading Brewing makes the **Distilled Tidecaller**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#seaborne)
 
-[← Shielded Tidecaller](/adapt/mutation-abilities/seaborne#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Tidecaller →](/adapt/mutation-abilities/seaborne#chronos)
+[← Previous](/adapt/mutation-abilities/seaborne#blocking "Shielded Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#chronos "Timeless Tidecaller")
 
 ### Rain Dilution
 
@@ -309,11 +309,11 @@ Passive: when you jet with Maelstrom (sneak while swimming), each player you pas
 | `watchTicks` | `12` | Ticks after the jet that players can still be passed. |
 | `maxAllies` | `4` | Most players one jet shares with. |
 
-## Chronos
+## Chronos {#chronos .pt-4 .pt-md-0}
 
 Seaborne leading Chronos makes the **Timeless Tidecaller**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#seaborne)
 
-[← Distilled Tidecaller](/adapt/mutation-abilities/seaborne#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Tidecaller →](/adapt/mutation-abilities/seaborne#crafting)
+[← Previous](/adapt/mutation-abilities/seaborne#brewing "Distilled Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#crafting "Forged Tidecaller")
 
 ### Echo Trident
 
@@ -364,11 +364,11 @@ Passive: while you swim with a full air bar, every few seconds one second of sto
 | `bubblesPerSecondByLevel` | `4, 3, 2` | Spare bubbles, one a second, banked per stored second at levels 1, 2 and 3. |
 | `maxStoredSeconds` | `600` | Most seconds a bottle can hold from banked breath. |
 
-## Crafting
+## Crafting {#crafting .pt-4 .pt-md-0}
 
 Seaborne leading Crafting makes the **Forged Tidecaller**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#seaborne)
 
-[← Timeless Tidecaller](/adapt/mutation-abilities/seaborne#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Tidecaller →](/adapt/mutation-abilities/seaborne#discovery)
+[← Previous](/adapt/mutation-abilities/seaborne#chronos "Timeless Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#discovery "Wayfaring Tidecaller")
 
 ### Gutting Table
 
@@ -415,11 +415,11 @@ Passive: the first time you open a sunken chest, barrel or other container (wate
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `repairByLevel` | `0.25, 0.5, 0.75` | Share of the lost durability restored at levels 1, 2 and 3. |
 
-## Discovery
+## Discovery {#discovery .pt-4 .pt-md-0}
 
 Seaborne leading Discovery makes the **Wayfaring Tidecaller**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#seaborne)
 
-[← Forged Tidecaller](/adapt/mutation-abilities/seaborne#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Tidecaller →](/adapt/mutation-abilities/seaborne#enchanting)
+[← Previous](/adapt/mutation-abilities/seaborne#crafting "Forged Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#enchanting "Runic Tidecaller")
 
 ### Charted Catch
 
@@ -467,11 +467,11 @@ Passive: Explorer's Luck gives you bonus damage against each kind of mob you hav
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `multiplierByLevel` | `1.5, 2, 2.5` | Times your banked Field Notes bonus a thrown trident deals to water mobs at levels 1, 2 and 3. |
 
-## Enchanting
+## Enchanting {#enchanting .pt-4 .pt-md-0}
 
 Seaborne leading Enchanting makes the **Runic Tidecaller**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#seaborne)
 
-[← Wayfaring Tidecaller](/adapt/mutation-abilities/seaborne#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Tidecaller →](/adapt/mutation-abilities/seaborne#excavation)
+[← Previous](/adapt/mutation-abilities/seaborne#discovery "Wayfaring Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#excavation "Earthen Tidecaller")
 
 ### Deep Tome
 
@@ -519,11 +519,11 @@ Passive: each heart you regenerate while in water, such as from Leviathan's Rege
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `durabilityPerHeartByLevel` | `1, 2, 3` | Durability mended per heart healed at levels 1, 2 and 3. |
 
-## Excavation
+## Excavation {#excavation .pt-4 .pt-md-0}
 
 Seaborne leading Excavation makes the **Earthen Tidecaller**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#seaborne)
 
-[← Runic Tidecaller](/adapt/mutation-abilities/seaborne#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Tidecaller →](/adapt/mutation-abilities/seaborne#golemancy)
+[← Previous](/adapt/mutation-abilities/seaborne#enchanting "Runic Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#golemancy "Clockwork Tidecaller")
 
 ### Seabed Bore
 
@@ -573,11 +573,11 @@ Passive: when a trident you throw hits sand, gravel, clay or mud, it digs that b
 | `depthByLevel` | `1, 2, 3` | Blocks dug straight down from the hit at levels 1, 2 and 3. |
 | `returnTicks` | `10` | Ticks after the hit before the drops reach your inventory. |
 
-## Golemancy
+## Golemancy {#golemancy .pt-4 .pt-md-0}
 
 Seaborne leading Golemancy makes the **Clockwork Tidecaller**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#seaborne)
 
-[← Earthen Tidecaller](/adapt/mutation-abilities/seaborne#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Tidecaller →](/adapt/mutation-abilities/seaborne#herbalism)
+[← Previous](/adapt/mutation-abilities/seaborne#excavation "Earthen Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#herbalism "Verdant Tidecaller")
 
 ### Storm Charge
 
@@ -629,11 +629,11 @@ Passive: Leviathan's Tidal Ward is absorption hearts that build while you are we
 | `wardByLevel` | `2, 3, 4` | Absorption points added per intercepted hit at levels 1, 2 and 3; 2 points are a heart. |
 | `reach` | `4` | Distance in blocks between you and the golem for the hit to count. |
 
-## Herbalism
+## Herbalism {#herbalism .pt-4 .pt-md-0}
 
 Seaborne leading Herbalism makes the **Verdant Tidecaller**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#seaborne)
 
-[← Clockwork Tidecaller](/adapt/mutation-abilities/seaborne#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Tidecaller →](/adapt/mutation-abilities/seaborne#hunter)
+[← Previous](/adapt/mutation-abilities/seaborne#golemancy "Clockwork Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#hunter "Feral Tidecaller")
 
 ### Kelp Garden
 
@@ -691,11 +691,11 @@ Passive: breaking seagrass or kelp while you are in water and short of air gives
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `bubblesByLevel` | `1, 2, 3` | Air bubbles given back per sea plant at levels 1, 2 and 3; a full bar holds 10. |
 
-## Hunter
+## Hunter {#hunter .pt-4 .pt-md-0}
 
 Seaborne leading Hunter makes the **Feral Tidecaller**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#seaborne)
 
-[← Verdant Tidecaller](/adapt/mutation-abilities/seaborne#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Tidecaller →](/adapt/mutation-abilities/seaborne#kinetics)
+[← Previous](/adapt/mutation-abilities/seaborne#herbalism "Verdant Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#kinetics "Kinetic Tidecaller")
 
 ### Trident Harpoon
 
@@ -748,11 +748,11 @@ Passive: for several seconds after a mob or player hits you, your Luck (better f
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `ticksByLevel` | `200, 300, 400` | Ticks the doubled Luck lasts after a hit at levels 1, 2 and 3. |
 
-## Kinetics
+## Kinetics {#kinetics .pt-4 .pt-md-0}
 
 Seaborne leading Kinetics makes the **Kinetic Tidecaller**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#seaborne)
 
-[← Feral Tidecaller](/adapt/mutation-abilities/seaborne#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Tidecaller →](/adapt/mutation-abilities/seaborne#nether)
+[← Previous](/adapt/mutation-abilities/seaborne#hunter "Feral Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#nether "Infernal Tidecaller")
 
 ### Jet Lance
 
@@ -808,11 +808,11 @@ Passive: when a trident you throw hits a target, a gust pushes the mobs around t
 | `strength` | `1.2` | Sideways push strength in blocks per tick. |
 | `lift` | `0.4` | Upward push in blocks per tick. |
 
-## Nether
+## Nether {#nether .pt-4 .pt-md-0}
 
 Seaborne leading Nether makes the **Infernal Tidecaller**. [Swap lead to Nether](/adapt/mutation-abilities/nether#seaborne)
 
-[← Kinetic Tidecaller](/adapt/mutation-abilities/seaborne#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Tidecaller →](/adapt/mutation-abilities/seaborne#pickaxes)
+[← Previous](/adapt/mutation-abilities/seaborne#kinetics "Kinetic Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#pickaxes "Deep Tidecaller")
 
 ### Quenching Trident
 
@@ -867,11 +867,11 @@ Passive: while you have Fire Resistance, cast your fishing rod into lava, wait a
 | `waitTicks` | `100` | Ticks the bobber must sit in lava before a reel can catch. |
 | `vanillaXp` | `2` | Vanilla XP dropped with each lava catch. |
 
-## Pickaxes
+## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
 Seaborne leading Pickaxes makes the **Deep Tidecaller**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#seaborne)
 
-[← Infernal Tidecaller](/adapt/mutation-abilities/seaborne#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Tidecaller →](/adapt/mutation-abilities/seaborne#ranged)
+[← Previous](/adapt/mutation-abilities/seaborne#nether "Infernal Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#ranged "Far-Sighted Tidecaller")
 
 ### Deep Line
 
@@ -922,11 +922,11 @@ Passive: when a trident you throw hits an ore block, the ore breaks as if mined 
 | `cooldownMillisByLevel` | `15000, 10000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `returnTicks` | `10` | Ticks after the hit before the drop reaches your inventory. |
 
-## Ranged
+## Ranged {#ranged .pt-4 .pt-md-0}
 
 Seaborne leading Ranged makes the **Far-Sighted Tidecaller**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#seaborne)
 
-[← Deep Tidecaller](/adapt/mutation-abilities/seaborne#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Tidecaller →](/adapt/mutation-abilities/seaborne#rift)
+[← Previous](/adapt/mutation-abilities/seaborne#pickaxes "Deep Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#rift "Rifted Tidecaller")
 
 ### Seeking Trident
 
@@ -985,11 +985,11 @@ Passive: while you are wet (in water, or with rain falling on you), each plain a
 | `recoveryChance` | `0.3` | Arrow Recovery's chance this multiplies, per hit. |
 | `multiplierByLevel` | `1.25, 1.5, 2` | Times Arrow Recovery's chance while wet at levels 1, 2 and 3. |
 
-## Rift
+## Rift {#rift .pt-4 .pt-md-0}
 
 Seaborne leading Rift makes the **Rifted Tidecaller**. [Swap lead to Rift](/adapt/mutation-abilities/rift#seaborne)
 
-[← Far-Sighted Tidecaller](/adapt/mutation-abilities/seaborne#ranged) · [All mutations](/adapt/mutation-abilities) · [Silent Tidecaller →](/adapt/mutation-abilities/seaborne#stealth)
+[← Previous](/adapt/mutation-abilities/seaborne#ranged "Far-Sighted Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#stealth "Silent Tidecaller")
 
 ### Rift Hook
 
@@ -1035,11 +1035,11 @@ Passive: when a catch would not fit in your inventory, it goes into your ender c
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 
-## Stealth
+## Stealth {#stealth .pt-4 .pt-md-0}
 
 Seaborne leading Stealth makes the **Silent Tidecaller**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#seaborne)
 
-[← Rifted Tidecaller](/adapt/mutation-abilities/seaborne#rift) · [All mutations](/adapt/mutation-abilities) · [Bladed Tidecaller →](/adapt/mutation-abilities/seaborne#swords)
+[← Previous](/adapt/mutation-abilities/seaborne#rift "Rifted Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#swords "Bladed Tidecaller")
 
 ### Ink Shroud
 
@@ -1090,11 +1090,11 @@ Sneak, or be invisible, and throw a trident while no mob near you is targeting y
 | `shareByLevel` | `0.5, 0.75, 1` | Share of the Assassinate bonus a silent throw deals at levels 1, 2 and 3. |
 | `watchRadius` | `16` | Radius in blocks checked for mobs hunting you when you throw. |
 
-## Swords
+## Swords {#swords .pt-4 .pt-md-0}
 
 Seaborne leading Swords makes the **Bladed Tidecaller**. [Swap lead to Swords](/adapt/mutation-abilities/swords#seaborne)
 
-[← Silent Tidecaller](/adapt/mutation-abilities/seaborne#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Tidecaller →](/adapt/mutation-abilities/seaborne#taming)
+[← Previous](/adapt/mutation-abilities/seaborne#stealth "Silent Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#taming "Wild Tidecaller")
 
 ### Riptide Cut
 
@@ -1148,11 +1148,11 @@ Passive: a trident you throw starts a bleed on what it hits: the target takes a 
 | `damagePerPulse` | `0.5` | Damage of each bleed pulse at full share; pulses land every 5 ticks. |
 | `bleedMillis` | `3000` | How long a bleed lasts, in milliseconds. |
 
-## Taming
+## Taming {#taming .pt-4 .pt-md-0}
 
 Seaborne leading Taming makes the **Wild Tidecaller**. [Swap lead to Taming](/adapt/mutation-abilities/taming#seaborne)
 
-[← Bladed Tidecaller](/adapt/mutation-abilities/seaborne#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Tidecaller →](/adapt/mutation-abilities/seaborne#tragoul)
+[← Previous](/adapt/mutation-abilities/seaborne#swords "Bladed Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#tragoul "Sanguine Tidecaller")
 
 ### Pod Leader
 
@@ -1204,11 +1204,11 @@ Passive: when you catch something with a cat you tamed near you, the cat brings 
 | `cooldownMillisByLevel` | `600000, 420000, 300000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `radius` | `8` | How near your cat must be while you fish, in blocks. |
 
-## TragOul
+## TragOul {#tragoul .pt-4 .pt-md-0}
 
 Seaborne leading TragOul makes the **Sanguine Tidecaller**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#seaborne)
 
-[← Wild Tidecaller](/adapt/mutation-abilities/seaborne#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Tidecaller →](/adapt/mutation-abilities/seaborne#unarmed)
+[← Previous](/adapt/mutation-abilities/seaborne#taming "Wild Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#unarmed "Iron-Fisted Tidecaller")
 
 ### Leeching Trident
 
@@ -1261,11 +1261,11 @@ Passive: when a mob dies within a moment of Maelstrom's lightning (the lightning
 | `minimumDamage` | `3` | Least blast damage. |
 | `maxTargets` | `8` | Most mobs one blast hits. |
 
-## Unarmed
+## Unarmed {#unarmed .pt-4 .pt-md-0}
 
 Seaborne leading Unarmed makes the **Iron-Fisted Tidecaller**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#seaborne)
 
-[← Sanguine Tidecaller](/adapt/mutation-abilities/seaborne#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Shade →](/adapt/mutation-abilities/stealth#agility)
+[← Previous](/adapt/mutation-abilities/seaborne#tragoul "Sanguine Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#agility "Fleet Shade")
 
 ### Jet Punch
 

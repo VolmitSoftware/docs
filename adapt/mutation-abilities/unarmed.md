@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Unarmed"
 description: "The abilities of every mutation Unarmed leads"
 published: true
-date: 2026-12-15T22:07:45.438Z
+date: 2026-12-15T22:15:53.865Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -13,11 +13,11 @@ Choose a partner below to see the three abilities you get when **Unarmed** leads
 
 Each ability's settings are in `adaptations/adapt/mutated/unarmed/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/unarmed/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
-## Agility
+## Agility {#agility .pt-4 .pt-md-0}
 
 Unarmed leading Agility makes the **Fleet Brawler**. [Swap lead to Agility](/adapt/mutation-abilities/agility#unarmed)
 
-[← Iron-Fisted Bloodbinder](/adapt/mutation-abilities/tragoul#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Brawler →](/adapt/mutation-abilities/unarmed#architect)
+[← Previous](/adapt/mutation-abilities/tragoul#unarmed "Iron-Fisted Bloodbinder") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#architect "Stonewrought Brawler")
 
 ### Rebound Charge
 
@@ -74,11 +74,11 @@ Passive: after you Meditate (sneak and stand still with both hands empty, out of
 | `sprintTicks` | `60` | Ticks the built speed lasts once you sprint. |
 | `primedMillis` | `5000` | Time after Meditation the sprint stays primed, in milliseconds. |
 
-## Architect
+## Architect {#architect .pt-4 .pt-md-0}
 
 Unarmed leading Architect makes the **Stonewrought Brawler**. [Swap lead to Architect](/adapt/mutation-abilities/architect#unarmed)
 
-[← Fleet Brawler](/adapt/mutation-abilities/unarmed#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Brawler →](/adapt/mutation-abilities/unarmed#axes)
+[← Previous](/adapt/mutation-abilities/unarmed#agility "Fleet Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#axes "Cleaving Brawler")
 
 ### Boxed In
 
@@ -131,11 +131,11 @@ Passive: Meditation (sneak and stand still with both hands empty, out of combat)
 | `reach` | `3` | Blocks away a wall may stand and still close you in. |
 | `meditationGain` | `0.5` | Absorption Meditation builds per second on its own, which this multiplies. |
 
-## Axes
+## Axes {#axes .pt-4 .pt-md-0}
 
 Unarmed leading Axes makes the **Cleaving Brawler**. [Swap lead to Axes](/adapt/mutation-abilities/axes#unarmed)
 
-[← Stonewrought Brawler](/adapt/mutation-abilities/unarmed#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Brawler →](/adapt/mutation-abilities/unarmed#blocking)
+[← Previous](/adapt/mutation-abilities/unarmed#architect "Stonewrought Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#blocking "Shielded Brawler")
 
 ### Knuckle Felling
 
@@ -189,11 +189,11 @@ Sneak and punch the air or a block, with no tool in either hand, while facing na
 | `leavesByLevel` | `8, 16, 24` | Leaves one clap strips at levels 1, 2 and 3. |
 | `leafReach` | `5` | Blocks from your eyes the clap strips leaves. |
 
-## Blocking
+## Blocking {#blocking .pt-4 .pt-md-0}
 
 Unarmed leading Blocking makes the **Shielded Brawler**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#unarmed)
 
-[← Cleaving Brawler](/adapt/mutation-abilities/unarmed#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Brawler →](/adapt/mutation-abilities/unarmed#brewing)
+[← Previous](/adapt/mutation-abilities/unarmed#axes "Cleaving Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#brewing "Distilled Brawler")
 
 ### Iron Guard
 
@@ -260,11 +260,11 @@ Sneak and stand still, out of combat, with a shield in your off hand and nothing
 | `calmMillis` | `8000` | Time after a fight before the shield meditation starts, in milliseconds. |
 | `stillSquared` | `0.01` | Squared distance you may drift and still count as still. |
 
-## Brewing
+## Brewing {#brewing .pt-4 .pt-md-0}
 
 Unarmed leading Brewing makes the **Distilled Brawler**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#unarmed)
 
-[← Shielded Brawler](/adapt/mutation-abilities/unarmed#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Brawler →](/adapt/mutation-abilities/unarmed#chronos)
+[← Previous](/adapt/mutation-abilities/unarmed#blocking "Shielded Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#chronos "Timeless Brawler")
 
 ### Stolen Tonic
 
@@ -318,11 +318,11 @@ Sneak and punch the air or a block, with no tool in either hand, next to or faci
 | `effectTicksByLevel` | `60, 100, 160` | Ticks of the cloud's effect thrown creatures carry at levels 1, 2 and 3. |
 | `blowBlocks` | `4` | Blocks the clap blows the cloud forward. |
 
-## Chronos
+## Chronos {#chronos .pt-4 .pt-md-0}
 
 Unarmed leading Chronos makes the **Timeless Brawler**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#unarmed)
 
-[← Distilled Brawler](/adapt/mutation-abilities/unarmed#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Brawler →](/adapt/mutation-abilities/unarmed#crafting)
+[← Previous](/adapt/mutation-abilities/unarmed#brewing "Distilled Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#crafting "Forged Brawler")
 
 ### Echo Knuckles
 
@@ -374,11 +374,11 @@ Passive: while you Meditate (sneak and stand still with both hands empty, out of
 | `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
 | `speedByLevel` | `1.5, 2, 2.5` | How many times as fast the cooldown runs at levels 1, 2 and 3. |
 
-## Crafting
+## Crafting {#crafting .pt-4 .pt-md-0}
 
 Unarmed leading Crafting makes the **Forged Brawler**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#unarmed)
 
-[← Timeless Brawler](/adapt/mutation-abilities/unarmed#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Brawler →](/adapt/mutation-abilities/unarmed#discovery)
+[← Previous](/adapt/mutation-abilities/unarmed#chronos "Timeless Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#discovery "Wayfaring Brawler")
 
 ### Knuckle Breakdown
 
@@ -432,11 +432,11 @@ Passive: with Titan Fists, whose punches are far stronger with no armor on, wear
 | `piecesByLevel` | `2, 3, 4` | Most leather pieces worn that still count at levels 1, 2 and 3. |
 | `windowTicks` | `100` | Ticks one firing keeps the bonus working before it fires again. |
 
-## Discovery
+## Discovery {#discovery .pt-4 .pt-md-0}
 
 Unarmed leading Discovery makes the **Wayfaring Brawler**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#unarmed)
 
-[← Forged Brawler](/adapt/mutation-abilities/unarmed#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Brawler →](/adapt/mutation-abilities/unarmed#enchanting)
+[← Previous](/adapt/mutation-abilities/unarmed#crafting "Forged Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#enchanting "Runic Brawler")
 
 ### Knocking Fist
 
@@ -487,11 +487,11 @@ Break gravel, sand, red sand, dirt, coarse dirt or rooted dirt with an empty mai
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chanceByLevel` | `0.02, 0.03, 0.04` | Chance per block at levels 1, 2 and 3. |
 
-## Enchanting
+## Enchanting {#enchanting .pt-4 .pt-md-0}
 
 Unarmed leading Enchanting makes the **Runic Brawler**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#unarmed)
 
-[← Wayfaring Brawler](/adapt/mutation-abilities/unarmed#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Brawler →](/adapt/mutation-abilities/unarmed#excavation)
+[← Previous](/adapt/mutation-abilities/unarmed#discovery "Wayfaring Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#excavation "Earthen Brawler")
 
 ### Stripping Blow
 
@@ -540,11 +540,11 @@ Passive: once your Unbroken Combo has enough stacks, a punch with no tool in eit
 | `stacksByLevel` | `5, 4, 3` | Combo stacks needed at levels 1, 2 and 3. |
 | `ticksByLevel` | `160, 200, 240` | Ticks the enchantment stays off at levels 1, 2 and 3. |
 
-## Excavation
+## Excavation {#excavation .pt-4 .pt-md-0}
 
 Unarmed leading Excavation makes the **Earthen Brawler**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#unarmed)
 
-[← Runic Brawler](/adapt/mutation-abilities/unarmed#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Brawler →](/adapt/mutation-abilities/unarmed#golemancy)
+[← Previous](/adapt/mutation-abilities/unarmed#enchanting "Runic Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#golemancy "Clockwork Brawler")
 
 ### Earth Clap
 
@@ -603,11 +603,11 @@ Passive: digging any dirt, grass block, podzol or mycelium with a shovel may ope
 | `graveCooldownMillis` | `20000` | Milliseconds between graves for one player. |
 | `chanceByLevel` | `0.3, 0.6, 1` | Chance of the second roll at levels 1, 2 and 3. |
 
-## Golemancy
+## Golemancy {#golemancy .pt-4 .pt-md-0}
 
 Unarmed leading Golemancy makes the **Clockwork Brawler**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#unarmed)
 
-[← Earthen Brawler](/adapt/mutation-abilities/unarmed#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Brawler →](/adapt/mutation-abilities/unarmed#herbalism)
+[← Previous](/adapt/mutation-abilities/unarmed#excavation "Earthen Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#herbalism "Verdant Brawler")
 
 ### Tag Team
 
@@ -666,11 +666,11 @@ Sneak and right-click your own copper or frost golem with both hands empty to th
 | `safeMillis` | `4000` | Time the tossed golem takes no fall damage, in milliseconds. |
 | `maxFlightTicks` | `40` | Longest the toss is followed, in ticks. |
 
-## Herbalism
+## Herbalism {#herbalism .pt-4 .pt-md-0}
 
 Unarmed leading Herbalism makes the **Verdant Brawler**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#unarmed)
 
-[← Clockwork Brawler](/adapt/mutation-abilities/unarmed#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Brawler →](/adapt/mutation-abilities/unarmed#hunter)
+[← Previous](/adapt/mutation-abilities/unarmed#golemancy "Clockwork Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#hunter "Feral Brawler")
 
 ### Thresher's Fist
 
@@ -717,11 +717,11 @@ Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) h
 | `cooldownMillisByLevel` | `8000, 8000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `holdTicksByLevel` | `20, 30, 40` | Ticks the cobweb holds at levels 1, 2 and 3. |
 
-## Hunter
+## Hunter {#hunter .pt-4 .pt-md-0}
 
 Unarmed leading Hunter makes the **Feral Brawler**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#unarmed)
 
-[← Verdant Brawler](/adapt/mutation-abilities/unarmed#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Brawler →](/adapt/mutation-abilities/unarmed#kinetics)
+[← Previous](/adapt/mutation-abilities/unarmed#herbalism "Verdant Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#kinetics "Kinetic Brawler")
 
 ### Ground and Pound
 
@@ -776,11 +776,11 @@ Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) k
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `extraRollByLevel` | `0.2, 0.35, 0.5` | Chance of an extra loot roll when the disarmed mob dies, at levels 1, 2 and 3. |
 
-## Kinetics
+## Kinetics {#kinetics .pt-4 .pt-md-0}
 
 Unarmed leading Kinetics makes the **Kinetic Brawler**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#unarmed)
 
-[← Feral Brawler](/adapt/mutation-abilities/unarmed#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Brawler →](/adapt/mutation-abilities/unarmed#nether)
+[← Previous](/adapt/mutation-abilities/unarmed#hunter "Feral Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#nether "Infernal Brawler")
 
 ### Falling Clap
 
@@ -840,11 +840,11 @@ Passive: when a mob or player hits you while your Unbroken Combo has a few stack
 | `minStacks` | `3` | Combo stacks you need when the hit lands. |
 | `resistance` | `1` | Knockback resistance the brace adds. |
 
-## Nether
+## Nether {#nether .pt-4 .pt-md-0}
 
 Unarmed leading Nether makes the **Infernal Brawler**. [Swap lead to Nether](/adapt/mutation-abilities/nether#unarmed)
 
-[← Kinetic Brawler](/adapt/mutation-abilities/unarmed#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Brawler →](/adapt/mutation-abilities/unarmed#pickaxes)
+[← Previous](/adapt/mutation-abilities/unarmed#kinetics "Kinetic Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#pickaxes "Deep Brawler")
 
 ### Flint Knuckles
 
@@ -899,11 +899,11 @@ Passive: when you kill a mob with no tool in either hand while you are on fire, 
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `resistanceTicksByLevel` | `60, 100, 160` | Ticks of Fire Resistance at levels 1, 2 and 3. |
 
-## Pickaxes
+## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
 Unarmed leading Pickaxes makes the **Deep Brawler**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#unarmed)
 
-[← Infernal Brawler](/adapt/mutation-abilities/unarmed#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Brawler →](/adapt/mutation-abilities/unarmed#ranged)
+[← Previous](/adapt/mutation-abilities/unarmed#nether "Infernal Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#ranged "Far-Sighted Brawler")
 
 ### Knuckle Chisel
 
@@ -955,11 +955,11 @@ Passive: while you Meditate (sneak and stand still with both hands empty, out of
 | `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
 | `repairByLevel` | `1, 2, 3` | Durability each hotbar pickaxe gets back per second at levels 1, 2 and 3. |
 
-## Ranged
+## Ranged {#ranged .pt-4 .pt-md-0}
 
 Unarmed leading Ranged makes the **Far-Sighted Brawler**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#unarmed)
 
-[← Deep Brawler](/adapt/mutation-abilities/unarmed#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Brawler →](/adapt/mutation-abilities/unarmed#rift)
+[← Previous](/adapt/mutation-abilities/unarmed#pickaxes "Deep Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#rift "Rifted Brawler")
 
 ### Living Arrow
 
@@ -1014,11 +1014,11 @@ Switch to a bow or crossbow while your Unbroken Combo has stacks, then shoot wit
 | `holdMillis` | `5000` | Time the stacks stay banked after the switch, in milliseconds. |
 | `maxTrackedShots` | `64` | Most banked shots remembered before old ones are dropped. |
 
-## Rift
+## Rift {#rift .pt-4 .pt-md-0}
 
 Unarmed leading Rift makes the **Rifted Brawler**. [Swap lead to Rift](/adapt/mutation-abilities/rift#unarmed)
 
-[← Far-Sighted Brawler](/adapt/mutation-abilities/unarmed#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Brawler →](/adapt/mutation-abilities/unarmed#seaborne)
+[← Previous](/adapt/mutation-abilities/unarmed#ranged "Far-Sighted Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#seaborne "Tidal Brawler")
 
 ### Punt Through
 
@@ -1071,11 +1071,11 @@ Sprint and left-click the air with an empty main hand while aiming at a mob or p
 | `damage` | `4` | Damage the blinked charge deals. |
 | `knockback` | `1` | Push of the blinked charge, as Battering Charge shoves. |
 
-## Seaborne
+## Seaborne {#seaborne .pt-4 .pt-md-0}
 
 Unarmed leading Seaborne makes the **Tidal Brawler**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#unarmed)
 
-[← Rifted Brawler](/adapt/mutation-abilities/unarmed#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Brawler →](/adapt/mutation-abilities/unarmed#stealth)
+[← Previous](/adapt/mutation-abilities/unarmed#rift "Rifted Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#stealth "Silent Brawler")
 
 ### Drowning Grip
 
@@ -1132,11 +1132,11 @@ Passive: when you kill a mob with no tool in either hand while you are in water,
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `graceTicksByLevel` | `60, 100, 160` | Ticks of Dolphin's Grace at levels 1, 2 and 3. |
 
-## Stealth
+## Stealth {#stealth .pt-4 .pt-md-0}
 
 Unarmed leading Stealth makes the **Silent Brawler**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#unarmed)
 
-[← Tidal Brawler](/adapt/mutation-abilities/unarmed#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Brawler →](/adapt/mutation-abilities/unarmed#swords)
+[← Previous](/adapt/mutation-abilities/unarmed#seaborne "Tidal Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#swords "Bladed Brawler")
 
 ### Pickpocket Jab
 
@@ -1193,11 +1193,11 @@ Sneak and punch the air or a block, with no tool in either hand, while you stand
 | `cloudRadius` | `3` | Radius of the blown cloud in blocks. |
 | `cloudPulses` | `8` | Pulses the blown cloud lasts, half a second each. |
 
-## Swords
+## Swords {#swords .pt-4 .pt-md-0}
 
 Unarmed leading Swords makes the **Bladed Brawler**. [Swap lead to Swords](/adapt/mutation-abilities/swords#unarmed)
 
-[← Silent Brawler](/adapt/mutation-abilities/unarmed#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Brawler →](/adapt/mutation-abilities/unarmed#taming)
+[← Previous](/adapt/mutation-abilities/unarmed#stealth "Silent Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#taming "Wild Brawler")
 
 ### Catch Blade
 
@@ -1248,11 +1248,11 @@ Sprint and punch a mob or player with an empty main hand to give it Slowness for
 | `slowTicksByLevel` | `40, 60, 80` | Ticks of Slowness at levels 1, 2 and 3. |
 | `slowAmplifier` | `1` | Slowness amplifier, as Hamstring applies it. |
 
-## Taming
+## Taming {#taming .pt-4 .pt-md-0}
 
 Unarmed leading Taming makes the **Wild Brawler**. [Swap lead to Taming](/adapt/mutation-abilities/taming#unarmed)
 
-[← Bladed Brawler](/adapt/mutation-abilities/unarmed#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Brawler →](/adapt/mutation-abilities/unarmed#tragoul)
+[← Previous](/adapt/mutation-abilities/unarmed#swords "Bladed Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#tragoul "Sanguine Brawler")
 
 ### Pack Combo
 
@@ -1306,11 +1306,11 @@ Passive: when you kill a mob with no tool in either hand, each hurt pet near you
 | `healByLevel` | `2, 3, 4` | Health each pet gets back at levels 1, 2 and 3. |
 | `petRadius` | `8` | Blocks around you pets must be to be healed. |
 
-## TragOul
+## TragOul {#tragoul .pt-4 .pt-md-0}
 
 Unarmed leading TragOul makes the **Sanguine Brawler**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#unarmed)
 
-[← Wild Brawler](/adapt/mutation-abilities/unarmed#taming) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Runner →](/adapt/mutation-abilities/agility#architect)
+[← Previous](/adapt/mutation-abilities/unarmed#taming "Wild Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#architect "Stonewrought Runner")
 
 ### Red Haymaker
 
