@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Architect"
 description: "The abilities of every mutation Architect leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1021,7 +1021,7 @@ Architect leading Stealth makes the **Silent Mason**. [Swap lead to Stealth](/ad
 ### Hide Wall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hide Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/1-hide-wall.8e6b48dbcda5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hide Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/1-hide-wall.29f68c47421f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
@@ -1039,7 +1039,7 @@ Sneak and place a block right between you and a mob that is after you, blocking 
 ### Mortar Dust
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mortar Dust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust.6ae503309ac3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mortar Dust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust.57d5cd16cf97-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -1057,7 +1057,7 @@ Passive: when Wrecking Hand's quick break (your recent blocks break at once and 
 ### Thrown Distraction
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thrown Distraction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/3-thrown-distraction.18994f0971eb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thrown Distraction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/3-thrown-distraction.b868329d53e7-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.

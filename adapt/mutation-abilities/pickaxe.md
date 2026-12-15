@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Pickaxes"
 description: "The abilities of every mutation Pickaxes leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1018,7 +1018,7 @@ Pickaxes leading Stealth makes the **Silent Delver**. [Swap lead to Stealth](/ad
 ### Muffled Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Muffled Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick.3fe708906bff-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Muffled Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick.27fd2ede0a60-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1033,7 +1033,7 @@ Passive: while you sneak with a pickaxe in hand, sculk sensors and shriekers may
 ### Cave Ambush
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cave Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/2-cave-ambush.8d554bb289f7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cave Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/2-cave-ambush.e5394aa1bc0c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 3 s.
@@ -1051,7 +1051,7 @@ While you hold Death Mark, sneak and hit a mob with a pickaxe before it targets 
 ### Rock Skin Ghost
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rock Skin Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost.2bc5f22e3eed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rock Skin Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost.3aad9174bcb3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

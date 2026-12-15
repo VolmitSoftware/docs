@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Adapt command syntax, effects, and permission nodes"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-15T22:07:46.240Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -36,7 +36,7 @@ Commands name skills and adaptations by id: `swords`, `rift`, `herbalism/luck`, 
 | `/adapt give <item> [amount=1] [player]` | `adapt.give` | Give Adapt items. See [Giving items](#giving-items) |
 | `/adapt claim-skill <skill> <level> [player]` | `adapt.determine` | Set a skill to level 0–100 |
 | `/adapt claim-adaptation <adaptation> <level> [force=false] [player]` | `adapt.determine` | Set an adaptation level |
-| `/adapt mutate [lead] [partner]` | `adapt.mutate` | Merge two of your skills into a mutated skill. See [Mutations](/adapt/35-mutations) |
+| `/adapt mutate [lead=<skill>] [partner=<skill>]` | `adapt.mutate` | Open the skill picker or supply both skills to merge them immediately. See [Mutations](/adapt/35-mutations#mutate-two-skills) |
 | `/adapt unmutate <skill> [player]` | `adapt.mutate.reset` | Remove one of a player's mutations; both parent skills come back. `skill` is the mutated skill, its lead or its partner, or `all` for every mutation. `player` defaults to you. See [Mutations](/adapt/35-mutations#undoing-a-mutation) |
 | `/adapt masterwork [skill] [player]` | `adapt.masterwork` | Masterwork one of your skills; players cannot undo it. Without `skill`, lists your skills and where each stands. Naming another player needs `adapt.masterwork.reset`. See [Masterwork](/adapt/02-concepts#masterwork) |
 | `/adapt masterwork preview <skill> [player]` | `adapt.masterwork.reset` | Play a skill's masterwork ceremony, title and toast without masterworking it or announcing it |

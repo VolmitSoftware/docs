@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Axes"
 description: "The abilities of every mutation Axes leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1050,7 +1050,7 @@ Axes leading Stealth makes the **Silent Reaver**. [Swap lead to Stealth](/adapt/
 ### Silent Hatchet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Silent Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/1-silent-hatchet.04ce099a3f50-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Silent Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/1-silent-hatchet.f2f4ea6d0d10-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1068,12 +1068,12 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 ### Leaf Curtain
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Leaf Curtain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/2-leaf-curtain.8eeaa630bbd1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Leaf Curtain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/2-leaf-curtain.370e02044d91-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 15 s, 12 s at levels 1, 2 and 3.
 
-Sneak and break leaves with an axe to hide behind falling leaves: you turn invisible for a few seconds, mobs chasing you lose track of you, and no mob can target you until it ends.
+Sneak and break leaves with an axe. Leaves fall from the branch as you and your gear vanish. Mobs chasing you lose track of you, and other mobs cannot target you until the effect ends.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1083,7 +1083,7 @@ Sneak and break leaves with an axe to hide behind falling leaves: you turn invis
 ### Blinding Splinter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blinding Splinter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/3-blinding-splinter.e85f8551581f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blinding Splinter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/3-blinding-splinter.ea798ff745fb-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.

@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Unarmed"
 description: "The abilities of every mutation Unarmed leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1141,7 +1141,7 @@ Unarmed leading Stealth makes the **Silent Brawler**. [Swap lead to Stealth](/ad
 ### Pickpocket Jab
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pickpocket Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/1-pickpocket-jab.b6fc0493b629-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pickpocket Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/1-pickpocket-jab.95fd33028c13-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1156,7 +1156,7 @@ Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) k
 ### Nerve Strike
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Nerve Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/2-nerve-strike.4ac14928f0bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Nerve Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/2-nerve-strike.035224ff2511-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1174,7 +1174,7 @@ Passive: while you have Unbroken Combo, a punch with no tool in either hand on a
 ### Smoke Clap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smoke Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/3-smoke-clap.7091072a895f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smoke Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/3-smoke-clap.92e50b955e9f-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.

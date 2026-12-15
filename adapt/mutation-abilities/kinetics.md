@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Kinetics"
 description: "The abilities of every mutation Kinetics leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1051,7 +1051,7 @@ Kinetics leading Stealth makes the **Silent Meteor**. [Swap lead to Stealth](/ad
 ### Shadow Drop
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shadow Drop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/1-shadow-drop.b6072e31fbf3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shadow Drop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/1-shadow-drop.97433a75919e-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1067,12 +1067,12 @@ Passive: with Death Mark, a mace smash (a mace hit while falling) on a mob that 
 ### Lunge Shade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lunge Shade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/2-lunge-shade.fe3525c5463a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lunge Shade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/2-lunge-shade.aa5c3966cbd2-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-Passive: with Phantom Decoy, when you jab with a spear enchanted with Lunge, the mobs chasing you near the spot you jabbed from lose you for a few seconds and walk back to that spot. Needs a game version with spears.
+With Phantom Decoy, jab with a spear enchanted with Lunge. A moving double stays at the start of your lunge. Nearby mobs that were chasing you turn toward it and cannot target you again for a few seconds. Your standing Phantom Decoy remains available for a swap. This ability requires a game version with spears.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1083,7 +1083,7 @@ Passive: with Phantom Decoy, when you jab with a spear enchanted with Lunge, the
 ### Pocket Hush
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pocket Hush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush.4c5778e48c06-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pocket Hush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush.b51dbab840e6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

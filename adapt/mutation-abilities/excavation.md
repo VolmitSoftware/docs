@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Excavation"
 description: "The abilities of every mutation Excavation leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1046,7 +1046,7 @@ Excavation leading Stealth makes the **Silent Dredger**. [Swap lead to Stealth](
 ### Shaft Foxhole
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shaft Foxhole" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/1-shaft-foxhole.6dd1f870d1d1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shaft Foxhole" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/1-shaft-foxhole.3fb9a0791f3e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1064,7 +1064,7 @@ Sneak and dig soft ground with a shovel to sink a Landshaper shaft, then stand a
 ### Quiet Digging
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quiet Digging" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/2-quiet-digging.1335e8008233-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quiet Digging" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/2-quiet-digging.a12ea75b7468-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1080,7 +1080,7 @@ Sneak and dig soft ground with a shovel, and for a moment after each dig no mob 
 ### Ambush Launch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ambush Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/3-ambush-launch.1ae1811e1f69-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ambush Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/3-ambush-launch.a5731a604e3e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.

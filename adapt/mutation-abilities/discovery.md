@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Discovery"
 description: "The abilities of every mutation Discovery leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1080,7 +1080,7 @@ Discovery leading Stealth makes the **Silent Seeker**. [Swap lead to Stealth](/a
 ### Unseen Study
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unseen Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study.4834840dfb8d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unseen Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study.3fd1c3149b4e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1098,7 +1098,7 @@ Look at a mob and your action bar shows whether it can see you. If it can, keep 
 ### Blindside Notes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blindside Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes.ea5983770b9c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blindside Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes.338fbae7dec5-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1113,7 +1113,7 @@ Passive: when you hit a mob that is not after you and has no line of sight to yo
 ### Vanishing Lesson
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Vanishing Lesson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson.411012c0ec8e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Vanishing Lesson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson.4590a09ede5e-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

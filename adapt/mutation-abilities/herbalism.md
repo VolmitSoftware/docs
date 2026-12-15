@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Herbalism"
 description: "The abilities of every mutation Herbalism leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1026,7 +1026,7 @@ Herbalism leading Stealth makes the **Silent Warden**. [Swap lead to Stealth](/a
 ### Swarm Cover
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Swarm Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/1-swarm-cover.f487a982bed8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Swarm Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/1-swarm-cover.c3eaa0638520-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -1043,7 +1043,7 @@ Passive: while you hold a flower, a mob that starts targeting you is swarmed by 
 ### Quiet Harvest
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quiet Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/2-quiet-harvest.f1591828b0c6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quiet Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/2-quiet-harvest.b4472374bfe9-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1058,7 +1058,7 @@ Sneak and right-click a ripe crop with a hoe while you are invisible, from Umbra
 ### Night Snack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Night Snack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack.6703789908b1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Night Snack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack.9ae403abb2c6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.

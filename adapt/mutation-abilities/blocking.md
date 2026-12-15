@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Blocking"
 description: "The abilities of every mutation Blocking leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1038,7 +1038,7 @@ Blocking leading Stealth makes the **Silent Bulwark**. [Swap lead to Stealth](/a
 ### Hunkered Down
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunkered Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/1-hunkered-down.1a89ebd7ba85-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hunkered Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/1-hunkered-down.78f7eb59c049-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1057,12 +1057,12 @@ Sneak while blocking with a shield for a moment, and mobs that have not hit you 
 ### Parry Fade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Parry Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/2-parry-fade.14b333eacf90-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Parry Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/2-parry-fade.8a5f9ad58676-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
-Parry a hit or shot from a mob (raise your shield just before it lands, facing the attacker) to slip a short step sideways and leave a shadow where you stood. The mob walks to the shadow and cannot target you for a few seconds.
+Face a mob and raise your shield just before its hit or shot lands. You slip sideways into open space while a double takes your place. The attacker turns on the double and cannot target you for a few seconds. Your standing Phantom Decoy remains available for a swap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1073,7 +1073,7 @@ Parry a hit or shot from a mob (raise your shield just before it lands, facing t
 ### Ghost Board
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghost Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/3-ghost-board.79931f79a83d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ghost Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/3-ghost-board.abadd06c4628-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

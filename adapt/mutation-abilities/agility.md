@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Agility"
 description: "The abilities of every mutation Agility leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1075,7 +1075,7 @@ Agility leading Stealth makes the **Silent Runner**. [Swap lead to Stealth](/ada
 ### Blur Sprint
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blur Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/1-blur-sprint.5b65aee289e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blur Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/1-blur-sprint.cb5268f042a0-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -1090,12 +1090,12 @@ Passive: while you sprint at the top speed of Slipstream's run (your sprint spee
 ### Shadow Dash
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Shadow Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/2-shadow-dash.2eb5ed9d38ef-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shadow Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/2-shadow-dash.9eb339d4c75e-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: a Skyrunner air dash (left-click the air while airborne, for one mid-air charge) made while you are invisible makes every nearby mob that is targeting you lose track of you. It works a limited number of times each time you go invisible.
+While invisible, left-click in midair to use Skyrunner’s air dash. If nearby mobs are hunting you, they lose your trail and a brief double appears where you dashed. Each stretch of invisibility gives you a limited number of escapes.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1106,12 +1106,12 @@ Passive: a Skyrunner air dash (left-click the air while airborne, for one mid-ai
 ### Tuck and Vanish
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tuck and Vanish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/3-tuck-and-vanish.93e538231fe3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tuck and Vanish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/3-tuck-and-vanish.4bcf1f2ab5ad-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
 
-Passive: when Untouchable's roll saves you from a fall (a fall up to a set height ends in a roll that cancels its damage), a decoy (an armor stand with your name) is left where you landed. Nearby mobs that were targeting you turn on it, and you turn invisible for a moment.
+When Untouchable saves you from a fall, a moving double takes your place at the end of the roll. It draws nearby mobs that were chasing you. You and your gear vanish briefly, giving you time to get away.
 
 | Key | Default | What it does |
 |---|---|---|

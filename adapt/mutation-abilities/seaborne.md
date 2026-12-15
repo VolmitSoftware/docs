@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Seaborne"
 description: "The abilities of every mutation Seaborne leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1044,7 +1044,7 @@ Seaborne leading Stealth makes the **Silent Tidecaller**. [Swap lead to Stealth]
 ### Ink Shroud
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ink Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/1-ink-shroud.6a053ebdfdbc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ink Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/1-ink-shroud.69ef2c23ee36-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
@@ -1060,12 +1060,12 @@ Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its
 ### Jet Decoy
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Jet Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/2-jet-decoy.f52858952fa1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Jet Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/2-jet-decoy.d8b56bb263ad-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 25 s, 20 s, 15 s at levels 1, 2 and 3.
 
-Passive: Maelstrom's jet (sneak while swimming) leaves a decoy where it started: a copy of you that nearby mobs attack instead of you until it fades. A new decoy replaces any decoy you already have.
+Sneak while swimming to use Maelstrom’s jet. A double stays behind and draws nearby mobs while you swim away.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1076,7 +1076,7 @@ Passive: Maelstrom's jet (sneak while swimming) leaves a decoy where it started:
 ### Silent Trident
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Silent Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/3-silent-trident.f927fdc6eed9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Silent Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/3-silent-trident.2b29f34fcf55-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.

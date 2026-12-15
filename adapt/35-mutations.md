@@ -2,14 +2,14 @@
 title: "Mutations"
 description: "Merge two skills into a mutated skill with upgrades and pair abilities"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:46.240Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
-A mutation merges two of your skills into one mutated skill. Open the skill menu: once both skills reach the mutate level (15 by default, or whatever the server sets), you can mutate one with the other. The mutated skill replaces both, earns XP from both, and trades their adaptations for upgrades and abilities made for the pair. You cannot undo a mutation yourself.
+A mutation combines two skills into one. The new skill earns XP from both and trades their adaptations for upgrades and three abilities unique to that pairing. Both skills must reach level 15 unless your server sets a different minimum. You cannot undo a mutation yourself.
 
-[Browse all 552 mutations and watch their abilities](/adapt/mutation-abilities)
+[Browse all 552 mutations and watch their abilities](/adapt/mutation-abilities). Pick a lead skill and a partner. Use the arrows above the first video to move between pairs, or **Swap lead** to see what changes when you reverse the order.
 
 ## Requirements
 
@@ -26,7 +26,9 @@ A mutation merges two of your skills into one mutated skill. Open the skill menu
 3. Check what you gain and what you lose. Swap lead trades the two roles.
 4. Confirm.
 
-`/adapt mutate <lead> <partner>` does the same in one step. Leave out a skill and it opens the menu to pick it.
+Run `/adapt mutate` to choose both skills in the menu. If you already know the lead, `/adapt mutate lead=stealth` opens the partner list for Stealth.
+
+Supplying both skills **merges them immediately**. For example, `/adapt mutate lead=stealth partner=architect` creates [Stonewrought Shade](/adapt/mutation-abilities/stealth#architect). Check the [cost](#what-you-lose) before running it.
 
 ## Lead and partner
 
@@ -183,7 +185,7 @@ Tools you crafted stay in your inventory but do nothing. Placed scarecrows, shri
 
 | Command | Permission | Purpose |
 |---|---|---|
-| `/adapt mutate [lead] [partner]` | `adapt.mutate`, default everyone | Mutate two of your skills. A missing skill opens the menu to pick it |
+| `/adapt mutate [lead=<skill>] [partner=<skill>]` | `adapt.mutate`, default everyone | Open the skill picker or supply both skills to merge them immediately |
 | `/adapt unmutate <skill> [player]` | `adapt.mutate.reset`, default `op` | Undo one of a player's mutations. `skill` is the mutated skill, its lead or its partner, or `all` for every mutation the player holds. `player` defaults to you |
 
 ## Configuration

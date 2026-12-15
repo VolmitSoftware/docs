@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Hunter"
 description: "The abilities of every mutation Hunter leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1012,7 +1012,7 @@ Hunter leading Stealth makes the **Silent Predator**. [Swap lead to Stealth](/ad
 ### Ambush Instinct
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ambush Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct.e494dca3cb39-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ambush Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct.27eba95ea674-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1028,7 +1028,7 @@ Passive: when a hit you take turns you invisible through Vanishing Step, mobs ne
 ### Smoke Flight
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smoke Flight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/2-smoke-flight.91e2e1883f1c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smoke Flight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/2-smoke-flight.d5ed49730ce3-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
@@ -1045,7 +1045,7 @@ Passive: when a hit you take sets off Blood Frenzy and you carry gunpowder, one 
 ### Shadow Mend
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shadow Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/3-shadow-mend.20677314a293-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shadow Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/3-shadow-mend.aac1bade9373-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

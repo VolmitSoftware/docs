@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Enchanting"
 description: "The abilities of every mutation Enchanting leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1023,7 +1023,7 @@ Enchanting leading Stealth makes the **Silent Runesmith**. [Swap lead to Stealth
 ### Shadow Rune
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shadow Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/1-shadow-rune.62e25e15eb01-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shadow Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/1-shadow-rune.8bffdba87066-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1038,7 +1038,7 @@ Enchant leggings at an enchanting table while sneaking, and the top offer become
 ### Hidden Study
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hidden Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/2-hidden-study.92ff4b9a9fb2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hidden Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/2-hidden-study.3f163d04e4ab-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1054,7 +1054,7 @@ Passive: experience you collect while Umbral Form or Shadowmeld hides you (sneak
 ### Thorned Shadow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thorned Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/3-thorned-shadow.9319e2047c89-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thorned Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/3-thorned-shadow.fa2b10ccd687-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

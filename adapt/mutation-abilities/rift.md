@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Rift"
 description: "The abilities of every mutation Rift leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1012,12 +1012,12 @@ Rift leading Stealth makes the **Silent Voidwalker**. [Swap lead to Stealth](/ad
 ### Ghost Wake
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghost Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake.b205915775f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ghost Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake.cc7317bb6267-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 16 s, 12 s, 8 s at levels 1, 2 and 3.
 
-Passive: each Phase Step blink (double jump to teleport where you look) leaves a decoy where you stood, a copy of you that nearby mobs attack instead of you until it fades. No Smoke Pellet is used.
+Double jump to blink with Phase Step. A double appears where you took off and draws nearby mobs away from your landing spot. The blink uses no Smoke Pellet.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1028,7 +1028,7 @@ Passive: each Phase Step blink (double jump to teleport where you look) leaves a
 ### Hushed Magnet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hushed Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet.25f633567097-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hushed Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet.5b8989dec4e7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1045,7 +1045,7 @@ Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into 
 ### Void Fade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade.ee202c4b21fd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade.eae771de6c91-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

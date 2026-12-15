@@ -2,7 +2,7 @@
 title: "Mutation Abilities - TragOul"
 description: "The abilities of every mutation TragOul leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1110,7 +1110,7 @@ TragOul leading Stealth makes the **Silent Bloodbinder**. [Swap lead to Stealth]
 ### False Corpse
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of False Corpse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-stealth/1-false-corpse.81d960193bf5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of False Corpse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-stealth/1-false-corpse.c4f360547f6c-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1127,7 +1127,7 @@ Passive: when Deathless saves you from a killing blow (leaving you at half a hea
 ### Quiet Servants
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quiet Servants" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-stealth/2-quiet-servants.5da47c03eb02-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quiet Servants" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-stealth/2-quiet-servants.60a7b433e53a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1143,7 +1143,7 @@ Passive: your skeletal servants make no sound, and the first hit each one lands 
 ### Grave Shroud
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grave Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-stealth/3-grave-shroud.a4e14c5bc8fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grave Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-stealth/3-grave-shroud.d8ba4b783246-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.

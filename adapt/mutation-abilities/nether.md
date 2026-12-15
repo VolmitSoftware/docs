@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Nether"
 description: "The abilities of every mutation Nether leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1040,7 +1040,7 @@ Nether leading Stealth makes the **Silent Ashwalker**. [Swap lead to Stealth](/a
 ### Smoldering Veil
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smoldering Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/1-smoldering-veil.7b5b8c73e741-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smoldering Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/1-smoldering-veil.de37cd869608-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 6 s, 4 s, 3 s at levels 1, 2 and 3.
@@ -1056,7 +1056,7 @@ Passive: while fire, lava or magma is burning you, you leave a smoke cloud where
 ### Gilded Shadow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gilded Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/2-gilded-shadow.a2caa09ac2ba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gilded Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/2-gilded-shadow.c6684807265e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1072,7 +1072,7 @@ Passive: piglins do not target you while you sneak, and at the top level not at 
 ### Ash Cover
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ash Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/3-ash-cover.4132f9f096a2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ash Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/3-ash-cover.a1f2f10aa3b5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.

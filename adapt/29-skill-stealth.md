@@ -2,7 +2,7 @@
 title: "Skill - Stealth"
 description: "Stealth XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -17,13 +17,15 @@ Every adaptation has an Enabled control at the bottom of its level screen. Perso
 ### Silent Step (`stealth-silent-step`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stealth" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/silent_step.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stealth" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/silent_step.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Silent Step" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/silent_step.98af20565b6d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Silent Step" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/silent_step.36df8e7bf8e7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 2 levels · 1 knowledge, then 2 per level
 
-Sneaking conceals you from observers that are not looking at you; invisibility, an active Shadow Decoy, or a Smoke Pellet cloud conceals you regardless of facing. While concealed, current hunters drop you and new targeting is suppressed, except for mobs that detected you or that you hurt (they keep fighting back), and you can fall `safeFallBlocksPerLevel` extra blocks per level without damage. Blacklisted types see through every concealment, potions included. An undetected melee hit is a backstab, with a larger multiplier against mobs than against players.
+Sneak outside an observer’s line of sight to stay hidden. Invisibility, a Shadow Decoy or a Smoke Pellet cloud can hide you even when the observer faces you. Mobs that have already detected you, mobs you hurt and blacklisted creatures can keep hunting you. Other mobs drop you as a target. While concealed, you can fall an extra `safeFallBlocksPerLevel` blocks per level without taking damage. An unseen melee hit counts as a backstab and deals more bonus damage to mobs than to players.
+
+The Adapt client shades the edges of your screen while you’re hidden. Other clients keep their usual view unless the server enables `darknessWhileHidden`. Spectators can see invisible players, so they don’t count as observers for detection.
 
 Personal controls: Private threat outlines (on/off); Private detection status (on/off).
 
@@ -33,9 +35,10 @@ Personal controls: Private threat outlines (on/off); Private detection status (o
 | `radiusFactor` | `8` | Extra mob scan radius gained at max level. |
 | `playerDetectionRadiusBase` | `10` | Player scan radius in blocks, before level scaling. Clamped to 1-24. |
 | `playerDetectionRadiusFactor` | `14` | Extra player scan radius gained at max level. |
-| `dimDurationTicksBase` | `20` | Darkness duration in ticks, before level scaling. The result is floored at a hard minimum of 160 ticks, so this default has no effect. |
-| `dimDurationTicksFactor` | `20` | Extra Darkness ticks gained at max level. Also floored out by the 160 tick minimum at these defaults. |
-| `dimAmplifier` | `0` | Amplifier of the Darkness effect applied while undetected. |
+| `darknessWhileHidden` | `false` | Applies Darkness while hidden on clients without the Adapt vignette. |
+| `dimDurationTicksBase` | `20` | Base duration of Darkness in ticks when enabled. The scaled duration has a minimum of 160 ticks. |
+| `dimDurationTicksFactor` | `20` | Extra ticks of Darkness at maximum level, added before the 160-tick minimum applies. |
+| `dimAmplifier` | `0` | Strength of Darkness when enabled. |
 | `mobBackstabBase` | `1.5` | Damage multiplier against mobs, before level scaling. |
 | `mobBackstabFactor` | `0.5` | Extra damage multiplier against mobs at max level. |
 | `playerBackstabBase` | `1.25` | Damage multiplier against players, before level scaling. |
@@ -57,15 +60,15 @@ Personal controls: Private threat outlines (on/off); Private detection status (o
 ### Sneak Speed (`stealth-speed`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sneak Speed" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/stealth-speed-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sneak Speed" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/stealth-speed-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sneak Speed" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/speed.a158d4bf6c35-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sneak Speed" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/speed.8a6f1c2833e1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 5 knowledge, then 4 per level
 
 Sneaking or crawling on the ground in survival or adventure raises sneak speed, including while you stand still, and can apply auto-step. Riding, flying, and gliding turn it off.
 
-Personal controls: Automatic step up (on/off); Automatic step down (on/off); Soul particles (on/off); Maximum stealth speed (full/half/quarter).
+Use the personal controls to toggle automatic steps up and down or set maximum stealth speed to full, half or quarter speed.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -88,11 +91,8 @@ Personal controls: Automatic step up (on/off); Automatic step down (on/off); Sou
 | `crawlHeightMax` | `0.61` | Bounding box height at or below which the player counts as crawling on land. |
 | `requireGrounded` | `true` | Requires the player to be on the ground for the boost to run. |
 | `allowWhileInWater` | `false` | Allows the boost while in water or swimming. |
-| `movementVelocityThreshold` | `0.005` | Minimum horizontal velocity to count as moving for particles and stat credit. |
-| `showSoulParticles` | `true` | Shows a soul or ash particle at the player's feet while active. |
-| `soulParticleChance` | `0.3` | Chance per refresh pass to spawn that particle, 0-1. |
-| `soulParticleYOffset` | `0.02` | Vertical offset in blocks for the particle. |
-| `activationSoundVolume` | `1.6` | Volume of the activation sound. |
+| `movementVelocityThreshold` | `0.005` | Minimum horizontal speed for movement to count toward Stealth statistics. |
+| `activationSoundVolume` | `0.12` | Volume of the soft wool step when the speed boost starts. |
 | `activationSoundPitch` | `0.9` | Pitch of the activation sound. |
 | `activationSoundCooldownMs` | `250` | Minimum milliseconds between activation sounds. |
 | `statIntervalMs` | `200` | Minimum milliseconds between stat increments while moving. |
@@ -100,8 +100,8 @@ Personal controls: Automatic step up (on/off); Automatic step down (on/off); Sou
 ### Item Snatch (`stealth-snatch`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Item Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/snatch.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Item Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/snatch.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Item Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/snatch.c0f395552efa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Item Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/snatch.eee5919ad7f2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 12 knowledge, then 4 per level
@@ -118,8 +118,8 @@ Personal controls: Collection control (While sneaking/Automatic collection); Col
 ### Ghost's Armor (`stealth-ghost-armor`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghost&#x27;s Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/ghost_armor.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ghost&#x27;s Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/ghost_armor.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ghost&#x27;s Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/ghost_armor.8054dd025692-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ghost&#x27;s Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/ghost_armor.4c13de8d1508-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 7 levels · 1 knowledge, then 3 per level
@@ -136,8 +136,8 @@ While you are alive and not being hit, a bonus armor buffer refills; the next hi
 ### Stealth Vision (`stealth-vision`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stealth Vision" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/vision.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stealth Vision" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/vision.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stealth Vision" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/vision.5e2bd687c924-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stealth Vision" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/vision.344fb7b1324c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 5 knowledge
@@ -149,8 +149,8 @@ Personal controls: Night vision (on/off); Prevent blindness (on/off); Invisible 
 ### Enderveil (`stealth-enderveil`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Enderveil" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/enderveil.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Enderveil" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/enderveil.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Enderveil" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/enderveil.4fb4e3d894e8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Enderveil" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/enderveil.aa5ee0924376-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 2 levels · 4 knowledge, then 6 per level
@@ -160,13 +160,15 @@ Endermen cannot target you while you sneak at level 1, and cannot target you at 
 ### Shadow Decoy (`stealth-shadow-decoy`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shadow Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/shadow_decoy.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shadow Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/shadow_decoy.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shadow Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/shadow_decoy.8a529b0f2477-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shadow Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/shadow_decoy.3de7460ac57f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
 
-Stopping a sneak leaves a copy of you that nearby hunters approach and attack, while you stay invisible with equipment hidden for the decoy's life. Damage to the decoy is cancelled, Adapt area and chain attacks skip decoys even when passive-mob protection is off, and aggro redirection skips your tamed pets and other friendlies.
+Release sneak to leave a moving double wearing your gear. It takes a few steps, turns toward threats and reacts to hits. Nearby hunters pursue the double. Your own armor and both hands stay hidden while you’re invisible, so you can slip away without leaving a trail. When you reappear, other players see the gear you currently have equipped.
+
+By default you can keep one double active, or two with the Stealth capstone. The double takes no damage. Adapt’s area and chain attacks skip it, and the decoy leaves your pets and other friendly creatures alone.
 
 Personal controls: Decoy gesture (Release sneak/Double sneak/Empty-hand right-click then release sneak). Armed release requires an empty-main-hand right-click in air while sneaking, followed by releasing sneak. Double sneak uses a 350 ms window. When an existing decoy can be swapped by double sneak, that gesture takes priority and does not replace the decoy.
 
@@ -183,12 +185,6 @@ Personal controls: Decoy gesture (Release sneak/Double sneak/Empty-hand right-cl
 | `legacyFallbackEnabled` | `true` | Falls back to a visible armor stand when packet NPC creation fails. |
 | `ownerInvisibilityRefreshTicks` | `30` | Duration in ticks of each owner Invisibility refresh. |
 | `ownerInvisibilityAmplifier` | `0` | Amplifier of the owner Invisibility effect. |
-| `ownerTrailParticles` | `5` | Smoke particles spawned around the invisible owner per burst. |
-| `ownerTrailHorizontalSpread` | `0.18` | Horizontal spread in blocks of the owner smoke trail. |
-| `ownerTrailVerticalSpread` | `0.05` | Vertical spread in blocks of the owner smoke trail. |
-| `ownerTrailYOffset` | `0.1` | Vertical offset in blocks of the trail spawn point. |
-| `ownerTrailSpeed` | `0.01` | Particle speed of the owner smoke trail. |
-| `ownerTrailIntervalMillis` | `75` | Milliseconds between owner trail bursts. Floors at 25 ms. |
 | `ownerEquipmentHideResendMillis` | `250` | Milliseconds between resends of the owner equipment-hide packets. |
 | `aggroRedirectIntervalMillis` | `150` | Milliseconds between aggro redirect scans. Floors at 25 ms. |
 | `maxAggroEntitiesPerScan` | `32` | Maximum mobs dispatched by each redirect scan. |
@@ -206,13 +202,13 @@ Personal controls: Decoy gesture (Release sneak/Double sneak/Empty-hand right-cl
 ### Shadowmeld (`stealth-shadowmeld`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shadowmeld" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/shadowmeld.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shadowmeld" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/shadowmeld.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shadowmeld" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/shadowmeld.4fe113294c4d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shadowmeld" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/shadowmeld.bee15b25790b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 4 knowledge, then 5 per level
 
-After you keep sneaking while Stealth reports you undetected, you turn invisible and mobs cannot target you. Attacking, taking damage, interacting, being spotted, or standing up breaks it, and Invisibility remains only while a Smoke Pellet cloud still covers you.
+Keep sneaking while undetected to hide yourself, your armor and the items in both hands. Mobs lose their target. Attacking, taking damage, interacting, being spotted or standing up ends Shadowmeld. If another effect still conceals you, it lasts until its own timer runs out.
 
 Personal controls: Meld activation (Eligible sneaking/Double sneak to arm). Double sneak means two presses within 350 ms; ordinary concealment and stillness requirements still apply.
 
@@ -225,13 +221,13 @@ Personal controls: Meld activation (Eligible sneaking/Double sneak to arm). Doub
 ### Smoke Pellet (`stealth-smoke-pellet`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smoke Pellet" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/smoke_pellet.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Smoke Pellet" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/smoke_pellet.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smoke Pellet" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/smoke_pellet.b92be39415e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smoke Pellet" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/smoke_pellet.b57484761d83-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 4 knowledge
 
-Sneak while holding gunpowder in either hand to spend one and throw a cloud along your aim; it stops at the first block or living entity. Living entities inside go blind, players inside turn invisible with a concealment lease that lasts a couple of seconds past each pulse, mobs drop their target, and while the lease holds mobs within 64 blocks cannot reacquire a concealed player, including an angry warden.
+Sneak with gunpowder in either hand to spend one and throw a Smoke Pellet. It bursts against the first block or living creature in its path. The smoke blinds creatures, hides players and makes mobs drop their targets. Each pulse refreshes concealment for a couple of seconds. During that time, mobs within 64 blocks, including angry wardens, cannot target a hidden player again.
 
 Personal controls: Gunpowder hand (Either hand/Main hand/Off hand); Smoke gesture (Single sneak/Double sneak); Gunpowder reserve in selected hand (No reserve/Keep 1 gunpowder/Keep 4 gunpowder). Double sneak means two presses within 350 ms. The reserve is the minimum gunpowder left in the selected hand after spending.
 
@@ -249,8 +245,8 @@ Personal controls: Gunpowder hand (Either hand/Main hand/Off hand); Smoke gestur
 ### Cutpurse (`stealth-cutpurse`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cutpurse" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/cutpurse.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cutpurse" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/cutpurse.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cutpurse" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/cutpurse.e90a472a0fe9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cutpurse" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/cutpurse.b20b0a2bd440-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 4 knowledge
@@ -274,8 +270,8 @@ Personal controls: Eligible targets (All eligible mobs/Illagers/Piglins).
 ### Trap Sense (`stealth-trap-sense`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trap Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/trap_sense.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Trap Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/trap_sense.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trap Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/trap_sense.5ca88fbb9fdb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Trap Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/trap_sense.a61d7ab1f1e7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 3 knowledge
@@ -294,8 +290,8 @@ Personal controls: Private trap outlines (on/off); Trapped chests (on/off); Trip
 ### Assassinate (`stealth-assassinate`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Assassinate" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/assassinate.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Assassinate" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/assassinate.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Assassinate" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/assassinate.6b436040ca54-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Assassinate" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/assassinate.1f8d857a568e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 6 knowledge
@@ -319,13 +315,13 @@ Personal controls: Require sneaking (on/off); Eligible targets (All eligible mob
 ### Decoy Swap (`stealth-decoy-swap`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Decoy Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/decoy_swap.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Decoy Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/decoy_swap.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Decoy Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/decoy_swap.0d59191e2690-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Decoy Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/decoy_swap.374b09d2f8b5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 4 knowledge
 
-Requires Shadow Decoy: while your decoy is alive and in range, a sneak double-tap swaps your position with it. The swap is refused in another world or out of range, and a failure puts the decoy back with no cooldown or XP cost.
+With Shadow Decoy active, double-tap sneak to trade places with your double. The swap leaves a wisp of smoke where you started. With the Stealth capstone, repeated swaps cycle through your doubles, oldest first. It fails across worlds or beyond swap range. A failed swap restores the decoy and costs no cooldown or XP.
 
 Personal controls: Swap gesture (Double sneak/Sneak and swap hands). The alternate gesture is sneak plus swap hands. Double sneak reserves an existing decoy from Shadow Decoy’s release or double-sneak creation; creating a new decoy never swaps it in the same input event.
 
@@ -342,8 +338,8 @@ Personal controls: Swap gesture (Double sneak/Sneak and swap hands). The alterna
 ### Umbral Recovery (`stealth-umbral-recovery`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Umbral Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/umbral_recovery.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Umbral Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/umbral_recovery.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Umbral Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/umbral_recovery.33660e05adbf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Umbral Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/umbral_recovery.234447409f1d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 3 knowledge, then 4 per level

@@ -2,7 +2,7 @@
 title: "Upgrades - Stealth"
 description: "Stealth upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,8 +14,8 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Stealt
 ### Umbral Form (`upgraded-stealth-umbral-form`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Umbral Form" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Umbral Form" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Umbral Form" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form.a01c712d2e94-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Umbral Form" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form.0d4356ed0e03-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Shadowmeld, Ghost's Armor and Sneak Speed
@@ -33,8 +33,8 @@ While you sneak and no living creature within 16 blocks can see you, you turn in
 ### Death Mark (`upgraded-stealth-death-mark`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Death Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Death Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Death Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark.33b74a58277b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Death Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark.c480a7577bcc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Assassinate and Cutpurse
@@ -60,15 +60,17 @@ After a Shadow Step from Phantom Decoy, your first hit within 2 seconds on the c
 ### Phantom Decoy (`upgraded-stealth-phantom-decoy`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Phantom Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Phantom Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Phantom Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy.47443baf7e57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Phantom Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy.52009160de8a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Shadow Decoy, Decoy Swap and Smoke Pellet
 
 Both abilities spend a Smoke Pellet. Craft 4 from a gunpowder and an ink sac; the recipe unlocks at level 1. A pellet is a firework star that does nothing for anyone without this upgrade.
 
-Press sneak twice within 350 ms with a pellet anywhere in your inventory to leave a decoy copy of yourself that lasts 6, 8 and 10 seconds at levels 1, 2 and 3. Mobs within 12 blocks turn on the decoy, and you stay invisible for its life. A new decoy replaces the old one, and the cooldown between decoys is 16, 12 and 8 seconds. Without a pellet nothing happens.
+Press sneak twice within 350 ms with a pellet in your inventory. The pellet creates a double that wears your gear, takes a few steps and turns to face threats. Mobs within 12 blocks turn on it. You and your equipment stay invisible while the double is active. Your choice of partner skill can let the double block, counterattack or draw a bow. See the [Stealth mutation abilities](/adapt/mutation-abilities/stealth).
+
+At levels 1, 2 and 3 the double lasts 6, 8 and 10 seconds, with a cooldown of 16, 12 and 8 seconds. Each use costs one pellet. Normally, creating a double replaces the previous one. The Stealth capstone lets you keep two at once by default.
 
 While the decoy stands, press the swap-hands key to trade places with it if it is within 48 blocks. The key does not swap your hands then, and swaps are at least 1 second apart. Swaps pay no XP.
 

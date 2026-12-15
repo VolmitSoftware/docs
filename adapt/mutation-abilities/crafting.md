@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Crafting"
 description: "The abilities of every mutation Crafting leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -998,7 +998,7 @@ Crafting leading Stealth makes the **Silent Artisan**. [Swap lead to Stealth](/a
 ### Felt Lining
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Felt Lining" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/1-felt-lining.9b96a4dfe8b2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Felt Lining" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/1-felt-lining.0a195b578cbc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1014,7 +1014,7 @@ Passive: armor you craft carries your mark. While you wear enough of your own ma
 ### Soft Soles
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soft Soles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/2-soft-soles.e2f1aad2d201-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soft Soles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/2-soft-soles.58b5a45d69a6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1029,7 +1029,7 @@ Passive: boots you craft carry your mark. While you wear your own marked boots, 
 ### Skull Mask
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Mask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/3-skull-mask.e0c07f21ec8e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Mask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/3-skull-mask.ba65c58173aa-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

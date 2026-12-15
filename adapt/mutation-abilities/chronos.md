@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Chronos"
 description: "The abilities of every mutation Chronos leads"
 published: true
-date: 2026-12-15T18:53:11.109Z
+date: 2026-12-15T22:07:45.438Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1038,7 +1038,7 @@ Chronos leading Stealth makes the **Silent Timekeeper**. [Swap lead to Stealth](
 ### Recall Decoy
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Recall Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/1-recall-decoy.91be78cce5e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Recall Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/1-recall-decoy.bd71865d2af6-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1054,12 +1054,12 @@ Passive: when Second Chance rewinds you to where you stood a few seconds ago, a 
 ### Hidden Debt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hidden Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/2-hidden-debt.0f7eafecd720-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hidden Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/2-hidden-debt.3ef0a13acfd6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: while Umbral Form keeps you hidden (sneaking unseen makes you invisible), delayed damage from Second Chance or Borrowed Time stops landing. That damage is part of each hit you took, dealt to you over the next seconds. A share of what you owe fades every second you stay hidden.
+Stay hidden with Shadowmeld or Umbral Form to pause the damage you owe from Borrowed Time or Second Chance. Each second you stay hidden erases a share of the remaining debt. On the Adapt client, your hourglass runs backward while the debt shrinks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1069,7 +1069,7 @@ Passive: while Umbral Form keeps you hidden (sneaking unseen makes you invisible
 ### Frozen Prey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frozen Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/3-frozen-prey.bc00ff959f92-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Frozen Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/3-frozen-prey.2b2af890a3dc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
