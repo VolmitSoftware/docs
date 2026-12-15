@@ -2,12 +2,14 @@
 title: "Mutations"
 description: "Merge two skills into a mutated skill with upgrades and pair abilities"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
 ---
 A mutation merges two of your skills into one mutated skill. Open the skill menu: once both skills reach the mutate level (15 by default, or whatever the server sets), you can mutate one with the other. The mutated skill replaces both, earns XP from both, and trades their adaptations for upgrades and abilities made for the pair. You cannot undo a mutation yourself.
+
+[Browse all 552 mutations and watch their abilities](/adapt/mutation-abilities)
 
 ## Requirements
 
@@ -66,7 +68,7 @@ Raised levels count as spent knowledge on the mutated skill. A power budget trim
 
 ## Abilities
 
-Every ordered pair of skills has its own abilities, in a first, second and third slot. Swords leading Stealth and Stealth leading Swords are different mutations with different abilities. The mutated skill lists them after the six upgrades.
+Each mutation lists three abilities after its six upgrades. [Browse the mutation abilities](/adapt/mutation-abilities) to watch the videos, compare levels, or see what changes when you swap the lead and partner.
 
 <div class="adapt-demo">
 <video aria-label="Mutation highlights featuring Echo Strike, Seeding Smash, Silent Pack and Crater Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/highlights.d3baa315d310-ingame.webm" muted loop playsinline controls preload="none"></video>
@@ -133,7 +135,7 @@ Tools that place or break many blocks work a few blocks per tick. Each placed bl
 
 ## Upgrades and abilities by skill
 
-Open the **Abilities** page for the lead skill to watch each mutation ability in action.
+[Choose a lead and partner](/adapt/mutation-abilities) to jump straight to a pair, or open a skill below for its upgrades and abilities.
 
 | Skill | Upgrades | Abilities |
 |---|---|---|

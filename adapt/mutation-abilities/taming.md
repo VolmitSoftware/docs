@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Taming"
 description: "The abilities of every mutation Taming leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Taming leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Taming is the partner, the abilities are on the lead's page.
+[← Swords](/adapt/mutation-abilities/swords) · [All mutations](/adapt/mutation-abilities) · [TragOul →](/adapt/mutation-abilities/tragoul)
+
+Choose a partner below to see the three abilities you get when **Taming** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/taming/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/taming/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Taming leading Agility makes the Fleet Packmaster.
+Taming leading Agility makes the **Fleet Packmaster**. [Swap lead to Agility](/adapt/mutation-abilities/agility#taming)
+
+[← Iron-Fisted Duelist](/adapt/mutation-abilities/swords#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Packmaster →](/adapt/mutation-abilities/taming#architect)
 
 ### Light Footed Pack
 
@@ -76,7 +80,9 @@ Passive: when one of your pets kills a mob, you gain Speed for a few seconds and
 
 ## Architect
 
-Taming leading Architect makes the Stonewrought Packmaster.
+Taming leading Architect makes the **Stonewrought Packmaster**. [Swap lead to Architect](/adapt/mutation-abilities/architect#taming)
+
+[← Fleet Packmaster](/adapt/mutation-abilities/taming#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Packmaster →](/adapt/mutation-abilities/taming#axes)
 
 ### Safe Footing
 
@@ -134,7 +140,9 @@ Passive: while you hold One Mind and either Skyhook or Wrecking Hand, block item
 
 ## Axes
 
-Taming leading Axes makes the Cleaving Packmaster.
+Taming leading Axes makes the **Cleaving Packmaster**. [Swap lead to Axes](/adapt/mutation-abilities/axes#taming)
+
+[← Stonewrought Packmaster](/adapt/mutation-abilities/taming#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Packmaster →](/adapt/mutation-abilities/taming#blocking)
 
 ### Sundering Bite
 
@@ -189,7 +197,9 @@ Passive: when Blood Bond moves part of a hit you take onto your pets, your Bark 
 
 ## Blocking
 
-Taming leading Blocking makes the Shielded Packmaster.
+Taming leading Blocking makes the **Shielded Packmaster**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#taming)
+
+[← Cleaving Packmaster](/adapt/mutation-abilities/taming#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Packmaster →](/adapt/mutation-abilities/taming#brewing)
 
 ### Living Shields
 
@@ -243,7 +253,9 @@ Passive: when Blood Bond saves one of your pets from death, the pet is set down 
 
 ## Brewing
 
-Taming leading Brewing makes the Distilled Packmaster.
+Taming leading Brewing makes the **Distilled Packmaster**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#taming)
+
+[← Shielded Packmaster](/adapt/mutation-abilities/taming#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Packmaster →](/adapt/mutation-abilities/taming#chronos)
 
 ### Dosed Bite
 
@@ -296,7 +308,9 @@ Passive: while you hold Blood Bond, when someone else's harmful splash potion hi
 
 ## Chronos
 
-Taming leading Chronos makes the Timeless Packmaster.
+Taming leading Chronos makes the **Timeless Packmaster**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#taming)
+
+[← Distilled Packmaster](/adapt/mutation-abilities/taming#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Packmaster →](/adapt/mutation-abilities/taming#crafting)
 
 ### Pack Debt
 
@@ -349,7 +363,9 @@ Passive: while you hold Alpha, a pet that leaves your aura keeps the aura's Spee
 
 ## Crafting
 
-Taming leading Crafting makes the Forged Packmaster.
+Taming leading Crafting makes the **Forged Packmaster**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#taming)
+
+[← Timeless Packmaster](/adapt/mutation-abilities/taming#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Packmaster →](/adapt/mutation-abilities/taming#discovery)
 
 ### Saddlebag Pets
 
@@ -404,7 +420,9 @@ Passive: when a pet wearing Masterwork body armor leaps in front of a shot for y
 
 ## Discovery
 
-Taming leading Discovery makes the Wayfaring Packmaster.
+Taming leading Discovery makes the **Wayfaring Packmaster**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#taming)
+
+[← Forged Packmaster](/adapt/mutation-abilities/taming#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Packmaster →](/adapt/mutation-abilities/taming#enchanting)
 
 ### Pedigree Breeding
 
@@ -459,7 +477,9 @@ Passive: while you hold Explorer's Luck and ride a mount you own, any Speed effe
 
 ## Enchanting
 
-Taming leading Enchanting makes the Runic Packmaster.
+Taming leading Enchanting makes the **Runic Packmaster**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#taming)
+
+[← Wayfaring Packmaster](/adapt/mutation-abilities/taming#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Packmaster →](/adapt/mutation-abilities/taming#excavation)
 
 ### Pet Siphon
 
@@ -515,7 +535,9 @@ Passive: when a pet leaps in front of a shot for you through Blood Bond, it take
 
 ## Excavation
 
-Taming leading Excavation makes the Earthen Packmaster.
+Taming leading Excavation makes the **Earthen Packmaster**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#taming)
+
+[← Runic Packmaster](/adapt/mutation-abilities/taming#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Packmaster →](/adapt/mutation-abilities/taming#golemancy)
 
 ### Truffle Hound
 
@@ -571,7 +593,9 @@ Passive: when a pet leaps in front of a shot for you through Blood Bond, it kick
 
 ## Golemancy
 
-Taming leading Golemancy makes the Clockwork Packmaster.
+Taming leading Golemancy makes the **Clockwork Packmaster**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#taming)
+
+[← Earthen Packmaster](/adapt/mutation-abilities/taming#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Packmaster →](/adapt/mutation-abilities/taming#herbalism)
 
 ### Pack of Iron
 
@@ -635,7 +659,9 @@ Passive: while you hold Grand Overseer, when Blood Bond saves one of your pets f
 
 ## Herbalism
 
-Taming leading Herbalism makes the Verdant Packmaster.
+Taming leading Herbalism makes the **Verdant Packmaster**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#taming)
+
+[← Clockwork Packmaster](/adapt/mutation-abilities/taming#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Packmaster →](/adapt/mutation-abilities/taming#hunter)
 
 ### Pasture Watch
 
@@ -690,7 +716,9 @@ Passive: when one of your pets near you takes a hit, it eats one crop from your 
 
 ## Hunter
 
-Taming leading Hunter makes the Feral Packmaster.
+Taming leading Hunter makes the **Feral Packmaster**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#taming)
+
+[← Verdant Packmaster](/adapt/mutation-abilities/taming#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Packmaster →](/adapt/mutation-abilities/taming#kinetics)
 
 ### Hound's Quarry
 
@@ -745,7 +773,9 @@ Passive: while you hold Blood Frenzy, when Blood Bond saves one of your pets fro
 
 ## Kinetics
 
-Taming leading Kinetics makes the Kinetic Packmaster.
+Taming leading Kinetics makes the **Kinetic Packmaster**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#taming)
+
+[← Feral Packmaster](/adapt/mutation-abilities/taming#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Packmaster →](/adapt/mutation-abilities/taming#nether)
 
 ### Bouncing Pack
 
@@ -805,7 +835,9 @@ Passive: while you hold Blood Bond, a shot that no pet leapt in front of gets a 
 
 ## Nether
 
-Taming leading Nether makes the Infernal Packmaster.
+Taming leading Nether makes the **Infernal Packmaster**. [Swap lead to Nether](/adapt/mutation-abilities/nether#taming)
+
+[← Kinetic Packmaster](/adapt/mutation-abilities/taming#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Packmaster →](/adapt/mutation-abilities/taming#pickaxes)
 
 ### Hoglin Tamer
 
@@ -863,7 +895,9 @@ Passive: wither skeletons your pets kill drop part of Wither King's harvest: ext
 
 ## Pickaxes
 
-Taming leading Pickaxes makes the Deep Packmaster.
+Taming leading Pickaxes makes the **Deep Packmaster**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#taming)
+
+[← Infernal Packmaster](/adapt/mutation-abilities/taming#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Packmaster →](/adapt/mutation-abilities/taming#ranged)
 
 ### Stonebacked Pets
 
@@ -925,7 +959,9 @@ Passive: when one of your pets kills a mob deep underground, you gain a stack, a
 
 ## Ranged
 
-Taming leading Ranged makes the Far-Sighted Packmaster.
+Taming leading Ranged makes the **Far-Sighted Packmaster**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#taming)
+
+[← Deep Packmaster](/adapt/mutation-abilities/taming#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Packmaster →](/adapt/mutation-abilities/taming#rift)
 
 ### Llama Artillery
 
@@ -982,7 +1018,9 @@ Passive: each mob one of your pets kills charges your next arrows, and each char
 
 ## Rift
 
-Taming leading Rift makes the Rifted Packmaster.
+Taming leading Rift makes the **Rifted Packmaster**. [Swap lead to Rift](/adapt/mutation-abilities/rift#taming)
+
+[← Far-Sighted Packmaster](/adapt/mutation-abilities/taming#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Packmaster →](/adapt/mutation-abilities/taming#seaborne)
 
 ### Blinking Pets
 
@@ -1043,7 +1081,9 @@ Passive: when Blood Bond saves one of your pets from death, the pet is sent on t
 
 ## Seaborne
 
-Taming leading Seaborne makes the Tidal Packmaster.
+Taming leading Seaborne makes the **Tidal Packmaster**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#taming)
+
+[← Rifted Packmaster](/adapt/mutation-abilities/taming#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Packmaster →](/adapt/mutation-abilities/taming#stealth)
 
 ### Sea Legs
 
@@ -1101,7 +1141,9 @@ Passive: when one of your pets kills a mob while the pet or the mob is in water,
 
 ## Stealth
 
-Taming leading Stealth makes the Silent Packmaster.
+Taming leading Stealth makes the **Silent Packmaster**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#taming)
+
+[← Tidal Packmaster](/adapt/mutation-abilities/taming#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Packmaster →](/adapt/mutation-abilities/taming#swords)
 
 ### Flanking Pack
 
@@ -1155,7 +1197,9 @@ Passive: while you hold Phantom Decoy, when a pet leaps in front of a shot for y
 
 ## Swords
 
-Taming leading Swords makes the Bladed Packmaster.
+Taming leading Swords makes the **Bladed Packmaster**. [Swap lead to Swords](/adapt/mutation-abilities/swords#taming)
+
+[← Silent Packmaster](/adapt/mutation-abilities/taming#stealth) · [All mutations](/adapt/mutation-abilities) · [Sanguine Packmaster →](/adapt/mutation-abilities/taming#tragoul)
 
 ### Blade Pack
 
@@ -1214,7 +1258,9 @@ Sneak and right-click a grindstone while holding a bone to sharpen every pet of 
 
 ## TragOul
 
-Taming leading TragOul makes the Sanguine Packmaster.
+Taming leading TragOul makes the **Sanguine Packmaster**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#taming)
+
+[← Bladed Packmaster](/adapt/mutation-abilities/taming#swords) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Packmaster →](/adapt/mutation-abilities/taming#unarmed)
 
 ### Pack Carrion
 
@@ -1266,7 +1312,9 @@ Passive: each bite from your pets gives the target Weakness for a few seconds. F
 
 ## Unarmed
 
-Taming leading Unarmed makes the Iron-Fisted Packmaster.
+Taming leading Unarmed makes the **Iron-Fisted Packmaster**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#taming)
+
+[← Sanguine Packmaster](/adapt/mutation-abilities/taming#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Bloodbinder →](/adapt/mutation-abilities/tragoul#agility)
 
 ### Brawling Pack
 
@@ -1333,5 +1381,7 @@ An upgrade that overcharges with Taming's Fuel takes 1 bone or piece of meat. Th
 | `amount` | `1` | Bones or pieces of meat taken per use, all of one kind. |
 
 ## See also
+
+[← Swords](/adapt/mutation-abilities/swords) · [All mutations](/adapt/mutation-abilities) · [TragOul →](/adapt/mutation-abilities/tragoul)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Taming upgrades](/adapt/upgrades/taming). Skill: [Taming](/adapt/31-skill-taming).

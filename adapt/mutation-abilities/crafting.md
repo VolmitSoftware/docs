@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Crafting"
 description: "The abilities of every mutation Crafting leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Crafting leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Crafting is the partner, the abilities are on the lead's page.
+[← Chronos](/adapt/mutation-abilities/chronos) · [All mutations](/adapt/mutation-abilities) · [Discovery →](/adapt/mutation-abilities/discovery)
+
+Choose a partner below to see the three abilities you get when **Crafting** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/crafting/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/crafting/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Crafting leading Agility makes the Fleet Artisan.
+Crafting leading Agility makes the **Fleet Artisan**. [Swap lead to Agility](/adapt/mutation-abilities/agility#crafting)
+
+[← Iron-Fisted Timekeeper](/adapt/mutation-abilities/chronos#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Artisan →](/adapt/mutation-abilities/crafting#architect)
 
 ### Worn In Boots
 
@@ -66,7 +70,9 @@ Passive: when you open a workstation from your hand with Field Workshop (click t
 
 ## Architect
 
-Crafting leading Architect makes the Stonewrought Artisan.
+Crafting leading Architect makes the **Stonewrought Artisan**. [Swap lead to Architect](/adapt/mutation-abilities/architect#crafting)
+
+[← Fleet Artisan](/adapt/mutation-abilities/crafting#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Artisan →](/adapt/mutation-abilities/crafting#axes)
 
 ### Prefab Crate
 
@@ -120,7 +126,9 @@ Passive: Chalk Wands you craft for Master Builder (wands that draw build guides 
 
 ## Axes
 
-Crafting leading Axes makes the Cleaving Artisan.
+Crafting leading Axes makes the **Cleaving Artisan**. [Swap lead to Axes](/adapt/mutation-abilities/axes#crafting)
+
+[← Stonewrought Artisan](/adapt/mutation-abilities/crafting#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Artisan →](/adapt/mutation-abilities/crafting#blocking)
 
 ### Hewn Salvage
 
@@ -171,7 +179,9 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 
 ## Blocking
 
-Crafting leading Blocking makes the Shielded Artisan.
+Crafting leading Blocking makes the **Shielded Artisan**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#crafting)
+
+[← Cleaving Artisan](/adapt/mutation-abilities/crafting#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Artisan →](/adapt/mutation-abilities/crafting#brewing)
 
 ### Tuned Shield
 
@@ -224,7 +234,9 @@ Passive: while a workstation you opened from your hand with Field Workshop (clic
 
 ## Brewing
 
-Crafting leading Brewing makes the Distilled Artisan.
+Crafting leading Brewing makes the **Distilled Artisan**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#crafting)
+
+[← Shielded Artisan](/adapt/mutation-abilities/crafting#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Artisan →](/adapt/mutation-abilities/crafting#chronos)
 
 ### Brewed Rations
 
@@ -276,7 +288,9 @@ Craft steeped armor: an armor piece that holds a beneficial potion's effect, nam
 
 ## Chronos
 
-Crafting leading Chronos makes the Timeless Artisan.
+Crafting leading Chronos makes the **Timeless Artisan**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#crafting)
+
+[← Distilled Artisan](/adapt/mutation-abilities/crafting#brewing) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Artisan →](/adapt/mutation-abilities/crafting#discovery)
 
 ### Undo the Craft
 
@@ -335,7 +349,9 @@ Passive: when you take a craft from the same recipe as your last one within a fe
 
 ## Discovery
 
-Crafting leading Discovery makes the Wayfaring Artisan.
+Crafting leading Discovery makes the **Wayfaring Artisan**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#crafting)
+
+[← Timeless Artisan](/adapt/mutation-abilities/crafting#chronos) · [All mutations](/adapt/mutation-abilities) · [Runic Artisan →](/adapt/mutation-abilities/crafting#enchanting)
 
 ### Charted Compass
 
@@ -389,7 +405,9 @@ Passive: unstackable items a mob drops when a player kills it remember the mob's
 
 ## Enchanting
 
-Crafting leading Enchanting makes the Runic Artisan.
+Crafting leading Enchanting makes the **Runic Artisan**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#crafting)
+
+[← Wayfaring Artisan](/adapt/mutation-abilities/crafting#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Artisan →](/adapt/mutation-abilities/crafting#excavation)
 
 ### Etched Reforge
 
@@ -439,7 +457,9 @@ Passive: anvil work where either item carries a Masterwork bonus (extra durabili
 
 ## Excavation
 
-Crafting leading Excavation makes the Earthen Artisan.
+Crafting leading Excavation makes the **Earthen Artisan**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#crafting)
+
+[← Runic Artisan](/adapt/mutation-abilities/crafting#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Artisan →](/adapt/mutation-abilities/crafting#golemancy)
 
 ### Sifter's Grid
 
@@ -491,7 +511,9 @@ Passive: while you have Landshaper, digging with a shovel that carries a Masterw
 
 ## Golemancy
 
-Crafting leading Golemancy makes the Clockwork Artisan.
+Crafting leading Golemancy makes the **Clockwork Artisan**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#crafting)
+
+[← Earthen Artisan](/adapt/mutation-abilities/crafting#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Artisan →](/adapt/mutation-abilities/crafting#herbalism)
 
 ### Bench Runes
 
@@ -543,7 +565,9 @@ Sneak and right-click one of your golems with an empty hand to use a workstation
 
 ## Herbalism
 
-Crafting leading Herbalism makes the Verdant Artisan.
+Crafting leading Herbalism makes the **Verdant Artisan**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#crafting)
+
+[← Clockwork Artisan](/adapt/mutation-abilities/crafting#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Artisan →](/adapt/mutation-abilities/crafting#hunter)
 
 ### Gardener's Masterwork
 
@@ -595,7 +619,9 @@ Passive: when a right-click uses up the last seeds, carrots, potatoes or nether 
 
 ## Hunter
 
-Crafting leading Hunter makes the Feral Artisan.
+Crafting leading Hunter makes the **Feral Artisan**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#crafting)
+
+[← Verdant Artisan](/adapt/mutation-abilities/crafting#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Artisan →](/adapt/mutation-abilities/crafting#kinetics)
 
 ### Trophy Forging
 
@@ -646,7 +672,9 @@ Passive: meat and fish that drop from mobs you kill, and food you cook or craft 
 
 ## Kinetics
 
-Crafting leading Kinetics makes the Kinetic Artisan.
+Crafting leading Kinetics makes the **Kinetic Artisan**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#crafting)
+
+[← Feral Artisan](/adapt/mutation-abilities/crafting#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Artisan →](/adapt/mutation-abilities/crafting#nether)
 
 ### Rolling Workshop
 
@@ -701,7 +729,9 @@ Passive: when you start sneaking with a mace or spear in your main hand, each co
 
 ## Nether
 
-Crafting leading Nether makes the Infernal Artisan.
+Crafting leading Nether makes the **Infernal Artisan**. [Swap lead to Nether](/adapt/mutation-abilities/nether#crafting)
+
+[← Kinetic Artisan](/adapt/mutation-abilities/crafting#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Artisan →](/adapt/mutation-abilities/crafting#pickaxes)
 
 ### Hellforged Smithing
 
@@ -753,7 +783,9 @@ Right-click lava or a magma block with a blast furnace in your main hand to smel
 
 ## Pickaxes
 
-Crafting leading Pickaxes makes the Deep Artisan.
+Crafting leading Pickaxes makes the **Deep Artisan**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#crafting)
+
+[← Infernal Artisan](/adapt/mutation-abilities/crafting#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Artisan →](/adapt/mutation-abilities/crafting#ranged)
 
 ### Grid Smelter
 
@@ -804,7 +836,9 @@ Craft a Chisel Kit and right-click an ore block with it to chip off a piece of t
 
 ## Ranged
 
-Crafting leading Ranged makes the Far-Sighted Artisan.
+Crafting leading Ranged makes the **Far-Sighted Artisan**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#crafting)
+
+[← Deep Artisan](/adapt/mutation-abilities/crafting#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Artisan →](/adapt/mutation-abilities/crafting#rift)
 
 ### Masterwork Fletching
 
@@ -854,7 +888,9 @@ Passive: bows and crossbows you craft can roll a Masterwork bonus (extra durabil
 
 ## Rift
 
-Crafting leading Rift makes the Rifted Artisan.
+Crafting leading Rift makes the **Rifted Artisan**. [Swap lead to Rift](/adapt/mutation-abilities/rift#crafting)
+
+[← Far-Sighted Artisan](/adapt/mutation-abilities/crafting#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Artisan →](/adapt/mutation-abilities/crafting#seaborne)
 
 ### Ender Workbench
 
@@ -903,7 +939,9 @@ Passive: when a hit would kill you and you carry no ender pearl, a worn armor pi
 
 ## Seaborne
 
-Crafting leading Seaborne makes the Tidal Artisan.
+Crafting leading Seaborne makes the **Tidal Artisan**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#crafting)
+
+[← Rifted Artisan](/adapt/mutation-abilities/crafting#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Artisan →](/adapt/mutation-abilities/crafting#stealth)
 
 ### Trident Pattern
 
@@ -953,7 +991,9 @@ Passive: fishing rods you craft can roll a Masterwork bonus (extra durability), 
 
 ## Stealth
 
-Crafting leading Stealth makes the Silent Artisan.
+Crafting leading Stealth makes the **Silent Artisan**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#crafting)
+
+[← Tidal Artisan](/adapt/mutation-abilities/crafting#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Artisan →](/adapt/mutation-abilities/crafting#swords)
 
 ### Felt Lining
 
@@ -1003,7 +1043,9 @@ Passive: a zombie head, skeleton skull, creeper head or wither skeleton skull yo
 
 ## Swords
 
-Crafting leading Swords makes the Bladed Artisan.
+Crafting leading Swords makes the **Bladed Artisan**. [Swap lead to Swords](/adapt/mutation-abilities/swords#crafting)
+
+[← Silent Artisan](/adapt/mutation-abilities/crafting#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Artisan →](/adapt/mutation-abilities/crafting#taming)
 
 ### Bladesmith's Bench
 
@@ -1053,7 +1095,9 @@ Passive: each mob you kill with a sword that carries a Masterwork bonus (extra d
 
 ## Taming
 
-Crafting leading Taming makes the Wild Artisan.
+Crafting leading Taming makes the **Wild Artisan**. [Swap lead to Taming](/adapt/mutation-abilities/taming#crafting)
+
+[← Bladed Artisan](/adapt/mutation-abilities/crafting#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Artisan →](/adapt/mutation-abilities/crafting#tragoul)
 
 ### Fitted Tack
 
@@ -1105,7 +1149,9 @@ Craft a Pet Collar and put it on a pet by right-clicking your pet with it, up to
 
 ## TragOul
 
-Crafting leading TragOul makes the Sanguine Artisan.
+Crafting leading TragOul makes the **Sanguine Artisan**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#crafting)
+
+[← Wild Artisan](/adapt/mutation-abilities/crafting#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Artisan →](/adapt/mutation-abilities/crafting#unarmed)
 
 ### Blood Set Craft
 
@@ -1160,7 +1206,9 @@ Sneak and press swap hands while looking at a crafting table to press the bones 
 
 ## Unarmed
 
-Crafting leading Unarmed makes the Iron-Fisted Artisan.
+Crafting leading Unarmed makes the **Iron-Fisted Artisan**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#crafting)
+
+[← Sanguine Artisan](/adapt/mutation-abilities/crafting#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Seeker →](/adapt/mutation-abilities/discovery#agility)
 
 ### Hand Wraps
 
@@ -1220,5 +1268,7 @@ An upgrade that overcharges with Crafting's Fuel takes 1 iron nugget. The settin
 | `amount` | `1` | Iron nuggets taken per use. |
 
 ## See also
+
+[← Chronos](/adapt/mutation-abilities/chronos) · [All mutations](/adapt/mutation-abilities) · [Discovery →](/adapt/mutation-abilities/discovery)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Crafting upgrades](/adapt/upgrades/crafting). Skill: [Crafting](/adapt/17-skill-crafting).

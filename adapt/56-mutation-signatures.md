@@ -2,14 +2,14 @@
 title: "Mutation Signatures"
 description: "Pair-specific effects in the first ability slot"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-28T00:00:00.000Z
 ---
 A signature is an effect made for one pair of skills. These 40 [mutations](/adapt/35-mutations) have one in their first ability slot, priced and levelled like any other ability. A signature belongs to its lead and partner in that order: the same two skills with the other one leading have their own abilities instead.
 
-Select a signature to watch it in action and see its settings and level values.
+Select a signature to watch it in action and compare levels, or [browse all 552 mutations](/adapt/mutation-abilities).
 
 | Lead | Partner | Signature | Cooldown | What it does |
 |---|---|---|---|---|

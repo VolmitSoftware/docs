@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Nether"
 description: "The abilities of every mutation Nether leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Nether leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Nether is the partner, the abilities are on the lead's page.
+[← Kinetics](/adapt/mutation-abilities/kinetics) · [All mutations](/adapt/mutation-abilities) · [Pickaxes →](/adapt/mutation-abilities/pickaxe)
+
+Choose a partner below to see the three abilities you get when **Nether** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/nether/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/nether/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Nether leading Agility makes the Fleet Ashwalker.
+Nether leading Agility makes the **Fleet Ashwalker**. [Swap lead to Agility](/adapt/mutation-abilities/agility#nether)
+
+[← Iron-Fisted Meteor](/adapt/mutation-abilities/kinetics#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Ashwalker →](/adapt/mutation-abilities/nether#architect)
 
 ### Blaze Stride
 
@@ -69,7 +73,9 @@ Passive: after you eat a Nether plant with Crimson Feast (right-click a fungus, 
 
 ## Architect
 
-Nether leading Architect makes the Stonewrought Ashwalker.
+Nether leading Architect makes the **Stonewrought Ashwalker**. [Swap lead to Architect](/adapt/mutation-abilities/architect#nether)
+
+[← Fleet Ashwalker](/adapt/mutation-abilities/nether#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Ashwalker →](/adapt/mutation-abilities/nether#axes)
 
 ### Brickfired Quarry
 
@@ -122,7 +128,9 @@ Passive: while you ride a strider over lava, the lava just ahead of and beside i
 
 ## Axes
 
-Nether leading Axes makes the Cleaving Ashwalker.
+Nether leading Axes makes the **Cleaving Ashwalker**. [Swap lead to Axes](/adapt/mutation-abilities/axes#nether)
+
+[← Stonewrought Ashwalker](/adapt/mutation-abilities/nether#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Ashwalker →](/adapt/mutation-abilities/nether#blocking)
 
 ### Burning Cleave
 
@@ -178,7 +186,9 @@ Swing an axe (left-click) while a ghast fireball is close to you to destroy it i
 
 ## Blocking
 
-Nether leading Blocking makes the Shielded Ashwalker.
+Nether leading Blocking makes the **Shielded Ashwalker**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#nether)
+
+[← Cleaving Ashwalker](/adapt/mutation-abilities/nether#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Ashwalker →](/adapt/mutation-abilities/nether#brewing)
 
 ### Lava Plow
 
@@ -236,7 +246,9 @@ Passive: when a fiery hit lands while your shield is raised (a fireball, a burni
 
 ## Brewing
 
-Nether leading Brewing makes the Distilled Ashwalker.
+Nether leading Brewing makes the **Distilled Ashwalker**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#nether)
+
+[← Shielded Ashwalker](/adapt/mutation-abilities/nether#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Ashwalker →](/adapt/mutation-abilities/nether#chronos)
 
 ### Brimstone Flask
 
@@ -293,7 +305,9 @@ Passive: when a piglin near you finishes a barter, it can add a ghast tear, magm
 
 ## Chronos
 
-Nether leading Chronos makes the Timeless Ashwalker.
+Nether leading Chronos makes the **Timeless Ashwalker**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#nether)
+
+[← Distilled Ashwalker](/adapt/mutation-abilities/nether#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Ashwalker →](/adapt/mutation-abilities/nether#crafting)
 
 ### Withering Hour
 
@@ -350,7 +364,9 @@ Passive: part of each fire, lava or magma hit on you is delayed and dealt to you
 
 ## Crafting
 
-Nether leading Crafting makes the Forged Ashwalker.
+Nether leading Crafting makes the **Forged Ashwalker**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#nether)
+
+[← Timeless Ashwalker](/adapt/mutation-abilities/nether#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Ashwalker →](/adapt/mutation-abilities/nether#discovery)
 
 ### Brick Mason
 
@@ -401,7 +417,9 @@ Passive: sometimes when fire, lava or magma hurts you, or you hit a burning targ
 
 ## Discovery
 
-Nether leading Discovery makes the Wayfaring Ashwalker.
+Nether leading Discovery makes the **Wayfaring Ashwalker**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#nether)
+
+[← Forged Ashwalker](/adapt/mutation-abilities/nether#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Ashwalker →](/adapt/mutation-abilities/nether#enchanting)
 
 ### Bastion Barter
 
@@ -455,7 +473,9 @@ Passive: a wither skull you throw with Wither King (right-click with a wither sk
 
 ## Enchanting
 
-Nether leading Enchanting makes the Runic Ashwalker.
+Nether leading Enchanting makes the **Runic Ashwalker**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#nether)
+
+[← Wayfaring Ashwalker](/adapt/mutation-abilities/nether#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Ashwalker →](/adapt/mutation-abilities/nether#excavation)
 
 ### Ash Lettering
 
@@ -504,7 +524,9 @@ Passive: when a piglin near you finishes a barter, it can add an enchanted book 
 
 ## Excavation
 
-Nether leading Excavation makes the Earthen Ashwalker.
+Nether leading Excavation makes the **Earthen Ashwalker**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#nether)
+
+[← Runic Ashwalker](/adapt/mutation-abilities/nether#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Ashwalker →](/adapt/mutation-abilities/nether#golemancy)
 
 ### Blasting Skull
 
@@ -555,7 +577,9 @@ Passive: when a ghast fireball explodes near you, the blocks it destroys close t
 
 ## Golemancy
 
-Nether leading Golemancy makes the Clockwork Ashwalker.
+Nether leading Golemancy makes the **Clockwork Ashwalker**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#nether)
+
+[← Earthen Ashwalker](/adapt/mutation-abilities/nether#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Ashwalker →](/adapt/mutation-abilities/nether#herbalism)
 
 ### Hellforge
 
@@ -608,7 +632,9 @@ Passive: a wither skeleton you kill can rise again as your servant for a while, 
 
 ## Herbalism
 
-Nether leading Herbalism makes the Verdant Ashwalker.
+Nether leading Herbalism makes the **Verdant Ashwalker**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#nether)
+
+[← Clockwork Ashwalker](/adapt/mutation-abilities/nether#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Ashwalker →](/adapt/mutation-abilities/nether#hunter)
 
 ### Fungal Diet
 
@@ -660,7 +686,9 @@ Passive: sometimes when fire, lava or magma hurts you, or you hit a burning targ
 
 ## Hunter
 
-Nether leading Hunter makes the Feral Ashwalker.
+Nether leading Hunter makes the **Feral Ashwalker**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#nether)
+
+[← Verdant Ashwalker](/adapt/mutation-abilities/nether#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Ashwalker →](/adapt/mutation-abilities/nether#kinetics)
 
 ### Trailing Skull
 
@@ -715,7 +743,9 @@ Passive: when a ghast fireball or other explosion hurts you, for a few seconds y
 
 ## Kinetics
 
-Nether leading Kinetics makes the Kinetic Ashwalker.
+Nether leading Kinetics makes the **Kinetic Ashwalker**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#nether)
+
+[← Feral Ashwalker](/adapt/mutation-abilities/nether#hunter) · [All mutations](/adapt/mutation-abilities) · [Deep Ashwalker →](/adapt/mutation-abilities/nether#pickaxes)
 
 ### Lava Skater
 
@@ -772,7 +802,9 @@ Passive: while you ride a strider, your spear hits deal extra damage the faster 
 
 ## Pickaxes
 
-Nether leading Pickaxes makes the Deep Ashwalker.
+Nether leading Pickaxes makes the **Deep Ashwalker**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#nether)
+
+[← Kinetic Ashwalker](/adapt/mutation-abilities/nether#kinetics) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Ashwalker →](/adapt/mutation-abilities/nether#ranged)
 
 ### Forge Hands
 
@@ -825,7 +857,9 @@ Passive: each netherrack, basalt or blackstone block you break adds a stack, and
 
 ## Ranged
 
-Nether leading Ranged makes the Far-Sighted Ashwalker.
+Nether leading Ranged makes the **Far-Sighted Ashwalker**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#nether)
+
+[← Deep Ashwalker](/adapt/mutation-abilities/nether#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Ashwalker →](/adapt/mutation-abilities/nether#rift)
 
 ### Burning Quiver
 
@@ -883,7 +917,9 @@ Passive: each time Wither damage on you is cancelled, such as by Wither King's W
 
 ## Rift
 
-Nether leading Rift makes the Rifted Ashwalker.
+Nether leading Rift makes the **Rifted Ashwalker**. [Swap lead to Rift](/adapt/mutation-abilities/rift#nether)
+
+[← Far-Sighted Ashwalker](/adapt/mutation-abilities/nether#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Ashwalker →](/adapt/mutation-abilities/nether#seaborne)
 
 ### Ashen Return
 
@@ -934,7 +970,9 @@ Passive: when a teleport, such as a Rift Gate jump (a gate item that returns you
 
 ## Seaborne
 
-Nether leading Seaborne makes the Tidal Ashwalker.
+Nether leading Seaborne makes the **Tidal Ashwalker**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#nether)
+
+[← Rifted Ashwalker](/adapt/mutation-abilities/nether#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Ashwalker →](/adapt/mutation-abilities/nether#stealth)
 
 ### Steam Walker
 
@@ -995,7 +1033,9 @@ Passive: while you move through water with magma blocks or lava close below or b
 
 ## Stealth
 
-Nether leading Stealth makes the Silent Ashwalker.
+Nether leading Stealth makes the **Silent Ashwalker**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#nether)
+
+[← Tidal Ashwalker](/adapt/mutation-abilities/nether#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Ashwalker →](/adapt/mutation-abilities/nether#swords)
 
 ### Smoldering Veil
 
@@ -1047,7 +1087,9 @@ Passive: when a ghast fireball hits you and you survive, ghasts and blazes stop 
 
 ## Swords
 
-Nether leading Swords makes the Bladed Ashwalker.
+Nether leading Swords makes the **Bladed Ashwalker**. [Swap lead to Swords](/adapt/mutation-abilities/swords#nether)
+
+[← Silent Ashwalker](/adapt/mutation-abilities/nether#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Ashwalker →](/adapt/mutation-abilities/nether#taming)
 
 ### Ember Bleed
 
@@ -1107,7 +1149,9 @@ Passive: while you are on fire, each sword hit adds a stack of attack speed, up 
 
 ## Taming
 
-Nether leading Taming makes the Wild Ashwalker.
+Nether leading Taming makes the **Wild Ashwalker**. [Swap lead to Taming](/adapt/mutation-abilities/taming#nether)
+
+[← Bladed Ashwalker](/adapt/mutation-abilities/nether#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Ashwalker →](/adapt/mutation-abilities/nether#tragoul)
 
 ### Hounds of Hell
 
@@ -1162,7 +1206,9 @@ Passive: your pets near you take less damage from ghast fireballs and other expl
 
 ## TragOul
 
-Nether leading TragOul makes the Sanguine Ashwalker.
+Nether leading TragOul makes the **Sanguine Ashwalker**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#nether)
+
+[← Wild Ashwalker](/adapt/mutation-abilities/nether#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Ashwalker →](/adapt/mutation-abilities/nether#unarmed)
 
 ### Skull Siphon
 
@@ -1217,7 +1263,9 @@ Passive: when a mob dies from fire, burning or lava within a few blocks of you, 
 
 ## Unarmed
 
-Nether leading Unarmed makes the Iron-Fisted Ashwalker.
+Nether leading Unarmed makes the **Iron-Fisted Ashwalker**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#nether)
+
+[← Sanguine Ashwalker](/adapt/mutation-abilities/nether#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Delver →](/adapt/mutation-abilities/pickaxe#agility)
 
 ### Banked Embers
 
@@ -1280,5 +1328,7 @@ An upgrade that overcharges with Nether's Fuel takes 1 blaze powder. The setting
 | `amount` | `1` | Blaze powder taken per use. |
 
 ## See also
+
+[← Kinetics](/adapt/mutation-abilities/kinetics) · [All mutations](/adapt/mutation-abilities) · [Pickaxes →](/adapt/mutation-abilities/pickaxe)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Nether upgrades](/adapt/upgrades/nether). Skill: [Nether](/adapt/24-skill-nether).

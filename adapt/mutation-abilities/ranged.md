@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Ranged"
 description: "The abilities of every mutation Ranged leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Ranged leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Ranged is the partner, the abilities are on the lead's page.
+[← Pickaxes](/adapt/mutation-abilities/pickaxe) · [All mutations](/adapt/mutation-abilities) · [Rift →](/adapt/mutation-abilities/rift)
+
+Choose a partner below to see the three abilities you get when **Ranged** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/ranged/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/ranged/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Ranged leading Agility makes the Fleet Marksman.
+Ranged leading Agility makes the **Fleet Marksman**. [Swap lead to Agility](/adapt/mutation-abilities/agility#ranged)
+
+[← Iron-Fisted Delver](/adapt/mutation-abilities/pickaxe#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Marksman →](/adapt/mutation-abilities/ranged#architect)
 
 ### Air Draw
 
@@ -70,7 +74,9 @@ Passive: if you start drawing a bow while sprinting, the arrow flies faster, mor
 
 ## Architect
 
-Ranged leading Architect makes the Stonewrought Marksman.
+Ranged leading Architect makes the **Stonewrought Marksman**. [Swap lead to Architect](/adapt/mutation-abilities/architect#ranged)
+
+[← Fleet Marksman](/adapt/mutation-abilities/ranged#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Marksman →](/adapt/mutation-abilities/ranged#axes)
 
 ### Bank Shot Walls
 
@@ -121,7 +127,9 @@ Hold ladders or scaffolding in your off hand and shoot the side of a block: a co
 
 ## Axes
 
-Ranged leading Axes makes the Cleaving Marksman.
+Ranged leading Axes makes the **Cleaving Marksman**. [Swap lead to Axes](/adapt/mutation-abilities/axes#ranged)
+
+[← Stonewrought Marksman](/adapt/mutation-abilities/ranged#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Marksman →](/adapt/mutation-abilities/ranged#blocking)
 
 ### Splitting Arrows
 
@@ -178,7 +186,9 @@ Passive: a fully drawn arrow that hits a log or nether stem knocks logs off the 
 
 ## Blocking
 
-Ranged leading Blocking makes the Shielded Marksman.
+Ranged leading Blocking makes the **Shielded Marksman**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#ranged)
+
+[← Cleaving Marksman](/adapt/mutation-abilities/ranged#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Marksman →](/adapt/mutation-abilities/ranged#brewing)
 
 ### Pavise Archer
 
@@ -233,7 +243,9 @@ Passive: when a mob or player hits you while you hold up a shield, arrows you sh
 
 ## Brewing
 
-Ranged leading Brewing makes the Distilled Marksman.
+Ranged leading Brewing makes the **Distilled Marksman**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#ranged)
+
+[← Shielded Marksman](/adapt/mutation-abilities/ranged#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Marksman →](/adapt/mutation-abilities/ranged#chronos)
 
 ### Vial Arrow
 
@@ -288,7 +300,9 @@ Passive: when your arrow hit lifts a mob or player with Levitation, as a Snare A
 
 ## Chronos
 
-Ranged leading Chronos makes the Timeless Marksman.
+Ranged leading Chronos makes the **Timeless Marksman**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#ranged)
+
+[← Distilled Marksman](/adapt/mutation-abilities/ranged#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Marksman →](/adapt/mutation-abilities/ranged#crafting)
 
 ### Replayed Shot
 
@@ -347,7 +361,9 @@ Passive: each arrow hit on a mob or player pinned by Hunter's Web (a Snare Arrow
 
 ## Crafting
 
-Ranged leading Crafting makes the Forged Marksman.
+Ranged leading Crafting makes the **Forged Marksman**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#ranged)
+
+[← Timeless Marksman](/adapt/mutation-abilities/ranged#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Marksman →](/adapt/mutation-abilities/ranged#discovery)
 
 ### Quiver Craft
 
@@ -400,7 +416,9 @@ Shoot a bow with a bundle holding plain arrows in your off hand to fire extra ar
 
 ## Discovery
 
-Ranged leading Discovery makes the Wayfaring Marksman.
+Ranged leading Discovery makes the **Wayfaring Marksman**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#ranged)
+
+[← Forged Marksman](/adapt/mutation-abilities/ranged#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Marksman →](/adapt/mutation-abilities/ranged#enchanting)
 
 ### Scout Arrow
 
@@ -454,7 +472,9 @@ Passive: an arrow that hits suspicious sand or suspicious gravel turns it into p
 
 ## Enchanting
 
-Ranged leading Enchanting makes the Runic Marksman.
+Ranged leading Enchanting makes the **Runic Marksman**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#ranged)
+
+[← Wayfaring Marksman](/adapt/mutation-abilities/ranged#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Marksman →](/adapt/mutation-abilities/ranged#excavation)
 
 ### Disenchanting Shot
 
@@ -507,7 +527,9 @@ Shoot a fully drawn arrow into an enchanting table near you to reroll its enchan
 
 ## Excavation
 
-Ranged leading Excavation makes the Earthen Marksman.
+Ranged leading Excavation makes the **Earthen Marksman**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#ranged)
+
+[← Runic Marksman](/adapt/mutation-abilities/ranged#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Marksman →](/adapt/mutation-abilities/ranged#golemancy)
 
 ### Digging Shot
 
@@ -561,7 +583,9 @@ Passive: when your arrow hits soft ground such as dirt, sand, gravel or mud, a c
 
 ## Golemancy
 
-Ranged leading Golemancy makes the Clockwork Marksman.
+Ranged leading Golemancy makes the **Clockwork Marksman**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#ranged)
+
+[← Earthen Marksman](/adapt/mutation-abilities/ranged#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Marksman →](/adapt/mutation-abilities/ranged#herbalism)
 
 ### Spotter Shot
 
@@ -617,7 +641,9 @@ Passive: when a mob or player hits one of your golems, your next arrow hit on th
 
 ## Herbalism
 
-Ranged leading Herbalism makes the Verdant Marksman.
+Ranged leading Herbalism makes the **Verdant Marksman**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#ranged)
+
+[← Clockwork Marksman](/adapt/mutation-abilities/ranged#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Marksman →](/adapt/mutation-abilities/ranged#hunter)
 
 ### Bramble Arrow
 
@@ -667,7 +693,9 @@ Passive: arrows you shoot from a bow while standing on farmland fly faster, whic
 
 ## Hunter
 
-Ranged leading Hunter makes the Feral Marksman.
+Ranged leading Hunter makes the **Feral Marksman**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#ranged)
+
+[← Verdant Marksman](/adapt/mutation-abilities/ranged#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Marksman →](/adapt/mutation-abilities/ranged#kinetics)
 
 ### Blood Fletching
 
@@ -726,7 +754,9 @@ Passive: repeated arrow hits on the same mob or player build stacks, and each st
 
 ## Kinetics
 
-Ranged leading Kinetics makes the Kinetic Marksman.
+Ranged leading Kinetics makes the **Kinetic Marksman**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#ranged)
+
+[← Feral Marksman](/adapt/mutation-abilities/ranged#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Marksman →](/adapt/mutation-abilities/ranged#nether)
 
 ### Plunging Shot
 
@@ -785,7 +815,9 @@ Passive: when your arrow hit lifts a mob or player with Levitation, as a Snare A
 
 ## Nether
 
-Ranged leading Nether makes the Infernal Marksman.
+Ranged leading Nether makes the **Infernal Marksman**. [Swap lead to Nether](/adapt/mutation-abilities/nether#ranged)
+
+[← Kinetic Marksman](/adapt/mutation-abilities/ranged#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Marksman →](/adapt/mutation-abilities/ranged#pickaxes)
 
 ### Skull Arrow
 
@@ -840,7 +872,9 @@ Hold a gold ingot in your off hand and shoot a piglin: the arrow deals no damage
 
 ## Pickaxes
 
-Ranged leading Pickaxes makes the Deep Marksman.
+Ranged leading Pickaxes makes the **Deep Marksman**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#ranged)
+
+[← Infernal Marksman](/adapt/mutation-abilities/ranged#nether) · [All mutations](/adapt/mutation-abilities) · [Rifted Marksman →](/adapt/mutation-abilities/ranged#rift)
 
 ### Mining Arrow
 
@@ -891,7 +925,9 @@ Right-click with a bow while there are blocks above your head, such as undergrou
 
 ## Rift
 
-Ranged leading Rift makes the Rifted Marksman.
+Ranged leading Rift makes the **Rifted Marksman**. [Swap lead to Rift](/adapt/mutation-abilities/rift#ranged)
+
+[← Deep Marksman](/adapt/mutation-abilities/ranged#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Tidal Marksman →](/adapt/mutation-abilities/ranged#seaborne)
 
 ### Arrow Pearl
 
@@ -943,7 +979,9 @@ Passive: your arrows hit endermen instead of letting them teleport away. A hit e
 
 ## Seaborne
 
-Ranged leading Seaborne makes the Tidal Marksman.
+Ranged leading Seaborne makes the **Tidal Marksman**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#ranged)
+
+[← Rifted Marksman](/adapt/mutation-abilities/ranged#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Marksman →](/adapt/mutation-abilities/ranged#stealth)
 
 ### Wet Fletching
 
@@ -1002,7 +1040,9 @@ Passive: an arrow you shoot from a bow at a low angle skips off water when it co
 
 ## Stealth
 
-Ranged leading Stealth makes the Silent Marksman.
+Ranged leading Stealth makes the **Silent Marksman**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#ranged)
+
+[← Tidal Marksman](/adapt/mutation-abilities/ranged#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Marksman →](/adapt/mutation-abilities/ranged#swords)
 
 ### Silent Shot
 
@@ -1059,7 +1099,9 @@ Passive: when a mob starts targeting you, your next arrow hit on it within a few
 
 ## Swords
 
-Ranged leading Swords makes the Bladed Marksman.
+Ranged leading Swords makes the **Bladed Marksman**. [Swap lead to Swords](/adapt/mutation-abilities/swords#ranged)
+
+[← Silent Marksman](/adapt/mutation-abilities/ranged#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Marksman →](/adapt/mutation-abilities/ranged#taming)
 
 ### Barbed Arrows
 
@@ -1115,7 +1157,9 @@ Passive: when your arrow hit lifts a mob or player with Levitation, as a Snare A
 
 ## Taming
 
-Ranged leading Taming makes the Wild Marksman.
+Ranged leading Taming makes the **Wild Marksman**. [Swap lead to Taming](/adapt/mutation-abilities/taming#ranged)
+
+[← Bladed Marksman](/adapt/mutation-abilities/ranged#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Marksman →](/adapt/mutation-abilities/ranged#tragoul)
 
 ### Marking Shot
 
@@ -1172,7 +1216,9 @@ Draw a bow while your tamed parrot is off your shoulder within a few blocks of y
 
 ## TragOul
 
-Ranged leading TragOul makes the Sanguine Marksman.
+Ranged leading TragOul makes the **Sanguine Marksman**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#ranged)
+
+[← Wild Marksman](/adapt/mutation-abilities/ranged#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Marksman →](/adapt/mutation-abilities/ranged#unarmed)
 
 ### Marrow Arrows
 
@@ -1232,7 +1278,9 @@ Passive: while your health is low, every arrow hit you land gives the target Wea
 
 ## Unarmed
 
-Ranged leading Unarmed makes the Iron-Fisted Marksman.
+Ranged leading Unarmed makes the **Iron-Fisted Marksman**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#ranged)
+
+[← Sanguine Marksman](/adapt/mutation-abilities/ranged#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Voidwalker →](/adapt/mutation-abilities/rift#agility)
 
 ### Softening Shot
 
@@ -1295,5 +1343,7 @@ An upgrade that overcharges with Ranged's Fuel takes 1 arrow. The settings are i
 | `arrows` | `1` | Arrows taken per use. |
 
 ## See also
+
+[← Pickaxes](/adapt/mutation-abilities/pickaxe) · [All mutations](/adapt/mutation-abilities) · [Rift →](/adapt/mutation-abilities/rift)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Ranged upgrades](/adapt/upgrades/ranged). Skill: [Ranged](/adapt/26-skill-ranged).

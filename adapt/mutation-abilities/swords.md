@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Swords"
 description: "The abilities of every mutation Swords leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Swords leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Swords is the partner, the abilities are on the lead's page.
+[← Stealth](/adapt/mutation-abilities/stealth) · [All mutations](/adapt/mutation-abilities) · [Taming →](/adapt/mutation-abilities/taming)
+
+Choose a partner below to see the three abilities you get when **Swords** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/swords/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/swords/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Swords leading Agility makes the Fleet Duelist.
+Swords leading Agility makes the **Fleet Duelist**. [Swap lead to Agility](/adapt/mutation-abilities/agility#swords)
+
+[← Iron-Fisted Shade](/adapt/mutation-abilities/stealth#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Duelist →](/adapt/mutation-abilities/swords#architect)
 
 ### Sky Duel
 
@@ -64,7 +68,9 @@ Passive: while you fight with a sword in a Duelist's Verdict duel (exactly one h
 
 ## Architect
 
-Swords leading Architect makes the Stonewrought Duelist.
+Swords leading Architect makes the **Stonewrought Duelist**. [Swap lead to Architect](/adapt/mutation-abilities/architect#swords)
+
+[← Fleet Duelist](/adapt/mutation-abilities/swords#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Duelist →](/adapt/mutation-abilities/swords#axes)
 
 ### Clearing Cut
 
@@ -119,7 +125,9 @@ Sneak and right-click the air with a sword while you carry a stonecutter to do W
 
 ## Axes
 
-Swords leading Axes makes the Cleaving Duelist.
+Swords leading Axes makes the **Cleaving Duelist**. [Swap lead to Axes](/adapt/mutation-abilities/axes#swords)
+
+[← Stonewrought Duelist](/adapt/mutation-abilities/swords#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Duelist →](/adapt/mutation-abilities/swords#blocking)
 
 ### Guardbreaker
 
@@ -169,7 +177,9 @@ Passive: each kill with a sword hit adds a stack of Bark Hide (two hearts of abs
 
 ## Blocking
 
-Swords leading Blocking makes the Shielded Duelist.
+Swords leading Blocking makes the **Shielded Duelist**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#swords)
+
+[← Cleaving Duelist](/adapt/mutation-abilities/swords#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Duelist →](/adapt/mutation-abilities/swords#brewing)
 
 ### Deflecting Edge
 
@@ -228,7 +238,9 @@ Passive: when your sword hit kills a mob or player while you hold a shield in yo
 
 ## Brewing
 
-Swords leading Brewing makes the Distilled Duelist.
+Swords leading Brewing makes the **Distilled Duelist**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#swords)
+
+[← Shielded Duelist](/adapt/mutation-abilities/swords#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Duelist →](/adapt/mutation-abilities/swords#chronos)
 
 ### Coated Edge
 
@@ -281,7 +293,9 @@ Passive: each Machete swing (left-click with a sword, which cuts plants in front
 
 ## Chronos
 
-Swords leading Chronos makes the Timeless Duelist.
+Swords leading Chronos makes the **Timeless Duelist**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#swords)
+
+[← Distilled Duelist](/adapt/mutation-abilities/swords#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Duelist →](/adapt/mutation-abilities/swords#crafting)
 
 ### Stolen Second
 
@@ -338,7 +352,9 @@ Passive: in a duel (exactly one hostile mob or player near you, with Duelist's V
 
 ## Crafting
 
-Swords leading Crafting makes the Forged Duelist.
+Swords leading Crafting makes the **Forged Duelist**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#swords)
+
+[← Timeless Duelist](/adapt/mutation-abilities/swords#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Duelist →](/adapt/mutation-abilities/swords#discovery)
 
 ### Strip the Fallen
 
@@ -388,7 +404,9 @@ Passive: when your sword kills a skeleton, zombie or creeper that was already at
 
 ## Discovery
 
-Swords leading Discovery makes the Wayfaring Duelist.
+Swords leading Discovery makes the **Wayfaring Duelist**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#swords)
+
+[← Forged Duelist](/adapt/mutation-abilities/swords#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Duelist →](/adapt/mutation-abilities/swords#enchanting)
 
 ### Storied Blade
 
@@ -440,7 +458,9 @@ Passive: in a duel (exactly one hostile mob or player near you, with Duelist's V
 
 ## Enchanting
 
-Swords leading Enchanting makes the Runic Duelist.
+Swords leading Enchanting makes the **Runic Duelist**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#swords)
+
+[← Wayfaring Duelist](/adapt/mutation-abilities/swords#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Duelist →](/adapt/mutation-abilities/swords#excavation)
 
 ### Stolen Runes
 
@@ -495,7 +515,9 @@ Passive: when your Tempest Flow stacks (attack speed built by sword hits) lapse 
 
 ## Excavation
 
-Swords leading Excavation makes the Earthen Duelist.
+Swords leading Excavation makes the **Earthen Duelist**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#swords)
+
+[← Runic Duelist](/adapt/mutation-abilities/swords#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Duelist →](/adapt/mutation-abilities/swords#golemancy)
 
 ### Trench Machete
 
@@ -549,7 +571,9 @@ Passive: your riposte (the next sword hit after a hit lands on your raised shiel
 
 ## Golemancy
 
-Swords leading Golemancy makes the Clockwork Duelist.
+Swords leading Golemancy makes the **Clockwork Duelist**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#swords)
+
+[← Earthen Duelist](/adapt/mutation-abilities/swords#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Duelist →](/adapt/mutation-abilities/swords#herbalism)
 
 ### Second Duel
 
@@ -602,7 +626,9 @@ Passive: when your Lunge Strike (a sword hit while sprinting, which pushes you f
 
 ## Herbalism
 
-Swords leading Herbalism makes the Verdant Duelist.
+Swords leading Herbalism makes the **Verdant Duelist**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#swords)
+
+[← Clockwork Duelist](/adapt/mutation-abilities/swords#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Duelist →](/adapt/mutation-abilities/swords#hunter)
 
 ### Reaping Machete
 
@@ -654,7 +680,9 @@ Passive: a sword kill on a mob standing on grass or farmland makes the crops aro
 
 ## Hunter
 
-Swords leading Hunter makes the Feral Duelist.
+Swords leading Hunter makes the **Feral Duelist**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#swords)
+
+[← Verdant Duelist](/adapt/mutation-abilities/swords#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Duelist →](/adapt/mutation-abilities/swords#kinetics)
 
 ### Bleeding Track
 
@@ -710,7 +738,9 @@ Passive: your riposte (the next sword hit after a hit lands on your raised shiel
 
 ## Kinetics
 
-Swords leading Kinetics makes the Kinetic Duelist.
+Swords leading Kinetics makes the **Kinetic Duelist**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#swords)
+
+[← Feral Duelist](/adapt/mutation-abilities/swords#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Duelist →](/adapt/mutation-abilities/swords#nether)
 
 ### Plunging Cut
 
@@ -769,7 +799,9 @@ Swing a sword (left-click) at the top of a jump to throw a gust that pushes the 
 
 ## Nether
 
-Swords leading Nether makes the Infernal Duelist.
+Swords leading Nether makes the **Infernal Duelist**. [Swap lead to Nether](/adapt/mutation-abilities/nether#swords)
+
+[← Kinetic Duelist](/adapt/mutation-abilities/swords#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Duelist →](/adapt/mutation-abilities/swords#pickaxes)
 
 ### Cinder Cyclone
 
@@ -826,7 +858,9 @@ Passive: a Lunge Strike (a sword hit while sprinting, which pushes you forward) 
 
 ## Pickaxes
 
-Swords leading Pickaxes makes the Deep Duelist.
+Swords leading Pickaxes makes the **Deep Duelist**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#swords)
+
+[← Infernal Duelist](/adapt/mutation-abilities/swords#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Duelist →](/adapt/mutation-abilities/swords#ranged)
 
 ### Stone Splitter
 
@@ -884,7 +918,9 @@ Sneak and right-click a grindstone holding a pickaxe to do Whetstone Ritual on i
 
 ## Ranged
 
-Swords leading Ranged makes the Far-Sighted Duelist.
+Swords leading Ranged makes the **Far-Sighted Duelist**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#swords)
+
+[← Deep Duelist](/adapt/mutation-abilities/swords#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Duelist →](/adapt/mutation-abilities/swords#rift)
 
 ### Marked Cut
 
@@ -934,7 +970,9 @@ Passive: when your sword kills a target that was already at low health (Duelist'
 
 ## Rift
 
-Swords leading Rift makes the Rifted Duelist.
+Swords leading Rift makes the **Rifted Duelist**. [Swap lead to Rift](/adapt/mutation-abilities/rift#swords)
+
+[← Far-Sighted Duelist](/adapt/mutation-abilities/swords#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Duelist →](/adapt/mutation-abilities/swords#seaborne)
 
 ### Rift Lunge
 
@@ -987,7 +1025,9 @@ Passive: your riposte (the next sword hit after a hit lands on your raised shiel
 
 ## Seaborne
 
-Swords leading Seaborne makes the Tidal Duelist.
+Swords leading Seaborne makes the **Tidal Duelist**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#swords)
+
+[← Rifted Duelist](/adapt/mutation-abilities/swords#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Duelist →](/adapt/mutation-abilities/swords#stealth)
 
 ### Whirlpool Cyclone
 
@@ -1044,7 +1084,9 @@ Passive: your riposte (the next sword hit after a hit lands on your raised shiel
 
 ## Stealth
 
-Swords leading Stealth makes the Silent Duelist.
+Swords leading Stealth makes the **Silent Duelist**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#swords)
+
+[← Tidal Duelist](/adapt/mutation-abilities/swords#seaborne) · [All mutations](/adapt/mutation-abilities) · [Wild Duelist →](/adapt/mutation-abilities/swords#taming)
 
 ### Unseen Blade
 
@@ -1100,7 +1142,9 @@ Passive: in a duel (exactly one hostile mob or player near you), Duelist's Verdi
 
 ## Taming
 
-Swords leading Taming makes the Wild Duelist.
+Swords leading Taming makes the **Wild Duelist**. [Swap lead to Taming](/adapt/mutation-abilities/taming#swords)
+
+[← Silent Duelist](/adapt/mutation-abilities/swords#stealth) · [All mutations](/adapt/mutation-abilities) · [Sanguine Duelist →](/adapt/mutation-abilities/swords#tragoul)
 
 ### Blood Scent
 
@@ -1153,7 +1197,9 @@ Passive: when a mob or player hits one of your pets near you, your Riposte Windo
 
 ## TragOul
 
-Swords leading TragOul makes the Sanguine Duelist.
+Swords leading TragOul makes the **Sanguine Duelist**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#swords)
+
+[← Wild Duelist](/adapt/mutation-abilities/swords#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Duelist →](/adapt/mutation-abilities/swords#unarmed)
 
 ### Reaping Cyclone
 
@@ -1210,7 +1256,9 @@ Passive: when Deathless spends a bone from your inventory to absorb part of a hi
 
 ## Unarmed
 
-Swords leading Unarmed makes the Iron-Fisted Duelist.
+Swords leading Unarmed makes the **Iron-Fisted Duelist**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#swords)
+
+[← Sanguine Duelist](/adapt/mutation-abilities/swords#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Packmaster →](/adapt/mutation-abilities/taming#agility)
 
 ### Pommel Strike
 
@@ -1272,5 +1320,7 @@ An upgrade that overcharges with Swords's Fuel takes 5 durability from your swor
 | `durability` | `5` | Durability taken from the sword. |
 
 ## See also
+
+[← Stealth](/adapt/mutation-abilities/stealth) · [All mutations](/adapt/mutation-abilities) · [Taming →](/adapt/mutation-abilities/taming)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Swords upgrades](/adapt/upgrades/swords). Skill: [Swords](/adapt/30-skill-swords).

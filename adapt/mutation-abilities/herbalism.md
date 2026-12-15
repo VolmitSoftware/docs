@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Herbalism"
 description: "The abilities of every mutation Herbalism leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Herbalism leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Herbalism is the partner, the abilities are on the lead's page.
+[← Golemancy](/adapt/mutation-abilities/golemancy) · [All mutations](/adapt/mutation-abilities) · [Hunter →](/adapt/mutation-abilities/hunter)
+
+Choose a partner below to see the three abilities you get when **Herbalism** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/herbalism/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/herbalism/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Herbalism leading Agility makes the Fleet Warden.
+Herbalism leading Agility makes the **Fleet Warden**. [Swap lead to Agility](/adapt/mutation-abilities/agility#herbalism)
+
+[← Iron-Fisted Artificer](/adapt/mutation-abilities/golemancy#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Warden →](/adapt/mutation-abilities/herbalism#architect)
 
 ### Second Breakfast
 
@@ -67,7 +71,9 @@ Passive: when you cling to a wall (sneak against it in midair, from Skyrunner), 
 
 ## Architect
 
-Herbalism leading Architect makes the Stonewrought Warden.
+Herbalism leading Architect makes the **Stonewrought Warden**. [Swap lead to Architect](/adapt/mutation-abilities/architect#herbalism)
+
+[← Fleet Warden](/adapt/mutation-abilities/herbalism#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Warden →](/adapt/mutation-abilities/herbalism#axes)
 
 ### Overgrowth Pass
 
@@ -120,7 +126,9 @@ Passive: while you have Wildgrowth (an aura that grows crops around you), crops 
 
 ## Axes
 
-Herbalism leading Axes makes the Cleaving Warden.
+Herbalism leading Axes makes the **Cleaving Warden**. [Swap lead to Axes](/adapt/mutation-abilities/axes#herbalism)
+
+[← Stonewrought Warden](/adapt/mutation-abilities/herbalism#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Warden →](/adapt/mutation-abilities/herbalism#blocking)
 
 ### Orchard Shake
 
@@ -175,7 +183,9 @@ Break a melon or pumpkin with an axe to also harvest the melons and pumpkins lin
 
 ## Blocking
 
-Herbalism leading Blocking makes the Shielded Warden.
+Herbalism leading Blocking makes the **Shielded Warden**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#herbalism)
+
+[← Cleaving Warden](/adapt/mutation-abilities/herbalism#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Warden →](/adapt/mutation-abilities/herbalism#brewing)
 
 ### Well-Fed Guard
 
@@ -227,7 +237,9 @@ Passive: while you raise a shield standing on farmland, grass, moss, mycelium or
 
 ## Brewing
 
-Herbalism leading Brewing makes the Distilled Warden.
+Herbalism leading Brewing makes the **Distilled Warden**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#herbalism)
+
+[← Shielded Warden](/adapt/mutation-abilities/herbalism#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Warden →](/adapt/mutation-abilities/herbalism#chronos)
 
 ### Steeped Meal
 
@@ -278,7 +290,9 @@ Start a Spore Bloom (sneak and place a red or brown mushroom on mycelium or podz
 
 ## Chronos
 
-Herbalism leading Chronos makes the Timeless Warden.
+Herbalism leading Chronos makes the **Timeless Warden**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#herbalism)
+
+[← Distilled Warden](/adapt/mutation-abilities/herbalism#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Warden →](/adapt/mutation-abilities/herbalism#crafting)
 
 ### Head Start
 
@@ -330,7 +344,9 @@ Sneak while falling with a flower in either hand to drift down slowly, as with S
 
 ## Crafting
 
-Herbalism leading Crafting makes the Forged Warden.
+Herbalism leading Crafting makes the **Forged Warden**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#herbalism)
+
+[← Timeless Warden](/adapt/mutation-abilities/herbalism#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Warden →](/adapt/mutation-abilities/herbalism#discovery)
 
 ### Field Baker
 
@@ -381,7 +397,9 @@ Passive: when you sneak and right-click a composter to run Harvest Moon's compos
 
 ## Discovery
 
-Herbalism leading Discovery makes the Wayfaring Warden.
+Herbalism leading Discovery makes the **Wayfaring Warden**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#herbalism)
+
+[← Forged Warden](/adapt/mutation-abilities/herbalism#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Warden →](/adapt/mutation-abilities/herbalism#enchanting)
 
 ### Heirloom Crops
 
@@ -436,7 +454,9 @@ Passive: every kind of food you eat is noted the first time. For every few diffe
 
 ## Enchanting
 
-Herbalism leading Enchanting makes the Runic Warden.
+Herbalism leading Enchanting makes the **Runic Warden**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#herbalism)
+
+[← Wayfaring Warden](/adapt/mutation-abilities/herbalism#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Warden →](/adapt/mutation-abilities/herbalism#excavation)
 
 ### Harvest Lore
 
@@ -488,7 +508,9 @@ Passive: breaking a flower can drop a lapis lazuli, and cornflowers drop it more
 
 ## Excavation
 
-Herbalism leading Excavation makes the Earthen Warden.
+Herbalism leading Excavation makes the **Earthen Warden**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#herbalism)
+
+[← Runic Warden](/adapt/mutation-abilities/herbalism#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Warden →](/adapt/mutation-abilities/herbalism#golemancy)
 
 ### Root Hunter
 
@@ -540,7 +562,9 @@ Passive: Rooted Footing (part of your fall damage is paid from your food bar ins
 
 ## Golemancy
 
-Herbalism leading Golemancy makes the Clockwork Warden.
+Herbalism leading Golemancy makes the **Clockwork Warden**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#herbalism)
+
+[← Earthen Warden](/adapt/mutation-abilities/herbalism#excavation) · [All mutations](/adapt/mutation-abilities) · [Feral Warden →](/adapt/mutation-abilities/herbalism#hunter)
 
 ### Harvest Crew
 
@@ -597,7 +621,9 @@ Passive: each pumpkin you break is noted. Build a snow golem with a carved pumpk
 
 ## Hunter
 
-Herbalism leading Hunter makes the Feral Warden.
+Herbalism leading Hunter makes the **Feral Warden**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#herbalism)
+
+[← Clockwork Warden](/adapt/mutation-abilities/herbalism#golemancy) · [All mutations](/adapt/mutation-abilities) · [Kinetic Warden →](/adapt/mutation-abilities/herbalism#kinetics)
 
 ### Forager's Edge
 
@@ -655,7 +681,9 @@ Passive: when you kill a mob, the growing crops around its body each grow one st
 
 ## Kinetics
 
-Herbalism leading Kinetics makes the Kinetic Warden.
+Herbalism leading Kinetics makes the **Kinetic Warden**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#herbalism)
+
+[← Feral Warden](/adapt/mutation-abilities/herbalism#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Warden →](/adapt/mutation-abilities/herbalism#nether)
 
 ### Stomp Harvest
 
@@ -710,7 +738,9 @@ Passive: while you sprint along the ground, the growing crops right around your 
 
 ## Nether
 
-Herbalism leading Nether makes the Infernal Warden.
+Herbalism leading Nether makes the **Infernal Warden**. [Swap lead to Nether](/adapt/mutation-abilities/nether#herbalism)
+
+[← Kinetic Warden](/adapt/mutation-abilities/herbalism#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Warden →](/adapt/mutation-abilities/herbalism#pickaxes)
 
 ### Hellgarden
 
@@ -763,7 +793,9 @@ Passive: Rooted Footing (part of your fall damage is paid from your food bar ins
 
 ## Pickaxes
 
-Herbalism leading Pickaxes makes the Deep Warden.
+Herbalism leading Pickaxes makes the **Deep Warden**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#herbalism)
+
+[← Infernal Warden](/adapt/mutation-abilities/herbalism#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Warden →](/adapt/mutation-abilities/herbalism#ranged)
 
 ### Cave Garden
 
@@ -817,7 +849,9 @@ Passive: eating glow berries below sea level gives you Haste for a while. Needs 
 
 ## Ranged
 
-Herbalism leading Ranged makes the Far-Sighted Warden.
+Herbalism leading Ranged makes the **Far-Sighted Warden**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#herbalism)
+
+[← Deep Warden](/adapt/mutation-abilities/herbalism#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Warden →](/adapt/mutation-abilities/herbalism#rift)
 
 ### Hive Mark
 
@@ -873,7 +907,9 @@ Passive: when an arrow hits you and Iron Stomach takes food for the hit (it pays
 
 ## Rift
 
-Herbalism leading Rift makes the Rifted Warden.
+Herbalism leading Rift makes the **Rifted Warden**. [Swap lead to Rift](/adapt/mutation-abilities/rift#herbalism)
+
+[← Far-Sighted Warden](/adapt/mutation-abilities/herbalism#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Warden →](/adapt/mutation-abilities/herbalism#seaborne)
 
 ### Rift Harvest
 
@@ -925,7 +961,9 @@ Passive: breaking a chorus plant or chorus flower can drop an ender pearl. Needs
 
 ## Seaborne
 
-Herbalism leading Seaborne makes the Tidal Warden.
+Herbalism leading Seaborne makes the **Tidal Warden**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#herbalism)
+
+[← Rifted Warden](/adapt/mutation-abilities/herbalism#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Warden →](/adapt/mutation-abilities/herbalism#stealth)
 
 ### Monsoon Fields
 
@@ -981,7 +1019,9 @@ Passive: while you are in water or rain, each hit you take loses a flat amount o
 
 ## Stealth
 
-Herbalism leading Stealth makes the Silent Warden.
+Herbalism leading Stealth makes the **Silent Warden**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#herbalism)
+
+[← Tidal Warden](/adapt/mutation-abilities/herbalism#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Warden →](/adapt/mutation-abilities/herbalism#swords)
 
 ### Swarm Cover
 
@@ -1032,7 +1072,9 @@ Eat a golden carrot or glow berries while sneaking to turn invisible for a few s
 
 ## Swords
 
-Herbalism leading Swords makes the Bladed Warden.
+Herbalism leading Swords makes the **Bladed Warden**. [Swap lead to Swords](/adapt/mutation-abilities/swords#herbalism)
+
+[← Silent Warden](/adapt/mutation-abilities/herbalism#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Warden →](/adapt/mutation-abilities/herbalism#taming)
 
 ### Swarm Blade
 
@@ -1089,7 +1131,9 @@ Passive: while you hold a sword and stand on farmland, grass, moss, mycelium or 
 
 ## Taming
 
-Herbalism leading Taming makes the Wild Warden.
+Herbalism leading Taming makes the **Wild Warden**. [Swap lead to Taming](/adapt/mutation-abilities/taming#herbalism)
+
+[← Bladed Warden](/adapt/mutation-abilities/herbalism#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Warden →](/adapt/mutation-abilities/herbalism#tragoul)
 
 ### Shepherd's Field
 
@@ -1147,7 +1191,9 @@ Passive: while you hold a flower and have Wildgrowth, untamed animals near you w
 
 ## TragOul
 
-Herbalism leading TragOul makes the Sanguine Warden.
+Herbalism leading TragOul makes the **Sanguine Warden**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#herbalism)
+
+[← Wild Warden](/adapt/mutation-abilities/herbalism#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Warden →](/adapt/mutation-abilities/herbalism#unarmed)
 
 ### Grave Compost
 
@@ -1202,7 +1248,9 @@ Passive: when Iron Stomach (it pays part of each hit from your food bar) runs ou
 
 ## Unarmed
 
-Herbalism leading Unarmed makes the Iron-Fisted Warden.
+Herbalism leading Unarmed makes the **Iron-Fisted Warden**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#herbalism)
+
+[← Sanguine Warden](/adapt/mutation-abilities/herbalism#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Predator →](/adapt/mutation-abilities/hunter#agility)
 
 ### Well Fed Fists
 
@@ -1261,5 +1309,7 @@ An upgrade that overcharges with Herbalism's Fuel takes 3 seeds or crops. The se
 | `amount` | `3` | Seeds or crops taken per use. |
 
 ## See also
+
+[← Golemancy](/adapt/mutation-abilities/golemancy) · [All mutations](/adapt/mutation-abilities) · [Hunter →](/adapt/mutation-abilities/hunter)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Herbalism upgrades](/adapt/upgrades/herbalism). Skill: [Herbalism](/adapt/21-skill-herbalism).

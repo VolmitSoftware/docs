@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Stealth"
 description: "The abilities of every mutation Stealth leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Stealth leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Stealth is the partner, the abilities are on the lead's page.
+[← Seaborne](/adapt/mutation-abilities/seaborne) · [All mutations](/adapt/mutation-abilities) · [Swords →](/adapt/mutation-abilities/swords)
+
+Choose a partner below to see the three abilities you get when **Stealth** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/stealth/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/stealth/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Stealth leading Agility makes the Fleet Shade.
+Stealth leading Agility makes the **Fleet Shade**. [Swap lead to Agility](/adapt/mutation-abilities/agility#stealth)
+
+[← Iron-Fisted Tidecaller](/adapt/mutation-abilities/seaborne#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Shade →](/adapt/mutation-abilities/stealth#architect)
 
 ### Clinging Shadow
 
@@ -70,7 +74,9 @@ Passive: with Death Mark, a melee hit on a mob that cannot see you, landed right
 
 ## Architect
 
-Stealth leading Architect makes the Stonewrought Shade.
+Stealth leading Architect makes the **Stonewrought Shade**. [Swap lead to Architect](/adapt/mutation-abilities/architect#stealth)
+
+[← Fleet Shade](/adapt/mutation-abilities/stealth#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Shade →](/adapt/mutation-abilities/stealth#axes)
 
 ### Smoke Blind
 
@@ -122,7 +128,9 @@ Passive: while Umbral Form keeps you invisible (it turns you invisible while you
 
 ## Axes
 
-Stealth leading Axes makes the Cleaving Shade.
+Stealth leading Axes makes the **Cleaving Shade**. [Swap lead to Axes](/adapt/mutation-abilities/axes#stealth)
+
+[← Stonewrought Shade](/adapt/mutation-abilities/stealth#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Shade →](/adapt/mutation-abilities/stealth#blocking)
 
 ### Ambush Cleave
 
@@ -179,7 +187,9 @@ Passive: while Umbral Form keeps you invisible (it turns you invisible while you
 
 ## Blocking
 
-Stealth leading Blocking makes the Shielded Shade.
+Stealth leading Blocking makes the **Shielded Shade**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#stealth)
+
+[← Cleaving Shade](/adapt/mutation-abilities/stealth#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Shade →](/adapt/mutation-abilities/stealth#brewing)
 
 ### Shielded Decoy
 
@@ -234,7 +244,9 @@ Passive: while Umbral Form keeps you invisible (it turns you invisible while you
 
 ## Brewing
 
-Stealth leading Brewing makes the Distilled Shade.
+Stealth leading Brewing makes the **Distilled Shade**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#stealth)
+
+[← Shielded Shade](/adapt/mutation-abilities/stealth#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Shade →](/adapt/mutation-abilities/stealth#chronos)
 
 ### Coated Ambush
 
@@ -284,7 +296,9 @@ Passive: each kill you make while sneaking adds a few seconds to each beneficial
 
 ## Chronos
 
-Stealth leading Chronos makes the Timeless Shade.
+Stealth leading Chronos makes the **Timeless Shade**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#stealth)
+
+[← Distilled Shade](/adapt/mutation-abilities/stealth#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Shade →](/adapt/mutation-abilities/stealth#crafting)
 
 ### Still Shadows
 
@@ -342,7 +356,9 @@ Passive: when a hit breaks Umbral Form's armor layer (bonus armor it builds whil
 
 ## Crafting
 
-Stealth leading Crafting makes the Forged Shade.
+Stealth leading Crafting makes the **Forged Shade**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#stealth)
+
+[← Timeless Shade](/adapt/mutation-abilities/stealth#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Shade →](/adapt/mutation-abilities/stealth#discovery)
 
 ### Quiet Disassembly
 
@@ -395,7 +411,9 @@ Passive: a melee hit on a pillager, vindicator or piglin that cannot see you (yo
 
 ## Discovery
 
-Stealth leading Discovery makes the Wayfaring Shade.
+Stealth leading Discovery makes the **Wayfaring Shade**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#stealth)
+
+[← Forged Shade](/adapt/mutation-abilities/stealth#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Shade →](/adapt/mutation-abilities/stealth#enchanting)
 
 ### Shadow Survey
 
@@ -450,7 +468,9 @@ Passive: while Umbral Form keeps you invisible (it turns you invisible while you
 
 ## Enchanting
 
-Stealth leading Enchanting makes the Runic Shade.
+Stealth leading Enchanting makes the **Runic Shade**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#stealth)
+
+[← Wayfaring Shade](/adapt/mutation-abilities/stealth#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Shade →](/adapt/mutation-abilities/stealth#excavation)
 
 ### Lifted Enchant
 
@@ -506,7 +526,9 @@ Passive: while you sneak, enchanted gear and enchanted books near you fly into y
 
 ## Excavation
 
-Stealth leading Excavation makes the Earthen Shade.
+Stealth leading Excavation makes the **Earthen Shade**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#stealth)
+
+[← Runic Shade](/adapt/mutation-abilities/stealth#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Shade →](/adapt/mutation-abilities/stealth#golemancy)
 
 ### Dust Cloud
 
@@ -588,7 +610,9 @@ Passive: while you sneak, ore blocks around you get an outline only you can see,
 
 ## Golemancy
 
-Stealth leading Golemancy makes the Clockwork Shade.
+Stealth leading Golemancy makes the **Clockwork Shade**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#stealth)
+
+[← Earthen Shade](/adapt/mutation-abilities/stealth#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Shade →](/adapt/mutation-abilities/stealth#herbalism)
 
 ### Golem Double
 
@@ -645,7 +669,9 @@ Passive: with Death Mark, once a mob has been fighting one of your golems for a 
 
 ## Herbalism
 
-Stealth leading Herbalism makes the Verdant Shade.
+Stealth leading Herbalism makes the **Verdant Shade**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#stealth)
+
+[← Clockwork Shade](/adapt/mutation-abilities/stealth#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Shade →](/adapt/mutation-abilities/stealth#hunter)
 
 ### Hedge Hide
 
@@ -703,7 +729,9 @@ Passive: each kill you make while sneaking in tall grass, crops or flowers fills
 
 ## Hunter
 
-Stealth leading Hunter makes the Feral Shade.
+Stealth leading Hunter makes the **Feral Shade**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#stealth)
+
+[← Verdant Shade](/adapt/mutation-abilities/stealth#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Shade →](/adapt/mutation-abilities/stealth#kinetics)
 
 ### Stalker's Ramp
 
@@ -757,7 +785,9 @@ Passive: your first melee hit on a mob rooted by a Stalker's Trail snare (a trap
 
 ## Kinetics
 
-Stealth leading Kinetics makes the Kinetic Shade.
+Stealth leading Kinetics makes the **Kinetic Shade**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#stealth)
+
+[← Feral Shade](/adapt/mutation-abilities/stealth#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Shade →](/adapt/mutation-abilities/stealth#nether)
 
 ### Low Glide
 
@@ -813,7 +843,9 @@ Passive: while Umbral Form's armor layer (bonus armor it builds while you sneak 
 
 ## Nether
 
-Stealth leading Nether makes the Infernal Shade.
+Stealth leading Nether makes the **Infernal Shade**. [Swap lead to Nether](/adapt/mutation-abilities/nether#stealth)
+
+[← Kinetic Shade](/adapt/mutation-abilities/stealth#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Shade →](/adapt/mutation-abilities/stealth#pickaxes)
 
 ### Ember Pellet
 
@@ -867,7 +899,9 @@ Passive: each mob or player you kill while sneaking gives you Fire Resistance fo
 
 ## Pickaxes
 
-Stealth leading Pickaxes makes the Deep Shade.
+Stealth leading Pickaxes makes the **Deep Shade**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#stealth)
+
+[← Infernal Shade](/adapt/mutation-abilities/stealth#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Shade →](/adapt/mutation-abilities/stealth#ranged)
 
 ### Burglar's Pick
 
@@ -920,7 +954,9 @@ Sneak inside a one by two hole you mined yourself a short time ago, walled in on
 
 ## Ranged
 
-Stealth leading Ranged makes the Far-Sighted Shade.
+Stealth leading Ranged makes the **Far-Sighted Shade**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#stealth)
+
+[← Deep Shade](/adapt/mutation-abilities/stealth#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Shade →](/adapt/mutation-abilities/stealth#rift)
 
 ### Decoy Archer
 
@@ -977,7 +1013,9 @@ Passive: while you sneak and draw a bow or crossbow, mobs in the direction you a
 
 ## Rift
 
-Stealth leading Rift makes the Rifted Shade.
+Stealth leading Rift makes the **Rifted Shade**. [Swap lead to Rift](/adapt/mutation-abilities/rift#stealth)
+
+[← Far-Sighted Shade](/adapt/mutation-abilities/stealth#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Shade →](/adapt/mutation-abilities/stealth#seaborne)
 
 ### Void Step
 
@@ -1031,7 +1069,9 @@ Passive: when a melee hit on a mob that cannot see you (you sneak while it looks
 
 ## Seaborne
 
-Stealth leading Seaborne makes the Tidal Shade.
+Stealth leading Seaborne makes the **Tidal Shade**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#stealth)
+
+[← Rifted Shade](/adapt/mutation-abilities/stealth#rift) · [All mutations](/adapt/mutation-abilities) · [Bladed Shade →](/adapt/mutation-abilities/stealth#swords)
 
 ### Below the Surface
 
@@ -1086,7 +1126,9 @@ Passive: a decoy you leave with Phantom Decoy in water draws every guardian and 
 
 ## Swords
 
-Stealth leading Swords makes the Bladed Shade.
+Stealth leading Swords makes the **Bladed Shade**. [Swap lead to Swords](/adapt/mutation-abilities/swords#stealth)
+
+[← Tidal Shade](/adapt/mutation-abilities/stealth#seaborne) · [All mutations](/adapt/mutation-abilities) · [Wild Shade →](/adapt/mutation-abilities/stealth#taming)
 
 ### Shadow Riposte
 
@@ -1142,7 +1184,9 @@ Passive: a sword hit while sprinting, soon after you stop sneaking, pushes you a
 
 ## Taming
 
-Stealth leading Taming makes the Wild Shade.
+Stealth leading Taming makes the **Wild Shade**. [Swap lead to Taming](/adapt/mutation-abilities/taming#stealth)
+
+[← Bladed Shade](/adapt/mutation-abilities/stealth#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Shade →](/adapt/mutation-abilities/stealth#tragoul)
 
 ### Silent Pack
 
@@ -1196,7 +1240,9 @@ Passive: each kill you make while sneaking heals every hurt pet near you by a li
 
 ## TragOul
 
-Stealth leading TragOul makes the Sanguine Shade.
+Stealth leading TragOul makes the **Sanguine Shade**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#stealth)
+
+[← Wild Shade](/adapt/mutation-abilities/stealth#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Shade →](/adapt/mutation-abilities/stealth#unarmed)
 
 ### Silent Harvest
 
@@ -1249,7 +1295,9 @@ Press sneak with gunpowder in either hand to throw a smoke cloud where you look,
 
 ## Unarmed
 
-Stealth leading Unarmed makes the Iron-Fisted Shade.
+Stealth leading Unarmed makes the **Iron-Fisted Shade**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#stealth)
+
+[← Sanguine Shade](/adapt/mutation-abilities/stealth#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Duelist →](/adapt/mutation-abilities/swords#agility)
 
 ### Silent Chokehold
 
@@ -1312,5 +1360,7 @@ An upgrade that overcharges with Stealth's Fuel takes your cover and 2 points of
 | `hunger` | `2` | Hunger points taken per use. |
 
 ## See also
+
+[← Seaborne](/adapt/mutation-abilities/seaborne) · [All mutations](/adapt/mutation-abilities) · [Swords →](/adapt/mutation-abilities/swords)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Stealth upgrades](/adapt/upgrades/stealth). Skill: [Stealth](/adapt/29-skill-stealth).

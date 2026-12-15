@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Hunter"
 description: "The abilities of every mutation Hunter leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Hunter leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Hunter is the partner, the abilities are on the lead's page.
+[← Herbalism](/adapt/mutation-abilities/herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetics →](/adapt/mutation-abilities/kinetics)
+
+Choose a partner below to see the three abilities you get when **Hunter** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/hunter/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/hunter/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Hunter leading Agility makes the Fleet Predator.
+Hunter leading Agility makes the **Fleet Predator**. [Swap lead to Agility](/adapt/mutation-abilities/agility#hunter)
+
+[← Iron-Fisted Warden](/adapt/mutation-abilities/herbalism#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Predator →](/adapt/mutation-abilities/hunter#architect)
 
 ### Startle Leap
 
@@ -68,7 +72,9 @@ Passive: when you start a Slipstream slide (sprint, then sneak) while invisible,
 
 ## Architect
 
-Hunter leading Architect makes the Stonewrought Predator.
+Hunter leading Architect makes the **Stonewrought Predator**. [Swap lead to Architect](/adapt/mutation-abilities/architect#hunter)
+
+[← Fleet Predator](/adapt/mutation-abilities/hunter#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Predator →](/adapt/mutation-abilities/hunter#axes)
 
 ### Sudden Blind
 
@@ -122,7 +128,9 @@ Passive: your hits on a target standing on a block you placed add extra Apex Pre
 
 ## Axes
 
-Hunter leading Axes makes the Cleaving Predator.
+Hunter leading Axes makes the **Cleaving Predator**. [Swap lead to Axes](/adapt/mutation-abilities/axes#hunter)
+
+[← Stonewrought Predator](/adapt/mutation-abilities/hunter#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Predator →](/adapt/mutation-abilities/hunter#blocking)
 
 ### Wounded Swing
 
@@ -173,7 +181,9 @@ Passive: with Apex Predator, your axe hits on big game (ravagers, iron golems, w
 
 ## Blocking
 
-Hunter leading Blocking makes the Shielded Predator.
+Hunter leading Blocking makes the **Shielded Predator**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#hunter)
+
+[← Cleaving Predator](/adapt/mutation-abilities/hunter#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Predator →](/adapt/mutation-abilities/hunter#brewing)
 
 ### Cornered Quarry
 
@@ -224,7 +234,9 @@ Passive: with Mirror Guard, projectiles that strike your raised shield are steer
 
 ## Brewing
 
-Hunter leading Brewing makes the Distilled Predator.
+Hunter leading Brewing makes the **Distilled Predator**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#hunter)
+
+[← Shielded Predator](/adapt/mutation-abilities/hunter#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Predator →](/adapt/mutation-abilities/hunter#chronos)
 
 ### Trophy Reagents
 
@@ -275,7 +287,9 @@ Passive: killing a mob on your blood trail may drop a Blooded Vial, a honey bott
 
 ## Chronos
 
-Hunter leading Chronos makes the Timeless Predator.
+Hunter leading Chronos makes the **Timeless Predator**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#hunter)
+
+[← Distilled Predator](/adapt/mutation-abilities/hunter#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Predator →](/adapt/mutation-abilities/hunter#crafting)
 
 ### Patient Predator
 
@@ -327,7 +341,9 @@ Passive: with Time Lord, each Stalker's Trail trophy kill (a kill made while sne
 
 ## Crafting
 
-Hunter leading Crafting makes the Forged Predator.
+Hunter leading Crafting makes the **Forged Predator**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#hunter)
+
+[← Timeless Predator](/adapt/mutation-abilities/hunter#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Predator →](/adapt/mutation-abilities/hunter#discovery)
 
 ### Field Dressing
 
@@ -378,7 +394,9 @@ Passive: once your Apex Predator stacks on a target reach their cap, each furthe
 
 ## Discovery
 
-Hunter leading Discovery makes the Wayfaring Predator.
+Hunter leading Discovery makes the **Wayfaring Predator**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#hunter)
+
+[← Forged Predator](/adapt/mutation-abilities/hunter#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Predator →](/adapt/mutation-abilities/hunter#enchanting)
 
 ### Big Game Compass
 
@@ -430,7 +448,9 @@ Passive: with Omniscience, when one of your Stalker's Trail snares roots or catc
 
 ## Enchanting
 
-Hunter leading Enchanting makes the Runic Predator.
+Hunter leading Enchanting makes the **Runic Predator**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#hunter)
+
+[← Wayfaring Predator](/adapt/mutation-abilities/hunter#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Predator →](/adapt/mutation-abilities/hunter#excavation)
 
 ### Enchanted Quarry
 
@@ -480,7 +500,9 @@ Passive: while the nearest mob on your blood trail wears or holds enchanted gear
 
 ## Excavation
 
-Hunter leading Excavation makes the Earthen Predator.
+Hunter leading Excavation makes the **Earthen Predator**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#hunter)
+
+[← Runic Predator](/adapt/mutation-abilities/hunter#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Predator →](/adapt/mutation-abilities/hunter#golemancy)
 
 ### Go to Ground
 
@@ -533,7 +555,9 @@ Passive: for a while after a hit you take gives you Hunter's Luck, sand and grav
 
 ## Golemancy
 
-Hunter leading Golemancy makes the Clockwork Predator.
+Hunter leading Golemancy makes the **Clockwork Predator**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#hunter)
+
+[← Earthen Predator](/adapt/mutation-abilities/hunter#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Predator →](/adapt/mutation-abilities/hunter#herbalism)
 
 ### Shared Instinct
 
@@ -585,7 +609,9 @@ Passive: with Blood Frenzy, your melee hits deal extra damage while your nearest
 
 ## Herbalism
 
-Hunter leading Herbalism makes the Verdant Predator.
+Hunter leading Herbalism makes the **Verdant Predator**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#hunter)
+
+[← Clockwork Predator](/adapt/mutation-abilities/hunter#golemancy) · [All mutations](/adapt/mutation-abilities) · [Kinetic Predator →](/adapt/mutation-abilities/hunter#kinetics)
 
 ### Swarm Call
 
@@ -642,7 +668,9 @@ Passive: when a hit you take gives you Resistance from Hunter's Resistance while
 
 ## Kinetics
 
-Hunter leading Kinetics makes the Kinetic Predator.
+Hunter leading Kinetics makes the **Kinetic Predator**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#hunter)
+
+[← Verdant Predator](/adapt/mutation-abilities/hunter#herbalism) · [All mutations](/adapt/mutation-abilities) · [Infernal Predator →](/adapt/mutation-abilities/hunter#nether)
 
 ### Wounded Charge
 
@@ -696,7 +724,9 @@ Passive: when you lunge with a spear enchanted with Lunge while facing a mob on 
 
 ## Nether
 
-Hunter leading Nether makes the Infernal Predator.
+Hunter leading Nether makes the **Infernal Predator**. [Swap lead to Nether](/adapt/mutation-abilities/nether#hunter)
+
+[← Kinetic Predator](/adapt/mutation-abilities/hunter#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Predator →](/adapt/mutation-abilities/hunter#pickaxes)
 
 ### Fire Blooded
 
@@ -745,7 +775,9 @@ Passive: a mob your snare roots or catches (Stalker's Trail snares, set by right
 
 ## Pickaxes
 
-Hunter leading Pickaxes makes the Deep Predator.
+Hunter leading Pickaxes makes the **Deep Predator**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#hunter)
+
+[← Infernal Predator](/adapt/mutation-abilities/hunter#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Predator →](/adapt/mutation-abilities/hunter#ranged)
 
 ### Spawner Hunt
 
@@ -797,7 +829,9 @@ Passive: with Eternal Pick, a hit you take within a few seconds of breaking a bl
 
 ## Ranged
 
-Hunter leading Ranged makes the Far-Sighted Predator.
+Hunter leading Ranged makes the **Far-Sighted Predator**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#hunter)
+
+[← Deep Predator](/adapt/mutation-abilities/hunter#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Predator →](/adapt/mutation-abilities/hunter#rift)
 
 ### Called Shot
 
@@ -863,7 +897,9 @@ Passive: with Apex Predator, your arrows and other projectiles deal extra damage
 
 ## Rift
 
-Hunter leading Rift makes the Rifted Predator.
+Hunter leading Rift makes the **Rifted Predator**. [Swap lead to Rift](/adapt/mutation-abilities/rift#hunter)
+
+[← Far-Sighted Predator](/adapt/mutation-abilities/hunter#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Predator →](/adapt/mutation-abilities/hunter#seaborne)
 
 ### Pearl Yank
 
@@ -912,7 +948,9 @@ Passive: when your snare roots or catches a mob, it is tagged for a while, and t
 
 ## Seaborne
 
-Hunter leading Seaborne makes the Tidal Predator.
+Hunter leading Seaborne makes the **Tidal Predator**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#hunter)
+
+[← Rifted Predator](/adapt/mutation-abilities/hunter#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Predator →](/adapt/mutation-abilities/hunter#stealth)
 
 ### Blood in the Water
 
@@ -967,7 +1005,9 @@ Passive: your Stalker's Trail trophy kills (made while sneaking or with a long-r
 
 ## Stealth
 
-Hunter leading Stealth makes the Silent Predator.
+Hunter leading Stealth makes the **Silent Predator**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#hunter)
+
+[← Tidal Predator](/adapt/mutation-abilities/hunter#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Predator →](/adapt/mutation-abilities/hunter#swords)
 
 ### Ambush Instinct
 
@@ -1019,7 +1059,9 @@ Passive: when a hit you take while invisible or inside a Smoke Flight cloud sets
 
 ## Swords
 
-Hunter leading Swords makes the Bladed Predator.
+Hunter leading Swords makes the **Bladed Predator**. [Swap lead to Swords](/adapt/mutation-abilities/swords#hunter)
+
+[← Silent Predator](/adapt/mutation-abilities/hunter#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Predator →](/adapt/mutation-abilities/hunter#taming)
 
 ### Patient Kill
 
@@ -1070,7 +1112,9 @@ Passive: when a sword hit gives a target Witherblade's Wither (it bleeds and can
 
 ## Taming
 
-Hunter leading Taming makes the Wild Predator.
+Hunter leading Taming makes the **Wild Predator**. [Swap lead to Taming](/adapt/mutation-abilities/taming#hunter)
+
+[← Bladed Predator](/adapt/mutation-abilities/hunter#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Predator →](/adapt/mutation-abilities/hunter#tragoul)
 
 ### Pack Hunt
 
@@ -1129,7 +1173,9 @@ Passive: when you make a Stalker's Trail trophy kill (a kill made while sneaking
 
 ## TragOul
 
-Hunter leading TragOul makes the Sanguine Predator.
+Hunter leading TragOul makes the **Sanguine Predator**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#hunter)
+
+[← Wild Predator](/adapt/mutation-abilities/hunter#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Predator →](/adapt/mutation-abilities/hunter#unarmed)
 
 ### Bleeding Kin
 
@@ -1180,7 +1226,9 @@ Passive: a Stalker's Trail trophy kill (made while sneaking or with a long-range
 
 ## Unarmed
 
-Hunter leading Unarmed makes the Iron-Fisted Predator.
+Hunter leading Unarmed makes the **Iron-Fisted Predator**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#hunter)
+
+[← Sanguine Predator](/adapt/mutation-abilities/hunter#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Meteor →](/adapt/mutation-abilities/kinetics#agility)
 
 ### Cornered Brawler
 
@@ -1237,5 +1285,7 @@ An upgrade that overcharges with Hunter's Fuel takes 2 points of hunger. The set
 | `hunger` | `2` | Hunger points taken per use. |
 
 ## See also
+
+[← Herbalism](/adapt/mutation-abilities/herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetics →](/adapt/mutation-abilities/kinetics)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Hunter upgrades](/adapt/upgrades/hunter). Skill: [Hunter](/adapt/22-skill-hunter).

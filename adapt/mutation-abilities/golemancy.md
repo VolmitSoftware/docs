@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Golemancy"
 description: "The abilities of every mutation Golemancy leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Golemancy leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Golemancy is the partner, the abilities are on the lead's page.
+[← Excavation](/adapt/mutation-abilities/excavation) · [All mutations](/adapt/mutation-abilities) · [Herbalism →](/adapt/mutation-abilities/herbalism)
+
+Choose a partner below to see the three abilities you get when **Golemancy** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/golemancy/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/golemancy/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Golemancy leading Agility makes the Fleet Artificer.
+Golemancy leading Agility makes the **Fleet Artificer**. [Swap lead to Agility](/adapt/mutation-abilities/agility#golemancy)
+
+[← Iron-Fisted Dredger](/adapt/mutation-abilities/excavation#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Artificer →](/adapt/mutation-abilities/golemancy#architect)
 
 ### Running Frames
 
@@ -71,7 +75,9 @@ Passive: your golems climb ladders, vines, scaffolding and other climbable block
 
 ## Architect
 
-Golemancy leading Architect makes the Stonewrought Artificer.
+Golemancy leading Architect makes the **Stonewrought Artificer**. [Swap lead to Architect](/adapt/mutation-abilities/architect#golemancy)
+
+[← Fleet Artificer](/adapt/mutation-abilities/golemancy#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Artificer →](/adapt/mutation-abilities/golemancy#axes)
 
 ### Builder Golem
 
@@ -131,7 +137,9 @@ Passive: when you place the last block of a stack, a Gatherer golem (a golem tha
 
 ## Axes
 
-Golemancy leading Axes makes the Cleaving Artificer.
+Golemancy leading Axes makes the **Cleaving Artificer**. [Swap lead to Axes](/adapt/mutation-abilities/axes#golemancy)
+
+[← Stonewrought Artificer](/adapt/mutation-abilities/golemancy#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Artificer →](/adapt/mutation-abilities/golemancy#blocking)
 
 ### Woodsman Golem
 
@@ -193,7 +201,9 @@ Passive: each log you break with an axe heals your hurt golems near that log a l
 
 ## Blocking
 
-Golemancy leading Blocking makes the Shielded Artificer.
+Golemancy leading Blocking makes the **Shielded Artificer**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#golemancy)
+
+[← Cleaving Artificer](/adapt/mutation-abilities/golemancy#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Artificer →](/adapt/mutation-abilities/golemancy#brewing)
 
 ### Shieldbearing Golems
 
@@ -250,7 +260,9 @@ While you sneak with a shield raised and have Living Wall, your hurt golems near
 
 ## Brewing
 
-Golemancy leading Brewing makes the Distilled Artificer.
+Golemancy leading Brewing makes the **Distilled Artificer**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#golemancy)
+
+[← Shielded Artificer](/adapt/mutation-abilities/golemancy#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Artificer →](/adapt/mutation-abilities/golemancy#chronos)
 
 ### Alchemist Golem
 
@@ -310,7 +322,9 @@ Sneak and right-click one of your golems with a drinkable potion of a helpful ef
 
 ## Chronos
 
-Golemancy leading Chronos makes the Timeless Artificer.
+Golemancy leading Chronos makes the **Timeless Artificer**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#golemancy)
+
+[← Distilled Artificer](/adapt/mutation-abilities/golemancy#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Artificer →](/adapt/mutation-abilities/golemancy#crafting)
 
 ### Tick Keeper
 
@@ -366,7 +380,9 @@ Passive: when you take damage while one of your golems is near you, the nearest 
 
 ## Crafting
 
-Golemancy leading Crafting makes the Forged Artificer.
+Golemancy leading Crafting makes the **Forged Artificer**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#golemancy)
+
+[← Timeless Artificer](/adapt/mutation-abilities/golemancy#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Artificer →](/adapt/mutation-abilities/golemancy#discovery)
 
 ### Bench Golem
 
@@ -418,7 +434,9 @@ Passive: iron and copper ingots, iron and copper blocks, snow blocks and bone me
 
 ## Discovery
 
-Golemancy leading Discovery makes the Wayfaring Artificer.
+Golemancy leading Discovery makes the **Wayfaring Artificer**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#golemancy)
+
+[← Forged Artificer](/adapt/mutation-abilities/golemancy#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Artificer →](/adapt/mutation-abilities/golemancy#enchanting)
 
 ### Scout Golem
 
@@ -476,7 +494,9 @@ Passive: your golems gain bonus armor from the hard blocks around them, a share 
 
 ## Enchanting
 
-Golemancy leading Enchanting makes the Runic Artificer.
+Golemancy leading Enchanting makes the **Runic Artificer**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#golemancy)
+
+[← Wayfaring Artificer](/adapt/mutation-abilities/golemancy#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Artificer →](/adapt/mutation-abilities/golemancy#excavation)
 
 ### Essence Shelves
 
@@ -531,7 +551,9 @@ Passive: every second, your Gatherer golems (golems that pick up drops and deliv
 
 ## Excavation
 
-Golemancy leading Excavation makes the Earthen Artificer.
+Golemancy leading Excavation makes the **Earthen Artificer**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#golemancy)
+
+[← Runic Artificer](/adapt/mutation-abilities/golemancy#enchanting) · [All mutations](/adapt/mutation-abilities) · [Verdant Artificer →](/adapt/mutation-abilities/golemancy#herbalism)
 
 ### Digger Golem
 
@@ -588,7 +610,9 @@ Passive: when a hit leaves one of your golems low on health while it stands on d
 
 ## Herbalism
 
-Golemancy leading Herbalism makes the Verdant Artificer.
+Golemancy leading Herbalism makes the **Verdant Artificer**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#golemancy)
+
+[← Earthen Artificer](/adapt/mutation-abilities/golemancy#excavation) · [All mutations](/adapt/mutation-abilities) · [Feral Artificer →](/adapt/mutation-abilities/golemancy#hunter)
 
 ### Green Hands
 
@@ -648,7 +672,9 @@ Passive: your hurt golems standing on grass, moss, mycelium, podzol or rooted di
 
 ## Hunter
 
-Golemancy leading Hunter makes the Feral Artificer.
+Golemancy leading Hunter makes the **Feral Artificer**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#golemancy)
+
+[← Verdant Artificer](/adapt/mutation-abilities/golemancy#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Artificer →](/adapt/mutation-abilities/golemancy#kinetics)
 
 ### Trail Golems
 
@@ -700,7 +726,9 @@ Passive: your golems' hits and shots deal bonus damage to ravagers, iron golems,
 
 ## Kinetics
 
-Golemancy leading Kinetics makes the Kinetic Artificer.
+Golemancy leading Kinetics makes the **Kinetic Artificer**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#golemancy)
+
+[← Feral Artificer](/adapt/mutation-abilities/golemancy#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Artificer →](/adapt/mutation-abilities/golemancy#nether)
 
 ### Golem Springboard
 
@@ -764,7 +792,9 @@ While Mass Shift has you in Pocket form (shrunk: sneak, look down and press swap
 
 ## Nether
 
-Golemancy leading Nether makes the Infernal Artificer.
+Golemancy leading Nether makes the **Infernal Artificer**. [Swap lead to Nether](/adapt/mutation-abilities/nether#golemancy)
+
+[← Kinetic Artificer](/adapt/mutation-abilities/golemancy#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Artificer →](/adapt/mutation-abilities/golemancy#pickaxes)
 
 ### Golem Barterer
 
@@ -819,7 +849,9 @@ Passive: when a ghast's fireball is about to hit you while one of your Guardian 
 
 ## Pickaxes
 
-Golemancy leading Pickaxes makes the Deep Artificer.
+Golemancy leading Pickaxes makes the **Deep Artificer**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#golemancy)
+
+[← Infernal Artificer](/adapt/mutation-abilities/golemancy#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Artificer →](/adapt/mutation-abilities/golemancy#ranged)
 
 ### Miner's Core
 
@@ -877,7 +909,9 @@ Passive: each block a Breaker golem (a golem with a Breaker Core, which mines wh
 
 ## Ranged
 
-Golemancy leading Ranged makes the Far-Sighted Artificer.
+Golemancy leading Ranged makes the **Far-Sighted Artificer**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#golemancy)
+
+[← Deep Artificer](/adapt/mutation-abilities/golemancy#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Artificer →](/adapt/mutation-abilities/golemancy#rift)
 
 ### Archer Golems
 
@@ -937,7 +971,9 @@ Passive: when an arrow shot by a mob hits one of your Guardian golems (golems bo
 
 ## Rift
 
-Golemancy leading Rift makes the Rifted Artificer.
+Golemancy leading Rift makes the **Rifted Artificer**. [Swap lead to Rift](/adapt/mutation-abilities/rift#golemancy)
+
+[← Far-Sighted Artificer](/adapt/mutation-abilities/golemancy#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Artificer →](/adapt/mutation-abilities/golemancy#seaborne)
 
 ### Void Deposit
 
@@ -991,7 +1027,9 @@ Passive: every second, your Gatherer golems (golems that pick up drops and deliv
 
 ## Seaborne
 
-Golemancy leading Seaborne makes the Tidal Artificer.
+Golemancy leading Seaborne makes the **Tidal Artificer**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#golemancy)
+
+[← Rifted Artificer](/adapt/mutation-abilities/golemancy#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Artificer →](/adapt/mutation-abilities/golemancy#stealth)
 
 ### Fortune Anglers
 
@@ -1051,7 +1089,9 @@ Passive: your golems standing in water or out in the rain get Regeneration while
 
 ## Stealth
 
-Golemancy leading Stealth makes the Silent Artificer.
+Golemancy leading Stealth makes the **Silent Artificer**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#golemancy)
+
+[← Tidal Artificer](/adapt/mutation-abilities/golemancy#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Artificer →](/adapt/mutation-abilities/golemancy#swords)
 
 ### Silent Sentry
 
@@ -1112,7 +1152,9 @@ Passive: while Umbral Form keeps you invisible (sneaking unseen), your nearest g
 
 ## Swords
 
-Golemancy leading Swords makes the Bladed Artificer.
+Golemancy leading Swords makes the **Bladed Artificer**. [Swap lead to Swords](/adapt/mutation-abilities/swords#golemancy)
+
+[← Silent Artificer](/adapt/mutation-abilities/golemancy#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Artificer →](/adapt/mutation-abilities/golemancy#taming)
 
 ### Drilled Skeletons
 
@@ -1172,7 +1214,9 @@ Passive: your copper golems standing near their home chest with a grindstone clo
 
 ## Taming
 
-Golemancy leading Taming makes the Wild Artificer.
+Golemancy leading Taming makes the **Wild Artificer**. [Swap lead to Taming](/adapt/mutation-abilities/taming#golemancy)
+
+[← Bladed Artificer](/adapt/mutation-abilities/golemancy#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Artificer →](/adapt/mutation-abilities/golemancy#tragoul)
 
 ### Kennel Core
 
@@ -1229,7 +1273,9 @@ Right-click one of your pets with the Artificer's Crook to freeze it where it st
 
 ## TragOul
 
-Golemancy leading TragOul makes the Sanguine Artificer.
+Golemancy leading TragOul makes the **Sanguine Artificer**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#golemancy)
+
+[← Wild Artificer](/adapt/mutation-abilities/golemancy#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Artificer →](/adapt/mutation-abilities/golemancy#unarmed)
 
 ### Bone Legion
 
@@ -1283,7 +1329,9 @@ Passive: each time a mob hits or shoots one of your Guardian golems (golems boun
 
 ## Unarmed
 
-Golemancy leading Unarmed makes the Iron-Fisted Artificer.
+Golemancy leading Unarmed makes the **Iron-Fisted Artificer**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#golemancy)
+
+[← Sanguine Artificer](/adapt/mutation-abilities/golemancy#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Warden →](/adapt/mutation-abilities/herbalism#agility)
 
 ### Brawler Frame
 
@@ -1348,5 +1396,7 @@ An upgrade that overcharges with Golemancy's Fuel takes 1 copper or iron nugget.
 | `amount` | `1` | Nuggets taken per use. |
 
 ## See also
+
+[← Excavation](/adapt/mutation-abilities/excavation) · [All mutations](/adapt/mutation-abilities) · [Herbalism →](/adapt/mutation-abilities/herbalism)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Golemancy upgrades](/adapt/upgrades/golemancy). Skill: [Golemancy](/adapt/34-skill-golemancy).

@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Pickaxes"
 description: "The abilities of every mutation Pickaxes leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Pickaxes leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Pickaxes is the partner, the abilities are on the lead's page.
+[← Nether](/adapt/mutation-abilities/nether) · [All mutations](/adapt/mutation-abilities) · [Ranged →](/adapt/mutation-abilities/ranged)
+
+Choose a partner below to see the three abilities you get when **Pickaxes** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/pickaxe/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/pickaxe/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Pickaxes leading Agility makes the Fleet Delver.
+Pickaxes leading Agility makes the **Fleet Delver**. [Swap lead to Agility](/adapt/mutation-abilities/agility#pickaxes)
+
+[← Iron-Fisted Ashwalker](/adapt/mutation-abilities/nether#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Delver →](/adapt/mutation-abilities/pickaxe#architect)
 
 ### Chimney Climb
 
@@ -72,7 +76,9 @@ Right-click with a pickaxe while aiming at an ore a few blocks away, beyond arm'
 
 ## Architect
 
-Pickaxes leading Architect makes the Stonewrought Delver.
+Pickaxes leading Architect makes the **Stonewrought Delver**. [Swap lead to Architect](/adapt/mutation-abilities/architect#pickaxes)
+
+[← Fleet Delver](/adapt/mutation-abilities/pickaxe#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Delver →](/adapt/mutation-abilities/pickaxe#axes)
 
 ### Tunnel Builder
 
@@ -128,7 +134,9 @@ Passive: after Motherlode breaks a vein (mining one ore breaks every connected b
 
 ## Axes
 
-Pickaxes leading Axes makes the Cleaving Delver.
+Pickaxes leading Axes makes the **Cleaving Delver**. [Swap lead to Axes](/adapt/mutation-abilities/axes#pickaxes)
+
+[← Stonewrought Delver](/adapt/mutation-abilities/pickaxe#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Delver →](/adapt/mutation-abilities/pickaxe#blocking)
 
 ### Bark Chisel
 
@@ -184,7 +192,9 @@ Passive: when you hit a silverfish, cave spider or endermite with a pickaxe, a f
 
 ## Blocking
 
-Pickaxes leading Blocking makes the Shielded Delver.
+Pickaxes leading Blocking makes the **Shielded Delver**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#pickaxes)
+
+[← Cleaving Delver](/adapt/mutation-abilities/pickaxe#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Delver →](/adapt/mutation-abilities/pickaxe#brewing)
 
 ### Miner's Bulwark
 
@@ -236,7 +246,9 @@ Passive: while Eternal Pick's mining Resistance is built up past its first level
 
 ## Brewing
 
-Pickaxes leading Brewing makes the Distilled Delver.
+Pickaxes leading Brewing makes the **Distilled Delver**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#pickaxes)
+
+[← Shielded Delver](/adapt/mutation-abilities/pickaxe#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Delver →](/adapt/mutation-abilities/pickaxe#chronos)
 
 ### Bottled Vein
 
@@ -286,7 +298,9 @@ Passive: iron, gold and copper ore that Motherlode smelts (those ores drop ingot
 
 ## Chronos
 
-Pickaxes leading Chronos makes the Timeless Delver.
+Pickaxes leading Chronos makes the **Timeless Delver**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#pickaxes)
+
+[← Distilled Delver](/adapt/mutation-abilities/pickaxe#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Delver →](/adapt/mutation-abilities/pickaxe#crafting)
 
 ### Rewound Pick
 
@@ -342,7 +356,9 @@ Passive: each Quarry Sense scan (sneak and right-click with an iron or better pi
 
 ## Crafting
 
-Pickaxes leading Crafting makes the Forged Delver.
+Pickaxes leading Crafting makes the **Forged Delver**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#pickaxes)
+
+[← Timeless Delver](/adapt/mutation-abilities/pickaxe#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Delver →](/adapt/mutation-abilities/pickaxe#discovery)
 
 ### Vein to Block
 
@@ -391,7 +407,9 @@ Passive: when Eternal Pick saves your pickaxe from breaking (it stops at its las
 
 ## Discovery
 
-Pickaxes leading Discovery makes the Wayfaring Delver.
+Pickaxes leading Discovery makes the **Wayfaring Delver**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#pickaxes)
+
+[← Forged Delver](/adapt/mutation-abilities/pickaxe#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Delver →](/adapt/mutation-abilities/pickaxe#enchanting)
 
 ### Seam Survey
 
@@ -447,7 +465,9 @@ While you hold Motherlode, right-click an ore with a pickaxe to read its vein: t
 
 ## Enchanting
 
-Pickaxes leading Enchanting makes the Runic Delver.
+Pickaxes leading Enchanting makes the **Runic Delver**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#pickaxes)
+
+[← Wayfaring Delver](/adapt/mutation-abilities/pickaxe#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Delver →](/adapt/mutation-abilities/pickaxe#excavation)
 
 ### Book Bound Pick
 
@@ -497,7 +517,9 @@ Passive: blocks Motherlode breaks along a vein (the connected blocks after the o
 
 ## Excavation
 
-Pickaxes leading Excavation makes the Earthen Delver.
+Pickaxes leading Excavation makes the **Earthen Delver**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#pickaxes)
+
+[← Runic Delver](/adapt/mutation-abilities/pickaxe#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Delver →](/adapt/mutation-abilities/pickaxe#golemancy)
 
 ### Pick and Sieve
 
@@ -549,7 +571,9 @@ Passive: each time Eternal Pick repairs your pickaxe as you mine, the first dama
 
 ## Golemancy
 
-Pickaxes leading Golemancy makes the Clockwork Delver.
+Pickaxes leading Golemancy makes the **Clockwork Delver**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#pickaxes)
+
+[← Earthen Delver](/adapt/mutation-abilities/pickaxe#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Delver →](/adapt/mutation-abilities/pickaxe#herbalism)
 
 ### Ember Smelter
 
@@ -602,7 +626,9 @@ Passive: when Eternal Pick saves your pickaxe from breaking (it stops at its las
 
 ## Herbalism
 
-Pickaxes leading Herbalism makes the Verdant Delver.
+Pickaxes leading Herbalism makes the **Verdant Delver**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#pickaxes)
+
+[← Clockwork Delver](/adapt/mutation-abilities/pickaxe#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Delver →](/adapt/mutation-abilities/pickaxe#hunter)
 
 ### Geode Picking
 
@@ -654,7 +680,9 @@ While you hold Motherlode, sneak and mine part of a huge mushroom or nether fung
 
 ## Hunter
 
-Pickaxes leading Hunter makes the Feral Delver.
+Pickaxes leading Hunter makes the **Feral Delver**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#pickaxes)
+
+[← Verdant Delver](/adapt/mutation-abilities/pickaxe#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Delver →](/adapt/mutation-abilities/pickaxe#kinetics)
 
 ### Stone Listener
 
@@ -709,7 +737,9 @@ Break the block a hostile mob stands on with a pickaxe to drop it into the hole,
 
 ## Kinetics
 
-Pickaxes leading Kinetics makes the Kinetic Delver.
+Pickaxes leading Kinetics makes the **Kinetic Delver**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#pickaxes)
+
+[← Feral Delver](/adapt/mutation-abilities/pickaxe#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Delver →](/adapt/mutation-abilities/pickaxe#nether)
 
 ### Drop Shaft
 
@@ -764,7 +794,9 @@ Passive: when Motherlode breaks a vein (mining one ore breaks every connected bl
 
 ## Nether
 
-Pickaxes leading Nether makes the Infernal Delver.
+Pickaxes leading Nether makes the **Infernal Delver**. [Swap lead to Nether](/adapt/mutation-abilities/nether#pickaxes)
+
+[← Kinetic Delver](/adapt/mutation-abilities/pickaxe#kinetics) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Delver →](/adapt/mutation-abilities/pickaxe#ranged)
 
 ### Molten Bore
 
@@ -817,7 +849,9 @@ Passive: when you mine a block next to lava with a pickaxe, close to you, you ge
 
 ## Ranged
 
-Pickaxes leading Ranged makes the Far-Sighted Delver.
+Pickaxes leading Ranged makes the **Far-Sighted Delver**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#pickaxes)
+
+[← Infernal Delver](/adapt/mutation-abilities/pickaxe#nether) · [All mutations](/adapt/mutation-abilities) · [Rifted Delver →](/adapt/mutation-abilities/pickaxe#rift)
 
 ### Stone Splinters
 
@@ -872,7 +906,9 @@ Passive: arrows you shoot while standing on stone or deepslate, with Eternal Pic
 
 ## Rift
 
-Pickaxes leading Rift makes the Rifted Delver.
+Pickaxes leading Rift makes the **Rifted Delver**. [Swap lead to Rift](/adapt/mutation-abilities/rift#pickaxes)
+
+[← Far-Sighted Delver](/adapt/mutation-abilities/pickaxe#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Delver →](/adapt/mutation-abilities/pickaxe#seaborne)
 
 ### Deep Pocket Pick
 
@@ -922,7 +958,9 @@ Passive: while you hold Earthshaker, hitting end stone, end stone bricks or purp
 
 ## Seaborne
 
-Pickaxes leading Seaborne makes the Tidal Delver.
+Pickaxes leading Seaborne makes the **Tidal Delver**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#pickaxes)
+
+[← Rifted Delver](/adapt/mutation-abilities/pickaxe#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Delver →](/adapt/mutation-abilities/pickaxe#stealth)
 
 ### Dry Bore
 
@@ -973,7 +1011,9 @@ Passive: while you stand in water or rain, mining a block next to lava with a pi
 
 ## Stealth
 
-Pickaxes leading Stealth makes the Silent Delver.
+Pickaxes leading Stealth makes the **Silent Delver**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#pickaxes)
+
+[← Tidal Delver](/adapt/mutation-abilities/pickaxe#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Delver →](/adapt/mutation-abilities/pickaxe#swords)
 
 ### Muffled Pick
 
@@ -1025,7 +1065,9 @@ Passive: while you hold Umbral Form, mining stone or deepslate with Eternal Pick
 
 ## Swords
 
-Pickaxes leading Swords makes the Bladed Delver.
+Pickaxes leading Swords makes the **Bladed Delver**. [Swap lead to Swords](/adapt/mutation-abilities/swords#pickaxes)
+
+[← Silent Delver](/adapt/mutation-abilities/pickaxe#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Delver →](/adapt/mutation-abilities/pickaxe#taming)
 
 ### Whetstone Vein
 
@@ -1077,7 +1119,9 @@ Passive: each natural head or skull you mine with a pickaxe, the kind Trophy Pol
 
 ## Taming
 
-Pickaxes leading Taming makes the Wild Delver.
+Pickaxes leading Taming makes the **Wild Delver**. [Swap lead to Taming](/adapt/mutation-abilities/taming#pickaxes)
+
+[← Bladed Delver](/adapt/mutation-abilities/pickaxe#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Delver →](/adapt/mutation-abilities/pickaxe#tragoul)
 
 ### Ore Hound
 
@@ -1131,7 +1175,9 @@ Passive: each time Eternal Pick repairs your pickaxe as you mine, your nearest h
 
 ## TragOul
 
-Pickaxes leading TragOul makes the Sanguine Delver.
+Pickaxes leading TragOul makes the **Sanguine Delver**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#pickaxes)
+
+[← Wild Delver](/adapt/mutation-abilities/pickaxe#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Delver →](/adapt/mutation-abilities/pickaxe#unarmed)
 
 ### Blooded Pick
 
@@ -1182,7 +1228,9 @@ Passive: a natural head or skull you mine with a pickaxe may also drop a bone gl
 
 ## Unarmed
 
-Pickaxes leading Unarmed makes the Iron-Fisted Delver.
+Pickaxes leading Unarmed makes the **Iron-Fisted Delver**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#pickaxes)
+
+[← Sanguine Delver](/adapt/mutation-abilities/pickaxe#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Marksman →](/adapt/mutation-abilities/ranged#agility)
 
 ### Quarry Knuckles
 
@@ -1244,5 +1292,7 @@ An upgrade that overcharges with Pickaxes's Fuel takes 5 durability from your pi
 | `durability` | `5` | Durability taken from the pickaxe. |
 
 ## See also
+
+[← Nether](/adapt/mutation-abilities/nether) · [All mutations](/adapt/mutation-abilities) · [Ranged →](/adapt/mutation-abilities/ranged)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Pickaxes upgrades](/adapt/upgrades/pickaxe). Skill: [Pickaxes](/adapt/25-skill-pickaxes).

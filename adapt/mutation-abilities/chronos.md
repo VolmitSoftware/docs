@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Chronos"
 description: "The abilities of every mutation Chronos leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Chronos leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Chronos is the partner, the abilities are on the lead's page.
+[← Brewing](/adapt/mutation-abilities/brewing) · [All mutations](/adapt/mutation-abilities) · [Crafting →](/adapt/mutation-abilities/crafting)
+
+Choose a partner below to see the three abilities you get when **Chronos** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/chronos/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/chronos/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Chronos leading Agility makes the Fleet Timekeeper.
+Chronos leading Agility makes the **Fleet Timekeeper**. [Swap lead to Agility](/adapt/mutation-abilities/agility#chronos)
+
+[← Iron-Fisted Alchemist](/adapt/mutation-abilities/brewing#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Timekeeper →](/adapt/mutation-abilities/chronos#architect)
 
 ### Borrowed Airtime
 
@@ -67,7 +71,9 @@ Passive: when Second Chance saves you from a killing blow, you gain a burst of m
 
 ## Architect
 
-Chronos leading Architect makes the Stonewrought Timekeeper.
+Chronos leading Architect makes the **Stonewrought Timekeeper**. [Swap lead to Architect](/adapt/mutation-abilities/architect#chronos)
+
+[← Fleet Timekeeper](/adapt/mutation-abilities/chronos#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Timekeeper →](/adapt/mutation-abilities/chronos#axes)
 
 ### Long Undo
 
@@ -126,7 +132,9 @@ Passive: unwaxed full copper blocks inside your time aura (Time Lord's area arou
 
 ## Axes
 
-Chronos leading Axes makes the Cleaving Timekeeper.
+Chronos leading Axes makes the **Cleaving Timekeeper**. [Swap lead to Axes](/adapt/mutation-abilities/axes#chronos)
+
+[← Stonewrought Timekeeper](/adapt/mutation-abilities/chronos#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Timekeeper →](/adapt/mutation-abilities/chronos#blocking)
 
 ### Rewound Throw
 
@@ -182,7 +190,9 @@ Passive: when Second Chance saves you from a killing blow, you gain extra absorp
 
 ## Blocking
 
-Chronos leading Blocking makes the Shielded Timekeeper.
+Chronos leading Blocking makes the **Shielded Timekeeper**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#chronos)
+
+[← Cleaving Timekeeper](/adapt/mutation-abilities/chronos#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Timekeeper →](/adapt/mutation-abilities/chronos#brewing)
 
 ### Guarded Debt
 
@@ -232,7 +242,9 @@ Passive: when your Frozen Moment stasis field opens while you hold a shield in y
 
 ## Brewing
 
-Chronos leading Brewing makes the Distilled Timekeeper.
+Chronos leading Brewing makes the **Distilled Timekeeper**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#chronos)
+
+[← Shielded Timekeeper](/adapt/mutation-abilities/chronos#blocking) · [All mutations](/adapt/mutation-abilities) · [Forged Timekeeper →](/adapt/mutation-abilities/chronos#crafting)
 
 ### Paused Potions
 
@@ -284,7 +296,9 @@ Passive: a harmful effect such as Poison, Wither, Slowness or Weakness that hits
 
 ## Crafting
 
-Chronos leading Crafting makes the Forged Timekeeper.
+Chronos leading Crafting makes the **Forged Timekeeper**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#chronos)
+
+[← Distilled Timekeeper](/adapt/mutation-abilities/chronos#brewing) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Timekeeper →](/adapt/mutation-abilities/chronos#discovery)
 
 ### Unworn Edge
 
@@ -338,7 +352,9 @@ Passive: when Second Chance saves you from a killing blow, the armor you wear ge
 
 ## Discovery
 
-Chronos leading Discovery makes the Wayfaring Timekeeper.
+Chronos leading Discovery makes the **Wayfaring Timekeeper**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#chronos)
+
+[← Forged Timekeeper](/adapt/mutation-abilities/chronos#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Timekeeper →](/adapt/mutation-abilities/chronos#enchanting)
 
 ### Remembered Foe
 
@@ -395,7 +411,9 @@ Passive: when Second Chance saves you from a killing blow, every mob nearby glow
 
 ## Enchanting
 
-Chronos leading Enchanting makes the Runic Timekeeper.
+Chronos leading Enchanting makes the **Runic Timekeeper**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#chronos)
+
+[← Wayfaring Timekeeper](/adapt/mutation-abilities/chronos#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Timekeeper →](/adapt/mutation-abilities/chronos#excavation)
 
 ### Unworn Gear
 
@@ -447,7 +465,9 @@ Passive: if Second Chance rewinds you shortly after you enchant an item at an en
 
 ## Excavation
 
-Chronos leading Excavation makes the Earthen Timekeeper.
+Chronos leading Excavation makes the **Earthen Timekeeper**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#chronos)
+
+[← Runic Timekeeper](/adapt/mutation-abilities/chronos#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Timekeeper →](/adapt/mutation-abilities/chronos#golemancy)
 
 ### Echo Clod
 
@@ -499,7 +519,9 @@ Passive: digging dirt, grass, podzol or similar soil with a shovel has a small c
 
 ## Golemancy
 
-Chronos leading Golemancy makes the Clockwork Timekeeper.
+Chronos leading Golemancy makes the **Clockwork Timekeeper**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#chronos)
+
+[← Earthen Timekeeper](/adapt/mutation-abilities/chronos#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Timekeeper →](/adapt/mutation-abilities/chronos#herbalism)
 
 ### Overclock
 
@@ -559,7 +581,9 @@ Passive: when damage would destroy one of your golems near you, it is left at lo
 
 ## Herbalism
 
-Chronos leading Herbalism makes the Verdant Timekeeper.
+Chronos leading Herbalism makes the **Verdant Timekeeper**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#chronos)
+
+[← Clockwork Timekeeper](/adapt/mutation-abilities/chronos#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Timekeeper →](/adapt/mutation-abilities/chronos#hunter)
 
 ### Season Turn
 
@@ -616,7 +640,9 @@ Passive: when delayed damage from Second Chance or Borrowed Time (part of each h
 
 ## Hunter
 
-Chronos leading Hunter makes the Feral Timekeeper.
+Chronos leading Hunter makes the **Feral Timekeeper**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#chronos)
+
+[← Verdant Timekeeper](/adapt/mutation-abilities/chronos#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Timekeeper →](/adapt/mutation-abilities/chronos#kinetics)
 
 ### Back to the Wound
 
@@ -671,7 +697,9 @@ Passive: buffs you get the moment a hit lands on you, such as Blood Frenzy's Reg
 
 ## Kinetics
 
-Chronos leading Kinetics makes the Kinetic Timekeeper.
+Chronos leading Kinetics makes the **Kinetic Timekeeper**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#chronos)
+
+[← Feral Timekeeper](/adapt/mutation-abilities/chronos#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Timekeeper →](/adapt/mutation-abilities/chronos#nether)
 
 ### Suspended Smash
 
@@ -726,7 +754,9 @@ Passive: a mace smash attack (a hit while falling) on a target inside your own F
 
 ## Nether
 
-Chronos leading Nether makes the Infernal Timekeeper.
+Chronos leading Nether makes the **Infernal Timekeeper**. [Swap lead to Nether](/adapt/mutation-abilities/nether#chronos)
+
+[← Kinetic Timekeeper](/adapt/mutation-abilities/chronos#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Timekeeper →](/adapt/mutation-abilities/chronos#pickaxes)
 
 ### Held Fireballs
 
@@ -778,7 +808,9 @@ Passive: every Fire Resistance you get, from potions, Hellwalker's lava walking 
 
 ## Pickaxes
 
-Chronos leading Pickaxes makes the Deep Timekeeper.
+Chronos leading Pickaxes makes the **Deep Timekeeper**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#chronos)
+
+[← Infernal Timekeeper](/adapt/mutation-abilities/chronos#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Timekeeper →](/adapt/mutation-abilities/chronos#ranged)
 
 ### Fast Hours
 
@@ -833,7 +865,9 @@ Passive: furnaces and blast furnaces inside your time aura (Time Lord's area aro
 
 ## Ranged
 
-Chronos leading Ranged makes the Far-Sighted Timekeeper.
+Chronos leading Ranged makes the **Far-Sighted Timekeeper**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#chronos)
+
+[← Deep Timekeeper](/adapt/mutation-abilities/chronos#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Timekeeper →](/adapt/mutation-abilities/chronos#rift)
 
 ### Arrow Stop
 
@@ -891,7 +925,9 @@ Passive: once a mob or player has hit you with projectiles more than once, its n
 
 ## Rift
 
-Chronos leading Rift makes the Rifted Timekeeper.
+Chronos leading Rift makes the **Rifted Timekeeper**. [Swap lead to Rift](/adapt/mutation-abilities/rift#chronos)
+
+[← Far-Sighted Timekeeper](/adapt/mutation-abilities/chronos#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Timekeeper →](/adapt/mutation-abilities/chronos#seaborne)
 
 ### Recall the Blink
 
@@ -941,7 +977,9 @@ Passive: if you fall out of the bottom of the world while sneaking, you blink ba
 
 ## Seaborne
 
-Chronos leading Seaborne makes the Tidal Timekeeper.
+Chronos leading Seaborne makes the **Tidal Timekeeper**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#chronos)
+
+[← Rifted Timekeeper](/adapt/mutation-abilities/chronos#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Timekeeper →](/adapt/mutation-abilities/chronos#stealth)
 
 ### Stopped Tide
 
@@ -993,7 +1031,9 @@ Passive: part of each drowning hit is delayed by Borrowed Time and dealt to you 
 
 ## Stealth
 
-Chronos leading Stealth makes the Silent Timekeeper.
+Chronos leading Stealth makes the **Silent Timekeeper**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#chronos)
+
+[← Tidal Timekeeper](/adapt/mutation-abilities/chronos#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Timekeeper →](/adapt/mutation-abilities/chronos#swords)
 
 ### Recall Decoy
 
@@ -1043,7 +1083,9 @@ Passive: your melee hits on mobs held in your Frozen Moment stasis field (thrown
 
 ## Swords
 
-Chronos leading Swords makes the Bladed Timekeeper.
+Chronos leading Swords makes the **Bladed Timekeeper**. [Swap lead to Swords](/adapt/mutation-abilities/swords#chronos)
+
+[← Silent Timekeeper](/adapt/mutation-abilities/chronos#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Timekeeper →](/adapt/mutation-abilities/chronos#taming)
 
 ### Echo Strike
 
@@ -1097,7 +1139,9 @@ Passive: when Second Chance saves you from a killing blow, your next melee hit w
 
 ## Taming
 
-Chronos leading Taming makes the Wild Timekeeper.
+Chronos leading Taming makes the **Wild Timekeeper**. [Swap lead to Taming](/adapt/mutation-abilities/taming#chronos)
+
+[← Bladed Timekeeper](/adapt/mutation-abilities/chronos#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Timekeeper →](/adapt/mutation-abilities/chronos#tragoul)
 
 ### Rewound Companion
 
@@ -1147,7 +1191,9 @@ Right-click a hurt pet with a chrono bottle (the bottle that stores time as you 
 
 ## TragOul
 
-Chronos leading TragOul makes the Sanguine Timekeeper.
+Chronos leading TragOul makes the **Sanguine Timekeeper**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#chronos)
+
+[← Wild Timekeeper](/adapt/mutation-abilities/chronos#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Timekeeper →](/adapt/mutation-abilities/chronos#unarmed)
 
 ### Echoed Deaths
 
@@ -1200,7 +1246,9 @@ Passive: when Deathless saves you from a killing blow, damage of the same kind a
 
 ## Unarmed
 
-Chronos leading Unarmed makes the Iron-Fisted Timekeeper.
+Chronos leading Unarmed makes the **Iron-Fisted Timekeeper**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#chronos)
+
+[← Sanguine Timekeeper](/adapt/mutation-abilities/chronos#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Artisan →](/adapt/mutation-abilities/crafting#agility)
 
 ### Held Combo
 
@@ -1256,5 +1304,7 @@ An upgrade that overcharges with Chronos's Fuel takes a 20 s cooldown on your cl
 | `cooldownMillis` | `20000` | How long the clock cools down, in milliseconds. |
 
 ## See also
+
+[← Brewing](/adapt/mutation-abilities/brewing) · [All mutations](/adapt/mutation-abilities) · [Crafting →](/adapt/mutation-abilities/crafting)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Chronos upgrades](/adapt/upgrades/chronos). Skill: [Chronos](/adapt/16-skill-chronos).

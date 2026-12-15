@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Enchanting"
 description: "The abilities of every mutation Enchanting leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Enchanting leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Enchanting is the partner, the abilities are on the lead's page.
+[← Discovery](/adapt/mutation-abilities/discovery) · [All mutations](/adapt/mutation-abilities) · [Excavation →](/adapt/mutation-abilities/excavation)
+
+Choose a partner below to see the three abilities you get when **Enchanting** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/enchanting/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/enchanting/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Enchanting leading Agility makes the Fleet Runesmith.
+Enchanting leading Agility makes the **Fleet Runesmith**. [Swap lead to Agility](/adapt/mutation-abilities/agility#enchanting)
+
+[← Iron-Fisted Seeker](/adapt/mutation-abilities/discovery#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Runesmith →](/adapt/mutation-abilities/enchanting#architect)
 
 ### Sprinter's Offer
 
@@ -69,7 +73,9 @@ Passive: each enchant you make at an enchanting table gives you Jump Boost and c
 
 ## Architect
 
-Enchanting leading Architect makes the Stonewrought Runesmith.
+Enchanting leading Architect makes the **Stonewrought Runesmith**. [Swap lead to Architect](/adapt/mutation-abilities/architect#enchanting)
+
+[← Fleet Runesmith](/adapt/mutation-abilities/enchanting#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Runesmith →](/adapt/mutation-abilities/enchanting#axes)
 
 ### Warded Masonry
 
@@ -122,7 +128,9 @@ Right-click an Elevator block while holding an enchanted book to use up the book
 
 ## Axes
 
-Enchanting leading Axes makes the Cleaving Runesmith.
+Enchanting leading Axes makes the **Cleaving Runesmith**. [Swap lead to Axes](/adapt/mutation-abilities/axes#enchanting)
+
+[← Stonewrought Runesmith](/adapt/mutation-abilities/enchanting#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Runesmith →](/adapt/mutation-abilities/enchanting#blocking)
 
 ### Heartwood Tome
 
@@ -172,7 +180,9 @@ Hold a book of two or more enchantments in your off hand and right-click a log w
 
 ## Blocking
 
-Enchanting leading Blocking makes the Shielded Runesmith.
+Enchanting leading Blocking makes the **Shielded Runesmith**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#enchanting)
+
+[← Cleaving Runesmith](/adapt/mutation-abilities/enchanting#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Runesmith →](/adapt/mutation-abilities/enchanting#brewing)
 
 ### Rune Shield
 
@@ -229,7 +239,9 @@ Passive: while you sneak with an enchanted book in your off hand and no shield i
 
 ## Brewing
 
-Enchanting leading Brewing makes the Distilled Runesmith.
+Enchanting leading Brewing makes the **Distilled Runesmith**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#enchanting)
+
+[← Shielded Runesmith](/adapt/mutation-abilities/enchanting#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Runesmith →](/adapt/mutation-abilities/enchanting#chronos)
 
 ### Steeped Enchant
 
@@ -281,7 +293,9 @@ Passive: a mob you kill while it has potion effects drops extra experience for e
 
 ## Chronos
 
-Enchanting leading Chronos makes the Timeless Runesmith.
+Enchanting leading Chronos makes the **Timeless Runesmith**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#enchanting)
+
+[← Distilled Runesmith](/adapt/mutation-abilities/enchanting#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Runesmith →](/adapt/mutation-abilities/enchanting#crafting)
 
 ### Aged Tomes
 
@@ -333,7 +347,9 @@ Passive: each enchant you make at an enchanting table adds stored time to the fi
 
 ## Crafting
 
-Enchanting leading Crafting makes the Forged Runesmith.
+Enchanting leading Crafting makes the **Forged Runesmith**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#enchanting)
+
+[← Timeless Runesmith](/adapt/mutation-abilities/enchanting#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Runesmith →](/adapt/mutation-abilities/enchanting#discovery)
 
 ### Runed Reforge
 
@@ -383,7 +399,9 @@ Sneak while using Arcane Hand to move the last enchantment off a piece of gear (
 
 ## Discovery
 
-Enchanting leading Discovery makes the Wayfaring Runesmith.
+Enchanting leading Discovery makes the **Wayfaring Runesmith**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#enchanting)
+
+[← Forged Runesmith](/adapt/mutation-abilities/enchanting#crafting) · [All mutations](/adapt/mutation-abilities) · [Earthen Runesmith →](/adapt/mutation-abilities/enchanting#excavation)
 
 ### Ruin Table
 
@@ -435,7 +453,9 @@ Pick up a book with Mending, Frost Walker, Soul Speed or Swift Sneak and click i
 
 ## Excavation
 
-Enchanting leading Excavation makes the Earthen Runesmith.
+Enchanting leading Excavation makes the **Earthen Runesmith**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#enchanting)
+
+[← Wayfaring Runesmith](/adapt/mutation-abilities/enchanting#discovery) · [All mutations](/adapt/mutation-abilities) · [Clockwork Runesmith →](/adapt/mutation-abilities/enchanting#golemancy)
 
 ### Haunted Graves
 
@@ -490,7 +510,9 @@ Sneak and right-click an enchanting table to roll it new offers, paid with clay 
 
 ## Golemancy
 
-Enchanting leading Golemancy makes the Clockwork Runesmith.
+Enchanting leading Golemancy makes the **Clockwork Runesmith**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#enchanting)
+
+[← Earthen Runesmith](/adapt/mutation-abilities/enchanting#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Runesmith →](/adapt/mutation-abilities/enchanting#herbalism)
 
 ### Golem Inscription
 
@@ -547,7 +569,9 @@ Right-click a golem you built with Golemancy while holding a cursed item to move
 
 ## Herbalism
 
-Enchanting leading Herbalism makes the Verdant Runesmith.
+Enchanting leading Herbalism makes the **Verdant Runesmith**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#enchanting)
+
+[← Clockwork Runesmith](/adapt/mutation-abilities/enchanting#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Runesmith →](/adapt/mutation-abilities/enchanting#hunter)
 
 ### Verdant Table
 
@@ -601,7 +625,9 @@ Passive: while you hold a hoe with Efficiency or Fortune in your main hand, crop
 
 ## Hunter
 
-Enchanting leading Hunter makes the Feral Runesmith.
+Enchanting leading Hunter makes the **Feral Runesmith**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#enchanting)
+
+[← Verdant Runesmith](/adapt/mutation-abilities/enchanting#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Runesmith →](/adapt/mutation-abilities/enchanting#kinetics)
 
 ### Bane of the Trophy
 
@@ -653,7 +679,9 @@ Passive: each hit you land on the same mob wearing or holding enchanted gear add
 
 ## Kinetics
 
-Enchanting leading Kinetics makes the Kinetic Runesmith.
+Enchanting leading Kinetics makes the **Kinetic Runesmith**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#enchanting)
+
+[← Feral Runesmith](/adapt/mutation-abilities/enchanting#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Runesmith →](/adapt/mutation-abilities/enchanting#nether)
 
 ### Weighted Books
 
@@ -706,7 +734,9 @@ Passive: while you hold a mace, the Feather Falling on your boots cuts more of y
 
 ## Nether
 
-Enchanting leading Nether makes the Infernal Runesmith.
+Enchanting leading Nether makes the **Infernal Runesmith**. [Swap lead to Nether](/adapt/mutation-abilities/nether#enchanting)
+
+[← Kinetic Runesmith](/adapt/mutation-abilities/enchanting#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Runesmith →](/adapt/mutation-abilities/enchanting#pickaxes)
 
 ### Blackstone Library
 
@@ -761,7 +791,9 @@ Passive: experience you collect also charges the enchanted book in your main han
 
 ## Pickaxes
 
-Enchanting leading Pickaxes makes the Deep Runesmith.
+Enchanting leading Pickaxes makes the **Deep Runesmith**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#enchanting)
+
+[← Infernal Runesmith](/adapt/mutation-abilities/enchanting#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Runesmith →](/adapt/mutation-abilities/enchanting#ranged)
 
 ### Ore Fed Echo
 
@@ -812,7 +844,9 @@ Passive: lapis lazuli you mine from ore is counted. Each enchant you make at an 
 
 ## Ranged
 
-Enchanting leading Ranged makes the Far-Sighted Runesmith.
+Enchanting leading Ranged makes the **Far-Sighted Runesmith**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#enchanting)
+
+[← Deep Runesmith](/adapt/mutation-abilities/enchanting#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Runesmith →](/adapt/mutation-abilities/enchanting#rift)
 
 ### Book Shot
 
@@ -870,7 +904,9 @@ Passive: when your shot kills a mob, its experience comes straight to you instea
 
 ## Rift
 
-Enchanting leading Rift makes the Rifted Runesmith.
+Enchanting leading Rift makes the **Rifted Runesmith**. [Swap lead to Rift](/adapt/mutation-abilities/rift#enchanting)
+
+[← Far-Sighted Runesmith](/adapt/mutation-abilities/enchanting#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Runesmith →](/adapt/mutation-abilities/enchanting#seaborne)
 
 ### Ender Shelf
 
@@ -923,7 +959,9 @@ Pick up a book with Feather Falling or Punch and click it onto a stack of ender 
 
 ## Seaborne
 
-Enchanting leading Seaborne makes the Tidal Runesmith.
+Enchanting leading Seaborne makes the **Tidal Runesmith**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#enchanting)
+
+[← Rifted Runesmith](/adapt/mutation-abilities/enchanting#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Runesmith →](/adapt/mutation-abilities/enchanting#stealth)
 
 ### Drowned Library
 
@@ -978,7 +1016,9 @@ While standing in water with an anvil open, put a trident with Loyalty in the le
 
 ## Stealth
 
-Enchanting leading Stealth makes the Silent Runesmith.
+Enchanting leading Stealth makes the **Silent Runesmith**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#enchanting)
+
+[← Tidal Runesmith](/adapt/mutation-abilities/enchanting#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Runesmith →](/adapt/mutation-abilities/enchanting#swords)
 
 ### Shadow Rune
 
@@ -1030,7 +1070,9 @@ Passive: when a mob hits you in melee while Umbral Form or Shadowmeld hides you,
 
 ## Swords
 
-Enchanting leading Swords makes the Bladed Runesmith.
+Enchanting leading Swords makes the **Bladed Runesmith**. [Swap lead to Swords](/adapt/mutation-abilities/swords#enchanting)
+
+[← Silent Runesmith](/adapt/mutation-abilities/enchanting#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Runesmith →](/adapt/mutation-abilities/enchanting#taming)
 
 ### Blood Ink
 
@@ -1082,7 +1124,9 @@ Passive: when you hit a target with a sword while it is the only hostile mob or 
 
 ## Taming
 
-Enchanting leading Taming makes the Wild Runesmith.
+Enchanting leading Taming makes the **Wild Runesmith**. [Swap lead to Taming](/adapt/mutation-abilities/taming#enchanting)
+
+[← Bladed Runesmith](/adapt/mutation-abilities/enchanting#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Runesmith →](/adapt/mutation-abilities/enchanting#tragoul)
 
 ### Collar Binding
 
@@ -1137,7 +1181,9 @@ Passive: when you breed two animals while holding an enchanted book in either ha
 
 ## TragOul
 
-Enchanting leading TragOul makes the Sanguine Runesmith.
+Enchanting leading TragOul makes the **Sanguine Runesmith**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#enchanting)
+
+[← Wild Runesmith](/adapt/mutation-abilities/enchanting#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Runesmith →](/adapt/mutation-abilities/enchanting#unarmed)
 
 ### Blood Offer
 
@@ -1190,7 +1236,9 @@ Passive: when a mob or player hits you while you wear armor with Thorns, it take
 
 ## Unarmed
 
-Enchanting leading Unarmed makes the Iron-Fisted Runesmith.
+Enchanting leading Unarmed makes the **Iron-Fisted Runesmith**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#enchanting)
+
+[← Sanguine Runesmith](/adapt/mutation-abilities/enchanting#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Dredger →](/adapt/mutation-abilities/excavation#agility)
 
 ### Knuckle Script
 
@@ -1250,5 +1298,7 @@ An upgrade that overcharges with Enchanting's Fuel takes 1 vanilla XP level. The
 | `levels` | `1` | Vanilla XP levels taken per use. |
 
 ## See also
+
+[← Discovery](/adapt/mutation-abilities/discovery) · [All mutations](/adapt/mutation-abilities) · [Excavation →](/adapt/mutation-abilities/excavation)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Enchanting upgrades](/adapt/upgrades/enchanting). Skill: [Enchanting](/adapt/19-skill-enchanting).

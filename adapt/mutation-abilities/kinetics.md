@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Kinetics"
 description: "The abilities of every mutation Kinetics leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Kinetics leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Kinetics is the partner, the abilities are on the lead's page.
+[← Hunter](/adapt/mutation-abilities/hunter) · [All mutations](/adapt/mutation-abilities) · [Nether →](/adapt/mutation-abilities/nether)
+
+Choose a partner below to see the three abilities you get when **Kinetics** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/kinetics/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/kinetics/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Kinetics leading Agility makes the Fleet Meteor.
+Kinetics leading Agility makes the **Fleet Meteor**. [Swap lead to Agility](/adapt/mutation-abilities/agility#kinetics)
+
+[← Iron-Fisted Predator](/adapt/mutation-abilities/hunter#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Meteor →](/adapt/mutation-abilities/kinetics#architect)
 
 ### Momentum Bank
 
@@ -71,7 +75,9 @@ Passive: while a mace or spear is in your main hand, each point of bonus armor A
 
 ## Architect
 
-Kinetics leading Architect makes the Stonewrought Meteor.
+Kinetics leading Architect makes the **Stonewrought Meteor**. [Swap lead to Architect](/adapt/mutation-abilities/architect#kinetics)
+
+[← Fleet Meteor](/adapt/mutation-abilities/kinetics#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Meteor →](/adapt/mutation-abilities/kinetics#axes)
 
 ### Shrapnel Smash
 
@@ -127,7 +133,9 @@ Passive: while you hold a spear, a mob or player that hits you from close by (in
 
 ## Axes
 
-Kinetics leading Axes makes the Cleaving Meteor.
+Kinetics leading Axes makes the **Cleaving Meteor**. [Swap lead to Axes](/adapt/mutation-abilities/axes#kinetics)
+
+[← Stonewrought Meteor](/adapt/mutation-abilities/kinetics#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Meteor →](/adapt/mutation-abilities/kinetics#blocking)
 
 ### Splitting Smash
 
@@ -188,7 +196,9 @@ Passive: with Lancer and an axe in your off hand, a spear hit landed from a few 
 
 ## Blocking
 
-Kinetics leading Blocking makes the Shielded Meteor.
+Kinetics leading Blocking makes the **Shielded Meteor**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#kinetics)
+
+[← Cleaving Meteor](/adapt/mutation-abilities/kinetics#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Meteor →](/adapt/mutation-abilities/kinetics#brewing)
 
 ### Shield Comet
 
@@ -250,7 +260,9 @@ Passive: each time a mob or player hits you from close by (inside Dead Zone's sh
 
 ## Brewing
 
-Kinetics leading Brewing makes the Distilled Meteor.
+Kinetics leading Brewing makes the **Distilled Meteor**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#kinetics)
+
+[← Shielded Meteor](/adapt/mutation-abilities/kinetics#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Meteor →](/adapt/mutation-abilities/kinetics#chronos)
 
 ### Brewed Impact
 
@@ -304,7 +316,9 @@ Passive: a mace smash (a mace hit while falling) on a target with harmful effect
 
 ## Chronos
 
-Kinetics leading Chronos makes the Timeless Meteor.
+Kinetics leading Chronos makes the **Timeless Meteor**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#kinetics)
+
+[← Distilled Meteor](/adapt/mutation-abilities/kinetics#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Meteor →](/adapt/mutation-abilities/kinetics#crafting)
 
 ### Pinned in Time
 
@@ -358,7 +372,9 @@ After a spear hit while running (with Lancer), right-click with a clock within a
 
 ## Crafting
 
-Kinetics leading Crafting makes the Forged Meteor.
+Kinetics leading Crafting makes the **Forged Meteor**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#kinetics)
+
+[← Timeless Meteor](/adapt/mutation-abilities/kinetics#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Meteor →](/adapt/mutation-abilities/kinetics#discovery)
 
 ### Scrap Smash
 
@@ -409,7 +425,9 @@ Passive: armor you craft is marked as made by you. While a mace or spear is in y
 
 ## Discovery
 
-Kinetics leading Discovery makes the Wayfaring Meteor.
+Kinetics leading Discovery makes the **Wayfaring Meteor**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#kinetics)
+
+[← Forged Meteor](/adapt/mutation-abilities/kinetics#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Meteor →](/adapt/mutation-abilities/kinetics#enchanting)
 
 ### Seismic Survey
 
@@ -462,7 +480,9 @@ Passive: with Explorer's Luck, while Surface Skate makes you slide (sprinting ke
 
 ## Enchanting
 
-Kinetics leading Enchanting makes the Runic Meteor.
+Kinetics leading Enchanting makes the **Runic Meteor**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#kinetics)
+
+[← Wayfaring Meteor](/adapt/mutation-abilities/kinetics#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Meteor →](/adapt/mutation-abilities/kinetics#excavation)
 
 ### Enchant Breaker
 
@@ -513,7 +533,9 @@ Passive: with Lancer, a spear hit while you sprint at full speed multiplies the 
 
 ## Excavation
 
-Kinetics leading Excavation makes the Earthen Meteor.
+Kinetics leading Excavation makes the **Earthen Meteor**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#kinetics)
+
+[← Runic Meteor](/adapt/mutation-abilities/kinetics#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Meteor →](/adapt/mutation-abilities/kinetics#golemancy)
 
 ### Crater Smash
 
@@ -567,7 +589,9 @@ Passive: a mace smash (a mace hit while falling) landed on soft ground (dirt, gr
 
 ## Golemancy
 
-Kinetics leading Golemancy makes the Clockwork Meteor.
+Kinetics leading Golemancy makes the **Clockwork Meteor**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#kinetics)
+
+[← Earthen Meteor](/adapt/mutation-abilities/kinetics#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Meteor →](/adapt/mutation-abilities/kinetics#herbalism)
 
 ### Lance Rally
 
@@ -630,7 +654,9 @@ Passive: with Comet, a mace smash (a mace hit while falling) from a few blocks u
 
 ## Herbalism
 
-Kinetics leading Herbalism makes the Verdant Meteor.
+Kinetics leading Herbalism makes the **Verdant Meteor**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#kinetics)
+
+[← Clockwork Meteor](/adapt/mutation-abilities/kinetics#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Meteor →](/adapt/mutation-abilities/kinetics#hunter)
 
 ### Seeding Smash
 
@@ -682,7 +708,9 @@ Passive: while you hold a spear, a mob or player that hits you from close by (in
 
 ## Hunter
 
-Kinetics leading Hunter makes the Feral Meteor.
+Kinetics leading Hunter makes the **Feral Meteor**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#kinetics)
+
+[← Verdant Meteor](/adapt/mutation-abilities/kinetics#herbalism) · [All mutations](/adapt/mutation-abilities) · [Infernal Meteor →](/adapt/mutation-abilities/kinetics#nether)
 
 ### Hunting Smash
 
@@ -735,7 +763,9 @@ Passive: with Blood Frenzy, each hit you take while in Heavy Frame's stance (sne
 
 ## Nether
 
-Kinetics leading Nether makes the Infernal Meteor.
+Kinetics leading Nether makes the **Infernal Meteor**. [Swap lead to Nether](/adapt/mutation-abilities/nether#kinetics)
+
+[← Feral Meteor](/adapt/mutation-abilities/kinetics#hunter) · [All mutations](/adapt/mutation-abilities) · [Deep Meteor →](/adapt/mutation-abilities/kinetics#pickaxes)
 
 ### Hot Landing
 
@@ -788,7 +818,9 @@ Passive: with Brimstone, while Quake Guard's brace is on (knockback resistance a
 
 ## Pickaxes
 
-Kinetics leading Pickaxes makes the Deep Meteor.
+Kinetics leading Pickaxes makes the **Deep Meteor**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#kinetics)
+
+[← Infernal Meteor](/adapt/mutation-abilities/kinetics#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Meteor →](/adapt/mutation-abilities/kinetics#ranged)
 
 ### Lunge Bore
 
@@ -840,7 +872,9 @@ Left-click an ore with a spear, even a few blocks past your normal reach, to chi
 
 ## Ranged
 
-Kinetics leading Ranged makes the Far-Sighted Meteor.
+Kinetics leading Ranged makes the **Far-Sighted Meteor**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#kinetics)
+
+[← Deep Meteor](/adapt/mutation-abilities/kinetics#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Meteor →](/adapt/mutation-abilities/kinetics#rift)
 
 ### Quiver Quake
 
@@ -896,7 +930,9 @@ Passive: with Stormshot, arrows, snowballs and eggs you shoot while in Heavy Fra
 
 ## Rift
 
-Kinetics leading Rift makes the Rifted Meteor.
+Kinetics leading Rift makes the **Rifted Meteor**. [Swap lead to Rift](/adapt/mutation-abilities/rift#kinetics)
+
+[← Far-Sighted Meteor](/adapt/mutation-abilities/kinetics#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Meteor →](/adapt/mutation-abilities/kinetics#seaborne)
 
 ### Carried Fall
 
@@ -953,7 +989,9 @@ Passive: when you jab with a spear enchanted with Lunge at a mob or player beyon
 
 ## Seaborne
 
-Kinetics leading Seaborne makes the Tidal Meteor.
+Kinetics leading Seaborne makes the **Tidal Meteor**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#kinetics)
+
+[← Rifted Meteor](/adapt/mutation-abilities/kinetics#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Meteor →](/adapt/mutation-abilities/kinetics#stealth)
 
 ### Depth Charge
 
@@ -1006,7 +1044,9 @@ Passive: with Maelstrom, a mace smash (a mace hit while falling) while you are i
 
 ## Stealth
 
-Kinetics leading Stealth makes the Silent Meteor.
+Kinetics leading Stealth makes the **Silent Meteor**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#kinetics)
+
+[← Tidal Meteor](/adapt/mutation-abilities/kinetics#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Meteor →](/adapt/mutation-abilities/kinetics#swords)
 
 ### Shadow Drop
 
@@ -1057,7 +1097,9 @@ Passive: in Pocket form (sneak and press swap hands while looking down), mobs on
 
 ## Swords
 
-Kinetics leading Swords makes the Bladed Meteor.
+Kinetics leading Swords makes the **Bladed Meteor**. [Swap lead to Swords](/adapt/mutation-abilities/swords#kinetics)
+
+[← Silent Meteor](/adapt/mutation-abilities/kinetics#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Meteor →](/adapt/mutation-abilities/kinetics#taming)
 
 ### Running Wound
 
@@ -1112,7 +1154,9 @@ Passive: with Lancer, a spear hit from a few blocks away hamstrings the target f
 
 ## Taming
 
-Kinetics leading Taming makes the Wild Meteor.
+Kinetics leading Taming makes the **Wild Meteor**. [Swap lead to Taming](/adapt/mutation-abilities/taming#kinetics)
+
+[← Bladed Meteor](/adapt/mutation-abilities/kinetics#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Meteor →](/adapt/mutation-abilities/kinetics#tragoul)
 
 ### Pack Launch
 
@@ -1169,7 +1213,9 @@ Passive: each mace smash (a mace hit while falling) also gives your pets near yo
 
 ## TragOul
 
-Kinetics leading TragOul makes the Sanguine Meteor.
+Kinetics leading TragOul makes the **Sanguine Meteor**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#kinetics)
+
+[← Wild Meteor](/adapt/mutation-abilities/kinetics#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Meteor →](/adapt/mutation-abilities/kinetics#unarmed)
 
 ### Grave Smash
 
@@ -1224,7 +1270,9 @@ Passive: after a mace smash (a mace hit while falling), while Quake Guard's brac
 
 ## Unarmed
 
-Kinetics leading Unarmed makes the Iron-Fisted Meteor.
+Kinetics leading Unarmed makes the **Iron-Fisted Meteor**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#kinetics)
+
+[← Sanguine Meteor](/adapt/mutation-abilities/kinetics#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Ashwalker →](/adapt/mutation-abilities/nether#agility)
 
 ### Titan Grip
 
@@ -1285,5 +1333,7 @@ An upgrade that overcharges with Kinetics's Fuel takes your fall height and 2 po
 | `hunger` | `2` | Hunger points taken per use. |
 
 ## See also
+
+[← Hunter](/adapt/mutation-abilities/hunter) · [All mutations](/adapt/mutation-abilities) · [Nether →](/adapt/mutation-abilities/nether)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Kinetics upgrades](/adapt/upgrades/kinetics). Skill: [Kinetics](/adapt/23-skill-kinetics).

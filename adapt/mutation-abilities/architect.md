@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Architect"
 description: "The abilities of every mutation Architect leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Architect leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Architect is the partner, the abilities are on the lead's page.
+[← Agility](/adapt/mutation-abilities/agility) · [All mutations](/adapt/mutation-abilities) · [Axes →](/adapt/mutation-abilities/axes)
+
+Choose a partner below to see the three abilities you get when **Architect** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/architect/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/architect/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Architect leading Agility makes the Fleet Mason.
+Architect leading Agility makes the **Fleet Mason**. [Swap lead to Agility](/adapt/mutation-abilities/agility#architect)
+
+[← Iron-Fisted Runner](/adapt/mutation-abilities/agility#unarmed) · [All mutations](/adapt/mutation-abilities) · [Cleaving Mason →](/adapt/mutation-abilities/architect#axes)
 
 ### Handhold Masonry
 
@@ -72,7 +76,9 @@ Passive: during a Slipstream slide (sneak while sprinting to slide low), blocks 
 
 ## Axes
 
-Architect leading Axes makes the Cleaving Mason.
+Architect leading Axes makes the **Cleaving Mason**. [Swap lead to Axes](/adapt/mutation-abilities/axes#architect)
+
+[← Fleet Mason](/adapt/mutation-abilities/architect#agility) · [All mutations](/adapt/mutation-abilities) · [Shielded Mason →](/adapt/mutation-abilities/architect#blocking)
 
 ### Sawyer's Fill
 
@@ -123,7 +129,9 @@ Passive: every few logs you place while sneaking over open air give you a layer 
 
 ## Blocking
 
-Architect leading Blocking makes the Shielded Mason.
+Architect leading Blocking makes the **Shielded Mason**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#architect)
+
+[← Cleaving Mason](/adapt/mutation-abilities/architect#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Mason →](/adapt/mutation-abilities/architect#brewing)
 
 ### Mirrored Masonry
 
@@ -177,7 +185,9 @@ Passive: each hit your raised shield blocks adds a guard stack, up to a cap, and
 
 ## Brewing
 
-Architect leading Brewing makes the Distilled Mason.
+Architect leading Brewing makes the **Distilled Mason**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#architect)
+
+[← Shielded Mason](/adapt/mutation-abilities/architect#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Mason →](/adapt/mutation-abilities/architect#chronos)
 
 ### Tinctured Mortar
 
@@ -233,7 +243,9 @@ Passive: a brewing stand you place inside a room closed in on every side, floor 
 
 ## Chronos
 
-Architect leading Chronos makes the Timeless Mason.
+Architect leading Chronos makes the **Timeless Mason**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#architect)
+
+[← Distilled Mason](/adapt/mutation-abilities/architect#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Mason →](/adapt/mutation-abilities/architect#crafting)
 
 ### Build Memory
 
@@ -287,7 +299,9 @@ Passive: each Master Builder face fill (sneak while placing a block onto the sam
 
 ## Crafting
 
-Architect leading Crafting makes the Forged Mason.
+Architect leading Crafting makes the **Forged Mason**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#architect)
+
+[← Timeless Mason](/adapt/mutation-abilities/architect#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Mason →](/adapt/mutation-abilities/architect#discovery)
 
 ### Cutting on the Fly
 
@@ -342,7 +356,9 @@ Passive: with Wrecking Hand's quick break, blocks you placed moments ago break a
 
 ## Discovery
 
-Architect leading Discovery makes the Wayfaring Mason.
+Architect leading Discovery makes the **Wayfaring Mason**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#architect)
+
+[← Forged Mason](/adapt/mutation-abilities/architect#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Mason →](/adapt/mutation-abilities/architect#enchanting)
 
 ### Built Bulwark
 
@@ -398,7 +414,9 @@ Passive: when a Brickbat (punch a mob with a block in hand to throw it) throw ki
 
 ## Enchanting
 
-Architect leading Enchanting makes the Runic Mason.
+Architect leading Enchanting makes the **Runic Mason**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#architect)
+
+[← Wayfaring Mason](/adapt/mutation-abilities/architect#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Mason →](/adapt/mutation-abilities/architect#excavation)
 
 ### Library Wing
 
@@ -450,7 +468,9 @@ Passive: with Wrecking Hand, breaking a block you placed recently with an Effici
 
 ## Excavation
 
-Architect leading Excavation makes the Earthen Mason.
+Architect leading Excavation makes the **Earthen Mason**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#architect)
+
+[← Runic Mason](/adapt/mutation-abilities/architect#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Mason →](/adapt/mutation-abilities/architect#golemancy)
 
 ### Ground Sourced
 
@@ -504,7 +524,9 @@ Passive: when you finish a Chalk Wand guide (Master Builder's guide only you see
 
 ## Golemancy
 
-Architect leading Golemancy makes the Clockwork Mason.
+Architect leading Golemancy makes the **Clockwork Mason**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#architect)
+
+[← Earthen Mason](/adapt/mutation-abilities/architect#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Mason →](/adapt/mutation-abilities/architect#herbalism)
 
 ### Mason's Golem
 
@@ -558,7 +580,9 @@ Passive: when one of your golems has fallen a few blocks, or is dropping toward 
 
 ## Herbalism
 
-Architect leading Herbalism makes the Verdant Mason.
+Architect leading Herbalism makes the **Verdant Mason**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#architect)
+
+[← Clockwork Mason](/adapt/mutation-abilities/architect#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Mason →](/adapt/mutation-abilities/architect#hunter)
 
 ### Garden Wand
 
@@ -607,7 +631,9 @@ Passive: plants you break drop themselves, as if cut with shears: leaves and gra
 
 ## Hunter
 
-Architect leading Hunter makes the Feral Mason.
+Architect leading Hunter makes the **Feral Mason**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#architect)
+
+[← Verdant Mason](/adapt/mutation-abilities/architect#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Mason →](/adapt/mutation-abilities/architect#kinetics)
 
 ### Pitfall Scaffolds
 
@@ -662,7 +688,9 @@ Passive: with Apex Predator, each Brickbat throw (punch a mob with a block in ha
 
 ## Kinetics
 
-Architect leading Kinetics makes the Kinetic Mason.
+Architect leading Kinetics makes the **Kinetic Mason**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#architect)
+
+[← Feral Mason](/adapt/mutation-abilities/architect#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Mason →](/adapt/mutation-abilities/architect#nether)
 
 ### Bounce Pad
 
@@ -716,7 +744,9 @@ Passive: for a few seconds after you land a mace smash (a mace hit while falling
 
 ## Nether
 
-Architect leading Nether makes the Infernal Mason.
+Architect leading Nether makes the **Infernal Mason**. [Swap lead to Nether](/adapt/mutation-abilities/nether#architect)
+
+[← Kinetic Mason](/adapt/mutation-abilities/architect#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Mason →](/adapt/mutation-abilities/architect#pickaxes)
 
 ### Lava Footing
 
@@ -768,7 +798,9 @@ Passive: with Brimstone, when a ghast fireball hits you, the next few blocks you
 
 ## Pickaxes
 
-Architect leading Pickaxes makes the Deep Mason.
+Architect leading Pickaxes makes the **Deep Mason**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#architect)
+
+[← Infernal Mason](/adapt/mutation-abilities/architect#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Mason →](/adapt/mutation-abilities/architect#ranged)
 
 ### Face Carver
 
@@ -819,7 +851,9 @@ Passive: with Wrecking Hand's quick break, blocks you placed moments ago break a
 
 ## Ranged
 
-Architect leading Ranged makes the Far-Sighted Mason.
+Architect leading Ranged makes the **Far-Sighted Mason**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#architect)
+
+[← Deep Mason](/adapt/mutation-abilities/architect#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Mason →](/adapt/mutation-abilities/architect#rift)
 
 ### Masonry Bolt
 
@@ -872,7 +906,9 @@ Passive: when an arrow you shoot hits a Target block you placed, the Redstone Re
 
 ## Rift
 
-Architect leading Rift makes the Rifted Mason.
+Architect leading Rift makes the **Rifted Mason**. [Swap lead to Rift](/adapt/mutation-abilities/rift#architect)
+
+[← Far-Sighted Mason](/adapt/mutation-abilities/architect#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Mason →](/adapt/mutation-abilities/architect#seaborne)
 
 ### Far Elevator
 
@@ -922,7 +958,9 @@ Hold an ender pearl in your off hand and right-click the air with a block to pla
 
 ## Seaborne
 
-Architect leading Seaborne makes the Tidal Mason.
+Architect leading Seaborne makes the **Tidal Mason**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#architect)
+
+[← Rifted Mason](/adapt/mutation-abilities/architect#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Mason →](/adapt/mutation-abilities/architect#stealth)
 
 ### Dry Caisson
 
@@ -976,7 +1014,9 @@ Passive: an Elevator ride (crafted blocks you jump on to go up and sneak on to g
 
 ## Stealth
 
-Architect leading Stealth makes the Silent Mason.
+Architect leading Stealth makes the **Silent Mason**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#architect)
+
+[← Tidal Mason](/adapt/mutation-abilities/architect#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Mason →](/adapt/mutation-abilities/architect#swords)
 
 ### Hide Wall
 
@@ -1032,7 +1072,9 @@ Passive: when a Brickbat (punch a mob with a block in hand to throw it) throw mi
 
 ## Swords
 
-Architect leading Swords makes the Bladed Mason.
+Architect leading Swords makes the **Bladed Mason**. [Swap lead to Swords](/adapt/mutation-abilities/swords#architect)
+
+[← Silent Mason](/adapt/mutation-abilities/architect#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Mason →](/adapt/mutation-abilities/architect#taming)
 
 ### Sharp Masonry
 
@@ -1090,7 +1132,9 @@ Passive: iron bars you place hurt any hostile mob touching them and make it blee
 
 ## Taming
 
-Architect leading Taming makes the Wild Mason.
+Architect leading Taming makes the **Wild Mason**. [Swap lead to Taming](/adapt/mutation-abilities/taming#architect)
+
+[← Bladed Mason](/adapt/mutation-abilities/architect#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Mason →](/adapt/mutation-abilities/architect#tragoul)
 
 ### Hod Carrier
 
@@ -1147,7 +1191,9 @@ Passive: while you carry a Chalk Wand with a drawn circle (a Master Builder guid
 
 ## TragOul
 
-Architect leading TragOul makes the Sanguine Mason.
+Architect leading TragOul makes the **Sanguine Mason**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#architect)
+
+[← Wild Mason](/adapt/mutation-abilities/architect#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Mason →](/adapt/mutation-abilities/architect#unarmed)
 
 ### Thorned Masonry
 
@@ -1205,7 +1251,9 @@ Passive: when a block you throw with Brickbat (punch a mob with a block in hand 
 
 ## Unarmed
 
-Architect leading Unarmed makes the Iron-Fisted Mason.
+Architect leading Unarmed makes the **Iron-Fisted Mason**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#architect)
+
+[← Sanguine Mason](/adapt/mutation-abilities/architect#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Reaver →](/adapt/mutation-abilities/axes#agility)
 
 ### Knuckle Eraser
 
@@ -1265,5 +1313,7 @@ An upgrade that overcharges with Architect's Fuel takes 4 blocks from your hand.
 | `amount` | `4` | Blocks taken from the held stack per use. |
 
 ## See also
+
+[← Agility](/adapt/mutation-abilities/agility) · [All mutations](/adapt/mutation-abilities) · [Axes →](/adapt/mutation-abilities/axes)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Architect upgrades](/adapt/upgrades/architect). Skill: [Architect](/adapt/12-skill-architect).

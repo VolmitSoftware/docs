@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Discovery"
 description: "The abilities of every mutation Discovery leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Discovery leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Discovery is the partner, the abilities are on the lead's page.
+[← Crafting](/adapt/mutation-abilities/crafting) · [All mutations](/adapt/mutation-abilities) · [Enchanting →](/adapt/mutation-abilities/enchanting)
+
+Choose a partner below to see the three abilities you get when **Discovery** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/discovery/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/discovery/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Discovery leading Agility makes the Fleet Seeker.
+Discovery leading Agility makes the **Fleet Seeker**. [Swap lead to Agility](/adapt/mutation-abilities/agility#discovery)
+
+[← Iron-Fisted Artisan](/adapt/mutation-abilities/crafting#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Seeker →](/adapt/mutation-abilities/discovery#architect)
 
 ### Lookout Pulse
 
@@ -72,7 +76,9 @@ Passive: when a fall would leave you at low health or kill you, you land in a ro
 
 ## Architect
 
-Discovery leading Architect makes the Stonewrought Seeker.
+Discovery leading Architect makes the **Stonewrought Seeker**. [Swap lead to Architect](/adapt/mutation-abilities/architect#discovery)
+
+[← Fleet Seeker](/adapt/mutation-abilities/discovery#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Seeker →](/adapt/mutation-abilities/discovery#axes)
 
 ### Pulse Chalk Line
 
@@ -125,7 +131,9 @@ Passive: the first time you enter a biome or structure type, Skyhook's floor (th
 
 ## Axes
 
-Discovery leading Axes makes the Cleaving Seeker.
+Discovery leading Axes makes the **Cleaving Seeker**. [Swap lead to Axes](/adapt/mutation-abilities/axes#discovery)
+
+[← Stonewrought Seeker](/adapt/mutation-abilities/discovery#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Seeker →](/adapt/mutation-abilities/discovery#blocking)
 
 ### Timber Survey
 
@@ -183,7 +191,9 @@ Passive: when Experimental Resistance saves you (it spends experience levels to 
 
 ## Blocking
 
-Discovery leading Blocking makes the Shielded Seeker.
+Discovery leading Blocking makes the **Shielded Seeker**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#discovery)
+
+[← Cleaving Seeker](/adapt/mutation-abilities/discovery#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Seeker →](/adapt/mutation-abilities/discovery#brewing)
 
 ### Read the Strike
 
@@ -239,7 +249,9 @@ Passive: when Experimental Resistance saves you (it spends experience levels to 
 
 ## Brewing
 
-Discovery leading Brewing makes the Distilled Seeker.
+Discovery leading Brewing makes the **Distilled Seeker**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#discovery)
+
+[← Shielded Seeker](/adapt/mutation-abilities/discovery#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Seeker →](/adapt/mutation-abilities/discovery#chronos)
 
 ### Local Remedy
 
@@ -289,7 +301,9 @@ Passive: your first kill of a kind of mob, while you have Explorer's Luck, has a
 
 ## Chronos
 
-Discovery leading Chronos makes the Timeless Seeker.
+Discovery leading Chronos makes the **Timeless Seeker**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#discovery)
+
+[← Distilled Seeker](/adapt/mutation-abilities/discovery#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Seeker →](/adapt/mutation-abilities/discovery#crafting)
 
 ### First Sight Mark
 
@@ -344,7 +358,9 @@ Right-click with a clock while looking at a spawner or trial spawner to stop it 
 
 ## Crafting
 
-Discovery leading Crafting makes the Forged Seeker.
+Discovery leading Crafting makes the **Forged Seeker**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#discovery)
+
+[← Timeless Seeker](/adapt/mutation-abilities/discovery#chronos) · [All mutations](/adapt/mutation-abilities) · [Runic Seeker →](/adapt/mutation-abilities/discovery#enchanting)
 
 ### Novel Craft
 
@@ -398,7 +414,9 @@ Sneak and right-click while holding gear you found in a structure's loot chest t
 
 ## Enchanting
 
-Discovery leading Enchanting makes the Runic Seeker.
+Discovery leading Enchanting makes the **Runic Seeker**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#discovery)
+
+[← Forged Seeker](/adapt/mutation-abilities/discovery#crafting) · [All mutations](/adapt/mutation-abilities) · [Earthen Seeker →](/adapt/mutation-abilities/discovery#excavation)
 
 ### Lorekeeper
 
@@ -449,7 +467,9 @@ Passive: look at a mob or player and your action bar lists the enchantments on i
 
 ## Excavation
 
-Discovery leading Excavation makes the Earthen Seeker.
+Discovery leading Excavation makes the **Earthen Seeker**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#discovery)
+
+[← Runic Seeker](/adapt/mutation-abilities/discovery#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Seeker →](/adapt/mutation-abilities/discovery#golemancy)
 
 ### Buried Lead
 
@@ -509,7 +529,9 @@ Passive: while you stand in a hole or shaft you dug yourself through dirt, sand,
 
 ## Golemancy
 
-Discovery leading Golemancy makes the Clockwork Seeker.
+Discovery leading Golemancy makes the **Clockwork Seeker**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#discovery)
+
+[← Earthen Seeker](/adapt/mutation-abilities/discovery#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Seeker →](/adapt/mutation-abilities/discovery#herbalism)
 
 ### Shared Field Notes
 
@@ -566,7 +588,9 @@ Look at a hostile mob for a moment and your golems near you go after it for a wh
 
 ## Herbalism
 
-Discovery leading Herbalism makes the Verdant Seeker.
+Discovery leading Herbalism makes the **Verdant Seeker**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#discovery)
+
+[← Clockwork Seeker](/adapt/mutation-abilities/discovery#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Seeker →](/adapt/mutation-abilities/discovery#hunter)
 
 ### Botanist's Atlas
 
@@ -620,7 +644,9 @@ Sneak and right-click with a compass while holding a sapling, seeds or another w
 
 ## Hunter
 
-Discovery leading Hunter makes the Feral Seeker.
+Discovery leading Hunter makes the **Feral Seeker**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#discovery)
+
+[← Verdant Seeker](/adapt/mutation-abilities/discovery#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Seeker →](/adapt/mutation-abilities/discovery#kinetics)
 
 ### Studied Prey
 
@@ -676,7 +702,9 @@ Passive: with Hunter's Luck, taking damage raises your luck for a while, at a hu
 
 ## Kinetics
 
-Discovery leading Kinetics makes the Kinetic Seeker.
+Discovery leading Kinetics makes the **Kinetic Seeker**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#discovery)
+
+[← Feral Seeker](/adapt/mutation-abilities/discovery#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Seeker →](/adapt/mutation-abilities/discovery#nether)
 
 ### Pulse Leap
 
@@ -735,7 +763,9 @@ Passive: when you land from a fall in a biome you have not discovered yet, part 
 
 ## Nether
 
-Discovery leading Nether makes the Infernal Seeker.
+Discovery leading Nether makes the **Infernal Seeker**. [Swap lead to Nether](/adapt/mutation-abilities/nether#discovery)
+
+[← Kinetic Seeker](/adapt/mutation-abilities/discovery#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Seeker →](/adapt/mutation-abilities/discovery#pickaxes)
 
 ### Ember Eye
 
@@ -811,7 +841,9 @@ Look at lava for a moment and a line only you see marks the shortest straight cr
 
 ## Pickaxes
 
-Discovery leading Pickaxes makes the Deep Seeker.
+Discovery leading Pickaxes makes the **Deep Seeker**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#discovery)
+
+[← Infernal Seeker](/adapt/mutation-abilities/discovery#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Seeker →](/adapt/mutation-abilities/discovery#ranged)
 
 ### Prospector's Eye
 
@@ -870,7 +902,9 @@ Passive: each Eternal Pick stack you carry (gained by mining natural blocks, fad
 
 ## Ranged
 
-Discovery leading Ranged makes the Far-Sighted Seeker.
+Discovery leading Ranged makes the **Far-Sighted Seeker**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#discovery)
+
+[← Deep Seeker](/adapt/mutation-abilities/discovery#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Seeker →](/adapt/mutation-abilities/discovery#rift)
 
 ### Studied Target
 
@@ -925,7 +959,9 @@ Passive: a mob you kill with a shot from far away counts twice for Explorer's Lu
 
 ## Rift
 
-Discovery leading Rift makes the Rifted Seeker.
+Discovery leading Rift makes the **Rifted Seeker**. [Swap lead to Rift](/adapt/mutation-abilities/rift#discovery)
+
+[← Far-Sighted Seeker](/adapt/mutation-abilities/discovery#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Seeker →](/adapt/mutation-abilities/discovery#seaborne)
 
 ### Seeker's Eye
 
@@ -978,7 +1014,9 @@ Passive: when Voidborn saves you from a killing blow (using an ender pearl) but 
 
 ## Seaborne
 
-Discovery leading Seaborne makes the Tidal Seeker.
+Discovery leading Seaborne makes the **Tidal Seeker**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#discovery)
+
+[← Rifted Seeker](/adapt/mutation-abilities/discovery#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Seeker →](/adapt/mutation-abilities/discovery#stealth)
 
 ### Seafloor Survey
 
@@ -1035,7 +1073,9 @@ Passive: while you are in water or rain, Better Mending (sneak and left-click wi
 
 ## Stealth
 
-Discovery leading Stealth makes the Silent Seeker.
+Discovery leading Stealth makes the **Silent Seeker**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#discovery)
+
+[← Tidal Seeker](/adapt/mutation-abilities/discovery#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Seeker →](/adapt/mutation-abilities/discovery#swords)
 
 ### Unseen Study
 
@@ -1088,7 +1128,9 @@ Passive: when Experimental Resistance saves you (it spends experience levels to 
 
 ## Swords
 
-Discovery leading Swords makes the Bladed Seeker.
+Discovery leading Swords makes the **Bladed Seeker**. [Swap lead to Swords](/adapt/mutation-abilities/swords#discovery)
+
+[← Silent Seeker](/adapt/mutation-abilities/discovery#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Seeker →](/adapt/mutation-abilities/discovery#taming)
 
 ### Studied Strike
 
@@ -1144,7 +1186,9 @@ Passive: while exactly one hostile mob or player is near you, World Armor (bonus
 
 ## Taming
 
-Discovery leading Taming makes the Wild Seeker.
+Discovery leading Taming makes the **Wild Seeker**. [Swap lead to Taming](/adapt/mutation-abilities/taming#discovery)
+
+[← Bladed Seeker](/adapt/mutation-abilities/discovery#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Seeker →](/adapt/mutation-abilities/discovery#tragoul)
 
 ### Pack Scouts
 
@@ -1203,7 +1247,9 @@ Passive: when one of your pets kills a mob, it can count as your own kill for Ex
 
 ## TragOul
 
-Discovery leading TragOul makes the Sanguine Seeker.
+Discovery leading TragOul makes the **Sanguine Seeker**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#discovery)
+
+[← Wild Seeker](/adapt/mutation-abilities/discovery#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Seeker →](/adapt/mutation-abilities/discovery#unarmed)
 
 ### Blood Ledger
 
@@ -1255,7 +1301,9 @@ Passive: the first time you enter each kind of structure, a skeleton servant tha
 
 ## Unarmed
 
-Discovery leading Unarmed makes the Iron-Fisted Seeker.
+Discovery leading Unarmed makes the **Iron-Fisted Seeker**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#discovery)
+
+[← Sanguine Seeker](/adapt/mutation-abilities/discovery#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Runesmith →](/adapt/mutation-abilities/enchanting#agility)
 
 ### Stone Knuckles
 
@@ -1313,5 +1361,7 @@ Right-click suspicious sand or gravel with an empty hand to brush it, faster tha
 An upgrade that overcharges with Discovery's Fuel takes 1 paper or map. The settings are in `adaptations/adapt/discovery/fuel.toml`.
 
 ## See also
+
+[← Crafting](/adapt/mutation-abilities/crafting) · [All mutations](/adapt/mutation-abilities) · [Enchanting →](/adapt/mutation-abilities/enchanting)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Discovery upgrades](/adapt/upgrades/discovery). Skill: [Discovery](/adapt/18-skill-discovery).

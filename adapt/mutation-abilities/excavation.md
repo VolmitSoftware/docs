@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Excavation"
 description: "The abilities of every mutation Excavation leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Excavation leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Excavation is the partner, the abilities are on the lead's page.
+[← Enchanting](/adapt/mutation-abilities/enchanting) · [All mutations](/adapt/mutation-abilities) · [Golemancy →](/adapt/mutation-abilities/golemancy)
+
+Choose a partner below to see the three abilities you get when **Excavation** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/excavation/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/excavation/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Excavation leading Agility makes the Fleet Dredger.
+Excavation leading Agility makes the **Fleet Dredger**. [Swap lead to Agility](/adapt/mutation-abilities/agility#excavation)
+
+[← Iron-Fisted Runesmith](/adapt/mutation-abilities/enchanting#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Dredger →](/adapt/mutation-abilities/excavation#architect)
 
 ### Shaft Spring
 
@@ -67,7 +71,9 @@ Look down at your feet and sneak and right-click the ground under you with a sho
 
 ## Architect
 
-Excavation leading Architect makes the Stonewrought Dredger.
+Excavation leading Architect makes the **Stonewrought Dredger**. [Swap lead to Architect](/adapt/mutation-abilities/architect#excavation)
+
+[← Fleet Dredger](/adapt/mutation-abilities/excavation#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Dredger →](/adapt/mutation-abilities/excavation#axes)
 
 ### Foundation Pour
 
@@ -121,7 +127,9 @@ Right-click a block on your chalk guide (the line or circle you draw with a Chal
 
 ## Axes
 
-Excavation leading Axes makes the Cleaving Dredger.
+Excavation leading Axes makes the **Cleaving Dredger**. [Swap lead to Axes](/adapt/mutation-abilities/axes#excavation)
+
+[← Stonewrought Dredger](/adapt/mutation-abilities/excavation#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Dredger →](/adapt/mutation-abilities/excavation#blocking)
 
 ### Root Spade
 
@@ -178,7 +186,9 @@ Passive: Clod Hurler clods (blocks your shovel digs and flings at a hostile mob 
 
 ## Blocking
 
-Excavation leading Blocking makes the Shielded Dredger.
+Excavation leading Blocking makes the **Shielded Dredger**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#excavation)
+
+[← Cleaving Dredger](/adapt/mutation-abilities/excavation#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Dredger →](/adapt/mutation-abilities/excavation#brewing)
 
 ### Trench Counter
 
@@ -234,7 +244,9 @@ Hold a shield in your off hand and sneak and dig soft ground with a shovel to si
 
 ## Brewing
 
-Excavation leading Brewing makes the Distilled Dredger.
+Excavation leading Brewing makes the **Distilled Dredger**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#excavation)
+
+[← Shielded Dredger](/adapt/mutation-abilities/excavation#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Dredger →](/adapt/mutation-abilities/excavation#chronos)
 
 ### Potion Clods
 
@@ -290,7 +302,9 @@ Passive: while you carry any potion, digging sand, gravel, mud or clay with a sh
 
 ## Chronos
 
-Excavation leading Chronos makes the Timeless Dredger.
+Excavation leading Chronos makes the **Timeless Dredger**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#excavation)
+
+[← Distilled Dredger](/adapt/mutation-abilities/excavation#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Dredger →](/adapt/mutation-abilities/excavation#crafting)
 
 ### Held Gravel
 
@@ -345,7 +359,9 @@ Passive: each soft block you dig with a shovel shortly after the last one adds b
 
 ## Crafting
 
-Excavation leading Crafting makes the Forged Dredger.
+Excavation leading Crafting makes the **Forged Dredger**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#excavation)
+
+[← Timeless Dredger](/adapt/mutation-abilities/excavation#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Dredger →](/adapt/mutation-abilities/excavation#discovery)
 
 ### Packed Spoil
 
@@ -396,7 +412,9 @@ Passive: each Clod Hurler clod (a block your shovel digs and flings at a hostile
 
 ## Discovery
 
-Excavation leading Discovery makes the Wayfaring Dredger.
+Excavation leading Discovery makes the **Wayfaring Dredger**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#excavation)
+
+[← Forged Dredger](/adapt/mutation-abilities/excavation#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Dredger →](/adapt/mutation-abilities/excavation#enchanting)
 
 ### Dig Site
 
@@ -451,7 +469,9 @@ Sneak and dig soft ground with a shovel near a structure to sink a Landshaper sh
 
 ## Enchanting
 
-Excavation leading Enchanting makes the Runic Dredger.
+Excavation leading Enchanting makes the **Runic Dredger**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#excavation)
+
+[← Wayfaring Dredger](/adapt/mutation-abilities/excavation#discovery) · [All mutations](/adapt/mutation-abilities) · [Clockwork Dredger →](/adapt/mutation-abilities/excavation#golemancy)
 
 ### Buried Library
 
@@ -504,7 +524,9 @@ Dig a hole with a shovel, drop items with Curse of Binding or Curse of Vanishing
 
 ## Golemancy
 
-Excavation leading Golemancy makes the Clockwork Dredger.
+Excavation leading Golemancy makes the **Clockwork Dredger**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#excavation)
+
+[← Runic Dredger](/adapt/mutation-abilities/excavation#enchanting) · [All mutations](/adapt/mutation-abilities) · [Verdant Dredger →](/adapt/mutation-abilities/excavation#herbalism)
 
 ### Spoil Cart
 
@@ -558,7 +580,9 @@ Passive: digging sand or gravel with a shovel can turn up a blank rune, which yo
 
 ## Herbalism
 
-Excavation leading Herbalism makes the Verdant Dredger.
+Excavation leading Herbalism makes the **Verdant Dredger**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#excavation)
+
+[← Clockwork Dredger](/adapt/mutation-abilities/excavation#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Dredger →](/adapt/mutation-abilities/excavation#hunter)
 
 ### Furrow Digger
 
@@ -613,7 +637,9 @@ Passive: digging mud or clay with a shovel can turn up sugar cane, kelp or a lil
 
 ## Hunter
 
-Excavation leading Hunter makes the Feral Dredger.
+Excavation leading Hunter makes the **Feral Dredger**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#excavation)
+
+[← Verdant Dredger](/adapt/mutation-abilities/excavation#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Dredger →](/adapt/mutation-abilities/excavation#kinetics)
 
 ### Pit Snare
 
@@ -673,7 +699,9 @@ Passive: Clod Hurler clods (blocks your shovel digs and flings at a hostile mob 
 
 ## Kinetics
 
-Excavation leading Kinetics makes the Kinetic Dredger.
+Excavation leading Kinetics makes the **Kinetic Dredger**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#excavation)
+
+[← Feral Dredger](/adapt/mutation-abilities/excavation#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Dredger →](/adapt/mutation-abilities/excavation#nether)
 
 ### Heavy Landing
 
@@ -731,7 +759,9 @@ Passive: when you fall from high up onto soft ground such as dirt, sand or grave
 
 ## Nether
 
-Excavation leading Nether makes the Infernal Dredger.
+Excavation leading Nether makes the **Infernal Dredger**. [Swap lead to Nether](/adapt/mutation-abilities/nether#excavation)
+
+[← Kinetic Dredger](/adapt/mutation-abilities/excavation#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Dredger →](/adapt/mutation-abilities/excavation#pickaxes)
 
 ### Burning Clods
 
@@ -780,7 +810,9 @@ Passive: you take less fall damage when you land on soul sand, soul soil or a ma
 
 ## Pickaxes
 
-Excavation leading Pickaxes makes the Deep Dredger.
+Excavation leading Pickaxes makes the **Deep Dredger**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#excavation)
+
+[← Infernal Dredger](/adapt/mutation-abilities/excavation#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Dredger →](/adapt/mutation-abilities/excavation#ranged)
 
 ### Mixed Face
 
@@ -837,7 +869,9 @@ Sneak and dig soft ground with a shovel to sink a Landshaper shaft, and when it 
 
 ## Ranged
 
-Excavation leading Ranged makes the Far-Sighted Dredger.
+Excavation leading Ranged makes the **Far-Sighted Dredger**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#excavation)
+
+[← Deep Dredger](/adapt/mutation-abilities/excavation#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Dredger →](/adapt/mutation-abilities/excavation#rift)
 
 ### Loaded Clods
 
@@ -893,7 +927,9 @@ Sneak and dig soft ground with a shovel to sink a Landshaper shaft. While you st
 
 ## Rift
 
-Excavation leading Rift makes the Rifted Dredger.
+Excavation leading Rift makes the **Rifted Dredger**. [Swap lead to Rift](/adapt/mutation-abilities/rift#excavation)
+
+[← Far-Sighted Dredger](/adapt/mutation-abilities/excavation#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Dredger →](/adapt/mutation-abilities/excavation#seaborne)
 
 ### Ender Spoil
 
@@ -945,7 +981,9 @@ Passive: when a hit would kill you and you carry no ender pearl, dirt from your 
 
 ## Seaborne
 
-Excavation leading Seaborne makes the Tidal Dredger.
+Excavation leading Seaborne makes the **Tidal Dredger**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#excavation)
+
+[← Rifted Dredger](/adapt/mutation-abilities/excavation#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Dredger →](/adapt/mutation-abilities/excavation#stealth)
 
 ### Dry Dig
 
@@ -1001,7 +1039,9 @@ Sneak and dig soft ground with a shovel under water to sink a Landshaper shaft, 
 
 ## Stealth
 
-Excavation leading Stealth makes the Silent Dredger.
+Excavation leading Stealth makes the **Silent Dredger**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#excavation)
+
+[← Tidal Dredger](/adapt/mutation-abilities/excavation#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Dredger →](/adapt/mutation-abilities/excavation#swords)
 
 ### Shaft Foxhole
 
@@ -1056,7 +1096,9 @@ Sneak and right-click with a shovel to launch hostile mobs with Earth Mover's wa
 
 ## Swords
 
-Excavation leading Swords makes the Bladed Dredger.
+Excavation leading Swords makes the **Bladed Dredger**. [Swap lead to Swords](/adapt/mutation-abilities/swords#excavation)
+
+[← Silent Dredger](/adapt/mutation-abilities/excavation#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Dredger →](/adapt/mutation-abilities/excavation#taming)
 
 ### Barrow Blade
 
@@ -1112,7 +1154,9 @@ Dig mud or clay with a shovel to coat your sword, and its next few melee hits po
 
 ## Taming
 
-Excavation leading Taming makes the Wild Dredger.
+Excavation leading Taming makes the **Wild Dredger**. [Swap lead to Taming](/adapt/mutation-abilities/taming#excavation)
+
+[← Bladed Dredger](/adapt/mutation-abilities/excavation#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Dredger →](/adapt/mutation-abilities/excavation#tragoul)
 
 ### Clod Call
 
@@ -1168,7 +1212,9 @@ Passive: your pets near you that land on soft ground such as dirt, sand or grave
 
 ## TragOul
 
-Excavation leading TragOul makes the Sanguine Dredger.
+Excavation leading TragOul makes the **Sanguine Dredger**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#excavation)
+
+[← Wild Dredger](/adapt/mutation-abilities/excavation#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Dredger →](/adapt/mutation-abilities/excavation#unarmed)
 
 ### Risen Graves
 
@@ -1223,7 +1269,9 @@ Passive: digging dirt, soul sand or soul soil with a shovel can turn up bones, w
 
 ## Unarmed
 
-Excavation leading Unarmed makes the Iron-Fisted Dredger.
+Excavation leading Unarmed makes the **Iron-Fisted Dredger**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#excavation)
+
+[← Sanguine Dredger](/adapt/mutation-abilities/excavation#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Artificer →](/adapt/mutation-abilities/golemancy#agility)
 
 ### Mole Hands
 
@@ -1289,5 +1337,7 @@ An upgrade that overcharges with Excavation's Fuel takes 8 dirt, sand or gravel.
 | `amount` | `8` | Dirt, sand or gravel taken per use. |
 
 ## See also
+
+[← Enchanting](/adapt/mutation-abilities/enchanting) · [All mutations](/adapt/mutation-abilities) · [Golemancy →](/adapt/mutation-abilities/golemancy)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Excavation upgrades](/adapt/upgrades/excavation). Skill: [Excavation](/adapt/20-skill-excavation).

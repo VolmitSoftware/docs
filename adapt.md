@@ -2,7 +2,7 @@
 title: "Adapt"
 description: "Skills, progression, and abilities for Paper, Purpur, Folia, Spigot, and mod servers"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -38,6 +38,7 @@ Adapt adds 24 skills. Actions award skill XP. Levels award knowledge, which buys
 
 - [Skills catalog](/adapt/10-skills-catalog)
 - [Mutations *Merged skills, upgrades and pair abilities*](/adapt/35-mutations)
+- [Mutation abilities *Browse all 552 pairs and watch their abilities*](/adapt/mutation-abilities)
 - [Mutation signatures *Effects made for one skill pair*](/adapt/56-mutation-signatures)
 - [Player menu](/adapt/03-player-usage)
 - [Book menus for players](/adapt/55-book-menus-players)

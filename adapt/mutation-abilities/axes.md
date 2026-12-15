@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Axes"
 description: "The abilities of every mutation Axes leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Axes leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Axes is the partner, the abilities are on the lead's page.
+[← Architect](/adapt/mutation-abilities/architect) · [All mutations](/adapt/mutation-abilities) · [Blocking →](/adapt/mutation-abilities/blocking)
+
+Choose a partner below to see the three abilities you get when **Axes** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/axes/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/axes/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Axes leading Agility makes the Fleet Reaver.
+Axes leading Agility makes the **Fleet Reaver**. [Swap lead to Agility](/adapt/mutation-abilities/agility#axes)
+
+[← Iron-Fisted Mason](/adapt/mutation-abilities/architect#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Reaver →](/adapt/mutation-abilities/axes#architect)
 
 ### Momentum Smash
 
@@ -72,7 +76,9 @@ Passive: when your axe hits a target that already carries several shred stacks f
 
 ## Architect
 
-Axes leading Architect makes the Stonewrought Reaver.
+Axes leading Architect makes the **Stonewrought Reaver**. [Swap lead to Architect](/adapt/mutation-abilities/architect#axes)
+
+[← Fleet Reaver](/adapt/mutation-abilities/axes#agility) · [All mutations](/adapt/mutation-abilities) · [Shielded Reaver →](/adapt/mutation-abilities/axes#blocking)
 
 ### Timber Frame
 
@@ -125,7 +131,9 @@ Passive: when you fell a tree with Timberfall (sneak and break a log with an axe
 
 ## Blocking
 
-Axes leading Blocking makes the Shielded Reaver.
+Axes leading Blocking makes the **Shielded Reaver**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#axes)
+
+[← Stonewrought Reaver](/adapt/mutation-abilities/axes#architect) · [All mutations](/adapt/mutation-abilities) · [Distilled Reaver →](/adapt/mutation-abilities/axes#brewing)
 
 ### Axe and Board
 
@@ -179,7 +187,9 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 
 ## Brewing
 
-Axes leading Brewing makes the Distilled Reaver.
+Axes leading Brewing makes the **Distilled Reaver**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#axes)
+
+[← Shielded Reaver](/adapt/mutation-abilities/axes#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Reaver →](/adapt/mutation-abilities/axes#chronos)
 
 ### Flask Axe
 
@@ -232,7 +242,9 @@ Passive: your axe hits on a target carrying shred stacks from Sundering Cleave c
 
 ## Chronos
 
-Axes leading Chronos makes the Timeless Reaver.
+Axes leading Chronos makes the **Timeless Reaver**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#axes)
+
+[← Distilled Reaver](/adapt/mutation-abilities/axes#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Reaver →](/adapt/mutation-abilities/axes#crafting)
 
 ### Hanging Moment
 
@@ -288,7 +300,9 @@ Passive: when a hit breaks your last Bark Hide stack, part of the damage left af
 
 ## Crafting
 
-Axes leading Crafting makes the Forged Reaver.
+Axes leading Crafting makes the **Forged Reaver**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#axes)
+
+[← Timeless Reaver](/adapt/mutation-abilities/axes#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Reaver →](/adapt/mutation-abilities/axes#discovery)
 
 ### Salvage Sunder
 
@@ -340,7 +354,9 @@ Combine two axes of the same kind into one, the vanilla repair craft, and the ne
 
 ## Discovery
 
-Axes leading Discovery makes the Wayfaring Reaver.
+Axes leading Discovery makes the **Wayfaring Reaver**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#axes)
+
+[← Forged Reaver](/adapt/mutation-abilities/axes#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Reaver →](/adapt/mutation-abilities/axes#enchanting)
 
 ### Clearing Sight
 
@@ -396,7 +412,9 @@ Passive: logs and leaves around you give you bonus armor, more the thicker the t
 
 ## Enchanting
 
-Axes leading Enchanting makes the Runic Reaver.
+Axes leading Enchanting makes the **Runic Reaver**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#axes)
+
+[← Wayfaring Reaver](/adapt/mutation-abilities/axes#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Reaver →](/adapt/mutation-abilities/axes#excavation)
 
 ### Borrowed Edge
 
@@ -447,7 +465,9 @@ Passive: when a Worldsplitter throw (left-click the air with an axe) would break
 
 ## Excavation
 
-Axes leading Excavation makes the Earthen Reaver.
+Axes leading Excavation makes the **Earthen Reaver**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#axes)
+
+[← Runic Reaver](/adapt/mutation-abilities/axes#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Reaver →](/adapt/mutation-abilities/axes#golemancy)
 
 ### Stump Puller
 
@@ -503,7 +523,9 @@ Passive: your axe digs dirt, grass, podzol, mycelium and mud at a share of the s
 
 ## Golemancy
 
-Axes leading Golemancy makes the Clockwork Reaver.
+Axes leading Golemancy makes the **Clockwork Reaver**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#axes)
+
+[← Earthen Reaver](/adapt/mutation-abilities/axes#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Reaver →](/adapt/mutation-abilities/axes#herbalism)
 
 ### Iron Echo Slam
 
@@ -558,7 +580,9 @@ Passive: each log you break with an axe gives your nearest golem some absorption
 
 ## Herbalism
 
-Axes leading Herbalism makes the Verdant Reaver.
+Axes leading Herbalism makes the **Verdant Reaver**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#axes)
+
+[← Clockwork Reaver](/adapt/mutation-abilities/axes#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Reaver →](/adapt/mutation-abilities/axes#hunter)
 
 ### Forest Keeper
 
@@ -614,7 +638,9 @@ Left-click with an axe to pick the ripe sweet berries, cocoa pods and glow berri
 
 ## Hunter
 
-Axes leading Hunter makes the Feral Reaver.
+Axes leading Hunter makes the **Feral Reaver**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#axes)
+
+[← Verdant Reaver](/adapt/mutation-abilities/axes#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Reaver →](/adapt/mutation-abilities/axes#kinetics)
 
 ### Tracking Throw
 
@@ -666,7 +692,9 @@ Passive: when Sundering Cleave's arc (the side targets each axe hit also strikes
 
 ## Kinetics
 
-Axes leading Kinetics makes the Kinetic Reaver.
+Axes leading Kinetics makes the **Kinetic Reaver**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#axes)
+
+[← Feral Reaver](/adapt/mutation-abilities/axes#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Reaver →](/adapt/mutation-abilities/axes#nether)
 
 ### Bouncing Hatchet
 
@@ -726,7 +754,9 @@ Passive: each Bark Hide stack you carry (two hearts of absorption from breaking 
 
 ## Nether
 
-Axes leading Nether makes the Infernal Reaver.
+Axes leading Nether makes the **Infernal Reaver**. [Swap lead to Nether](/adapt/mutation-abilities/nether#axes)
+
+[← Kinetic Reaver](/adapt/mutation-abilities/axes#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Reaver →](/adapt/mutation-abilities/axes#pickaxes)
 
 ### Stem Feller
 
@@ -783,7 +813,9 @@ Passive: while you carry Bark Hide stacks, fire and burning hurt your health dir
 
 ## Pickaxes
 
-Axes leading Pickaxes makes the Deep Reaver.
+Axes leading Pickaxes makes the **Deep Reaver**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#axes)
+
+[← Infernal Reaver](/adapt/mutation-abilities/axes#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Reaver →](/adapt/mutation-abilities/axes#ranged)
 
 ### Floor Breaker
 
@@ -838,7 +870,9 @@ Passive: when one axe hit and Sundering Cleave's arc together strike two or more
 
 ## Ranged
 
-Axes leading Ranged makes the Far-Sighted Reaver.
+Axes leading Ranged makes the **Far-Sighted Reaver**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#axes)
+
+[← Deep Reaver](/adapt/mutation-abilities/axes#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Reaver →](/adapt/mutation-abilities/axes#rift)
 
 ### Ranger's Hatchet
 
@@ -896,7 +930,9 @@ Passive: when your axe hits a mob or player that has Levitation, such as one cag
 
 ## Rift
 
-Axes leading Rift makes the Rifted Reaver.
+Axes leading Rift makes the **Rifted Reaver**. [Swap lead to Rift](/adapt/mutation-abilities/rift#axes)
+
+[← Far-Sighted Reaver](/adapt/mutation-abilities/axes#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Reaver →](/adapt/mutation-abilities/axes#seaborne)
 
 ### Homing Hatchet
 
@@ -949,7 +985,9 @@ Passive: when your axe hits a mob or player that is blocking with a shield, the 
 
 ## Seaborne
 
-Axes leading Seaborne makes the Tidal Reaver.
+Axes leading Seaborne makes the **Tidal Reaver**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#axes)
+
+[← Rifted Reaver](/adapt/mutation-abilities/axes#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Reaver →](/adapt/mutation-abilities/axes#stealth)
 
 ### Tidebound Axe
 
@@ -1005,7 +1043,9 @@ Passive: each log you break with an axe while in water or rain adds absorption t
 
 ## Stealth
 
-Axes leading Stealth makes the Silent Reaver.
+Axes leading Stealth makes the **Silent Reaver**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#axes)
+
+[← Tidal Reaver](/adapt/mutation-abilities/axes#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Reaver →](/adapt/mutation-abilities/axes#swords)
 
 ### Silent Hatchet
 
@@ -1060,7 +1100,9 @@ When a mob starts targeting you while you hold an axe, hit it within a moment wi
 
 ## Swords
 
-Axes leading Swords makes the Bladed Reaver.
+Axes leading Swords makes the **Bladed Reaver**. [Swap lead to Swords](/adapt/mutation-abilities/swords#axes)
+
+[← Silent Reaver](/adapt/mutation-abilities/axes#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Reaver →](/adapt/mutation-abilities/axes#taming)
 
 ### Red Arc
 
@@ -1114,7 +1156,9 @@ Passive: each axe hit adds a stack of attack speed, up to a cap. The stacks rese
 
 ## Taming
 
-Axes leading Taming makes the Wild Reaver.
+Axes leading Taming makes the **Wild Reaver**. [Swap lead to Taming](/adapt/mutation-abilities/taming#axes)
+
+[← Bladed Reaver](/adapt/mutation-abilities/axes#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Reaver →](/adapt/mutation-abilities/axes#tragoul)
 
 ### Fetch the Hatchet
 
@@ -1175,7 +1219,9 @@ Passive: every few logs you break with an axe give your nearest pet two hearts o
 
 ## TragOul
 
-Axes leading TragOul makes the Sanguine Reaver.
+Axes leading TragOul makes the **Sanguine Reaver**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#axes)
+
+[← Wild Reaver](/adapt/mutation-abilities/axes#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Reaver →](/adapt/mutation-abilities/axes#unarmed)
 
 ### Blood Cleave
 
@@ -1235,7 +1281,9 @@ Passive: when a heavy hit lands on you and you carry no bones for Deathless to s
 
 ## Unarmed
 
-Axes leading Unarmed makes the Iron-Fisted Reaver.
+Axes leading Unarmed makes the **Iron-Fisted Reaver**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#axes)
+
+[← Sanguine Reaver](/adapt/mutation-abilities/axes#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Bulwark →](/adapt/mutation-abilities/blocking#agility)
 
 ### Haft Shove
 
@@ -1294,5 +1342,7 @@ An upgrade that overcharges with Axes's Fuel takes 5 durability from your axe. T
 | `durability` | `5` | Durability taken from the axe. |
 
 ## See also
+
+[← Architect](/adapt/mutation-abilities/architect) · [All mutations](/adapt/mutation-abilities) · [Blocking →](/adapt/mutation-abilities/blocking)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Axes upgrades](/adapt/upgrades/axes). Skill: [Axes](/adapt/13-skill-axes).

@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Brewing"
 description: "The abilities of every mutation Brewing leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Brewing leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Brewing is the partner, the abilities are on the lead's page.
+[← Blocking](/adapt/mutation-abilities/blocking) · [All mutations](/adapt/mutation-abilities) · [Chronos →](/adapt/mutation-abilities/chronos)
+
+Choose a partner below to see the three abilities you get when **Brewing** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/brewing/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/brewing/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Brewing leading Agility makes the Fleet Alchemist.
+Brewing leading Agility makes the **Fleet Alchemist**. [Swap lead to Agility](/adapt/mutation-abilities/agility#brewing)
+
+[← Iron-Fisted Bulwark](/adapt/mutation-abilities/blocking#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Alchemist →](/adapt/mutation-abilities/brewing#architect)
 
 ### Fleetfoot Draught
 
@@ -67,7 +71,9 @@ Throw a splash potion you brewed that carries Slowness or Mining Fatigue: every 
 
 ## Architect
 
-Brewing leading Architect makes the Stonewrought Alchemist.
+Brewing leading Architect makes the **Stonewrought Alchemist**. [Swap lead to Architect](/adapt/mutation-abilities/architect#brewing)
+
+[← Fleet Alchemist](/adapt/mutation-abilities/brewing#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Alchemist →](/adapt/mutation-abilities/brewing#axes)
 
 ### Seeping Splash
 
@@ -121,7 +127,9 @@ Sneak and place a block while you have Haste from a potion you brewed and drank.
 
 ## Axes
 
-Brewing leading Axes makes the Cleaving Alchemist.
+Brewing leading Axes makes the **Cleaving Alchemist**. [Swap lead to Axes](/adapt/mutation-abilities/axes#brewing)
+
+[← Stonewrought Alchemist](/adapt/mutation-abilities/brewing#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Alchemist →](/adapt/mutation-abilities/brewing#blocking)
 
 ### Splitting Draught
 
@@ -176,7 +184,9 @@ Passive: every mob or player standing in a lingering potion cloud you threw, exc
 
 ## Blocking
 
-Brewing leading Blocking makes the Shielded Alchemist.
+Brewing leading Blocking makes the **Shielded Alchemist**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#brewing)
+
+[← Cleaving Alchemist](/adapt/mutation-abilities/brewing#axes) · [All mutations](/adapt/mutation-abilities) · [Timeless Alchemist →](/adapt/mutation-abilities/brewing#chronos)
 
 ### Coated Rim
 
@@ -225,7 +235,9 @@ Passive: when an axe hit knocks down your raised shield or your shield breaks, t
 
 ## Chronos
 
-Brewing leading Chronos makes the Timeless Alchemist.
+Brewing leading Chronos makes the **Timeless Alchemist**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#brewing)
+
+[← Shielded Alchemist](/adapt/mutation-abilities/brewing#blocking) · [All mutations](/adapt/mutation-abilities) · [Forged Alchemist →](/adapt/mutation-abilities/brewing#crafting)
 
 ### Cellar Aging
 
@@ -277,7 +289,9 @@ Passive: when Second Chance saves you from a killing hit, the first potion you b
 
 ## Crafting
 
-Brewing leading Crafting makes the Forged Alchemist.
+Brewing leading Crafting makes the **Forged Alchemist**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#brewing)
+
+[← Timeless Alchemist](/adapt/mutation-abilities/brewing#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Alchemist →](/adapt/mutation-abilities/brewing#discovery)
 
 ### Batch Brewing
 
@@ -326,7 +340,9 @@ Right-click the air with a brewing stand item in your main hand to open the last
 
 ## Discovery
 
-Brewing leading Discovery makes the Wayfaring Alchemist.
+Brewing leading Discovery makes the **Wayfaring Alchemist**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#brewing)
+
+[← Forged Alchemist](/adapt/mutation-abilities/brewing#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Alchemist →](/adapt/mutation-abilities/brewing#enchanting)
 
 ### Seer's Draught
 
@@ -377,7 +393,9 @@ Passive: brewing stands you placed in the Nether, deserts or badlands brew faste
 
 ## Enchanting
 
-Brewing leading Enchanting makes the Runic Alchemist.
+Brewing leading Enchanting makes the **Runic Alchemist**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#brewing)
+
+[← Wayfaring Alchemist](/adapt/mutation-abilities/brewing#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Alchemist →](/adapt/mutation-abilities/brewing#excavation)
 
 ### Enchanted Vials
 
@@ -428,7 +446,9 @@ Throw a splash potion you brewed that carries Healing or Regeneration onto items
 
 ## Excavation
 
-Brewing leading Excavation makes the Earthen Alchemist.
+Brewing leading Excavation makes the **Earthen Alchemist**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#brewing)
+
+[← Runic Alchemist](/adapt/mutation-abilities/brewing#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Alchemist →](/adapt/mutation-abilities/brewing#golemancy)
 
 ### Soaked Ground
 
@@ -482,7 +502,9 @@ Drink a Haste potion you brewed with a shovel in your main hand. While its Haste
 
 ## Golemancy
 
-Brewing leading Golemancy makes the Clockwork Alchemist.
+Brewing leading Golemancy makes the **Clockwork Alchemist**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#brewing)
+
+[← Earthen Alchemist](/adapt/mutation-abilities/brewing#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Alchemist →](/adapt/mutation-abilities/brewing#herbalism)
 
 ### Tonic Golem
 
@@ -532,7 +554,9 @@ Throw a splash potion you brewed that carries Wither or Haste at your copper gol
 
 ## Herbalism
 
-Brewing leading Herbalism makes the Verdant Alchemist.
+Brewing leading Herbalism makes the **Verdant Alchemist**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#brewing)
+
+[← Clockwork Alchemist](/adapt/mutation-abilities/brewing#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Alchemist →](/adapt/mutation-abilities/brewing#hunter)
 
 ### Wild Ingredients
 
@@ -583,7 +607,9 @@ Right-click a brewing stand you placed with bone meal to fuel it in place of bla
 
 ## Hunter
 
-Brewing leading Hunter makes the Feral Alchemist.
+Brewing leading Hunter makes the **Feral Alchemist**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#brewing)
+
+[← Verdant Alchemist](/adapt/mutation-abilities/brewing#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Alchemist →](/adapt/mutation-abilities/brewing#kinetics)
 
 ### Scent Brew
 
@@ -637,7 +663,9 @@ Passive: Regeneration and Resistance that your abilities give you the moment you
 
 ## Kinetics
 
-Brewing leading Kinetics makes the Kinetic Alchemist.
+Brewing leading Kinetics makes the **Kinetic Alchemist**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#brewing)
+
+[← Feral Alchemist](/adapt/mutation-abilities/brewing#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Alchemist →](/adapt/mutation-abilities/brewing#nether)
 
 ### Concussion Flask
 
@@ -690,7 +718,9 @@ Drink a potion you brewed with a mace or spear in your main hand to resist knock
 
 ## Nether
 
-Brewing leading Nether makes the Infernal Alchemist.
+Brewing leading Nether makes the **Infernal Alchemist**. [Swap lead to Nether](/adapt/mutation-abilities/nether#brewing)
+
+[← Kinetic Alchemist](/adapt/mutation-abilities/brewing#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Alchemist →](/adapt/mutation-abilities/brewing#pickaxes)
 
 ### Soulfire Distillery
 
@@ -743,7 +773,9 @@ Drink a potion you brewed while you are on fire to put the fire out at once. The
 
 ## Pickaxes
 
-Brewing leading Pickaxes makes the Deep Alchemist.
+Brewing leading Pickaxes makes the **Deep Alchemist**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#brewing)
+
+[← Infernal Alchemist](/adapt/mutation-abilities/brewing#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Alchemist →](/adapt/mutation-abilities/brewing#ranged)
 
 ### Prospector's Draught
 
@@ -794,7 +826,9 @@ Passive: redstone dust from redstone ore you mine is marked as yours. When you u
 
 ## Ranged
 
-Brewing leading Ranged makes the Far-Sighted Alchemist.
+Brewing leading Ranged makes the **Far-Sighted Alchemist**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#brewing)
+
+[← Deep Alchemist](/adapt/mutation-abilities/brewing#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Alchemist →](/adapt/mutation-abilities/brewing#rift)
 
 ### Stand Fletching
 
@@ -846,7 +880,9 @@ Passive: when Arrow Recovery gives you back an arrow from a mob or player that y
 
 ## Rift
 
-Brewing leading Rift makes the Rifted Alchemist.
+Brewing leading Rift makes the **Rifted Alchemist**. [Swap lead to Rift](/adapt/mutation-abilities/rift#brewing)
+
+[← Far-Sighted Alchemist](/adapt/mutation-abilities/brewing#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Alchemist →](/adapt/mutation-abilities/brewing#seaborne)
 
 ### Bottled Blink
 
@@ -898,7 +934,9 @@ Passive: Rift Resistance, the hidden Resistance you get after a Phase Step blink
 
 ## Seaborne
 
-Brewing leading Seaborne makes the Tidal Alchemist.
+Brewing leading Seaborne makes the **Tidal Alchemist**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#brewing)
+
+[← Rifted Alchemist](/adapt/mutation-abilities/brewing#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Alchemist →](/adapt/mutation-abilities/brewing#stealth)
 
 ### Cold Steep
 
@@ -951,7 +989,9 @@ Throw a splash potion you brewed that carries Blindness or Darkness into water. 
 
 ## Stealth
 
-Brewing leading Stealth makes the Silent Alchemist.
+Brewing leading Stealth makes the **Silent Alchemist**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#brewing)
+
+[← Tidal Alchemist](/adapt/mutation-abilities/brewing#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Alchemist →](/adapt/mutation-abilities/brewing#swords)
 
 ### Veil Cloud
 
@@ -1002,7 +1042,9 @@ Passive: when a brew finishes in a brewing stand you placed in the dark, the ext
 
 ## Swords
 
-Brewing leading Swords makes the Bladed Alchemist.
+Brewing leading Swords makes the **Bladed Alchemist**. [Swap lead to Swords](/adapt/mutation-abilities/swords#brewing)
+
+[← Silent Alchemist](/adapt/mutation-abilities/brewing#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Alchemist →](/adapt/mutation-abilities/brewing#taming)
 
 ### Cutting Splash
 
@@ -1057,7 +1099,9 @@ Kill a mob or player with a sword in your main hand to add time to every effect 
 
 ## Taming
 
-Brewing leading Taming makes the Wild Alchemist.
+Brewing leading Taming makes the **Wild Alchemist**. [Swap lead to Taming](/adapt/mutation-abilities/taming#brewing)
+
+[← Bladed Alchemist](/adapt/mutation-abilities/brewing#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Alchemist →](/adapt/mutation-abilities/brewing#tragoul)
 
 ### Pet Tonic
 
@@ -1109,7 +1153,9 @@ Passive: when Blood Bond saves one of your pets from a killing hit, a Healing or
 
 ## TragOul
 
-Brewing leading TragOul makes the Sanguine Alchemist.
+Brewing leading TragOul makes the **Sanguine Alchemist**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#brewing)
+
+[← Wild Alchemist](/adapt/mutation-abilities/brewing#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Alchemist →](/adapt/mutation-abilities/brewing#unarmed)
 
 ### Sanguine Distill
 
@@ -1161,7 +1207,9 @@ Passive: the Regeneration, Resistance, Fire Resistance, Absorption and Night Vis
 
 ## Unarmed
 
-Brewing leading Unarmed makes the Iron-Fisted Alchemist.
+Brewing leading Unarmed makes the **Iron-Fisted Alchemist**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#brewing)
+
+[← Sanguine Alchemist](/adapt/mutation-abilities/brewing#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Timekeeper →](/adapt/mutation-abilities/chronos#agility)
 
 ### Knuckle Tonic
 
@@ -1215,5 +1263,7 @@ Drink a potion you brewed while wearing no armor at all, and its effects last lo
 An upgrade that overcharges with Brewing's Fuel takes a quarter of the potion in your Bandolier or off hand. The settings are in `adaptations/adapt/brewing/fuel.toml`.
 
 ## See also
+
+[← Blocking](/adapt/mutation-abilities/blocking) · [All mutations](/adapt/mutation-abilities) · [Chronos →](/adapt/mutation-abilities/chronos)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Brewing upgrades](/adapt/upgrades/brewing). Skill: [Brewing](/adapt/15-skill-brewing).

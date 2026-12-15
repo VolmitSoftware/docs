@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Rift"
 description: "The abilities of every mutation Rift leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Rift leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Rift is the partner, the abilities are on the lead's page.
+[← Ranged](/adapt/mutation-abilities/ranged) · [All mutations](/adapt/mutation-abilities) · [Seaborne →](/adapt/mutation-abilities/seaborne)
+
+Choose a partner below to see the three abilities you get when **Rift** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/rift/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/rift/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Rift leading Agility makes the Fleet Voidwalker.
+Rift leading Agility makes the **Fleet Voidwalker**. [Swap lead to Agility](/adapt/mutation-abilities/agility#rift)
+
+[← Iron-Fisted Marksman](/adapt/mutation-abilities/ranged#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Voidwalker →](/adapt/mutation-abilities/rift#architect)
 
 ### Running Blink
 
@@ -67,7 +71,9 @@ Passive: after Voidborn saves you from a killing hit (an ender pearl teleports y
 
 ## Architect
 
-Rift leading Architect makes the Stonewrought Voidwalker.
+Rift leading Architect makes the **Stonewrought Voidwalker**. [Swap lead to Architect](/adapt/mutation-abilities/architect#rift)
+
+[← Fleet Voidwalker](/adapt/mutation-abilities/rift#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Voidwalker →](/adapt/mutation-abilities/rift#axes)
 
 ### Landing Pad
 
@@ -118,7 +124,9 @@ Passive: when Voidborn saves you from a killing hit (an ender pearl teleports yo
 
 ## Axes
 
-Rift leading Axes makes the Cleaving Voidwalker.
+Rift leading Axes makes the **Cleaving Voidwalker**. [Swap lead to Axes](/adapt/mutation-abilities/axes#rift)
+
+[← Stonewrought Voidwalker](/adapt/mutation-abilities/rift#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Voidwalker →](/adapt/mutation-abilities/rift#blocking)
 
 ### Splitting Arrival
 
@@ -177,7 +185,9 @@ Sneak and left-click a log while holding a plain ender pearl to tag that tree wi
 
 ## Blocking
 
-Rift leading Blocking makes the Shielded Voidwalker.
+Rift leading Blocking makes the **Shielded Voidwalker**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#rift)
+
+[← Cleaving Voidwalker](/adapt/mutation-abilities/rift#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Voidwalker →](/adapt/mutation-abilities/rift#brewing)
 
 ### Blink Bulwark
 
@@ -229,7 +239,9 @@ Passive: arrows your raised shield blocks are moved into your ender chest once t
 
 ## Brewing
 
-Rift leading Brewing makes the Distilled Voidwalker.
+Rift leading Brewing makes the **Distilled Voidwalker**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#rift)
+
+[← Shielded Voidwalker](/adapt/mutation-abilities/rift#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Voidwalker →](/adapt/mutation-abilities/rift#chronos)
 
 ### Arrival Splash
 
@@ -277,7 +289,9 @@ Passive: splash and lingering potions you throw bounce off walls instead of brea
 
 ## Chronos
 
-Rift leading Chronos makes the Timeless Voidwalker.
+Rift leading Chronos makes the **Timeless Voidwalker**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#rift)
+
+[← Distilled Voidwalker](/adapt/mutation-abilities/rift#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Voidwalker →](/adapt/mutation-abilities/rift#crafting)
 
 ### Blink Wake
 
@@ -330,7 +344,9 @@ Passive: a mob you send with Ender Taglock (sneak and hit it holding an ender pe
 
 ## Crafting
 
-Rift leading Crafting makes the Forged Voidwalker.
+Rift leading Crafting makes the **Forged Voidwalker**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#rift)
+
+[← Timeless Voidwalker](/adapt/mutation-abilities/rift#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Voidwalker →](/adapt/mutation-abilities/rift#discovery)
 
 ### Void Compactor
 
@@ -381,7 +397,9 @@ Passive: when a tool, weapon or piece of armor breaks, a share of the main mater
 
 ## Discovery
 
-Rift leading Discovery makes the Wayfaring Voidwalker.
+Rift leading Discovery makes the **Wayfaring Voidwalker**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#rift)
+
+[← Forged Voidwalker](/adapt/mutation-abilities/rift#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Voidwalker →](/adapt/mutation-abilities/rift#enchanting)
 
 ### Waystones
 
@@ -430,7 +448,9 @@ Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into 
 
 ## Enchanting
 
-Rift leading Enchanting makes the Runic Voidwalker.
+Rift leading Enchanting makes the **Runic Voidwalker**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#rift)
+
+[← Wayfaring Voidwalker](/adapt/mutation-abilities/rift#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Voidwalker →](/adapt/mutation-abilities/rift#excavation)
 
 ### Lapis Rift
 
@@ -482,7 +502,9 @@ Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into 
 
 ## Excavation
 
-Rift leading Excavation makes the Earthen Voidwalker.
+Rift leading Excavation makes the **Earthen Voidwalker**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#rift)
+
+[← Runic Voidwalker](/adapt/mutation-abilities/rift#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Voidwalker →](/adapt/mutation-abilities/rift#golemancy)
 
 ### Crater Landing
 
@@ -536,7 +558,9 @@ Passive: when an ender pearl lands you on soft ground (dirt, grass, sand, gravel
 
 ## Golemancy
 
-Rift leading Golemancy makes the Clockwork Voidwalker.
+Rift leading Golemancy makes the **Clockwork Voidwalker**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#rift)
+
+[← Earthen Voidwalker](/adapt/mutation-abilities/rift#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Voidwalker →](/adapt/mutation-abilities/rift#herbalism)
 
 ### Retinue Rift
 
@@ -586,7 +610,9 @@ Sneak and right-click one of your golems with a Reliquary Portkey (Remote Access
 
 ## Herbalism
 
-Rift leading Herbalism makes the Verdant Voidwalker.
+Rift leading Herbalism makes the **Verdant Voidwalker**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#rift)
+
+[← Clockwork Voidwalker](/adapt/mutation-abilities/rift#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Voidwalker →](/adapt/mutation-abilities/rift#hunter)
 
 ### Chorus Orchard
 
@@ -641,7 +667,9 @@ Passive: when a hit would kill you and you carry no plain ender pearl, Voidborn 
 
 ## Hunter
 
-Rift leading Hunter makes the Feral Voidwalker.
+Rift leading Hunter makes the **Feral Voidwalker**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#rift)
+
+[← Verdant Voidwalker](/adapt/mutation-abilities/rift#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Voidwalker →](/adapt/mutation-abilities/rift#kinetics)
 
 ### Predator Blink
 
@@ -695,7 +723,9 @@ Passive: when Voidborn saves you from a killing hit (an ender pearl teleports yo
 
 ## Kinetics
 
-Rift leading Kinetics makes the Kinetic Voidwalker.
+Rift leading Kinetics makes the **Kinetic Voidwalker**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#rift)
+
+[← Feral Voidwalker](/adapt/mutation-abilities/rift#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Voidwalker →](/adapt/mutation-abilities/rift#nether)
 
 ### Arrival Shock
 
@@ -759,7 +789,9 @@ Passive: when you end Levitation with Voidborn (sneak while levitating) while ho
 
 ## Nether
 
-Rift leading Nether makes the Infernal Voidwalker.
+Rift leading Nether makes the **Infernal Voidwalker**. [Swap lead to Nether](/adapt/mutation-abilities/nether#rift)
+
+[← Kinetic Voidwalker](/adapt/mutation-abilities/rift#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Voidwalker →](/adapt/mutation-abilities/rift#pickaxes)
 
 ### Shortcut Through Hell
 
@@ -811,7 +843,9 @@ Passive: an ender pearl you throw that lands in lava bounces back up off the sur
 
 ## Pickaxes
 
-Rift leading Pickaxes makes the Deep Voidwalker.
+Rift leading Pickaxes makes the **Deep Voidwalker**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#rift)
+
+[← Infernal Voidwalker](/adapt/mutation-abilities/rift#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Voidwalker →](/adapt/mutation-abilities/rift#ranged)
 
 ### Burrowing Pearl
 
@@ -863,7 +897,9 @@ Passive: when Voidborn saves you from a killing hit (an ender pearl teleports yo
 
 ## Ranged
 
-Rift leading Ranged makes the Far-Sighted Voidwalker.
+Rift leading Ranged makes the **Far-Sighted Voidwalker**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#rift)
+
+[← Deep Voidwalker](/adapt/mutation-abilities/rift#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Tidal Voidwalker →](/adapt/mutation-abilities/rift#seaborne)
 
 ### Quiver Rift
 
@@ -916,7 +952,9 @@ Passive: ender pearls you throw bounce off blocks a few more times, after Phase 
 
 ## Seaborne
 
-Rift leading Seaborne makes the Tidal Voidwalker.
+Rift leading Seaborne makes the **Tidal Voidwalker**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#rift)
+
+[← Far-Sighted Voidwalker](/adapt/mutation-abilities/rift#ranged) · [All mutations](/adapt/mutation-abilities) · [Silent Voidwalker →](/adapt/mutation-abilities/rift#stealth)
 
 ### Deep Blink
 
@@ -967,7 +1005,9 @@ Passive: when you start to drown, you teleport straight up to the nearest open a
 
 ## Stealth
 
-Rift leading Stealth makes the Silent Voidwalker.
+Rift leading Stealth makes the **Silent Voidwalker**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#rift)
+
+[← Tidal Voidwalker](/adapt/mutation-abilities/rift#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Voidwalker →](/adapt/mutation-abilities/rift#swords)
 
 ### Ghost Wake
 
@@ -1019,7 +1059,9 @@ Passive: when Voidborn saves you from a killing hit (an ender pearl teleports yo
 
 ## Swords
 
-Rift leading Swords makes the Bladed Voidwalker.
+Rift leading Swords makes the **Bladed Voidwalker**. [Swap lead to Swords](/adapt/mutation-abilities/swords#rift)
+
+[← Silent Voidwalker](/adapt/mutation-abilities/rift#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Voidwalker →](/adapt/mutation-abilities/rift#taming)
 
 ### Through Cut
 
@@ -1075,7 +1117,9 @@ Passive: a mob you hit with a sword while it has Witherblade's Wither (your swor
 
 ## Taming
 
-Rift leading Taming makes the Wild Voidwalker.
+Rift leading Taming makes the **Wild Voidwalker**. [Swap lead to Taming](/adapt/mutation-abilities/taming#rift)
+
+[← Bladed Voidwalker](/adapt/mutation-abilities/rift#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Voidwalker →](/adapt/mutation-abilities/rift#tragoul)
 
 ### Pack Step
 
@@ -1126,7 +1170,9 @@ Passive: when Voidborn saves you from a killing hit (an ender pearl teleports yo
 
 ## TragOul
 
-Rift leading TragOul makes the Sanguine Voidwalker.
+Rift leading TragOul makes the **Sanguine Voidwalker**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#rift)
+
+[← Wild Voidwalker](/adapt/mutation-abilities/rift#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Voidwalker →](/adapt/mutation-abilities/rift#unarmed)
 
 ### Servant Gate
 
@@ -1177,7 +1223,9 @@ Passive: Bone Harvest globes (blood or bone globes your kills can drop, giving a
 
 ## Unarmed
 
-Rift leading Unarmed makes the Iron-Fisted Voidwalker.
+Rift leading Unarmed makes the **Iron-Fisted Voidwalker**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#rift)
+
+[← Sanguine Voidwalker](/adapt/mutation-abilities/rift#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Tidecaller →](/adapt/mutation-abilities/seaborne#agility)
 
 ### Blink Jab
 
@@ -1237,5 +1285,7 @@ An upgrade that overcharges with Rift's Fuel takes 1 ender pearl. The settings a
 | `pearls` | `1` | Ender pearls taken per use. |
 
 ## See also
+
+[← Ranged](/adapt/mutation-abilities/ranged) · [All mutations](/adapt/mutation-abilities) · [Seaborne →](/adapt/mutation-abilities/seaborne)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Rift upgrades](/adapt/upgrades/rift). Skill: [Rift](/adapt/27-skill-rift).

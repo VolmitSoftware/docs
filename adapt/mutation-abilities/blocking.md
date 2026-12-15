@@ -2,18 +2,22 @@
 title: "Mutation Abilities - Blocking"
 description: "The abilities of every mutation Blocking leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) Blocking leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When Blocking is the partner, the abilities are on the lead's page.
+[← Axes](/adapt/mutation-abilities/axes) · [All mutations](/adapt/mutation-abilities) · [Brewing →](/adapt/mutation-abilities/brewing)
+
+Choose a partner below to see the three abilities you get when **Blocking** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/blocking/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/blocking/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-Blocking leading Agility makes the Fleet Bulwark.
+Blocking leading Agility makes the **Fleet Bulwark**. [Swap lead to Agility](/adapt/mutation-abilities/agility#blocking)
+
+[← Iron-Fisted Reaver](/adapt/mutation-abilities/axes#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Bulwark →](/adapt/mutation-abilities/blocking#architect)
 
 ### Shield Hop
 
@@ -73,7 +77,9 @@ Raise your shield, face another player within reach and start sneaking to dash t
 
 ## Architect
 
-Blocking leading Architect makes the Stonewrought Bulwark.
+Blocking leading Architect makes the **Stonewrought Bulwark**. [Swap lead to Architect](/adapt/mutation-abilities/architect#blocking)
+
+[← Fleet Bulwark](/adapt/mutation-abilities/blocking#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Bulwark →](/adapt/mutation-abilities/blocking#axes)
 
 ### Field Parapet
 
@@ -128,7 +134,9 @@ Each hit your shield blocks stores a counter stack, and a parry (raising your sh
 
 ## Axes
 
-Blocking leading Axes makes the Cleaving Bulwark.
+Blocking leading Axes makes the **Cleaving Bulwark**. [Swap lead to Axes](/adapt/mutation-abilities/axes#blocking)
+
+[← Stonewrought Bulwark](/adapt/mutation-abilities/blocking#architect) · [All mutations](/adapt/mutation-abilities) · [Distilled Bulwark →](/adapt/mutation-abilities/blocking#brewing)
 
 ### Splitting Guard
 
@@ -185,7 +193,9 @@ Sneak while blocking with a shield and an axe in your main hand: every few hits 
 
 ## Brewing
 
-Blocking leading Brewing makes the Distilled Bulwark.
+Blocking leading Brewing makes the **Distilled Bulwark**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#blocking)
+
+[← Cleaving Bulwark](/adapt/mutation-abilities/blocking#axes) · [All mutations](/adapt/mutation-abilities) · [Timeless Bulwark →](/adapt/mutation-abilities/blocking#chronos)
 
 ### Splash Catch
 
@@ -236,7 +246,9 @@ Sneak while blocking with a shield near another player at low health and your sh
 
 ## Chronos
 
-Blocking leading Chronos makes the Timeless Bulwark.
+Blocking leading Chronos makes the **Timeless Bulwark**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#blocking)
+
+[← Distilled Bulwark](/adapt/mutation-abilities/blocking#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Bulwark →](/adapt/mutation-abilities/blocking#crafting)
 
 ### Held Volley
 
@@ -297,7 +309,9 @@ Sneak while blocking with a shield, and every hit from an attacker, blocked or n
 
 ## Crafting
 
-Blocking leading Crafting makes the Forged Bulwark.
+Blocking leading Crafting makes the **Forged Bulwark**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#blocking)
+
+[← Timeless Bulwark](/adapt/mutation-abilities/blocking#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Bulwark →](/adapt/mutation-abilities/blocking#discovery)
 
 ### Riveted Guard
 
@@ -347,7 +361,9 @@ Passive: each chainmail armor piece you wear cuts the durability your shield los
 
 ## Discovery
 
-Blocking leading Discovery makes the Wayfaring Bulwark.
+Blocking leading Discovery makes the **Wayfaring Bulwark**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#blocking)
+
+[← Forged Bulwark](/adapt/mutation-abilities/blocking#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Bulwark →](/adapt/mutation-abilities/blocking#enchanting)
 
 ### Known Foe
 
@@ -402,7 +418,9 @@ Sneak while blocking with a shield to raise World Armor's bonus (armor from how 
 
 ## Enchanting
 
-Blocking leading Enchanting makes the Runic Bulwark.
+Blocking leading Enchanting makes the **Runic Bulwark**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#blocking)
+
+[← Wayfaring Bulwark](/adapt/mutation-abilities/blocking#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Bulwark →](/adapt/mutation-abilities/blocking#excavation)
 
 ### Turned Enchant
 
@@ -456,7 +474,9 @@ Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield 
 
 ## Excavation
 
-Blocking leading Excavation makes the Earthen Bulwark.
+Blocking leading Excavation makes the **Earthen Bulwark**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#blocking)
+
+[← Runic Bulwark](/adapt/mutation-abilities/blocking#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Bulwark →](/adapt/mutation-abilities/blocking#golemancy)
 
 ### Earthen Rampart
 
@@ -509,7 +529,9 @@ Parry a hit (raise your shield just before it lands, facing the attacker) while 
 
 ## Golemancy
 
-Blocking leading Golemancy makes the Clockwork Bulwark.
+Blocking leading Golemancy makes the **Clockwork Bulwark**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#blocking)
+
+[← Earthen Bulwark](/adapt/mutation-abilities/blocking#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Bulwark →](/adapt/mutation-abilities/blocking#herbalism)
 
 ### Iron Counter
 
@@ -563,7 +585,9 @@ Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield 
 
 ## Herbalism
 
-Blocking leading Herbalism makes the Verdant Bulwark.
+Blocking leading Herbalism makes the **Verdant Bulwark**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#blocking)
+
+[← Clockwork Bulwark](/adapt/mutation-abilities/blocking#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Bulwark →](/adapt/mutation-abilities/blocking#hunter)
 
 ### Hive Guard
 
@@ -622,7 +646,9 @@ Sneak while blocking with a shield near another player at low health and your sh
 
 ## Hunter
 
-Blocking leading Hunter makes the Feral Bulwark.
+Blocking leading Hunter makes the **Feral Bulwark**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#blocking)
+
+[← Verdant Bulwark](/adapt/mutation-abilities/blocking#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Bulwark →](/adapt/mutation-abilities/blocking#kinetics)
 
 ### Guarded Instinct
 
@@ -677,7 +703,9 @@ Sneak while blocking with a shield for a moment, and mobs chasing you that are n
 
 ## Kinetics
 
-Blocking leading Kinetics makes the Kinetic Bulwark.
+Blocking leading Kinetics makes the **Kinetic Bulwark**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#blocking)
+
+[← Feral Bulwark](/adapt/mutation-abilities/blocking#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Bulwark →](/adapt/mutation-abilities/blocking#nether)
 
 ### Spring Shield
 
@@ -732,7 +760,9 @@ Passive: while your shield is raised, part of the fall damage another player nea
 
 ## Nether
 
-Blocking leading Nether makes the Infernal Bulwark.
+Blocking leading Nether makes the **Infernal Bulwark**. [Swap lead to Nether](/adapt/mutation-abilities/nether#blocking)
+
+[← Kinetic Bulwark](/adapt/mutation-abilities/blocking#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Bulwark →](/adapt/mutation-abilities/blocking#pickaxes)
 
 ### Ember Guard
 
@@ -784,7 +814,9 @@ Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield 
 
 ## Pickaxes
 
-Blocking leading Pickaxes makes the Deep Bulwark.
+Blocking leading Pickaxes makes the **Deep Bulwark**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#blocking)
+
+[← Infernal Bulwark](/adapt/mutation-abilities/blocking#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Bulwark →](/adapt/mutation-abilities/blocking#ranged)
 
 ### Cobble Patch
 
@@ -837,7 +869,9 @@ Block a melee hit with your shield while standing on stone, cobblestone, deepsla
 
 ## Ranged
 
-Blocking leading Ranged makes the Far-Sighted Bulwark.
+Blocking leading Ranged makes the **Far-Sighted Bulwark**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#blocking)
+
+[← Deep Bulwark](/adapt/mutation-abilities/blocking#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Bulwark →](/adapt/mutation-abilities/blocking#rift)
 
 ### Caught Volley
 
@@ -891,7 +925,9 @@ Passive: while your shield is raised, shots that mobs fire at you show their pat
 
 ## Rift
 
-Blocking leading Rift makes the Rifted Bulwark.
+Blocking leading Rift makes the **Rifted Bulwark**. [Swap lead to Rift](/adapt/mutation-abilities/rift#blocking)
+
+[← Far-Sighted Bulwark](/adapt/mutation-abilities/blocking#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Bulwark →](/adapt/mutation-abilities/blocking#seaborne)
 
 ### Rift Parry
 
@@ -940,7 +976,9 @@ Passive: when damage would kill you while your shield is raised, the shield take
 
 ## Seaborne
 
-Blocking leading Seaborne makes the Tidal Bulwark.
+Blocking leading Seaborne makes the **Tidal Bulwark**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#blocking)
+
+[← Rifted Bulwark](/adapt/mutation-abilities/blocking#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Bulwark →](/adapt/mutation-abilities/blocking#stealth)
 
 ### Breakwater
 
@@ -993,7 +1031,9 @@ Passive: while you are in water or rain, each hit you block that wears your shie
 
 ## Stealth
 
-Blocking leading Stealth makes the Silent Bulwark.
+Blocking leading Stealth makes the **Silent Bulwark**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#blocking)
+
+[← Tidal Bulwark](/adapt/mutation-abilities/blocking#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Bulwark →](/adapt/mutation-abilities/blocking#swords)
 
 ### Hunkered Down
 
@@ -1049,7 +1089,9 @@ Passive: while your shield is raised, you gain absorption (extra hearts that soa
 
 ## Swords
 
-Blocking leading Swords makes the Bladed Bulwark.
+Blocking leading Swords makes the **Bladed Bulwark**. [Swap lead to Swords](/adapt/mutation-abilities/swords#blocking)
+
+[← Silent Bulwark](/adapt/mutation-abilities/blocking#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Bulwark →](/adapt/mutation-abilities/blocking#taming)
 
 ### Parry Cut
 
@@ -1107,7 +1149,9 @@ Passive: each sword hit you land adds a flow stack, which raises your attack spe
 
 ## Taming
 
-Blocking leading Taming makes the Wild Bulwark.
+Blocking leading Taming makes the **Wild Bulwark**. [Swap lead to Taming](/adapt/mutation-abilities/taming#blocking)
+
+[← Bladed Bulwark](/adapt/mutation-abilities/blocking#swords) · [All mutations](/adapt/mutation-abilities) · [Sanguine Bulwark →](/adapt/mutation-abilities/blocking#tragoul)
 
 ### Shieldbearer's Pack
 
@@ -1162,7 +1206,9 @@ Each hit your shield blocks stores a counter stack, and a parry (raising your sh
 
 ## TragOul
 
-Blocking leading TragOul makes the Sanguine Bulwark.
+Blocking leading TragOul makes the **Sanguine Bulwark**. [Swap lead to TragOul](/adapt/mutation-abilities/tragoul#blocking)
+
+[← Wild Bulwark](/adapt/mutation-abilities/blocking#taming) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Bulwark →](/adapt/mutation-abilities/blocking#unarmed)
 
 ### Leeching Guard
 
@@ -1219,7 +1265,9 @@ Parry a hit or shot from a mob at low health (raise your shield just before it l
 
 ## Unarmed
 
-Blocking leading Unarmed makes the Iron-Fisted Bulwark.
+Blocking leading Unarmed makes the **Iron-Fisted Bulwark**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#blocking)
+
+[← Sanguine Bulwark](/adapt/mutation-abilities/blocking#tragoul) · [All mutations](/adapt/mutation-abilities) · [Fleet Alchemist →](/adapt/mutation-abilities/brewing#agility)
 
 ### Catch and Throw
 
@@ -1285,5 +1333,7 @@ An upgrade that overcharges with Blocking's Fuel takes 10 shield durability. The
 | `durability` | `10` | Durability taken from the shield. |
 
 ## See also
+
+[← Axes](/adapt/mutation-abilities/axes) · [All mutations](/adapt/mutation-abilities) · [Brewing →](/adapt/mutation-abilities/brewing)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [Blocking upgrades](/adapt/upgrades/blocking). Skill: [Blocking](/adapt/14-skill-blocking).

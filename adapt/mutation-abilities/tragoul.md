@@ -2,18 +2,22 @@
 title: "Mutation Abilities - TragOul"
 description: "The abilities of every mutation TragOul leads"
 published: true
-date: 2026-12-15T17:31:37.355Z
+date: 2026-12-15T18:53:11.109Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
 ---
-These are the abilities of every [mutation](/adapt/35-mutations) TragOul leads, by partner. Each mutation has three abilities, in its first, second and third slot, and each has 3 levels. When TragOul is the partner, the abilities are on the lead's page.
+[← Taming](/adapt/mutation-abilities/taming) · [All mutations](/adapt/mutation-abilities) · [Unarmed →](/adapt/mutation-abilities/unarmed)
+
+Choose a partner below to see the three abilities you get when **TragOul** leads a [mutation](/adapt/35-mutations). The arrows move between pairs.
 
 Each ability's settings are in `adaptations/adapt/mutated/tragoul/adapt/<partner>/signature/<slot>.toml`, for example `adaptations/adapt/mutated/tragoul/adapt/agility/signature/first.toml`. Set `enabled = false` in one to turn that ability off. A default of three numbers gives levels 1, 2 and 3.
 
 ## Agility
 
-TragOul leading Agility makes the Fleet Bloodbinder.
+TragOul leading Agility makes the **Fleet Bloodbinder**. [Swap lead to Agility](/adapt/mutation-abilities/agility#tragoul)
+
+[← Iron-Fisted Packmaster](/adapt/mutation-abilities/taming#unarmed) · [All mutations](/adapt/mutation-abilities) · [Stonewrought Bloodbinder →](/adapt/mutation-abilities/tragoul#architect)
 
 ### Flight Response
 
@@ -76,7 +80,9 @@ Passive: each time a mob or player hits you, Crimson Tide's thorns damage also t
 
 ## Architect
 
-TragOul leading Architect makes the Stonewrought Bloodbinder.
+TragOul leading Architect makes the **Stonewrought Bloodbinder**. [Swap lead to Architect](/adapt/mutation-abilities/architect#tragoul)
+
+[← Fleet Bloodbinder](/adapt/mutation-abilities/tragoul#agility) · [All mutations](/adapt/mutation-abilities) · [Cleaving Bloodbinder →](/adapt/mutation-abilities/tragoul#axes)
 
 ### Bone Bulwark
 
@@ -131,7 +137,9 @@ Sneak and right-click with bones to raise a skeletal servant while you stand on 
 
 ## Axes
 
-TragOul leading Axes makes the Cleaving Bloodbinder.
+TragOul leading Axes makes the **Cleaving Bloodbinder**. [Swap lead to Axes](/adapt/mutation-abilities/axes#tragoul)
+
+[← Stonewrought Bloodbinder](/adapt/mutation-abilities/tragoul#architect) · [All mutations](/adapt/mutation-abilities) · [Shielded Bloodbinder →](/adapt/mutation-abilities/tragoul#blocking)
 
 ### Splintered Bones
 
@@ -196,7 +204,9 @@ Passive: after Deathless saves you from a killing blow (leaving you at half a he
 
 ## Blocking
 
-TragOul leading Blocking makes the Shielded Bloodbinder.
+TragOul leading Blocking makes the **Shielded Bloodbinder**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#tragoul)
+
+[← Cleaving Bloodbinder](/adapt/mutation-abilities/tragoul#axes) · [All mutations](/adapt/mutation-abilities) · [Distilled Bloodbinder →](/adapt/mutation-abilities/tragoul#brewing)
 
 ### Spiked Rim
 
@@ -249,7 +259,9 @@ Passive: when your shield blocks a hit, a share of the blocked damage counts tow
 
 ## Brewing
 
-TragOul leading Brewing makes the Distilled Bloodbinder.
+TragOul leading Brewing makes the **Distilled Bloodbinder**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#tragoul)
+
+[← Shielded Bloodbinder](/adapt/mutation-abilities/tragoul#blocking) · [All mutations](/adapt/mutation-abilities) · [Timeless Bloodbinder →](/adapt/mutation-abilities/tragoul#chronos)
 
 ### Plague Vintner
 
@@ -303,7 +315,9 @@ Passive: when you walk over a Bone Harvest globe (a blood or bone orb your kills
 
 ## Chronos
 
-TragOul leading Chronos makes the Timeless Bloodbinder.
+TragOul leading Chronos makes the **Timeless Bloodbinder**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#tragoul)
+
+[← Distilled Bloodbinder](/adapt/mutation-abilities/tragoul#brewing) · [All mutations](/adapt/mutation-abilities) · [Forged Bloodbinder →](/adapt/mutation-abilities/tragoul#crafting)
 
 ### Stolen Seconds
 
@@ -358,7 +372,9 @@ Passive: a mob or player that hits you attacks more slowly for a few seconds. A 
 
 ## Crafting
 
-TragOul leading Crafting makes the Forged Bloodbinder.
+TragOul leading Crafting makes the **Forged Bloodbinder**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#tragoul)
+
+[← Timeless Bloodbinder](/adapt/mutation-abilities/tragoul#chronos) · [All mutations](/adapt/mutation-abilities) · [Wayfaring Bloodbinder →](/adapt/mutation-abilities/tragoul#discovery)
 
 ### Scrap Lance
 
@@ -412,7 +428,9 @@ Sneak and right-click with bones to raise a skeletal servant while you hold a wi
 
 ## Discovery
 
-TragOul leading Discovery makes the Wayfaring Bloodbinder.
+TragOul leading Discovery makes the **Wayfaring Bloodbinder**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#tragoul)
+
+[← Forged Bloodbinder](/adapt/mutation-abilities/tragoul#crafting) · [All mutations](/adapt/mutation-abilities) · [Runic Bloodbinder →](/adapt/mutation-abilities/tragoul#enchanting)
 
 ### Grave Reading
 
@@ -467,7 +485,9 @@ Passive: each Bone Harvest bone globe (a white orb your kills can drop) you pick
 
 ## Enchanting
 
-TragOul leading Enchanting makes the Runic Bloodbinder.
+TragOul leading Enchanting makes the **Runic Bloodbinder**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#tragoul)
+
+[← Wayfaring Bloodbinder](/adapt/mutation-abilities/tragoul#discovery) · [All mutations](/adapt/mutation-abilities) · [Earthen Bloodbinder →](/adapt/mutation-abilities/tragoul#excavation)
 
 ### Cursed Communion
 
@@ -518,7 +538,9 @@ Sneak and right-click with bones to raise a skeletal servant while you hold an e
 
 ## Excavation
 
-TragOul leading Excavation makes the Earthen Bloodbinder.
+TragOul leading Excavation makes the **Earthen Bloodbinder**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#tragoul)
+
+[← Runic Bloodbinder](/adapt/mutation-abilities/tragoul#enchanting) · [All mutations](/adapt/mutation-abilities) · [Clockwork Bloodbinder →](/adapt/mutation-abilities/tragoul#golemancy)
 
 ### Shallow Grave
 
@@ -570,7 +592,9 @@ Passive: while you stand on soul sand or soul soil, damage you deal heals you fo
 
 ## Golemancy
 
-TragOul leading Golemancy makes the Clockwork Bloodbinder.
+TragOul leading Golemancy makes the **Clockwork Bloodbinder**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#tragoul)
+
+[← Earthen Bloodbinder](/adapt/mutation-abilities/tragoul#excavation) · [All mutations](/adapt/mutation-abilities) · [Verdant Bloodbinder →](/adapt/mutation-abilities/tragoul#herbalism)
 
 ### Blood Mortar
 
@@ -623,7 +647,9 @@ Sneak and right-click with bones to raise a skeletal servant while you hold the 
 
 ## Herbalism
 
-TragOul leading Herbalism makes the Verdant Bloodbinder.
+TragOul leading Herbalism makes the **Verdant Bloodbinder**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#tragoul)
+
+[← Clockwork Bloodbinder](/adapt/mutation-abilities/tragoul#golemancy) · [All mutations](/adapt/mutation-abilities) · [Feral Bloodbinder →](/adapt/mutation-abilities/tragoul#hunter)
 
 ### Fertile Death
 
@@ -677,7 +703,9 @@ Passive: while you stand in a crop or a sweet berry bush, a mob or player that h
 
 ## Hunter
 
-TragOul leading Hunter makes the Feral Bloodbinder.
+TragOul leading Hunter makes the **Feral Bloodbinder**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#tragoul)
+
+[← Verdant Bloodbinder](/adapt/mutation-abilities/tragoul#herbalism) · [All mutations](/adapt/mutation-abilities) · [Kinetic Bloodbinder →](/adapt/mutation-abilities/tragoul#kinetics)
 
 ### Tracking Lance
 
@@ -732,7 +760,9 @@ Passive: a mob that hits you is marked with a blood trail only you see, like the
 
 ## Kinetics
 
-TragOul leading Kinetics makes the Kinetic Bloodbinder.
+TragOul leading Kinetics makes the **Kinetic Bloodbinder**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#tragoul)
+
+[← Feral Bloodbinder](/adapt/mutation-abilities/tragoul#hunter) · [All mutations](/adapt/mutation-abilities) · [Infernal Bloodbinder →](/adapt/mutation-abilities/tragoul#nether)
 
 ### Pain Ballast
 
@@ -791,7 +821,9 @@ Sneak and right-click with bones while falling to raise a skeletal servant on th
 
 ## Nether
 
-TragOul leading Nether makes the Infernal Bloodbinder.
+TragOul leading Nether makes the **Infernal Bloodbinder**. [Swap lead to Nether](/adapt/mutation-abilities/nether#tragoul)
+
+[← Kinetic Bloodbinder](/adapt/mutation-abilities/tragoul#kinetics) · [All mutations](/adapt/mutation-abilities) · [Deep Bloodbinder →](/adapt/mutation-abilities/tragoul#pickaxes)
 
 ### Wither Blood
 
@@ -850,7 +882,9 @@ Passive: when a mob or player that is on fire hits you, Crimson Tide's drain (he
 
 ## Pickaxes
 
-TragOul leading Pickaxes makes the Deep Bloodbinder.
+TragOul leading Pickaxes makes the **Deep Bloodbinder**. [Swap lead to Pickaxes](/adapt/mutation-abilities/pickaxe#tragoul)
+
+[← Infernal Bloodbinder](/adapt/mutation-abilities/tragoul#nether) · [All mutations](/adapt/mutation-abilities) · [Far-Sighted Bloodbinder →](/adapt/mutation-abilities/tragoul#ranged)
 
 ### Bone Diggers
 
@@ -902,7 +936,9 @@ Passive: when Deathless saves you from a killing blow (leaving you at half a hea
 
 ## Ranged
 
-TragOul leading Ranged makes the Far-Sighted Bloodbinder.
+TragOul leading Ranged makes the **Far-Sighted Bloodbinder**. [Swap lead to Ranged](/adapt/mutation-abilities/ranged#tragoul)
+
+[← Deep Bloodbinder](/adapt/mutation-abilities/tragoul#pickaxes) · [All mutations](/adapt/mutation-abilities) · [Rifted Bloodbinder →](/adapt/mutation-abilities/tragoul#rift)
 
 ### Corpse Archer
 
@@ -956,7 +992,9 @@ Passive: when a projectile hits you, its shooter takes an extra share of Crimson
 
 ## Rift
 
-TragOul leading Rift makes the Rifted Bloodbinder.
+TragOul leading Rift makes the **Rifted Bloodbinder**. [Swap lead to Rift](/adapt/mutation-abilities/rift#tragoul)
+
+[← Far-Sighted Bloodbinder](/adapt/mutation-abilities/tragoul#ranged) · [All mutations](/adapt/mutation-abilities) · [Tidal Bloodbinder →](/adapt/mutation-abilities/tragoul#seaborne)
 
 ### Void Rites
 
@@ -1007,7 +1045,9 @@ Passive: Crimson Tide's drain takes health from whoever hurts you and gives it t
 
 ## Seaborne
 
-TragOul leading Seaborne makes the Tidal Bloodbinder.
+TragOul leading Seaborne makes the **Tidal Bloodbinder**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#tragoul)
+
+[← Rifted Bloodbinder](/adapt/mutation-abilities/tragoul#rift) · [All mutations](/adapt/mutation-abilities) · [Silent Bloodbinder →](/adapt/mutation-abilities/tragoul#stealth)
 
 ### Drowned Rites
 
@@ -1063,7 +1103,9 @@ Passive: while you are in water or rain, health Crimson Tide drains from an atta
 
 ## Stealth
 
-TragOul leading Stealth makes the Silent Bloodbinder.
+TragOul leading Stealth makes the **Silent Bloodbinder**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#tragoul)
+
+[← Tidal Bloodbinder](/adapt/mutation-abilities/tragoul#seaborne) · [All mutations](/adapt/mutation-abilities) · [Bladed Bloodbinder →](/adapt/mutation-abilities/tragoul#swords)
 
 ### False Corpse
 
@@ -1117,7 +1159,9 @@ Passive: each mob you kill leaves a small smoke cloud on its body for a few seco
 
 ## Swords
 
-TragOul leading Swords makes the Bladed Bloodbinder.
+TragOul leading Swords makes the **Bladed Bloodbinder**. [Swap lead to Swords](/adapt/mutation-abilities/swords#tragoul)
+
+[← Silent Bloodbinder](/adapt/mutation-abilities/tragoul#stealth) · [All mutations](/adapt/mutation-abilities) · [Wild Bloodbinder →](/adapt/mutation-abilities/tragoul#taming)
 
 ### Blood Lance
 
@@ -1169,7 +1213,9 @@ Passive: when Globe of Pain splits one of your sword hits onto nearby mobs (each
 
 ## Taming
 
-TragOul leading Taming makes the Wild Bloodbinder.
+TragOul leading Taming makes the **Wild Bloodbinder**. [Swap lead to Taming](/adapt/mutation-abilities/taming#tragoul)
+
+[← Bladed Bloodbinder](/adapt/mutation-abilities/tragoul#swords) · [All mutations](/adapt/mutation-abilities) · [Iron-Fisted Bloodbinder →](/adapt/mutation-abilities/tragoul#unarmed)
 
 ### Shared Siphon
 
@@ -1223,7 +1269,9 @@ Passive: when you hit a target in melee, up to a few mobs your pets bit in the l
 
 ## Unarmed
 
-TragOul leading Unarmed makes the Iron-Fisted Bloodbinder.
+TragOul leading Unarmed makes the **Iron-Fisted Bloodbinder**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#tragoul)
+
+[← Wild Bloodbinder](/adapt/mutation-abilities/tragoul#taming) · [All mutations](/adapt/mutation-abilities) · [Fleet Brawler →](/adapt/mutation-abilities/unarmed#agility)
 
 ### Blood Knuckles
 
@@ -1287,5 +1335,7 @@ An upgrade that overcharges with TragOul's Fuel takes 1 heart of your own health
 | `health` | `2` | Health taken per use. |
 
 ## See also
+
+[← Taming](/adapt/mutation-abilities/taming) · [All mutations](/adapt/mutation-abilities) · [Unarmed →](/adapt/mutation-abilities/unarmed)
 
 Mutations: [Mutations](/adapt/35-mutations). Upgrades: [TragOul upgrades](/adapt/upgrades/tragoul). Skill: [TragOul](/adapt/32-skill-tragoul).
