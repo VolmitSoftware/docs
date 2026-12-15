@@ -2,7 +2,7 @@
 title: "Skill - Chronos"
 description: "Chronos XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-15T05:59:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -21,11 +21,11 @@ Every adaptation has an Enabled control in its level screen. These controls chan
 | Instant Recall (`chronos-instant-recall`) | `clock-click`: Clock-click trigger; `sprint-click`: Sprint-click trigger; `sneak-trigger`: Sneak trigger; `double-jump`: Double-jump trigger; `left-click`: Left clicks; `right-click`: Right clicks; `air-clicks`: Air clicks; `block-clicks`: Block clicks; `clock-sounds`: Clock sounds; `sneak-sprint`: Sneak also requires sprint; `sneak-clock`: Sneak also requires held clock; `jump-sprint`: Double-jump also requires sprint; `jump-clock`: Double-jump also requires held clock |
 | Overtime (`chronos-overtime`) | `shorten-harmful`: Shorten harmful effects; `speed`: Speed; `jump-boost`: Jump Boost; `regeneration`: Regeneration; `resistance`: Resistance; `fire-resistance`: Fire Resistance; `water-breathing`: Water Breathing; `invisibility`: Invisibility; `night-vision`: Night Vision; `health-boost`: Health Boost; `absorption`: Absorption; `saturation`: Saturation; `luck`: Luck; `slow-falling`: Slow Falling; `dolphins-grace`: Dolphins Grace; `hero-of-the-village`: Hero Of The Village; `haste`: Haste; `strength`: Strength |
 | Pocket Watch (`chronos-pocket-watch`) | `require-sneak`: Hold sneak while falling |
-| Rewind (`chronos-rewind`) | `clock-sounds`: Clock sounds; `require-clock`: Clock |
+| Rewind (`chronos-rewind`) | `rescue` sets the health threshold to 25% (default), 50% or manual only. `clock-sounds` controls sound and `require-clock` requires a clock for the manual gesture. |
 | Stasis Field (`chronos-stasis-field`) | `clock-sounds`: Clock sounds; `offhand-shard`: Require shard in offhand |
-| Temporal Echo (`chronos-temporal-echo`) | `arrow`: Arrow; `snowball`: Snowball; `egg`: Egg; `ender-pearl`: Ender Pearl |
+| Temporal Echo (`chronos-temporal-echo`) | `melee` enables the shade and target return. `arrow`, `snowball`, `egg` and `ender-pearl` control projectile echoes separately. |
 | Time Bomb (`chronos-time-bomb`) | `clock-sounds`: Clock sounds; `private-visuals`: Owner-only field visuals |
-| Time in a Bottle (`chronos-time-bottle`) | `clock-sounds`: Clock sounds; `trees`: Sapling tree generation; `furnaces`: Furnace targets; `brewing`: Brewing targets; `campfires`: Campfire targets; `growth`: Growth targets; `animals`: Animal aging targets |
+| Time in a Bottle (`chronos-time-bottle`) | `extension` sets the most extra time to buy per field. `clock-sounds` controls sound. `trees`, `furnaces`, `brewing`, `campfires`, `growth` and `animals` select targets. |
 
 Trigger options can restrict the server’s enabled inputs and add sprint or held-clock requirements. An eligible Manual Blink owns the double-jump gesture ahead of Instant Recall, including during its cooldown; Recall’s other enabled inputs remain available. Clock sounds remain subject to the server sound gate. Borrowed Time always repays existing damage debt. Pocket Watch’s automatic falling mode still requires any server-required clock and shares its existing airtime budget. Changing Pocket Watch preferences ends its own current slow-fall pulse while preserving unrelated potion effects and the spent airtime budget. Time Bomb presentation choices are captured for each deployed field and never alter its mechanics. Overtime’s individual effect toggles only filter its supported beneficial effects, and harmful shortening still requires maximum level.
 
@@ -41,6 +41,8 @@ Toggle defaults preserve the standard behavior. Size and rate presets default to
 </div>
 
 5 levels · 6 knowledge
+
+Carry a charged bottle in your inventory to pay for Instant Recall. You can also set **Extension** to buy extra time for Stasis Field and Time Bomb. Choose a limit of one to four extra seconds. The total prices are 12, 36, 84 and 180 stored seconds respectively. Each cast buys the longest extension you can afford within that limit. The default is off.
 
 Shapeless recipe `chronos-time-bottle` is `CLOCK` + `POTION` + `GLASS_BOTTLE`, and the potion must be `SWIFTNESS`. The first carried bottle that is not full charges; with `chargeAllCarriedBottles` every carried bottle charges. Right-click spends stored time on furnaces, smokers, blast furnaces, brewing stands, campfires, growable blocks, or Ageable entities. Furnaces and brewing stands need container access. Campfires and growables need block-place permission. A sapling generates a tree only when nothing protects the space that tree would fill. Blocks in the server's [`blacklistedGrowables`](/adapt/01-installation-configuration#growth-blacklist) list are not grown, and the bottle spends no stored time on them.
 
@@ -169,15 +171,13 @@ Melee hits apply stacking slowness, and the stack threshold roots a mob. A playe
 
 5 levels · 3 knowledge
 
-A clock click rewinds position, health, and hunger. Inventory is not restored. Recalling out of a Time Bomb restores the flight permissions you had before the freeze. Sprint-click, one sneak press, and a double-tap jump are additional triggers and are off by default.
+Press Recall or click with a clock to rewind your position, health and hunger. Your inventory stays as it is. The clock is reusable. You pay 12 stored seconds from carried Time in a Bottle items for each started second you travel back. Level 1 reaches five seconds into the past. Level 5 reaches fifteen seconds and costs up to three minutes of stored time. The charge is taken when Recall starts, even if you are interrupted afterward.
+
+Recalling out of a Time Bomb restores your flight permissions. The server can also enable sprint-click, one sneak press or a double-tap jump. All three are off by default.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
 | `playClockSounds` | `true` | Plays the recall sounds. |
-| `consumeClock` | `true` | Takes one clock from the casting hand when a recall starts. |
-| `healthCostFraction` | `0.5` | Fraction of current health lost on a completed recall. Health is floored at 1.0, so it is never lethal. |
-| `showRewindTraceParticles` | `true` | Draws the trace along the rewind path. |
-| `rewindTracePoints` | `18` | Points sampled along the rewind path for the trace. |
 | `rewindAnimationDurationMillis` | `1000` | Target length of the rewind animation in milliseconds. |
 | `rewindAnimationTicks` | `18` | Fallback tick count used only when the duration value is invalid. |
 | `rewindUseTemporarySpectator` | `true` | Puts the player in spectator during the animation so the camera passes through blocks. |
@@ -197,9 +197,8 @@ A clock click rewinds position, health, and hunger. Inventory is not restored. R
 | `enableDoubleJumpTrigger` | `false` | Enables double-tap jump as an activation. |
 | `doubleJumpRequiresSprint` | `false` | Requires sprinting for the double-jump trigger. |
 | `doubleJumpRequiresClockInHand` | `true` | Requires a clock in either hand for the double-jump trigger. |
-| `baseRewindSeconds` | `3.5` | Seconds rewound at level 0. |
-| `rewindSecondsPerLevel` | `0.35` | Extra seconds rewound per level. |
-| `maxRewindSeconds` | `5` | Hard cap on rewind seconds. |
+| `initialHistorySeconds` | `5` | Seconds of history available at level 1. |
+| `extraHistorySeconds` | `2.5` | Additional seconds per level, capped at 15 seconds of total history. |
 | `cooldownPaddingSeconds` | `1` | Seconds added on top of the rewind window to form the cooldown. |
 | `snapshotIntervalMillis` | `50` | Milliseconds between position snapshots. |
 | `historyPaddingSeconds` | `2` | Extra seconds of snapshot history kept beyond the max rewind window. |
@@ -293,10 +292,15 @@ Enemies in the field take 25% more damage from every source, and keep the bonus 
 
 5 levels · 5 knowledge
 
-A fired projectile is replayed after a delay at a reduced velocity.
+After a melee hit, a shade swings the same item five ticks later for 45% of the original damage before defenses. Both you and the target must stay within five blocks of where you struck, with a clear line of sight between you.
+
+To pull a target back instead, sneak and land a melee hit with a clock in your off hand. Two seconds later the target returns to the impact spot if it moved at least half a block, the spot is safe and both of you are still within 12 blocks. This leaves damage intact. Mounted targets and targets carrying passengers are ineligible.
+
+Arrows, snowballs, eggs and ender pearls echo once after a delay at reduced velocity.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
+| `meleeShare` | `0.45` | Fraction of melee damage the shade repeats before defenses. |
 | `echoDelayTicksBase` | `18` | Ticks between the original shot and the echo at level 0. |
 | `echoDelayTicksFactor` | `10` | Tick adjustment applied per level to the echo delay. |
 | `echoVelocityFactorBase` | `0.45` | Fraction of the original velocity the echo starts with at level 0. |
@@ -354,7 +358,9 @@ Enemies in the bubble, other players included where PvP is allowed, take 25% mor
 
 5 levels · 5 knowledge, then 6 per level
 
-Sneak and press swap-hands (F by default) to mark position, health, and hunger. Sneak and press it again inside the window to return to that mark.
+Rewind can rescue you when a nonlethal hit drops your health from above 25% to that threshold or lower. Change **Rescue** to 50% for an earlier return or choose manual only. A rescue uses an unexpired mark with more health, or up to three seconds of recent history if it can restore health. Hourglass Guard handles lethal hits.
+
+On Paper, sneak and press swap hands (F by default) to mark your position, health and hunger. Repeat within ten seconds to return. On servers with Adapt movement prediction, one press retraces your recent path. A completed rewind costs six food points by default.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -366,8 +372,8 @@ Sneak and press swap-hands (F by default) to mark position, health, and hunger. 
 | `minimumCooldownMillis` | `15000` | Floor on the cooldown regardless of level. |
 | `xpOnRewind` | `18` | XP per completed rewind at level 0. |
 | `xpPerLevel` | `3` | Extra XP per rewind per level. |
-| `historyMillis` | `10000` | On modded servers: how far back a rewind runs, in milliseconds. |
-| `traceSampleMillis` | `100` | On modded servers: how often the path is recorded, in milliseconds. Lower follows it more closely. |
+| `historyMillis` | `3000` | Rolling history in milliseconds for a rescue or a traced return, capped at three seconds. |
+| `traceSampleMillis` | `100` | Milliseconds between samples of your path. |
 | `traceTicks` | `24` | On modded servers: how long the run back takes, in ticks. |
 | `backstepWindowMillis` | `3000` | Backstep Mastery: milliseconds after a rewind in which another press goes back where you were. |
 | `traceProtectionTicks` | `10` | On modded servers: ticks after the run back during which the player takes no damage and is not targeted. |

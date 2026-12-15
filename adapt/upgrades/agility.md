@@ -2,7 +2,7 @@
 title: "Upgrades - Agility"
 description: "Agility upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-15T05:59:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -61,7 +61,9 @@ Personal controls: Slide control (Tap sneak/Hold sneak). With Hold sneak, releas
 
 Leaving the ground gives you 1, 2 or 2 mid-air charges at levels 1, 2 and 3. A wall jump, a mid-air high jump, an air dash or a grapple spends one, and latching onto a wall gives one back, at most 3 times before you land again. Landing clears the charges.
 
-Holding sneak in mid-air next to a wall latches you to it; releasing sneak while latched jumps off upward at 0.8, 0.9 or 1.0 blocks per tick at levels 1, 2 and 3. Pressing sneak in mid-air away from a wall launches a high jump that rises 2.6, 3.2 or 3.8 blocks and resets your fall distance. Holding sneak on the ground and jumping reaches the same height. Left-clicking air dashes where you look at 1.05, 1.2 or 1.35 blocks per tick with a small upward lift; each dash costs 1.5 hunger and saturation and needs food in your bar.
+Hold sneak in midair beside a wall to latch onto it. Release sneak to jump off at 0.8, 0.9 or 1.0 blocks per tick at levels 1, 2 and 3. Away from a wall, press sneak in midair to jump again. This second jump keeps your horizontal momentum, resets your fall distance and lifts you 2.6, 3.2 or 3.8 blocks. Hold sneak on the ground and jump to reach the same height.
+
+Left-click air to dash where you look at 1.05, 1.2 or 1.35 blocks per tick with a small upward lift. Each dash costs 1.5 hunger and saturation and needs food in your bar.
 
 From level 1 you can craft a Grappling Line from a fishing rod, a string and an iron ingot. Right-click a block in sight within 16, 24 or 32 blocks to hook it and be reeled toward it along a slight arc; right-click again to let go and keep your momentum. The reel ends when you reach the hook, or after at most 3 seconds. Each grapple costs 1 durability and a mid-air charge; a grapple from the ground leaves your next airtime one charge short. The line never hooks through a block, past another player or onto a block in a claim you may not use. Fall distance is cleared while the line pulls you. The line does nothing for anyone without Skyrunner.
 

@@ -2,7 +2,7 @@
 title: "Progression and costs"
 description: "Adaptation prices, knowledge per level, power, and time-to-level estimates"
 published: true
-date: 2026-11-28T00:00:00.000Z
+date: 2026-12-15T05:57:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-23T00:00:00.000Z
@@ -247,9 +247,9 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Accelerate | Time speeds up around you, growing nearby crops and fast-forwarding furnaces and brewing stands. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Borrowed Time | Part of incoming damage is deferred and drained back once per second. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Overtime | Beneficial potion effects on you last longer. At max level, harmful effects last half as long. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
-| Temporal Echo | Arrows, snowballs, eggs and ender pearls replay once after a short delay at reduced strength. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
-| Instant Recall | Rewind to a recent moment with health and hunger restored. Costs the clock and part of your remaining health, but never kills you. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
-| Rewind | Mark a moment, then snap back to it with health and hunger restored. Each rewind costs hunger. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
+| Temporal Echo | A shade repeats your melee strike at reduced strength or echoes an arrow, snowball, egg or pearl. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
+| Instant Recall | Rewind to a recent moment with health and hunger restored. Each second rewound costs 12 seconds from carried bottles, up to 15 seconds back for 3 minutes. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
+| Rewind | Mark a moment for a rescue. If a hit drops you to your health threshold, return to the mark or rewind up to three seconds. Costs hunger. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 | Stasis Field | A stasis bubble that freezes projectiles in midair and locks down mobs inside. Consumes the shard. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 | Time Bomb | A crafted chrono bomb that creates a temporal field, slowing entities and freezing projectiles. It slows you too while you stand in it. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |
 | Time in a Bottle | A bottle that stores time and spends it to speed up timed blocks, growing plants and young animals. Craft it from a clock, any Swiftness potion and a glass bottle. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |

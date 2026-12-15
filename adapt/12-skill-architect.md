@@ -2,7 +2,7 @@
 title: "Skill - Architect"
 description: "Architect XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-15T05:59:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -209,7 +209,9 @@ Chalk Line gives you two items, both crafted from the vanilla recipe book once y
 | Chalk Wand | 1 | `S` over `T` |
 | Measuring Tape | 1 | `S` over `P` |
 
-**Chalk Wand.** One wand draws every guide shape. Swap hands (`F`) while holding it to step to the next mode, or sneak and swap hands to step back; the action bar names the new mode. Left-click a block face to set the start, then right-click to finish. Guides are private block markers with no timer, drawn only while the wand is held, and sneak-clicking the air clears the guide. A finished guide shows its length, radius or size on the action bar. Switching modes keeps the points the new mode can use, so the same two points show as a line, a circle, a sphere or a box.
+**Chalk Wand** draws all six shapes. Hold it and press swap hands (`F`) to cycle forward or sneak and press swap hands to go back. Left-click a block face to set the start, then right-click to finish. The action bar shows the mode and the finished dimensions. Switching modes keeps the points that the next shape can use. Only you can see the chalk marks. Sneak-click the air to clear them.
+
+To build from one spot, use your inventory to put the wand in your off hand. Hold a plain building block in your main hand. Right-click a mark or its supporting face. Each click fills the next available point, so you can keep aiming at the same spot.
 
 | Mode | Level | Points |
 |------|-------|--------|

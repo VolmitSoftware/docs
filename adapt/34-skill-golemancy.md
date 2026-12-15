@@ -2,7 +2,7 @@
 title: "Skill - Golemancy"
 description: "Golemancy XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-15T23:22:02.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-10-17T00:00:00.000Z
@@ -1427,7 +1427,7 @@ Hold the Artificer's Crook in your main hand, sneak, and right-click one of your
 
 The packed golem leaves the world without drops and becomes a Dormant Golem in your inventory. If delivery is interrupted, Adapt retries that same packed identity when you are available, including after a restart. Only one copy of that identity can awaken the golem. Frost, bone, and iron golems become snow, bone, and iron blocks respectively. A copper golem becomes a copper block with its oxidation stage and wax. The item lists the golem's cores, runes, and health. It keeps the golem's cores, runes, Masterwork Heart, channels, mode, home, home chest, and name. Its statistics, carried items, held tool, equipped items and their durability, essence, health, oxidation, and wax also remain intact. When your inventory is full, the Dormant Golem drops at your feet. Only you can pick it up. Hoppers and other mobs cannot take it. It never despawns, and damage cannot destroy it. The golem stays in your roster as packed and still counts toward your golem cap.
 
-To awaken the golem, place its Dormant Golem like a block. No block appears: the golem rises at that spot from a tenth of its normal size to its bound size over `awakenRiseTicks` ticks, facing you, and the Dormant Golem is used up. It wakes with everything the Dormant Golem kept. An awakened iron golem keeps whether a player built it. Awakening pays no build or bind XP. An awakening needs all of the following; otherwise an action-bar message names the reason and you keep the Dormant Golem:
+To awaken the golem, place its Dormant Golem like a block. No block appears: a closed statue stands at that spot, rattles and bursts into plates, leaving the golem at its bound size facing you, and the Dormant Golem is used up. It wakes with everything the Dormant Golem kept. An awakened iron golem keeps whether a player built it. Awakening pays no build or bind XP. An awakening needs all of the following; otherwise an action-bar message names the reason and you keep the Dormant Golem:
 
 - The Dormant Golem is yours, and you have Stasis.
 - The golem is still packed in your roster, and this is the Dormant Golem it was packed into.
@@ -1457,7 +1457,6 @@ Shift-right-click a packed golem in the Roster GUI to release it for good. Its D
 | `packedHealIntervalSeconds` | `10` | Seconds a golem must stay packed for each `packedHealAmount` of healing. Values below 1 load as 1. |
 | `recallLevel` | `3` | Level at which Pocket Roster lets you recall a loaded golem in your world from the Roster GUI. |
 | `recallCooldownSeconds` | `60` | Seconds after a Pocket Roster recall before you can recall another golem. Values load clamped to 0 through 60. |
-| `awakenRiseTicks` | `20` | Ticks an awakened golem takes to rise from a tenth of its normal size to its bound size. 0 skips the rise. |
 
 ### Golem Masterwork (`golem-masterwork`)
 

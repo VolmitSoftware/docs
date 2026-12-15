@@ -2,7 +2,7 @@
 title: "Skill - Unarmed"
 description: "Unarmed XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-15T05:59:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -241,7 +241,7 @@ Bare-hand hits deal flat bonus damage. Punching dirt, sand, leaves, or any block
 
 5 levels · 6 knowledge, then 5 per level
 
-With both hands free of tools, sneak-punch to grab a target, then punch again or release sneak to throw it along your look; players can be grabbed when PvP policy allows, and bosses cannot. The cooldown is spent on the hurl, not the grab, and you get one hurl per second.
+With both hands free of tools, sneak and punch to grab a target. Keep sneaking to carry it in front of you. With the Adapt client you can see the carrier brace both arms. Punch again or release sneak to throw the target where you look, subject to your release preference. The throw starts the cooldown. You can grab another player where PvP is allowed. Bosses are immune.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
