@@ -1820,6 +1820,22 @@
     pauseDemo(video);
   }
 
+  function finishBufferedSeek(event) {
+    const video = event.currentTarget;
+    if (!video.seeking) {
+      return;
+    }
+    const target = video.currentTime;
+    // WebKit can leave an early seek pending after the clip finishes downloading.
+    // Give the decoder time to finish. Retrying the exact timestamp is a no-op.
+    setTimeout(() => {
+      if (video.isConnected && video.preload !== 'none' && video.seeking && video.currentTime === target
+          && video.readyState >= video.HAVE_FUTURE_DATA && target < video.duration) {
+        video.currentTime = Math.min(target + 0.001, video.duration);
+      }
+    }, 350);
+  }
+
   function updateVideoPlayback(video, visible, playing) {
     video.preload = visible ? 'metadata' : 'none';
     video.autoplay = visible && playing;
@@ -1899,6 +1915,9 @@
     const id = 'adapt-demo-' + ++demoSequence;
     for (const [perspective, label, video] of choices) {
       prepareDemo(video);
+      if (container.classList.contains('adapt-demo')) {
+        video.addEventListener('suspend', finishBufferedSeek);
+      }
       if (!video.hasAttribute('aria-label')) {
         video.setAttribute('aria-label', label + ' demonstration');
       }

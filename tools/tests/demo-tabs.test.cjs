@@ -190,6 +190,58 @@ test('inactive client, inactive perspective, offscreen, and background clips pau
   assert.equal(modded.paused, true);
 });
 
+test('an Adapt clip recovers a pending seek after buffering without resuming a paused video', async t => {
+  const { window, visible } = await page(t);
+  const container = window.document.querySelector('.adapt-demo');
+  visible(container, true);
+  const video = container.querySelector('video');
+  video.pause();
+  video.currentTime = 8.316;
+  Object.defineProperties(video, {
+    seeking: { value: true },
+    readyState: { value: video.HAVE_ENOUGH_DATA },
+    duration: { value: 15.4 }
+  });
+  const timers = [];
+  window.setTimeout = callback => timers.push(callback);
+  video.dispatchEvent(new window.Event('suspend'));
+  assert.equal(video.currentTime, 8.316);
+  assert.equal(timers.length, 1);
+  timers[0]();
+  assert.ok(video.currentTime > 8.316 && video.currentTime < 8.318);
+  assert.equal(video.paused, true);
+});
+
+test('Adapt leaves completed, superseded, unbuffered and offscreen seeks alone', async t => {
+  const { window, visible } = await page(t);
+  const container = window.document.querySelector('.adapt-demo');
+  const video = container.querySelector('video');
+  Object.defineProperties(video, {
+    seeking: { value: true, writable: true },
+    readyState: { value: video.HAVE_ENOUGH_DATA, writable: true },
+    duration: { value: 12.7 }
+  });
+  const timers = [];
+  window.setTimeout = callback => timers.push(callback);
+  for (const change of [
+    () => { video.seeking = false; },
+    () => { video.currentTime = 2; },
+    () => { video.readyState = video.HAVE_METADATA; },
+    () => { visible(container, false); },
+    () => { container.remove(); }
+  ]) {
+    visible(container, true);
+    video.seeking = true;
+    video.readyState = video.HAVE_ENOUGH_DATA;
+    video.currentTime = 6.858;
+    video.dispatchEvent(new window.Event('suspend'));
+    change();
+    const target = video.currentTime;
+    for (const callback of timers.splice(0)) callback();
+    assert.equal(video.currentTime, target);
+  }
+});
+
 test('Wormholes shares Adapt perspective selection and remembers it across pages', async t => {
   const { window, demos, visible } = await page(t);
   for (const demo of demos) visible(demo, true);
