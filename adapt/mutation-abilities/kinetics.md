@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Kinetics"
 description: "The abilities of every mutation Kinetics leads"
 published: true
-date: 2026-12-01T00:00:00.000Z
+date: 2026-12-15T17:31:37.355Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -16,6 +16,10 @@ Each ability's settings are in `adaptations/adapt/mutated/kinetics/adapt/<partne
 Kinetics leading Agility makes the Fleet Meteor.
 
 ### Momentum Bank
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Momentum Bank" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-agility/1-momentum-bank.2eca57a48498-ingame.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
@@ -36,7 +40,7 @@ Passive: when you jump or stop sprinting while faster than a normal sprint (from
 ### Wall Plant Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wall Plant Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-agility/2-wall-plant-smash.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wall Plant Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-agility/2-wall-plant-smash.b663fa572e64-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -52,7 +56,7 @@ Passive: when you let go of a Skyrunner wall cling (sneak by a wall in midair, t
 ### Braced Sprint
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Braced Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-agility/3-braced-sprint.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Braced Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-agility/3-braced-sprint.954c918c09d9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -72,7 +76,7 @@ Kinetics leading Architect makes the Stonewrought Meteor.
 ### Shrapnel Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shrapnel Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-architect/1-shrapnel-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shrapnel Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-architect/1-shrapnel-smash.8c636fdbaec7-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -91,7 +95,7 @@ Passive: with Comet, a mace smash (a mace hit while falling) from a few blocks u
 ### Stepping Hop
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stepping Hop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-architect/2-stepping-hop.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stepping Hop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-architect/2-stepping-hop.3d44a85561b1-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -108,7 +112,7 @@ Sneak and jump while holding blocks to place one from that stack under your feet
 ### Wall Shove
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wall Shove" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-architect/3-wall-shove.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wall Shove" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-architect/3-wall-shove.03ba1cce0199-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 3 s.
@@ -128,7 +132,7 @@ Kinetics leading Axes makes the Cleaving Meteor.
 ### Splitting Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Splitting Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-axes/1-splitting-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splitting Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-axes/1-splitting-smash.eb087401f123-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -151,7 +155,7 @@ Passive: a mace smash (a mace hit while falling) with an axe in your off hand th
 ### Timber Quake
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Timber Quake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-axes/2-timber-quake.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Timber Quake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-axes/2-timber-quake.5714244225b4-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 30 s, 20 s, 15 s at levels 1, 2 and 3.
@@ -167,7 +171,7 @@ Passive: a mace smash (a mace hit while falling) landed right beside a tree fell
 ### Pinning Sunder
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pinning Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-axes/3-pinning-sunder.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pinning Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-axes/3-pinning-sunder.ebc6a73d1e02-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -189,7 +193,7 @@ Kinetics leading Blocking makes the Shielded Meteor.
 ### Shield Comet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shield Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-blocking/1-shield-comet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shield Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-blocking/1-shield-comet.f0dc01585d5f-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -209,7 +213,7 @@ Passive: with Comet and a shield in your off hand, a mace smash (a mace hit whil
 ### Shielded Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shielded Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-blocking/2-shielded-charge.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shielded Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-blocking/2-shielded-charge.3d584b108c2a-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -230,7 +234,7 @@ Passive: with Lancer and a shield in your off hand, a spear hit while you hold r
 ### Dead Zone Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dead Zone Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-blocking/3-dead-zone-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dead Zone Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-blocking/3-dead-zone-guard.8fcbbca48efd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -251,7 +255,7 @@ Kinetics leading Brewing makes the Distilled Meteor.
 ### Brewed Impact
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brewed Impact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-brewing/1-brewed-impact.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brewed Impact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-brewing/1-brewed-impact.ece67d963851-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -271,7 +275,7 @@ Passive: with Lancer, your spear hits deal bonus damage while you have Speed, mo
 ### Tipped Spear
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tipped Spear" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-brewing/2-tipped-spear.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tipped Spear" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-brewing/2-tipped-spear.59f938dd5873-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
@@ -286,7 +290,7 @@ Passive: with Lancer, a spear hit from a few blocks away uses up the first tippe
 ### Driven In
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Driven In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-brewing/3-driven-in.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Driven In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-brewing/3-driven-in.77f5938076c9-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 4 s.
@@ -305,7 +309,7 @@ Kinetics leading Chronos makes the Timeless Meteor.
 ### Pinned in Time
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pinned in Time" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-chronos/1-pinned-in-time.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pinned in Time" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-chronos/1-pinned-in-time.717347c02e93-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -321,7 +325,7 @@ Passive: with Lancer, a spear hit from a few blocks away freezes a mob for a mom
 ### Braced Debt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Braced Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-chronos/2-braced-debt.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Braced Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-chronos/2-braced-debt.66c44ade7f7b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -339,7 +343,7 @@ Passive: in Heavy Frame's stance, you sneak with a mace or spear in your main ha
 ### Recoiled Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Recoiled Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-chronos/3-recoiled-charge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Recoiled Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-chronos/3-recoiled-charge.90f99c175346-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -359,7 +363,7 @@ Kinetics leading Crafting makes the Forged Meteor.
 ### Scrap Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Scrap Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/1-scrap-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Scrap Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/1-scrap-smash.05430860300e-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -375,7 +379,7 @@ Passive: with Comet and Unmaker, a mace smash (a mace hit while falling) on a mo
 ### Sweep Lunge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sweep Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/2-sweep-lunge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sweep Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/2-sweep-lunge.ad4409aa8605-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -391,7 +395,7 @@ Passive: when you jab with a spear enchanted with Lunge, you pick up the dropped
 ### Forged Footing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Forged Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/3-forged-footing.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Forged Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/3-forged-footing.b38ae49977b8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -410,7 +414,7 @@ Kinetics leading Discovery makes the Wayfaring Meteor.
 ### Seismic Survey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seismic Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/1-seismic-survey.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seismic Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/1-seismic-survey.d3b257474475-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -428,7 +432,7 @@ Passive: a mace smash (a mace hit while falling) scans a narrow column of ground
 ### Pocket Brushing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pocket Brushing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/2-pocket-brushing.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pocket Brushing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/2-pocket-brushing.e56855ef7ba5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -444,7 +448,7 @@ Passive: in Pocket form (sneak and press swap hands while looking down), each br
 ### Mapped Ground
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mapped Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/3-mapped-ground.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mapped Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/3-mapped-ground.6a9507ca18c2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -463,7 +467,7 @@ Kinetics leading Enchanting makes the Runic Meteor.
 ### Enchant Breaker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Enchant Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-enchanting/1-enchant-breaker.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Enchant Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-enchanting/1-enchant-breaker.3b6cfce65e7a-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -479,7 +483,7 @@ Passive: with Comet, a mace smash (a mace hit while falling) on a mob strips the
 ### Long Arm Study
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Long Arm Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-enchanting/2-long-arm-study.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Long Arm Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-enchanting/2-long-arm-study.c877e9a65338-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -494,7 +498,7 @@ Right-click the air with a spear while looking at an enchanting table or anvil b
 ### Running Edge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Running Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-enchanting/3-running-edge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Running Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-enchanting/3-running-edge.1d9c5af10d69-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -514,7 +518,7 @@ Kinetics leading Excavation makes the Earthen Meteor.
 ### Crater Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Crater Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-excavation/1-crater-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Crater Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-excavation/1-crater-smash.97e34a29cc6e-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 4 s.
@@ -532,7 +536,7 @@ Passive: a mace smash (a mace hit while falling) landed while you stand on soft 
 ### Kicked Dust
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Kicked Dust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-excavation/2-kicked-dust.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kicked Dust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-excavation/2-kicked-dust.5eaa12528c30-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -549,7 +553,7 @@ Passive: with Comet, a mace smash (a mace hit while falling) from a few blocks u
 ### Sandbag Brace
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sandbag Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-excavation/3-sandbag-brace.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sandbag Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-excavation/3-sandbag-brace.430d11569a4e-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -568,7 +572,7 @@ Kinetics leading Golemancy makes the Clockwork Meteor.
 ### Lance Rally
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lance Rally" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-golemancy/1-lance-rally.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lance Rally" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-golemancy/1-lance-rally.a32d377d0cac-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 6 s.
@@ -588,7 +592,7 @@ Passive: with Lancer, a spear hit while you sprint at full speed sends your gole
 ### Golem Anchor
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Anchor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-golemancy/2-golem-anchor.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Anchor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-golemancy/2-golem-anchor.77db6c1cfaa4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -604,7 +608,7 @@ Passive: while you sneak with a mace or spear in your main hand and one of your 
 ### Golem Catapult
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Catapult" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-golemancy/3-golem-catapult.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Catapult" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-golemancy/3-golem-catapult.4cc0e91c65a5-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -631,7 +635,7 @@ Kinetics leading Herbalism makes the Verdant Meteor.
 ### Seeding Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seeding Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-herbalism/1-seeding-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Seeding Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-herbalism/1-seeding-smash.cd7dec82884a-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 8 s.
@@ -647,7 +651,7 @@ Passive: a mace smash (a mace hit while falling) landed on grass, dirt or farmla
 ### Aerial Sowing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Aerial Sowing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-herbalism/2-aerial-sowing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Aerial Sowing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-herbalism/2-aerial-sowing.473d6c89bbde-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -662,7 +666,7 @@ Passive: while you hang in midair with Terminal Toggle (sneak in midair to switc
 ### Bramble Shove
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bramble Shove" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-herbalism/3-bramble-shove.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bramble Shove" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-herbalism/3-bramble-shove.c7c4c781209a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 3 s.
@@ -683,7 +687,7 @@ Kinetics leading Hunter makes the Feral Meteor.
 ### Hunting Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunting Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/1-hunting-smash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hunting Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/1-hunting-smash.3f11eca705c2-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -701,7 +705,7 @@ Passive: a mace smash (a mace hit while falling) marks its target as prey for a 
 ### Desperate Zone
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Desperate Zone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/2-desperate-zone.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Desperate Zone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/2-desperate-zone.a9f8489a5fb7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 3 s.
@@ -716,7 +720,7 @@ Passive: Dead Zone's shove (while you hold a spear, a mob or player that hits yo
 ### Coiled Frame
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Coiled Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/3-coiled-frame.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Coiled Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/3-coiled-frame.0b22a4ae4c69-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -736,7 +740,7 @@ Kinetics leading Nether makes the Infernal Meteor.
 ### Hot Landing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hot Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/1-hot-landing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hot Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/1-hot-landing.6943b7eeef9d-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -753,7 +757,7 @@ Passive: with Comet, a mace smash (a mace hit while falling) over Nether ground 
 ### Burning Lance
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Burning Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/2-burning-lance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Burning Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/2-burning-lance.527a84bd464e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -770,7 +774,7 @@ Passive: with Lancer, a spear hit while you run and are on fire sets the target 
 ### Quake Shelter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quake Shelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/3-quake-shelter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quake Shelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/3-quake-shelter.35de3b126f5c-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -789,7 +793,7 @@ Kinetics leading Pickaxes makes the Deep Meteor.
 ### Lunge Bore
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lunge Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/1-lunge-bore.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lunge Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/1-lunge-bore.912714018a76-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -805,7 +809,7 @@ Passive: when you jab with a spear enchanted with Lunge while a pickaxe is in yo
 ### Stone Frame
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/2-stone-frame.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stone Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/2-stone-frame.310cc3d874c0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -820,7 +824,7 @@ Passive: in Heavy Frame's stance, you sneak with a mace or spear in your main ha
 ### Spear Chisel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spear Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/3-spear-chisel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spear Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/3-spear-chisel.107063ab309b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 1 s.
@@ -841,7 +845,7 @@ Kinetics leading Ranged makes the Far-Sighted Meteor.
 ### Quiver Quake
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quiver Quake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-ranged/1-quiver-quake.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quiver Quake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-ranged/1-quiver-quake.62c46c2da17e-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -860,7 +864,7 @@ Passive: a mace smash (a mace hit while falling) pulls the arrows stuck in block
 ### Driven Shafts
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Driven Shafts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-ranged/2-driven-shafts.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Driven Shafts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-ranged/2-driven-shafts.95ea8700f8b6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -877,7 +881,7 @@ Passive: each of your arrows that hits a target is counted for a while, up to a 
 ### Braced Draw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Braced Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-ranged/3-braced-draw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Braced Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-ranged/3-braced-draw.7a89d6073b14-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -897,7 +901,7 @@ Kinetics leading Rift makes the Rifted Meteor.
 ### Carried Fall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Carried Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/1-carried-fall.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Carried Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/1-carried-fall.7c680539624b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -914,7 +918,7 @@ Passive: when you teleport with an ender pearl or Phase Step's blink while falli
 ### Soft Pearl
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soft Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/2-soft-pearl.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soft Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/2-soft-pearl.9e40a5926dcb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -929,7 +933,7 @@ Passive: with Featherweight, the damage an ender pearl deals you when it telepor
 ### Phase Lunge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Phase Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/3-phase-lunge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Phase Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/3-phase-lunge.117530d41442-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 14 s, 11 s, 8 s at levels 1, 2 and 3.
@@ -954,7 +958,7 @@ Kinetics leading Seaborne makes the Tidal Meteor.
 ### Depth Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Depth Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Depth Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge.1ca8cea7deb0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -972,7 +976,7 @@ Sneak while swimming down with a mace to sink fast. A mace hit after sinking a f
 ### Water Skim
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Water Skim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/2-water-skim.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Water Skim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/2-water-skim.43f1ec65f168-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 15 s, 12 s, 8 s at levels 1, 2 and 3.
@@ -988,7 +992,7 @@ Sprint off land onto water to skim across the surface for a few seconds instead 
 ### Thunder Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thunder Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/3-thunder-smash.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thunder Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/3-thunder-smash.575bca8a42ce-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s, 20 s, 15 s at levels 1, 2 and 3.
@@ -1007,7 +1011,7 @@ Kinetics leading Stealth makes the Silent Meteor.
 ### Shadow Drop
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shadow Drop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/1-shadow-drop.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shadow Drop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/1-shadow-drop.b6072e31fbf3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1023,7 +1027,7 @@ Passive: with Death Mark, a mace smash (a mace hit while falling) on a mob that 
 ### Lunge Shade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lunge Shade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/2-lunge-shade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lunge Shade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/2-lunge-shade.fe3525c5463a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -1039,7 +1043,7 @@ Passive: with Phantom Decoy, when you jab with a spear enchanted with Lunge, the
 ### Pocket Hush
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pocket Hush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pocket Hush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush.4c5778e48c06-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1058,7 +1062,7 @@ Kinetics leading Swords makes the Bladed Meteor.
 ### Running Wound
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Running Wound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-swords/1-running-wound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Running Wound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-swords/1-running-wound.f83e6c2c2454-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1077,7 +1081,7 @@ Passive: with Lancer and Witherblade, a spear hit while you run makes the target
 ### Anvil to Blade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Anvil to Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-swords/2-anvil-to-blade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Anvil to Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-swords/2-anvil-to-blade.03b089f86fee-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 8 s.
@@ -1093,7 +1097,7 @@ Passive: with Duelist's Verdict, your first sword hit within a moment of landing
 ### Pinned Stride
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pinned Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-swords/3-pinned-stride.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pinned Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-swords/3-pinned-stride.d38d5b0efbe8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1113,7 +1117,7 @@ Kinetics leading Taming makes the Wild Meteor.
 ### Pack Launch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-taming/1-pack-launch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-taming/1-pack-launch.fdeb5ef4c559-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
@@ -1135,7 +1139,7 @@ Passive: a mace smash (a mace hit while falling) throws your pets near you towar
 ### Mounted Lunge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mounted Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-taming/2-mounted-lunge.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mounted Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-taming/2-mounted-lunge.9701cdb6405a-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -1150,7 +1154,7 @@ Swing a spear enchanted with Lunge while riding a mount you tamed to dash the mo
 ### Pack Brace
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-taming/3-pack-brace.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-taming/3-pack-brace.42c76cc160e5-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1170,7 +1174,7 @@ Kinetics leading TragOul makes the Sanguine Meteor.
 ### Grave Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grave Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-tragoul/1-grave-smash.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grave Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-tragoul/1-grave-smash.b2ef0e770868-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1189,7 +1193,7 @@ Passive: a target you mace smash (a mace hit while falling) may drop a bone glob
 ### Lance Drain
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lance Drain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-tragoul/2-lance-drain.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lance Drain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-tragoul/2-lance-drain.fa18f04a54a2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 3 s.
@@ -1206,7 +1210,7 @@ Passive: with Lancer, a spear hit while you run, when you are missing health, de
 ### Braced Marrow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Braced Marrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-tragoul/3-braced-marrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Braced Marrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-tragoul/3-braced-marrow.c8df7c92e93c-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1225,7 +1229,7 @@ Kinetics leading Unarmed makes the Iron-Fisted Meteor.
 ### Titan Grip
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Titan Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-unarmed/1-titan-grip.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Titan Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-unarmed/1-titan-grip.288f13dbf59e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1240,7 +1244,7 @@ Passive: in Titan form (sneak and press swap hands while looking up), a mob or p
 ### Small Fists
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Small Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-unarmed/2-small-fists.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Small Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-unarmed/2-small-fists.3d7600288063-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1255,7 +1259,7 @@ Passive: in Pocket form (sneak and press swap hands while looking down), your Un
 ### Air Catch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Air Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-unarmed/3-air-catch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Air Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-unarmed/3-air-catch.1b6a4ead91f3-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

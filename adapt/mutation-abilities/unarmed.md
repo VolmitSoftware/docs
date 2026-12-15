@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Unarmed"
 description: "The abilities of every mutation Unarmed leads"
 published: true
-date: 2026-12-01T00:00:00.000Z
+date: 2026-12-15T17:31:37.355Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -18,7 +18,7 @@ Unarmed leading Agility makes the Fleet Brawler.
 ### Rebound Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rebound Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/1-rebound-charge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rebound Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/1-rebound-charge.217eb5b28a9d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -36,7 +36,7 @@ Sprint and punch a mob or player with an empty main hand to spring back up and a
 ### Grapple Vault
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grapple Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/2-grapple-vault.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grapple Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/2-grapple-vault.35c4eef58be9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -53,7 +53,7 @@ Throw a mob or player with Seismic Throw (sneak and punch to grab it, then punch
 ### Calm Before Sprint
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Calm Before Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/3-calm-before-sprint.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Calm Before Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/3-calm-before-sprint.2ff0885b97bd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -77,7 +77,7 @@ Unarmed leading Architect makes the Stonewrought Brawler.
 ### Boxed In
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Boxed In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/1-boxed-in.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Boxed In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/1-boxed-in.93aaa8bdc1ca-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
@@ -93,7 +93,7 @@ Passive: when a mob or player you throw with Seismic Throw (sneak and punch to g
 ### Breach Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Breach Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-breach-charge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Breach Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-breach-charge.f41399d7adbd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 4 s.
@@ -109,7 +109,7 @@ Sprint and punch a placed block with an empty main hand to smash through the wal
 ### Quiet Room
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quiet Room" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/3-quiet-room.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quiet Room" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/3-quiet-room.5857178264a7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -132,7 +132,7 @@ Unarmed leading Axes makes the Cleaving Brawler.
 ### Knuckle Felling
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Knuckle Felling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/1-knuckle-felling.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Knuckle Felling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/1-knuckle-felling.747532ae600e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -148,7 +148,7 @@ Punch the bottom log of a tree with an empty main hand to pull a few logs off it
 ### Stolen Hatchet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stolen Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-stolen-hatchet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stolen Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-stolen-hatchet.40be6cfa7a47-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -163,7 +163,7 @@ Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) k
 ### Clap Shake
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Clap Shake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/3-clap-shake.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Clap Shake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/3-clap-shake.d0b7789961a8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -187,6 +187,10 @@ Unarmed leading Blocking makes the Shielded Brawler.
 
 ### Iron Guard
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Iron Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/1-iron-guard.31b1f5bd42f0-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3.
 
 Right-click with both hands empty just before a hit lands, facing the attacker, to parry it. The hit is cancelled, the attacker is pushed back with Slowness and Weakness, a melee attacker takes back a share of the damage and a projectile flies back. Your next punch within a few seconds deals bonus damage.
@@ -209,7 +213,7 @@ Right-click with both hands empty just before a hit lands, facing the attacker, 
 ### Shield Cracker Clap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shield Cracker Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-shield-cracker-clap.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shield Cracker Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-shield-cracker-clap.bd73b787a19e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -229,7 +233,7 @@ Sneak and punch the air or a block, with no tool in either hand, while a mob or 
 ### Guarded Stillness
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Guarded Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/3-guarded-stillness.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Guarded Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/3-guarded-stillness.cdf76b4d8684-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -253,7 +257,7 @@ Unarmed leading Brewing makes the Distilled Brawler.
 ### Stolen Tonic
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stolen Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/1-stolen-tonic.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stolen Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/1-stolen-tonic.433d20077d37-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -268,7 +272,7 @@ Sprint and punch a mob or player with an empty main hand to steal its beneficial
 ### Still Water
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Still Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/2-still-water.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Still Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/2-still-water.992a0583def8-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -284,7 +288,7 @@ Passive: while you Meditate (sneak and stand still with both hands empty, out of
 ### Gust Dose
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gust Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/3-gust-dose.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gust Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/3-gust-dose.702ef91fdee0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -309,7 +313,7 @@ Unarmed leading Chronos makes the Timeless Brawler.
 ### Echo Knuckles
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Echo Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/1-echo-knuckles.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Echo Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/1-echo-knuckles.12514d784ecb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -327,7 +331,7 @@ Passive: every few Unbroken Combo stacks you build (each punch without a melee w
 ### Hung Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hung Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/2-hung-throw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hung Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/2-hung-throw.96c0cd025c31-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 14 s, 12 s, 10 s at levels 1, 2 and 3.
@@ -343,7 +347,7 @@ Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab i
 ### Quiet Hours
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quiet Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quiet Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours.723f2029e234-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -363,7 +367,7 @@ Unarmed leading Crafting makes the Forged Brawler.
 ### Knuckle Breakdown
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Knuckle Breakdown" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/1-knuckle-breakdown.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Knuckle Breakdown" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/1-knuckle-breakdown.0f9df175aa68-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 0.5 s.
@@ -380,7 +384,7 @@ Left-click the air with an empty main hand while looking at a dropped item to br
 ### Mindful Craft
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mindful Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-mindful-craft.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mindful Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-mindful-craft.e0bb457d4da1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -398,7 +402,7 @@ Meditate (sneak and stand still with both hands empty, out of combat) within a f
 ### Padded Cannon
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Padded Cannon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/3-padded-cannon.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Padded Cannon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/3-padded-cannon.e32464b8e215-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -419,7 +423,7 @@ Unarmed leading Discovery makes the Wayfaring Brawler.
 ### Knocking Fist
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Knocking Fist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/1-knocking-fist.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Knocking Fist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/1-knocking-fist.bebe36a6b001-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
@@ -436,7 +440,7 @@ Punch stone, deepslate, andesite, diorite, granite or tuff with an empty main ha
 ### Still Compass
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Still Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/2-still-compass.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Still Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/2-still-compass.24ddb6fefc9c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -453,7 +457,7 @@ Passive: when you start to Meditate (sneak and stand still with both hands empty
 ### Sifting Fists
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sifting Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sifting Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists.55ff861cb142-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -472,7 +476,7 @@ Unarmed leading Enchanting makes the Runic Brawler.
 ### Stripping Blow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stripping Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/1-stripping-blow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stripping Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/1-stripping-blow.c6b9aaf8fcb6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -487,7 +491,7 @@ Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) k
 ### Knockout Lore
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Knockout Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/2-knockout-lore.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Knockout Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/2-knockout-lore.1e00a7c66a35-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -503,7 +507,7 @@ Passive: when a sprinting punch with an empty main hand kills a mob that wears o
 ### Unwritten Grip
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unwritten Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/3-unwritten-grip.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unwritten Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/3-unwritten-grip.fbb46abd4863-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 8 s, 10 s, 12 s at levels 1, 2 and 3.
@@ -523,7 +527,7 @@ Unarmed leading Excavation makes the Earthen Brawler.
 ### Earth Clap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Earth Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Earth Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap.6ba4bf14fb6b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -546,7 +550,7 @@ Sneak and punch the air or a block, with no tool in either hand, while standing 
 ### Planted Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Planted Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/2-planted-throw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Planted Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/2-planted-throw.e61e6db69f63-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -563,7 +567,7 @@ Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab i
 ### Grave Brawler
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grave Brawler" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-grave-brawler.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grave Brawler" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-grave-brawler.17d22b8219f1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -584,7 +588,7 @@ Unarmed leading Golemancy makes the Clockwork Brawler.
 ### Tag Team
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tag Team" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/1-tag-team.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tag Team" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/1-tag-team.e0e27a407762-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -603,7 +607,7 @@ Passive: when a mob or player you throw with Seismic Throw (sneak and punch to g
 ### Shared Calm
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Calm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/2-shared-calm.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shared Calm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/2-shared-calm.3f2569a8a2c7-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -620,7 +624,7 @@ Passive: while you Meditate (sneak and stand still with both hands empty, out of
 ### Golem Toss
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Toss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/3-golem-toss.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Toss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/3-golem-toss.490a71fe2d6f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
@@ -645,7 +649,7 @@ Unarmed leading Herbalism makes the Verdant Brawler.
 ### Thresher's Fist
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thresher&#x27;s Fist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/1-threshers-fist.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thresher's Fist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/1-threshers-fist.627847f24363-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -660,7 +664,7 @@ Punch a fully grown crop with an empty main hand to harvest and replant it, alon
 ### Field Snack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Snack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/2-field-snack.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Snack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/2-field-snack.87c0fc8213ba-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -675,7 +679,7 @@ Passive: when you kill a mob with no tool in either hand while you are not full,
 ### Snaring Finish
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Snaring Finish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/3-snaring-finish.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Snaring Finish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/3-snaring-finish.0e2d33c1c6eb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 8 s.
@@ -694,7 +698,7 @@ Unarmed leading Hunter makes the Feral Brawler.
 ### Ground and Pound
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ground and Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/1-ground-and-pound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ground and Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/1-ground-and-pound.d8f2d8ca1427-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -714,7 +718,7 @@ Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab i
 ### Wounded Calm
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wounded Calm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/2-wounded-calm.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wounded Calm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/2-wounded-calm.58fbc1e33005-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -732,7 +736,7 @@ Passive: while your health is low, Meditation (sneak and stand still with both h
 ### Snatched Weapon
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Snatched Weapon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/3-snatched-weapon.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Snatched Weapon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/3-snatched-weapon.857e22ea22bf-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -751,7 +755,7 @@ Unarmed leading Kinetics makes the Kinetic Brawler.
 ### Falling Clap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Falling Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/1-falling-clap.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Falling Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/1-falling-clap.9efbff5b37d5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -774,7 +778,7 @@ Sneak and punch the air or a block, with no tool in either hand, while falling f
 ### Running Ram
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Running Ram" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/2-running-ram.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Running Ram" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/2-running-ram.d609cbee6224-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -792,7 +796,7 @@ Sprint and punch a mob or player with an empty main hand for bonus damage that g
 ### Iron Brace
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/3-iron-brace.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Iron Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/3-iron-brace.d4a1ec6619bc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s.
@@ -813,7 +817,7 @@ Unarmed leading Nether makes the Infernal Brawler.
 ### Flint Knuckles
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Flint Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/1-flint-knuckles.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Flint Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/1-flint-knuckles.dd2d00992a18-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -832,7 +836,7 @@ Passive: once your Unbroken Combo (each hit without a melee weapon adds a stack)
 ### Rock Breaker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rock Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rock Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker.09d3601efe85-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -851,7 +855,7 @@ Passive: with an empty main hand you break netherrack, soul sand and soul soil f
 ### Smothering Blow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smothering Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/3-smothering-blow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smothering Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/3-smothering-blow.41639f9df47b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -870,7 +874,7 @@ Unarmed leading Pickaxes makes the Deep Brawler.
 ### Knuckle Chisel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Knuckle Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Knuckle Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel.09b23b928ca6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1.5 s.
@@ -887,7 +891,7 @@ Punch an ore with an empty main hand for a chance to knock off one of its drops,
 ### Wall Driver
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wall Driver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/2-wall-driver.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wall Driver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/2-wall-driver.8b607c9915d6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -904,7 +908,7 @@ Passive: when a mob or player you throw with Seismic Throw hits a wall of stone,
 ### Quarry Rest
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quarry Rest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quarry Rest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest.f66ebe6f8285-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -924,7 +928,7 @@ Unarmed leading Ranged makes the Far-Sighted Brawler.
 ### Living Arrow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Living Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/1-living-arrow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Living Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/1-living-arrow.9d8c43099277-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 6 s.
@@ -944,7 +948,7 @@ Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab i
 ### Arrow Catch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arrow Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/2-arrow-catch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arrow Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/2-arrow-catch.dd150129ae70-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
@@ -960,7 +964,7 @@ Left-click the air with both hands empty just as an arrow flies at you from the 
 ### Banked Combo
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Banked Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/3-banked-combo.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Banked Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/3-banked-combo.08e44a259049-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -981,7 +985,7 @@ Unarmed leading Rift makes the Rifted Brawler.
 ### Punt Through
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Punt Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/1-punt-through.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Punt Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/1-punt-through.bed24641f27d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -997,7 +1001,7 @@ Sprint and punch a mob with an empty main hand to send it through a rift. It tel
 ### Pocket Disarm
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pocket Disarm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/2-pocket-disarm.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pocket Disarm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/2-pocket-disarm.e8cefe199554-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1013,7 +1017,7 @@ Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) k
 ### Blink Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blink Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/3-blink-charge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blink Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/3-blink-charge.b2ac9b0c941b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -1036,7 +1040,7 @@ Unarmed leading Seaborne makes the Tidal Brawler.
 ### Drowning Grip
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Drowning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Drowning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip.9fc141ef964f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1053,7 +1057,7 @@ Grab a mob or player with Seismic Throw (sneak and punch it with no tool in eith
 ### Tidal Clap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tidal Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/2-tidal-clap.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tidal Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/2-tidal-clap.e1339bcb7236-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -1076,7 +1080,7 @@ Sneak and punch the air or a block, with no tool in either hand, while you are i
 ### Breath Taken
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Breath Taken" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/3-breath-taken.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Breath Taken" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/3-breath-taken.b05807f14588-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1095,7 +1099,7 @@ Unarmed leading Stealth makes the Silent Brawler.
 ### Pickpocket Jab
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pickpocket Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/1-pickpocket-jab.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pickpocket Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/1-pickpocket-jab.b6fc0493b629-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1110,7 +1114,7 @@ Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) k
 ### Nerve Strike
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Nerve Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/2-nerve-strike.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Nerve Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/2-nerve-strike.4ac14928f0bd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1128,7 +1132,7 @@ Passive: while you have Unbroken Combo, a punch with no tool in either hand on a
 ### Smoke Clap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smoke Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/3-smoke-clap.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smoke Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/3-smoke-clap.7091072a895f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -1154,7 +1158,7 @@ Unarmed leading Swords makes the Bladed Brawler.
 ### Catch Blade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Catch Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/1-catch-blade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Catch Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/1-catch-blade.8180dad4c049-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
@@ -1171,7 +1175,7 @@ Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) k
 ### Hand to Hilt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hand to Hilt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/2-hand-to-hilt.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hand to Hilt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/2-hand-to-hilt.b53eaf12ef78-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1187,7 +1191,7 @@ Switch to a sword while your Unbroken Combo has stacks to turn them into Tempest
 ### Low Tackle
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Low Tackle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/3-low-tackle.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Low Tackle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/3-low-tackle.e77cc4e3536a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -1207,7 +1211,7 @@ Unarmed leading Taming makes the Wild Brawler.
 ### Pack Combo
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/1-pack-combo.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/1-pack-combo.97c6f6fc74b0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1226,7 +1230,7 @@ Passive: while your Unbroken Combo has stacks, each punch with no tool in either
 ### Tossed to the Pack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tossed to the Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/2-tossed-to-the-pack.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tossed to the Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/2-tossed-to-the-pack.01d83bec00b4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1243,7 +1247,7 @@ Passive: when you throw a mob or player with Seismic Throw (sneak and punch to g
 ### Pack Second Wind
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/3-pack-second-wind.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/3-pack-second-wind.7b6c87b0e711-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1263,7 +1267,7 @@ Unarmed leading TragOul makes the Sanguine Brawler.
 ### Red Haymaker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Red Haymaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/1-red-haymaker.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Red Haymaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/1-red-haymaker.c24289444372-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1280,7 +1284,7 @@ Passive: Unbroken Combo's finisher (sneak and punch at full combo stacks) spends
 ### Still Blood
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Still Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/2-still-blood.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Still Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/2-still-blood.fe180788306f-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1296,7 +1300,7 @@ Passive: while you Meditate (sneak and stand still with both hands empty, out of
 ### Plague Clap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Plague Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/3-plague-clap.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Plague Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/3-plague-clap.e7f842b3ca53-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.

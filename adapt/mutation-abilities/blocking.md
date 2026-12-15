@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Blocking"
 description: "The abilities of every mutation Blocking leads"
 published: true
-date: 2026-12-01T00:00:00.000Z
+date: 2026-12-15T17:31:37.355Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -18,7 +18,7 @@ Blocking leading Agility makes the Fleet Bulwark.
 ### Shield Hop
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shield Hop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/1-shield-hop.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shield Hop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/1-shield-hop.334e014cae15-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -38,7 +38,7 @@ Passive: a hit your raised shield blocks springs you a few blocks back, away fro
 ### Guarded Stride
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Guarded Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/2-guarded-stride.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Guarded Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/2-guarded-stride.cdc31ccf5ec1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -54,7 +54,7 @@ Passive: while your shield is raised you walk at a steady pace instead of a craw
 ### Rush to Cover
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rush to Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/3-rush-to-cover.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rush to Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/3-rush-to-cover.1ecfdbb03c61-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 20 s, 15 s, 12 s at levels 1, 2 and 3.
@@ -78,7 +78,7 @@ Blocking leading Architect makes the Stonewrought Bulwark.
 ### Field Parapet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Parapet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/1-field-parapet.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Parapet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/1-field-parapet.61fee17f0b15-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -96,7 +96,7 @@ Sneak while blocking with a shield and a stack of blocks in your main hand, and 
 ### Wall Slam
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wall Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/2-wall-slam.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wall Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/2-wall-slam.91d91fe8397c-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -112,7 +112,7 @@ Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield 
 ### Rampart Counter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rampart Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/3-rampart-counter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rampart Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/3-rampart-counter.48b211b461f0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -133,7 +133,7 @@ Blocking leading Axes makes the Cleaving Bulwark.
 ### Splitting Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Splitting Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/1-splitting-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Splitting Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/1-splitting-guard.369da8435f40-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -152,7 +152,7 @@ Hold an axe in your main hand and block hits with your shield: each blocked hit 
 ### Splitting Bash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Splitting Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/2-splitting-bash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splitting Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/2-splitting-bash.69a8e30e4b80-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -170,7 +170,7 @@ Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield 
 ### Heartwood Stance
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heartwood Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/3-heartwood-stance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Heartwood Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/3-heartwood-stance.8df916cbece4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -190,7 +190,7 @@ Blocking leading Brewing makes the Distilled Bulwark.
 ### Splash Catch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Splash Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/1-splash-catch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Splash Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/1-splash-catch.4ffefe394fab-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 12 s, 9 s, 6 s at levels 1, 2 and 3.
@@ -206,7 +206,7 @@ Passive: a splash or lingering potion that hits your raised shield while you fac
 ### Parry Tonic
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Parry Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-parry-tonic.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Parry Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-parry-tonic.0640b0ed3b4c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
@@ -221,7 +221,7 @@ Parry a hit (raise your shield just before it lands, facing the attacker) to get
 ### Shared Draught
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/3-shared-draught.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/3-shared-draught.71bd024102d7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -241,7 +241,7 @@ Blocking leading Chronos makes the Timeless Bulwark.
 ### Held Volley
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Held Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/1-held-volley.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Held Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/1-held-volley.a3c5087568bd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -258,7 +258,7 @@ Passive: shots your raised shield blocks stop and hang in the air in front of yo
 ### Slowed Parry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Slowed Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-slowed-parry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slowed Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-slowed-parry.ce072f29b604-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -280,7 +280,7 @@ Parry a melee hit (raise your shield just before it lands, facing the attacker) 
 ### Familiar Blows
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Familiar Blows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-familiar-blows.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Familiar Blows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-familiar-blows.b1bc062932d2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -302,7 +302,7 @@ Blocking leading Crafting makes the Forged Bulwark.
 ### Riveted Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Riveted Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/1-riveted-guard.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Riveted Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/1-riveted-guard.952df5263354-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -318,7 +318,7 @@ Passive: when a hit you block would wear your shield, an iron nugget, a plank or
 ### Arrow Catcher
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arrow Catcher" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/2-arrow-catcher.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arrow Catcher" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/2-arrow-catcher.99954edd169b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -333,7 +333,7 @@ Passive: an arrow or spectral arrow your raised shield blocks may go into your i
 ### Chain Fitter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chain Fitter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/3-chain-fitter.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chain Fitter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/3-chain-fitter.9a9cd6510cbe-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -352,7 +352,7 @@ Blocking leading Discovery makes the Wayfaring Bulwark.
 ### Known Foe
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Known Foe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/1-known-foe.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Known Foe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/1-known-foe.bbab14a137f8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -370,7 +370,7 @@ Each hit your shield blocks stores a counter stack, and a parry (raising your sh
 ### Studied Parry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Studied Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/2-studied-parry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Studied Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/2-studied-parry.6572fb698a87-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -388,7 +388,7 @@ Parry a hit or shot from a mob (raise your shield just before it lands, facing t
 ### Bedrock Stance
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bedrock Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/3-bedrock-stance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bedrock Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/3-bedrock-stance.f9fff222fbb4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -407,7 +407,7 @@ Blocking leading Enchanting makes the Runic Bulwark.
 ### Turned Enchant
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Turned Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/1-turned-enchant.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Turned Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/1-turned-enchant.340bbf6d487a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -425,7 +425,7 @@ Each hit your shield blocks stores a counter stack, and a parry (raising your sh
 ### Unbreaking Temper
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unbreaking Temper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-unbreaking-temper.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unbreaking Temper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-unbreaking-temper.d8b95ac160e7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -441,7 +441,7 @@ Passive: each hit you block that wears a shield enchanted with Unbreaking has a 
 ### Rune Bash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rune Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/3-rune-bash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rune Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/3-rune-bash.e42a1e0f8952-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -461,7 +461,7 @@ Blocking leading Excavation makes the Earthen Bulwark.
 ### Earthen Rampart
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Earthen Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/1-earthen-rampart.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Earthen Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/1-earthen-rampart.9b5ca6017408-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -478,7 +478,7 @@ Raise your shield while standing on dirt, grass, sand, gravel, clay, mud, snow o
 ### Sand Bash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sand Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/2-sand-bash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sand Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/2-sand-bash.80267da6828c-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -495,7 +495,7 @@ Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield 
 ### Kicked Clod
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Kicked Clod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/3-kicked-clod.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kicked Clod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/3-kicked-clod.513258c74eb6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 4 s.
@@ -514,7 +514,7 @@ Blocking leading Golemancy makes the Clockwork Bulwark.
 ### Iron Counter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/1-iron-counter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Iron Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/1-iron-counter.c13f46c6fee8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -531,7 +531,7 @@ Each hit your shield blocks stores a counter stack, and a parry (raising your sh
 ### Shielded Golems
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shielded Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/2-shielded-golems.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shielded Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/2-shielded-golems.98b54454d6b5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -547,7 +547,7 @@ Passive: while your shield is raised, part of the damage your Golemancy golems n
 ### Hammer and Anvil
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hammer and Anvil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-hammer-and-anvil.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hammer and Anvil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-hammer-and-anvil.2ac563719e8b-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
@@ -568,7 +568,7 @@ Blocking leading Herbalism makes the Verdant Bulwark.
 ### Hive Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hive Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/1-hive-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hive Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/1-hive-guard.c886b570b5ca-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 6 s, 4 s, 3 s at levels 1, 2 and 3.
@@ -589,7 +589,7 @@ Block a melee hit with your shield, and bees near you fly at the attacker, sting
 ### Sap Mending
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sap Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/2-sap-mending.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sap Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/2-sap-mending.bf6720e556f8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -606,7 +606,7 @@ Passive: when a hit you block wears your shield, there is a chance one bone meal
 ### Shared Larder
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Larder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/3-shared-larder.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Larder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/3-shared-larder.8385322983b4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -627,7 +627,7 @@ Blocking leading Hunter makes the Feral Bulwark.
 ### Guarded Instinct
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Guarded Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/1-guarded-instinct.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Guarded Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/1-guarded-instinct.6fddd501ad8c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
@@ -644,7 +644,7 @@ Passive: a hit your raised shield blocks gives you Regeneration, Speed, Strength
 ### Snare Bash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Snare Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/2-snare-bash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Snare Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/2-snare-bash.17b2acf5b8f1-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -660,7 +660,7 @@ Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield 
 ### Hide Stance
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hide Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-hide-stance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hide Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-hide-stance.05d421d7936f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
@@ -682,7 +682,7 @@ Blocking leading Kinetics makes the Kinetic Bulwark.
 ### Spring Shield
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spring Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/1-spring-shield.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spring Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/1-spring-shield.bd2c78feb1f4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -700,7 +700,7 @@ Passive: a melee attacker whose hit your raised shield blocks is bounced back a 
 ### Falling Bash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Falling Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-falling-bash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Falling Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-falling-bash.efdd56a00a0f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -717,7 +717,7 @@ Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield 
 ### Catch the Fall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Catch the Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/3-catch-the-fall.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Catch the Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/3-catch-the-fall.e42e93c4afa7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -737,7 +737,7 @@ Blocking leading Nether makes the Infernal Bulwark.
 ### Ember Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ember Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/1-ember-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ember Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/1-ember-guard.d5820d73c114-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -753,7 +753,7 @@ Passive: a blaze or ghast fireball, wither skull or dragon fireball that your ra
 ### Ash Stance
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ash Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/2-ash-stance.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ash Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/2-ash-stance.66e305d2db38-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -770,7 +770,7 @@ Sneak while blocking with a shield to take less damage from fire, burning, lava,
 ### Withering Bash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Withering Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/3-withering-bash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Withering Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/3-withering-bash.29ae7c2e5c2d-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -789,7 +789,7 @@ Blocking leading Pickaxes makes the Deep Bulwark.
 ### Cobble Patch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cobble Patch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/1-cobble-patch.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cobble Patch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/1-cobble-patch.da08fec56f62-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -805,7 +805,7 @@ Passive: when a hit you block would wear your shield, one cobblestone or cobbled
 ### Breach Bash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Breach Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/2-breach-bash.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Breach Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/2-breach-bash.1ac4faae24ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -823,7 +823,7 @@ Sprint, jump and, while falling, punch a natural stone block with a shield in yo
 ### Splinter Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Splinter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/3-splinter-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Splinter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/3-splinter-guard.b0d00641c240-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 5 s.
@@ -842,7 +842,7 @@ Blocking leading Ranged makes the Far-Sighted Bulwark.
 ### Caught Volley
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Caught Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/1-caught-volley.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Caught Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/1-caught-volley.06c478ad893f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -858,7 +858,7 @@ Passive: an arrow your raised shield blocks may go into your inventory, tipped e
 ### Ricochet Mirror
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ricochet Mirror" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/2-ricochet-mirror.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ricochet Mirror" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/2-ricochet-mirror.20daa1326ca5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -876,7 +876,7 @@ Parry a shot (raise your shield just before it lands, facing it) to send it back
 ### Read the Arc
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Read the Arc" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/3-read-the-arc.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Read the Arc" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/3-read-the-arc.2def1cece2c5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -896,7 +896,7 @@ Blocking leading Rift makes the Rifted Bulwark.
 ### Rift Parry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/1-rift-parry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/1-rift-parry.57a28873a000-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -911,7 +911,7 @@ Parry a shot (raise your shield just before it lands, facing it) from a shooter 
 ### Far Interpose
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Far Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/2-far-interpose.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Far Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/2-far-interpose.4a31f628421e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -926,7 +926,7 @@ Sneak while blocking with a shield near another player at low health and your sh
 ### Pearl Bulwark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pearl Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-pearl-bulwark.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pearl Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-pearl-bulwark.2203872101ee-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 2 min.
@@ -945,7 +945,7 @@ Blocking leading Seaborne makes the Tidal Bulwark.
 ### Breakwater
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Breakwater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/1-breakwater.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Breakwater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/1-breakwater.029c4dee20e0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -961,7 +961,7 @@ Passive: while you are in water or rain, tridents your raised shield blocks fly 
 ### Ink Parry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ink Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/2-ink-parry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ink Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/2-ink-parry.dadf91db565d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -978,7 +978,7 @@ Raise your shield just before a hit lands, facing the attacker, while you are in
 ### Drenched Shield
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Drenched Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/3-drenched-shield.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Drenched Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/3-drenched-shield.cb81bc803400-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -998,7 +998,7 @@ Blocking leading Stealth makes the Silent Bulwark.
 ### Hunkered Down
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunkered Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/1-hunkered-down.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hunkered Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/1-hunkered-down.1a89ebd7ba85-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1017,7 +1017,7 @@ Sneak while blocking with a shield for a moment, and mobs that have not hit you 
 ### Parry Fade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Parry Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/2-parry-fade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Parry Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/2-parry-fade.14b333eacf90-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
@@ -1033,7 +1033,7 @@ Parry a hit or shot from a mob (raise your shield just before it lands, facing t
 ### Ghost Board
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghost Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/3-ghost-board.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ghost Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/3-ghost-board.79931f79a83d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1054,7 +1054,7 @@ Blocking leading Swords makes the Bladed Bulwark.
 ### Parry Cut
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Parry Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/1-parry-cut.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Parry Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/1-parry-cut.715870d8512a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
@@ -1075,7 +1075,7 @@ Hold a sword in your main hand and parry a hit with your shield (raise it just b
 ### Interposed Mark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Interposed Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/2-interposed-mark.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Interposed Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/2-interposed-mark.4ba42176703f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1091,7 +1091,7 @@ Sneak while blocking with a shield near another player at low health and your sh
 ### Steady Flow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Steady Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/3-steady-flow.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Steady Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/3-steady-flow.9ae2ccfea9b9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1111,6 +1111,10 @@ Blocking leading Taming makes the Wild Bulwark.
 
 ### Shieldbearer's Pack
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shieldbearer's Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/1-shieldbearers-pack.2636da293675-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: while your shield is raised, your pets standing close behind you take no damage from shots coming from the front and heal a little each second. Pets behind your planted Living Wall (your shield set down as a glass wall) get the same cover.
@@ -1128,7 +1132,7 @@ Passive: while your shield is raised, your pets standing close behind you take n
 ### Pet Interpose
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pet Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/2-pet-interpose.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pet Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/2-pet-interpose.1b61e38d57e0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1144,7 +1148,7 @@ Sneak while blocking with a shield, and part of the damage your pets near you ta
 ### Pack Counter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/3-pack-counter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/3-pack-counter.ebb74061c61e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1163,7 +1167,7 @@ Blocking leading TragOul makes the Sanguine Bulwark.
 ### Leeching Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Leeching Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/1-leeching-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Leeching Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/1-leeching-guard.5ea8d484e53d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
@@ -1180,7 +1184,7 @@ Each hit your shield blocks drains a little health from the attacker into you an
 ### Marrow Rim
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Marrow Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/2-marrow-rim.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Marrow Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/2-marrow-rim.05848112f2c8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1195,7 +1199,7 @@ Passive: when a hit you block would wear your shield, a bone from your inventory
 ### Final Parry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Final Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/3-final-parry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Final Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/3-final-parry.07aed8614c6c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
@@ -1220,7 +1224,7 @@ Blocking leading Unarmed makes the Iron-Fisted Bulwark.
 ### Catch and Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Catch and Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/1-catch-and-throw.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Catch and Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/1-catch-and-throw.46f5103c9b11-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1241,7 +1245,7 @@ Parry a melee hit from a mob (raise your shield just before it lands, facing the
 ### Bash Combo
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bash Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/2-bash-combo.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bash Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/2-bash-combo.6133896e8065-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1259,7 +1263,7 @@ Land a Bulwark Bash with an empty main hand (sprint, jump and hit a target while
 ### Pressure Counter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pressure Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/3-pressure-counter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pressure Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/3-pressure-counter.937de4e5b9b0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

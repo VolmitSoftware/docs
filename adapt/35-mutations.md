@@ -2,7 +2,7 @@
 title: "Mutations"
 description: "Merge two skills into a mutated skill with upgrades and pair abilities"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-12-15T17:31:37.355Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -68,6 +68,12 @@ Raised levels count as spent knowledge on the mutated skill. A power budget trim
 
 Every ordered pair of skills has its own abilities, in a first, second and third slot. Swords leading Stealth and Stealth leading Swords are different mutations with different abilities. The mutated skill lists them after the six upgrades.
 
+<div class="adapt-demo">
+<video aria-label="Mutation highlights featuring Echo Strike, Seeding Smash, Silent Pack and Crater Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/highlights.d3baa315d310-ingame.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+See the settings for [Echo Strike](/adapt/mutation-abilities/chronos#echo-strike), [Seeding Smash](/adapt/mutation-abilities/kinetics#seeding-smash), [Silent Pack](/adapt/mutation-abilities/stealth#silent-pack) and [Crater Smash](/adapt/mutation-abilities/kinetics#crater-smash).
+
 - Each ability has 3 levels for 13, 13 and 16 knowledge and uses one power slot.
 - Most abilities build on an upgrade or adaptation of a parent, which their description names.
 - Each ability has its own cooldown, from none up to 30 minutes, listed with the ability.
@@ -127,7 +133,7 @@ Tools that place or break many blocks work a few blocks per tick. Each placed bl
 
 ## Upgrades and abilities by skill
 
-The abilities page of a skill covers the mutations it leads.
+Open the **Abilities** page for the lead skill to watch each mutation ability in action.
 
 | Skill | Upgrades | Abilities |
 |---|---|---|

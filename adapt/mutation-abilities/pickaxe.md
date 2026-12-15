@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Pickaxes"
 description: "The abilities of every mutation Pickaxes leads"
 published: true
-date: 2026-12-01T00:00:00.000Z
+date: 2026-12-15T17:31:37.355Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -18,7 +18,7 @@ Pickaxes leading Agility makes the Fleet Delver.
 ### Chimney Climb
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chimney Climb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-chimney-climb.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chimney Climb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-chimney-climb.724229eaff79-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -34,7 +34,7 @@ Cling to the side of a shaft (sneak in the air beside a wall) while you hold Sky
 ### Ore Rush
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ore Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/2-ore-rush.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ore Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/2-ore-rush.07cc6c36d98f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -53,7 +53,7 @@ Passive: with Slipstream, each ore Motherlode breaks along a vein (the connected
 ### Seam Leap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seam Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-leap.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seam Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-leap.30fb43106f24-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -76,6 +76,10 @@ Pickaxes leading Architect makes the Stonewrought Delver.
 
 ### Tunnel Builder
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tunnel Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/1-tunnel-builder.b066fe543703-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: each time Earthshaker bores a face (mining rock with a pickaxe also breaks the 3 by 3 face around it) while you look ahead, the floor around it becomes the block in your off hand, plus the walls from level 2 and the ceiling from level 3. A torch from your inventory goes down every few blocks.
@@ -93,7 +97,7 @@ Passive: each time Earthshaker bores a face (mining rock with a pickaxe also bre
 ### Chalked Bore
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chalked Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/2-chalked-bore.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chalked Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/2-chalked-bore.04f0dfba605f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -109,7 +113,7 @@ Sneak and mine stone or deepslate that lies on your chalk guide (the markers a C
 ### Backfill Vein
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Backfill Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/3-backfill-vein.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Backfill Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/3-backfill-vein.0d1640f17199-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -129,7 +133,7 @@ Pickaxes leading Axes makes the Cleaving Delver.
 ### Bark Chisel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bark Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-bark-chisel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bark Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-bark-chisel.8a15f0c08f8d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -148,7 +152,7 @@ While you hold Motherlode, right-click a log with a pickaxe to chip a plank and 
 ### Mineshaft Bore
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mineshaft Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/2-mineshaft-bore.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mineshaft Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/2-mineshaft-bore.ec069e88ee6f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -163,7 +167,7 @@ While you hold Earthshaker, sneak and mine stone, planks or a fence with a picka
 ### Hafted Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hafted Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/3-hafted-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hafted Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/3-hafted-pick.5764d1de48fc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -185,7 +189,7 @@ Pickaxes leading Blocking makes the Shielded Delver.
 ### Miner's Bulwark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Miner&#x27;s Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/1-miners-bulwark.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Miner's Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/1-miners-bulwark.3e168c5549fb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -202,7 +206,7 @@ Passive: while Earthshaker bores (mining rock with a pickaxe also breaks the 3 b
 ### Shield Prop
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shield Prop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/2-shield-prop.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shield Prop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/2-shield-prop.4122473ab3d3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -217,7 +221,7 @@ Passive: while you hold a pickaxe with a shield in your off hand, sand, gravel a
 ### Stone Steady
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Steady" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/3-stone-steady.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stone Steady" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/3-stone-steady.8fc3ee3f5149-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -237,7 +241,7 @@ Pickaxes leading Brewing makes the Distilled Delver.
 ### Bottled Vein
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/1-bottled-vein.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bottled Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/1-bottled-vein.834cc9435968-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -252,7 +256,7 @@ Passive: each ore Motherlode breaks along a vein (the connected ores after the o
 ### Tempered Draught
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tempered Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-tempered-draught.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tempered Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-tempered-draught.358146a64dd5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 1 min.
@@ -267,7 +271,7 @@ Drink any potion, water bottles included, while your other hand holds a damaged 
 ### Blazing Smelt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blazing Smelt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/3-blazing-smelt.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blazing Smelt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/3-blazing-smelt.7380d9e7de29-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -287,7 +291,7 @@ Pickaxes leading Chronos makes the Timeless Delver.
 ### Rewound Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rewound Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rewound Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick.c754b9802a7c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 min, 15 min, 10 min at levels 1, 2 and 3.
@@ -302,7 +306,7 @@ Passive: when Eternal Pick saves your pickaxe from breaking (it stops at its las
 ### Stone Debt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/2-stone-debt.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stone Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/2-stone-debt.c7abdf28b15d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -319,7 +323,7 @@ Passive: while Eternal Pick's mining Resistance is on you (every few blocks you 
 ### Lasting Survey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lasting Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/3-lasting-survey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lasting Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/3-lasting-survey.1043e5dbcff3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -343,7 +347,7 @@ Pickaxes leading Crafting makes the Forged Delver.
 ### Vein to Block
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Vein to Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/1-vein-to-block.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Vein to Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/1-vein-to-block.e01e5171f846-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -358,7 +362,7 @@ Passive: with Motherlode, mining one ore breaks every connected block of it. Aft
 ### Maker Mending
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Maker Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Maker Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending.651e0552edcd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -373,7 +377,7 @@ Passive: each time Eternal Pick repairs your pickaxe as you mine, the damaged to
 ### Field Mend
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/3-field-mend.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/3-field-mend.4e8cbf5c2b52-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -392,7 +396,7 @@ Pickaxes leading Discovery makes the Wayfaring Delver.
 ### Seam Survey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seam Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/1-seam-survey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seam Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/1-seam-survey.8ef72084d0dd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -412,7 +416,7 @@ Passive: each Quarry Sense scan (sneak and right-click with an iron or better pi
 ### Polished Relic
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Polished Relic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/2-polished-relic.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Polished Relic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/2-polished-relic.9decc496e8e6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -428,7 +432,7 @@ Passive: with Explorer's Luck, each natural head or skull you mine with a pickax
 ### Assay Chisel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Assay Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/3-assay-chisel.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Assay Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/3-assay-chisel.0ebeb731c6b8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 3 s.
@@ -448,7 +452,7 @@ Pickaxes leading Enchanting makes the Runic Delver.
 ### Book Bound Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Book Bound Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/1-book-bound-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Book Bound Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/1-book-bound-pick.d81c8f2a82a2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -463,7 +467,7 @@ Passive: carry an enchanted book of Fortune or Silk Touch, and ore you mine with
 ### Mending Pact
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mending Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mending Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact.6ed9fc46380c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -479,7 +483,7 @@ Passive: when Eternal Pick saves a pickaxe enchanted with Mending from breaking 
 ### Vein Experience
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Vein Experience" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/3-vein-experience.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Vein Experience" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/3-vein-experience.61b2243376b2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -498,7 +502,7 @@ Pickaxes leading Excavation makes the Earthen Delver.
 ### Pick and Sieve
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pick and Sieve" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pick and Sieve" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve.7e6bbd8aadd9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -516,7 +520,7 @@ Passive: your pickaxe digs dirt, sand, gravel, mud and clay at close to shovel s
 ### Clay Vein
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Clay Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/2-clay-vein.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Clay Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/2-clay-vein.2278b25f8913-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -531,7 +535,7 @@ While you hold Motherlode, sneak and mine clay or gravel with a pickaxe to break
 ### Shared Rhythm
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Rhythm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Rhythm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm.834319d54ed8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -550,7 +554,7 @@ Pickaxes leading Golemancy makes the Clockwork Delver.
 ### Ember Smelter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ember Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/1-ember-smelter.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ember Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/1-ember-smelter.85250a480f7e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -566,7 +570,7 @@ Passive: while one of your golems carrying an Ember rune is near, iron, gold and
 ### Chisel Feed
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chisel Feed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chisel Feed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed.343c3fb00601-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 1 s.
@@ -583,7 +587,7 @@ While you hold Motherlode, right-click iron or copper ore with a pickaxe while o
 ### Spare Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spare Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spare Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick.504ee615477e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 5 min, 4 min, 3 min at levels 1, 2 and 3.
@@ -603,7 +607,7 @@ Pickaxes leading Herbalism makes the Verdant Delver.
 ### Geode Picking
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Geode Picking" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/1-geode-picking.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Geode Picking" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/1-geode-picking.58abb1de4a97-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -618,7 +622,7 @@ Passive: an amethyst cluster, glow lichen or cave vines you mine with a pickaxe 
 ### Lush Sense
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lush Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/2-lush-sense.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lush Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/2-lush-sense.4178f4b94792-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -636,7 +640,7 @@ Passive: each Quarry Sense scan (sneak and right-click with an iron or better pi
 ### Fungus Vein
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fungus Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/3-fungus-vein.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fungus Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/3-fungus-vein.87302c0e4f49-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -655,7 +659,7 @@ Pickaxes leading Hunter makes the Feral Delver.
 ### Stone Listener
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Listener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stone Listener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener.0fabb5f2ec7c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 10 s.
@@ -672,7 +676,7 @@ Passive: when Earthshaker bores a face or Motherlode breaks a vein (every connec
 ### Spawner Trophy
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spawner Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spawner Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy.ab8ef3441b2d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -688,7 +692,7 @@ Passive: a natural spawner you break with a pickaxe also drops trophy materials 
 ### Pit Trap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pit Trap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/3-pit-trap.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pit Trap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/3-pit-trap.ee33bae3a28a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -710,7 +714,7 @@ Pickaxes leading Kinetics makes the Kinetic Delver.
 ### Drop Shaft
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Drop Shaft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/1-drop-shaft.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Drop Shaft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/1-drop-shaft.9f187d74a68f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -728,7 +732,7 @@ Break the block under your feet with a pickaxe, without sneaking, and you keep d
 ### Quarry Quake
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quarry Quake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/2-quarry-quake.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quarry Quake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/2-quarry-quake.f5b5c50dca97-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -744,7 +748,7 @@ Passive: every few blocks you mine raise Eternal Pick's mining Resistance a leve
 ### Vein Burst
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Vein Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-vein-burst.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Vein Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-vein-burst.3ee5549865c6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -765,7 +769,7 @@ Pickaxes leading Nether makes the Infernal Delver.
 ### Molten Bore
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Molten Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-molten-bore.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Molten Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-molten-bore.89a54e526928-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -782,7 +786,7 @@ Passive: with Netherrack Mason, your pickaxe mines netherrack, basalt and blacks
 ### Piglin Pass
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Piglin Pass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-piglin-pass.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Piglin Pass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-piglin-pass.ffdba6963ee6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -797,7 +801,7 @@ Passive: for a few seconds after you mine nether gold ore with a pickaxe, piglin
 ### Lava Seal
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Seal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-lava-seal.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lava Seal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-lava-seal.2136b1fe36d0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 45 s, 35 s, 25 s at levels 1, 2 and 3.
@@ -818,7 +822,7 @@ Pickaxes leading Ranged makes the Far-Sighted Delver.
 ### Stone Splinters
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Splinters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/1-stone-splinters.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stone Splinters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/1-stone-splinters.f64d1cc51595-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -837,7 +841,7 @@ Passive: each extra block Earthshaker bores (mining rock with a pickaxe also bre
 ### Chisel Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chisel Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/2-chisel-shot.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chisel Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/2-chisel-shot.c9224519f048-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
@@ -854,7 +858,7 @@ While you hold Motherlode, right-click the air with a pickaxe while aiming at an
 ### Quarry Archer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quarry Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quarry Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer.ffac5363dfbb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -873,7 +877,7 @@ Pickaxes leading Rift makes the Rifted Delver.
 ### Deep Pocket Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Pocket Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/1-deep-pocket-pick.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Pocket Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/1-deep-pocket-pick.dc1abc3a22b3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -888,7 +892,7 @@ Passive: when your inventory is full, drops from blocks you mine with a pickaxe 
 ### Spare Pick Pull
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spare Pick Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/2-spare-pick-pull.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spare Pick Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/2-spare-pick-pull.61c5d84f3663-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 2 min, 1 min, 30 s at levels 1, 2 and 3.
@@ -903,7 +907,7 @@ Passive: when Eternal Pick saves the pickaxe in your hand from breaking (it stop
 ### End Stone Rush
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of End Stone Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of End Stone Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush.ab18c5409b05-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -923,7 +927,7 @@ Pickaxes leading Seaborne makes the Tidal Delver.
 ### Dry Bore
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dry Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/1-dry-bore.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dry Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/1-dry-bore.20da136e459f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -938,7 +942,7 @@ Passive: when Earthshaker bores a face (mining rock with a pickaxe also breaks t
 ### Salvage Scan
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Salvage Scan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/2-salvage-scan.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Salvage Scan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/2-salvage-scan.9e76e9f826d9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -955,7 +959,7 @@ Passive: a Quarry Sense scan (sneak and right-click with an iron or better picka
 ### Quench Strike
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quench Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/3-quench-strike.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quench Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/3-quench-strike.6f7a6d37f831-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -974,7 +978,7 @@ Pickaxes leading Stealth makes the Silent Delver.
 ### Muffled Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Muffled Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Muffled Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick.3fe708906bff-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -989,7 +993,7 @@ Passive: while you sneak with a pickaxe in hand, sculk sensors and shriekers may
 ### Cave Ambush
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cave Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/2-cave-ambush.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cave Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/2-cave-ambush.8d554bb289f7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 3 s.
@@ -1007,7 +1011,7 @@ While you hold Death Mark, sneak and hit a mob with a pickaxe before it targets 
 ### Rock Skin Ghost
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rock Skin Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rock Skin Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost.2bc5f22e3eed-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1026,7 +1030,7 @@ Pickaxes leading Swords makes the Bladed Delver.
 ### Whetstone Vein
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Whetstone Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Whetstone Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein.e3cb0c1a4cb1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1044,7 +1048,7 @@ Passive: while a sword is on your hotbar, every so many ores Motherlode breaks a
 ### Shared Pact
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/2-shared-pact.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/2-shared-pact.4327795f2714-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1059,7 +1063,7 @@ Passive: while you hold Eternal Pick, damage that would break one of your swords
 ### Trophy Notch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Notch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/3-trophy-notch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trophy Notch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/3-trophy-notch.1aa9a5123970-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1078,7 +1082,7 @@ Pickaxes leading Taming makes the Wild Delver.
 ### Ore Hound
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ore Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/1-ore-hound.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ore Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/1-ore-hound.6727849bc63c-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -1097,7 +1101,7 @@ Passive: when you mine an ore with a pickaxe, your nearest tamed wolf runs to th
 ### Pack Llama
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Llama" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-llama.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Llama" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-llama.1617c79cb69a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1112,7 +1116,7 @@ Passive: when your inventory has no room, drops from blocks you mine with a pick
 ### Rhythm Mend
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rhythm Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rhythm Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend.b358ee3bcfa9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1132,7 +1136,7 @@ Pickaxes leading TragOul makes the Sanguine Delver.
 ### Blooded Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blooded Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/1-blooded-pick.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blooded Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/1-blooded-pick.f423b235edd4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1149,7 +1153,7 @@ Passive: while you are above half health, every so many blocks you mine with a d
 ### Fossil Raise
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fossil Raise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/2-fossil-raise.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fossil Raise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/2-fossil-raise.3da7e79f935a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1164,7 +1168,7 @@ Break a natural bone block, such as one from a buried fossil, with a pickaxe to 
 ### Grave Robber
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grave Robber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grave Robber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber.1cb41f9b02b6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1183,7 +1187,7 @@ Pickaxes leading Unarmed makes the Iron-Fisted Delver.
 ### Quarry Knuckles
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quarry Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/1-quarry-knuckles.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quarry Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/1-quarry-knuckles.64a3f98f4ec9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1200,7 +1204,7 @@ Passive: each stone or deepslate block you mine with a pickaxe stores a little e
 ### Last Swing Hands
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Last Swing Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/2-last-swing-hands.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Last Swing Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/2-last-swing-hands.119e781f5ece-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1216,7 +1220,7 @@ Passive: with Titan Fists, when Eternal Pick saves your pickaxe from breaking (i
 ### Rockslide Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rockslide Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/3-rockslide-charge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rockslide Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/3-rockslide-charge.327c042a5ea9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

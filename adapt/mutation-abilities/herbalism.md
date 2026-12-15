@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Herbalism"
 description: "The abilities of every mutation Herbalism leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-15T17:31:37.355Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -18,7 +18,7 @@ Herbalism leading Agility makes the Fleet Warden.
 ### Second Breakfast
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Second Breakfast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/1-second-breakfast.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Second Breakfast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/1-second-breakfast.5857a89825a7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
@@ -35,7 +35,7 @@ Passive: eating any food gives you Speed, and for a while sprinting and sprint j
 ### Hungry Sidestep
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hungry Sidestep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/2-hungry-sidestep.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hungry Sidestep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/2-hungry-sidestep.8f9233a1a62a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
@@ -51,7 +51,7 @@ Passive: when Iron Stomach (it pays part of each hit from your food bar) takes f
 ### Grown Footholds
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grown Footholds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/3-grown-footholds.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grown Footholds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/3-grown-footholds.caf3cc37074e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -72,7 +72,7 @@ Herbalism leading Architect makes the Stonewrought Warden.
 ### Overgrowth Pass
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overgrowth Pass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/1-overgrowth-pass.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Overgrowth Pass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/1-overgrowth-pass.4a5066366dce-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -89,7 +89,7 @@ Passive: when you start a Spore Bloom (sneak and place a red or brown mushroom o
 ### Row Sowing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Row Sowing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-row-sowing.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Row Sowing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-row-sowing.826fad6f6fe4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -105,7 +105,7 @@ Sneak and right-click with seeds while a Chalk Wand (Master Builder's wand) with
 ### Planter Boxes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Planter Boxes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/3-planter-boxes.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Planter Boxes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/3-planter-boxes.33bada01dde7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -125,7 +125,7 @@ Herbalism leading Axes makes the Cleaving Warden.
 ### Orchard Shake
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Orchard Shake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/1-orchard-shake.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Orchard Shake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/1-orchard-shake.82503849607a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -143,7 +143,7 @@ Passive: each Harvest Moon sweep (right-click a ripe crop with a hoe) also shake
 ### Grove Aura
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grove Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/2-grove-aura.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grove Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/2-grove-aura.eb38f5ca3a9e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -161,7 +161,7 @@ Passive: while you have Wildgrowth, saplings and mangrove propagules near you ge
 ### Melon Sweep
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Melon Sweep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/3-melon-sweep.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Melon Sweep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/3-melon-sweep.08c836013eb3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -180,7 +180,7 @@ Herbalism leading Blocking makes the Shielded Warden.
 ### Well-Fed Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Well-Fed Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/1-well-fed-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Well-Fed Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/1-well-fed-guard.487449dfde4d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -197,7 +197,7 @@ Passive: for a few seconds after you eat any food, your shield takes no durabili
 ### Mushroom Wall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mushroom Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/2-mushroom-wall.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mushroom Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/2-mushroom-wall.0598b87ae8ae-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s, 15 s, 20 s at levels 1, 2 and 3.
@@ -213,7 +213,7 @@ Sneak and place a red or brown mushroom while you hold a shield in your off hand
 ### Rooted Shield
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rooted Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/3-rooted-shield.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rooted Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/3-rooted-shield.e2aac54dab0a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -232,7 +232,7 @@ Herbalism leading Brewing makes the Distilled Warden.
 ### Steeped Meal
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Steeped Meal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Steeped Meal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal.fa131c409918-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -247,7 +247,7 @@ Passive: each food you eat gives back lost time to the beneficial potion effects
 ### Wild Pantry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wild Pantry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/2-wild-pantry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wild Pantry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/2-wild-pantry.1d819b41d9fa-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -263,7 +263,7 @@ Passive: breaking grass can drop a spider eye, breaking a melon can drop a glist
 ### Spore Cloud
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spore Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/3-spore-cloud.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spore Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/3-spore-cloud.c36c92825eda-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -283,7 +283,7 @@ Herbalism leading Chronos makes the Timeless Warden.
 ### Head Start
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Head Start" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-head-start.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Head Start" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-head-start.29b6f03d76df-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -299,7 +299,7 @@ Passive: crops your Harvest Moon sweep replants (right-click a ripe crop with a 
 ### Echo Harvest
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Echo Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-echo-harvest.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Echo Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-echo-harvest.92bdeff9b81b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -316,7 +316,7 @@ Passive: after a Harvest Moon sweep (right-click a ripe crop with a hoe to harve
 ### Dandelion Drift
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dandelion Drift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/3-dandelion-drift.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dandelion Drift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/3-dandelion-drift.5fabcf3a8dc7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -335,7 +335,7 @@ Herbalism leading Crafting makes the Forged Warden.
 ### Field Baker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Baker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/1-field-baker.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Baker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/1-field-baker.48342c5e0b10-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -352,7 +352,7 @@ Hold a crafting table in your off hand during a Harvest Moon sweep (right-click 
 ### Hand-Baked Meals
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hand-Baked Meals" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/2-hand-baked-meals.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hand-Baked Meals" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/2-hand-baked-meals.374eeef4d0a3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -367,7 +367,7 @@ Passive: food you craft yourself, such as bread or pumpkin pie, is noted as your
 ### Baling Composter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Baling Composter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/3-baling-composter.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Baling Composter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/3-baling-composter.3ca96a5e4631-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -386,7 +386,7 @@ Herbalism leading Discovery makes the Wayfaring Warden.
 ### Heirloom Crops
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heirloom Crops" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/1-heirloom-crops.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Heirloom Crops" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/1-heirloom-crops.30b2d1939fff-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -403,7 +403,7 @@ Passive: your Harvest Moon sweeps (right-click a ripe crop with a hoe) keep a li
 ### Field Survey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/2-field-survey.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/2-field-survey.3ebd3d87cacb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -421,7 +421,7 @@ Passive: while you have Wildgrowth, ripe crops, ripe berry bushes, bee nests and
 ### Tasting Notes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tasting Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/3-tasting-notes.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tasting Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/3-tasting-notes.d54bf40fd08d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -441,7 +441,7 @@ Herbalism leading Enchanting makes the Runic Warden.
 ### Harvest Lore
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Harvest Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/1-harvest-lore.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Harvest Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/1-harvest-lore.5f0c47adee5a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -458,7 +458,7 @@ Passive: your Harvest Moon sweeps (right-click a ripe crop with a hoe) drop an e
 ### Lore Compost
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lore Compost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/2-lore-compost.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lore Compost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/2-lore-compost.7fd8376b8f2b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -473,7 +473,7 @@ Sneak and right-click a composter with enchanted gear or an enchanted book in yo
 ### Blue Petals
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blue Petals" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/3-blue-petals.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blue Petals" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/3-blue-petals.30ace348ca25-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -493,7 +493,7 @@ Herbalism leading Excavation makes the Earthen Warden.
 ### Root Hunter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Root Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/1-root-hunter.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Root Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/1-root-hunter.99befe98f320-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -509,7 +509,7 @@ Passive: each ripe potato, carrot or beetroot crop your Harvest Moon sweep harve
 ### Shovel Sowing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shovel Sowing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/2-shovel-sowing.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shovel Sowing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/2-shovel-sowing.d13c457cce5a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -525,7 +525,7 @@ Sneak and right-click dirt or grass with seeds while a shovel is in your hotbar 
 ### Soft Ground Footing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soft Ground Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/3-soft-ground-footing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soft Ground Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/3-soft-ground-footing.550480883fbc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -545,7 +545,7 @@ Herbalism leading Golemancy makes the Clockwork Warden.
 ### Harvest Crew
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Harvest Crew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/1-harvest-crew.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Harvest Crew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/1-harvest-crew.5fe23b4df560-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -562,7 +562,7 @@ Passive: when you do a Harvest Moon sweep (right-click a ripe crop with a hoe) w
 ### Shared Compost
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Compost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/2-shared-compost.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Compost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/2-shared-compost.7655a5e24268-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -583,7 +583,7 @@ Passive: when you sneak and right-click a composter right next to one of your De
 ### Homegrown Heads
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Homegrown Heads" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/3-homegrown-heads.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Homegrown Heads" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/3-homegrown-heads.38beb4277088-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -602,7 +602,7 @@ Herbalism leading Hunter makes the Feral Warden.
 ### Forager's Edge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Forager&#x27;s Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-foragers-edge.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Forager's Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-foragers-edge.c5b7de4c4858-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1 min.
@@ -619,7 +619,7 @@ Passive: food that drops from ripe crops you break, such as carrots, potatoes or
 ### Thorn Hedge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thorn Hedge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/2-thorn-hedge.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thorn Hedge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/2-thorn-hedge.c96861347d4b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -639,7 +639,7 @@ Passive: sweet berry bushes you plant sting hostile mobs inside them for extra d
 ### Blood Meal
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Meal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/3-blood-meal.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Meal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/3-blood-meal.b172fbfe07dd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s.
@@ -660,7 +660,7 @@ Herbalism leading Kinetics makes the Kinetic Warden.
 ### Stomp Harvest
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stomp Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/1-stomp-harvest.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stomp Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/1-stomp-harvest.8a588e68e27f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -677,7 +677,7 @@ Land on farmland from a fall high enough to hurt to harvest and replant the ripe
 ### Fed Spring
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fed Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/2-fed-spring.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fed Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/2-fed-spring.7725e407ece6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -693,7 +693,7 @@ Passive: each food you eat gives you Jump Boost for a while, so you jump higher.
 ### Skating Bloom
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skating Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/3-skating-bloom.44a8909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skating Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/3-skating-bloom.a0b9bf5fa5bd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -715,7 +715,7 @@ Herbalism leading Nether makes the Infernal Warden.
 ### Hellgarden
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellgarden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/1-hellgarden.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellgarden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/1-hellgarden.987c43d8c920-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -732,7 +732,7 @@ Passive: while you have Wildgrowth (an aura that grows crops around you), a crim
 ### Nylium Bloom
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Nylium Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/2-nylium-bloom.566b21e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Nylium Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/2-nylium-bloom.bb3112560460-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s.
@@ -748,7 +748,7 @@ Sneak and right-click netherrack with a crimson or warped fungus to use the fung
 ### Rooted in Ash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rooted in Ash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/3-rooted-in-ash.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rooted in Ash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/3-rooted-in-ash.d18d32f7fe06-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -768,7 +768,7 @@ Herbalism leading Pickaxes makes the Deep Warden.
 ### Cave Garden
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cave Garden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cave Garden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden.a8a69dae334c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -786,7 +786,7 @@ Passive: while there are blocks above your head, such as underground, a pulse ar
 ### Moss Bloom
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Moss Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/2-moss-bloom.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Moss Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/2-moss-bloom.3319dabc1c11-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -802,7 +802,7 @@ Sneak and place a moss block on stone, deepslate, tuff, andesite, diorite or gra
 ### Miner's Lunch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Miner&#x27;s Lunch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Miner's Lunch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch.74cd6e11f2de-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -822,7 +822,7 @@ Herbalism leading Ranged makes the Far-Sighted Warden.
 ### Hive Mark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hive Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/1-hive-mark.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hive Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/1-hive-mark.52bef4b4567d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 4 s, 6 s, 8 s at levels 1, 2 and 3.
@@ -840,7 +840,7 @@ Shoot a mob while you hold a flower to send a few of the bees near you after it.
 ### Seeded Arrows
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seeded Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/2-seeded-arrows.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seeded Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/2-seeded-arrows.b056b5c4f238-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -859,7 +859,7 @@ Passive: an arrow you shoot into farmland makes a few of the crops around it gro
 ### Fed Quiver
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fed Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/3-fed-quiver.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fed Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/3-fed-quiver.e0350a3bd33b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -877,6 +877,10 @@ Herbalism leading Rift makes the Rifted Warden.
 
 ### Rift Harvest
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rift Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/1-rift-harvest.d8e7009d85f0-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 First slot. No cooldown.
 
 Passive: produce from your Harvest Moon sweeps (right-click a ripe crop with a hoe) goes into your ender chest, or into the containers beside your chosen Rift Anchor (Pocket Realm's travel block). Seeds stay with you. Sneak and right-click one of your anchors with a hoe to choose it, and again to unchoose it.
@@ -890,7 +894,7 @@ Passive: produce from your Harvest Moon sweeps (right-click a ripe crop with a h
 ### Void Compost
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Compost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/2-void-compost.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void Compost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/2-void-compost.075535ca0f40-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -907,7 +911,7 @@ Passive: when you sneak and right-click a composter to run Harvest Moon's compos
 ### Chorus Luck
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chorus Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/3-chorus-luck.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chorus Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/3-chorus-luck.af2880afbc8c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -926,7 +930,7 @@ Herbalism leading Seaborne makes the Tidal Warden.
 ### Monsoon Fields
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Monsoon Fields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/1-monsoon-fields.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Monsoon Fields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/1-monsoon-fields.9ece1e4408a4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -946,7 +950,7 @@ Passive: while you stand in water or rain and have Wildgrowth, a second growth p
 ### Fish Fertilizer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fish Fertilizer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/2-fish-fertilizer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fish Fertilizer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/2-fish-fertilizer.569ec1b3dd45-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -962,7 +966,7 @@ Passive: when you sneak and right-click a composter to run Harvest Moon's compos
 ### Rain Shield
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rain Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/3-rain-shield.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rain Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/3-rain-shield.04c2a13a1800-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3.
@@ -982,7 +986,7 @@ Herbalism leading Stealth makes the Silent Warden.
 ### Swarm Cover
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Swarm Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/1-swarm-cover.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Swarm Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/1-swarm-cover.f487a982bed8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -999,7 +1003,7 @@ Passive: while you hold a flower, a mob that starts targeting you is swarmed by 
 ### Quiet Harvest
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quiet Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/2-quiet-harvest.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quiet Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/2-quiet-harvest.f1591828b0c6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1014,7 +1018,7 @@ Sneak and right-click a ripe crop with a hoe while you are invisible, from Umbra
 ### Night Snack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Night Snack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Night Snack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack.6703789908b1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
@@ -1033,7 +1037,7 @@ Herbalism leading Swords makes the Bladed Warden.
 ### Swarm Blade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Swarm Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/1-swarm-blade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Swarm Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/1-swarm-blade.244fa4f22aab-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 5 s.
@@ -1053,7 +1057,7 @@ Hit a mob with a sword while you hold a flower in your off hand to send a few of
 ### Tangling Pulse
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tangling Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/2-tangling-pulse.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tangling Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/2-tangling-pulse.0fd3cb87d460-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s.
@@ -1071,7 +1075,7 @@ Passive: while you hold a sword and have Wildgrowth, roots catch the hostile mob
 ### Rooted Stance
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rooted Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/3-rooted-stance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rooted Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/3-rooted-stance.328688b0ca70-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1088,6 +1092,10 @@ Passive: while you hold a sword and stand on farmland, grass, moss, mycelium or 
 Herbalism leading Taming makes the Wild Warden.
 
 ### Shepherd's Field
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shepherd's Field" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/1-shepherds-field.1be5474d6830-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 45 s.
 
@@ -1107,7 +1115,7 @@ Passive: when you break a ripe crop, your pets and the animals you have fed near
 ### Shared Supper
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Supper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/2-shared-supper.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Supper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/2-shared-supper.8c5776f7a9c4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1123,7 +1131,7 @@ Passive: when you eat, each hurt pet near you heals a little for every hunger po
 ### Flower Lure
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Flower Lure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/3-flower-lure.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Flower Lure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/3-flower-lure.9520066adbeb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1144,7 +1152,7 @@ Herbalism leading TragOul makes the Sanguine Warden.
 ### Grave Compost
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grave Compost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/1-grave-compost.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grave Compost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/1-grave-compost.7a7bff5ad606-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1163,7 +1171,7 @@ Passive: when you sneak and right-click a composter to run Harvest Moon's compos
 ### Blood Fertilizer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Fertilizer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/2-blood-fertilizer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Fertilizer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/2-blood-fertilizer.0c79d9ede129-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1180,7 +1188,7 @@ Passive: once your food is too low for Wildgrowth (the aura that grows crops aro
 ### Hungry Reservoir
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hungry Reservoir" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/3-hungry-reservoir.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hungry Reservoir" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/3-hungry-reservoir.7de6e0a5bae5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1199,7 +1207,7 @@ Herbalism leading Unarmed makes the Iron-Fisted Warden.
 ### Well Fed Fists
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Well Fed Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/1-well-fed-fists.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Well Fed Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/1-well-fed-fists.363a052f235e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1216,7 +1224,7 @@ Passive: when a food you eat would fill your food bar past full, each hunger poi
 ### Grounded Breath
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grounded Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/2-grounded-breath.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grounded Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/2-grounded-breath.37fa22f525c5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1232,7 +1240,7 @@ Passive: sneak and stand still with both hands empty, as you do to Meditate, and
 ### Planted Feet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Planted Feet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/3-planted-feet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Planted Feet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/3-planted-feet.4abe5cf54892-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

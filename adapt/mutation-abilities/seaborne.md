@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Seaborne"
 description: "The abilities of every mutation Seaborne leads"
 published: true
-date: 2026-12-01T00:00:00.000Z
+date: 2026-12-15T17:31:37.355Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -18,7 +18,7 @@ Seaborne leading Agility makes the Fleet Tidecaller.
 ### Surface Breach
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Surface Breach" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/1-surface-breach.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Surface Breach" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/1-surface-breach.15fcc4a8fcdb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -38,7 +38,7 @@ Passive: when Maelstrom's jet (sneak while swimming) carries you up out of the w
 ### Current Wind
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Current Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/2-current-wind.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Current Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/2-current-wind.89f2a95779e6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -57,7 +57,7 @@ Passive: sprint-swimming slowly stores up a speed boost, up to a cap. Start spri
 ### Thunder Dash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thunder Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/3-thunder-dash.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thunder Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/3-thunder-dash.556f25ca0df3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 20 s, 15 s, 12 s at levels 1, 2 and 3.
@@ -79,7 +79,7 @@ Seaborne leading Architect makes the Stonewrought Tidecaller.
 ### Wet Masonry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wet Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/1-wet-masonry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wet Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/1-wet-masonry.9b91f94adc70-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -94,7 +94,7 @@ Passive: while you are wet (in water, or with rain falling on you), and for a sh
 ### Reef Breaker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Reef Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/2-reef-breaker.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Reef Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/2-reef-breaker.ffda79400a3f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -111,7 +111,7 @@ Passive: in water you mine prismarine, sea lanterns, sponges and the other ocean
 ### Built Pond
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Built Pond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/3-built-pond.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Built Pond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/3-built-pond.2e851cc91acb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -134,7 +134,7 @@ Seaborne leading Axes makes the Cleaving Tidecaller.
 ### Breaching Trident
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Breaching Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/1-breaching-trident.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Breaching Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/1-breaching-trident.caeb2bd2cb5f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -153,7 +153,7 @@ Passive: each hit of a trident you throw adds a shred stack to the target (each 
 ### Storm Slam
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Storm Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/2-storm-slam.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Storm Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/2-storm-slam.8906b93bc690-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
@@ -169,7 +169,7 @@ Jump, sneak in midair with an axe in your main hand and land still sneaking whil
 ### Mangrove Diver
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mangrove Diver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/3-mangrove-diver.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mangrove Diver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/3-mangrove-diver.48e858fa8c46-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -190,7 +190,7 @@ Seaborne leading Blocking makes the Shielded Tidecaller.
 ### Ram Jet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ram Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/1-ram-jet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ram Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/1-ram-jet.9431c7b955eb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -211,7 +211,7 @@ Passive: with a shield in your off hand, Maelstrom's jet (sneak while swimming) 
 ### Ward Shell
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ward Shell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-ward-shell.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ward Shell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-ward-shell.2f939c0c8f0b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -228,7 +228,7 @@ Passive: while you hold a shield in your off hand and rain falls on you, you slo
 ### Prow Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Prow Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-prow-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Prow Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-prow-guard.d75ace54292b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -248,7 +248,7 @@ Seaborne leading Brewing makes the Distilled Tidecaller.
 ### Rain Dilution
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rain Dilution" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/1-rain-dilution.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rain Dilution" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/1-rain-dilution.0b23c33e2a6b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -265,7 +265,7 @@ Passive: every second you are wet (in water, or with rain falling on you), harmf
 ### Tipped Trident
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tipped Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/2-tipped-trident.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tipped Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/2-tipped-trident.2f37c12bb34f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -281,7 +281,7 @@ Throw a trident while holding a potion you brewed in your off hand to use up the
 ### Jet Wake
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Jet Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/3-jet-wake.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Jet Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/3-jet-wake.35cbcf073c31-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -304,7 +304,7 @@ Seaborne leading Chronos makes the Timeless Tidecaller.
 ### Echo Trident
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Echo Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/1-echo-trident.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Echo Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/1-echo-trident.8feacd5d3c42-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -322,7 +322,7 @@ Passive: a moment after a trident you throw hits a target, the hit repeats for a
 ### Frozen Bolt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frozen Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/2-frozen-bolt.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Frozen Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/2-frozen-bolt.9ba5c8018cb5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -337,7 +337,7 @@ Passive: when Maelstrom's lightning (in water or rain, your hits call it on the 
 ### Breath Bank
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Breath Bank" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/3-breath-bank.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Breath Bank" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/3-breath-bank.ace5fc0503aa-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -357,7 +357,7 @@ Seaborne leading Crafting makes the Forged Tidecaller.
 ### Gutting Table
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gutting Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/1-gutting-table.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gutting Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/1-gutting-table.91dca4ac8df5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -372,7 +372,7 @@ Passive: each fish you catch has a chance to come with a second one. Boots, bowl
 ### Tide Mending
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tide Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/2-tide-mending.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tide Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/2-tide-mending.b16c61a14dbb-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -387,7 +387,7 @@ Passive: when a damaged trident you throw hits a mob or player, it uses one pris
 ### Salvager's Kit
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Salvager&#x27;s Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/3-salvagers-kit.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Salvager's Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/3-salvagers-kit.6ab1ff883945-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -406,7 +406,7 @@ Seaborne leading Discovery makes the Wayfaring Tidecaller.
 ### Charted Catch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Charted Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/1-charted-catch.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Charted Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/1-charted-catch.4c90b3880ab0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1 min.
@@ -422,7 +422,7 @@ Passive: a catch you reel in may also bring up a sea chart, a paper with the coo
 ### Sunken Relics
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sunken Relics" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/2-sunken-relics.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sunken Relics" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/2-sunken-relics.af601eeac444-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -437,7 +437,7 @@ Passive: the first time you open a sunken chest, barrel or other container (wate
 ### Studied Waters
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Studied Waters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/3-studied-waters.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Studied Waters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/3-studied-waters.1849bf6a93cc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -456,7 +456,7 @@ Seaborne leading Enchanting makes the Runic Tidecaller.
 ### Deep Tome
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/1-deep-tome.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/1-deep-tome.322f0e0119a7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -472,7 +472,7 @@ Passive: when you catch something while holding an enchanted fishing rod or trid
 ### Drowned Siphon
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Drowned Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/2-drowned-siphon.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Drowned Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/2-drowned-siphon.d31a2c4a80a2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -487,7 +487,7 @@ Passive: when you kill a drowned that holds a trident, using a trident thrown or
 ### Brine Mend
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brine Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/3-brine-mend.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brine Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/3-brine-mend.646b124c9994-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -506,7 +506,7 @@ Seaborne leading Excavation makes the Earthen Tidecaller.
 ### Seabed Bore
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seabed Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-excavation/1-seabed-bore.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seabed Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-excavation/1-seabed-bore.2c2ea84925ac-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -523,7 +523,7 @@ Passive: when Maelstrom's jet (sneak while swimming) runs you into sand, gravel,
 ### Muddy Waters
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Muddy Waters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-excavation/2-muddy-waters.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Muddy Waters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-excavation/2-muddy-waters.b5c899b12f74-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -538,7 +538,7 @@ Passive: when you fish over a bottom of sand, gravel, clay or mud, a catch may b
 ### Trident Spade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trident Spade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-excavation/3-trident-spade.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trident Spade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-excavation/3-trident-spade.fa5b85281ce3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 8 s.
@@ -558,7 +558,7 @@ Seaborne leading Golemancy makes the Clockwork Tidecaller.
 ### Storm Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Storm Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/1-storm-charge.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Storm Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/1-storm-charge.117697c24ba2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -576,7 +576,7 @@ Passive: when Maelstrom's lightning (in water or rain, your hits call it on the 
 ### Diving Bell
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Diving Bell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/2-diving-bell.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Diving Bell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/2-diving-bell.1ad2f2a3f0a7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -592,7 +592,7 @@ Passive: while you are in water within a few blocks of an iron golem you have bo
 ### Ward Wall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ward Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/3-ward-wall.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ward Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/3-ward-wall.62187b34c044-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 6 s.
@@ -610,6 +610,10 @@ Passive: Leviathan's Tidal Ward is absorption hearts that build while you are we
 Seaborne leading Herbalism makes the Verdant Tidecaller.
 
 ### Kelp Garden
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Kelp Garden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/1-kelp-garden.bb057f535ff4-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 3 s.
 
@@ -632,7 +636,7 @@ Passive: while you are in water, kelp, sea pickles and coral fans around you gro
 ### Chummed Water
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chummed Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/2-chummed-water.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chummed Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/2-chummed-water.79b3c97a53d5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -649,7 +653,7 @@ Passive: with seeds, wheat, bread, a carrot, a potato or a beetroot in your off 
 ### Air Pockets
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Air Pockets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/3-air-pockets.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Air Pockets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/3-air-pockets.da878c52703e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -668,7 +672,7 @@ Seaborne leading Hunter makes the Feral Tidecaller.
 ### Trident Harpoon
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trident Harpoon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/1-trident-harpoon.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trident Harpoon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/1-trident-harpoon.6e5556781810-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -688,7 +692,7 @@ Passive: a mob hit by a trident you throw is pulled a few blocks toward you a mo
 ### Ink Escape
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ink Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/2-ink-escape.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ink Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/2-ink-escape.4883a21527d0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -704,7 +708,7 @@ Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its
 ### Bitten Luck
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bitten Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/3-bitten-luck.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bitten Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/3-bitten-luck.1e416764e7aa-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -723,7 +727,7 @@ Seaborne leading Kinetics makes the Kinetic Tidecaller.
 ### Jet Lance
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Jet Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/1-jet-lance.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Jet Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/1-jet-lance.d9e26a78fc28-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -742,7 +746,7 @@ Passive: with a trident or spear in your main hand, Maelstrom's jet (sneak while
 ### Breach Leap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Breach Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/2-breach-leap.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Breach Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/2-breach-leap.32e8c1a67d98-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 2 s.
@@ -759,7 +763,7 @@ Passive: when you sprint-swim up and out of the water, you leap a few blocks hig
 ### Gust Trident
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gust Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/3-gust-trident.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gust Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/3-gust-trident.ed7e52268532-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -781,7 +785,7 @@ Seaborne leading Nether makes the Infernal Tidecaller.
 ### Quenching Trident
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quenching Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-nether/1-quenching-trident.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quenching Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-nether/1-quenching-trident.6d8933055c73-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -799,7 +803,7 @@ Passive: when a trident you throw hits a target that is on fire, it puts the fir
 ### Lava Jet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-nether/2-lava-jet.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lava Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-nether/2-lava-jet.722a0d0fb4a0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 1 s.
@@ -816,7 +820,7 @@ Passive: while you have Fire Resistance, sneak in lava to jet forward where you 
 ### Lava Fishing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Fishing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-nether/3-lava-fishing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lava Fishing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-nether/3-lava-fishing.236ce2ce8e25-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3, started by a catch; a miss starts none.
@@ -838,7 +842,7 @@ Seaborne leading Pickaxes makes the Deep Tidecaller.
 ### Deep Line
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/1-deep-line.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/1-deep-line.2fe20e6fb995-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -855,7 +859,7 @@ Passive: when you catch something with your bobber deep underground, in the deep
 ### Deep Water Core
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Water Core" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/2-deep-water-core.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Water Core" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/2-deep-water-core.c5e0069f5d42-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -872,7 +876,7 @@ Passive: in water, mining deepslate and deepslate ores with a pickaxe gets an ex
 ### Prospector's Trident
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Prospector&#x27;s Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/3-prospectors-trident.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Prospector's Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/3-prospectors-trident.2e04405e7f92-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 15 s, 10 s, 6 s at levels 1, 2 and 3.
@@ -891,7 +895,7 @@ Seaborne leading Ranged makes the Far-Sighted Tidecaller.
 ### Seeking Trident
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seeking Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-ranged/1-seeking-trident.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seeking Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-ranged/1-seeking-trident.c1e79ca956dc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -914,7 +918,7 @@ Passive: when a trident you throw hits a target, a mob just behind it takes a sh
 ### Pinning Hook
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pinning Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-ranged/2-pinning-hook.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pinning Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-ranged/2-pinning-hook.16188c629ad4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -932,7 +936,7 @@ Passive: a mob or player you hook with your fishing rod gets Slowness while your
 ### Rain Quiver
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rain Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-ranged/3-rain-quiver.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rain Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-ranged/3-rain-quiver.0b93164f958e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -952,7 +956,7 @@ Seaborne leading Rift makes the Rifted Tidecaller.
 ### Rift Hook
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/1-rift-hook.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/1-rift-hook.2b9da6fccca0-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -967,7 +971,7 @@ Passive: when you reel in a mob hooked on your fishing rod, it teleports right i
 ### Pearl Trident
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pearl Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/2-pearl-trident.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pearl Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/2-pearl-trident.a992f53b9737-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -982,7 +986,7 @@ Throw a trident with an ender pearl in your off hand to spend the pearl and tele
 ### Ender Creel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ender Creel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/3-ender-creel.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ender Creel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/3-ender-creel.799d507ad4e3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1000,7 +1004,7 @@ Seaborne leading Stealth makes the Silent Tidecaller.
 ### Ink Shroud
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ink Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/1-ink-shroud.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ink Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/1-ink-shroud.6a053ebdfdbc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
@@ -1016,7 +1020,7 @@ Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its
 ### Jet Decoy
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Jet Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/2-jet-decoy.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Jet Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/2-jet-decoy.f52858952fa1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 25 s, 20 s, 15 s at levels 1, 2 and 3.
@@ -1032,7 +1036,7 @@ Passive: Maelstrom's jet (sneak while swimming) leaves a decoy where it started:
 ### Silent Trident
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Silent Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/3-silent-trident.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Silent Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/3-silent-trident.f927fdc6eed9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
@@ -1053,7 +1057,7 @@ Seaborne leading Swords makes the Bladed Tidecaller.
 ### Riptide Cut
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Riptide Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-swords/1-riptide-cut.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Riptide Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-swords/1-riptide-cut.5ed9412f3185-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1073,7 +1077,7 @@ Passive: with a sword in your main hand, Maelstrom's jet (sneak while swimming) 
 ### Tidal Edge Ward
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tidal Edge Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-swords/2-tidal-edge-ward.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tidal Edge Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-swords/2-tidal-edge-ward.1a98c69c6b94-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1088,7 +1092,7 @@ Passive: while you are wet (in water, or with rain falling on you), each kill yo
 ### Bleeding Trident
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bleeding Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-swords/3-bleeding-trident.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bleeding Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-swords/3-bleeding-trident.6e8e477642a6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1109,7 +1113,7 @@ Seaborne leading Taming makes the Wild Tidecaller.
 ### Pod Leader
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pod Leader" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/1-pod-leader.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pod Leader" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/1-pod-leader.4c15c80771f5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1128,7 +1132,7 @@ Right-click a dolphin with raw cod or salmon to feed it one and make it follow y
 ### Storm Pack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Storm Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/2-storm-pack.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Storm Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/2-storm-pack.367544d60430-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1144,7 +1148,7 @@ Passive: while rain falls where your pet is, each pet you tamed calls lightning 
 ### Ship's Cat
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ship&#x27;s Cat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/3-ships-cat.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ship's Cat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/3-ships-cat.6c8fd2398244-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 min, 7 min, 5 min at levels 1, 2 and 3.
@@ -1163,7 +1167,7 @@ Seaborne leading TragOul makes the Sanguine Tidecaller.
 ### Leeching Trident
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Leeching Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/1-leeching-trident.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Leeching Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/1-leeching-trident.dec085c24e47-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1180,7 +1184,7 @@ Passive: when a trident you throw damages a target while you are hurt, you heal 
 ### Cursed Ink
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cursed Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/2-cursed-ink.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cursed Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/2-cursed-ink.2280acf4a20b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1195,7 +1199,7 @@ Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its
 ### Thunder Pyre
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thunder Pyre" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/3-thunder-pyre.72732ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thunder Pyre" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/3-thunder-pyre.fd9192bc0fa6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1218,7 +1222,7 @@ Seaborne leading Unarmed makes the Iron-Fisted Tidecaller.
 ### Jet Punch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Jet Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/1-jet-punch.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Jet Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/1-jet-punch.1a38883412e1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1237,7 +1241,7 @@ Passive: with nothing in your main hand, Maelstrom's jet (sneak while swimming) 
 ### Thunder Knuckle
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thunder Knuckle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/2-thunder-knuckle.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thunder Knuckle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/2-thunder-knuckle.fbc366caaf9e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -1253,7 +1257,7 @@ Passive: while you are wet (in water, or with rain falling on you), the last pun
 ### Tide Meditation
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tide Meditation" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/3-tide-meditation.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tide Meditation" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/3-tide-meditation.b00a2ce0fc4c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

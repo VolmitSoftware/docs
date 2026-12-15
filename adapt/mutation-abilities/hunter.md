@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Hunter"
 description: "The abilities of every mutation Hunter leads"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-15T17:31:37.355Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -18,7 +18,7 @@ Hunter leading Agility makes the Fleet Predator.
 ### Startle Leap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Startle Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/1-startle-leap.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Startle Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/1-startle-leap.7d4926d444f0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -37,7 +37,7 @@ Passive: when a mob or player hits you in melee while you sprint, you are thrown
 ### Running Kill
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Running Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/2-running-kill.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Running Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/2-running-kill.204f81fb8be4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -52,7 +52,7 @@ Passive: a kill you make while running at Slipstream's top speed rolls for Stalk
 ### Ghost Slide
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghost Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/3-ghost-slide.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ghost Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/3-ghost-slide.288792146347-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
@@ -73,7 +73,7 @@ Hunter leading Architect makes the Stonewrought Predator.
 ### Sudden Blind
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sudden Blind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/1-sudden-blind.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sudden Blind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/1-sudden-blind.daff1e49e196-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
@@ -89,7 +89,7 @@ Passive: when a mob hits you in melee, a wall of tinted glass two blocks high ri
 ### Chalked Trail
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chalked Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-chalked-trail.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chalked Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-chalked-trail.d06d297010b3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -106,7 +106,7 @@ Passive: while a mob is on your blood trail, white ash marks are left on the gro
 ### Home Ground
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Home Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/3-home-ground.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Home Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/3-home-ground.63d676ee40ab-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -127,7 +127,7 @@ Hunter leading Axes makes the Cleaving Predator.
 ### Wounded Swing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wounded Swing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/1-wounded-swing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wounded Swing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/1-wounded-swing.b22f5021c949-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -144,7 +144,7 @@ Passive: while you are below full health, your axe hits widen Sundering Cleave's
 ### Bark Mend
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bark Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/2-bark-mend.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bark Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/2-bark-mend.1d1b71f56412-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -159,7 +159,7 @@ Passive: when a hit you take sets off Blood Frenzy while you carry Bark Hide abs
 ### Big Game Sunder
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Big Game Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/3-big-game-sunder.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Big Game Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/3-big-game-sunder.4eb2d8df4122-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -178,7 +178,7 @@ Hunter leading Blocking makes the Shielded Predator.
 ### Cornered Quarry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cornered Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/1-cornered-quarry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cornered Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/1-cornered-quarry.e1df8f88969b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -193,7 +193,7 @@ Passive: while you hold a shield in your off hand, melee hits from a target on y
 ### Tusk Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tusk Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/2-tusk-guard.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tusk Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/2-tusk-guard.e463248ea6ed-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -209,7 +209,7 @@ Passive: with Apex Predator, when big game (ravagers, iron golems, wardens, elde
 ### Trail Return
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trail Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-trail-return.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trail Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-trail-return.43f2f98774e9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -229,7 +229,7 @@ Hunter leading Brewing makes the Distilled Predator.
 ### Trophy Reagents
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Reagents" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/1-trophy-reagents.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trophy Reagents" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/1-trophy-reagents.7245e54d6977-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -245,7 +245,7 @@ Passive: your Stalker's Trail trophy kills (kills made while sneaking or with a 
 ### Reflex Swig
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Reflex Swig" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/2-reflex-swig.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Reflex Swig" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/2-reflex-swig.adfc45d45f45-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
@@ -260,7 +260,7 @@ Passive: when a hit leaves you below a share of your health, you instantly drink
 ### Blooded Vial
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blooded Vial" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/3-blooded-vial.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blooded Vial" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/3-blooded-vial.0e1ca7ce99d0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -280,7 +280,7 @@ Hunter leading Chronos makes the Timeless Predator.
 ### Patient Predator
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Patient Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/1-patient-predator.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Patient Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/1-patient-predator.f2c049a1b363-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -296,7 +296,7 @@ Passive: Apex Predator remembers your stacks on your last few targets for a whil
 ### Hunted Mark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunted Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/2-hunted-mark.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hunted Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/2-hunted-mark.9855098310d6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 90 s, 70 s, 50 s at levels 1, 2 and 3.
@@ -312,7 +312,7 @@ Passive: when a hit leaves you below half health, the spot where you stood a mom
 ### Clean Hour
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Clean Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/3-clean-hour.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Clean Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/3-clean-hour.0e12a768e8e2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -332,7 +332,7 @@ Hunter leading Crafting makes the Forged Predator.
 ### Field Dressing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Dressing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/1-field-dressing.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Dressing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/1-field-dressing.df7a059f772c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -347,7 +347,7 @@ Passive: with Field Workshop, a few of the drops from each mob you kill are turn
 ### Lucky Craft
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lucky Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/2-lucky-craft.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lucky Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/2-lucky-craft.5c39957f88cd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -363,7 +363,7 @@ Passive: for a while after a hit you take gives you Hunter's Luck, any tool or a
 ### Honed Focus
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Honed Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/3-honed-focus.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Honed Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/3-honed-focus.441e55e11c39-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -383,7 +383,7 @@ Hunter leading Discovery makes the Wayfaring Predator.
 ### Big Game Compass
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Big Game Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Big Game Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass.33baa52cb4d7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -400,7 +400,7 @@ Passive: with Omniscience, your action bar shows the nearest ravager, warden or 
 ### First Trophy
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of First Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/2-first-trophy.483785f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of First Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/2-first-trophy.51af5e8921b1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -415,7 +415,7 @@ Passive: the first time you kill each kind of mob (the kill Explorer's Luck rewa
 ### Snare Alarm
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Snare Alarm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/3-snare-alarm.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Snare Alarm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/3-snare-alarm.aa8ae74cc52c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -435,7 +435,7 @@ Hunter leading Enchanting makes the Runic Predator.
 ### Enchanted Quarry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Enchanted Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/1-enchanted-quarry.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Enchanted Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/1-enchanted-quarry.1f08e93bf907-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -450,7 +450,7 @@ Passive: killing a mob on your blood trail that wears or holds enchanted gear ma
 ### Trophy Tome
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/2-trophy-tome.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trophy Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/2-trophy-tome.850e1060f952-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -465,7 +465,7 @@ Passive: a Stalker's Trail trophy kill (made while sneaking or with a long-range
 ### Rune Trail
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rune Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/3-rune-trail.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rune Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/3-rune-trail.56f75318fd80-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -485,7 +485,7 @@ Hunter leading Excavation makes the Earthen Predator.
 ### Go to Ground
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Go to Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/1-go-to-ground.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Go to Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/1-go-to-ground.181a2395560f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 25 s, 20 s, 15 s at levels 1, 2 and 3.
@@ -501,7 +501,7 @@ Passive: when you survive a hit while standing on dirt, grass, sand, gravel or o
 ### Ambush Shaft
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ambush Shaft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-ambush-shaft.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ambush Shaft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-ambush-shaft.7d297e798b82-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -517,7 +517,7 @@ Passive: while a solid block is just above your head, as in a shaft you dug, eac
 ### Lucky Sifting
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lucky Sifting" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-lucky-sifting.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lucky Sifting" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-lucky-sifting.bcb5393d5455-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -538,7 +538,7 @@ Hunter leading Golemancy makes the Clockwork Predator.
 ### Shared Instinct
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/1-shared-instinct.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/1-shared-instinct.133e6744a160-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -555,7 +555,7 @@ Passive: when a hit you take sets off Blood Frenzy, your golems near you get Str
 ### Gatherer Spoils
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gatherer Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/2-gatherer-spoils.f6ddda6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gatherer Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/2-gatherer-spoils.22ab80254ab0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -570,7 +570,7 @@ Passive: when you kill a mob and its drops do not all fit in your inventory, the
 ### Iron Adrenaline
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/3-iron-adrenaline.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Iron Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/3-iron-adrenaline.329fb3f1e250-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -590,7 +590,7 @@ Hunter leading Herbalism makes the Verdant Predator.
 ### Swarm Call
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Swarm Call" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/1-swarm-call.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Swarm Call" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/1-swarm-call.414250c2a1c7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -607,7 +607,7 @@ Passive: with Wildgrowth, when a mob hits you, in melee or with a projectile, wh
 ### Baited Snare
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Baited Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-baited-snare.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Baited Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-baited-snare.1c5468d6aea1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -628,7 +628,7 @@ Right-click a block with a snare while holding wheat, carrots or seeds in your o
 ### Rooted Stand
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rooted Stand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/3-rooted-stand.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rooted Stand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/3-rooted-stand.ffdb5c9d6e54-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -647,7 +647,7 @@ Hunter leading Kinetics makes the Kinetic Predator.
 ### Wounded Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wounded Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/1-wounded-charge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wounded Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/1-wounded-charge.755d7ed875a8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -663,7 +663,7 @@ Passive: when a hit you take sets off Blood Frenzy, your next melee hit with a s
 ### Big Game Breach
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Big Game Breach" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/2-big-game-breach.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Big Game Breach" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/2-big-game-breach.f1e825f1fb3c-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -678,7 +678,7 @@ Passive: with Apex Predator, a mace smash attack that lands on big game (ravager
 ### Trail Lunge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trail Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/3-trail-lunge.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trail Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/3-trail-lunge.05d3731d6e3d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -701,7 +701,7 @@ Hunter leading Nether makes the Infernal Predator.
 ### Fire Blooded
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fire Blooded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/1-fire-blooded.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fire Blooded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/1-fire-blooded.aeeedbe8b033-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -716,7 +716,7 @@ Passive: burns from lava and magma blocks set off Blood Frenzy (bonus damage, a 
 ### Nether Trophies
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Nether Trophies" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/2-nether-trophies.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Nether Trophies" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/2-nether-trophies.c0dc94279e8a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -731,7 +731,7 @@ Passive: your Stalker's Trail trophy kills (kills made while sneaking or with a 
 ### Ember Snare
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ember Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/3-ember-snare.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ember Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/3-ember-snare.3bb9d2b1348a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -750,7 +750,7 @@ Hunter leading Pickaxes makes the Deep Predator.
 ### Spawner Hunt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spawner Hunt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/1-spawner-hunt.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spawner Hunt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/1-spawner-hunt.dc242dfa5d00-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -767,7 +767,7 @@ Passive: once you have killed enough mobs that came out of one spawner, breaking
 ### Stone Trail
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/2-stone-trail.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stone Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/2-stone-trail.78ca804e7fd4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -783,7 +783,7 @@ Passive: when the nearest mob on your blood trail is hidden from you behind a fe
 ### Hard Hide
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hard Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hard Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide.f781a5e39892-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
@@ -800,6 +800,10 @@ Passive: with Eternal Pick, a hit you take within a few seconds of breaking a bl
 Hunter leading Ranged makes the Far-Sighted Predator.
 
 ### Called Shot
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Called Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/1-called-shot.e3ad3fe382ef-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. No cooldown.
 
@@ -825,7 +829,7 @@ Passive: while you hold a Tracker's Compass set to a kind of mob, the nearest wi
 ### Spooked Draw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spooked Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/2-spooked-draw.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spooked Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/2-spooked-draw.f401b237ca5b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
@@ -844,7 +848,7 @@ Passive: after any hit you take, the next arrow you shoot within a few seconds f
 ### Long Game
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Long Game" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/3-long-game.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Long Game" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/3-long-game.642f81d322ba-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -864,7 +868,7 @@ Hunter leading Rift makes the Rifted Predator.
 ### Pearl Yank
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pearl Yank" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/1-pearl-yank.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pearl Yank" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/1-pearl-yank.d5e72e671dbc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -879,7 +883,7 @@ Passive: when an ender pearl you throw lands, the nearest mob on your blood trai
 ### Hunted Blink
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunted Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/2-hunted-blink.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hunted Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/2-hunted-blink.5633a2724e85-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -894,7 +898,7 @@ Passive: when a hit you take sets off Blood Frenzy, Phase Step's blink (double j
 ### Pearl Snare
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pearl Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/3-pearl-snare.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pearl Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/3-pearl-snare.e81ad496be80-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -913,7 +917,7 @@ Hunter leading Seaborne makes the Tidal Predator.
 ### Blood in the Water
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood in the Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/1-blood-in-the-water.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood in the Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/1-blood-in-the-water.6ee5f56ba557-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 2 s.
@@ -931,7 +935,7 @@ Passive: when you hit a mob on your blood trail while it is in water, nearby dol
 ### Shark Burst
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shark Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/2-shark-burst.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shark Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/2-shark-burst.1ac84d8399e8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 2 s.
@@ -948,7 +952,7 @@ Passive: when you take a hit while in water, you are thrown forward where you lo
 ### Sea Trophies
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sea Trophies" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/3-sea-trophies.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sea Trophies" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/3-sea-trophies.1014c6bfc895-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -968,7 +972,7 @@ Hunter leading Stealth makes the Silent Predator.
 ### Ambush Instinct
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ambush Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ambush Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct.e494dca3cb39-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -984,7 +988,7 @@ Passive: when a hit you take turns you invisible through Vanishing Step, mobs ne
 ### Smoke Flight
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smoke Flight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/2-smoke-flight.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smoke Flight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/2-smoke-flight.91e2e1883f1c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
@@ -1001,7 +1005,7 @@ Passive: when a hit you take sets off Blood Frenzy and you carry gunpowder, one 
 ### Shadow Mend
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shadow Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/3-shadow-mend.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shadow Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/3-shadow-mend.20677314a293-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1020,7 +1024,7 @@ Hunter leading Swords makes the Bladed Predator.
 ### Patient Kill
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Patient Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/1-patient-kill.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Patient Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/1-patient-kill.f845f30a3855-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1036,7 +1040,7 @@ Passive: with Duelist's Verdict, a sword hit that would leave its target below a
 ### Trail Closer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trail Closer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/2-trail-closer.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trail Closer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/2-trail-closer.a0aa46d3ad0c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 2 s.
@@ -1052,7 +1056,7 @@ Passive: when you sprint and hit a target on your blood trail with a sword, you 
 ### Desperate Bleed
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Desperate Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/3-desperate-bleed.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Desperate Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/3-desperate-bleed.ec89a95fcbd9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1069,6 +1073,10 @@ Passive: when a sword hit gives a target Witherblade's Wither (it bleeds and can
 Hunter leading Taming makes the Wild Predator.
 
 ### Pack Hunt
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Hunt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/1-pack-hunt.00a05cfbe118-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 First slot. Cooldown: 5 s.
 
@@ -1089,7 +1097,7 @@ Passive: a few of your pets near you go after the nearest mob on your blood trai
 ### Pack Adrenaline
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/2-pack-adrenaline.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/2-pack-adrenaline.38c9cd368fcf-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1105,7 +1113,7 @@ Passive: when a hit you take sets off Blood Frenzy, your pets near you get Speed
 ### Trophy Treats
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Treats" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/3-trophy-treats.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trophy Treats" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/3-trophy-treats.0f5f730b736a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1126,7 +1134,7 @@ Hunter leading TragOul makes the Sanguine Predator.
 ### Bleeding Kin
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bleeding Kin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/1-bleeding-kin.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bleeding Kin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/1-bleeding-kin.e95cc768615d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1142,7 +1150,7 @@ Passive: each melee hit on a mob on your blood trail also hurts the nearest othe
 ### Bleeding Snare
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bleeding Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/2-bleeding-snare.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bleeding Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/2-bleeding-snare.51027c699e0d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1158,7 +1166,7 @@ Passive: a mob your snare roots or catches bleeds for a few seconds, losing some
 ### Trophy Bones
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Bones" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/3-trophy-bones.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trophy Bones" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/3-trophy-bones.c3a3c9cfdc79-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1177,7 +1185,7 @@ Hunter leading Unarmed makes the Iron-Fisted Predator.
 ### Cornered Brawler
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cornered Brawler" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/1-cornered-brawler.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cornered Brawler" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/1-cornered-brawler.23796fbe9023-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1193,7 +1201,7 @@ Passive: with Blood Frenzy, your hits without a weapon deal extra damage the low
 ### Trail Pounce
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trail Pounce" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/2-trail-pounce.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trail Pounce" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/2-trail-pounce.7e2b81118a92-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1208,7 +1216,7 @@ Passive: a sprinting hit without a weapon on a target on your blood trail deals 
 ### Clean Fist
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Clean Fist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/3-clean-fist.ef8820c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Clean Fist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/3-clean-fist.9a29cc543854-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
