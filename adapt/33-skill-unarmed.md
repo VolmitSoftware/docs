@@ -2,12 +2,14 @@
 title: "Skill - Unarmed"
 description: "Unarmed XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-15T05:59:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Unarmed gains XP from attacks with no melee tool in the main hand. Axes, pickaxes, hoes, shovels, swords, tridents, spears, and maces disable the skill. Other items still count, and some adaptations also require an empty off hand. Its 12 adaptations add punch damage, sprint charges, combos, disarms, slowing, shockwaves, block breaking, grappling, recovery, and meditation. Glass Cannon scales with worn armor, and Meditation requires empty hands.
+
+[Watch the Unarmed Masterwork walkthrough](/adapt/masterworks/unarmed) to see **Iron Body**, the 3 masteries, the capstone and each adaptation’s bonuses.
 
 ## How you earn Unarmed XP
 

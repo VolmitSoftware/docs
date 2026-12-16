@@ -2,13 +2,15 @@
 title: "Skill - Swords"
 description: "Swords XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 
 Adaptations add dual-wield bonuses, low-health damage, counters, attack-speed chains, lunges, area attacks, poison, bleeding, slowing, absorption, duel bonuses, foliage clearing, temporary sharpening, and a named sword that gains damage from kills.
+
+[Watch the Swords Masterwork walkthrough](/adapt/masterworks/swords) to see **Parry**, the 3 masteries, the capstone and each adaptation’s bonuses.
 
 ## Player preferences
 

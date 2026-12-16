@@ -2,12 +2,14 @@
 title: "Skill - Blocking"
 description: "Blocking XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Blocking gains XP when damage is taken while a shield is raised. Its 14 adaptations cover timed guards, counters, projectile reflection, stationary defense, armor repair, ally protection, shield recovery, Multi-Armor, and recipes for chainmail, saddles, horse armor, and an upgraded shield.
+
+[Watch the Blocking Masterwork walkthrough](/adapt/masterworks/blocking) to see **Guard Chain**, the 4 masteries, the capstone and each adaptation’s bonuses.
 
 ## Earning XP
 

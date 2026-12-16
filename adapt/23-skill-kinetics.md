@@ -2,12 +2,14 @@
 title: "Skill - Kinetics"
 description: "Kinetics XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-01T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Kinetics gains XP from mace smashes, spear charges, knockback, slime or bed bounces, piston launches, levitation, large survived falls, falling anvils, and working an anvil or grindstone. A fall that hurts you pays `fallXpPerBlock` per block past the first `fallXpFreeBlocks`, up to `fallXpCap`, at most once per `fallXpCooldownMs`; landing within `fallXpRepeatRadius` blocks of one of your last three paid landings pays nothing. Softened or cushioned falls pay the break-fall award instead. Taking an anvil result pays `anvilUseXpPerLevel` per experience level it cost. Taking a grindstone result pays `grindstoneXpPerEnchantLevel` per enchantment level removed, curses excluded; repairs that strip nothing pay nothing. Its 18 adaptations change movement, mace attacks, and spear combat. Most combat hooks require Paper events. Placed anvils stay tracked through piston movement and falling, so the owner and nearby players receive credit when an anvil hits.
+
+[Watch the Kinetics Masterwork walkthrough](/adapt/masterworks/kinetics) to see **Perpetual Motion**, the 3 masteries, the capstone and each adaptation’s bonuses.
 
 ## Adaptations
 

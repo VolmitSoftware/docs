@@ -1,0 +1,80 @@
+---
+title: "Axes Masterwork"
+description: "How Heavy Blow works, which Axes adaptations share power and what the capstone adds"
+published: true
+date: 2026-12-16T01:14:11.000Z
+tags: "adapt, masterworks"
+editor: markdown
+dateCreated: 2026-12-16T01:14:11.000Z
+---
+
+← [Architect](/adapt/masterworks/architect) · [All Masterworks](/adapt/masterworks) · [Blocking](/adapt/masterworks/blocking) →
+
+## Heavy Blow
+
+Land three axe hits on one target within four seconds. The third hit launches the target and doubles your Cleave arc.
+
+**Capstone** · You have six seconds to land the hits. The launch also fully shreds the target's armor.
+
+## Masterwork Axes
+
+Open [Axes](/adapt/13-skill-axes) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Heavy Blow for free. This permanently closes [mutations involving Axes](/adapt/mutation-abilities/axes).
+
+<div class="adapt-demo">
+<video aria-label="How to masterwork Axes, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/axes.0b43bb17de6f-ingame.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+## Masteries
+
+Each mastery costs **20 Axes knowledge**. Its learned members share one power slot. You can buy the masteries in any order and level each adaptation separately.
+
+### Woodsman
+
+Sneak while breaking a log to fell the whole tree, leaves included. You gain four blocks of reach.
+
+**Shared slot** · Axe Chop, Wood-Miner, Leaf-Miner, Axe Drop to Inventory, Lucy's Log-Swapper, Iris Feller (with Iris)
+
+### Armor Breaker
+
+Extra hits from Cleave shred armor. At full shred, axe damage increases by 15% for four seconds.
+
+**Shared slot** · Sunder, Cleave
+
+### Hurler
+
+A thrown axe that splits a shield also deals Shield Splitter's bonus damage.
+
+**Shared slot** · Throwing Axe, Shield Splitter
+
+### Ironbark
+
+Ground Smash spends the absorption hearts you earned chopping wood. Each heart adds 20% to the radius and damage.
+
+**Shared slot** · Bark Hide, Axe Ground Smash
+
+## Capstone
+
+Once all 4 masteries show **Owned**, select **Buy** on the capstone for **30 Axes knowledge**. You have six seconds to land the hits. The launch also fully shreds the target's armor.
+
+At default prices, all 4 masteries and the capstone cost **110 Axes knowledge**. Adaptation levels cost extra. Your menu shows the prices and masteries available on your server.
+
+## Adaptation bonuses
+
+Masterworking Axes adds one effective level to each adaptation you learn. The last column shows whether that level can take the effect past its usual maximum. [Power and levels](/adapt/masterworks#how-power-and-levels-work)
+
+| Adaptation | Extra effect when learned | Past maximum |
+|---|---|---|
+| Axe Ground Smash | Every creature the smash hits also takes a Sunder stack. | Yes |
+| Axe Chop | Chop has no cooldown and costs only the normal wear of each log. | No |
+| Axe Drop to Inventory | Level bonus only | Yes |
+| Leaf-Miner | Clears twice the radius and twice the leaves. | Yes |
+| Wood-Miner | Takes down a full large tree in one break. | Yes |
+| Lucy's Log-Swapper | Level bonus only | Yes |
+| Throwing Axe | The returning axe hits every creature on its way back. | Yes |
+| Sunder | A critical hit applies every Sunder stack at once. | Yes |
+| Cleave | Every creature in the cleave arc also takes a Sunder stack. | Yes |
+| Bark Hide | Axe hits on creatures also add Bark Hide stacks. | Yes |
+| Shield Splitter | Thrown axes split shields too. | Yes |
+| Iris Feller (with Iris) | Felling recharges in 15 seconds. | Yes |
+
+← [Architect](/adapt/masterworks/architect) · [All Masterworks](/adapt/masterworks) · [Blocking](/adapt/masterworks/blocking) →

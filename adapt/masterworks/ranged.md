@@ -1,0 +1,80 @@
+---
+title: "Ranged Masterwork"
+description: "How Called Shot works, which Ranged adaptations share power and what the capstone adds"
+published: true
+date: 2026-12-16T01:14:11.000Z
+tags: "adapt, masterworks"
+editor: markdown
+dateCreated: 2026-12-16T01:14:11.000Z
+---
+
+← [Pickaxe](/adapt/masterworks/pickaxe) · [All Masterworks](/adapt/masterworks) · [Rift](/adapt/masterworks/rift) →
+
+## Called Shot
+
+Hold a fully drawn bow for 1.5 seconds to Focus. The shot pins its target, pierces two extra targets and locks on like Heartseeker.
+
+**Capstone** · You can Focus in 0.75 seconds.
+
+## Masterwork Ranged
+
+Open [Ranged](/adapt/26-skill-ranged) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Called Shot for free. This permanently closes [mutations involving Ranged](/adapt/mutation-abilities/ranged).
+
+<div class="adapt-demo">
+<video aria-label="How to masterwork Ranged, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/ranged.0e8d0c8e50e1-ingame.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+## Masteries
+
+Each mastery costs **20 Ranged knowledge**. Its learned members share one power slot. You can buy the masteries in any order and level each adaptation separately.
+
+### Long Draw
+
+Hold a full draw for 0.75 seconds to remove spread and fire heavy arrows at full speed.
+
+**Shared slot** · Force Shot, Heavy Draw, Trajectory Sight
+
+### Trickshot
+
+Each bounce or pierce adds Pinning Shot's slow to the next creature hit.
+
+**Shared slot** · Ricochet Bolt, Arrow Piercing, Heartseeker
+
+### Hobbling Shots
+
+Shoot while sneaking to pin a target or in midair to make it levitate. Each effect has its own five-second cooldown.
+
+**Shared slot** · Web Snare, Pinning Shot, Floaters
+
+### Skirmisher
+
+Lunge Shot's backward kick cancels your fall damage.
+
+**Shared slot** · Lunge Shot, Fetch Shot, Arrow Recovery
+
+## Capstone
+
+Once all 4 masteries show **Owned**, select **Buy** on the capstone for **30 Ranged knowledge**. You can Focus in 0.75 seconds.
+
+At default prices, all 4 masteries and the capstone cost **110 Ranged knowledge**. Adaptation levels cost extra. Your menu shows the prices and masteries available on your server.
+
+## Adaptation bonuses
+
+Masterworking Ranged adds one effective level to each adaptation you learn. The last column shows whether that level can take the effect past its usual maximum. [Power and levels](/adapt/masterworks#how-power-and-levels-work)
+
+| Adaptation | Extra effect when learned | Past maximum |
+|---|---|---|
+| Force Shot | A Force Shot that hits from more than 30 blocks hits as a heavy shot. | Yes |
+| Arrow Piercing | Each creature an arrow pierces adds damage to its hit on the next one. | Yes |
+| Arrow Recovery | Arrows that stick in blocks within 8 blocks of you fly straight back to your inventory. | Yes |
+| Lunge Shot | The recoil shot clears your fall distance. | Yes |
+| Web Snare | Creatures inside the webs are also pinned. | Yes |
+| Trajectory Sight | With Heartseeker, the creature the preview says you will hit becomes your lock. | Yes |
+| Floaters | An arrow that hits a floating creature always renews its levitation. | Yes |
+| Pinning Shot | No wait before pinning the same target again. | Yes |
+| Ricochet Bolt | After a bounce the arrow bends toward the nearest hostile. | Yes |
+| Fetch Shot | An arrow that kills a creature pulls its drops to you. | Yes |
+| Heavy Draw | With Heartseeker, a heavy hit can release a seeking arrow from the struck creature toward another nearby hostile. | Yes |
+| Heartseeker | A seeking arrow that kills its target goes on to the nearest other hostile. | Yes |
+
+← [Pickaxe](/adapt/masterworks/pickaxe) · [All Masterworks](/adapt/masterworks) · [Rift](/adapt/masterworks/rift) →

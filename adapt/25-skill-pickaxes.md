@@ -2,12 +2,14 @@
 title: "Skill - Pickaxes"
 description: "Pickaxes XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Pickaxes (`pickaxe`) gains XP from mining stone or ore and from damage dealt with a pickaxe. Its 14 adaptations add autosmelting, inventory drops, repairs, break protection, deepslate and obsidian speed, vein mining, tunnel excavation, ore detection, private ore light, and extra drops at a durability cost.
+
+[Watch the Pickaxe Masterwork walkthrough](/adapt/masterworks/pickaxe) to see **Deep Reach**, the 3 masteries, the capstone and each adaptation’s bonuses.
 
 ## Earning XP
 

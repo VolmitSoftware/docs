@@ -1,0 +1,76 @@
+---
+title: "Hunter Masterwork"
+description: "How Bloodrush works, which Hunter adaptations share power and what the capstone adds"
+published: true
+date: 2026-12-16T01:14:11.000Z
+tags: "adapt, masterworks"
+editor: markdown
+dateCreated: 2026-12-16T01:14:11.000Z
+---
+
+← [Herbalism](/adapt/masterworks/herbalism) · [All Masterworks](/adapt/masterworks) · [Kinetics](/adapt/masterworks/kinetics) →
+
+## Bloodrush
+
+Each hit you take raises your Struck boons by one level for eight seconds, up to two extra levels. Hit back to refresh the timer.
+
+**Capstone** · With two stacks, your hits knock attackers back twice as far.
+
+## Masterwork Hunter
+
+Open [Hunter](/adapt/22-skill-hunter) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Bloodrush for free. This permanently closes [mutations involving Hunter](/adapt/mutation-abilities/hunter).
+
+<div class="adapt-demo">
+<video aria-label="How to masterwork Hunter, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/hunter.b45888e4db48-ingame.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+## Masteries
+
+Each mastery costs **20 Hunter knowledge**. Its learned members share one power slot. You can buy the masteries in any order and level each adaptation separately.
+
+### Cornered
+
+Below 60% health, your own hits also trigger your when-struck boons.
+
+**Shared slot** · Adrenaline, Hunter's Strength, Hunter's Resistance, Hunter's Regen
+
+### Stalker
+
+A snared mob leaves a blood trail and keeps your damage ramp while snared.
+
+**Shared slot** · Blood Trail, Snare Line, Predator Focus
+
+### Trophy Hunter
+
+Big Game Hunter's bonus damage also hits any mob with 50+ max health.
+
+**Shared slot** · Big Game Hunter, Trophy Skinner, Items Drop to Inventory
+
+## Capstone
+
+Once all 3 masteries show **Owned**, select **Buy** on the capstone for **30 Hunter knowledge**. With two stacks, your hits knock attackers back twice as far.
+
+At default prices, all 3 masteries and the capstone cost **90 Hunter knowledge**. Adaptation levels cost extra. Your menu shows the prices and masteries available on your server.
+
+## Adaptation bonuses
+
+Masterworking Hunter adds one effective level to each adaptation you learn. The last column shows whether that level can take the effect past its usual maximum. [Power and levels](/adapt/masterworks#how-power-and-levels-work)
+
+| Adaptation | Extra effect when learned | Past maximum |
+|---|---|---|
+| Adrenaline | The low-health bonus also applies to your arrows and thrown hits. | Yes |
+| Hunter's Regen | Regeneration is stronger the lower your health when struck. | Yes |
+| Vanishing Step | While invisible, mobs lose you and none can target you. | Yes |
+| Hunter's Heights | While the jump boost lasts, falls deal no damage. | Yes |
+| Hunter's Luck | Each new hit renews the luck's full duration. | Yes |
+| Hunter's Speed | A kill also sets off the speed burst. | Yes |
+| Hunter's Strength | Each of your hits while Strength lasts renews it. | Yes |
+| Hunter's Resistance | While Resistance lasts, you cannot be knocked back. | Yes |
+| Items Drop to Inventory | Block drops are caught with any weapon in hand. | Yes |
+| Trophy Skinner | Level bonus only | No |
+| Predator Focus | Switching targets keeps each mob's stacks for a while. | Yes |
+| Big Game Hunter | The damage bonus also counts hoglins, zoglins, piglin brutes, ghasts, evokers, polar bears and breezes. | No |
+| Blood Trail | Trails start below three quarters of maximum health. | Yes |
+| Snare Line | A snared mob also leaves a Blood Trail. Needs Blood Trail. | Yes |
+
+← [Herbalism](/adapt/masterworks/herbalism) · [All Masterworks](/adapt/masterworks) · [Kinetics](/adapt/masterworks/kinetics) →

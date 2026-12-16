@@ -1,0 +1,74 @@
+---
+title: "Unarmed Masterwork"
+description: "How Iron Body works, which Unarmed adaptations share power and what the capstone adds"
+published: true
+date: 2026-12-16T01:14:11.000Z
+tags: "adapt, masterworks"
+editor: markdown
+dateCreated: 2026-12-16T01:14:11.000Z
+---
+
+← [TragOul](/adapt/masterworks/tragoul) · [All Masterworks](/adapt/masterworks) · [Agility](/adapt/masterworks/agility) →
+
+## Iron Body
+
+Sneak with empty hands to block half the damage from the front. Start sneaking in the 0.3 seconds before a projectile hits to deflect it and gain two Combo Chain stacks.
+
+**Capstone** · A deflected projectile flies back at the shooter.
+
+## Masterwork Unarmed
+
+Open [Unarmed](/adapt/33-skill-unarmed) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Iron Body for free. This permanently closes [mutations involving Unarmed](/adapt/mutation-abilities/unarmed).
+
+<div class="adapt-demo">
+<video aria-label="How to masterwork Unarmed, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/unarmed.0c4488e8f679-ingame.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+## Masteries
+
+Each mastery costs **20 Unarmed knowledge**. Its learned members share one power slot. You can buy the masteries in any order and level each adaptation separately.
+
+### Heavy Hands
+
+Glass Cannon ignores leather and chainmail armor and an elytra.
+
+**Shared slot** · Unarmed Power, Iron Fists, Glass Cannon
+
+### Rushdown
+
+A sprinting first punch starts your combo at 3 stacks.
+
+**Shared slot** · Sucker Punch, Battering Charge, Combo Chain
+
+### Wrestler
+
+A player you hold gains Weakness. You disarm mobs you grab. Throwing a target creates a shockwave on landing.
+
+**Shared slot** · Grapple, Disarm, Shockwave Clap, Pressure Point
+
+## Capstone
+
+Once all 3 masteries show **Owned**, select **Buy** on the capstone for **30 Unarmed knowledge**. A deflected projectile flies back at the shooter.
+
+At default prices, all 3 masteries and the capstone cost **90 Unarmed knowledge**. Adaptation levels cost extra. Your menu shows the prices and masteries available on your server.
+
+## Adaptation bonuses
+
+Masterworking Unarmed adds one effective level to each adaptation you learn. The last column shows whether that level can take the effect past its usual maximum. [Power and levels](/adapt/masterworks#how-power-and-levels-work)
+
+| Adaptation | Extra effect when learned | Past maximum |
+|---|---|---|
+| Sucker Punch | A sprint punch on a player raising a shield knocks the shield down for a moment. | Yes |
+| Unarmed Power | Bare-handed swings also recharge faster. | Yes |
+| Glass Cannon | A kill with no armor on shatters outward, hitting and pushing back every enemy nearby. | Yes |
+| Battering Charge | Killing the target of a charge within 2 seconds resets the charge cooldown. | Yes |
+| Combo Chain | Taking a hit refreshes your combo window. | Yes |
+| Disarm | A hit at full Combo Chain stacks always disarms. Needs Combo Chain. | Yes |
+| Pressure Point | When a pressured target dies, its slowness and weakness jump to the nearest enemy. | Yes |
+| Shockwave Clap | The clap lightly damages everything it pushes. | Yes |
+| Iron Fists | Punching a soft block breaks it instantly. | Yes |
+| Grapple | A hurled target lands with a small shockwave. | Yes |
+| Second Wind | A bare-hand kill holds your Combo Chain window open 2 seconds longer, until your next hit. Needs Combo Chain. | Yes |
+| Meditation | Meditation starts again 2 seconds after a fight and tolerates a little drift. | Yes |
+
+← [TragOul](/adapt/masterworks/tragoul) · [All Masterworks](/adapt/masterworks) · [Agility](/adapt/masterworks/agility) →

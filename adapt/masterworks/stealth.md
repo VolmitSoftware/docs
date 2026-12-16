@@ -1,0 +1,76 @@
+---
+title: "Stealth Masterwork"
+description: "How Living Shadow works, which Stealth adaptations share power and what the capstone adds"
+published: true
+date: 2026-12-16T01:14:11.000Z
+tags: "adapt, masterworks"
+editor: markdown
+dateCreated: 2026-12-16T01:14:11.000Z
+---
+
+← [Seaborne](/adapt/masterworks/seaborne) · [All Masterworks](/adapt/masterworks) · [Swords](/adapt/masterworks/swords) →
+
+## Living Shadow
+
+Your Shadow Decoy attacks creatures it has drawn in, dealing 40% of your weapon damage. Decoy Swap leaves a Smoke Pellet cloud at both ends of the swap.
+
+**Capstone** · Keep two decoys at once. Each Decoy Swap alternates which one you switch with.
+
+## Masterwork Stealth
+
+Open [Stealth](/adapt/29-skill-stealth) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Living Shadow for free. This permanently closes [mutations involving Stealth](/adapt/mutation-abilities/stealth).
+
+<div class="adapt-demo">
+<video aria-label="How to masterwork Stealth, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/stealth.4c2155490bde-ingame.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+## Masteries
+
+Each mastery costs **20 Stealth knowledge**. Its learned members share one power slot. You can buy the masteries in any order and level each adaptation separately.
+
+### Nightcloak
+
+After you attack, invisibility returns twice as fast.
+
+**Shared slot** · Silent Step, Shadowmeld, Sneak Speed, Enderveil
+
+### Second Self
+
+Throw a Smoke Pellet while sneaking to place your decoy where it lands.
+
+**Shared slot** · Shadow Decoy, Decoy Swap, Smoke Pellet
+
+### Knife Work
+
+An Assassinate kill hides you 2 seconds and refills your ghost armor.
+
+**Shared slot** · Assassinate, Cutpurse, Umbral Recovery, Ghost's Armor
+
+## Capstone
+
+Once all 3 masteries show **Owned**, select **Buy** on the capstone for **30 Stealth knowledge**. Keep two decoys at once. Each Decoy Swap alternates which one you switch with.
+
+At default prices, all 3 masteries and the capstone cost **90 Stealth knowledge**. Adaptation levels cost extra. Your menu shows the prices and masteries available on your server.
+
+## Adaptation bonuses
+
+Masterworking Stealth adds one effective level to each adaptation you learn. The last column shows whether that level can take the effect past its usual maximum. [Power and levels](/adapt/masterworks#how-power-and-levels-work)
+
+| Adaptation | Extra effect when learned | Past maximum |
+|---|---|---|
+| Silent Step | Mobs beside your victim stay calm when you backstab. | Yes |
+| Sneak Speed | The sneak speed bonus also works in water. | Yes |
+| Item Snatch | Also pulls experience orbs to you. | Yes |
+| Ghost's Armor | When the armor breaks, the mob that broke it loses track of you. | Yes |
+| Stealth Vision | See outlines around invisible mobs and invisible players. | Yes |
+| Enderveil | Endermites and shulkers ignore you while you sneak. | Yes |
+| Shadow Decoy | A dissolving decoy bursts into a smoke cloud where it stood. | Yes |
+| Shadowmeld | A killing blow preserves Shadowmeld. | Yes |
+| Smoke Pellet | Throwing a pellet also shakes off every mob hunting you nearby. | Yes |
+| Cutpurse | A successful pick blinds the victim and makes it drop its target. | No |
+| Trap Sense | At maximum level, sculk ignores every sound you make. | Yes |
+| Assassinate | A strike that kills its target takes its own cooldown off. | Yes |
+| Decoy Swap | Each swap also extends your decoy's life. | Yes |
+| Umbral Recovery | A crouched kill grants a short invisibility when you have none. | Yes |
+
+← [Seaborne](/adapt/masterworks/seaborne) · [All Masterworks](/adapt/masterworks) · [Swords](/adapt/masterworks/swords) →

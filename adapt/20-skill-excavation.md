@@ -2,7 +2,7 @@
 title: "Skill - Excavation"
 description: "Excavation XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -14,6 +14,8 @@ Player-placed blocks and rejected replacements earn neither base digging XP nor 
 Modded shovels count as described in [Modded tools and blocks](/adapt/01-installation-configuration#modded-tools-and-blocks). A tool that is also a pickaxe or an axe pays Excavation XP only for Excavation work: a block in `minecraft:mineable/shovel` or on `extraBlocks`. A block on `extraBlocks` pays its listed XP instead of the derived value, and a block on `excludedBlocks` pays nothing.
 
 Base damage XP and its damage milestones use final damage after mitigation, capped at the target's remaining health. Each target supplies at most its maximum health in damage credit per skill over ten minutes; healing the target or reconnecting does not refresh that allowance. Self-hits, your own tamed pets, summoned minions, and grave mobs supply no base damage credit.
+
+[Watch the Excavation Masterwork walkthrough](/adapt/masterworks/excavation) to see **Loaded Ground**, the 4 masteries, the capstone and each adaptation’s bonuses.
 
 ## Player controls
 

@@ -2,12 +2,14 @@
 title: "Skill - Chronos"
 description: "Chronos XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-15T05:59:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Chronos gains XP from movement, sleep, Speed effects, and survival time. Carrying a clock raises payouts, with the largest bonus in the off hand. Low movement reduces XP, while varied recent actions add a bonus. Its 13 adaptations store and spend time, throw time bombs, create stasis, rewind players, extend potion effects, improve survival, and accelerate nearby blocks.
+
+[Watch the Chronos Masterwork walkthrough](/adapt/masterworks/chronos) to see **Stop the Clock**, the 3 masteries, the capstone and each adaptation’s bonuses.
 
 ## Player controls
 

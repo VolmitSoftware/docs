@@ -1,0 +1,77 @@
+---
+title: "Chronos Masterwork"
+description: "How Stop the Clock works, which Chronos adaptations share power and what the capstone adds"
+published: true
+date: 2026-12-16T01:14:11.000Z
+tags: "adapt, masterworks"
+editor: markdown
+dateCreated: 2026-12-16T01:14:11.000Z
+---
+
+← [Brewing](/adapt/masterworks/brewing) · [All Masterworks](/adapt/masterworks) · [Crafting](/adapt/masterworks/crafting) →
+
+## Stop the Clock
+
+Right-click the air with Time in a Bottle or use its key. Creatures and projectiles within eight blocks freeze for three seconds. Each use spends 20 stored seconds and starts a 45-second cooldown.
+
+**Capstone** · The freeze reaches ten blocks and lasts four seconds.
+
+After you confirm, Chronos appears in your skills as **Master of Time**.
+
+## Masterwork Chronos
+
+Open [Chronos](/adapt/16-skill-chronos) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Stop the Clock for free. This permanently closes [mutations involving Chronos](/adapt/mutation-abilities/chronos).
+
+<div class="adapt-demo">
+<video aria-label="How to masterwork Chronos, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/chronos.e53320a394ca-ingame.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+## Masteries
+
+Each mastery costs **20 Chronos knowledge**. Its learned members share one power slot. You can buy the masteries in any order and level each adaptation separately.
+
+### Backstep
+
+After a Rewind, press again within 3 seconds to go back where you were.
+
+**Shared slot** · Rewind, Instant Recall, Pocket Watch
+
+### Borrowed Hours
+
+An Hourglass Guard save makes Deja Vu remember every damage type for 10 seconds.
+
+**Shared slot** · Borrowed Time, Hourglass Guard, Deja Vu
+
+### Still Point
+
+Hits on mobs in your Stasis Field add 2 Aberrant Touch stacks.
+
+**Shared slot** · Time Bomb, Stasis Field, Aberrant Touch, Temporal Echo
+
+## Capstone
+
+Once all 3 masteries show **Owned**, select **Buy** on the capstone for **30 Chronos knowledge**. The freeze reaches ten blocks and lasts four seconds.
+
+At default prices, all 3 masteries and the capstone cost **90 Chronos knowledge**. Adaptation levels cost extra. Your menu shows the prices and masteries available on your server.
+
+## Adaptation bonuses
+
+Masterworking Chronos adds one effective level to each adaptation you learn. The last column shows whether that level can take the effect past its usual maximum. [Power and levels](/adapt/masterworks#how-power-and-levels-work)
+
+| Adaptation | Extra effect when learned | Past maximum |
+|---|---|---|
+| Time in a Bottle | Right-click a slowed mob with the bottle to spend stored seconds and stop it dead for a moment. | Yes |
+| Aberrant Touch | When five stacks root a mob, every other hostile nearby takes one stack of slowed time. | Yes |
+| Instant Recall | Mobs near the spot you vanished from are slowed. | Yes |
+| Time Bomb | You are immune to the slowing and fatigue from your own field. | Yes |
+| Temporal Echo | An echo that hits a mob already under slowed time roots it in place. | Yes |
+| Stasis Field | Each mob you kill inside your own field keeps the field up a little longer. | Yes |
+| Rewind | A rescue or manual rewind clears your remaining Borrowed Time debt. | Yes |
+| Borrowed Time | Each hit you land on a slowed or rooted mob pays off one pulse of your debt early. | Yes |
+| Overtime | Stretches every beneficial effect, including ones from other plugins, mods and Adapt itself. | Yes |
+| Accelerate | The aura also ages baby animals near you toward adulthood. | Yes |
+| Hourglass Guard | A killing blow rewinds you to where you stood a few seconds earlier, still briefly invulnerable with enemies slowed. | Yes |
+| Pocket Watch | A melee hit on a slowed mob while you drift refills your drift time for that fall. | Yes |
+| Deja Vu | When a familiar hit comes from a mob, that mob is slowed. | Yes |
+
+← [Brewing](/adapt/masterworks/brewing) · [All Masterworks](/adapt/masterworks) · [Crafting](/adapt/masterworks/crafting) →

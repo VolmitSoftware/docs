@@ -2,12 +2,14 @@
 title: "Skill - Enchanting"
 description: "Enchanting XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Enchanting gains XP when a player enchants an item, scaled by the total enchantment power applied. Its 14 adaptations refund lapis or experience, lower anvil costs, preview and reroll offers, add bookshelf power, apply books directly, transfer enchantments, and protect a linked item on death.
+
+[Watch the Enchanting Masterwork walkthrough](/adapt/masterworks/enchanting) to see **Steady Anvil**, the 2 masteries, the capstone and each adaptation’s bonuses.
 
 ## Player controls
 

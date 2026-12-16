@@ -2,12 +2,14 @@
 title: "Skill - Crafting"
 description: "Crafting XP sources, adaptations, recipes, and configuration"
 published: true
-date: 2026-12-01T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Crafting gains XP from crafted output and nearby furnaces, scaled by material value, and both paths use cooldowns. Its 13 adaptations add recipes, salvage, bulk crafting, portable workstations, a bound compactor, backpacks, material refunds, equipment improvements, and food bonuses, five of which are permanent by default.
+
+[Watch the Crafting Masterwork walkthrough](/adapt/masterworks/crafting) to see **Workshop**, the 2 masteries, the capstone and each adaptation’s bonuses.
 
 ## Earning XP
 

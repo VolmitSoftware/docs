@@ -2,7 +2,7 @@
 title: "Skills Catalog"
 description: "All Adapt skills, their XP sources, and their adaptation guides"
 published: true
-date: 2026-11-24T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -42,6 +42,6 @@ Adapt has 24 skills. Each page lists XP sources, adaptations, and the keys in `s
 
 Merging two skills unlocks upgraded adaptations: [Mutations](/adapt/35-mutations).
 
-A skill can instead be masterworked for a perk and stronger adaptations: [Masterwork](/adapt/02-concepts#masterwork).
+[Masterwork a skill](/adapt/masterworks) to keep your learned adaptations and gain a perk. Each of the 24 guides shows how to buy masteries, share a power slot and unlock the capstone.
 
 Progression rules: [Concepts](/adapt/02-concepts).

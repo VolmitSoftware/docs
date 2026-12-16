@@ -2,12 +2,14 @@
 title: "Skill - Discovery"
 description: "Discovery XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Discovery awards XP once for each new block state, item, food, recipe, enchantment, entity, player, effect, biome, dimension, and world. It also scans the targeted block, mirrors collected vanilla experience into Discovery XP, pays for entering new chunks and for opening untouched loot chests, barrels, and minecart chests, and pays for completing advancements from vanilla, datapacks, or other mods: `advancementTaskXP`, `advancementGoalXP`, or `advancementChallengeXP` by frame. Adapt's own advancements, recipe unlocks, and advancements without a display pay nothing. Its 14 adaptations add block and entity details, structure guidance, chest detection, archaeology loot, armor, damage resistance, villager discounts, and faster mending.
+
+[Watch the Discovery Masterwork walkthrough](/adapt/masterworks/discovery) to see **Naturalist**, the 4 masteries, the capstone and each adaptation’s bonuses.
 
 ## Player controls
 

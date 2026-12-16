@@ -2,12 +2,14 @@
 title: "Skill - Agility"
 description: "Agility XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Agility gains XP from movement, sprinting, swimming, airtime, and climbing. Its 13 adaptations cover sprint speed, wall jumps, charged jumps, slides, air dashes, safer landings, projectile dodging, and movement protections.
+
+[Watch the Agility Masterwork walkthrough](/adapt/masterworks/agility) to see **Flow State**, the 3 masteries, the capstone and each adaptation’s bonuses.
 
 ## How you earn Agility XP
 

@@ -2,12 +2,14 @@
 title: "Skill - Brewing"
 description: "Brewing XP sources, custom potions, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Brewing gains XP from drinking potions and from splash hits; longer and stronger effects pay more. Lingering Brew extends durations, Super Heated Brew speeds stands beside fire or lava, and eleven permanent level-1 adaptations add custom potion recipes.
+
+[Watch the Brewing Masterwork walkthrough](/adapt/masterworks/brewing) to see **Volatile Mix**, the 2 masteries, the capstone and each adaptation’s bonuses.
 
 ## Earning XP
 

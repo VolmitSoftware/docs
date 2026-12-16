@@ -2,7 +2,7 @@
 title: "Skill - Taming"
 description: "Taming XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -10,6 +10,8 @@ dateCreated: 2026-08-09T00:00:00.000Z
 Taming gains XP from taming, breeding, pet damage, and pet kills.
 
 Its 14 adaptations improve pet health, damage, regeneration, targeting, recall, damage sharing, item retrieval, projectile protection, mounted combat, taming, and lethal-hit survival; Beast Recall uses a lead, Alpha's Command uses a bone, and Wild Empathy uses the animal's taming food.
+
+[Watch the Taming Masterwork walkthrough](/adapt/masterworks/taming) to see **Pack Mind**, the 3 masteries, the capstone and each adaptation’s bonuses.
 
 ## How you earn Taming XP
 

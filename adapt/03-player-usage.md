@@ -2,7 +2,7 @@
 title: "Player Usage"
 description: "Open the Adapt menu and learn or remove adaptations"
 published: true
-date: 2026-11-28T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -27,7 +27,7 @@ The Skills menu shows your level, knowledge and power. Each menu has **Back**, *
 
 ## Learn and unlearn adaptations
 
-Buying levels charges knowledge for each level between your current and selected levels. Learning an adaptation you do not hold yet also needs one free power; further levels need none. Vault currency also applies when `learningEconomy.enabled` is true. Pick a level above yours to learn up to it, or a level you own to unlearn back down. The first purchase of a `permanent` adaptation asks you to confirm.
+Buying levels charges knowledge for each level between your current and selected levels. Learning a new adaptation needs one free power unless another member of a mastery you own already holds the slot. Further levels use no extra power. Vault currency also applies when `learningEconomy.enabled` is true. Pick a level above yours to learn up to it, or a level you own to unlearn back down. The first purchase of a `permanent` adaptation asks you to confirm.
 
 Unlearning returns the knowledge and configured Vault refund. Levels an admin gave for free, or that were learned in debug mode, return nothing. Permanent adaptations cannot be unlearned by players. With `hardcoreNoRefunds`, unlearning returns neither knowledge nor currency.
 
@@ -37,13 +37,11 @@ Passive adaptations run after purchase. Active adaptations use the trigger on th
 
 ## Masterwork a skill
 
-At skill level 15, or the server's mutate level, you can masterwork a skill instead of mutating it. The skill's card shows your progress, such as `Masterwork 12/15`. On the skill page, click **Masterwork**, then **Masterwork** again on the screen that opens. `/adapt masterwork skill=<skill>` does the same, and `/adapt masterwork` lists your skills and where each stands. Both need `adapt.masterwork`, which players have by default.
+At skill level 15, open the skill and select **Masterwork**. Review what you gain before selecting **Masterwork** again and then **Confirm**. This costs 0 knowledge and permanently closes mutation for that skill. You keep your levels, knowledge and learned adaptations.
 
-A skill can be masterworked or mutated, never both, and you cannot undo either. Masterworking closes mutation for that skill for good, and a skill in a mutation can never be masterworked. The page lists the cost above the button: the skill level it needs and 0 knowledge. After that the skill page still shows Mutate, greyed out, with `Closed by masterwork`.
+Turn the pages to buy masteries for 20 knowledge each. Each one lets its learned members share one power slot. When you own all the masteries shown, you can buy the capstone for 30 knowledge. Your server can change the prices and required level.
 
-Your adaptations stay fully usable after a masterwork: open them, change their settings, learn, unlearn and level them as before. On the masterwork page, clicking an adaptation opens it.
-
-A masterwork It keeps your adaptations, adds the skill's perk, turns on its adaptations' masterwork effects, and raises your learned adaptations by one level, or as many as the server sets. Golemancy merges related adaptations into groups instead. Details are in [Masterwork](/adapt/02-concepts#masterwork).
+[Watch all 24 Masterwork walkthroughs](/adapt/masterworks) or [compare Masterwork and Mutation](/adapt/02-concepts#masterwork). Use `/adapt masterwork` to list your skills and their status. Specifying a skill with `/adapt masterwork skill=<skill>` makes the choice directly. Both commands need `adapt.masterwork`, which players have by default.
 
 ## Personal settings
 

@@ -2,13 +2,15 @@
 title: "Skill - Stealth"
 description: "Stealth XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-15T22:07:45.438Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 
 The core Stealth adaptation checks whether nearby mobs or players can see you, then applies concealment and undetected melee damage. Other adaptations add sneaking speed, item collection, temporary protection, vision, trap detection, recovery, decoys, invisibility, teleporting, and smoke.
+
+[Watch the Stealth Masterwork walkthrough](/adapt/masterworks/stealth) to see **Living Shadow**, the 3 masteries, the capstone and each adaptation’s bonuses.
 
 ## Adaptations
 

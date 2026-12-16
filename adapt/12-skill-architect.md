@@ -2,12 +2,14 @@
 title: "Skill - Architect"
 description: "Architect XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-15T05:59:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Architect gains XP from placing blocks, scaled by material value. Breaking blocks advances demolition challenges but awards no Architect XP. Brickbat hits on natural mobs pay a little. Adaptations cover glass drops, temporary floors, face fills, wireless redstone, elevators, rotation, scaffolds, hand refills, bridge protection, build guides, placement undo, a portable stonecutter, thrown blocks, and gravity turns onto walls and ceilings.
+
+[Watch the Architect Masterwork walkthrough](/adapt/masterworks/architect) to see **Master Plan**, the 2 masteries, the capstone and each adaptation’s bonuses.
 
 ## How you earn Architect XP
 

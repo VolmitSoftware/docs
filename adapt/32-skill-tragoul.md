@@ -2,12 +2,14 @@
 title: "Skill - TragOul"
 description: "TragOul XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 TragOul gains XP from taking damage and awards extra XP for surviving at low health. Its 14 adaptations add reflected damage, healing, corpse attacks, skeleton servants, armor fueled by bones, debuffs, and lethal-hit protection. Some abilities cost health, maximum health, or items. `takeAwaySkillsOnDeath` removes TragOul XP and one level from each TragOul adaptation on death.
+
+[Watch the TragOul Masterwork walkthrough](/adapt/masterworks/tragoul) to see **Lichform**, the 4 masteries, the capstone and each adaptation’s bonuses.
 
 ## How you earn TragOul XP
 

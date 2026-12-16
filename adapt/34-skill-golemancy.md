@@ -2,12 +2,14 @@
 title: "Skill - Golemancy"
 description: "Golemancy XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-15T23:22:02.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-10-17T00:00:00.000Z
 ---
 Golemancy gains XP from building and binding golems, fighting beside your bound golems, the jobs your working golems finish, watching other golems kill hostile mobs, repairing and healing golems, tending copper golems, infusing at the Animus Plinth, and, with Bone Frame, the kills of your TragOul skeletal servants.
+
+[Watch the Golemancy Masterwork walkthrough](/adapt/masterworks/golemancy) to see **Artificer's Presence**, the 6 masteries, the capstone and each adaptation’s bonuses.
 
 ## Your first worker
 
@@ -315,7 +317,7 @@ The Golemancy skill screen draws four centered rows, one per group, on a single 
 
 `gui.adaptationOrder` for `golemancy` reorders adaptations inside their own row and never moves one to another row. An adaptation you cannot use is left out without a gap, and a row with nothing left takes no space.
 
-Once you masterwork Golemancy, related adaptations merge into the masterwork groups Binding, Golems, Gathering, Logistics and Command, which are learned and leveled as one, and each group gives a perk of its own. The page shows one tile per group, in the place of its first member. See [Golemancy masterwork groups](/adapt/02-concepts#golemancy-masterwork-groups).
+[Masterworking Golemancy](/adapt/masterworks/golemancy) grants Artificer’s Presence. Buy Binding, Golems, Gathering, Logistics, Command and Bodyguards individually. Each mastery groups its learned members into one power slot. You still learn and level those adaptations separately.
 
 Arrows point from each prerequisite to the adaptations it unlocks; unlabelled arrows need level 1.
 

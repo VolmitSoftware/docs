@@ -2,7 +2,7 @@
 title: "Book Menus for Players"
 description: "Use Adapt's book pages without the client mod"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
@@ -66,6 +66,7 @@ On Spigot servers, Search asks in chat instead of a text box. Type `cancel` to s
 | Skill icon | Tooltip only: description, level, XP, and knowledge. Knowledge and power show as text in the header |
 | Skill switch | In the bottom row next to Back. Turns all your adaptations in this skill on or off, when the server allows personal settings. On a mutated skill it also covers the parents' upgrades and the adaptations you keep from the parent skills. Off removes the effects they applied; on brings them back |
 | Guide | Opens the skill's guide, on skills that have one, such as Golemancy |
+| Masterwork | Preview the perk, mastery groups, capstone and individual adaptation bonuses |
 | Mutate | Opens Mutate |
 | Unmutate | Shown instead of Mutate on a mutated skill while you are in debug mode. Click, then click again within three seconds to undo the mutation |
 | Adaptation | Opens the adaptation |
@@ -95,6 +96,14 @@ Tabs at the bottom right switch between Levels, Recipes, and Settings. Recipes a
 | Settings | Reset | Click, then click again within three seconds: returns every setting on this page to the server default |
 
 Recipes with alternatives cycle through them in the grid.
+
+### Masterwork
+
+Select **Masterwork** on the skill page to preview the perk. Use the page arrows to read each mastery and the capstone. The **When learned** section shows effects that turn on when you learn the listed adaptations.
+
+Select **Masterwork** and then **Confirm** to commit permanently. **Buy** spends knowledge on a mastery. Each purchase changes that entry to **Owned**. Buy every mastery shown to unlock the capstone.
+
+[Watch the walkthrough for your skill](/adapt/masterworks).
 
 ### Mutate
 

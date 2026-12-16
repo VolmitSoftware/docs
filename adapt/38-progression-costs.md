@@ -2,12 +2,12 @@
 title: "Progression and costs"
 description: "Adaptation prices, knowledge per level, power, and time-to-level estimates"
 published: true
-date: 2026-12-15T05:57:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-23T00:00:00.000Z
 ---
-Skill XP raises skill levels. Skill levels pay knowledge, which buys adaptation levels. Every skill level also adds master XP, and master levels set how many adaptations a player can hold at once. All values below are the defaults.
+Skill XP raises skill levels. Skill levels pay knowledge, which buys adaptation levels. [Masterworking a skill](/adapt/masterworks) is free. Each mastery costs 20 knowledge and the capstone costs 30. Every skill level also adds master XP, and master levels set how many adaptations a player can hold at once. All values below are the defaults.
 
 <!-- generated from the live registry: begin -->
 
@@ -46,9 +46,9 @@ Every adaptation belongs to one of five tiers. The tier sets its knowledge price
 
 ## Power
 
-Power limits how many adaptations a player holds at once. Every learned adaptation uses 1 power, whatever its level; raising a held adaptation further costs knowledge only. Maximum power is 1.6 times the square root of the master level, rounded down. Every skill level a player reaches adds 489 master XP plus 44 for each level that skill had before. Master levels use the same XP curve as skills.
+Power limits how many adaptations a player holds at once. Each learned adaptation normally uses one power. Members of a mastery you own share a single slot, so you can hold more adaptations than the table shows. Additional levels use no extra power. Maximum power is 1.6 times the square root of the master level, rounded down. Every skill level a player reaches adds 489 master XP plus 44 for each level that skill had before. Master levels use the same XP curve as skills.
 
-| Master level | Total master XP needed | Adaptations held at most |
+| Master level | Total master XP needed | Power slots |
 |---|---|---|
 | 1 | 1,300 | 1 |
 | 3 | 4,500 | 2 |

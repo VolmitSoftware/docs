@@ -2,7 +2,7 @@
 title: "Installation & Configuration"
 description: "Adapt files, requirements, settings, and uninstalling"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -337,11 +337,13 @@ Addons can place runtime vetoes on other addons' content, see [Players and conte
 
 | Key | Default | What it does |
 |---|---:|---|
-| `masterwork.bonusLevels` | `1` | Levels every learned adaptation of a masterworked skill acts above its learned level, at no knowledge or power cost. Adaptations that give items, XP or durability stop at their max level. `0` turns the bonus off; values are clamped to 0 through 10. Golemancy gets masterwork groups instead |
+| `masterwork.bonusLevels` | `1` | Extra effective levels for learned adaptations. Each guide lists which effects can exceed the usual maximum. Range 0 to 10. Set to 0 to disable bonus levels |
+| `masterwork.masteryCost` | `20` | Knowledge of the skill spent to buy one mastery. Its learned members share one power slot |
+| `masterwork.capstoneCost` | `30` | Knowledge spent to upgrade the perk after buying every mastery the server offers for this skill |
 | `masterwork.announce` | `NEARBY` | Who else is told in chat when a player masterworks a skill: `OFF`, `NEARBY` (players in the same world within `announceRadius` blocks) or `SERVER` (everyone online) |
 | `masterwork.announceRadius` | `48` | Blocks within which `NEARBY` announces a masterwork, clamped to 8 through 256 |
 
-A skill can be masterworked at `mutations.requiredSkillLevel`. See [Masterwork](/adapt/02-concepts#masterwork).
+A skill can be masterworked at `mutations.requiredSkillLevel`. See [Masterwork costs and walkthroughs](/adapt/masterworks).
 
 ### `[sql]`
 

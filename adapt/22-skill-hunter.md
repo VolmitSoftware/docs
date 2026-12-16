@@ -2,12 +2,14 @@
 title: "Skill - Hunter"
 description: "Hunter XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Hunter gains XP from killing mobs: `killFlatXp` plus `killMaxHealthXPMultiplier` per point of maximum health, doubled for creepers. Mobs from spawners, trial spawners, spawn eggs, buckets, breeding, nether portals, or golem and snowman builds pay nothing unless `rewardSpawnedMobKills` is true in `adapt.toml`, and your own pets pay nothing. Killing an ender dragon, wither, elder guardian, or warden advances a boss challenge. Its 14 adaptations add hunger-funded combat buffs, low-health bonuses, focused-target damage, boss loot, extra drops, blood trails, snares, and direct inventory collection.
+
+[Watch the Hunter Masterwork walkthrough](/adapt/masterworks/hunter) to see **Bloodrush**, the 3 masteries, the capstone and each adaptation’s bonuses.
 
 ## Player preferences
 

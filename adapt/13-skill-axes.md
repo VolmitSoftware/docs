@@ -2,12 +2,14 @@
 title: "Skill - Axes"
 description: "Axes XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Axes gains XP by breaking logs, wood, mushroom blocks, or mangrove roots with an axe and by dealing axe damage. Eleven adaptations cover tree cutting, wood and leaf vein mining, inventory drops, log conversion, thrown axes, area damage, armor shred, shield pressure, and absorption; Iris Feller registers only when the Iris tree-feller service is available.
+
+[Watch the Axes Masterwork walkthrough](/adapt/masterworks/axes) to see **Heavy Blow**, the 4 masteries, the capstone and each adaptation’s bonuses.
 
 ## Earning XP
 

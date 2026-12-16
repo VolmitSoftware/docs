@@ -2,7 +2,7 @@
 title: "Skill - Nether"
 description: "Nether XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -10,6 +10,8 @@ dateCreated: 2026-08-09T00:00:00.000Z
 Nether gains XP from wither damage, damaging or killing the Wither, killing wither skeletons, breaking wither roses, mining nether quartz ore, nether gold ore, or ancient debris (`netherQuartzOreXp`, `netherGoldOreXp`, `ancientDebrisXp`), and killing blazes, ghasts, piglins, piglin brutes, hoglins, zoglins, magma cubes, or zombified piglins (`netherMobMaxHealthXpMultiplier` per point of maximum health). Mobs from spawners, trial spawners, spawn eggs, buckets, breeding, nether portals, or golem and snowman builds, summoned minions, grave mobs, and your own pets pay no kill XP. Placed ore pays nothing. Its 14 adaptations add fire, ghast, wither, and magma protection, lava and soul-sand movement, strider control, netherrack mining, piglin barter bonuses, Nether foods, wither loot, fire-based recovery, and thrown wither skulls, and many of those actions pay XP of their own.
 
 Breaking a player-placed wither rose or a rejected replacement earns neither base rose XP nor rose milestone credit. Wither-hit XP requires positive final damage and uses a per-target damage allowance equal to the Wither's maximum health over ten minutes.
+
+[Watch the Nether Masterwork walkthrough](/adapt/masterworks/nether) to see **Lavaborn**, the 2 masteries, the capstone and each adaptation’s bonuses.
 
 ## Adaptations
 

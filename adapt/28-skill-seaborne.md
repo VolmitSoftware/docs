@@ -2,7 +2,7 @@
 title: "Skill - Seaborne"
 description: "Seaborne XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-01T00:00:00.000Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -10,6 +10,8 @@ dateCreated: 2026-08-09T00:00:00.000Z
 Seaborne gains XP from swimming, fishing, reeling in a non-fish entity, underwater block breaks, drowned damage, trident damage, and killing sea creatures. Swimming pays per second and per block of horizontal distance; vertical movement alone, such as idling in a bubble column, pays nothing. Sea creatures are fish, squid, glow squid, dolphins, guardians, elder guardians, drowned, turtles, axolotls, tadpoles, and nautiluses, plus any mob the platform tags as a water mob or fish. Ones spawned from buckets, spawners, trial spawners, spawn eggs, dispensed eggs, or breeding pay no kill XP. Its 15 adaptations add air and underwater sight, swim speed, underwater mining, storm lightning, an absorption ward, food that lasts in the rain, damage protection, escape tools, wreck salvage, coral growth, aquatic allies, trident upgrades, and burst movement.
 
 Rain counts as wet only where rain actually falls on the player: during a storm, with nothing above their feet or head that stops rain, in a biome where it rains rather than snows or stays dry. Deserts, savannas, badlands, snowy biomes and any roofed spot never count.
+
+[Watch the Seaborne Masterwork walkthrough](/adapt/masterworks/seaborne) to see **Squall**, the 3 masteries, the capstone and each adaptation’s bonuses.
 
 ## Adaptations
 

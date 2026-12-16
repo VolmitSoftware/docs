@@ -2,7 +2,7 @@
 title: "Mutations"
 description: "Merge two skills into a mutated skill with upgrades and pair abilities"
 published: true
-date: 2026-12-15T22:07:46.240Z
+date: 2026-12-16T01:16:09.579Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -10,6 +10,8 @@ dateCreated: 2026-11-24T00:00:00.000Z
 A mutation combines two skills into one. The new skill earns XP from both and trades their adaptations for upgrades and three abilities unique to that pairing. Both skills must reach level 15 unless your server sets a different minimum. You cannot undo a mutation yourself.
 
 [Browse all 552 mutations and watch their abilities](/adapt/mutation-abilities). Pick a lead skill and a partner. Use the arrows above the first video to move between pairs, or **Swap lead** to see what changes when you reverse the order.
+
+[Compare Masterworks](/adapt/masterworks) before you commit. Masterworking keeps your learned adaptations and gives the skill a perk. Each choice permanently closes the other path for the skills involved.
 
 ## Requirements
 

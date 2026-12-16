@@ -1,0 +1,82 @@
+---
+title: "TragOul Masterwork"
+description: "How Lichform works, which TragOul adaptations share power and what the capstone adds"
+published: true
+date: 2026-12-16T01:14:11.000Z
+tags: "adapt, masterworks"
+editor: markdown
+dateCreated: 2026-12-16T01:14:11.000Z
+---
+
+← [Taming](/adapt/masterworks/taming) · [All Masterworks](/adapt/masterworks) · [Unarmed](/adapt/masterworks/unarmed) →
+
+## Lichform
+
+Last Rites keeps you in spirit form twice as long. Get a kill as a spirit to return at half health.
+
+**Capstone** · A kill in spirit form also resets the cooldown on Last Rites.
+
+## Masterwork TragOul
+
+Open [TragOul](/adapt/32-skill-tragoul) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Lichform for free. This permanently closes [mutations involving TragOul](/adapt/mutation-abilities/tragoul).
+
+<div class="adapt-demo">
+<video aria-label="How to masterwork TragOul, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/tragoul.367bbaedf715-ingame.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+## Masteries
+
+Each mastery costs **20 TragOul knowledge**. Its learned members share one power slot. You can buy the masteries in any order and level each adaptation separately.
+
+### Blood Reserve
+
+Lifesteal past full health becomes absorption, up to one more full row of hearts.
+
+**Shared slot** · Soul Siphon, Will of Pain, Blood Pact
+
+### Hexed Hide
+
+Marrow Armor absorbs 2x as much from attackers under your curse.
+
+**Shared slot** · Thorns, Curse of Frailty, Marrow Armor
+
+### Charnel
+
+Corpse Lances deal 2x damage to mobs a corpse blast already hit.
+
+**Shared slot** · Corpse Explosion, Corpse Lances, Plague Bearer, Globe of Pain
+
+### Bonecaller
+
+Your skeleton servants attack the wounded creatures you see through walls.
+
+**Shared slot** · Skeletal Servant, Bone Harvest, Death Sense, Last Rites
+
+## Capstone
+
+Once all 4 masteries show **Owned**, select **Buy** on the capstone for **30 TragOul knowledge**. A kill in spirit form also resets the cooldown on Last Rites.
+
+At default prices, all 4 masteries and the capstone cost **110 TragOul knowledge**. Adaptation levels cost extra. Your menu shows the prices and masteries available on your server.
+
+## Adaptation bonuses
+
+Masterworking TragOul adds one effective level to each adaptation you learn. The last column shows whether that level can take the effect past its usual maximum. [Power and levels](/adapt/masterworks#how-power-and-levels-work)
+
+| Adaptation | Extra effect when learned | Past maximum |
+|---|---|---|
+| Thorns | The wait between reflections is tracked per attacker, so every mob hitting you gets hit back. | Yes |
+| Globe of Pain | Your arrow and trident hits are split across nearby enemies too. | Yes |
+| Will of Pain | An attacker under Curse of Frailty is drained for double. | Yes |
+| Corpse Lances | Throw lances without spending health. | Yes |
+| Blood Pact | Every hit that costs at least 2 hearts triggers Blood Pact once its cooldown is ready. | Yes |
+| Bone Harvest | Globes drop at your feet. | Yes |
+| Corpse Explosion | Mobs killed by a nova burst in their own nova, up to 2 more times in a row. | Yes |
+| Soul Siphon | Healing past full health becomes absorption, up to 2 hearts. | Yes |
+| Skeletal Servant | Keep your full maximum health while servants are alive. | No |
+| Marrow Armor | The damage a bone absorbs is thrown back at the attacker as Thorns damage. | Yes |
+| Curse of Frailty | The curse also lands on hostile mobs within 3 blocks of the attacker. | Yes |
+| Death Sense | Invisible mobs are sensed and outlined too. | Yes |
+| Plague Bearer | Every mob the plague jumps to is also cursed with Curse of Frailty's weakness. | Yes |
+| Last Rites | A save also raises one skeletal servant beside you, if you have Skeletal Servant. | Yes |
+
+← [Taming](/adapt/masterworks/taming) · [All Masterworks](/adapt/masterworks) · [Unarmed](/adapt/masterworks/unarmed) →
