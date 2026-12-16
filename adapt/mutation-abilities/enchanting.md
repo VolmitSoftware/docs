@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Enchanting"
 description: "The abilities of every mutation Enchanting leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -932,7 +932,7 @@ Passive: enchanted books stored in your ender chest count as bookshelves around 
 
 Second slot. Cooldown: 30 min, 20 min, 15 min at levels 1, 2 and 3.
 
-Passive: when you die, items you have linked with Soulforged or Soul Link (sneak and right-click an anvil holding the item), earlier links included, go into free slots of your ender chest instead of dropping. This comes before the usual return on respawn, so it costs no experience levels.
+Sneak and right-click an anvil with an item to mark it through Soul Link or Soulforged. When you die and lose your inventory, Soulbound Rift moves linked drops into free ender chest slots, including items you marked earlier. It acts before the usual return on respawn and costs no experience levels. If you keep your inventory, the items stay with you.
 
 | Key | Default | What it does |
 |---|---|---|

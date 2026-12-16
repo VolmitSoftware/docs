@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Stealth"
 description: "The abilities of every mutation Stealth leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1060,7 +1060,7 @@ Throw an ender pearl while your decoy (the copy of you Phantom Decoy leaves) sta
 
 Third slot. No cooldown.
 
-Passive: when a melee hit on a mob that cannot see you (you sneak while it looks away, or you are invisible) kills it, or it dies right after, a few of its drops go straight into your ender chest.
+Land a melee hit on a mob that cannot see you. If it dies from the hit or shortly afterward, some drops go straight into your ender chest. Anything that does not fit drops as usual. Quiet Spoils leaves players' items and Soul Link gear alone.
 
 | Key | Default | What it does |
 |---|---|---|

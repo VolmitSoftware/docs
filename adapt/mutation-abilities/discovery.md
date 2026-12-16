@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Discovery"
 description: "The abilities of every mutation Discovery leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -370,7 +370,7 @@ Discovery leading Crafting makes the **Forged Seeker**. [Swap lead to Crafting](
 
 First slot. No cooldown.
 
-Passive: the first time you craft each kind of item, you get experience for each different material that went into it. From level 2 you also get a second copy of the result.
+The first time you finish crafting an item type, you earn experience for each different material in the recipe. From level 2 you also get a second result. If you dye a filled shulker box, the original keeps its contents and the extra box is empty. Adapt backpacks give experience only.
 
 | Key | Default | What it does |
 |---|---|---|

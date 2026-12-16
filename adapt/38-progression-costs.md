@@ -2,7 +2,7 @@
 title: "Progression and costs"
 description: "Adaptation prices, knowledge per level, power, and time-to-level estimates"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-23T00:00:00.000Z
@@ -444,7 +444,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Glow Miner | Nearby ores glow with light only you can see while you wear a golden helmet. | 1 | Utility | 2 | 2 | 1 | 6 | 6 | 6 | no |
 | Obsidian Rush | Mining obsidian grants a strong Haste burst. | 3 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5 | 13 | no |
 | Stone Skin | Breaking stone builds short-lived stacking damage resistance. | 4 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6 | 19 | no |
-| Ore Chisel | Chisel extra ore out of an ore block at a heavy durability cost. | 7 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12, 13, 15 | 70 | no |
+| Ore Chisel | Chip one bonus drop from natural ore at a heavy durability cost. All chisels share that drop. The ore may break on any attempt. | 7 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12, 13, 15 | 70 | no |
 | Repair Rhythm | Steady mining can restore durability to your pickaxe. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Autosmelt | Mined ores smelt automatically, with a chance for an extra ingot. | 4 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17 | 53 | no |
 | Quarry Sense | Reveal nearby ores as private glowing outlines. | 5 | Strong | 5 | 3 | 0.6 | 11 | 11, 11, 14, 17, 20 | 73 | no |

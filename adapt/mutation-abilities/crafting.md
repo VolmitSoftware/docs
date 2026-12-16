@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Crafting"
 description: "The abilities of every mutation Crafting leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-16T02:13:40.809Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -101,7 +101,7 @@ Craft the Prefab Crate to pack a build copied with a Mason's Template (Skyhook's
 
 Second slot. No cooldown.
 
-Craft a copy of a Mason's Template (Skyhook's copy tool) that holds a saved shape: you get new templates with the same shape and rotation, and yours comes back. Each copy costs paper from your inventory, and another player can build from a copy with their own blocks.
+Put a Mason's Template with a saved shape and one sheet of paper in the grid. Take the result one craft at a time. You keep the original, and the copies preserve its shape, rotation and mirror setting. At level 1 you need three more sheets of plain paper in your inventory. At levels 2 and 3 you can make up to two or three copies at once. Each builder supplies their own blocks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -377,7 +377,7 @@ Passive: when you craft a compass, every ordinary compass you carry points at th
 
 Second slot. No cooldown.
 
-Craft a copy of a pottery sherd and get your original back as well. Each copy costs some clay, and copies are limited to a few each real-world day.
+Put one pottery sherd and one clay ball in the grid. Keep the rest of the clay in your inventory. At level 1 you spend four clay balls in total and can make one copy per real-world day. At levels 2 and 3 you spend three or two clay balls per copy and can make two or three copies a day. You keep the original sherd.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -795,7 +795,7 @@ Crafting leading Pickaxes makes the **Deep Artisan**. [Swap lead to Pickaxes](/a
 
 First slot. No cooldown.
 
-Craft iron, gold and copper ingots without a furnace, using this ability's smelting recipes. They burn coal or charcoal from your inventory, one piece for every few ingots, and stop working when you run out. At level 3, with Motherlode, each ingot may come with a bonus ingot.
+Put raw iron, gold or copper in the crafting grid to smelt it. One coal or charcoal from your inventory pays for 8, 12 or 16 ingots at levels 1, 2 and 3. You can split that fuel across several crafts. Shift-clicking requires enough fuel for the whole stack. At level 3, Motherlode gives each ingot a chance to produce a second one.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -826,7 +826,7 @@ Passive: while you have Earthshaker, mining deepslate or obsidian with a pickaxe
 
 Third slot. Cooldown: 1 s.
 
-Craft a Chisel Kit and right-click an ore block with it to chip off a piece of that ore without breaking the block or wearing your pickaxe. Each use may drop a piece and uses up one of the kit's uses, and it only works while you have Motherlode.
+Craft a Chisel Kit and right-click natural ore with it while you have Motherlode. An attempt spends one use of the kit and leaves your pickaxe untouched. All chisel abilities and players share [one bonus per natural ore](/adapt/25-skill-pickaxes). A miss can still break the block.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -864,7 +864,7 @@ Passive: arrows you craft can roll a Masterwork bonus, as Grand Artisan's tools 
 
 Second slot. No cooldown.
 
-Craft tipped arrows with a single click, not a shift-click, and the potion tips more arrows than usual, taking the extra plain arrows from your inventory.
+Take the eight tipped arrows from the grid with a single click. The same potion tips up to 8, 16 or 24 more plain arrows from your inventory at levels 1, 2 and 3. Those extras go straight into your inventory. Shift-clicking gives you the standard batch.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1161,7 +1161,7 @@ Crafting leading TragOul makes the **Sanguine Artisan**. [Swap lead to TragOul](
 
 First slot. No cooldown.
 
-Sneak while picking up a Bone Harvest blood globe to keep it instead of using it. Craft a tool or armor piece with a kept globe in your off hand to use it up. A bone globe (Charnel Compactor presses them) gives back one of each material in the recipe, and a blood globe makes the piece roll a high Masterwork bonus (extra durability shown as Masterwork), certain at level 3.
+Sneak as you pick up a blood globe from Bone Harvest to save it. Place a saved globe in your off hand and craft one tool or piece of armor. A blood globe can give the item a high Masterwork durability bonus, guaranteed at level 3. A bone globe from Charnel Compactor refunds one of each plain stackable ingredient. For example, crafting an iron pickaxe returns one ingot and one stick.
 
 | Key | Default | What it does |
 |---|---|---|

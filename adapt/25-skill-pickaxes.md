@@ -2,7 +2,7 @@
 title: "Skill - Pickaxes"
 description: "Pickaxes XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -47,7 +47,11 @@ Deep Core, Obsidian Rush, Repair Rhythm, Stone Skin, Gem Polish, and Glow Miner 
 
 7 levels · 5 knowledge, then 6 per level
 
-A right-click on a vanilla ore with a main-hand pickaxe that has neither Silk Touch nor Mending, or a right-click on air aimed at an ore within 5 blocks, chisels that ore; if the break is not allowed, nothing is spent. Drops are coal, raw copper, raw gold from gold or Nether gold ore, raw iron, diamond, lapis lazuli, emerald, quartz, or redstone, and deepslate variants drop the same item.
+Right-click natural ore with a main-hand pickaxe that has neither Silk Touch nor Mending. You can also right-click the air while aiming at ore within five blocks. If you cannot break the block, the attempt costs nothing.
+
+Each natural ore can give **one bonus chip** across all players and chisel abilities. That includes [Knuckle Chisel](/adapt/mutation-abilities/unarmed#knuckle-chisel), [Spear Chisel](/adapt/mutation-abilities/kinetics#spear-chisel), [Chisel Shot](/adapt/mutation-abilities/pickaxe#chisel-shot) and [Chisel Kit](/adapt/mutation-abilities/crafting#chisel-kit). Player-placed ore gives no chip. A miss can be retried if the ore survives. Each attempt has a separate 25% chance to break the block. You can still mine a surviving block for its normal drop.
+
+A chip can give coal, raw copper, raw gold from gold or Nether gold ore, raw iron, diamond, lapis lazuli, emerald, quartz or redstone. Deepslate variants give the same item.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|

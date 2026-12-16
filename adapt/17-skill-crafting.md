@@ -2,7 +2,7 @@
 title: "Skill - Crafting"
 description: "Crafting XP sources, adaptations, recipes, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -165,7 +165,9 @@ A completed shift-click craft pulls matching ingredients from the inventory and 
 
 5 levels · 4 knowledge, then 3 per level
 
-Taking a crafted result from a recipe using at least three different material types can return exactly one unit of one randomly chosen input material. Repeated slots of the same material count as one type, and a shift-click batch can return at most one unit per click. When the pick lands on a rare ingredient, such as a smithing template or nether star, it comes back only at `rareRefundChance`; otherwise a common ingredient from the recipe comes back instead, or nothing when every ingredient is rare.
+Take the result of a recipe that uses at least three different materials for a chance to get one ingredient back. A shift-click batch gives Thrifty Hands one chance per click. Repeated slots of the same material count as one type. If the choice lands on a rare ingredient such as a smithing template or nether star, `rareRefundChance` decides whether you get it back. Otherwise you get a common ingredient if the recipe has one.
+
+Ingredient refunds apply only after you take the result. Each occupied recipe slot can pay one refund across all abilities. For example, if Clay Thrift returns the only clay ball in the recipe, Familiar Pattern can still return a different ingredient. A bucket of milk that leaves an empty bucket behind cannot also give you the milk back.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|

@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Swords"
 description: "The abilities of every mutation Swords leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -364,7 +364,7 @@ Swords leading Crafting makes the **Forged Duelist**. [Swap lead to Crafting](/a
 
 First slot. No cooldown.
 
-Passive: a sword kill on a mob wearing armor may break one armor piece down into half of the material it was made from, which goes straight into your inventory. That piece no longer drops.
+Kill an armored mob with a sword for a chance to salvage one armor piece. You get half its crafting materials in place of the armor. An iron chestplate, for example, gives four iron ingots. Equipment bound to the mob cannot be salvaged.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -960,7 +960,7 @@ Passive: when your raised shield blocks a projectile, your next arrow that hits 
 
 Third slot. No cooldown.
 
-Passive: when your sword kills a target that was already at low health (Duelist's Verdict's finishing range), some of the arrows you recently shot into it come back to your inventory.
+Land a finishing blow with Duelist's Verdict to recover some of the arrows you recently shot into that target. Arrows from free shots, piercing arrows and arrows that another ability returned do not count.
 
 | Key | Default | What it does |
 |---|---|---|

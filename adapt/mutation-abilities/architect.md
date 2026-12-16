@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Architect"
 description: "The abilities of every mutation Architect leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -255,7 +255,7 @@ Architect leading Chronos makes the **Timeless Mason**. [Swap lead to Chronos](/
 
 First slot. No cooldown.
 
-Passive: blocks you place are remembered for a while. If an explosion, fire or another player destroys one, it drops nothing and comes back on its own after a delay, at no cost. Each blast restores up to a set number of blocks, and only while you are online.
+While you are online, Build Memory can restore blocks you recently placed after a fire, an explosion or another player breaks them. A block that will return drops nothing. Leave the space clear until it comes back. Each blast has a restoration limit. Containers and blocks with stored data are left out.
 
 | Key | Default | What it does |
 |---|---|---|

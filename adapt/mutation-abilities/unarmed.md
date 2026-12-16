@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Unarmed"
 description: "The abilities of every mutation Unarmed leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -480,7 +480,7 @@ Passive: when you start to Meditate (sneak and stand still with both hands empty
 
 Third slot. No cooldown.
 
-Break gravel, sand, red sand, dirt, coarse dirt or rooted dirt with an empty main hand for a small chance to turn up one or two small finds, such as flint, bone, string or coal.
+Break naturally generated gravel, sand, red sand, dirt, coarse dirt or rooted dirt with an empty main hand. On a successful sift, one or two bricks, clay balls, bones, flint, string or coal replace the normal drop. A missed sift leaves the drop unchanged.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -913,7 +913,7 @@ Unarmed leading Pickaxes makes the **Deep Brawler**. [Swap lead to Pickaxes](/ad
 
 First slot. Cooldown: 1.5 s.
 
-Punch an ore with an empty main hand for a chance to knock off one of its drops, such as raw iron or a diamond, without breaking the block. From level 2, raw iron, gold and copper come off as ingots.
+Punch natural ore with an empty main hand for a chance to knock off one drop. From level 2, iron, gold and copper come off as ingots. If you miss and the block survives, you can try again after the cooldown. All chisel abilities and players share [one bonus per natural ore](/adapt/25-skill-pickaxes). A miss can still break the block.
 
 | Key | Default | What it does |
 |---|---|---|

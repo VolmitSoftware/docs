@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Pickaxes"
 description: "The abilities of every mutation Pickaxes leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -146,7 +146,7 @@ Pickaxes leading Axes makes the **Cleaving Delver**. [Swap lead to Axes](/adapt/
 
 First slot. No cooldown.
 
-While you hold Motherlode, right-click a log with a pickaxe to chip a plank and a stick off it while the log stays in place, a few chips per log. With Bark Hide, every few chips also give you a little absorption, up to a cap.
+With Motherlode, right-click a natural log with a pickaxe to chip off one plank and one stick. Each log gives up to two, three or four chips at levels 1, 2 and 3, shared across players. Logs placed by players give none. With Bark Hide, repeated chips also grant absorption.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -368,7 +368,7 @@ Pickaxes leading Crafting makes the **Forged Delver**. [Swap lead to Crafting](/
 
 First slot. No cooldown.
 
-Passive: with Motherlode, mining one ore breaks every connected block of it. After it breaks a vein, the loose items of that ore in your inventory are packed into storage blocks, such as diamonds into diamond blocks. Each block made drops experience orbs.
+After Motherlode breaks a vein, Vein to Block packs matching materials from your inventory into storage blocks. Each block uses nine plain items and gives experience. Only complete groups count, up to the amount the vein dropped. Named items and anything in your offhand stay where they are.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -880,7 +880,7 @@ Passive: each extra block Earthshaker bores (mining rock with a pickaxe also bre
 
 Second slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
-While you hold Motherlode, right-click the air with a pickaxe while aiming at an ore beyond arm's reach, and a stone chip flies out to chisel it. Each shot costs pickaxe durability and may knock a piece of ore loose where it sits, and the ore block stays in place.
+With Motherlode, aim at natural ore beyond arm’s reach and right-click the air with a pickaxe. The shot costs pickaxe durability and can knock a piece loose if the ore is still there when it lands. All chisel abilities and players share [one bonus per natural ore](/adapt/25-skill-pickaxes). A miss can still break the block.
 
 | Key | Default | What it does |
 |---|---|---|

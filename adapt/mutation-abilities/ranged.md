@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Ranged"
 description: "The abilities of every mutation Ranged leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -330,13 +330,13 @@ Passive: a moment after a fully drawn bow shot, a second arrow fires from the sp
 
 Second slot. No cooldown.
 
-Passive: when Second Chance rewinds you (sneak and press swap hands, or a hit that would kill you), you get back a share of the plain arrows you shot in the last few seconds.
+When Second Chance rewinds you, recover 50%, 75% or 100% of the plain arrows you spent and lost in the last ten seconds, rounded down. Free shots, arrows still in the world and arrows anyone has already collected or recovered do not count.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `refundByLevel` | `0.5, 0.75, 1` | Share of the rewound window's arrows put back at levels 1, 2 and 3. |
-| `rewindWindowTicks` | `200` | Ticks of shots a rewind takes back, matching the few seconds Rewind and Second Chance rewind. |
+| `rewindWindowTicks` | `200` | How far back Second Chance looks for lost arrows, in ticks. |
 
 ### Slowing Pin
 

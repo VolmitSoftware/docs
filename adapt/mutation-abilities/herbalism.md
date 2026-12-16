@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Herbalism"
 description: "The abilities of every mutation Herbalism leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -1048,7 +1048,7 @@ Passive: while you hold a flower, a mob that starts targeting you is swarmed by 
 
 Second slot. No cooldown.
 
-Sneak and right-click a ripe crop with a hoe while you are invisible, from Umbral Form or a potion, to pick and replant just that crop in silence. The produce goes straight to your inventory, and you can pick a few crops each time you turn invisible.
+While invisible from Umbral Form or a potion, sneak and right-click a ripe crop with a hoe to pick it in silence. One seed or piece of produce goes back into the soil if the plant drops one. The rest goes into your inventory. Each time you turn invisible, you can pick a few crops.
 
 | Key | Default | What it does |
 |---|---|---|

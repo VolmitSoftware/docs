@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Kinetics"
 description: "The abilities of every mutation Kinetics leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -861,7 +861,7 @@ Passive: in Heavy Frame's stance, you sneak with a mace or spear in your main ha
 
 Third slot. Cooldown: 1 s.
 
-Left-click an ore with a spear, even a few blocks past your normal reach, to chisel it without breaking it: each strike may knock loose one piece of its ore, and the first pickaxe in your hotbar loses durability. Needs Lancer and Motherlode, and a game version with spears.
+Left-click natural ore with a spear to chisel it beyond normal reach. The first pickaxe in your hotbar takes the wear. You need Lancer, Motherlode and a game version with spears. All chisel abilities and players share [one bonus per natural ore](/adapt/25-skill-pickaxes). A miss can still break the block.
 
 | Key | Default | What it does |
 |---|---|---|

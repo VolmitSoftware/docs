@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Brewing"
 description: "The abilities of every mutation Brewing leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -405,7 +405,7 @@ Brewing leading Enchanting makes the **Runic Alchemist**. [Swap lead to Enchanti
 
 First slot. No cooldown.
 
-Brew a second effect into a plain potion, chosen by the strongest matching enchantment on an enchanted book. Sharpness adds Strength, Protection adds Resistance, Fire Protection adds Fire Resistance, Feather Falling adds Slow Falling. Respiration adds Water Breathing, Efficiency adds Haste, Depth Strider adds Dolphin's Grace. The book is used up even with no match.
+Add an enchanted book as the last ingredient in a stand holding regular potions. The strongest matching enchantment gives the potions a second effect. Sharpness gives Strength, Protection gives Resistance, Fire Protection gives Fire Resistance and Feather Falling gives Slow Falling. Respiration gives Water Breathing, Efficiency gives Haste and Depth Strider gives Dolphin's Grace. A successful brew uses the whole book. If none of its enchantments match, the stand refuses the book or returns it when the brew finishes.
 
 | Key | Default | What it does |
 |---|---|---|

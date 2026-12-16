@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Agility"
 description: "The abilities of every mutation Agility leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -606,7 +606,7 @@ Agility leading Herbalism makes the **Verdant Runner**. [Swap lead to Herbalism]
 
 First slot. No cooldown.
 
-Sprint over fully grown crops with a hoe in either hand to harvest them as you pass. The drops go straight to your inventory and each crop is replanted on the spot. Each sprint harvests up to a cap, which resets when you stop sprinting.
+Sprint through ripe crops with a hoe in either hand. Running Harvest sets aside one seed or piece of produce from each plant to replant it if possible. You keep the rest. If a plant drops four carrots, one goes back into the ground and three go into your inventory. Stop sprinting to reset the harvest limit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -908,7 +908,7 @@ Agility leading Ranged makes the **Far-Sighted Runner**. [Swap lead to Ranged](/
 
 First slot. No cooldown.
 
-Sneak in the air near an arrow you shot that is stuck in a block to hang from it: you stop in place while you hold sneak, for a few seconds at most. Let go of sneak to jump up. From level 2 the arrow returns to your inventory as you grab it, and each airtime allows a set number of holds.
+Hold sneak in midair near one of your arrows stuck in a block to hang from it. Release sneak to jump. Each hold lasts a few seconds, and you can only grab so many pitons before you land. From level 2 you recover the arrow if you could pick it up.
 
 | Key | Default | What it does |
 |---|---|---|

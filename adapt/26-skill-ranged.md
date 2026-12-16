@@ -2,7 +2,7 @@
 title: "Skill - Ranged"
 description: "Ranged XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -82,7 +82,7 @@ Arrows gain pierce levels equal to the adaptation level, applied once at launch.
 
 8 levels · 5 knowledge
 
-An arrow fired from a bow without Infinity, on hitting a living target, can return an arrow to the inventory, or to the feet if the inventory is full. A refunded arrow cannot also be picked up from the world, including when Piercing keeps it flying. If the shooter disconnects before receiving the refund, a surviving arrow remains available for normal pickup.
+Hit a living target for a chance to recover an arrow you spent. It goes into your inventory or falls at your feet if your inventory is full. Each shot can return once, even if Piercing hits several targets or multiple abilities could recover it. Infinity shots and free Multishot arrows do not count. If you disconnect before the refund, you can still pick up a surviving arrow.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|

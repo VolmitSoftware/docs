@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Seaborne"
 description: "The abilities of every mutation Seaborne leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -977,7 +977,7 @@ Passive: a mob or player you hook with your fishing rod gets Slowness while your
 
 Third slot. No cooldown.
 
-Passive: while you are wet (in water, or with rain falling on you), each plain arrow you shoot into a mob or player has an extra chance to come straight back to your inventory, on top of Arrow Recovery (kept at level 1).
+While you are in water or standing in the rain, a hit with a plain arrow gives you an extra chance to recover it. Rain Quiver and Arrow Recovery can return that arrow only once between them. Only arrows you could pick up qualify. Infinity shots and the extra arrows from Multishot give nothing back.
 
 | Key | Default | What it does |
 |---|---|---|

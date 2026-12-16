@@ -2,7 +2,7 @@
 title: "Skill - Architect"
 description: "Architect XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-16T02:10:41.075Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -250,7 +250,9 @@ Personal controls: Guide color (Shape color/Aqua/Gold/Purple); Guide density (fu
 
 5 levels · 2 knowledge, then 4 per level
 
-The player's own recent placements break instantly for that player only, return the placed item plus the block's contents, and drop nothing and no XP. Overflow that does not fit falls at the player's feet. Making paths, tilling soil, and stripping logs do not count as placements; their tools are not returned. A cake or other block eaten from since placement breaks normally.
+Break a block you recently placed to take it back almost instantly. You get the item and its current contents, with no extra drops or experience. A shulker box keeps what is inside it when you break it. If you took diamonds out of the box, they stay out. Anything that does not fit in your inventory drops at your feet.
+
+Making a path, tilling soil and stripping a log do not count as placing a block. Partly eaten cakes break normally.
 
 Personal controls: Require sneaking (on/off); Block selection (All eligible blocks/Wood and planks/Stone and bricks/Glass). Wood includes planks, logs, wood, stems and hyphae; stone includes stone, brick and deepslate families; glass includes glass materials.
 
