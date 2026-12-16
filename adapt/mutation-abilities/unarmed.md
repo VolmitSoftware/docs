@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Unarmed"
 description: "The abilities of every mutation Unarmed leads"
 published: true
-date: 2026-12-16T02:10:41.075Z
+date: 2026-12-16T02:50:26.673Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -475,7 +475,7 @@ Passive: when you start to Meditate (sneak and stand still with both hands empty
 ### Sifting Fists
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sifting Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists.55ff861cb142-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Sifting Fists turns sand into bricks on a successful sift and leaves sand on a miss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists.463dfbb9f4d3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -908,7 +908,7 @@ Unarmed leading Pickaxes makes the **Deep Brawler**. [Swap lead to Pickaxes](/ad
 ### Knuckle Chisel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Knuckle Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel.09b23b928ca6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Knuckle Chisel gives one diamond across two bare-handed punches on the same ore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel.be8a39835c58-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1.5 s.
