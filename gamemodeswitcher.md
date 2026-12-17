@@ -14,7 +14,7 @@ Permissions control both who may switch and which gamemode they may switch to.
 
 | | |
 |---|---|
-| Server software | Minecraft 26.1–26.3, including patch releases; targets Spigot, Paper, Purpur, Leaf, Folia, and Canvas |
+| Server software | Minecraft 26.1–26.4, including patch releases; targets Spigot, Paper, Purpur, Leaf, Folia, and Canvas |
 | Java | 25 or newer |
 | Main command | `/gsw` (`/gamemodeswitcher`) |
 | Config file | `plugins/GamemodeSwitcher/config.toml` |

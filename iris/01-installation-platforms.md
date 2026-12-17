@@ -2,7 +2,7 @@
 title: "Installation & Platforms"
 description: "Iris documentation: Installation & Platforms"
 published: true
-date: 2026-12-04T00:00:00.000Z
+date: 2026-12-16T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -71,6 +71,8 @@ Changed external datapacks may cause Iris to restart the server during startup. 
 
 ### Java agent option
 
+Iris loads its Java agent automatically at startup. When the server folder path has non-ASCII characters, such as `E:\minecraft složky`, Iris copies `agent.jar` into an `iris-agent` folder in the system temporary folder, or in `C:\Users\Public` on Windows, and loads that copy. If neither folder has a plain ASCII path that Iris can write to, Iris asks for the explicit option below.
+
 If Iris requests an explicit Java agent:
 
 1. Stop the server completely.
@@ -81,7 +83,7 @@ If Iris requests an explicit Java agent:
 java -javaagent:plugins/Iris/agent.jar -jar server.jar nogui
 ```
 
-4. Start from the server directory, or use an absolute agent path.
+4. Start from the server directory, or use an absolute agent path. When the server folder path has non-ASCII characters, start from the server directory and keep the relative path.
 5. Complete any remaining pack or datapack restart prompt before opening worlds.
 
 Hosts that allow dynamic attachment can use `-XX:+EnableDynamicAgentLoading`. The explicit `-javaagent` option avoids needing dynamic attachment.

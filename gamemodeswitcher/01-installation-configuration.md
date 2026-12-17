@@ -8,7 +8,7 @@ editor: markdown
 dateCreated: 2026-09-10T18:30:00.000Z
 ---
 
-GamemodeSwitcher supports Minecraft 26.1 through 26.3, including patch releases, on Java 25 or newer. Other Minecraft versions and older Java versions are rejected at startup before library downloads. It targets Spigot and compatible servers, including Paper, Purpur, Leaf, Folia, and Canvas.
+GamemodeSwitcher supports Minecraft 26.1 through 26.4, including patch releases, on Java 25 or newer. Other Minecraft versions and older Java versions are rejected at startup before library downloads. It targets Spigot and compatible servers, including Paper, Purpur, Leaf, Folia, and Canvas.
 
 ## Installation
 

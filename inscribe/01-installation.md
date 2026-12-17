@@ -2,7 +2,7 @@
 title: "Inscribe: Installation"
 description: "Requirements, library downloads, and plugin files"
 published: true
-date: 2026-11-05T00:00:00.000Z
+date: 2026-12-16T00:00:00.000Z
 tags: "inscribe, installation"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
@@ -13,12 +13,14 @@ Inscribe runs on Spigot, Paper, and Folia. On Folia it schedules inventory work 
 ## Requirements
 
 - Java 25 or newer.
-- Minecraft 26.1 through 26.3.
+- Minecraft 26.1 through 26.4 on Spigot and Paper, and 26.1 through 26.3 on Folia.
 - Vault and an economy provider, only for money prices.
 
 ## Install
 
 Put `Inscribe.jar` in the server's `plugins/` directory and start the server. The first start downloads Gson, TOML, and Adventure from `https://repo.maven.apache.org`, and later starts reuse the library cache. Without outbound HTTPS access to that host, the first start fails and logs that requirement with the full error. Wait for the `Inscribe ready` console line before allowing transfers.
+
+BileTools can reload Inscribe without a restart with `/bile reload Inscribe`. The running copy shuts down its menus, file watching, and tasks before the new jar enables.
 
 ## Files
 

@@ -2,13 +2,13 @@
 title: "GamemodeSwitcher: Features and roadmap"
 description: "Current features, release checks, and remaining work in priority order"
 published: true
-date: 2026-11-02T00:00:00.000Z
+date: 2026-12-16T00:00:00.000Z
 tags: "gamemodeswitcher, features, roadmap"
 editor: markdown
 dateCreated: 2026-10-13T00:00:00.000Z
 ---
 
-GamemodeSwitcher supports Minecraft 26.1–26.3, including patch releases, on Java 25 or newer. Startup rejects other Minecraft versions and older Java versions before downloading libraries. Spigot, Paper, Purpur, Leaf, Folia, and Canvas are target platforms; the verification notes below identify what has been tested.
+GamemodeSwitcher supports Minecraft 26.1–26.4, including patch releases, on Java 25 or newer. Startup rejects other Minecraft versions and older Java versions before downloading libraries. Spigot, Paper, Purpur, Leaf, Folia, and Canvas are target platforms; the verification notes below identify what has been tested.
 
 ## Implemented
 
@@ -56,10 +56,12 @@ WorldGuard and combat integrations must check their dependencies' platform suppo
 
 ## Verification
 
-The current November 2 build passed 108 unit tests, 7 packaged-runtime tests, and the build checks below, and 89 gameplay steps on Paper 26.1.2. The other platform results below describe the October 18 artifact.
+The current December 16 build passed 108 unit tests, 7 packaged-runtime tests, and the build checks below, and 131 gameplay steps on Paper 26.4. The other platform results below describe the October 18 artifact.
 
 | Recorded run | Result |
 | --- | --- |
+| December 16 build | 108 unit tests and 7 packaged-runtime tests passed, with compilation against stable Paper and Spigot 26.3 and against Paper and Spigot 26.4. Startup and shutdown moved into `GamemodeSwitcherLifecycle`, and the packed JAR keeps 88 startup classes outside its compressed runtime. Packed JAR: 509,383 bytes. |
+| December 16 Paper 26.4 build 71 gameplay | 131 Mineflayer steps passed across 21 scenario runs on fresh isolated instances, including the restart, permission, and menu scenarios. On 26.4 the offhand swap is player action 8 instead of 6, and the scenarios send the right value for each version. Folia has no 26.4 build yet. |
 | November 2 build | 108 unit tests and 7 packaged-runtime tests passed. The Minecraft range now comes from `bukkitMinecraftRange`, and the packaging check reads it back from the JAR. The config watcher keeps running after a reload throws a linkage error. Distribution: 879,233 bytes; packed JAR: 812,059 bytes. |
 | November 2 Paper 26.1.2 gameplay | 89 Mineflayer steps passed across 10 scenario runs, each on a new isolated instance, with no errors in the server logs. Selector mode and toggle clicks redraw without opening a window. A default Spectator session returns to the previous mode and entry location. A language download adds no second reload notice. This run covers what the bot can see, not how the menu looks or feels in a real client. |
 | November 1 build | 100 unit tests and 7 packaged-runtime tests passed, with Paper/Spigot 26.3 compilation and packaging checks. Startup accepts Java 25 or newer. A double tap blocked by the empty-hand requirement now says why, and the Spectator exit ignores that requirement. A player who moves during a safe-return check is put back on the checked spot. Distribution: 834,730 bytes; packed JAR: 793,784 bytes. |
@@ -80,6 +82,6 @@ Local reports live under `GamemodeSwitcher/build/test-results/`, `build/reports/
 
 ## Product boundaries
 
-Keep automatic reload, English-only fallback, and explicit menu opening. Gesture types stay fixed; players rebind their underlying Minecraft keys. Dedicated plugins continue to own inventory separation, vanish, and combat tagging. Minecraft releases beyond 26.3 need an explicit support update and validation.
+Keep automatic reload, English-only fallback, and explicit menu opening. Gesture types stay fixed; players rebind their underlying Minecraft keys. Dedicated plugins continue to own inventory separation, vanish, and combat tagging. Minecraft releases beyond 26.4 need an explicit support update and validation.
 
 [Installation and configuration](/gamemodeswitcher/01-installation-configuration) · [Commands and permissions](/gamemodeswitcher/02-commands-permissions) · [Gestures and operations](/gamemodeswitcher/03-gestures-operations)
