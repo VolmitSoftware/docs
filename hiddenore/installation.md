@@ -2,7 +2,7 @@
 title: "HiddenOre: Installation"
 description: "Requirements, first-run setup, and uninstalling"
 published: true
-date: 2026-10-22T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "hiddenore, installation"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-08-09T00:00:00.000Z
 
 | | |
 |---|---|
-| Server software | Paper, Purpur, or Folia for Minecraft 26.1.2 through 26.2; Paper 26.3 |
+| Server software | Paper, Purpur, or Folia for Minecraft 26.1.2 through 26.2; Paper 26.3 and 26.4 |
 | Java | 25 |
 | Main command | `/hiddenore` |
 | Config file | `plugins/HiddenOre/hiddenore.toml` |
@@ -18,11 +18,11 @@ dateCreated: 2026-08-09T00:00:00.000Z
 
 ## Install
 
-Download the CraftBukkit jar from the [latest stable release](https://github.com/VolmitSoftware/HiddenOre/releases/latest), or choose the [current beta](https://github.com/VolmitSoftware/HiddenOre/releases/tag/beta). Stable releases use `v<version>` tags. The beta is a rolling prerelease whose jar is replaced with each beta; both release channels publish CraftBukkit builds.
+Download the jar from [SpigotMC](https://www.spigotmc.org/resources/hiddenore-mining-drop-control.138315/), [BuiltByBit](https://builtbybit.com/resources/hiddenore-mining-drop-control.96415/), [MCModels](https://mcmodels.net/products/17490/hiddenore-mining-drop-control), or [Hangar](https://hangar.papermc.io/VolmitSoftware/hiddenore), or from the downloads panel in the [Volmit Discord](https://volmitsoftware.com/discord). [GitHub releases](https://github.com/VolmitSoftware/HiddenOre/releases) carry the changelogs but no jars.
 
 Install the selected distribution jar as the only HiddenOre jar. Each build automatically selects the smaller ordinary or XZ package. If it selects XZ, startup verifies and extracts the bundled runtime to `plugins/HiddenOre/cache/runtime/`, which must be writable. Later starts reuse the verified cache. Extraction needs no network access. Downloads for other libraries and language files still apply.
 
-1. Put `HiddenOre-<version>-bukkit.jar` in `plugins/`.
+1. Put `HiddenOre v<version> [CraftBukkit] 26.1.2-26.4.jar` in `plugins/`.
 2. Start the server once.
 3. Edit `plugins/HiddenOre/hiddenore.toml`.
 4. Save, and check the console for validation errors.
@@ -46,7 +46,7 @@ HiddenOre keeps its settings in `plugins/HiddenOre/` and its block records in ch
 
 ### Remove HiddenOre
 
-1. Stop the server and delete `HiddenOre v<version> [CraftBukkit] 26.1.2-26.3.jar` from `plugins/`.
+1. Stop the server and delete `HiddenOre v<version> [CraftBukkit] 26.1.2-26.4.jar` from `plugins/`.
 2. Delete `plugins/HiddenOre/`. It holds `hiddenore.toml`, language files and per-player language choices, diagnostic reports, the runtime cache, and downloaded libraries.
 3. If an Iris dimension sets `hideOresForHiddenOre` to `true`, set it to `false` and stage the pack update for existing worlds as described in [Pack management](/iris/25-pack-management). Until then, Iris keeps generating terrain without ore.
 4. Remove `%hiddenore_…%` placeholders from other plugins' configuration. Without HiddenOre, PlaceholderAPI leaves them unreplaced.
