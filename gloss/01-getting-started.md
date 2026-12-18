@@ -2,7 +2,7 @@
 title: "Getting Started"
 description: "Install Gloss, check its files, and choose which features to enable"
 published: true
-date: 2026-12-10T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-18T00:00:00.000Z
@@ -16,7 +16,7 @@ Settings are `plugins/Gloss/gloss.toml`. Display content is JSON under `plugins/
 
 | Item | Value |
 |---|---|
-| Server | Paper or Spigot API-compatible servers, including Folia. Minecraft 26.1.2 through 26.4 |
+| Server | Paper, Purpur, Leaf, Folia, Canvas, or Spigot. Minecraft 26.1.2 through 26.4 |
 | Java | 25 |
 | Jar | `Gloss v<version> [CraftBukkit] 26.1.2-26.4.jar` |
 | Optional | PlaceholderAPI, Vault, and supported item plugins |

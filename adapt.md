@@ -1,8 +1,8 @@
 ---
 title: "Adapt"
-description: "Skills, progression, and abilities for Paper, Purpur, Folia, Spigot, and mod servers"
+description: "Skills, progression, and abilities for Paper, Purpur, Leaf, Folia, Canvas, Spigot, and mod servers"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-17T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -12,7 +12,7 @@ Adapt adds 24 skills. Actions award skill XP. Levels award knowledge, which buys
 
 | | |
 |---|---|
-| Server | Paper, Purpur, Folia, or Spigot, or Fabric, Forge, or NeoForge |
+| Server | Paper, Purpur, Leaf, Folia, Canvas, or Spigot, or Fabric, Forge, or NeoForge |
 | Command | `/adapt` |
 | Menu | Side-click the activator block. Default: bookshelf |
 | Config | `plugins/Adapt/`, or `config/adapt/` on mod servers |

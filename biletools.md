@@ -2,7 +2,7 @@
 title: "BileTools"
 description: "Plugin hot-reload and deployment utility"
 published: true
-date: 2026-10-07T13:32:12.955Z
+date: 2026-12-17T00:00:00.000Z
 tags: "biletools"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -15,7 +15,7 @@ The same jar runs on Bukkit servers and on Velocity proxies.
 | | |
 |---|---|
 | Command | `/biletools` (`bile`, `bi`, `b`, `vomit`, `vom`) |
-| Platforms | Paper-family servers, Folia, and Velocity 3.4+ proxies |
+| Platforms | Paper, Purpur, Leaf, Folia, Canvas, and Spigot servers, and Velocity 3.4+ proxies |
 | Permission | `bile.use` |
 | Runtime | Java 17 or newer, Bukkit API 1.20.1 or newer |
 | Config file | `plugins/BileTools/biletools.yml` |
@@ -38,8 +38,9 @@ The same jar runs on Bukkit servers and on Velocity proxies.
 
 - [Discord *Support and development chat*](https://volmitsoftware.com/discord)
 - [Source *github.com/VolmitSoftware/BileTools*](https://github.com/VolmitSoftware/BileTools)
-- [Releases *Download built jars*](https://github.com/VolmitSoftware/BileTools/releases/)
+- [Releases *Changelogs for each version*](https://github.com/VolmitSoftware/BileTools/releases/)
 - [Spigot *spigotmc.org*](https://www.spigotmc.org/resources/biletools-test-plugins-faster.54823/)
 - [BuiltByBit *builtbybit.com*](https://builtbybit.com/resources/biletools-test-plugins-faster.121368/)
 - [MCModels *mcmodels.net*](https://mcmodels.net/products/17491/biletools-test-plugins-faster)
+- [Hangar *hangar.papermc.io*](https://hangar.papermc.io/VolmitSoftware/BileTools)
 {.links-list}

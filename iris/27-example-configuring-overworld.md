@@ -2,7 +2,7 @@
 title: "Example - Configuring Overworld"
 description: "Iris documentation: Example - Configuring Overworld"
 published: true
-date: 2026-11-02T09:08:50.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -15,7 +15,7 @@ Prerequisites: the `overworld` pack installed and validating, operator access on
 
 | Platform | Authoritative packs root |
 |----------|--------------------------|
-| Bukkit / Paper / Folia / Purpur | `plugins/Iris/packs/overworld/` |
+| Paper / Purpur / Leaf / Folia / Canvas / Spigot | `plugins/Iris/packs/overworld/` |
 | Fabric / Forge / NeoForge | `config/irisworldgen/packs/overworld/` |
 
 A world created from a pack stores its first immutable epoch under `<dimensionRoot>/iris/generation/` and generates from that, never from the global `packs/` tree. Later updates add epochs instead of replacing them. Studio worlds run directly off `packs/<key>/`, which is why Studio is where authoring happens.

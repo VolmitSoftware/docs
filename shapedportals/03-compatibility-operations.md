@@ -2,7 +2,7 @@
 title: "Shaped Portals: Compatibility and operations"
 description: "Server requirements, Folia limits, React integration, and server checks"
 published: true
-date: 2026-11-26T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "shapedportals, compatibility, java, folia"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -24,8 +24,8 @@ Shaped Portals supports Bukkit-compatible Minecraft 26.1 through 26.4 servers on
 
 | Platform | Requirement or limit |
 |---|---|
-| Spigot, Paper, and compatible servers | Minecraft 26.1 through 26.4 |
-| Folia | Supported; a portal cannot cross independently owned regions |
+| Paper, Purpur, Leaf, Folia, Canvas, or Spigot | Minecraft 26.1 through 26.4 |
+| Folia and Canvas | Supported; a portal cannot cross independently owned regions |
 | Client | No mod or resource pack required |
 
 ## Java runtime floors

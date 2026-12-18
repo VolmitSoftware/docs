@@ -2,7 +2,7 @@
 title: "API - Versioning and Compatibility"
 description: "The API version, what each stability tier promises, and which platforms one addon runs on"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
@@ -61,7 +61,7 @@ Records in the API are closed values that will not grow: `Id`, `Rgb`, `BlockPos`
 
 ## Platforms
 
-An addon compiled against the API alone runs on every platform and Minecraft version Adapt supports: Paper, Purpur, Folia and Spigot servers, and Fabric, Forge and NeoForge. Only the entry point that installs the addon is platform-specific ([Getting started](/adapt/41-api-getting-started)).
+An addon compiled against the API alone runs on every platform and Minecraft version Adapt supports: Paper, Purpur, Leaf, Folia, Canvas and Spigot servers, and Fabric, Forge and NeoForge. Only the entry point that installs the addon is platform-specific ([Getting started](/adapt/41-api-getting-started)).
 
 | Difference | Where |
 |---|---|

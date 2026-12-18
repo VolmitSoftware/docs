@@ -2,7 +2,7 @@
 title: "API - Icons, Art and Themes"
 description: "Asset bundle layout, icons, theme kits, the hover frame data, and client code for frames"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
@@ -18,7 +18,7 @@ Lay the files out as in a resource pack, below `assets/<namespace>/` in the addo
 registrar.assets(AssetBundle.resources(GeologyAddon.class, "assets/example"));
 ```
 
-The last segment of the root is the bundle's namespace and must be the addon's. One declaration serves every player: clients with the Adapt client mod receive the files over Adapt's channel, and vanilla clients on Paper, Purpur, Folia and Spigot receive them in Adapt's resource pack.
+The last segment of the root is the bundle's namespace and must be the addon's. One declaration serves every player: clients with the Adapt client mod receive the files over Adapt's channel, and vanilla clients on Paper, Purpur, Leaf, Folia, Canvas and Spigot receive them in Adapt's resource pack.
 
 | File below `assets/<namespace>/` | Kind | Size |
 |---|---|---|
@@ -158,7 +158,7 @@ Successive positions of one piece run their idle loops 0.37 seconds apart. Pixel
 | Client | Sees |
 |---|---|
 | With the Adapt client mod | The addon's sprites, its themed pages and toasts, and its frame from kit data or from a client-side renderer |
-| Vanilla, with Adapt's resource pack on Paper, Purpur, Folia or Spigot | Book pages with the addon's sprites and themed pages, built from the addon's pack files. See [Book menus](/adapt/54-book-menus#addon-skills) |
+| Vanilla, with Adapt's resource pack on Paper, Purpur, Leaf, Folia, Canvas or Spigot | Book pages with the addon's sprites and themed pages, built from the addon's pack files. See [Book menus](/adapt/54-book-menus#addon-skills) |
 | Vanilla, without the pack, or on Fabric, Forge or NeoForge without the client mod | The chest menu with each icon's `item` |
 
 A server-only addon, such as a Bukkit plugin, reaches clients with the Adapt client mod through data alone: sprites, the kit and its `frame` section. A frame drawn in Java code runs on the player's computer, so it needs a client mod of your own.

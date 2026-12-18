@@ -1,8 +1,8 @@
 ---
 title: React
-description: React performance monitoring and optimization for Paper and Folia
+description: React performance monitoring and optimization for Paper, Purpur, Leaf, Folia, Canvas, Spigot, and mod servers
 published: true
-date: 2026-10-13T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: react
 editor: markdown
 dateCreated: 2026-08-21T00:31:42.920Z
@@ -22,7 +22,7 @@ React measures where server time goes, then gives you tools to act on it.
 
 | | |
 |---|---|
-| Server software | Paper, Purpur, or Folia |
+| Server software | Paper, Purpur, Leaf, Folia, Canvas, or Spigot |
 | Java | 25 |
 | Main command | `/react` (`re`) |
 | Config files | TOML under `plugins/React/` |

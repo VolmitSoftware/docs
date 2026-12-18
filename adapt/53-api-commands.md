@@ -2,13 +2,13 @@
 title: "API - Commands"
 description: "Adding subcommands below /adapt: AdaptCommand, typed arguments, completion, permissions, threading and removal"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
 ---
 
-An addon adds commands below `/adapt` with `ContentRegistrar.command(AdaptCommand)`. A command uses the same words on Paper, Purpur, Folia, Spigot, Fabric, Forge and NeoForge, appears in Adapt's help pages, completes with tab, and leaves with its addon. Commands live below `/adapt` only; the API does not add root commands such as `/geology`.
+An addon adds commands below `/adapt` with `ContentRegistrar.command(AdaptCommand)`. A command uses the same words on Paper, Purpur, Leaf, Folia, Canvas, Spigot, Fabric, Forge and NeoForge, appears in Adapt's help pages, completes with tab, and leaves with its addon. Commands live below `/adapt` only; the API does not add root commands such as `/geology`.
 
 ## The example command
 

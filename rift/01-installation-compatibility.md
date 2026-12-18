@@ -2,19 +2,19 @@
 title: "Rift: Installation and Compatibility"
 description: "Minecraft and Java requirements, installation, builds, and Folia limits"
 published: true
-date: 2026-11-01T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "rift, installation, compatibility, java, folia"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
-Rift supports Paper for Minecraft 26.1 through 26.4, including patch releases, on Java 25 or newer. Folia has the lifecycle restrictions below.
+Rift supports Paper, Purpur, and Leaf for Minecraft 26.1 through 26.4, including patch releases, on Java 25 or newer. Folia and Canvas have the lifecycle restrictions below.
 
 ## Requirements and installation
 
 | Component | Requirement |
 |---|---|
-| Server | Paper 26.1, 26.2, 26.3, or 26.4, including patch releases |
+| Server | Paper, Purpur, or Leaf 26.1, 26.2, 26.3, or 26.4, including patch releases |
 | Java | 25 or newer |
 | VolmLib | Included in the Rift distribution; no separate plugin required |
 | External generator | Optional; required when a world uses its generator |

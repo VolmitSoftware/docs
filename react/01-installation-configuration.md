@@ -2,7 +2,7 @@
 title: "Installation & Configuration"
 description: "Install React, configure automatic reloads, connect React Web, and uninstall React"
 published: true
-date: 2026-12-10T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "react"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-08-09T00:00:00.000Z
 
 | Platform | Minecraft | Java | Jar |
 |---|---|---|---|
-| Paper, Purpur, Folia, Spigot | 26.1.2, 26.2, 26.3, 26.4 | 25 | CraftBukkit |
+| Paper, Purpur, Leaf, Folia, Canvas, Spigot | 26.1.2, 26.2, 26.3, 26.4 | 25 | CraftBukkit |
 | Velocity, BungeeCord | Proxy with separate backend installations | 25 | CraftBukkit |
 | Fabric, Forge, NeoForge | 1.20.1 | 17 | Matching loader. NeoForge uses the Forge jar at this version |
 | Fabric, Forge, NeoForge | 1.21.1 | 21 | Matching loader |

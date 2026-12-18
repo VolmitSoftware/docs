@@ -2,13 +2,13 @@
 title: "Book Menus"
 description: "Serve the Adapt resource pack so vanilla clients get book menus"
 published: true
-date: 2026-12-09T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
 ---
 
-On Paper, Purpur, Folia, and Spigot, and on Fabric, Forge, and NeoForge servers for Minecraft 26.1.2 to 26.4, Adapt builds a resource pack and offers it to players whose Java client has no Adapt mod. With the pack loaded, the Skills, skill, adaptation, and Mutate menus open as book pages in each skill's theme, with animated page art. Other Adapt menus open on a plain ledger page. A player who declines the pack, or whose client cannot load it, keeps the chest menus, unless `pack.required` is on.
+On Paper, Purpur, Leaf, Folia, Canvas, and Spigot, and on Fabric, Forge, and NeoForge servers for Minecraft 26.1.2 to 26.4, Adapt builds a resource pack and offers it to players whose Java client has no Adapt mod. With the pack loaded, the Skills, skill, adaptation, and Mutate menus open as book pages in each skill's theme, with animated page art. Other Adapt menus open on a plain ledger page. A player who declines the pack, or whose client cannot load it, keeps the chest menus, unless `pack.required` is on.
 
 Settings are the `pack` keys in `adapt.toml`. The keys that build, host and schedule the pack apply on restart; `reofferAfterDecline`, the nudge, menu item, mod, prompt, `required`, `uiSounds` and `hud` keys apply when the file is saved. What players see and click is in [Book menus for players](/adapt/55-book-menus-players).
 
@@ -18,7 +18,7 @@ Settings are the `pack` keys in `adapt.toml`. The keys that build, host and sche
 
 | Server | Book menus | Typed input, such as Search |
 |---|---|---|
-| Paper, Purpur, or Folia, Minecraft 26.1.2 to 26.4 | Through the pack | A dialog over the page |
+| Paper, Purpur, Leaf, Folia, or Canvas, Minecraft 26.1.2 to 26.4 | Through the pack | A dialog over the page |
 | Spigot, Minecraft 26.1.2 to 26.4 | Through the pack | Typed in chat. `cancel` stops |
 | Fabric, Forge, or NeoForge, Minecraft 26.1.2 to 26.4 | Through the pack | A dialog over the page |
 | Fabric, Forge, or NeoForge, Minecraft 1.20.1 or 1.21.1 | Through the Adapt client mod only | Handled by the client mod |
@@ -248,7 +248,7 @@ When two packs add the same file, the plugin that builds the merged pack decides
 
 In merged mode a player gets book pages once their client reports that a server pack loaded. A later report that a pack was declined, failed, or was discarded returns the player to chest menus. Adapt cannot tell which pack loaded, so a client that loaded an unrelated server pack also gets book pages. Bedrock players keep chest menus.
 
-On Paper, Purpur, Folia, and mod servers, Adapt reads the pack status the player joined with, so a `server.properties` pack counts. On Spigot, only packs sent after the player joined count, so a `server.properties` pack does not give book pages there.
+On Paper, Purpur, Leaf, Folia, Canvas, and mod servers, Adapt reads the pack status the player joined with, so a `server.properties` pack counts. On Spigot, only packs sent after the player joined count, so a `server.properties` pack does not give book pages there.
 
 ## Other server packs
 

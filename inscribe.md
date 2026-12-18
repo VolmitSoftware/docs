@@ -2,7 +2,7 @@
 title: "Inscribe"
 description: "Move enchantments from equipment into books and apply enchanted books from the inventory"
 published: true
-date: 2026-12-16T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "inscribe, enchantments"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
@@ -12,7 +12,7 @@ Inscribe moves selected enchantments from equipment into a book and applies ench
 
 | | |
 |---|---|
-| Server software | Spigot, Paper, Folia |
+| Server software | Paper, Purpur, Leaf, Folia, Canvas, or Spigot |
 | Minecraft | 26.1 through 26.4 |
 | Java | 25 or newer |
 | Main command | `/inscribe` (`/ins`) |

@@ -10,7 +10,7 @@ dateCreated: 2026-08-09T00:00:00.000Z
 
 | | |
 |---|---|
-| Server software | Paper, Purpur, or Folia for Minecraft 26.1.2 through 26.2; Paper 26.3 and 26.4 |
+| Server software | Paper, Purpur, Leaf, Folia, Canvas, or Spigot for Minecraft 26.1.2 through 26.4 |
 | Java | 25 |
 | Main command | `/hiddenore` |
 | Config file | `plugins/HiddenOre/hiddenore.toml` |

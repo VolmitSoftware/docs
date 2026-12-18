@@ -2,7 +2,7 @@
 title: "Installation & Configuration"
 description: "Adapt files, requirements, settings, and uninstalling"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-17T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -18,7 +18,7 @@ Startup fills missing player-preference policies and writes adaptation settings 
 
 | | |
 |---|---|
-| Plugin server | Paper, Purpur, Folia, or Spigot. Minecraft 26.1.2 through 26.4 |
+| Plugin server | Paper, Purpur, Leaf, Folia, Canvas, or Spigot. Minecraft 26.1.2 through 26.4 |
 | Mod server | Fabric, Forge, or NeoForge on Minecraft 26.1.2 through 26.4 or 1.21.1, or Fabric or Forge on 1.20.1 |
 | Java | 25. A mod server needs the Java of its Minecraft version: 21 for 1.21.1, 17 for 1.20.1 |
 | Plugin jar | `Adapt v<version> [CraftBukkit] 26.1.2-26.4.jar` in each backend `plugins/` folder |
@@ -29,7 +29,7 @@ The same mod jar is the client mod. What a player needs depends on the server:
 
 | Server | Player |
 |---|---|
-| Paper, Purpur, Folia, or Spigot, or Fabric, Forge, or NeoForge on 26.1.2 through 26.4 | Nothing. Adapt offers a resource pack for book menus on every join; a player who declines it gets chest menus unless the server requires the pack. See [Book menus](/adapt/54-book-menus). Players with the client mod get its own book menus and HUD |
+| Paper, Purpur, Leaf, Folia, Canvas, or Spigot, or Fabric, Forge, or NeoForge on 26.1.2 through 26.4 | Nothing. Adapt offers a resource pack for book menus on every join; a player who declines it gets chest menus unless the server requires the pack. See [Book menus](/adapt/54-book-menus). Players with the client mod get its own book menus and HUD |
 | Fabric, Forge, or NeoForge on 1.21.1 or 1.20.1 | The Adapt client mod for book menus and HUD, with all art built in. Without it, chest menus and the action bar. These servers offer no resource pack |
 
 On a mod server, the files this page places under `plugins/Adapt/` are under `config/adapt/`.
@@ -105,7 +105,7 @@ SQL is authoritative when `sql.enabled` is true. `sql.type` picks the database: 
 
 With `sql.type = "SQLITE"`, Adapt keeps `ADAPT_DATA` and `ADAPT_DATA_FENCE` in one local file, `data/adapt.db` by default (`sql.file`). Nothing needs to be created first, and the server settings (`sql.host`, `sql.port`, `sql.database`, `sql.username`, `sql.password`) are ignored. Advancement progress stays in `data/advancements.db`.
 
-Paper, Purpur, Folia, and Spigot already include the SQLite driver. Fabric, Forge, and NeoForge servers do not, so on first start Adapt downloads `sqlite-jdbc-3.49.1.0.jar` from Maven Central into `config/adapt/libraries/` and checks its SHA-256 before loading it. A server without internet access needs that file placed there by hand; the console names the address, the path, and the expected hash when the download fails.
+Paper, Purpur, Leaf, Folia, Canvas, and Spigot already include the SQLite driver. Fabric, Forge, and NeoForge servers do not, so on first start Adapt downloads `sqlite-jdbc-3.49.1.0.jar` from Maven Central into `config/adapt/libraries/` and checks its SHA-256 before loading it. A server without internet access needs that file placed there by hand; the console names the address, the path, and the expected hash when the download fails.
 
 `sql.journalMode` sets how SQLite protects writes:
 

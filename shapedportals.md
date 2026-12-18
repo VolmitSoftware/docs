@@ -2,7 +2,7 @@
 title: "Shaped Portals"
 description: "Build custom-shaped Nether and End portals and manage them in-game"
 published: true
-date: 2026-11-01T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "shapedportals, portals, folia, configuration"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,7 +43,7 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 | | |
 |---|---|
-| Server software | Bukkit-compatible Minecraft 26.1 through 26.4 servers, including Paper and Folia |
+| Server software | Paper, Purpur, Leaf, Folia, Canvas, or Spigot for Minecraft 26.1 through 26.4 |
 | Java | 25 |
 | Main command | `/shapedportals` (`/shapedportal`, `/sp`) |
 | Config file | `plugins/ShapedPortals/shapedportals.toml` |

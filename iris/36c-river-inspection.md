@@ -2,7 +2,7 @@
 title: "Water Inspection"
 description: "Find rivers, ponds, lakes, sea inlets, grottos and cave pools with /iris find river, view them in the Studio map, and validate hydrology settings"
 published: true
-date: 2026-11-04T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -42,7 +42,7 @@ The search covers 7,168 blocks around the player. For every type except `cave_po
 
 | Platform | Command | Arguments |
 |----------|---------|-----------|
-| Bukkit (Paper, Spigot, Folia) | `/iris find river type=<type> [teleport=true]`, alias `/iris goto river` | `type` is one of the eleven types above, tab-completed. `teleport=false` prints the position instead of teleporting. Player only |
+| Plugin (Paper, Purpur, Leaf, Folia, Canvas, Spigot) | `/iris find river type=<type> [teleport=true]`, alias `/iris goto river` | `type` is one of the eleven types above, tab-completed. `teleport=false` prints the position instead of teleporting. Player only |
 | Fabric, Forge, NeoForge | `/iris find river <type>` or `/iris goto river <type>` | Same types, suggested. Always teleports, landing two blocks above the water. Player only |
 
 ```none

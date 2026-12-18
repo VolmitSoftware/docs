@@ -2,13 +2,13 @@
 title: "Update notifications"
 description: "Shared GitHub release checks, join notices, /volmit plugins updates, per-plugin settings, and the release-check API"
 published: true
-date: 2026-10-25T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "volmlib, api, github, updates"
 editor: markdown
 dateCreated: 2026-09-11T01:22:00.000Z
 ---
 
-Volmit plugins on Bukkit-based servers (Paper, Spigot, Folia) check their latest stable GitHub release and tell permitted players and console when a newer version exists. Every participating plugin contributes to one combined join notice and one `/volmit plugins updates` report. Checks only read release information; nothing is downloaded or installed.
+Volmit plugins on Bukkit-based servers (Paper, Purpur, Leaf, Folia, Canvas, Spigot) check their latest stable GitHub release and tell permitted players and console when a newer version exists. Every participating plugin contributes to one combined join notice and one `/volmit plugins updates` report. Checks only read release information; nothing is downloaded or installed.
 
 ## Participating plugins
 

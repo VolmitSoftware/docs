@@ -2,13 +2,13 @@
 title: "Inscribe: Installation"
 description: "Requirements, library downloads, and plugin files"
 published: true
-date: 2026-12-16T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "inscribe, installation"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
 ---
 
-Inscribe runs on Spigot, Paper, and Folia. On Folia it schedules inventory work on each player's owning thread. The distribution is `Inscribe.jar`.
+Inscribe runs on Paper, Purpur, Leaf, Folia, Canvas, and Spigot. On Folia and Canvas it schedules inventory work on each player's owning thread. The distribution is `Inscribe.jar`.
 
 ## Requirements
 

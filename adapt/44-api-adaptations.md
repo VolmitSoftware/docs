@@ -2,7 +2,7 @@
 title: "API - Adaptations"
 description: "Defining an adaptation: config, costs, requirements, levels, preferences, stat lines, recipes, custom items, HUD, pulses and threading"
 published: true
-date: 2026-11-28T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
@@ -438,7 +438,7 @@ Override `usesLearnerBoundTicking()` to return true for an adaptation whose `onT
 
 ## Threading
 
-On Paper, Purpur, Spigot, Fabric, Forge and NeoForge, all gameplay runs on the server thread. On Folia, each region of the world has its own thread, and an entity or block may only be touched from the thread that owns it. Write every adaptation for Folia and it runs everywhere.
+On Paper, Purpur, Leaf, Spigot, Fabric, Forge and NeoForge, all gameplay runs on the server thread. On Folia and Canvas, each region of the world has its own thread, and an entity or block may only be touched from the thread that owns it. Write every adaptation for Folia and it runs everywhere.
 
 - A `@Handle` method runs on the thread that fired the event. The event's own player, entity and block belong to that thread, so the handler may touch them directly.
 - Anything else, such as another player or a block in another chunk, may belong to another region. Check with `AdaptApi.scheduler().owns(entity)` or `owns(location)`, or move the work there with `runEntity(entity, task)` or `runAt(location, task)`.

@@ -2,7 +2,7 @@
 title: "Rift World Manager"
 description: "World creation, loading, quarantine, restoration, and teleport management"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "rift, world-management, bukkit, paper, folia"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -13,7 +13,7 @@ Rift creates, imports, loads, unloads, quarantines, restores, and teleports betw
 | | |
 |---|---|
 | Version | 2.0.0-26.1-26.4 |
-| Server software | Paper 26.1 through 26.4, including patch releases; Folia with lifecycle limits |
+| Server software | Paper, Purpur, or Leaf 26.1 through 26.4, including patch releases; Folia and Canvas with lifecycle limits |
 | Java | 25 or newer |
 | Main command | `/rift` (`/rft`) |
 | Config file | `plugins/Rift/config.toml` |

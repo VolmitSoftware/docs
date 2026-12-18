@@ -2,13 +2,13 @@
 title: "API - Getting Started"
 description: "The Adapt API artifact, the example addon, and depending on Adapt from a plugin or mod"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
 ---
 
-The Adapt API lets a plugin or mod define its own skills, adaptations, items and commands, and read or change player progress. The same classes work on Paper, Purpur, Folia, Spigot, Fabric, Forge and NeoForge. Adapt's 24 built-in skills are installed through the same API, as an addon with the namespace `adapt`.
+The Adapt API lets a plugin or mod define its own skills, adaptations, items and commands, and read or change player progress. The same classes work on Paper, Purpur, Leaf, Folia, Canvas, Spigot, Fabric, Forge and NeoForge. Adapt's 24 built-in skills are installed through the same API, as an addon with the namespace `adapt`.
 
 | | |
 |---|---|

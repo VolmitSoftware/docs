@@ -2,13 +2,13 @@
 title: "API - Events"
 description: "Listening on Adapt's event bus: progress events, lifecycle events and platform events"
 published: true
-date: 2026-11-27T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
 ---
 
-Adapt has one event bus on every platform. A listener is any object with `@Handle` methods that each take one event; the same listener works on Paper, Purpur, Folia, Spigot, Fabric, Forge and NeoForge.
+Adapt has one event bus on every platform. A listener is any object with `@Handle` methods that each take one event; the same listener works on Paper, Purpur, Leaf, Folia, Canvas, Spigot, Fabric, Forge and NeoForge.
 
 ## Subscribing
 

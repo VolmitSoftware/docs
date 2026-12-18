@@ -2,7 +2,7 @@
 title: "HiddenOre"
 description: "Mining drop-control and anti-xray plugin"
 published: true
-date: 2026-09-19T00:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "hiddenore"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -13,7 +13,7 @@ deepslate instead. An xray client finds nothing in the world.
 
 | | |
 |---|---|
-| Server software | Paper, Purpur, or Folia |
+| Server software | Paper, Purpur, Leaf, Folia, Canvas, or Spigot |
 | Java | 25 |
 | Main command | `/hiddenore` |
 | Config file | `plugins/HiddenOre/hiddenore.toml` |

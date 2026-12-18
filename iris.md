@@ -1,8 +1,8 @@
 ---
 title: "Iris"
-description: "Iris world generation engine for Paper and Folia"
+description: "Iris world generation engine for Paper, Purpur, Leaf, Folia, Canvas, Spigot, and mod servers"
 published: true
-date: 2026-10-28T12:00:00.000Z
+date: 2026-12-17T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
