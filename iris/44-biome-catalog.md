@@ -2,12 +2,14 @@
 title: "Biome Catalog"
 description: "Paired atlas of the built-in Iris Overworld and Underworld biomes"
 published: true
-date: 2026-12-10T00:00:00.000Z
+date: 2026-12-21T00:48:10.950Z
 tags: "iris, biomes, overworld, underworld"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 Use this atlas to choose and configure biomes in the built-in Overworld and Underworld packs. Each entry lists its load key, selection weights, terrain settings, materials, decoration, and creatures. Paired entries show how the two packs use the same terrain with different materials and ecology.
+
+Both packs use [named procedural recipes](/iris/17-procedural-objects) for trees, fungi, reef shapes, crystals, ruins and terrain formations. Follow a placement’s `place` key to the matching JSON file inside that pack. Paired recipes share shape settings and seeds where the designs match. Underworld uses Nether materials and adds its own formations. The hanging roots in Crystalized Overgrown and its child still size themselves to the local cave opening.
 
 For biome configuration, see [13 - Biomes](/iris/13-biomes). To edit the built-in pack, see [27 - Configuring Overworld](/iris/27-example-configuring-overworld). The [terrain shaping reference](/iris/biomes/terrain-shaping) compares the shared 3D terrain profiles.
 
@@ -17,7 +19,7 @@ Overworld water beds grow seagrass, tall seagrass, and short kelp where water de
 
 ## Catalog scope
 
-The paired catalog contains 371 reachable biome identities:
+Overworld has 376 reachable biome identities. Underworld shares 374 of them. The two spider variants are exclusive to Overworld.
 
 | Kind | Count | Documentation treatment |
 |---|---:|---|
@@ -27,7 +29,7 @@ The paired catalog contains 371 reachable biome identities:
 | Region-selected cave roots | 48 | One paired page per root, except the 16-color Prismatic family |
 | Dimension-carving roots | 1 | The global Deep Dark page includes its descendants |
 | Authored subterrain roots | 6 | One paired page per dimension-selected room biome |
-| Child-only and floating-only variants | 114 | Included with a parent root rather than given an orphan page |
+| Child-only and floating-only variants | 119 | Included with a parent root rather than given an orphan page |
 
 `mountain/shore/beach` and `vanilla/stony_shore` are available in both packs but are not selected by the built-in region lists. See [Shorelines](/iris/biomes/shorelines) for their materials and settings.
 
@@ -35,7 +37,7 @@ The paired catalog contains 371 reachable biome identities:
 
 | Family | Direct roots | Child-only variants | Scope |
 |---|---:|---:|---|
-| [Carving](/iris/biomes/carving) | 55 | 50 | Region cave selectors, six authored room roots and the dimension-level Deep Dark band |
+| [Carving](/iris/biomes/carving) | 55 | 55 | Region cave selectors, six authored room roots and the dimension-level Deep Dark band |
 | [Estranged](/iris/biomes/estranged) | 15 | 1 | Surreal woodlands, wetlands, and sculptural terrain |
 | [Frozen](/iris/biomes/frozen) | 19 | 7 | Snow, ice, spruce, mountains, cold water, and shores |
 | [Hot](/iris/biomes/hot) | 9 | 2 | Dunes, desert mountains, oases, warm water, and shores |
@@ -69,6 +71,8 @@ Procedural trees in the [Estranged woodlands](/iris/biomes/estranged) use compac
 
 ## Read the atlas
 
+The [cave families](/iris/biomes/carving) list their `caves/` keys for both packs. Follow the noise key for density and object placement, then the shape key for chambers, tunnels and pillars. Regional cave children have individual layouts even when they share a noise profile. The [Ice Spikes](/iris/biomes/frozen/ice-spikes) entry shows how a surface biome can also select an underground design.
+
 - [Overworld](/iris/biomes/overworld) explains the normal-world environment, selection graph, terrain scale, water, ores, and native structure policy.
 - [Underworld](/iris/biomes/underworld) explains the coordinate-compatible Nether treatment, lava, lighting, materials, ecology, and lack of a Nether roof.
 - [Shorelines](/iris/biomes/shorelines) collects the short transition biomes that do not need individual pages.
@@ -88,7 +92,9 @@ On Bukkit-family servers:
 
 ```none
 /iris find biome <load-key>
-/iris find underground-biome <load-key> radius=8192 teleport=false
+/iris goto cave-biome carving/ice-caves teleport=false
+/iris goto cave shapes/frozen/ice-caves teleport=false
+/iris find underground-biome carving/frost-vaults radius=8192 teleport=false
 /iris what biome
 ```
 

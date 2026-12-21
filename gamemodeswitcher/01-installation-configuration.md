@@ -2,13 +2,13 @@
 title: "GamemodeSwitcher: Installation and configuration"
 description: "Install the plugin and configure gestures, switch feedback, languages, and diagnostics"
 published: true
-date: 2026-11-02T00:00:00.000Z
+date: 2026-12-21T00:53:31.000Z
 tags: "gamemodeswitcher, configuration, languages"
 editor: markdown
 dateCreated: 2026-09-10T18:30:00.000Z
 ---
 
-GamemodeSwitcher supports Minecraft 26.1 through 26.4, including patch releases, on Java 25 or newer. Other Minecraft versions and older Java versions are rejected at startup before library downloads. It targets Spigot and compatible servers, including Paper, Purpur, Leaf, Folia, and Canvas.
+GamemodeSwitcher supports Minecraft 26.1 through 26.4.1, including patch releases, on Java 25 or newer. Other Minecraft versions and older Java versions are rejected at startup before library downloads. It targets Spigot and compatible servers, including Paper, Purpur, Leaf, Folia, and Canvas.
 
 ## Installation
 

@@ -2,7 +2,7 @@
 title: "Datapack Export"
 description: "Compile an Iris pack into a vanilla worldgen datapack for Minecraft 26.3 and later"
 published: true
-date: 2026-12-10T12:00:00.000Z
+date: 2026-12-21T00:53:31.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-28T00:00:00.000Z
@@ -11,7 +11,11 @@ dateCreated: 2026-10-28T00:00:00.000Z
 
 ## Export a world and start a server with it
 
-This workflow exports the `overworld` pack for Minecraft 26.4 and creates a new server world from it. The export command is the same on Bukkit, Fabric, Forge, and NeoForge.
+This workflow exports the `overworld` pack for Minecraft 26.4.1 and creates a new server world from it. The export command is the same on Bukkit, Fabric, Forge, and NeoForge.
+
+Use a separate export copy of Overworld. In the dimension, regions and biomes, keep the `noise/…` keys in each `caves` array and remove `shapes/…` keys. Remove the field if the array becomes empty. For example, the dimension uses `"caves": ["noise/dimension"]` in the copy. Keep the original pack for Iris worlds.
+
+Named noise profiles use the same export rules as inline profiles. The exporter stops and identifies the file if an active host references a tunnel or cavern design. A noise-only copy omits those extra passages, pillars and liquid pockets.
 
 1. Validate the pack. Export refuses a pack with blocking validation errors. See [25 - Pack Management](/iris/25-pack-management#validate).
 
@@ -30,14 +34,14 @@ The export runs in the background and reports each stage and the number of resou
 
 | Platform | Export folder | Default file |
 |---|---|---|
-| Bukkit-family | `plugins/Iris/exports/datapacks/` | `overworld-26.4.zip` |
-| Fabric, Forge, NeoForge | `config/irisworldgen/exports/datapacks/` | `overworld-26.4.zip` |
+| Bukkit-family | `plugins/Iris/exports/datapacks/` | `overworld-26.4.1.zip` |
+| Fabric, Forge, NeoForge | `config/irisworldgen/exports/datapacks/` | `overworld-26.4.1.zip` |
 
-3. On the server that will host the world, create `world/datapacks/` before its first start and copy `overworld-26.4.zip` into it. `world` is the `level-name` value in `server.properties`. Leave `level-type` at its default.
+3. On the server that will host the world, create `world/datapacks/` before its first start and copy `overworld-26.4.1.zip` into it. `world` is the `level-name` value in `server.properties`. Leave `level-type` at its default.
 
 4. Start the server. Minecraft creates the world, and the Overworld generates from the datapack. The Nether and the End generate as in vanilla Minecraft. The server needs neither Iris nor the pack.
 
-In single-player, open **Data Packs** on the Create New World screen, drag `overworld-26.4.zip` into the window, and move it to the **Selected** column. Keep **Default** in the Selected column, because the export builds on the vanilla data pack. Keep the default world type.
+In single-player, open **Data Packs** on the Create New World screen, drag `overworld-26.4.1.zip` into the window, and move it to the **Selected** column. Keep **Default** in the Selected column, because the export builds on the vanilla data pack. Keep the default world type.
 
 Each pack biome exports as the biome `<namespace>:<biome key>`. The key is lowercased, and characters that Minecraft ids do not accept are replaced. Use these ids with `/locate biome`.
 
@@ -59,11 +63,11 @@ All three modes also write the noise settings, density functions, noises, biomes
 
 | `version=` | Target |
 |---|---|
-| Blank (default) | The latest supported version, Minecraft 26.4 |
-| `26.4` | Minecraft 26.4 |
+| Blank (default) | The latest supported version, Minecraft 26.4.1 |
+| `26.4.1` | Minecraft 26.4.1 |
 | `26.3` | Minecraft 26.3 |
 
-A patch spelling such as `26.4.0` selects the same target. Any other value, including an older Minecraft version, is refused, and the message lists the supported versions. The datapack declares only its target's pack format, so load it on that Minecraft version.
+`26.4` and `26.4.0` also select the 26.4.1 export target. Any other value, including an older Minecraft version, is refused, and the message lists the supported versions. The datapack declares only its target's pack format, so load it on that Minecraft version.
 
 ## Arguments
 
@@ -76,7 +80,7 @@ Both Bukkit and mod loaders take the options as `key=value` after the dimension,
 | Argument | Default | Use |
 |---|---|---|
 | `<dimension>` | Required | Installed pack dimension to export, such as `overworld` |
-| `version=` | Latest supported, `26.4` | Target Minecraft version, `26.3` or `26.4`. Blank uses the latest |
+| `version=` | Latest supported, `26.4.1` | Target Minecraft version, `26.3` or `26.4.1`. Blank uses the latest |
 | `mode=` | `overworld` | `overworld`, `preset`, or `dimension`. See [Choose a mode](#choose-a-mode) |
 | `namespace=` | `iris_export` | Namespace of every exported resource. The preset or dimension id is `<namespace>:<dimension>` |
 | `output=` | `<dimension>-<version>` | Name of the zip or folder in the export folder. One name of 1–128 characters that starts with a letter, number, `_`, or `-`, followed by letters, numbers, `.`, `_`, or `-`. Paths and slashes are refused |
@@ -87,6 +91,8 @@ Both Bukkit and mod loaders take the options as `key=value` after the dimension,
 A second export to an output that another export is still writing is refused. Bukkit requires `iris.all`. Fabric, Forge, and NeoForge require gamemaster level.
 
 ## Limits
+
+The biome selector uses the available region, surface, cave and child entries in list order with their relative weights. A weighted child list includes its parent only when listed or when no children remain available. Minecraft noise can produce different map coverage from Iris even with the same selection shares.
 
 Each diagnostic names one of the limits below. The table lists every difference from an Iris world generated from the same pack, with the limit name the export reports for it. Rows without a limit name describe behavior that the export does not report. Hydrology limits are reported only for features the pack uses, once for each dimension, region, or biome whose settings use them.
 
@@ -137,6 +143,7 @@ Each diagnostic names one of the limits below. The table lists every difference 
 | Decoration | `DEPOSIT_SCOPE` | Deposits with `placementScope: ABOVE_TERRAIN` also generate inside overhangs and floating terrain within their height band |
 | Decoration | `DEPOSIT_SIZE` | Deposit clumps export at their average size. A clump holds at most 64 blocks, and a deposit places at most 256 clumps per chunk |
 | Objects | `WIDE_OBJECT` | Objects up to 32 blocks wide export as features. Wider objects export as single-piece structures that generate at most once per chunk for each `objects[]` entry, on a chunk-aligned grid, without the `requireSurfaceSupport` check |
+| Objects | `OBJECT_PLACEMENT` | Vanilla surface features cannot enforce `separation` or apply `chanceStyle`. Remove these options from the export copy of the pack to use ordinary chance and density |
 | Objects | `OBJECT_GROUND_FILTER` | The [ground filter](/iris/20-object-placement#ground-filter) is exported for surface placements and checks only the origin column; `groundFilterFootprint` is not exported. Only vanilla block IDs and tags are exported, and block state properties are dropped, so the whole block matches. A placement whose whitelist has no vanilla entries is skipped, and objects wider than 32 blocks are skipped when the placement has a filter. Cave placements export without the filter |
 | Objects | `OBJECT_VARIANT` | Rotations other than multiples of 90 degrees, scale variations, and warps export as up to 32 pre-built variants |
 | Objects | | [Procedural objects](/iris/17-procedural-objects) export as their pre-built `variants`. Procedural tree roots do not check for caves or Minecraft structures below them. Trees wider than 32 blocks keep their built roots |

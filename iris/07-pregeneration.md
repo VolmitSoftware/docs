@@ -2,7 +2,7 @@
 title: "Pregeneration"
 description: "Iris documentation: Pregeneration"
 published: true
-date: 2026-10-28T00:00:00.000Z
+date: 2026-12-21T00:48:10.950Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -21,14 +21,14 @@ On Bukkit, Paper, Purpur, Leaf, or Folia:
 /iris pregen start radius=2000 world=myworld center=0,0 gui=false
 ```
 
-This generates a square extending 2,000 blocks from the center in each direction. The radius does not set a world border.
+This selects the chunks that intersect the square from block −2,000 through 2,000 on both axes, including both endpoints. For example, a radius of 1,000 around `0,0` selects chunks −63 through 62 on each axis, for 15,876 chunks. The radius does not set a world border.
 
 | Parameter | Default | Use |
 |---|---|---|
 | `radius` | Required | Radius in blocks; must be greater than zero |
-| `world` | Your current world | World to pregenerate; specify it from console |
+| `world` | Your current world | Target world to pregenerate. Players can select another loaded world. Specify it from the console |
 | `center` | `0,0` | Block X/Z coordinates; players can use `me` to center on their position |
-| `gui` | `true` | Show the desktop progress window when the server has a graphical desktop; use `false` on a headless server |
+| `gui` | `true` | Open Studio on **Pregeneration** for this Iris world. Set `false` to leave the current view alone. |
 | `serial` | `false` | Generate one chunk at a time; requires a Paper-compatible server |
 
 Keep every edge of the requested area within ±29,999,984 blocks. Chunk boundaries can make the generated area slightly larger than the requested square.
@@ -43,9 +43,11 @@ The command root also accepts `/iris pregenerate`.
 
 Status reports the world, completed and total chunks, progress, generation rate, elapsed time, estimated time remaining, and pause state. Failed chunks are reported separately when present. Check the final console summary for the completed and failed counts.
 
-The desktop monitor uses Studio's map toolbar, theme selector and floating progress sidebar. It includes generated and already-present chunks as the job reaches them, including starting-area chunks processed while the window opens. Hover over the map to read chunk coordinates. The sidebar shows the current generation rate, estimated time remaining, longer-term rates, elapsed time, and memory use. Failure details appear at the top of the sidebar and can be selected and copied.
+On the server desktop, `gui=true` selects **Generation → Pregeneration** in the target world's Studio window. To see a running job at any time, including one started with `gui=false`, run `/iris std ui` in the same Iris world and press `F9`. The graphical display and `gui.useServerLaunchedGuis` must be available. Worlds generated without Iris have a standalone progress window.
 
-Drag the map or use the arrow keys to pan. Scroll to zoom around the pointer, or use **+** and **−**. **Reset view**, **R**, or **Backslash** fits the generation area beside the sidebar. **G** toggles the chunk and region grid; **/** opens shortcut help and **Escape** dismisses it. Resize the sidebar to make room for the map, and use **Theme** to choose **Match system**, **Light**, or **Dark**. Completed map coverage stays available while navigating and reopening the monitor.
+The progress page shows chunk coverage beside the job statistics. It includes generated and already-present chunks as the job reaches them, including starting-area chunks processed while the window opens. Hover over the map to read chunk coordinates. The sidebar shows the current generation rate, estimated time remaining, longer-term rates, elapsed time, and memory use. Failure details appear at the top of the sidebar and can be selected and copied.
+
+Drag the map or use the arrow keys to pan. Scroll to zoom around the pointer, or use **+** and **−**. **Reset view**, **R**, or **Backslash** fits the generation area beside the sidebar. **G** toggles the chunk and region grid; **/** opens shortcut help and **Escape** dismisses it. Use **Theme** to choose **Match system**, **Light**, or **Dark**. Switching views or closing Studio leaves the job running. Press `P` on the active progress map to pause or resume.
 
 Slow generation tasks produce a warning and continue waiting for their required terrain data. Pregeneration prepares the water plans of the current region and the next one ahead of the chunks it generates. Chunks wait for complete water plans; exceeding a warning interval does not discard a chunk or omit its water, caves, or objects.
 
@@ -62,6 +64,8 @@ A chunk generation error on a Paper-family server halts the server's chunk syste
 `pause` and `resume` are aliases for the same toggle. Either command pauses a running job or resumes a paused job; the reply confirms the resulting state.
 
 In the desktop window, use **Pause** or **Resume**, or press **P**. Tab to the button and press **Enter** or **Space** to activate it. Controls are disabled while the job is preparing, stopping, complete, or failed.
+
+On Bukkit, `/iris pregen status` shows progress, chunk counts, generation rates and elapsed time. The ETA displays a dash while paused or when no estimate is available. Check the failure count before treating the area as complete.
 
 `stop` cancels the job after active chunk work finishes. Wait for `/iris pregen status` to report no active job before starting another. Closing the desktop progress window leaves generation running.
 

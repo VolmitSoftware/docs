@@ -2,13 +2,13 @@
 title: "GamemodeSwitcher: Features and roadmap"
 description: "Current features, release checks, and remaining work in priority order"
 published: true
-date: 2026-12-16T00:00:00.000Z
+date: 2026-12-21T00:53:31.000Z
 tags: "gamemodeswitcher, features, roadmap"
 editor: markdown
 dateCreated: 2026-10-13T00:00:00.000Z
 ---
 
-GamemodeSwitcher supports Minecraft 26.1–26.4, including patch releases, on Java 25 or newer. Startup rejects other Minecraft versions and older Java versions before downloading libraries. Spigot, Paper, Purpur, Leaf, Folia, and Canvas are target platforms; the verification notes below identify what has been tested.
+GamemodeSwitcher supports Minecraft 26.1–26.4.1, including patch releases, on Java 25 or newer. Startup rejects other Minecraft versions and older Java versions before downloading libraries. Spigot, Paper, Purpur, Leaf, Folia, and Canvas are target platforms; the verification notes below identify what has been tested.
 
 ## Implemented
 

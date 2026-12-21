@@ -2,18 +2,103 @@
 title: "Caves & Carving"
 description: "Iris documentation: Caves & Carving"
 published: true
-date: 2026-11-04T00:00:00.000Z
+date: 2026-12-21T00:48:10.950Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Configure cave shape with `caveProfile` on a dimension, region or biome. Cave biomes provide floor, ceiling and wall materials, decorations and objects. Iris uses these settings instead of vanilla carvers; there are no separate `caves/` or `ravines/` resource folders.
+A named cave is a JSON file under `caves/`. A dimension, region or biome lists the files to use. Noise profiles carve the underlying cave network. Tunnels and caverns open more space within it. Cave biomes supply floor, ceiling and wall materials, decorations and objects.
+
+## Make a cave with pillars
+
+Create `caves/halls.json` in your pack.
+
+```json
+{
+  "depth": { "min": -48, "max": 30 },
+  "surfaceClearance": 14,
+  "cavern": {
+    "size": 80,
+    "height": 38,
+    "coverage": 0.12,
+    "pillars": {
+      "spacing": 23,
+      "thickness": { "min": 5, "max": 8, "style": { "style": "SIMPLEX", "zoom": 1.4 } },
+      "flare": 5
+    }
+  }
+}
+```
+
+Add `"caves": ["halls"]` to the biome where you want the chambers. If the biome already has a list, append `"halls"` to it. Generate fresh terrain in [Studio](/iris/10-studio-vscode-schemas) and look between world Y −48 and 30. The chambers narrow near both heights and keep at least 14 blocks of cover. More than one chamber can cross a chunk boundary.
+
+The pillars are rock that this chamber leaves in place. Other caves and tunnels can cut through it. Increase `spacing` for fewer columns, increase `thickness` for wider centers, or set `flare` to 1 for straight sides. Omit `vertical` for columns that continue through the room. Add `"vertical": 32` for shapes that shift with height and can break apart.
+
+## Reuse a noise profile
+
+To move an inline `caveProfile`, copy its complete value into `noise` in a new file such as `caves/noise/base.json`. The following example uses the default density settings and a custom vertical range.
+
+```json
+{
+  "noise": {
+    "enabled": true,
+    "verticalRange": { "min": 6, "max": 120 },
+    "baseDensityStyle": { "style": "SIMPLEX", "zoom": 0.8 }
+  }
+}
+```
+
+Replace the inline field on that host with `"caves": ["noise/base", "halls"]`. Use only `["noise/base"]` to keep the profile alone. Its vertical range, density modules, fluids and cave object anchors use the same settings as an inline profile. Inline profiles and `snippet/cave-profile/…` references remain supported. A named noise file contains only `noise`. Keep its tunnels and caverns in separate files.
+
+## Combine designs
+
+Iris reads the dimension, region, surface biome and underground biome in that order. The most specific enabled noise profile wins for the column, with dimension carving bands handled separately. Each host accepts one noise profile and any number of shape files. A shape file may contain a `tunnel`, a `cavern`, or both.
+
+| Setting | Effect |
+|---|---|
+| `caveMode` on a dimension, region or biome | `ADD` keeps inherited shapes and appends this list. `REPLACE` clears the inherited shapes first. `DISABLE` clears them and skips this host’s shapes. More specific hosts can add shapes again. Noise profiles are independent. |
+| `priority` on a shape | Larger numbers win when multiple shapes carve the same block. Ties go to the first listed design. A repeated key counts once. |
+| `seed` | Optional number added to the world’s carving seed. Without it, the file key affects the shape. Keep an explicit seed when renaming a design. |
+| `biome` | Biome key for the cells this design carves. The surrounding rock and surface retain their own selection. |
+| `depth.min`, `depth.max` | Absolute world Y limits. Omit the entire `depth` object for the available height. `fade` narrows the shape over 12 blocks at each limit by default. |
+| `surfaceClearance`, `ceilingFade` | Keep 8 blocks of cover and narrow over another 8 by default. `opensToSurface` permits entrances through dry ground. Water boundaries and local cover rules still apply. |
+| `tunnel` | `width` and optional `height` in blocks. Omit height for round tunnels. `spacing.horizontal` and `spacing.vertical` set approximate separation. `warp` accepts a generator style. Its zoom controls turn length and multiplier controls displacement. `verticalWarp` sets the vertical share. |
+| `tunnel.coverage` | A number from 0 to 1 or an object with `share`, `softness` and `style`. Smaller shares restrict the network to fewer areas. Larger softness tapers the edges. |
+| `cavern` | `size` and `height` set approximate room dimensions. `coverage` runs from 0 to 0.6. `roughness` runs from 0 to 1. Set `style` to shape the rooms with a generator and `pillars.style` to change the column pattern. |
+| `allowFluid` | Off by default. Choose `fluid` as `DIMENSION`, `WATER` or `LAVA`. `fluidLevel` is the highest world Y for pockets and defaults to the dimension fluid height. `fluidMinDepthBelowSurface` defaults to 12. |
+| `fluidRequiresFloor` | On by default. Small pockets require a closed rim and a solid floor under every cell. A layer spanning more than 16 cells or reaching unknown terrain stays dry. Turning this off permits open fluid pockets. |
+| `allowLava`, `lavaLevel` | Lava fills carved cells at or below the specified world Y before pocket rules apply. The default uses the dimension’s `caveLavaHeight` measured from its floor. Set `allowLava` to false to disable this layer. |
+
+For fields that take a range, write a number for a fixed value or `{ "min": 4, "max": 8 }` to vary it. Add a `style` inside the range to choose the noise. Larger zoom values spread the change across more blocks. Leave numeric spacing, seed and liquid level settings as whole numbers.
+
+## Inspect a design
+
+Open [Studio’s cave explorer](/iris/10-studio-vscode-schemas#inspect-underground-shapes). Compare a named shape with **Combined carving** at the same coordinates. For Moss Pillars, compare a vertical slice through a column with the combined view to see where other tunnels pass through the rock.
+
+When several dimension entries share a Y range, the last matching enabled entry selects the root. Put its child entries first and reference their IDs in `children`. The selected entry supplies the band’s biome, noise and shapes. The Deep Dark root allows two child selections, reaching the side passages of City Basin and Dark Depths.
+
+## Explore the built-in designs
+
+On Bukkit, run `/iris goto cave shapes/frozen/ice-caves` to visit vaulted rooms. Compare `/iris goto cave ice-caves-hollows` for low shelves. Use `/iris goto cave-biome carving/ice-caves` for the biome regardless of which design made the opening.
+
+| Open under `caves/shapes/` | What to look for |
+|---|---|
+| `passages/crossings.json` | Dimension tunnels with variable width and a noise mask for coverage. The Temperate region adds `passages/foothills`. |
+| `lush/moss-pillars.json` | Tunnels through high rooms with flared pillars. Overworld uses water pockets. Underworld uses lava pockets. |
+| `stone/dripstone-cathedral.json` | Tall rooms with broken columns. Compare with the continuous pillars in `fungal/cap-halls`. |
+| `frozen/ice-caves.json` | Narrow, tall passages join vaults with broken columns. The Hollows child has wider, lower passages and more floor spires. |
+| `frozen/blue-ice.json` | The Ice Spikes surface biome puts ice chambers below it. The chamber names its underground biome explicitly. |
+| `volcanic/magma-tubes.json` | Low passages with lava up to world Y −144. |
+| `deep/echo-halls.json` | The deep dark family replaces inherited shapes in its world Y −250 to −175 band. |
+
+The [biome atlas](/iris/44-biome-catalog) lists each family’s noise and shape keys. Use an Iris world for the full shape set. [Vanilla export](/iris/49-datapack-export) supports noise profiles and stops when a referenced tunnel or cavern requires Iris.
+
 
 The built-in packs include [Sulfur Galleries and Hollows](/iris/biomes/carving/sulfur), a 26.2 cave family based on the dripstone profiles, with sulfur spikes, banded mineral formations and contained pools. The paired Underworld uses the same shapes with lava and Nether ecology.
 
 ## Authored rooms and passages
 
-Use dimension `subterrainFeatures` for irregular stepped tectonic faults, domed cenotes with sealed basins and sloping dry banks, tapered lava tubes with elevated walkways and connected hornitos, and curved travertine basins beneath varying vaulted ceilings. Optional `fluid` chooses `WATER` or `LAVA` for any wet geometry; omission uses each family's default, and faults remain dry. Use `shapeWarp` near `1` for irregular chamber outlines, winding passages and uneven floors and ceilings. The built-in packs use this setting with smaller, widely spaced rooms and without continuous pillars or chimney shafts. Their cave biomes supply layered vegetation, mineral growth, fungi and fauna; the Lava Lamp feature is restricted to Hot-region placement. These features own bounded 3D volumes and explicit solid boundaries; an absolute Y band alone does not assign their biome to the rest of the underground.
+Use dimension `subterrainFeatures` for irregular stepped tectonic faults, domed cenotes with sealed basins and sloping dry banks, tapered lava tubes with elevated walkways and connected hornitos, and curved travertine basins beneath varying vaulted ceilings. Optional `fluid` chooses `WATER` or `LAVA` for any wet geometry; omission uses each family's default, and faults remain dry. Use `shapeWarp` near `1` for irregular chamber outlines, winding passages and uneven floors and ceilings. The built-in rooms vary in radius, height, pillar spacing and formation length. Sulfur Colonnades has closely spaced pillars. Travertine Gardens has seven basins. Their cave biomes supply layered vegetation, mineral growth, fungi and fauna; the Lava Lamp feature is restricted to Hot-region placement. These features own bounded 3D volumes and explicit solid boundaries; an absolute Y band alone does not assign their biome to the rest of the underground.
 
 Configure tapered, irregularly positioned floor-to-ceiling pillars with `pillarSpacing` and vault-proportional stalactites and stalagmites with `formationFraction`. Retained basin floors, rims, pillars and fluid seals remain solid alongside noise caves. Dry outer skins leave adjoining cave openings intact, with rounded exterior corners and uneven rock undersides beneath wet basins. The selected feature biome's floor, ceiling and wall palettes can texture exposed boundaries using safe full solid blocks, with the feature's `solid` as fallback. Full settings and synthetic pack examples are in [Authored Subterrain Features](/iris/15b-subterrain-features).
 
@@ -41,7 +126,7 @@ Some settings measure height from the build floor; others use absolute world Y:
 
 With the default `dimensionHeight` of `-64..320`, height `0` above the build floor is world Y `-64`, and height `64` is world Y `0`. A profile `verticalRange` of `{ "min": 0, "max": 64 }` therefore covers the deepslate band, not the surface.
 
-## Walkthrough: create caves
+## Configure an inline noise profile
 
 Start from an `OVERWORLD` pack with `carvingEnabled` and `useMantle` enabled. Do not list `CARVED` in `disabledComponents`.
 
@@ -65,7 +150,7 @@ Start from an `OVERWORLD` pack with `carvingEnabled` and `useMantle` enabled. Do
 3. Validate the pack and reopen Studio. Only **freshly generated** chunks change. Fly out past your previously generated area or use a new Studio world.
 4. Dig down between world Y `-48` and `32` (engine-local 16 to 96 with the default height range). Success is open cave volume with intact grass overhead, no water pockets, and no lava at the bottom of the band.
 
-## Walkthrough: give one biome its own cave shape
+## Give a biome its own noise profile
 
 Profiles resolve per column. The **last enabled profile in the chain wins**:
 
@@ -167,7 +252,7 @@ Both packs disable standalone aquifers in dimension, region, and biome cave prof
 
 **Deep lava** fills profile-carved space at or below `caveLavaHeight`, measured above the build floor (default `8`). Set the profile's `allowLava` to false to keep those caves dry. This setting does not prevent other features, such as structure boring, from creating lava-filled openings below that height.
 
-**Aquifers** use the dimension `fluidPalette`, which defaults to water and accepts a weighted block palette. Change it to lava for lava aquifers. Aquifers stay below both `fluidHeight` and the depth required by `fluidMinDepthBelowSurface`, do not replace deep lava, and become less frequent at greater depths. With `fluidRequiresFloor: true`, they require a supported, mostly enclosed pocket.
+**Aquifers** use the dimension `fluidPalette`, which defaults to water and accepts a weighted block palette. Change it to lava for lava aquifers. Aquifers stay below both `fluidHeight` and the depth required by `fluidMinDepthBelowSurface`, do not replace deep lava, and become less frequent at greater depths. With `fluidRequiresFloor: true`, aquifer fluid remains in supported, mostly enclosed pockets. Openings through the floor drain unsupported fluid.
 
 Caves preserve the seabed and the solid boundaries of generated surface water. They can continue below those boundaries or open above the waterline.
 
@@ -419,7 +504,7 @@ Cave anchors place structures underground without surface burial adjustments or 
 
 ## Vanilla carvers never run
 
-**Vanilla and datapack carvers have no effect on Iris terrain.** Use `caveProfile` and cave biomes instead. See [30 - Platform Differences](/iris/30-platform-differences).
+**Vanilla and datapack carvers have no effect on Iris terrain.** Use named caves or an inline `caveProfile` with cave biomes. See [30 - Platform Differences](/iris/30-platform-differences).
 
 Related:
 

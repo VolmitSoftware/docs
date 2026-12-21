@@ -2,14 +2,20 @@
 title: "Biome Atlas — Spindlewood"
 description: "Iris biome atlas entry for estranged/spindlewood in Overworld and Underworld"
 published: true
-date: 2026-10-18T00:00:00.000Z
+date: 2026-12-20T21:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `estranged/spindlewood` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
-Estranged cave decoration includes Frostspar with three to five tapered shards, each five to nine blocks long, on continuous organic supports. Overworld uses solid quartz and calcite. Underworld retains its separate base and crying-obsidian tips.
+The Estranged region adds Frostspar in caves through `procedural/crystals/regions/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack and can add crying obsidian at the tips.
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Both packs** · `estranged/spindlewood` uses `procedural/trees/estranged/spindle-golden`, `procedural/trees/estranged/spindle-whorl`.
 
 ## Selection and weighting
 
@@ -42,19 +48,19 @@ The slope gate uses rise divided by horizontal distance. Strength reaches its co
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.
 
-Both spindle forms use taproots with `rootDepth: 2` beneath their one-block trunks. Both packs use these root settings with their own tree materials.
+The named tree recipes use `heartwood` for ground contact and `crown` for foliage. Roots can extend up to three blocks to meet the terrain.
 
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:forest`; native-structure derivative `minecraft:forest`; custom identities `estranged_spindle`.
 - **Surface:** 1 block(s): `minecraft:grass_block`; 2 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:cobblestone`.
-- **Content:** 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:cornflower`, `minecraft:oxeye_daisy`, `minecraft:azure_bluet`. Procedural content: 2 trees (spindle-golden, spindle-whorl).
+- **Content:** 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:cornflower`, `minecraft:oxeye_daisy`, `minecraft:azure_bluet`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_estranged_spindlewood_3ab4fb34`.
 - **Surface:** 1 block(s): `minecraft:warped_nylium`; 2 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`, `minecraft:blackstone`.
-- **Content:** 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:warped_fungus`. Procedural content: 2 trees (spindle-golden, spindle-whorl).
+- **Content:** 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:warped_fungus`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

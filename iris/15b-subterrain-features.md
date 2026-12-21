@@ -2,12 +2,14 @@
 title: "Authored Subterrain Features"
 description: "Configure bounded faults, cenotes, lava tubes and travertine terraces with underground biomes and retained fluids"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-21T00:48:10.950Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-04T12:39:17.121Z
 ---
-Add `subterrainFeatures` to a dimension to place deliberate underground rooms and passages. Each feature has a bounded volume, an absolute Y band, its own biome, solid boundaries and optional retained fluid. Use [cave profiles](/iris/15-caves-carving) alongside these features for surrounding noise caves.
+Add `subterrainFeatures` to a dimension to place deliberate underground rooms and passages. Each feature has a bounded volume, an absolute Y band, its own biome, solid boundaries and optional retained fluid. In a [Studio workspace](/iris/10-studio-vscode-schemas), use JSON completion to select `family`, `fluid` and the region keys inside `allowedRegions`. Use [named caves](/iris/15-caves-carving) alongside these features for surrounding noise caves.
+
+Compare the built-in layouts with `/iris find subterrain sulfur-colonnades` and `/iris find subterrain travertine-gardens`. The first has pillars spaced about 12 blocks apart around a lava basin. The second spreads seven basins along a passage. The [carving atlas](/iris/biomes/carving#authored-room-selection) lists the nine feature IDs.
 
 ## Four geometry families
 

@@ -2,7 +2,7 @@
 title: "Hydrology"
 description: "Rivers, streams, ponds, lakes, sea inlets, grottos and cave pools that follow the terrain: the dimension's hydrology settings, wet and dry climate zones, terrain shaping, bank styles and materials"
 published: true
-date: 2026-11-04T01:00:00.000Z
+date: 2026-12-21T00:48:10.950Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-22T00:00:00.000Z
@@ -140,7 +140,7 @@ Use a `SIMPLEX` palette style for material patches or `STATIC` for scattered blo
 | `bed` | unset | Palette painted on the ground under the water |
 | `shore` | unset | Palette painted on the strip of ground along the water's edge, and on the rim of a dammed pond |
 | `shoreDepth` | `2` | Layers of the shore palette painted downward from the surface, in blocks, `1..8` |
-| `bank` | unset | Palette painted on the reshaped banks beyond the shore |
+| `bank` | unset | Palette painted only where the bank cuts or raises the ground beyond the shore. Columns at their natural height keep the biome surface |
 | `allowGravityBlocks` | `true` | Allows sand, gravel and other falling blocks in the bed, shore and banks. When false, falling blocks in every column with a water role (bed, shore, bank and dam) are replaced by the column's rock, so nothing can collapse into the water |
 
 ```json
@@ -202,7 +202,7 @@ Set each decorator's `chance` to control its density. Use `stackMin` and `stackM
 
 ### `hydrology.ponds`
 
-Connected ponds receive their upstream streams and spill into outlets at the same or a lower elevation. A pond that touches a lower channel settles to that channel's water level, including contact along the sides of a wide river. Its shoreline follows the surrounding terrain at the resulting level, and natural ponds retain only water enclosed by the terrain. Regional lakes retain their own water level.
+Incoming streams extend into the pond and keep their upstream flow at the join. Connected ponds spill into outlets at the same or a lower elevation. A pond that touches a lower channel settles to that channel's water level, including contact along the sides of a wide river. Its shoreline follows the surrounding terrain at the resulting level, and natural ponds retain only water enclosed by the terrain. Regional lakes retain their own water level.
 
 | Field | Default | Purpose |
 |-------|---------|---------|
@@ -251,7 +251,7 @@ On a slope the bowl spills downhill, so the pond sits perched above the ground b
 
 | Field | Default | Purpose |
 |-------|---------|---------|
-| `roundness` | `0.5` | Strength of the noise that rounds and roughens pond and lake outlines, `0..4`; `0` follows the terrain exactly |
+| `roundness` | `0.5` | Strength of shoreline variation, `0..4`. Seeded ponds have an uneven rim within their configured radius. At `0` the seeded bowl is circular and natural shores follow the terrain. |
 | `shelf` | `6` | Width in blocks of the shallow shelf along the shore before the floor reaches full depth, `0..64` |
 | `taper` | `14` | Width in blocks of the ground outside the shore that slopes down to the water, `0..64` |
 | `maxDepth` | `8` | Deepest pond floor below the water surface, in blocks, `1..64` |
@@ -273,7 +273,7 @@ A hollow becomes a lake only when it is also at least `ponds.natural.minDepth` d
 | `maxFill` | `6` | Most blocks the ground may be raised to hold water in, such as a berm beside a perched stream, `0..32`. Where a pond's outlet leaves at the pond's level over ground that falls away, the outlet's edge is raised to the water's surface, even past this limit |
 | `bankSlope` | `0.2` | Base slope of banks, as rise over run, `0..4` |
 | `bankSteepFactor` | `3.5` | How much steeper a bank stays where the natural ground between it and the water is steep, `0..16` |
-| `bankNoise` | `0.2` | Strength of the smooth noise that roughens bank edges, `0..2` |
+| `bankNoise` | `0.2` | Strength of broad and fine variations in bank height, `0..2` |
 | `caveMask` | `true` | Keeps caves from opening under water, so rivers and ponds never drain into them |
 
 ### `hydrology.underground`

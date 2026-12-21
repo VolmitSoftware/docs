@@ -2,7 +2,7 @@
 title: "Ember Vaults - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/ember-vaults"
 published: true
-date: 2026-10-12T01:13:58.426Z
+date: 2026-12-21T00:52:24.458Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -10,7 +10,29 @@ dateCreated: 2026-10-04T12:29:38.588Z
 
 `carving/ember-vaults` is selected through dimension `subterrainFeatures` in both built-in packs. Dry basalt chambers have asymmetric lobed outlines, uneven ceilings and shallow mineral banks. Crimson growth, bent mushrooms, hanging vines and patches of light accompany the broken stone.
 
+## Named caves
+
+Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values list Overworld first and Underworld second.
+
+| Biome under `carving/` | Noise profile | Additional shapes |
+|---|---|---|
+| `ember-vaults` | `noise/biomes/carving/ember-vaults` | `shapes/volcanic/magma-tubes` |
+
+Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
+
+| Shape | Tunnel | Chamber | Pillars |
+|---|---|---|---|
+| `shapes/volcanic/magma-tubes` | 6–8 × 6 | 27 × 14 | — |
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Both packs** · `carving/ember-vaults` uses `procedural/formations/carving/ember-fallen-scree`, `procedural/formations/carving/ember-cinder-fragments`, `procedural/fungi/carving/ember-cinder-fungi`, `procedural/fungi/carving/ember-small-shelf-fungi`.
+
 ## Selection and shape
+
+The dimension’s `subterrainFeatures` entry places and shapes this room. The biome supplies its materials and decorations.
 
 The feature ID is `ember-vaults`. Room frequency comes from its placement probability and spacing; biome rarity does not control these rooms. Both packs use the same room geometry and absolute Y band.
 
@@ -20,11 +42,11 @@ The feature ID is `ember-vaults`. Room frequency comes from its placement probab
 | Absolute world Y band | `-158..-60` |
 | Placement spacing | `1024 blocks` |
 | Placement probability | `0.2` |
-| Vault height | `34 blocks` |
-| Radius | `31 blocks` |
-| Continuous pillar spacing | `0` |
-| Roof and floor formation fraction | `0` |
-| Shape variation (`shapeWarp`) | `0.96` |
+| Vault height | `22 blocks` |
+| Radius | `24 blocks` |
+| Continuous pillar spacing | `16` |
+| Roof and floor formation fraction | `0.21` |
+| Shape variation (`shapeWarp`) | `0.92` |
 
 | Treatment | Overworld | Underworld |
 |---|---|---|

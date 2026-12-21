@@ -2,7 +2,7 @@
 title: "Husk - Developing a project"
 description: "Customize project identity, add shared behavior, and extend Minecraft targets"
 published: true
-date: 2026-10-15T20:56:52.181Z
+date: 2026-12-21T00:53:31.000Z
 tags: "husk, development"
 editor: markdown
 dateCreated: 2026-10-15T03:00:00.000Z
@@ -49,7 +49,7 @@ The supplied status command reads cached configuration. When adding world or ent
 
 Add a target entry in `gradle/targets.json` with matching Fabric API modules, Fabric Loader, Forge, Forge loader range, NeoForge, `javaVersion`, and `overlays` values. Every target must declare Forge support and `forgeRuntimeMappings`: `srg` for 1.20.1, or `official` for 1.21.1 and 26.x. Set `obfuscated` to `true` when the upstream Minecraft target needs development mappings. Minecraft 1.20.1 uses `neoforgeUsesForge: true` instead of a separate NeoForge dependency. The target key is the exact Minecraft version. It drives the generated supported-version list, Gradle task matrix, mod metadata, and output directories.
 
-`src/main` in `adapters/mod-common` and in each loader module always has the shape of the newest supported Minecraft release, currently 26.4. Older targets reach their own shape through overlays. The `overlays` list of each target names folders under `src/`, each written `versions/<name>` or `families/<name>`, in order with the most specific last. A file in an overlay replaces the file at the same relative path in `src/main`, under `java` or `resources`, and a later overlay replaces an earlier one. Shared mod overlays belong under `adapters/mod-common`; loader overlays belong under that loader, and within the same overlay a loader file replaces the shared one. Overlay folders that hold no files need not exist. The newest target has an empty list. The supplied chains are:
+`src/main` in `adapters/mod-common` and in each loader module always has the shape of the newest supported Minecraft release, currently 26.4.1. Older targets reach their own shape through overlays. The `overlays` list of each target names folders under `src/`, each written `versions/<name>` or `families/<name>`, in order with the most specific last. A file in an overlay replaces the file at the same relative path in `src/main`, under `java` or `resources`, and a later overlay replaces an earlier one. Shared mod overlays belong under `adapters/mod-common`; loader overlays belong under that loader, and within the same overlay a loader file replaces the shared one. Overlay folders that hold no files need not exist. The newest target has an empty list. The supplied chains are:
 
 | Minecraft | `overlays` |
 |---|---|
@@ -58,7 +58,7 @@ Add a target entry in `gradle/targets.json` with matching Fabric API modules, Fa
 | 26.1.2 | `versions/26.3`, `versions/26.1.2` |
 | 26.2 | `versions/26.3`, `versions/26.2` |
 | 26.3 | `versions/26.3` |
-| 26.4 | none |
+| 26.4.1 | none |
 
 When a new Minecraft release changes an API, update the file in `src/main` to the new shape and move the old file to `src/versions/<previous newest>`. Every older target already chains through that folder, so only the new target entry and the moved files change.
 

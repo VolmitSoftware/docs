@@ -2,7 +2,7 @@
 title: "Frozen Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for frozen/sea/ocean"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-20T21:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,6 +11,13 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `frozen/sea/ocean` is a direct sea root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld uses blackstone and crying obsidian for these forms.
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Overworld** · `frozen/sea/ocean` uses `procedural/formations/frozen/glacial-crooked-spire-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-shard-fan-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-spiral-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-overhang-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-drift`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
+- **Underworld** · `frozen/sea/ocean` uses `procedural/formations/frozen/glacial-crooked-spire`, `procedural/formations/frozen/glacial-shard-fan`, `procedural/formations/frozen/glacial-spiral`, `procedural/formations/frozen/glacial-overhang`, `procedural/formations/frozen/glacial-drift`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
 
 ## Selection role and weight
 

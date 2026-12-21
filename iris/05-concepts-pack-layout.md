@@ -2,7 +2,7 @@
 title: "Concepts & Pack Layout"
 description: "Iris documentation: Concepts & Pack Layout"
 published: true
-date: 2026-10-13T15:56:40.754Z
+date: 2026-12-20T22:57:32.372Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -43,9 +43,11 @@ Note `hills/rolling`. Subfolders are yours to organize however you like. They be
 
 | File on disk | Type folder | Key you write in JSON |
 |---|---|---|
+| `caves/shapes/lush/moss-pillars.json` | `caves/` | `shapes/lush/moss-pillars` |
 | `biomes/plains.json` | `biomes/` | `plains` |
 | `biomes/temperate/plains.json` | `biomes/` | `temperate/plains` |
-| `objects/trees/oak/big.iob` | `objects/` | `trees/oak/big` |
+| `objects/trees/oak/big.iob` | `procedural/` | `.json` | [Named object recipes](/iris/17-procedural-objects). Keep the folder prefix in placements, for example `procedural/trees/hill-oak` |
+| `objects/` | `trees/oak/big` |
 | `snippet/style/soft.json` | (snippets, see below) | `snippet/style/soft` |
 
 There is no namespace and no type prefix. You never write `biomes/plains` or `iris:plains`. The field you fill in already knows it wants a biome, so it searches `biomes/` for you. Cross-references everywhere (region biome lists, object placements, spawner entity ids, structure piece pools) use exactly these keys.
@@ -137,6 +139,7 @@ Use these folders and file extensions for pack resources.
 | `dimensions/` | `.json` | World roots. Height, environment, region list, imports. **Required** — a pack with none is not loadable |
 | `regions/` | `.json` | Which biomes appear in which climate zone, plus region-wide objects and structures |
 | `biomes/` | `.json` | Where most authoring time goes: layers, surface, decorators, objects, structures, spawns |
+| `caves/` | `.json` | [Named noise profiles, tunnels, chambers and pillars](/iris/15-caves-carving) |
 | `generators/` | `.json` | Reusable noise/height math that biomes point at. Edit here to change terrain shape across many biomes at once |
 | `objects/` | `.iob` | Binary block models saved from the wand or imported from schematics. Referenced by placements, never edited as text |
 | `structures/` | `.json` | Structure graphs, including the `minecraft_*` graphs that bridge vanilla structures |
@@ -179,6 +182,7 @@ For orientation when reading `packs/overworld/`:
 | `dimensions/overworld.json` | The single root dimension |
 | `regions/*.json` | Climate zones that partition the biome set |
 | `biomes/**` | Nested biome sets — temperate, hot, frozen, ocean, and so on |
+| `caves/**` | Reusable profiles under `noise/` and geometry under `shapes/` |
 | `generators/**` | Shared terrain generators |
 | `objects/**` | `.iob` trees, structures, clutter, and vanilla imports |
 | `structures/*.json` | Structure graphs, including `minecraft_*` bridges |

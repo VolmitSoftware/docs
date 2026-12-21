@@ -2,7 +2,7 @@
 title: "Husk - Running the example"
 description: "Install the example artifact, inspect startup, and configure its status command"
 published: true
-date: 2026-12-17T00:00:00.000Z
+date: 2026-12-21T00:53:31.000Z
 tags: "husk, commands, configuration"
 editor: markdown
 dateCreated: 2026-10-15T03:00:00.000Z
@@ -40,7 +40,7 @@ An invalid configuration prevents the runtime from starting and preserves the fi
 The example stores only `config.json`. It writes nothing to worlds, entities, or player data.
 
 1. Stop the server.
-2. Delete the jar: `Husk v<version> [CraftBukkit] 1.20.1-26.4.jar` from `plugins/`, or the loader jar, such as `Husk v<version> [Fabric] 26.4+0.20.1.jar`, from `mods/`.
+2. Delete the jar: `Husk v<version> [CraftBukkit] 1.20.1-26.4.1.jar` from `plugins/`, or the loader jar, such as `Husk v<version> [Fabric] 26.4.1+0.20.1.jar`, from `mods/`.
 3. Delete `plugins/Husk/` on Paper, Purpur, Leaf, Folia, Canvas, or Spigot, or `config/husk/` on Fabric, Forge, or NeoForge.
 4. If a client has the mod jar for single-player, remove it from that client's `mods/` folder and delete `config/husk/` in the same game directory.
 

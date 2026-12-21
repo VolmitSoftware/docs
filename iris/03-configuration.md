@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Iris documentation: Configuration"
 published: true
-date: 2026-12-17T00:00:00.000Z
+date: 2026-12-21T01:13:32.481Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -91,7 +91,7 @@ Missing groups use their defaults.
 | `language` | `"en_US"` | Live | Server language. Non-English catalogs download when selected |
 | `metrics` | `true` | **Restart** | **Bukkit only.** Enables bStats reporting |
 | `updateNotifications` | `true` | Live | **Bukkit only.** Checks Iris's stable GitHub releases for shared update notices and `/volmit plugins updates`. See [Update notifications](/volmlib/api/github-releases) |
-| `commandSounds` | `true` | Live | **Bukkit only.** Plays sounds for command completion and command results |
+| `commandSounds` | `true` | Live | **Bukkit only.** Plays sounds for command completion and results, including quiet chimes during Studio loading and a distinct success or failure cue |
 | `debug` | `false` | Live | Enables detailed console logging, Studio update wait and phase durations, and chunk error dumps under `debug/chunk-errors/`. Leave off during normal operation |
 | `dumpMantleOnError` | `false` | Live | Saves a region dump under `dump/` when stored generation data cannot be read correctly |
 | `disableNMS` | `false` | **Restart** | **Bukkit only.** Disables native server integration and prevents Iris world creation. Leave false for normal use |
@@ -144,7 +144,7 @@ To manage the timeouts yourself, set the corresponding options to `false` and re
 
 | Key | Default | Takes effect | Use |
 |-----|---------|--------------|-----|
-| `configureSpigotTimeoutTime` | `true` | **Restart** | Raises the server watchdog timeout to at least `300` seconds. On Spigot and on Paper 26.3 and older this is `settings.timeout-time` in the Spigot configuration selected by `--spigot-settings` (default `spigot.yml`). Paper 26.4 has no `spigot.yml`, so Iris raises `watchdog.timeout-seconds` in `paper-global.yml` instead |
+| `configureSpigotTimeoutTime` | `true` | **Restart** | Raises the server watchdog timeout to at least `300` seconds. On Spigot and on Paper 26.3 and older this is `settings.timeout-time` in the Spigot configuration selected by `--spigot-settings` (default `spigot.yml`). Paper 26.4.1 has no `spigot.yml`, so Iris raises `watchdog.timeout-seconds` in `paper-global.yml` instead |
 | `configurePaperWatchdogDelay` | `true` | **Restart** | Raises `watchdog.early-warning-delay` to at least `180000` milliseconds in `paper-global.yml` under `--paper-settings-directory` (default `config/`). The warning interval is unchanged |
 
 ## `generator`
@@ -213,6 +213,7 @@ See [04 - Commands & Permissions](/iris/04-commands-permissions) and [28 - Integ
 |-----|---------|-----|
 | `openVSCode` | `true` | Allows `/iris studio vscode` to launch the editor after writing its workspace file. Set false on a headless host |
 | `blendChanges` | `true` | Blends accepted Studio pack edits beside existing chunks on Bukkit. Set false to generate sharp terrain cutoffs. Applies to the next accepted pack edit after settings reload or hotload; existing transitions keep their recorded behavior. Production-world updates are unaffected. Modded Studio generates direct cutoffs |
+| `previewUnregisteredBiomes` | `false` | Allows new custom biomes to use their registered vanilla derivative during Studio hotload. Applies on the next pack edit. See [Preview custom biomes](/iris/10-studio-vscode-schemas#preview-custom-biomes) |
 | `entitySpawning` | `true` | Allows mobs in Studio worlds. Natural spawning still requires an eligible player outside spectator mode |
 | `disableTimeAndWeather` | `true` | Freezes the day cycle at noon and disables weather when Studio opens |
 | `autoStartDefaultStudio` | `false` | Opens the default pack's Studio world automatically at startup |

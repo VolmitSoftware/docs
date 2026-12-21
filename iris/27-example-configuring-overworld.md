@@ -2,7 +2,7 @@
 title: "Example - Configuring Overworld"
 description: "Iris documentation: Example - Configuring Overworld"
 published: true
-date: 2026-12-17T00:00:00.000Z
+date: 2026-12-20T22:57:32.375Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -140,7 +140,7 @@ From `dimensions/overworld.json`:
 | `loot` | mode `FALLBACK`, tables `["global-clutter"]` | Fallback only. Objects that declare their own loot keep it |
 | `preventLeafDecay` | `true` | Custom trees keep their canopies |
 | `useMantle` / `carvingEnabled` / `decorate` | `true` | All content passes on |
-| `caveProfile` | enabled | Dimension-wide 3D caves, overridden per region |
+| `caves` | `noise/dimension`, `shapes/passages/crossings` | Default noise profile and tunnels |
 | `carving` | one deep-dark band at world Y -250 to -175 | Depth-banded cave biome |
 | `mode` | omitted | Runs `OVERWORLD` |
 
@@ -162,7 +162,7 @@ Do not invent region or biome keys. List the directories under `regions/` and `b
 - `caveBiomes`: `carving/rocky-cavebiome`, `carving/drip`, `carving/deep`, others
 - `hydrologyPolicy`: rainfall `1.44`, and the same three beaches listed as shore biomes; no `shoreBiomeWidth` is set, so the band along rivers and ponds is off
 - `loot`: mode `FALLBACK`, multiplier `0.5`, tables `temperate/clutter` and `temperate/food`
-- Per-category zooms (`landBiomeZoom` 3.5, `seaBiomeZoom` 6, `shoreBiomeZoom` 0.15, `caveBiomeZoom` 3.3) and its own enabled `caveProfile`
+- Per-category zooms (`landBiomeZoom` 3.5, `seaBiomeZoom` 6, `shoreBiomeZoom` 0.15, `caveBiomeZoom` 3.3) and its own named noise profile in `caves`
 
 `biomes/temperate/plains.json` is a representative biome:
 

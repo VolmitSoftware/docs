@@ -2,7 +2,7 @@
 title: "BileTools Plugin Integration API"
 description: "Cooperative reload, native Paper declarations, and Velocity resource ownership"
 published: true
-date: 2026-10-07T13:56:34.824Z
+date: 2026-12-21T00:53:31.000Z
 tags: "biletools, api"
 editor: markdown
 dateCreated: 2026-10-07T13:33:23.977Z
@@ -20,7 +20,7 @@ See [Cooperative plugin reload](/volmlib/api/reloading) for the method signature
 
 ## Native Paper author contract
 
-Experimental native runtime loading is available only on Paper 26.4 build 58, with regionized threading disabled. The server must identify itself as Paper, and its required runtime capabilities must be available. Other builds and forks require a restart for native plugins.
+Experimental native runtime loading is available only on Paper 26.4.1 build 81, with regionized threading disabled. The server must identify itself as Paper, and its required runtime capabilities must be available. Other builds and forks require a restart for native plugins.
 
 Declare the capabilities your plugin actually supports in `paper-plugin.yml`:
 

@@ -2,12 +2,18 @@
 title: "Biome Atlas — Birch Forest"
 description: "Iris biome atlas entry for temperate/birch-forest in Overworld and Underworld"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-12-20T21:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `temperate/birch-forest` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Both packs** · `temperate/golden-poplar-grove` uses `procedural/trees/temperate/temperate-golden-poplar-grove-young`, `procedural/trees/temperate/temperate-golden-poplar-grove-mature`, `procedural/trees/temperate/temperate-golden-poplar-grove-leaning`, `procedural/trees/temperate/temperate-golden-poplar-grove-forked`.
 
 ## Selection and weighting
 

@@ -2,7 +2,7 @@
 title: "Surfaces, Decorators & Deposits"
 description: "Iris documentation: Surfaces, Decorators & Deposits"
 published: true
-date: 2026-11-02T09:08:50.000Z
+date: 2026-12-20T05:32:36.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -242,8 +242,8 @@ Stacked weeping and twisting vines use the matching `_plant` state for their bod
 |-------|--------------------------------|
 | `NONE` | The ordinary surface pass, on every column. Also reused by the carve modifier for cave floors |
 | `SHORE_LINE` | Only where terrain equals the column's solved fluid head and at least one cardinal neighbor is below its own head. Ordinary coasts use `fluidHeight`; the shores of rivers, ponds and lakes use their own water surface |
-| `SEA_SURFACE` | Where terrain is below the column's solved fluid head and connected fluid is directly above the floor. Places at local head `+ 1`, so lily pads sit on oceans, at river mouths and on sea inlets. Biome decorators skip river, pond, cascade and waterfall columns; plants there come from the hydrology decorator lists ([36 - Hydrology](/iris/36-rivers#water-plants)) |
-| `SEA_FLOOR` | Same gate as `SEA_SURFACE`, but writes into the first water block above the seafloor, replacing it. Use it for kelp, seagrass, and coral fans |
+| `SEA_SURFACE` | The floor must be inside the world, below the local fluid level and connected to the water directly above it. Places at local head `+ 1`, so lily pads sit on oceans, at river mouths and on sea inlets. Biome decorators skip river, pond, cascade and waterfall columns; plants there come from the hydrology decorator lists ([36 - Hydrology](/iris/36-rivers#water-plants)) |
+| `SEA_FLOOR` | Requires a continuous water column from the seafloor to the local fluid level. Replaces the first water block above the seafloor. Use it for kelp, seagrass, and coral fans |
 | `CEILING` | Applied by the carve modifier at cave and overhang ceilings, stacking downward |
 
 ### Examples

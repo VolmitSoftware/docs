@@ -2,7 +2,7 @@
 title: "Dimensions"
 description: "Iris documentation: Dimensions"
 published: true
-date: 2026-12-10T12:00:00.000Z
+date: 2026-12-20T22:57:32.375Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -58,7 +58,7 @@ The dimension type key is the load key lowercased, with path separators and any 
 Dimension → regions[] → Region → land/sea/shore/cave biomes[] → Biome → generators[]
           → ores, deposits, depositVariants, overlayNoise
           → imageMaps[] → image-maps/<key>.json → images/<source>.png
-          → caveProfile, carving[], subterrainFeatures[], structures[], importedStructures, importedFeatures
+          → caves[], caveProfile, carving[], subterrainFeatures[], structures[], importedStructures, importedFeatures
           → loot, entitySpawners, blockDrops
 ```
 
@@ -214,6 +214,19 @@ A height mismatch refuses generation when the world loads, before any chunk is w
 
 ## Regions and spatial layout
 
+Use a list of keys to select by each region's `rarity`. To set proportions for this dimension alone, replace one or more keys with a region and its weight.
+
+```json
+{
+  "regions": [
+    { "region": "temperate", "weight": 3 },
+    "frozen"
+  ]
+}
+```
+
+Here `temperate` gets the first three quarters of the selection noise range and `frozen` gets the last quarter. In a weighted list a plain key counts as one. Weights are integers from 1 to 1,000 and default to 1. The shape of the noise affects the actual area covered. Each region can set its own [biome weights](/iris/12-regions#rarity-and-list-order).
+
 `regions` is the only mandatory content link in the file. Region selection happens first, per column. `regionStyle` picks the region. `continentalStyle` and `landChance` decide land versus sea inside it. Then the land, sea, shore, and cave biome styles pick a biome from that region's lists. The zoom fields scale the noise inputs. Higher zoom means larger, slower-changing features.
 
 ```json
@@ -232,7 +245,7 @@ Tune this group in Studio with a fixed seed. Compare the same coordinates betwee
 
 | Field | Type | Default | What it does and when to change it |
 |-------|------|---------|------------------------------------|
-| `regions` | string[] | empty | The region load keys this dimension may place. Required. An empty list produces a world with no biomes to select. Add a region here after you create its file, or the file never generates |
+| `regions` | keys or weighted regions | empty | The region load keys this dimension may place. Required. An empty list produces a world with no biomes to select. Add a region here after you create its file, or the file never generates |
 | `landChance` | double | `0.625` | Fraction of continental noise that becomes land. Push toward 1.0 for a continental world. Push toward 0.0 for an archipelago or ocean world |
 | `regionZoom` | double | `1` | Scales region cells. Small values give many small climate patches. The bundled overworld uses `16.15` for continent-sized climate bands |
 | `landZoom` | double | `1` | Scales the land-biome selection space independently of regions. Raise it to make each land biome patch bigger without changing where regions sit |
@@ -358,7 +371,7 @@ Iris has two independent ways to put ore in the ground. They behave differently.
 
 Three fields at dimension scope decide whether caves exist and what they look like.
 
-`caveProfile` is the 3D cave configuration. The same object exists on regions and biomes. The most specific enabled profile wins: dimension, then region, then surface biome, then cave biome. A dimension-level profile is the default cave system. A region can replace it wholesale for its own climate.
+Choose named designs with `caves` or set `caveProfile` for inline noise. The same object exists on regions and biomes. The most specific enabled profile wins: dimension, then region, then surface biome, then cave biome. A dimension-level profile is the default cave system. A region can replace it wholesale for its own climate.
 
 `carving` maps absolute world-Y bands to cave biomes. That is how the bundled pack puts a deep-dark biome between Y -250 and -175 without touching surface biome selection. Entries can nest through `children` for patchy sub-regions, bounded by `childRecursionDepth`.
 
@@ -382,6 +395,8 @@ Set `carvingEnabled: false` to disable cave carving throughout the dimension.
 | Field | Type | Default | What it does and when to change it |
 |-------|------|---------|------------------------------------|
 | `carvingEnabled` | boolean | `true` | Master switch for cave carving throughout the dimension |
+| `caves` | string list | empty | One named noise profile and any number of [tunnel and cavern designs](/iris/15-caves-carving). |
+| `caveMode` | enum | `ADD` | Use `ADD`, `REPLACE` or `DISABLE` for inherited shapes. Noise selection is independent. |
 | `caveProfile` | `IrisCaveProfile` | disabled default object | The dimension default 3D cave system: density styles, vertical range, threshold, surface clearance. Regions and biomes override it when they enable their own. Full field reference in [15 - Caves & Carving](/iris/15-caves-carving) |
 | `carving` | `IrisDimensionCarvingEntry[]` | empty | Cave-biome overrides keyed to absolute world-Y bands. Each has a stable `id`, a `biome`, a `worldYRange`, optional `children`, `childStyle`, `childShrinkFactor`, and `childRecursionDepth`. Use it for depth-banded cave themes such as a deep dark layer |
 | `useMantle` | boolean | `true` | When false, disables caves, objects, jigsaw structures, features, entities and deferred block updates. Terrain and decoration still run |
@@ -659,7 +674,7 @@ Path: `packs/overworld/dimensions/overworld.json` under the platform data direct
 | `regions` | `frozen`, `hot`, `terralost`, `mushroom`, `forests`, `tundra`, `magnetics`, `temperate`, `estranged`, `tropical`, `swamp`, `prismatics` | Twelve climate regions |
 | `mode` | omitted | Runs `OVERWORLD` by default |
 | `preventLeafDecay` | `true` | Custom trees keep their canopies |
-| `caveProfile` | `enabled: true` | 3D caves on by default, overridden per region |
+| `caves` | `noise/dimension`, `shapes/passages/crossings` | Default noise and connecting passages |
 | `carving` | one deep-dark band, world Y -250 to -175 | Depth-banded cave biome |
 | `ores` / `deposits` / `depositVariants` | 11 / 23 / 0 | Bedrock and stone bands plus Minecraft 26.2 ore shapes. Height providers and biome exceptions are normalized from the vanilla 384-block span into this dimension 768-block span. The 19 subterranean ore passes retain 70% of their configured attempts, while exterior terrain-surface ore may replace exact stone only. Cave walls retain their normal host rules. Host-aware automatic deepslate conversion still applies |
 | `importedStructures` | adjustments for stronghold, trial chambers, mineshaft, village | Native structures re-fitted to Iris terrain |

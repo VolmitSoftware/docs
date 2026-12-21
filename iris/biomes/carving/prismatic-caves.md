@@ -2,17 +2,102 @@
 title: "Prismatic Caves"
 description: "Paired atlas entry for the 16 direct prismatic cave roots"
 published: true
-date: 2026-10-24T00:00:00.000Z
+date: 2026-12-21T00:52:24.458Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
-The Prismatic region selects 16 color-specific cave roots, one slot each, in both Overworld and Underworld. They share one cave design and differ primarily in their color material set, so this family page documents all 16 without hiding any direct key.
+The Prismatic region selects 16 color-specific cave roots, one slot each, in both Overworld and Underworld. Each color has its own tunnel and chamber layout. Each child also has a separate design, giving the region 32 layouts.
 
-Both packs disable standalone cave aquifers in this family and its children. Cave pools and the surface water above the caves are water in Overworld and lava in Underworld. The profiles retain their separate deep-lava permission.
+The noise profiles in this family disable standalone cave aquifers. Cave pools and the surface water above the caves are water in Overworld and lava in Underworld. The profiles retain their separate deep-lava permission.
 
 Amethyst clutter keeps its authored scale in both packs so each bud retains its solid support. Other clutter keeps its configured scale.
+
+## Named caves
+
+Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values list Overworld first and Underworld second.
+
+| Biome under `carving/` | Noise profile | Additional shapes |
+|---|---|---|
+| `prismatic-black` | `noise/biomes/carving/prismatic-black` | `shapes/prismatic/broken-spires` |
+| `prismatic-black-child` | `noise/biomes/carving/prismatic-black-child` | `shapes/prismatic/obsidian-teeth` |
+| `prismatic-blue` | `noise/biomes/carving/prismatic-blue` | `shapes/prismatic/cobalt-trenches` |
+| `prismatic-blue-child` | `noise/biomes/carving/prismatic-blue-child` | `shapes/prismatic/lapis-sills` |
+| `prismatic-brown` | `noise/biomes/carving/prismatic-brown` | `shapes/prismatic/amber-beds` |
+| `prismatic-brown-child` | `noise/biomes/carving/prismatic-brown-child` | `shapes/prismatic/umber-maze` |
+| `prismatic-cyan` | `noise/biomes/carving/prismatic-cyan` | `shapes/prismatic/prism-flutes` |
+| `prismatic-cyan-child` | `noise/biomes/carving/prismatic-cyan-child` | `shapes/prismatic/turquoise-rings` |
+| `prismatic-gray` | `noise/biomes/carving/prismatic-gray` | `shapes/prismatic/graphite-stacks` |
+| `prismatic-gray-child` | `noise/biomes/carving/prismatic-gray-child` | `shapes/prismatic/charcoal-faults` |
+| `prismatic-green` | `noise/biomes/carving/prismatic-green` | `shapes/prismatic/jade-arches` |
+| `prismatic-green-child` | `noise/biomes/carving/prismatic-green-child` | `shapes/prismatic/jade-roots` |
+| `prismatic-light-blue` | `noise/biomes/carving/prismatic-light-blue` | `shapes/prismatic/sky-bridges` |
+| `prismatic-light-blue-child` | `noise/biomes/carving/prismatic-light-blue-child` | `shapes/prismatic/sky-shafts` |
+| `prismatic-light-gray` | `noise/biomes/carving/prismatic-light-gray` | `shapes/prismatic/silver-folds` |
+| `prismatic-light-gray-child` | `noise/biomes/carving/prismatic-light-gray-child` | `shapes/prismatic/silver-geodes` |
+| `prismatic-lime` | `noise/biomes/carving/prismatic-lime` | `shapes/prismatic/peridot-chutes` |
+| `prismatic-lime-child` | `noise/biomes/carving/prismatic-lime-child` | `shapes/prismatic/peridot-fins` |
+| `prismatic-magenta` | `noise/biomes/carving/prismatic-magenta` | `shapes/prismatic/orchid-vaults` |
+| `prismatic-magenta-child` | `noise/biomes/carving/prismatic-magenta-child` | `shapes/prismatic/orchid-buds` |
+| `prismatic-orange` | `noise/biomes/carving/prismatic-orange` | `shapes/prismatic/sunstone-veins` |
+| `prismatic-orange-child` | `noise/biomes/carving/prismatic-orange-child` | `shapes/prismatic/sunstone-vents` |
+| `prismatic-pink` | `noise/biomes/carving/prismatic-pink` | `shapes/prismatic/rose-domes` |
+| `prismatic-pink-child` | `noise/biomes/carving/prismatic-pink-child` | `shapes/prismatic/rose-petals` |
+| `prismatic-purple` | `noise/biomes/carving/prismatic-purple` | `shapes/prismatic/violet-organ` |
+| `prismatic-purple-child` | `noise/biomes/carving/prismatic-purple-child` | `shapes/prismatic/violet-chimes` |
+| `prismatic-red` | `noise/biomes/carving/prismatic-red` | `shapes/prismatic/garnet-gorges` |
+| `prismatic-red-child` | `noise/biomes/carving/prismatic-red-child` | `shapes/prismatic/garnet-niches` |
+| `prismatic-white` | `noise/biomes/carving/prismatic-white` | `shapes/prismatic/light-wells` |
+| `prismatic-white-child` | `noise/biomes/carving/prismatic-white-child` | `shapes/prismatic/pearl-strings` |
+| `prismatic-yellow` | `noise/biomes/carving/prismatic-yellow` | `shapes/prismatic/golden-courts` |
+| `prismatic-yellow-child` | `noise/biomes/carving/prismatic-yellow-child` | `shapes/prismatic/golden-combs` |
+
+Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
+
+| Shape | Tunnel | Chamber | Pillars |
+|---|---|---|---|
+| `shapes/prismatic/broken-spires` | 4 × 8–10 | 29 × 31 | Variable, spacing 13 |
+| `shapes/prismatic/obsidian-teeth` | 3 × 4–6 | 21 × 14 | Variable, spacing 9 |
+| `shapes/prismatic/cobalt-trenches` | 5 × 12–16 | 23 × 18 | — |
+| `shapes/prismatic/lapis-sills` | 7–9 × 3 | 25 × 8 | — |
+| `shapes/prismatic/amber-beds` | 8–12 × 5 | 39 × 13 | Continuous, spacing 22 |
+| `shapes/prismatic/umber-maze` | 4 × 4 | — | — |
+| `shapes/prismatic/prism-flutes` | 4 × 8–12 | 25 × 21 | Continuous, spacing 11 |
+| `shapes/prismatic/turquoise-rings` | 5–7 × 5 | 20 × 12 | Continuous, spacing 10 |
+| `shapes/prismatic/graphite-stacks` | 5–7 × 6 | 31 × 18 | Continuous, spacing 11 |
+| `shapes/prismatic/charcoal-faults` | 3 × 11–15 | — | — |
+| `shapes/prismatic/jade-arches` | 7–9 × 7 | 37 × 23 | Continuous, spacing 19 |
+| `shapes/prismatic/jade-roots` | 4 × 4–6 | 19 × 13 | — |
+| `shapes/prismatic/sky-bridges` | 8–10 × 4 | 33 × 17 | Variable, spacing 15 |
+| `shapes/prismatic/sky-shafts` | 3 × 8–10 | 16 × 27 | — |
+| `shapes/prismatic/silver-folds` | 5–7 × 4 | — | — |
+| `shapes/prismatic/silver-geodes` | 4 × 3 | 18 × 17 | — |
+| `shapes/prismatic/peridot-chutes` | 5 × 9–13 | 21 × 26 | — |
+| `shapes/prismatic/peridot-fins` | 4 × 4–6 | 24 × 15 | Continuous, spacing 9 |
+| `shapes/prismatic/orchid-vaults` | 5–7 × 6 | 35 × 26 | Variable, spacing 16 |
+| `shapes/prismatic/orchid-buds` | 3 × 4 | 17 × 14 | Variable, spacing 9 |
+| `shapes/prismatic/sunstone-veins` | 5 × 5–7 | 26 × 13 | — |
+| `shapes/prismatic/sunstone-vents` | 3 × 6–8 | 17 × 24 | Variable, spacing 10 |
+| `shapes/prismatic/rose-domes` | 5–7 × 4 | 32 × 23 | — |
+| `shapes/prismatic/rose-petals` | 6–8 × 3 | 22 × 10 | Continuous, spacing 11 |
+| `shapes/prismatic/violet-organ` | 4 × 10–14 | 29 × 33 | Continuous, spacing 12 |
+| `shapes/prismatic/violet-chimes` | 3 × 6–8 | 19 × 19 | Variable, spacing 9 |
+| `shapes/prismatic/garnet-gorges` | 6 × 13–19 | — | — |
+| `shapes/prismatic/garnet-niches` | 4 × 4 | 20 × 13 | Continuous, spacing 12 |
+| `shapes/prismatic/light-wells` | 5 × 7–9 | 26 × 35 | Continuous, spacing 16 |
+| `shapes/prismatic/pearl-strings` | 4 × 4 | 18 × 16 | — |
+| `shapes/prismatic/golden-courts` | 6–8 × 6 | 43 × 17 | Continuous, spacing 18 |
+| `shapes/prismatic/golden-combs` | 4 × 4–6 | 21 × 14 | Continuous, spacing 9 |
+
+On Bukkit, use `/iris goto cave shapes/prismatic/broken-spires` to visit this shape. Add `teleport=false` to print coordinates.
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Both packs** · `carving/prismatic-light-blue-child` uses `procedural/formations/frozen/glacial-cave-iceberg`, `procedural/formations/frozen/glacial-cave-fissure`, `procedural/formations/frozen/glacial-cave-spiral`, `procedural/formations/frozen/glacial-cave-overhang`, `procedural/formations/frozen/glacial-cave-arch`, `procedural/formations/frozen/glacial-cave-needle`, `procedural/formations/frozen/glacial-cave-shard-fan`, `procedural/formations/frozen/glacial-cave-hanging-needle`.
+- **Both packs** · `carving/prismatic-light-blue` uses `procedural/formations/frozen/glacial-cave-iceberg`, `procedural/formations/frozen/glacial-cave-fissure`, `procedural/formations/frozen/glacial-cave-spiral`, `procedural/formations/frozen/glacial-cave-overhang`, `procedural/formations/frozen/glacial-cave-arch`, `procedural/formations/frozen/glacial-cave-needle`, `procedural/formations/frozen/glacial-cave-shard-fan`, `procedural/formations/frozen/glacial-cave-hanging-needle`.
 
 ## Selection role and weight
 
@@ -60,9 +145,9 @@ Each root owns one matching `-child` key. Those 16 child-only patches inherit th
 Substitute any key from the table:
 
 ```none
-/iris find biome carving/prismatic-blue
+/iris goto cave-biome carving/prismatic-blue
 /iris what biome
 /iris edit biome carving/prismatic-blue
 ```
 
-After `find`, descend into the carved volume if the arrival point is above it. `what biome` is the authoritative in-world confirmation.
+On Bukkit, `goto cave-biome` looks for a safe floor inside the cave. Use `/iris what biome` to confirm the biome at your feet.

@@ -2,13 +2,13 @@
 title: "Animus: Mod Servers"
 description: "Running Animus on Fabric, NeoForge and Forge servers, and what differs from Bukkit"
 published: true
-date: 2026-12-17T00:00:00.000Z
+date: 2026-12-21T00:53:31.000Z
 tags: "animus, fabric, neoforge, forge, mods, compatibility"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
 ---
 
-Animus runs on Fabric, NeoForge and Forge servers for Minecraft 26.1.2, 26.2, 26.3 and 26.4 with Java 25.
+Animus runs on Fabric, NeoForge and Forge servers for Minecraft 26.1.2, 26.2, 26.3 and 26.4.1 with Java 25.
 
 > Mod server support is experimental. Expect rough edges, and test on a copy of your world before you rely on it. Paper, Purpur, Leaf, Folia, Canvas and Spigot are the supported platforms.
 {.is-warning}

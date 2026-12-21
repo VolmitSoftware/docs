@@ -2,7 +2,7 @@
 title: "Projection Modes and Settings"
 description: "Projection ON/OFF, PanOptic vs Venticular, budgets, render, and ClientView"
 published: true
-date: 2026-12-11T00:00:00.000Z
+date: 2026-12-21T00:53:31.000Z
 tags: "wormholes"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -508,7 +508,7 @@ Every portal and mirror has a coating: a color laid over the view through the op
 | Sheen | `0`% | 0–100. Changes the coating at shallow viewing angles. On a mirror, the reflection returns toward full strength. On other portals, the color thickens toward solid. `0` looks the same from every angle. |
 | Color | `#000000` | Color laid over the view. |
 
-The defaults leave the view unchanged. The coating draws for players with the client mod on Minecraft 26.1.2 to 26.4, including while a shader pack is active. Players without the mod, clients using `renderer = "block-packets"`, and the client mod for Minecraft 1.20.1 see the plain portal.
+The defaults leave the view unchanged. The coating draws for players with the client mod on Minecraft 26.1.2 to 26.4.1, including while a shader pack is active. Players without the mod, clients using `renderer = "block-packets"`, and the client mod for Minecraft 1.20.1 see the plain portal.
 
 ### Styles
 
@@ -523,7 +523,7 @@ A style changes how the view through a portal or mirror is drawn. Edit it from t
 | Hold | Off | Freezes the view on its current picture until Hold is turned off. |
 | Trail | Off (`0`) | 0–30 seconds. Each refresh blends over the previous picture instead of replacing it. The value is the time a new picture takes to cover half of the old one. |
 
-The default style leaves the view unchanged. Styles draw for players with the client mod on Minecraft 26.1.2 to 26.4. A styled portal shows its normal live view while a shader pack is active, while the player is within two blocks of it or crossing it, and while the portal animates by moving, turning, or changing size. Players without the mod, clients using `renderer = "block-packets"`, and the client mod for Minecraft 1.20.1 see the plain portal.
+The default style leaves the view unchanged. Styles draw for players with the client mod on Minecraft 26.1.2 to 26.4.1. A styled portal shows its normal live view while a shader pack is active, while the player is within two blocks of it or crossing it, and while the portal animates by moving, turning, or changing size. Players without the mod, clients using `renderer = "block-packets"`, and the client mod for Minecraft 1.20.1 see the plain portal.
 
 ### Streamed views
 

@@ -2,7 +2,7 @@
 title: "Object Placement"
 description: "Iris documentation: Object Placement"
 published: true
-date: 2026-12-10T12:00:00.000Z
+date: 2026-12-20T21:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -111,7 +111,9 @@ Minimal entry:
 }
 ```
 
-`place` entries are object keys: the path under `objects/` without `.iob`.
+For a saved model, use the path under `objects/` without `.iob`. For a [named recipe](/iris/17-procedural-objects), keep the `procedural/` prefix and omit `.json`. Both kinds can share a `place` list. For example, `procedural/trees/estranged/baobab-giant#0` selects the first shape. Omitting `#0` allows any variant. Use distinct keys for recipes and binary models.
+
+Named recipes also work in `proceduralObjects.recipes` for biome and region scatter. A placement that resizes a recipe omits one-block attachments. At the original scale, decorations require an adjacent support after rotation.
 
 ## 2. How often does it spawn?
 
@@ -131,7 +133,7 @@ Each of the `density` attempts independently picks a random object out of `place
 
 `place` is an unweighted, uniform pick. To bias one object, list its key more than once or split the entry in two. A key that does not resolve costs the attempt and logs `Couldn't find Object: <key>` once per lookup.
 
-Surface entries add uniform `+/- 0.005` jitter to `chance` before rolling. Cave entries roll the raw value. Two consequences, each worth about one chunk in eight hundred: `chance: 1` occasionally fails, and `chance: 0` occasionally succeeds. Omit an entry to disable it. Do not set it to zero.
+Surface entries without `chanceStyle` or positive `separation` add uniform `+/- 0.005` jitter to `chance` before rolling. Cave entries roll the raw value. Two consequences, each worth about one chunk in eight hundred: `chance: 1` occasionally fails, and `chance: 0` occasionally succeeds. Omit an entry to disable it. Do not set it to zero.
 
 `densityStyle` replaces `density` with a noise-driven count, so density varies across the world instead of being flat:
 
@@ -142,6 +144,29 @@ Surface entries add uniform `+/- 0.005` jitter to `chance` before rolling. Cave 
 ```
 
 Always set `min` and `max`. The class defaults are 16 and 32. A bare `"densityStyle": {}` would ask for 16 to 32 attempts in every chunk that passes the chance roll. `/iris pack validate` rejects a densityStyle that omits both. It warns when only one is set.
+
+### Clusters and spacing
+
+To group a surface object into patches, add `chanceStyle` to its biome or region entry. To keep nearby chunks from choosing origins too close together, set `separation` in blocks. Either field works independently.
+
+```json
+{
+  "objects": [
+    {
+      "place": ["trees/oak"],
+      "chance": 0.8,
+      "chanceStyle": { "style": "IRIS_THICK", "zoom": 8 },
+      "separation": 40
+    }
+  ]
+}
+```
+
+With `objects/trees/oak.iob` installed, each chunk gets one possible origin. Noise from 0 to 1 multiplies the chance at that origin. Without spacing, Iris samples the chunk center and keeps the ordinary density settings. Both options use the configured chance without jitter. Cave attempts retain their ordinary rules.
+
+Set `separation` from 1 to 128 to replace both density settings with one possible origin per chunk. Zero disables spacing. Surface rules with positive spacing and the same ordered `place` list share a candidate within each chunk. Of the rules that pass, the largest spacing applies. Across a border between 40 and 8, the origins must be at least 40 blocks apart. The smaller-spacing side has priority at conflicts.
+
+Spacing applies to origins. Wide canopies and translated objects can overlap. Location predictions can still be rejected by terrain, water, support or collision checks.
 
 ## 3. Where is it allowed to land?
 
@@ -460,7 +485,9 @@ Candidate blocks are shuffled, so which ones get marked varies per placement. `m
 | Field | Default | Effect |
 |---|---|---|
 | `place` | required | Object keys to stamp. One is picked at random per attempt, with no weighting |
-| `chance` | `1` | Probability that the entry runs in a given chunk. Surface entries jitter by `+/- 0.005`. Cave entries do not |
+| `chance` | `1` | Probability that the entry runs in a given chunk. Surface entries jitter by `+/- 0.005` unless chance noise or spacing is active. Cave entries use the raw chance |
+| `chanceStyle` | unset | Noise multiplier for the surface chance |
+| `separation` | `0` | Minimum surface origin distance in blocks, up to 128. Positive values override both density fields |
 | `density` | `1` | Stamp attempts once the entry runs, each at its own random column with its own random object |
 | `densityStyle` | unset | Noise-driven attempt count that supersedes `density`. Class defaults are 16 to 32 |
 

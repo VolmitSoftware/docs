@@ -2,7 +2,7 @@
 title: "Installation & Configuration"
 description: "Install, client mod, data folder, wormholes.toml, quality profiles, and uninstalling"
 published: true
-date: 2026-12-17T00:00:00.000Z
+date: 2026-12-21T00:53:31.000Z
 tags: "wormholes"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -16,11 +16,11 @@ Download stable mod jars from [Wormholes releases](https://github.com/VolmitSoft
 
 | | |
 |---|---|
-| Bukkit server | Paper, Purpur, Leaf, Folia, Canvas, or Spigot. Minecraft 26.1.2, 26.2, 26.3, and 26.4 |
-| Native server | Minecraft 26.1.2: Fabric Loader 0.19.5, Forge 64.1.4, or NeoForge 26.1.2.116. Minecraft 26.2: Fabric Loader 0.19.5, Forge 65.1.3, or NeoForge 26.2.0.89. Minecraft 26.3: Fabric Loader 0.19.5, Forge 66.0.8, or NeoForge 26.3.0.33-beta |
+| Bukkit server | Paper, Purpur, Leaf, Folia, Canvas, or Spigot. Minecraft 26.1.2, 26.2, 26.3, and 26.4.1 |
+| Native server | Minecraft 26.1.2: Fabric Loader 0.20.1, Forge 64.1.5, or NeoForge 26.1.2.130. Minecraft 26.2: Fabric Loader 0.20.1, Forge 65.1.5, or NeoForge 26.2.0.95. Minecraft 26.3: Fabric Loader 0.20.1, Forge 66.1.9, or NeoForge 26.3.0.64-beta. Minecraft 26.4.1: Fabric Loader 0.20.1, Forge 68.0.1, or NeoForge 26.4.1.4-beta |
 | Client mod | Optional. Use the jar for the client’s Minecraft version and loader from the native server row. See [Client mod](#client-mod) |
 | Java | 25 |
-| Distribution | `Wormholes v<version> [CraftBukkit] 26.1.2-26.4.jar`, or the jar bearing your native loader name and version. The `-api.jar` is a Bukkit compile dependency |
+| Distribution | `Wormholes v<version> [CraftBukkit] 26.1.2-26.4.1.jar`, or the jar bearing your native loader name and version. The `-api.jar` is a Bukkit compile dependency |
 | JVM | `--enable-native-access=ALL-UNNAMED` lets zstd-jni load without a restricted-access warning |
 | Optional | PlaceholderAPI, Iris, Vault, Citizens, WorldGuard |
 
@@ -36,7 +36,7 @@ Fabric, Forge, and NeoForge servers store the same settings, portal records, doo
 
 The Fabric, Forge, and NeoForge jars also run on the client. Put the jar for the client's Minecraft version and loader in the client's `mods/` folder; it is the same jar a native server uses. A player with the mod receives [ClientView](/wormholes/05-projection-modes-settings#clientview) from any server that offers it: a Paper, Purpur, or Folia server with the Bukkit plugin, or a Fabric, Forge, or NeoForge server with the mod. Singleplayer worlds use the same jar.
 
-ClientView requires matching Wormholes releases on channel `wormholes:v12` and the same Minecraft version. Optics stream messages use wire version 12 within that channel. An incompatible client shows `Wormholes: Mismatch` and keeps the standard projection. Client jars are available for Minecraft 26.1.2, 26.2, and 26.3. A client requires a server on the same Minecraft version. Servers offer ClientView by default. `[client-view] enabled = false` turns it off. Players without the mod, Bedrock players, and clients that decline keep the standard projection.
+ClientView requires matching Wormholes releases on channel `wormholes:v12` and the same Minecraft version. Optics stream messages use wire version 12 within that channel. An incompatible client shows `Wormholes: Mismatch` and keeps the standard projection. Client jars are available for Minecraft 26.1.2, 26.2, 26.3, and 26.4.1. A client requires a server on the same Minecraft version. Servers offer ClientView by default. `[client-view] enabled = false` turns it off. Players without the mod, Bedrock players, and clients that decline keep the standard projection.
 
 The mod also shows every Wormholes menu as a native Minecraft screen instead of a chest menu. This works on Fabric, Forge, and NeoForge servers, in singleplayer, and on Paper, Purpur, Leaf, Folia, Canvas, and Spigot servers running the plugin. Players without the mod use chest menus, and `[menus] native-screens = false` gives every player chest menus. See [Native menus and chest menus](/wormholes/04-portal-types-menus-settings#native-menus-and-chest-menus).
 

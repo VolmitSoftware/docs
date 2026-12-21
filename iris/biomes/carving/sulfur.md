@@ -2,7 +2,7 @@
 title: "Sulfur Galleries — Cave Biome"
 description: "Sulfur Galleries and Sulfur Hollows, with sulfur pools, banded spires, short mineral drips and native cube ecology"
 published: true
-date: 2026-10-24T00:00:00.000Z
+date: 2026-12-21T00:52:24.458Z
 tags: "iris, biome-atlas, cave, sulfur"
 editor: markdown
 dateCreated: 2026-09-03T00:00:00.000Z
@@ -10,9 +10,34 @@ dateCreated: 2026-09-03T00:00:00.000Z
 
 `carving/sulfur` is a regional cave root in the Overworld and Underworld packs, with `carving/sulfur-hollows` as its child. Both require Minecraft 26.2.
 
-Both packs disable standalone cave aquifers in this family and its children. Mineral pool objects, cave pools and the surface water above the caves use water in Overworld and lava in Underworld; the dimension-selected mineral chamber retains its own lava basin in both packs. The profiles retain their separate deep-lava permission.
+The noise profiles in this family disable standalone cave aquifers. Mineral pool objects, cave pools and the surface water above the caves use water in Overworld and lava in Underworld; the dimension-selected mineral chamber retains its own lava basin in both packs. The profiles retain their separate deep-lava permission.
+
+## Named caves
+
+Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values list Overworld first and Underworld second.
+
+| Biome under `carving/` | Noise profile | Additional shapes |
+|---|---|---|
+| `sulfur` | `noise/biomes/carving/sulfur` | `shapes/volcanic/sulfur-galleries` |
+| `sulfur-hollows` | `noise/biomes/carving/sulfur-hollows` | `shapes/volcanic/sulfur-hollows` |
+
+Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
+
+| Shape | Tunnel | Chamber | Pillars |
+|---|---|---|---|
+| `shapes/volcanic/sulfur-galleries` | 5–7 × 5 | 33 × 15 | Continuous, spacing 16 |
+| `shapes/volcanic/sulfur-hollows` | 4 × 4 | 18 × 12 | Variable, spacing 10 |
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Both packs** · `carving/sulfur-hollows` uses `procedural/formations/carving/sulfur-hollows-banded-spires`, `procedural/formations/carving/sulfur-hollows-hanging-mineral-drips`.
+- **Both packs** · `carving/sulfur` uses `procedural/formations/carving/sulfur-banded-spires`, `procedural/formations/carving/sulfur-hanging-mineral-drips`.
 
 ## Selection and shape
+
+The dimension’s `subterrainFeatures` entry places and shapes this room. The biome supplies its materials and decorations.
 
 | Pack | Regional slots | Biome rarity | Relative biome weight |
 |---|---|---|---|
@@ -78,12 +103,12 @@ The derivative is `minecraft:basalt_deltas`, retaining native Nether ecology inc
 Use these commands on a Minecraft 26.2 server:
 
 ```none
-/iris find biome carving/sulfur
+/iris goto cave-biome carving/sulfur
 /iris find subterrain sulfur-colonnades radius=8192 teleport=false
 /iris what biome
 /iris edit biome carving/sulfur
 ```
 
-Descend to the selected cave volume if the locator leaves the player above it. Inspect both the galleries and hollows; the latter have fewer floor spikes and more pool attempts.
+On Bukkit, `goto cave-biome` looks for a safe floor inside the cave. Use `/iris what biome` to confirm the biome at your feet.
 
 For the general placement and ecology contracts, see [15 - Caves & Carving](/iris/15-caves-carving), [16 - Surfaces, Decorators, Deposits](/iris/16-surfaces-decorators-deposits), and [23b - Entities & Spawners](/iris/23b-entities-spawners).

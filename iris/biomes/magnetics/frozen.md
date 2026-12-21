@@ -2,7 +2,7 @@
 title: "Biome Atlas — Magnetics Frozen"
 description: "Iris biome atlas entry for magnetics/frozen in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-20T21:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -10,6 +10,13 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `magnetics/frozen` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld uses blackstone and crying obsidian for these forms.
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Overworld** · `magnetics/frozen` uses `procedural/formations/frozen/glacial-crooked-spire-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-shard-fan-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-spiral-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-overhang-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-drift`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
+- **Underworld** · `magnetics/frozen` uses `procedural/formations/frozen/glacial-crooked-spire`, `procedural/formations/frozen/glacial-shard-fan`, `procedural/formations/frozen/glacial-spiral`, `procedural/formations/frozen/glacial-overhang`, `procedural/formations/frozen/glacial-drift`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
 
 ## Selection and weighting
 

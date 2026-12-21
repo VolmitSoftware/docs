@@ -2,7 +2,7 @@
 title: "Estranged Biomes"
 description: "Navigation for the built-in estranged biomes across Overworld and Underworld"
 published: true
-date: 2026-10-26T18:35:44.000Z
+date: 2026-12-20T21:00:00.000Z
 tags: "iris, biomes, overworld, underworld, estranged"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,9 +11,15 @@ Unusual woodland, wetland, and sculptural land biomes selected by the Estranged 
 
 This family has **1 child-only reachable variant**, Emberbark Poplar Grove, documented with [Emberbark Woods](/iris/biomes/estranged/emberbark-woods#emberbark-poplar-grove).
 
-Estranged cave decoration includes Frostspar with three to five tapered shards, each five to nine blocks long, on continuous organic supports. Overworld uses solid quartz and calcite. Underworld retains its separate base and crying-obsidian tips.
+The Estranged region adds Frostspar in caves through `procedural/crystals/regions/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack and can add crying obsidian at the tips.
 
 River, pond, and lake beds use the dimension hydrology palettes. Overworld beds mix gravel, sand, clay, and coarse dirt, with seagrass, tall seagrass, and short kelp in suitable water depths. Underworld uses blackstone, basalt, netherrack, and soul soil beneath lava, without aquatic plants. See [water beds and plants](/iris/biomes/overworld#water-beds-and-plants) for the configurable chances and kelp heights.
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Both packs** · `estranged` uses `procedural/ruins/regions/ruined-pillar`, `procedural/ruins/regions/ruined-wall`, `procedural/formations/regions/obelisk-spire`, `procedural/formations/regions/boulder`, `procedural/crystals/regions/amethyst-cluster`, `procedural/crystals/regions/frostspar`.
 
 ## Direct roots
 

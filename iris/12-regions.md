@@ -2,7 +2,7 @@
 title: "Regions"
 description: "Iris documentation: Regions"
 published: true
-date: 2026-12-10T12:00:00.000Z
+date: 2026-12-21T00:55:00.404Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -19,9 +19,22 @@ Region zooms multiply the dimension zooms. For example, `landBiomeZoom: 3.5` mak
 
 ### Rarity and list order
 
-`rarity` controls relative frequency: a candidate with `rarity: 2` has half the selection weight of one with `rarity: 1`; `rarity: 10` has a tenth. Region rarity is capped at `128`, and biome rarity at `512`. These ratios do not guarantee an exact percentage of the map.
+In a list made entirely of keys, `rarity` controls relative frequency. For example, a candidate with `rarity: 2` has half the selection weight of one with `rarity: 1`; `rarity: 10` has a tenth. Region rarity is capped at `128`, and biome rarity at `512`. These ratios do not guarantee an exact percentage of the map.
 
 Array order affects adjacency. Nearby entries tend to become neighbors in the world, so reordering a list can change biome borders. Distribution also depends on the dimension's `regionStyle` and `regionZoom`. Use `/iris studio regions` to measure each region's share of a sample area.
+
+To give a biome a different share in each pool, edit the corresponding lists in the region file. Each list with at least one object uses weights for the whole list. Plain keys and objects without a weight each count as one. Choose whole numbers from 1 to 1,000. The weights of entries available on the server determine their shares.
+
+```json
+{
+  "landBiomes": ["plains", { "biome": "forest", "weight": 3 }],
+  "seaBiomes": ["ocean"],
+  "shoreBiomes": [{ "biome": "plains", "weight": 2 }, "beach"],
+  "caveBiomes": ["drip", { "biome": "moss", "weight": 4 }]
+}
+```
+
+With these biome files installed, `plains` gets a quarter of the land range and two thirds of the shore range. The cave pool gives `moss` four fifths of its range. This does not change where caves carve. Each list can still select a [child variant](/iris/13-biomes#children) where applicable.
 
 ### The shore band
 
@@ -160,16 +173,16 @@ For steep coastlines, set `shoreMinimumWidth` or adjust the terrain slope in the
 |-------|------|---------|--------------|
 | `name` | string | `"A Region"` | Display name shown by `/iris what region` and the studio map. Renaming can change the shore-height pattern. Required, minimum 2 characters. |
 | `rarity` | int 1-128 | `1` | Controls relative selection weight. `2` gives half the weight of `1`; `8` gives an eighth. Raise it for a region you want as an occasional surprise. Leave it at `1` for the backbone of the world. |
-| `color` | string | `null` | Hex color (`#9BEE61`) used by the studio map and `/iris studio map`. Set it when you are visually debugging region distribution. Without it Iris derives a color from the land biomes vanilla derivatives. |
+| `color` | string | `null` | Hex color (`#9BEE61`) used by the Regions view in `/iris studio ui`. Set it when you are visually debugging region distribution. Without it Iris derives a color from the land biomes vanilla derivatives. |
 
 ### Biome lists
 
 | Field | Type | Required | What it does |
 |-------|------|----------|--------------|
-| `landBiomes` | string[] | Yes | Candidates for columns whose height ends up above the shore band. This is the list that defines the character of the region. |
-| `seaBiomes` | string[] | No | Candidates for columns below the water line. When empty, those columns keep their land biome. See [Land-only dimensions](#land-only-dimensions). |
-| `shoreBiomes` | string[] | No | Candidates for the vertical band around the water line. Usually beaches and stony shores. Land biomes with a negative summed generator `min` never take a shore biome; see [Land biomes below the water line](#land-biomes-below-the-water-line). |
-| `caveBiomes` | string[] | No | Candidates for the biome used underground for layers, decorators and cave-anchored structures. Omitted or empty lists use the surface biome for biome queries and saved generation history, unless a dimension carving band selects another biome. |
+| `landBiomes` | keys or weighted biomes | Yes | Candidates for columns whose height ends up above the shore band. This is the list that defines the character of the region. |
+| `seaBiomes` | keys or weighted biomes | No | Candidates for columns below the water line. When empty, those columns keep their land biome. See [Land-only dimensions](#land-only-dimensions). |
+| `shoreBiomes` | keys or weighted biomes | No | Candidates for the vertical band around the water line. Usually beaches and stony shores. Land biomes with a negative summed generator `min` never take a shore biome; see [Land biomes below the water line](#land-biomes-below-the-water-line). |
+| `caveBiomes` | keys or weighted biomes | No | Candidates for the biome used underground for layers, decorators and cave-anchored structures. Omitted or empty lists use the surface biome for biome queries and saved generation history, unless a dimension carving band selects another biome. |
 
 Packs without caves, including superflat packs, can omit `caveBiomes`. This fallback does not enable cave generation or add entries to the cave decoration and structure pools.
 
@@ -223,6 +236,8 @@ Everything here applies anywhere this region is selected, on top of what the bio
 | `deposits` | deposit array | empty | Blob-style deposits added on top of the dimension deposits. Use for regional stone variants and ore pockets. |
 | `depositVariants` | deposit-variant array | empty | Remaps deposit blocks inside a Y band. Evaluated after the biome variants and before the dimension. First matching rule in this tier wins. |
 | `ores` | noise-ore array | empty | Vein-style ores. Use `generateSurface` to choose surface or underground placement. |
+| `caves` | string list | empty | One named noise profile and any number of [tunnel and cavern designs](/iris/15-caves-carving). |
+| `caveMode` | enum | `ADD` | Use `ADD`, `REPLACE` or `DISABLE` for inherited shapes. Noise selection is independent. |
 | `caveProfile` | cave profile | default profile | Cave density, thresholds and surface behavior for this region. Biome profiles override this. See [15 - Caves & Carving](/iris/15-caves-carving). |
 | `hydrologyPolicy` | hydrology policy or null | inherit | Adjusts the dimension hydrology policy for this region. See "Hydrology policy" above. |
 
@@ -244,7 +259,7 @@ Path in the bundled pack: `packs/overworld/regions/temperate.json`.
 | `landBiomeZoom` / `seaBiomeZoom` | `3.5` / `6` | Oceans stay recognisable across long swims. |
 | `shoreBiomeZoom` / `caveBiomeZoom` | `0.15` / `3.3` | Beaches change type often. Caves keep one character for a while. |
 | `shoreHeightMin` / `Max` / `Zoom` | `1` / `5.2` / `1.14` | Noticeably wide beaches with rapidly varying width. |
-| `deposits`, `loot`, `caveProfile` | present | Iron/coal bands, `FALLBACK` loot mode, an enabled cave profile. |
+| `deposits`, `loot`, `caves` | present | Iron/coal bands, `FALLBACK` loot mode, an enabled cave profile. |
 
 The file sets no `objects`, `structures`, `ores`, `entitySpawners` or `effects`. All of that lives on the biomes.
 

@@ -724,20 +724,6 @@
     "group": "Plugins",
     "sections": [
       {
-        "title": "At a glance",
-        "groups": [
-          {
-            "title": "",
-            "links": [
-              {
-                "title": "Getting Started",
-                "href": "/gloss/01-getting-started"
-              }
-            ]
-          }
-        ]
-      },
-      {
         "title": "Start here",
         "groups": [
           {
@@ -746,6 +732,10 @@
               {
                 "title": "Velocity Proxy",
                 "href": "/gloss/27-velocity"
+              },
+              {
+                "title": "Getting Started",
+                "href": "/gloss/01-getting-started"
               },
               {
                 "title": "Configuration",

@@ -2,7 +2,7 @@
 title: "Installation & Platforms"
 description: "Iris documentation: Installation & Platforms"
 published: true
-date: 2026-12-16T00:00:00.000Z
+date: 2026-12-21T00:53:31.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -20,17 +20,17 @@ Read this before [02 - Getting Started](/iris/02-getting-started). If Iris is al
 | Requirement | Value |
 |---|---|
 | Java | 21 for Minecraft 1.21.1 mods; 25 for 26.x |
-| Minecraft (plugin) | 26.1.2, 26.2, 26.3 and 26.4; one plugin jar supports all four. Folia has no 26.4 build yet; the same jar covers it once one exists |
-| Minecraft (mod) | 1.21.1, 26.1.2, 26.2, 26.3 and 26.4; separate jars for each game version and loader |
-| Fabric Loader | 0.20.1+. The 26.4 jar uses Fabric API 0.169.3+26.4 |
-| Forge | 52.x for 1.21.1; 64.x for 26.1.2; 65.x for 26.2; 66.x for 26.3; 67.x for 26.4 (built against 26.4-67.0.0) |
-| NeoForge | 21.1.x for 1.21.1; 26.1.2.x for 26.1.2; 26.2.0.x for 26.2; 26.3.0.65-beta or newer for 26.3; 26.4.0.4-beta or newer for 26.4 |
+| Minecraft (plugin) | 26.1.2, 26.2, 26.3 and 26.4.1; one plugin jar supports all four. Use Folia through 26.3 |
+| Minecraft (mod) | 1.21.1, 26.1.2, 26.2, 26.3 and 26.4.1; separate jars for each game version and loader |
+| Fabric Loader | 0.20.1+. The 26.4.1 jar uses Fabric API 0.170.0+26.4.1 |
+| Forge | 52.x for 1.21.1; 64.x for 26.1.2; 65.x for 26.2; 66.x for 26.3; 68.x for 26.4.1 (built against 26.4.1-68.0.1) |
+| NeoForge | 21.1.x for 1.21.1; 26.1.2.x for 26.1.2; 26.2.0.x for 26.2; 26.3.0.65-beta or newer for 26.3; 26.4.1.4-beta or newer for 26.4.1 |
 | Network | Outbound HTTP or HTTPS for pack downloads, external datapack downloads and fresh Bukkit library and native noise downloads. Retain `plugins/Iris/cache/libraries/`, `plugins/Iris/cache/natives/` and the server's `libraries/` folder for offline restarts; upgrades may require new downloads. Mod jars include their required libraries and native noise kernels |
 
 Before you replace an existing installation:
 
 1. Run `java -version` **on the server**. Confirm the server process uses Java 21 for 1.21.1 or Java 25 for 26.x.
-2. Match the jar label to the platform and Minecraft version you run. For example, `Iris v4.3.3 [CraftBukkit] 26.1.2-26.4.jar` supports the four listed plugin versions. Each mod jar names its loader, Minecraft version and loader version, such as `Iris v4.3.3 [Fabric] 26.2+0.20.1.jar`, `Iris v4.3.3 [Forge] 26.1.2+64.1.5.jar` or `Iris v4.3.3 [NeoForge] 26.2+26.2.0.95.jar`.
+2. Match the jar label to the platform and Minecraft version you run. For example, `Iris v<version> [CraftBukkit] 26.1.2-26.4.1.jar` supports the four listed plugin versions. Each mod jar names its loader, Minecraft version and loader version, such as `Iris v<version> [Fabric] 26.2+0.20.1.jar`, `Iris v<version> [Forge] 26.1.2+64.1.5.jar` or `Iris v<version> [NeoForge] 26.2+26.2.0.95.jar`.
 3. Stop the server cleanly.
 4. Back up the Iris jar/mod, the Iris data directory, and every Iris world you intend to keep.
 
@@ -42,7 +42,9 @@ For a local source build, run `./gradlew buildAll` from the Iris repository. It 
 
 After registering the source workspace in Multiplexor, use `projects build iris --all-targets` to build the targets in separate source copies, or select one with `projects build iris --target fabric-26.3`. These builds identify the captured sources as `source-<SHA-256>` in the startup build stamp. Export and server delivery use explicit named destinations and a preview. See [Project builds](/servermultiplexor/13-project-builds).
 
-## Plugin install (Paper / Purpur / Leaf / Canvas / Folia / Spigot)
+## Plugin install (Paper / Purpur / Leaf / Canvas / Folia / Spigot / CraftBukkit)
+
+On CraftBukkit, check the Minecraft version printed by `version` in the server console. Iris 4.3.9 requires an exact match with one of the four plugin versions listed above. Use the 26.4.1 build for Minecraft 26.4.1.
 
 Install the selected CraftBukkit distribution jar as the only Iris plugin jar. Each build automatically selects the smaller ordinary or XZ package, with the native adapters included in either format. With XZ, startup verifies and extracts the bundled runtime into `plugins/Iris/cache/runtime/`, which must be writable. Later starts reuse the verified cache. Other required libraries and packs can still need network access.
 
@@ -67,7 +69,7 @@ Create a world with [02 - Getting Started](/iris/02-getting-started).
 
 Players cannot join until startup validation completes. Complete the required console prompts and restart before creating worlds or opening Studio. Danger Mode blocks player login and Iris world and Studio operations until you correct the reported issue and fully restart.
 
-Changed external datapacks may cause Iris to restart the server during startup. On plain Spigot, Iris stops instead; start the server again. A pack with blocking validation errors cannot be opened, while other valid packs remain available.
+Changed external datapacks may cause Iris to restart the server during startup. On plain Spigot or CraftBukkit, start the server again when Iris requests a restart. A pack with blocking validation errors cannot be opened, while other valid packs remain available.
 
 ### Java agent option
 
@@ -126,7 +128,7 @@ Download a stable mod release from [Iris releases](https://github.com/VolmitSoft
 
 ### Youer
 
-Youer is a NeoForge hybrid. Install the NeoForge-labeled Iris jar in `mods/`; do not install the CraftBukkit-labeled jar in `plugins/`. Match the Iris jar to Youer’s Minecraft version: 1.21.1, 26.1.2, 26.2, 26.3 or 26.4.
+Youer is a NeoForge hybrid. Install the NeoForge-labeled Iris jar in `mods/`; do not install the CraftBukkit-labeled jar in `plugins/`. Match the Iris jar to Youer’s Minecraft version: 1.21.1, 26.1.2, 26.2, 26.3 or 26.4.1.
 
 Validate the installed packs:
 

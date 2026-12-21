@@ -2,13 +2,19 @@
 title: "Ocean Warm — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for ocean/warm"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-20T21:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
 `ocean/warm` is a direct sea root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Both packs** · `ocean/warm` uses `procedural/coral/ocean/reef-branch`, `procedural/coral/ocean/reef-brain`, `procedural/coral/ocean/reef-fan`.
 
 ## Selection role and weight
 

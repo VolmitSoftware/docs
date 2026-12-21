@@ -2,7 +2,7 @@
 title: "Localization"
 description: "Iris documentation: Localization"
 published: true
-date: 2026-11-01T00:00:00.000Z
+date: 2026-12-20T17:03:13.748Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -29,6 +29,10 @@ base = "de_DE"
 ```
 
 A `base` locale can name its own `base`, up to four levels. Without a `name`, the picker shows the standard locale name, or the file name for a custom language. On Bukkit, `/iris debug dump` reports the selected language, the repository source, the stored revision, and the last check time and error.
+
+## Pack reports on Bukkit
+
+In the `[iris.runtime]` section, use `report_info`, `report_warning` and `report_error` for the severity labels in chat and the console. The `pack_counts` message uses `{pack}`, `{errors}` and `{warnings}`. Keep all three placeholders in the translation. The headings for `/iris debug info` use `report_build` and `report_system`.
 
 ## Client language assets
 

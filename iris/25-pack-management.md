@@ -2,7 +2,7 @@
 title: "Pack Management"
 description: "Iris documentation: Pack Management"
 published: true
-date: 2026-11-02T23:45:00.000Z
+date: 2026-12-21T01:13:32.481Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -16,6 +16,8 @@ Keep these three copies separate:
 - **The authoring copy**, at `packs/<key>/`. What Studio edits and what `/iris create` copies from.
 - **Generation snapshots**, at `<world>/iris/generation/epochs/<epoch>/pack/`. Immutable. Ordinary Bukkit Studio picks up authoring edits automatically; a production world needs an explicit update.
 - **The export**, at `exports/<key>.iris`. A ZIP containing the dimension and its required resources, for distribution.
+
+For generation snapshots, `<world>` is the dimension directory. For example, a CraftBukkit world named `world_iris_moon` with the key `iris:moon` stores its snapshots under `world_iris_moon/dimensions/iris/moon/iris/generation/`. Back up the whole world folder to keep the dimension, its history and the level data together.
 
 Validate the authoring pack before creating or updating a world. Editing that pack does not update an existing production world automatically.
 
@@ -42,6 +44,8 @@ Run this after the pack works in Studio and before you create or update a produc
 ```
 
 `validate` re-runs every check and publishes the result only while the pack contents and validation context still match. Download replacement, cleanup, and restore invalidate earlier validation; edits that preserve file timestamps still require current validation. `status` prints the last published result, which can be stale after an edit. Continue only when the pack reports loadable with zero blocking errors. Warnings are informational, but read them — unresolved content keys become blocking the moment strict content mode is on. If the console names content unavailable on this Minecraft version, run `/iris pack compat` and decide whether to accept the loss or declare a fallback before you release.
+
+For unknown JSON fields, check the file, line and suggested spelling. Iris groups repeated reads of the same field across pack copies. A compatibility report groups affected resources by registry and key. Use `/iris pack compat pack=overworld` on Bukkit or `/iris pack compat overworld` on modded servers for the full list. In chat, select a suggested command to review it before sending.
 
 **3. Preview cleanup without writing anything.**
 
@@ -179,6 +183,7 @@ Omitting the pack validates every visible pack and reports how many are broken. 
 |-------|---------------------|
 | Pack folder missing, `dimensions/` missing, or no dimension JSON in it | Blocking, stops the rest of validation |
 | Dimension JSON integrity | As emitted |
+| Enabled `subterrainFeatures` in an active dimension, including duplicate IDs, spacing, size and world Y bounds | Blocking during live content validation. [Tectonic faults](/iris/15b-subterrain-features) require a length of at least 200 blocks. |
 | Biome `terrain3D` profiles and `snippet/terrain-3d/` files: unknown fields, wrong types, out-of-range numbers, unknown noise styles, nesting past 32 levels, snippet references that escape the pack | Blocking. See [47 - Volumetric Terrain](/iris/47-volumetric-terrain) |
 | Loot graph: every referenced loot table resolves | Blocking |
 | Hydrology (`hydrology` and `hydrologyPolicy`): keys the settings do not define, at any depth, named by full JSON path | Advisory. See [36 - Hydrology](/iris/36-rivers#validation) |
@@ -234,6 +239,10 @@ It reads the published validation report and does not reload the pack, so it is 
 | Accept the loss | The gate is not an error state. A pack that loses a cave biome on an older version still generates everything else |
 
 A fallback that is itself missing on the running server counts as missing and is reported.
+
+## Check a resource before changing it
+
+In [Desktop Studio](/iris/10-studio-vscode-schemas), use **Inspect → Pack references** to look up a file by folder and key. The list follows declared pack resource fields, including weighted entries and references to snippets. Follow a snippet’s users to see which biomes share it. Scripts, dynamically constructed names and external assets may have additional consumers. An empty list alone cannot establish that a file is safe to delete.
 
 ## Cleanup (unused resources)
 
@@ -302,7 +311,7 @@ Iris validates and stages the selected pack, then asks for a restart. The runnin
 
 Updates must preserve the world seed, physical heights, environment, dimension type, and coordinate scale. Generation mode, fluid baseline, terrain content, and upper-terrain settings can change within that layout. New custom registry definitions can require a server restart.
 
-Selecting an older pack affects future terrain. **It does not undo saved blocks or recreate existing entities.** Keep the complete `iris/generation` directory: existing chunks use their historical biome definitions for inspection, ambient spawns, and effects.
+Selecting an older pack affects future terrain. **It does not undo saved blocks or recreate existing entities.** Keep the complete `iris/generation` directory. Existing chunks use their historical biome definitions for inspection, ambient spawns and effects. To rebuild a selected area with the active pack, see [Regenerate nearby chunks](/iris/10-studio-vscode-schemas#regenerate-nearby-chunks). This replaces builds and removes non-player entities in the affected chunks.
 
 Ordinary Bukkit Studio applies compatible authoring edits while the world is open, without a production update command. See [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas).
 

@@ -2,7 +2,7 @@
 title: "Worlds & Lifecycle"
 description: "Iris documentation: Worlds & Lifecycle"
 published: true
-date: 2026-10-31T00:00:00.000Z
+date: 2026-12-21T00:53:31.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -125,7 +125,7 @@ Iris ignores saved pack fields that the running build does not read. It logs one
 | Paper-family Iris world | `<levelRoot>/dimensions/iris/<name>/` |
 | Spigot Iris world | `<world-container>/<level-name>_iris_<name>/dimensions/iris/<name>/` |
 | Saved world packs | `<dimensionRoot>/iris/generation/epochs/<epoch>/pack/` |
-| Bukkit world registration | `<level-root>/iris/worlds.json`, plus the `world-generators` section of `config/paper-global.yml` on Paper 26.4 or the `worlds` section of `bukkit.yml` on Spigot and Paper 26.3 or older |
+| Bukkit world registration | `<level-root>/iris/worlds.json`, plus the `world-generators` section of `config/paper-global.yml` on Paper 26.4.1 or the `worlds` section of `bukkit.yml` on Spigot and Paper 26.3 or older |
 | Modded world registration | `<world-root>/iris/iris-dimensions.json` |
 | Modded staged and applied replacements | `<world-root>/data/irisworldgen/dimension-replacements.json` |
 
@@ -142,7 +142,7 @@ Iris never hands an Iris world to another generator. If a world's saved history,
 | Iris fails to enable while Iris worlds exist | Iris stays enabled but locked. Iris worlds are refused and logins are denied until the cause is fixed |
 | An Iris dimension on Fabric, Forge, or NeoForge | The dimension is not loaded. If it is the primary world, logins are refused. Operators see the refusal when they join |
 
-A world generator entry naming `Iris` for a world that has no Iris storage also stops startup. On Paper 26.4 that entry is `world-generators.<world name>.generator` in `config/paper-global.yml`; on Spigot and Paper 26.3 or older it is `worlds.<world name>.generator` in `bukkit.yml`. To turn an existing vanilla world into an Iris world, remove that entry, start the server, and use `/iris replace`. If the refused start left an empty `level.dat` behind, the error says to delete it first.
+A world generator entry naming `Iris` for a world that has no Iris storage also stops startup. On Paper 26.4.1 that entry is `world-generators.<world name>.generator` in `config/paper-global.yml`; on Spigot and Paper 26.3 or older it is `worlds.<world name>.generator` in `bukkit.yml`. To turn an existing vanilla world into an Iris world, remove that entry, start the server, and use `/iris replace`. If the refused start left an empty `level.dat` behind, the error says to delete it first.
 
 Saved biome definitions are re-rendered for the running Minecraft version on every start, so Iris and Minecraft updates do not invalidate existing worlds.
 

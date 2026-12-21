@@ -2,7 +2,7 @@
 title: "Shaped Portals: Installation and configuration"
 description: "Install the plugin, use the in-game editor, find every setting, and uninstall"
 published: true
-date: 2026-11-01T00:00:00.000Z
+date: 2026-12-21T00:53:31.000Z
 tags: "shapedportals, installation, configuration, hot-reload"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -31,7 +31,7 @@ Install one ShapedPortals distribution jar. The build selects the smaller ordina
 4. Run `/sp status`, then `/sp config` in-game to review the settings.
 5. [Build your first portal](/shapedportals/00-overview#build-your-first-portal).
 
-Shaped Portals supports Bukkit-compatible Minecraft 26.1 through 26.4 servers on Java 25. See [Compatibility](/shapedportals/03-compatibility-operations) for Java and Folia requirements.
+Shaped Portals supports Bukkit-compatible Minecraft 26.1 through 26.4.1 servers on Java 25. See [Compatibility](/shapedportals/03-compatibility-operations) for Java and Folia requirements.
 
 The first start downloads Gson, TOML, and Adventure before enabling the plugin. SlimJar relocates and caches them in `plugins/ShapedPortals/.libs/`. Keep this directory when moving the installation to an offline server.
 

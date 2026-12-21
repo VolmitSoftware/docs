@@ -2,7 +2,7 @@
 title: "Biome Atlas — Winter Forest"
 description: "Iris biome atlas entry for frozen/tundra-winter in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-20T21:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -10,6 +10,13 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `frozen/tundra-winter` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld uses soul soil and bone for these forms.
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Overworld** · `frozen/tundra-winter` uses `procedural/formations/frozen/glacial-iceberg-magical-ice-surface`, `procedural/formations/frozen/glacial-fissure-magical-ice-surface`, `procedural/formations/frozen/glacial-spiral-magical-ice-surface`, `procedural/formations/frozen/glacial-overhang-magical-ice-surface`, `procedural/formations/frozen/glacial-arch-magical-ice-surface`, `procedural/formations/frozen/glacial-crooked-spire-magical-ice-surface`, `procedural/formations/frozen/glacial-drift`, `procedural/formations/frozen/glacial-shard-fan-magical-ice-surface`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
+- **Underworld** · `frozen/tundra-winter` uses `procedural/formations/frozen/glacial-iceberg-magical-soul-surface`, `procedural/formations/frozen/glacial-fissure-magical-soul-surface`, `procedural/formations/frozen/glacial-spiral-magical-soul-surface`, `procedural/formations/frozen/glacial-overhang-magical-soul-surface`, `procedural/formations/frozen/glacial-arch-magical-soul-surface`, `procedural/formations/frozen/glacial-crooked-spire-magical-soul-surface`, `procedural/formations/frozen/glacial-drift-magical-soul-surface`, `procedural/formations/frozen/glacial-shard-fan-magical-soul-surface`, `procedural/crystals/frozen/glacial-frost-bloom-magical-soul-surface`, `procedural/crystals/frozen/glacial-frost-sprigs-magical-soul-surface`.
 
 ## Selection and weighting
 

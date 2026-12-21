@@ -2,7 +2,7 @@
 title: "Multiverse"
 description: "Iris documentation: Multiverse"
 published: true
-date: 2026-09-23T11:12:42.385Z
+date: 2026-12-21T00:53:31.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-20T00:00:00.000Z
@@ -35,7 +35,7 @@ There is no Iris equivalent of `/mv clone` for a generated world. Create a secon
 | `/mv modify` | Works for ordinary properties. Generator, seed, biome, and environment are not editable; they are fixed at creation and changing them would not migrate existing terrain |
 | `/mv unload` | Allowed. Nothing on disk is touched |
 | `/mv load` | Works. Iris performs the load and hands the world back to Multiverse |
-| `/mv remove` | Allowed. Removes the Multiverse entry only. The world generator entry in `bukkit.yml` (or `config/paper-global.yml` on Paper 26.4) stays, so the world returns on the next restart |
+| `/mv remove` | Allowed. Removes the Multiverse entry only. The world generator entry in `bukkit.yml` (or `config/paper-global.yml` on Paper 26.4.1) stays, so the world returns on the next restart |
 | `/mv delete` | **Refused.** Use `/iris remove world=<level>_iris_<key> delete=true`, which clears the folder, the world generator entry, the Iris registry entry, and the Multiverse entry in one step |
 | `/mv regen` | **Refused.** Use Iris commands for world management |
 | `/mv clone` | **Refused**, both as source and as destination |

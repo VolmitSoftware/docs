@@ -2,14 +2,20 @@
 title: "Biome Atlas — Weeping Mire"
 description: "Iris biome atlas entry for estranged/weeping-mire in Overworld and Underworld"
 published: true
-date: 2026-10-18T00:00:00.000Z
+date: 2026-12-20T21:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `estranged/weeping-mire` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
-Estranged cave decoration includes Frostspar with three to five tapered shards, each five to nine blocks long, on continuous organic supports. Overworld uses solid quartz and calcite. Underworld retains its separate base and crying-obsidian tips.
+The Estranged region adds Frostspar in caves through `procedural/crystals/regions/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack and can add crying obsidian at the tips.
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Both packs** · `estranged/weeping-mire` uses `procedural/trees/estranged/weeping-willow`.
 
 ## Selection and weighting
 
@@ -44,19 +50,19 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - `estranged/weeping-mire`: Mire pools and low banks keep their height-based terrain.
 
-Weeping willows use buttress roots with `rootDepth: 3` and `rootFlare: 2`. Both packs use these root settings with their own tree materials.
+The named tree recipes use `heartwood` for ground contact and `crown` for foliage. Roots can extend up to three blocks to meet the terrain.
 
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:swamp`; native-structure derivative `minecraft:swamp`; custom identities `estranged_weeping`.
 - **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:mud`, `minecraft:coarse_dirt`; 2-3 block(s): `minecraft:dirt`, `minecraft:mud`. Wall palette: `minecraft:stone`, `minecraft:mossy_cobblestone`.
-- **Content:** 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:fern`, `minecraft:brown_mushroom`. Procedural content: 1 trees (weeping-willow).
+- **Content:** 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:fern`, `minecraft:brown_mushroom`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_estranged_weeping_mire_fdd3cf39`.
 - **Surface:** 1 block(s): `minecraft:warped_nylium`, `minecraft:netherrack`; 2-3 block(s): `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:blackstone`.
-- **Content:** 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:warped_fungus`. Procedural content: 1 trees (weeping-willow).
+- **Content:** 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:warped_fungus`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

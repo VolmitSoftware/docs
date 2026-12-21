@@ -2,7 +2,7 @@
 title: "Sculk Cathedral - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sculk-cathedral"
 published: true
-date: 2026-10-12T01:13:58.426Z
+date: 2026-12-21T00:52:24.458Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -10,7 +10,15 @@ dateCreated: 2026-10-04T12:29:38.588Z
 
 `carving/sculk-cathedral` is selected through dimension `subterrainFeatures` in both built-in packs. A tall, irregular dark chamber opens around uneven stone banks. Creeping sculk, small amethyst clusters, pale mushrooms and hanging roots decorate its exposed surfaces.
 
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Both packs** · `carving/sculk-cathedral` uses `procedural/formations/carving/sculk-buried-fragments`, `procedural/fungi/carving/sculk-pale-fungi`, `procedural/crystals/carving/sculk-amethyst-clumps`, `procedural/crystals/carving/sculk-hanging-crystals`.
+
 ## Selection and shape
+
+The dimension’s `subterrainFeatures` entry places and shapes this room. The biome supplies its materials and decorations.
 
 The feature ID is `sculk-cathedrals`. Room frequency comes from its placement probability and spacing; biome rarity does not control these rooms. Both packs use the same room geometry and absolute Y band.
 
@@ -20,11 +28,11 @@ The feature ID is `sculk-cathedrals`. Room frequency comes from its placement pr
 | Absolute world Y band | `-168..-68` |
 | Placement spacing | `1280 blocks` |
 | Placement probability | `0.18` |
-| Vault height | `40 blocks` |
-| Radius | `36 blocks` |
-| Continuous pillar spacing | `0` |
-| Roof and floor formation fraction | `0` |
-| Shape variation (`shapeWarp`) | `1.0` |
+| Vault height | `42 blocks` |
+| Radius | `29 blocks` |
+| Continuous pillar spacing | `19` |
+| Roof and floor formation fraction | `0.13` |
+| Shape variation (`shapeWarp`) | `0.67` |
 
 | Treatment | Overworld | Underworld |
 |---|---|---|

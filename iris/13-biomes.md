@@ -2,7 +2,7 @@
 title: "Biomes"
 description: "Iris documentation: Biomes"
 published: true
-date: 2026-12-10T12:00:00.000Z
+date: 2026-12-20T22:57:32.374Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -45,9 +45,23 @@ Put room-specific `entitySpawners` and `customDerivitives[].spawns` on that biom
 
 ### Children
 
-`children` lets one biome dissolve into variants without adding entries to the region. At each column Iris runs a second noise pass over the parent's children **plus the parent itself**, repeating on whatever it picked, up to four hops. The chain usually ends early because re-picking the parent stops it.
+`children` lets one biome dissolve into variants without adding entries to the region. For lists containing only keys, Iris runs a second noise pass over the parent's children **plus the parent itself**, repeating on whatever it picked, up to four hops. The chain usually ends early because re-picking the parent stops it.
 
-Child weighting is not the same as list rarity. Each candidate gets `(highestRarityInTheGroup + 1) - rarity` slots:
+To control the parent share directly, use weighted children. In `biomes/forest.json`, the following list reserves three quarters of the child noise range for forest and one quarter for birch.
+
+```json
+{
+  "children": [
+    { "biome": "forest", "weight": 3 },
+    "birch"
+  ]
+}
+```
+
+Any object switches the whole list to weights. Use integers from 1 to 1,000. Plain keys and omitted weights count as one. Omit the parent to select only variants. If no entries survive compatibility filtering, Iris keeps the parent. A weighted list can name its own parent directly, but a path through another biome back to that parent fails pack validation.
+
+For lists containing only keys, each candidate gets `(highestRarityInTheGroup + 1) - rarity` slots.
+
 
 | Parent rarity | Child rarity | Parent slots | Child slots | Result |
 |---|---|---|---|---|
@@ -181,7 +195,7 @@ Raise the child `rarity` to shrink its share. Raise `childShrinkFactor` to break
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|
 | `name` | string | `"Subterranean Land"` | Display name in tooling and `/iris what biome`. Required, minimum 2 characters. It is mixed into the biome's own noise seed. If you rename it, scatter and custom-biome selection patterns shift. |
-| `rarity` | int 1-512 | `1` | Divides this biome share of its region list. `4` gives a quarter the area of a `1`. Also used, on a different scale, when this biome competes with its own children (see "Children"). |
+| `rarity` | int 1-512 | `1` | Divides this biome's share in a region list made entirely of keys. `4` gives a quarter the area of a `1`. Also used, on a different scale, when this biome competes with its own children (see "Children"). |
 | `color` | string | `null` | Hex color for the studio map. Set it when debugging biome distribution visually. |
 
 ### Minecraft derivatives
@@ -219,7 +233,7 @@ That is why a sea biome with `vanillaDerivative: "minecraft:plains"` gets no oce
 
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|
-| `children` | string[] | empty | Biome keys that portions of this biome morph into. Cycles are allowed. A column resolves at most four child hops. Do not also list these in a region. |
+| `children` | keys or weighted biomes | empty | Biome variants. Only lists made entirely of keys allow cycles through other biomes. A column resolves at most four child hops. Do not also list these in a region. |
 | `childShrinkFactor` | double | `1.5` | Scales the child selection noise. Higher means smaller child patches inside the parent. Useful range is roughly 1 to 3. |
 | `childStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS_DOUBLE` | Shape of the child patches. Cellular styles give distinct blobs. Simplex gives soft gradients. |
 | `carvingBiome` | string | `""` | Registers the referenced biome as reachable so its custom identity and spawn mappings exist. It does **not** select a cave biome at runtime. Cave pick is region `caveBiomes` or dimension `carving[]`. See [15 - Caves & Carving](/iris/15-caves-carving) |
@@ -287,6 +301,8 @@ The JSON key really is `customDerivitives`. The misspelling is baked into the en
 
 Type: `IrisBiomeCustom`, available as the `custom-biome` snippet. Iris compiles these into a datapack. F3 shows `iris:<dimensionLoadKey>/<id>`, using the authored biome ID in lowercase. For example, `id: "mist"` in the `overworld` dimension appears as `iris:overworld/mist`. When distinct definitions share an ID, additional variants use numbered namespaces such as `iris_2:overworld/mist`. These client names apply to existing and newly generated chunks after restarting the server and reconnecting. Use server registry keys, rather than the F3 label, with vanilla registry commands.
 
+To test a custom biome before restarting, see [Preview custom biomes](/iris/10-studio-vscode-schemas#preview-custom-biomes). Studio can keep an existing registered definition or use a vanilla preview for a new biome when enabled.
+
 When a biome has any custom derivative, that custom biome becomes the visible biome for the column. `derivative` / `biomeScatter` / `biomeSkyScatter` stop driving what players see. `vanillaDerivative` still drives structure eligibility and tag inheritance. With several entries, `biomeStyle` picks between them per position.
 
 | Field | Type | Default | What it does |
@@ -353,6 +369,8 @@ Custom biomes are installed by datapack compilation. A world usually has to be r
 | `effects` | `IrisEffect[]` | Per-player packet ambience. |
 | `loot` | `IrisLootReference` | Loot tables for containers generated here. |
 | `blockDrops` | `IrisBlockDrops[]` | Custom drops for blocks broken here. |
+| `caves` | string list | One named noise profile and any number of [tunnel and cavern designs](/iris/15-caves-carving). |
+| `caveMode` | enum | Use `ADD`, `REPLACE` or `DISABLE` for inherited shapes. Noise selection is independent. |
 | `caveProfile` | `IrisCaveProfile` | Overrides the region cave profile for this biome. |
 | `hydrologyPolicy` | `IrisHydrologyPolicy` or `null` | Final policy layer for rainfall, pond density, climate zones and their wetness bounds, stream and pond permissions, fluid, water plants and shore biomes. Set fields override the selected region and dimension; see [36b - Hydrology Policy](/iris/36b-river-policy). |
 

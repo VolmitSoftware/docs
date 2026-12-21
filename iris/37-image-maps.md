@@ -2,7 +2,7 @@
 title: "Image Maps"
 description: "Drive Iris generation from PNG data: the resource model, accepted source images, and the Image Map Studio workflow"
 published: true
-date: 2026-10-25T20:00:00.000Z
+date: 2026-12-21T00:48:10.950Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-24T00:00:00.000Z
@@ -115,7 +115,7 @@ Indexed palette PNGs and layouts outside this matrix are rejected rather than si
 
 The **Image maps** view in desktop Studio writes canonical PNG assets, `image-maps` resources, and dimension bindings as one project update.
 
-Use a graphical server host with `gui.useServerLaunchedGuis` enabled and an active Iris world. Run `/iris studio imagemap` (alias `imap`) or choose **Image maps** in the view list of `/iris studio map`. On Bukkit, `world=<world>` selects the Iris world explicitly. Exports use that world's active pack. For authoring, open a Studio world from the pack you want to edit. On a headless server, edit the JSON described in [Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates).
+Use a graphical server host with `gui.useServerLaunchedGuis` enabled and an active Iris world. Run `/iris studio ui` and select **Image maps**. On Bukkit, `world=<world>` selects the Iris world explicitly. Exports use that world's active pack. For authoring, open a Studio world from the pack you want to edit. On a headless server, edit the JSON described in [Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates).
 
 1. Import the PNG to a key under `images/`.
 2. Inspect its dimensions, bit depth, channels, and alpha data.
@@ -140,6 +140,12 @@ Export requires valid image maps and pack references. A failed export leaves the
 | Grayscale or alpha mask | Continuous zero-through-one weight; composed threshold and falloff are visible on the target preview |
 
 Previews show the map's effect on generation. Biome, region, and surface-block targets use the mapped value at a final mask weight of at least `0.5` and normal generation below it. Terrain-height masks blend from normal terrain at weight `0` to the mapped height at weight `1`.
+
+### Match an image to the map
+
+In **Image maps** under `/iris studio ui`, load the source PNG and preview its settings. Hover over the interpreted terrain to read world X and Z and the corresponding source pixel. Outside the original image, the readout says **outside source** even when a boundary rule supplies a value.
+
+Double-click the PNG or the interpreted terrain to pin a world block. The gold marker shows that block on both previews when it falls inside the image. Select **Locate** to see it on the biome map. The terrain readout uses the active pack, so a draft image can differ until you export and reload it. The marker follows the selected block when you change scale, origin, rotation or mirroring.
 
 ### Grid and coverage overlays
 

@@ -2,7 +2,7 @@
 title: "Water Inspection"
 description: "Find rivers, ponds, lakes, sea inlets, grottos and cave pools with /iris find river, view them in the Studio map, and validate hydrology settings"
 published: true
-date: 2026-12-17T00:00:00.000Z
+date: 2026-12-21T00:48:10.950Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -12,7 +12,7 @@ Use `/iris find river` to reach the water of an Iris world, the Studio map's **R
 ## Workflow
 
 1. Edit `hydrology` or a `hydrologyPolicy`, then run `/iris pack validate`.
-2. Open the pack in Studio and switch the map (`/iris studio map`) to **Rivers**. Zoom in to 16 blocks per pixel or closer to see the water.
+2. Open the pack in Studio and switch the map (`/iris studio ui`) to **Rivers**. Zoom in to 16 blocks per pixel or closer to see the water.
 3. Walk the water: `/iris find river pond`, `/iris find river waterfall`, `/iris find river sea_inlet`.
 
 ## Feature types
@@ -78,7 +78,9 @@ When the dimension cannot form the requested type, the command answers at once, 
 
 ## Studio map
 
-The Studio map (`/iris studio map`) has a **Rivers** view in the World group. Its legend lists what the map draws: waterfall, cascade, mouth, major river, river, stream, sea inlet, grotto, pond, lake, dam and cave pool, with the color used for each feature. Where several surface features share a pixel, the strongest one is drawn, in that order; cave pools are drawn beneath them.
+Use shaded terrain to inspect the slope where a riverbank meets the surrounding ground. The map uses fractional bank heights for shading, so a smooth slope can span several columns at the same block height.
+
+The Studio map (`/iris studio ui`) has a **Rivers** view in the World group. Its legend lists what the map draws: waterfall, cascade, mouth, major river, river, stream, sea inlet, grotto, pond, lake, dam and cave pool, with the color used for each feature. Where several surface features share a pixel, the strongest one is drawn, in that order; cave pools are drawn beneath them.
 
 - At 2 blocks per pixel or closer, the map draws the planned water of each chunk, including the dam rings of dammed ponds and sea inlets. While chunk detail is preparing, cached water plans remain visible.
 - Between 2 and 16 blocks per pixel, the map draws the channel center lines, pond outlines, lake outlines, sea inlets and grottos from the plans that are already in memory. Dam rings are not drawn at these zooms.

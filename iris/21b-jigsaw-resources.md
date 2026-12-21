@@ -2,7 +2,7 @@
 title: "Jigsaw Resources"
 description: "Iris documentation: Jigsaw Resources"
 published: true
-date: 2026-11-03T22:00:00.000Z
+date: 2026-12-21T00:53:31.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -156,6 +156,14 @@ Positions are unsigned object coordinates, so `(0,0,0)` is the object's minimum 
 | `rules.maximumPlacements` | `0`, range `0..512` | Caps how many copies appear. `0` means unbounded within the 512-piece safety cap |
 | `rules.terminal` | `false` | Marks the piece as a dead end: it can be placed on a connector but never opens new ones |
 
+## Inspect a connection
+
+Run `/iris studio ui` in an Iris world on a server with a desktop display. Choose **Inspect → Jigsaw connections** and select a piece. For example, in Overworld, choose `minecraft_pillager_outpost/piece/minecraft_pillager_outpost_base_plate`. Select the south connector to see the feature plates it can lead to.
+
+The outline shows the piece from above with north at the top. Lighter blue indicates higher blocks. Arrows show horizontal directions. **Up** and **Dn** mark vertical connections. The selected connector is orange. The list gives local X, Y and Z and the target pool.
+
+The right side shows pool entries in their authored orientation, including empty choices and fallback entries. Each entry shows its weight and chance. **Fits #2 at 90°** means that the candidate’s second connector matches after a 90-degree rotation. A physical match checks facing, name, channel and joint alignment. Themes, placement limits or collisions can still rule out the piece during assembly. Missing pieces, objects and pools appear in the inspector.
+
 ## How assembly chooses pieces
 
 Jigsaw pieces retain their authored size. The dimension's `allObjectScaleFactor` does not affect structure generation, manual structure placement, or Jigsaw Studio.
@@ -277,7 +285,7 @@ Output is written under `<Iris data>/packs/exports/`. Wait for the export's comp
 
 `output` is one direct artifact name: 1-128 characters, starting with a letter, number, `_`, or `-`, then only letters, numbers, `.`, `_`, or `-`. Whitespace, leading `.`, absolute paths, slashes, nested paths, and traversal names are rejected. `format=zip` adds `.zip` when needed. The destination is replaced atomically only when `replace=true`; an existing output is otherwise rejected.
 
-The command emits a datapack matching the running 26.2, 26.3 or 26.4 server, with template pools, compressed structure-template NBT, one jigsaw worldgen structure, and one random-spread structure set. On Minecraft 1.21.1 it uses pack format 48 and writes one maximum distance, `maxSizeChunks x 16`, for both axes, because that vanilla format cannot express separate limits; API exports on 1.21.1 must likewise pass equal horizontal and vertical maximum distances. Iris native structure generation retains separate vertical limits on 1.21.1.
+The command emits a datapack matching the running 26.2, 26.3 or 26.4.1 server, with template pools, compressed structure-template NBT, one jigsaw worldgen structure, and one random-spread structure set. On Minecraft 1.21.1 it uses pack format 48 and writes one maximum distance, `maxSizeChunks x 16`, for both axes, because that vanilla format cannot express separate limits; API exports on 1.21.1 must likewise pass equal horizontal and vertical maximum distances. Iris native structure generation retains separate vertical limits on 1.21.1.
 
 | Vanilla setting | Export default |
 |---|---|

@@ -2,7 +2,7 @@
 title: "Vanilla Passthrough"
 description: "Iris documentation: Vanilla Passthrough"
 published: true
-date: 2026-10-18T02:23:31.381Z
+date: 2026-12-20T22:57:32.376Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-20T00:00:00.000Z
@@ -30,7 +30,7 @@ Vanilla and mod worldgen run only where Iris runs them.
 |---|---|---|
 | Structures (vanilla, datapack, mod) | **On** | `importedStructures.disabled` / `disabledExact`. Re-place with `nativeStructures`. See [22](/iris/22-native-structures-datapacks) |
 | Placed features: ores, trees, plants, springs, geodes, monster rooms, lakes, snow layers | **Off** | `importedFeatures.enabled`, then `steps` / `disabledSteps` / `disabled` / `disabledExact` / `biomeRules` |
-| Carvers (caves, canyons, mod carvers) | **Never** | No pack switch. Use `caveProfile` and `carving[]` |
+| Carvers (caves, canyons, mod carvers) | **Never** | No pack switch. Use `caves`, `caveProfile` and `carving[]` |
 | Surface builders and surface rules | **Never** | Pack palettes |
 | Vanilla natural mob spawning | **On** via `vanillaDerivative`, else `derivative` | There is no deny list. Custom `spawns` merge with vanilla. Iris `entitySpawners` are a second loop |
 | Vanilla sapling growth | **On** | `treeSettings.enabled` plus object `trees[]` |
@@ -39,7 +39,7 @@ Vanilla and mod worldgen run only where Iris runs them.
 | Entity drops | Vanilla until an Iris entity `loot` is set | Entity loot **replaces** vanilla drops |
 | Block drops | Vanilla plus any `blockDrops` | `replaceVanillaDrops: true` suppresses vanilla |
 
-The bundled overworld leaves `importedFeatures` off, keeps native structures on with terrain `adjustments`, and replaces only ancient cities. It reimplements ores as Iris `deposits` and caves as `caveProfile`.
+The bundled overworld leaves `importedFeatures` off, keeps native structures on with terrain `adjustments`, and replaces only ancient cities. It reimplements ores as Iris `deposits` and caves as [named noise profiles and shapes](/iris/15-caves-carving).
 
 ## Task 1: Import selected vanilla features
 

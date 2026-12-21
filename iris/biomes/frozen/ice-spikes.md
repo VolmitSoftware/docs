@@ -2,7 +2,7 @@
 title: "Biome Atlas — Ice Spikes"
 description: "Iris biome atlas entry for frozen/ice-spikes in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-21T00:48:10.950Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -12,6 +12,17 @@ dateCreated: 2026-08-27T00:00:00.000Z
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld uses soul soil and bone for these forms.
 
 This biome uses the denser frozen pool. Crooked spires are 14 to 24 blocks tall with `chance: 0.3` and `density: 1`. Drift boulders are 3 to 5 blocks tall with `chance: 0.4` and `density: 2`. Every formation and crystal entry has a chance below one.
+
+## Underground chambers
+
+Both packs list `shapes/frozen/blue-ice` here. The [named cave](/iris/15-caves-carving) opens twisting passages and chambers with broken pillars between world Y −64 and 40. Use `/iris goto biome ice-spikes` for the surface or `/iris goto cave blue-ice` for the underground design. The carved space uses [Ice](/iris/biomes/carving/ice) while the surface keeps Ice Spikes.
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Overworld** · `frozen/ice-spikes` uses `procedural/formations/frozen/glacial-iceberg`, `procedural/formations/frozen/glacial-fissure`, `procedural/formations/frozen/glacial-spiral`, `procedural/formations/frozen/glacial-overhang`, `procedural/formations/frozen/glacial-arch`, `procedural/formations/frozen/glacial-crooked-spire`, `procedural/formations/frozen/glacial-drift`, `procedural/formations/frozen/glacial-shard-fan`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
+- **Underworld** · `frozen/ice-spikes` uses `procedural/formations/frozen/glacial-iceberg-magical-soul-spikes-biome`, `procedural/formations/frozen/glacial-fissure-magical-soul-spikes-biome`, `procedural/formations/frozen/glacial-spiral-magical-soul-spikes-biome`, `procedural/formations/frozen/glacial-overhang-magical-soul-spikes-biome`, `procedural/formations/frozen/glacial-arch-magical-soul-spikes-biome`, `procedural/formations/frozen/glacial-crooked-spire-magical-soul-spikes-biome`, `procedural/formations/frozen/glacial-drift-magical-soul-spikes-biome`, `procedural/formations/frozen/glacial-shard-fan-magical-soul-spikes-biome`, `procedural/crystals/frozen/glacial-frost-bloom-magical-soul-spikes-biome`, `procedural/crystals/frozen/glacial-frost-sprigs-magical-soul-spikes-biome`.
 
 ## Selection and weighting
 

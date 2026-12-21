@@ -2,12 +2,18 @@
 title: "Procedural Trees"
 description: "Iris documentation: Procedural Trees"
 published: true
-date: 2026-12-10T12:00:00.000Z
+date: 2026-12-20T21:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
 ---
-`IrisProceduralTree` builds trees from JSON: a trunk, a canopy, optional branches, roots and forks. Entries live in `proceduralObjects.trees` on a biome or region.
+Built-in procedural trees use [named recipes](/iris/17-procedural-objects) in `procedural/trees/`. Biomes and regions select them through `proceduralObjects.recipes`. For example, edit `procedural/trees/estranged/baobab-giant.json` to change the giant baobab in every biome that uses it.
+
+For named trees, `rootRole` identifies the wood at ground level. Downward branches create visible buttresses. Set `rootExtension` to limit how far Iris fills a gap below the base on sloping ground. Set `canopyRole` to the foliage role so the crown respects nearby trunks.
+
+## Inline trees
+
+Use `proceduralObjects.trees` on a biome or region for inline `IrisProceduralTree` definitions. The following fields apply to this format.
 
 The shared placement settings, the fields every procedural family has (`chance`, `density`, `variants`, `seed`, `mode`, `carvingSupport` and the rest), and the other five families are on [17 - Procedural Objects](/iris/17-procedural-objects). Sapling replacement is a different system, also documented there.
 
@@ -223,7 +229,7 @@ Find a biome in an Iris world:
 
 Overworld poplar blocks, red shrubs, and shelf mushrooms require Minecraft 26.3 or newer.
 
-The biome files contain placement density and chance settings under `objects` and `proceduralObjects.trees`. Edit those entries to change the mix of authored and procedural trees. Each biome includes young, mature, leaning, and forked procedural trees, plus authored living trees and deadwood.
+The biome files contain placement density and chance settings under `objects` and `proceduralObjects.recipes`. Edit those entries to change the mix of authored and procedural trees. Each biome includes young, mature, leaning, and forked procedural trees, plus authored living trees and deadwood.
 
 Authored Overworld objects use `trees/poplar/<form>-<color>`. Forms are `young`, `mature`, `leaning`, `forked`, and `broken`. Colors are `yellow`, `orange`, and `red`. Fallen trunks and stumps use `fallen-1`, `fallen-2`, `stump-1`, and `stump-2`. Underworld objects use `underworld/<palette>/trees/poplar/<basename>`, where the palette is `soul`, `wastes`, or `warped`. Color suffixes identify the matching Overworld shape, while each Nether palette supplies its own canopy color.
 

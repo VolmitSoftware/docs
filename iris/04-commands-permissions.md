@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Iris documentation: Commands & Permissions"
 published: true
-date: 2026-11-04T00:00:00.000Z
+date: 2026-12-21T00:53:31.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -96,7 +96,7 @@ An empty result means the whole pack generates on this version. Detail: [25 - Pa
 - Root: `/iris`, `/ir`, or `/irs`. See the reference tables for exact subcommand names.
 - Tab completion and help render every configurable value as its canonical `key=value`, including required values and contextual overrides. Required values also accept their bare positional form. Optional and contextual values do not. `/iris pregen start 500 true` is a parse error. Write `/iris pregen start radius=500 gui=true`.
 - A blank default means the parameter is required.
-- Names and aliases match case-insensitively.
+- Names and aliases match case-insensitively. For invalid arguments, the usage line shows parameter names and fixed choices. For example, `/iris pack cleanup pack=overworld mode=preview` accepts `preview` or `apply` for `mode`.
 - **Contextual** parameters (world, dimension, pack, location, generator, template on many nodes) default to the sender's current world or look target. Help and tab completion show which values you can override with `key=value`.
 
 ### Modded
@@ -131,7 +131,7 @@ An empty result means the whole pack generates on this version. Detail: [25 - Pa
 
 Anyone can open `/iris` help. Commands that change state require gamemaster level 2.
 
-Tree feller defaults to gamemaster level. Fabric 26.1.2, 26.2, 26.3 and 26.4 use `irisworldgen:treefeller`; Fabric 1.21.1 uses the bundled Fabric Permissions API with `irisworldgen.treefeller`. Forge and NeoForge also use `irisworldgen.treefeller`.
+Tree feller defaults to gamemaster level. Fabric 26.1.2, 26.2, 26.3 and 26.4.1 use `irisworldgen:treefeller`; Fabric 1.21.1 uses the bundled Fabric Permissions API with `irisworldgen.treefeller`. Forge and NeoForge also use `irisworldgen.treefeller`.
 
 ---
 
@@ -142,6 +142,9 @@ Use the Bukkit command names shown below.
 | Command | Aliases | Platforms | Params (Bukkit-style) | Description |
 |---------|---------|-----------|------------------------|-------------|
 | (empty) / help | | Both | `[section]` (modded) | Open help. Modded supports a section path and page number |
+| `debug info` | | **Bukkit-only** | — | Show the running jar, Iris and VolmLib revisions, changed diagnostic settings, pack results, JVM resources and planned pregeneration workers |
+| `debug dump` | | **Bukkit-only** | `[upload=true]` | Save a support report. Use `/iris debug dump upload=false` to keep it local. Requires `iris.debugdump` |
+| `metrics` | `measure` | Both | — | Show generation timings for the current Iris world. Bukkit also shows the world name and its most recent loaded chunk count |
 | `debug version` | | **Bukkit-only** | — | Print `Iris v<version>`; `/iris version` is hidden from help |
 | `version` | | **Modded-only** | — | Print Iris/platform/Minecraft version and engine count |
 | `info` | | **Modded** | `[dimension]` (substring filter) | List Iris dimensions, one row each: dimension key, pack, seed, height range, and total generated chunks. Seed only for gamemasters |
@@ -165,8 +168,8 @@ Use the Bukkit command names shown below.
 | `what` | | Both | see What | Inspect context |
 | `edit` | | Both | see Edit | Open pack JSON in the desktop editor |
 | `pregen` | `pregenerate` | Both | see Pregen | Pregeneration control |
-| `developer regen` | `dev regen`, `developer rg` | **Bukkit** | `[radius=5]`, nonnegative chunk radius | Regenerate nearby chunks in place around the player |
-| `regen` | | **Modded** | `[radius=0]`, chunk radius `0..64` | Regenerate nearby chunks in place around the player |
+| `developer regen` | `dev regen`, `developer rg` | **Bukkit** | `[radius=5]`, chunk radius `0..64` | Same operation as `studio regen` |
+| `regen` | `rg` | **Modded** | `[radius=0]`, chunk radius `0..64` | Same operation as `studio regen`. Defaults to the current chunk |
 | `object` | `o` | Both | see Object | Object tools |
 | `studio` | `std`, `s` | Both | see Studio | Studio / pack authoring |
 | `jigsaw` | `jig`, `jgs` | **Bukkit** | see Jigsaw | Planar and spatial Jigsaw Studio |
@@ -195,13 +198,29 @@ Multiple distinct slots may be staged with independent seeds before one restart.
 
 ---
 
+## Developer commands on Bukkit
+
+`/iris developer` also accepts `/iris dev`. Use `/iris developer engine-status` to inspect loaded engines and tectonic plates.
+
+| Command | Other spellings | Purpose |
+|---|---|---|
+| `engine-status` | `enginestatus` | Show engine and cache statistics, the total loaded chunks across Iris worlds and each world’s count from the same sample |
+| `pack-benchmark` | `packbenchmark` | Measure pack generation speed |
+| `gen-hash` | `genhash` | Hash generated chunks in a fixed area |
+| `golden-hash` | `goldenhash`, `gold` | Capture or verify a reference hash. Use a disposable world because this can delete the mantle |
+| `mca` | | Pass the folder containing `region` to count saved chunks. For example, use `/iris developer mca world=world/dimensions/minecraft/overworld` on Paper 26.4.1. Iris reports an error if a region index is invalid |
+
+Both hash commands use `center-x` and `center-z` in chunk coordinates. `gen-hash` also accepts `centerX` and `centerZ`.
+
 ## Find: `/iris find` (`goto`)
 
 **Origin:** player (Bukkit). **Modded:** gamemaster gate.
 
 | Command | Params | Description |
 |---------|--------|-------------|
-| `biome` | **Bukkit:** `<biome> [teleport=true]`. **Modded:** `<key>` | Find a surface, cave or authored underground biome. Teleport defaults to true on Bukkit |
+| `biome` | **Bukkit:** `<biome> [teleport=true]`. **Modded:** `<key>` | Find a surface biome. Bukkit also accepts exact underground keys for existing commands |
+| `cave` | **Bukkit** `<design> [teleport=true]` | Find an opening carved by a named tunnel, chamber or noise profile |
+| `cave-biome` | **Bukkit** `<biome> [teleport=true]` | Search underground for a cave biome or one of its children |
 | `subterrain` | **Bukkit:** `<feature-id or family> [radius=8192] [teleport=true]` | Find an occupied authored underground feature by definition ID or `tectonic_fault`, `cenote`, `lava_tube`, `travertine_terraces` |
 | `underground-biome` | **Bukkit:** `<biome> [radius=8192] [teleport=true]` | Find an occupied authored underground feature with this biome |
 | `region` | **Bukkit:** `<region> [teleport=true]`. **Modded:** `<key>` | Find an Iris region |
@@ -211,9 +230,11 @@ Multiple distinct slots may be staged with independent seeds before one restart.
 | `poi` | **Bukkit:** `<type> [teleport=true]`. **Modded:** `<type>` | Find a supported point of interest |
 | `unregistered` | — | Print structures excluded from goto completion, and the rejection reasons, to console |
 
-`goto biome` and `find biome` resolve cave and authored-room targets at their underground Y coordinate. Cave teleports load the destination and require two clear air blocks above a safe solid floor within the requested biome. Coordinate-only searches with `teleport=false` do not teleport the player.
+On Bukkit, use `/iris goto biome ice-spikes` for the surface, `/iris goto cave blue-ice` for the shape beneath it and `/iris goto cave-biome ice-caves` for the underground biome. Short keys work when unique. Use the full path from tab completion if two names match. Add `teleport=false` to print coordinates. Cave teleports check for two air blocks above a safe solid floor. The design search samples the active pack and can skip closer caves.
 
-Biome completion and parsing are scoped to the active Iris dimension's reachable biome closure. This includes the `hydrologyPolicy.shoreBiomes` that a `shoreBiomeWidth` above `0` places while hydrology is enabled, plus selected child and carving biomes; unreferenced biome files are not advertised or accepted by `find biome`/`goto biome`. `find river` searches 7,168 blocks around the player, merging the water recorded in generated chunks with the water planned for ungenerated terrain for every type but `cave_pool`, which is found in generated chunks only. Each player has one search at a time, and a new one replaces the running one. A search stops after 30 seconds and reports the nearest water found by then without teleporting. A type the dimension cannot form is answered at once with the setting that turns it off ([36c - Water Inspection](/iris/36c-river-inspection)). An unknown type is rejected with the accepted keys, and a planning failure is reported as an error rather than "not found". On Bukkit, a water teleport stays tied to the world where the search started; changing worlds cancels it. Destination chunks load asynchronously, and the success message appears only after the teleport succeeds. A rejected or failed teleport reports failure.
+Bukkit biome suggestions follow surface regions, children, image maps and active hydrology shores. Use `cave-biome` for underground suggestions.
+
+`find river` searches 7,168 blocks around the player, merging the water recorded in generated chunks with the water planned for ungenerated terrain for every type but `cave_pool`, which is found in generated chunks only. Each player has one search at a time, and a new one replaces the running one. A search stops after 30 seconds and reports the nearest water found by then without teleporting. A type the dimension cannot form is answered at once with the setting that turns it off ([36c - Water Inspection](/iris/36c-river-inspection)). An unknown type is rejected with the accepted keys, and a planning failure is reported as an error rather than "not found". On Bukkit, a water teleport stays tied to the world where the search started; changing worlds cancels it. Destination chunks load asynchronously, and the success message appears only after the teleport succeeds. A rejected or failed teleport reports failure.
 
 ---
 
@@ -226,7 +247,7 @@ Biome completion and parsing are scoped to the active Iris dimension's reachable
 | Command | Platforms | Params | Description |
 |---------|-----------|--------|-------------|
 | (empty) / `here` | **Modded** | — | Full inspect at the player position |
-| `biome` | Both | — | Saved Iris biome at the player position |
+| `biome` | Both | — | Saved Iris biome at the player position. Bukkit Studio also shows any recorded preview mapping for that biome |
 | `region` | Both | — | Saved Iris region at the player position |
 | `block` | Both | — | Target block |
 | `hand` | Both | — | Held item |
@@ -240,11 +261,13 @@ Biome and region inspection reports the definitions used when that location was 
 
 **Bukkit origin:** player. Opens pack JSON in the desktop editor. The same tree is also mounted at `/iris studio edit …` on Bukkit.
 
+Stand in the active Studio world and run `/iris edit biome`, `/iris edit region`, or `/iris edit dimension` to select the resource at your position. Iris prints the selected key even when the server has no desktop. Use `/iris edit biome biome=starter` to choose a different biome in the project.
+
 | Command | Aliases | Params | Description |
 |---------|---------|--------|-------------|
-| `biome` | `b` | **Bukkit:** `<biome>`. **Modded:** `[key]` | Open biome JSON (modded: omit the key for the current biome) |
-| `region` | `r` | **Bukkit:** `<region>`. **Modded:** `[key]` | Open region JSON |
-| `dimension` | `d` | **Bukkit:** `<dimension>`. **Modded:** — | Open dimension JSON (modded: current pack) |
+| `biome` | `b` | **Bukkit:** `[biome=<key>]`. **Modded:** `[key]` | Open biome JSON (modded: omit the key for the current biome) |
+| `region` | `r` | **Bukkit:** `[region=<key>]`. **Modded:** `[key]` | Open region JSON |
+| `dimension` | `d` | **Bukkit:** `[dimension=<key>]`. **Modded:** — | Open dimension JSON (modded: current pack) |
 
 ---
 
@@ -296,16 +319,16 @@ See [07 - Pregeneration](/iris/07-pregeneration).
 |---------|---------|-----------|--------|-------------|
 | `open` | `o` | Both | **Bukkit:** `<dimension> [seed=1337] [force=false]` (`dimension` alias `dim`, `seed` alias `s`, `force` alias `f`). **Modded:** `<pack> [seed]` | Open a temporary studio dimension. Bukkit refuses while a downloaded pack still requires a registry restart. `force=true` deliberately attempts the currently loaded registry state without installing datapacks or restarting, but never bypasses broken-pack validation. The session owner can replace an active Jigsaw Studio after it saves and finishes pending edits |
 | `close` | `x` | Both | — | Close the studio and discard the world. Bukkit requires `/iris jigsaw close` for an active Jigsaw Studio |
-| `hotload` | `refresh` | Both | — | Manually reload the open Studio pack and report completion or failure. Accepted edits apply to newly generated terrain; existing chunks retain their terrain |
+| `hotload` | `refresh` | Both | — | Read the open Studio pack again and report completion, failure or pending biome registrations. Accepted changes apply to new terrain |
+| `regen` | `rg` | Both | **Bukkit** `[radius=5]`. **Modded** `[radius]` defaults to 5. Range 0–64 chunks | Player only. Rebuild existing chunks in a square in the current Iris world. **Replaces builds and removes non-player entities**, including outside Studio |
+| `regen-stop` | | Both | — | Player only. Stop the current world's job after any write in progress. Completed changes remain |
 | `tpstudio` | `stp` | Both | — | Teleport into the open Studio |
-| `status` | | **Modded** | — | Show the open studio and pack |
+| `status` | | **Modded** | — | Show open Studio dimensions, packs and pending biome registrations |
 | `create` | `+` | Both | **Bukkit:** `[name=studio] [template]`. **Modded:** `[name] [template=example]` | Create a pack project |
 | `package` | `pkg` | **Modded** | `[pack]` | Zip and package a pack. On Bukkit this node lives under `/iris pack pkg` instead |
 | `version` | | Both | **Bukkit:** `[dimension=default]`. **Modded:** `[pack]` | Pack version |
-| `regions` | | Both | **Bukkit:** `[radius=500]`, player origin. **Modded:** `[radius]`, default 500 | Nearby region distribution |
-| `noise` | `nmap` | Both | **Bukkit:** `[generator] [seed=12345]`. **Modded:** `[generator] [seed]` | Desktop Studio on Noise; requires an active Iris world |
-| `map` | `render` | Both | **Bukkit:** contextual `world`, required. **Modded:** — | Desktop Studio on Biomes |
-| `imagemap` | `imap` | Both | **Bukkit:** contextual `world`, required. **Modded:** — | Desktop Studio on Image maps. Exports are written into that world's active pack |
+| `regions` | | Both | **Bukkit:** `[radius=500]`, player origin. **Modded:** `[radius]`, default 500 | Sample the active generator at chunk centers in a square twice the radius on each side. This includes unexplored terrain and ignores saved chunk counts. Weighted lists report weight, noise band and sampled percentage |
+| `ui` | `map`, `render` | Both | Bukkit uses the current Iris world or `world=<name>`. Modded uses the current dimension. | Open or focus the desktop Studio window for this world |
 | `vscode` | `vsc` | Both | **Bukkit:** `[dimension=default]`. **Modded:** `[pack]` | Generate and open the code workspace |
 | `update` | | Both | same pack argument as `vscode` | Regenerate the workspace only |
 | `importvanilla` | `importv`, `iv` | **Bukkit**. Stub on modded | `<dimension> [variants=3] [structures=true]` | Import vanilla trees/objects/structures into a pack |
@@ -314,7 +337,7 @@ See [07 - Pregeneration](/iris/07-pregeneration).
 | `spawn` | `summon` | **Bukkit**. Stub on modded | `<entity> <location>` (`location` is contextual) | Spawn an Iris entity |
 | `objects` | `find-objects` | **Bukkit**. Stub on modded | — | IGenData chunk report for nearby chunks |
 
-`map`, `noise` and `imagemap` open views in one desktop interface; use its view list to switch between them. These commands require a graphical server host with `gui.useServerLaunchedGuis` enabled.
+Use `/iris studio ui` or `/iris std ui` on a graphical server host with `gui.useServerLaunchedGuis` enabled. Choose maps, generators, inspectors and pregeneration in the sidebar. The direct shortcuts `noise` (`nmap`) with optional generator and seed, and `imagemap` (`imap`) open their respective views.
 
 See [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas).
 

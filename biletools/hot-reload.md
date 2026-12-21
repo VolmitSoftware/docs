@@ -2,7 +2,7 @@
 title: "BileTools: Hot Reload Behavior"
 description: "What hot-reload does, what it cannot do, and how to tell when it failed"
 published: true
-date: 2026-10-12T16:07:52.000Z
+date: 2026-12-21T00:53:31.000Z
 tags: "biletools"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -44,7 +44,7 @@ Plugins retaining static state, private threads, server-internal references, or 
 
 ## Experimental native Paper loading
 
-Native runtime loading is limited to the exact Paper 26.4 build 58 runtime. Other Paper builds, forks, Spigot, and Folia do not use this path. This is an experimental capability gate, not a compatibility guarantee for every plugin on that build.
+Native runtime loading is limited to the exact Paper 26.4.1 build 81 runtime. Other Paper builds, forks, Spigot, and Folia do not use this path. This is an experimental capability gate, not a compatibility guarantee for every plugin on that build.
 
 The plugin author opts in through `paper-plugin.yml`:
 

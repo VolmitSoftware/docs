@@ -2,7 +2,7 @@
 title: "Inscribe: Installation"
 description: "Requirements, library downloads, and plugin files"
 published: true
-date: 2026-12-17T00:00:00.000Z
+date: 2026-12-21T00:53:31.000Z
 tags: "inscribe, installation"
 editor: markdown
 dateCreated: 2026-10-08T00:00:00.000Z
@@ -13,7 +13,7 @@ Inscribe runs on Paper, Purpur, Leaf, Folia, Canvas, and Spigot. On Folia and Ca
 ## Requirements
 
 - Java 25 or newer.
-- Minecraft 26.1 through 26.4 on Spigot and Paper, and 26.1 through 26.3 on Folia.
+- Minecraft 26.1 through 26.4.1 on Spigot and Paper, and 26.1 through 26.3 on Folia.
 - Vault and an economy provider, only for money prices.
 
 ## Install

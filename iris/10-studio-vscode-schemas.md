@@ -2,12 +2,18 @@
 title: "Studio & VSCode Schemas"
 description: "Iris documentation: Studio & VSCode Schemas"
 published: true
-date: 2026-11-04T00:00:00.000Z
+date: 2026-12-21T01:13:32.481Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Studio previews a pack in a temporary world with a chosen seed. Saved pack edits apply to new chunks; existing chunks keep their terrain.
+
+## Inspect a procedural object
+
+Open the Studio map’s Procedural view and select a [named recipe](/iris/17-procedural-objects). Choose a variant to inspect its shape. A preview seed changes the preview without editing the saved recipe. Click a visible block to see the nested part path, material role and matching rule or base material. Attached blocks show the index in `decorations`. Indices start at zero.
+
+In the pack editor, `procedural/` files use the procedural schema. A placement can select the entire recipe or a numbered variant such as `procedural/trees/estranged/baobab-giant#0`.
 
 ## The edit loop
 
@@ -18,7 +24,7 @@ Prerequisites: a writable packs directory, operator access on Bukkit or gamemast
 1. **Create a project.** `/iris studio create name=tutorial`
    Writes `packs/tutorial/` with a dimension, region, biome, generator, and a `tutorial.code-workspace`. Follow any restart prompt before opening the pack.
 2. **Open it as a world.** `/iris studio open tutorial seed=1337`
-   You enter the transient world in spectator mode at its fixed generator anchor, centered on `0,0` near Y 96. A fixed seed matters because you will be comparing the same coordinates across reloads. Pack edits saved during opening are picked up after entry completes.
+   You enter the transient world in spectator mode at its fixed generator anchor, centered on `0,0` near Y 96. A fixed seed matters because you will be comparing the same coordinates across reloads. Pack edits saved during opening are picked up after entry completes. A quiet amethyst chime plays every three seconds while Studio opens. A bright bell confirms entry and a low bass cue indicates failure. Only the player who ran the command hears these sounds. Set `general.commandSounds` to `false` to mute command sounds.
 3. **Open the editor workspace.** `/iris studio vscode dimension=tutorial`
    Refreshes `<pack>/<pack>.code-workspace`, rewrites `.iris/schema/*`, and opens that workspace. Generation still completes when `studio.openVSCode` is false or the server is headless; only the desktop launch is skipped. Copy the pack folder to your machine and open the workspace file yourself.
    Type `"` inside an object in `biomes/starter.json` for field suggestions. Hover a field for its description, type, and default.
@@ -44,6 +50,8 @@ Validate your changes and inspect new chunks before using the pack in a producti
 
 ### Opening requirements
 
+On Bukkit, a pack waiting for a custom block provider shares a 120-second startup deadline with Studio. Iris revalidates the pack when the provider registers its blocks. The pending open continues if validation succeeds. After a timeout, check the provider's startup log, run `/iris pack validate pack=tutorial`, then retry `/iris studio open tutorial`. Substitute your pack and dimension names.
+
 Complete any requested server restart and resolve blocking pack-validation errors before opening Studio. On Fabric, Forge, and NeoForge, `/iris pack validate <pack>` checks the same pack folder used for world creation; revalidate after changing pack contents. Bukkit ordinary Studio accepts `force=true` when only a registry restart is pending; it does not bypass pack validation or native-integration failures.
 
 Changes to height or dimension type require closing and reopening Studio, and may require a restart. See [Hotload rules](/iris/10-studio-vscode-schemas#hotload-rules). Studio worlds are temporary: reopening after a restart creates a new world from the saved pack.
@@ -63,6 +71,7 @@ Studio settings live in `iris.json` under `studio`:
 |-----|---------|---------|
 | `openVSCode` | `true` | Allows `open`/`vscode` to launch the editor on the server machine. Set false on remote or headless hosts |
 | `blendChanges` | `true` | Blends accepted pack edits beside existing Bukkit Studio chunks. Set false to see sharp terrain cutoffs; it applies to the next accepted pack edit after settings reload or hotload. Existing transitions retain their recorded behavior, and production worlds are unaffected. Modded Studio generates direct cutoffs |
+| `previewUnregisteredBiomes` | `false` | Allows new custom biomes to use their registered vanilla derivative during Studio hotload. Applies on the next pack edit. See [Preview custom biomes](/iris/10-studio-vscode-schemas#preview-custom-biomes) |
 | `entitySpawning` | `true` | Enables Iris ambient spawning in Studio. Does not change production-world spawning settings |
 | `disableTimeAndWeather` | `true` | Freezes weather and the day cycle in studio worlds and sets noon where the runtime clock allows. Set false to let them run while authoring. Night and storm Iris spawners do not fire here until this is false or you test in a production world |
 | `autoStartDefaultStudio` | `false` | Opens a Studio world for the default pack automatically at startup |
@@ -72,17 +81,39 @@ Studio settings live in `iris.json` under `studio`:
 - Automatic pack hotload is available in ordinary Studio. Close and reopen Jigsaw Studio to apply external pack edits.
 - Run `/iris studio hotload` or `/iris studio refresh` to request a reload of the open Studio pack without another file edit. Wait for `Studio hotloaded.` before inspecting new terrain. The command reports failure if Studio is unavailable or the pack cannot reload. Bukkit targets the active Studio project from either a player or the console; modded servers target the caller's open Studio.
 - Edit the active server's authoring folder under `plugins/Iris/packs/<pack>` on Bukkit. A separate checkout or another server's pack copy is not watched. Normal editor saves, file replacements, and FTP uploads are detected; temporary files and `.iris` output are ignored.
-- Invalid edits leave the current pack active and are reported in the console. Fix the first error and save again.
-- If terrain capture rejects an update before activation, the current generation remains available. Retry the same edit after the reported operation finishes.
+- Studio groups related saves and skips unchanged contents. The manual command reads the files again even if their dates and sizes match.
+- Studio checks a copy of the edit and tries to start a generator before switching. If the check fails, the current generator keeps running. Correct the error in the authoring pack and save again. Duplicate generator warnings can appear after the switch.
+- If terrain capture rejects an update before activation, the current pack stays active. In a versioned Studio, saving a newer valid edit replaces the waiting edit. Restoring the active files clears the waiting change.
 - Height, environment, dimension key, generated dimension type, and coordinate scale cannot hotload. Close and reopen Studio after changing them. New or changed required registry definitions can require a server restart. See [11 - Dimensions](/iris/11-dimensions).
 - Existing chunks keep their terrain. On Bukkit, changes blend across `generator.generationTransitionWidthBlocks` when `studio.blendChanges` is true; inspect new chunks beyond that transition to see the edited pack. To inspect sharp cutoffs, set `studio.blendChanges` to false in `iris.json`, reload the settings or wait for settings hotload, then save a pack edit and enter adjacent new chunks. Fabric, Forge and NeoForge Studio generate direct cutoffs.
 - Dimension `allObjectScaleFactor` edits do hotload. New object placements use the accepted factor; existing objects keep their blocks, explicit placement scales still override it, and jigsaw pieces are excluded.
 
-Previously generated chunks keep their original biome names, spawns and effects. Close and reopen Studio to start a fresh temporary world from the latest pack.
+Previously generated chunks keep their original biome names, spawns and effects until you regenerate them. Close and reopen Studio to start a fresh temporary world from the latest pack.
 
-To regenerate nearby chunks in place, use `/iris developer regen radius=5` on Bukkit or `/iris regen 5` on modded servers. The radius is in chunks. Zero selects only the player’s current chunk. Regeneration replaces blocks and biomes and removes non-player entities in the selected chunks. Use it only where those contents can be discarded.
+## Preview custom biomes
 
-Regeneration retains generation-history ownership. Reopen Studio for a fresh world entirely from the latest pack.
+When you change the registered definition of an existing custom biome, Studio keeps using the definition Minecraft loaded. For example, a new tree placement can take effect while the old grass color remains visible. The restart notice names the affected biomes. Restoring the original definition removes its notice on the next accepted edit.
+
+To preview a new custom biome during a Studio session, follow these steps.
+
+1. In the existing `studio` section of `iris.json`, set `"previewUnregisteredBiomes": true`. Run `/iris reload` or wait for the settings change to take effect.
+2. Give the biome a registered `vanillaDerivative`, such as `"minecraft:badlands"`, and save the pack. Without this setting a new unregistered biome blocks the edit. A missing or invalid fallback also blocks the edit.
+3. Check the substitution in the console or run `/iris studio hotload`. For example, `overworld:ash → minecraft:badlands` means Minecraft uses the badlands definition for the preview. Inspect the layout and terrain now. Check final colors, sounds and registered spawns after restarting. On modded servers, `/iris studio status` lists pending definitions.
+4. Save the pack in the server’s authoring folder and restart the server. Iris prepares the definitions through the startup datapack and checks what Minecraft loaded. An entry stays pending if its contents are missing or different. Reopen Studio to generate fresh terrain.
+
+This setting only affects Studio. On Bukkit, `/iris what biome` can show a mapping recorded for the biome in the current chunk. Existing terrain retains its recorded biome until you deliberately regenerate it. Temporary Studio worlds are discarded when closed.
+
+## Regenerate nearby chunks
+
+**Regeneration replaces builds, changes biomes and removes non-player entities.** The command works in both temporary Studio worlds and regular Iris worlds. Back up any world you want to keep. Stand in the target chunk and wait for the pack edit to finish loading.
+
+Run `/iris studio regen radius=0` on Bukkit or `/iris studio regen 0` on Fabric, Forge or NeoForge to rebuild just that chunk. Use `/iris std rg radius=1` on Bukkit or `/iris std rg 1` on modded servers to include its eight neighbors. Radius is measured in chunks along each axis, from 0 to 64. Omitting the Studio radius selects 5, an 11 by 11 square centered on your starting chunk.
+
+Iris rebuilds existing chunks with the active pack and reports skipped chunks separately. Unexplored ground stays unexplored. In a world with generation history, each rebuilt chunk now uses the replacement pack for inspection, spawns and effects. Chunks outside the selection keep their recorded version.
+
+Only one job can run in a world at a time. To stop it, run `/iris std regen-stop` in that world. A write already underway can finish. Completed chunks stay changed and waiting chunks keep their contents. If Studio accepts a new pack during a run, Iris restarts the full original selection with the latest accepted version. Stopping also cancels this retry.
+
+The older commands still work. Bukkit `/iris developer regen` defaults to radius 5. Modded `/iris regen` defaults to radius 0.
 
 ## Commands (Bukkit)
 
@@ -93,6 +124,8 @@ Root: `/iris studio`, aliases `std` and `s`. Keyed arguments. The first column s
 | `open <dimension> [seed=1337]` | `o` | Closes any open studio and opens the pack as a studio world. Blocked unless startup datapack validation is ready and the selected pack has a loadable validation result |
 | `close` | `x` | Closes the active studio project and world |
 | `hotload` | `refresh` | Manually reloads the active Studio pack and reports the result |
+| `regen [radius=5]` | `rg` | Rebuilds existing chunks around the player with the active pack |
+| `regen-stop` | | Stops regeneration in the player's current world |
 | `create [name=studio] [template=<dimension>]` | `+` | Creates a pack under `packs/<name>` after startup validation is ready. A named template must already be installed and validate as loadable. Without one, Iris writes the starter skeleton below |
 | `vscode [dimension=default]` | `vsc` | Opens the pack's VSCode workspace, generating it if missing |
 | `update [dimension=default]` | | Refreshes the workspace and JSON schemas |
@@ -100,10 +133,8 @@ Root: `/iris studio`, aliases `std` and `s`. Keyed arguments. The first column s
 | `pkg [dimension=default] [obfuscate=false] [minify=true]` | `package` | Compiles the pack into a distributable archive |
 | `importvanilla <dimension> [variants=3] [structures=true]` | `importv`, `iv` | Captures vanilla features and structures into the pack |
 | `scoreboard` | `board`, `sidebar`, `sb` | Toggles the studio debug scoreboard. Player must be in the studio world |
-| `noise [generator=<key>] [seed=12345]` | `nmap` | Opens the desktop Studio window on Noise; requires an active Iris world |
-| `map [world=<world>]` | `render` | Opens the desktop Studio window on Biomes for an Iris world |
-| `imagemap [world=<world>]` | `imap` | Opens the same window on Image maps; exports to the world's active pack |
-| `regions [radius=500]` | | Samples region rarity over a chunk spiral. Player must be in an Iris world |
+| `ui [world=<world>]` | `map`, `render` | Open or focus Studio for the selected Iris world. Press `N` for Noise, `I` for Image maps or `F9` for Pregeneration |
+| `regions [radius=500]` | | Samples the active region generator at chunk centers around the player. Weighted lists show the weight, the share of the noise range and the sampled share. Requires an Iris world |
 | `loot [fast=false] [add=true]` | | Opens a virtual chest showing loot tables for the block under the player |
 | `spawn` | `summon` | Spawns a pack entity definition at the player |
 | `tpstudio` | `stp` | Teleports you to the fixed Studio entry anchor |
@@ -115,7 +146,7 @@ The Studio scoreboard shows the region and biome under you, including cave and f
 
 ## Commands (Modded)
 
-`/iris studio` on Fabric, Forge and NeoForge uses positional arguments. Supported: `create`/`+`, `package`/`pkg`, `version`, `regions`, `open`/`o`, `close`/`x`, `hotload`/`refresh`, `tpstudio`/`stp`, `status`, `vscode`/`vsc`, `update`, `noise`/`nmap`, `map`/`render`, `imagemap`/`imap`.
+`/iris studio` on Fabric, Forge and NeoForge uses positional arguments. Supported: `create`/`+`, `package`/`pkg`, `version`, `regions`, `open`/`o`, `close`/`x`, `hotload`/`refresh`, `regen`/`rg`, `regen-stop`, `tpstudio`/`stp`, `status`, `vscode`/`vsc`, `update`, `noise`/`nmap`, `ui`/`map`/`render`, `imagemap`/`imap`.
 
 `create` with no arguments creates a project named `studio` from the `example` template. `create <name>` uses the same template. `create <name> <template>` picks another. `open <pack> [seed]` defaults the seed to `1337`.
 
@@ -123,9 +154,11 @@ These subcommands are registered on modded but only report why they are unavaila
 
 ## Desktop Studio
 
-Run `/iris studio map` in an Iris world to open the Studio window on the server's own desktop. Enable `gui.useServerLaunchedGuis` and use a host with a graphical display. `/iris studio noise` opens the same interface on **Noise**; `/iris studio imagemap` opens **Image maps**. The aliases `render`, `nmap`, and `imap` select the same views. An active Iris world supplies the pack and generation context, including when browsing built-in noise styles.
+Run `/iris studio ui` or `/iris std ui` from an Iris world on a graphical server with `gui.useServerLaunchedGuis` enabled. Studio opens on the server desktop. Running the command again brings the window forward and keeps the active view. Each Iris world has its own window.
 
-Use the view list to switch between these groups:
+Starting pregeneration with `gui=true` selects **Generation → Pregeneration** in the same window. Switch views freely while the job runs. On the progress page, `P` pauses or resumes the job.
+
+Use the view list or these shortcuts to select a tool.
 
 | Group | Views | Selection keys |
 |-------|-------|----------------|
@@ -133,9 +166,33 @@ Use the view list to switch between these groups:
 | Biome layers | Land biomes, Sea biomes, Cave land | `6` through `8` |
 | Blocks | Palettes, Objects, Procedural | `P`, `O`, `T` |
 | Generators | Noise, Image maps | `N`, `I` |
+| Inspect | Cave explorer, Compare objects, Jigsaw connections, Pack references | `F1`, `F2`, `F4`, `F5` |
+| Generation | [Pregeneration](/iris/07-pregeneration#check-progress) | `F9` |
 | Diagnostics | Object Load, Decorator Load, Layer Load | `F6`, `F7`, `F8` |
 
 Land and Sea biomes show their respective selection fields across the map, including positions where the other terrain type occurs. **Cave land** shows the cave biome beneath each position. The Regions and Biomes inspectors can show the selected regions or biomes, their selection **Noise**, or **Both** together.
+
+### Keep a block selected
+
+Run `/iris studio ui` and right-click a point on **Biomes**. Choose **Pin this block**. A gold marker stays at those world coordinates while you pan, zoom or switch layers. The bottom row shows the active pack’s predicted ground Y, surface biome, region and cave biome. It follows the actual pack even when the Regions preview temporarily shows a different region. Player and entity markers come from the running world.
+
+Open **3D world** to center the terrain on the pin. In **Inspect → Cave explorer**, use **Use map point** to sample underneath it. **Locate** returns to the pin on Biomes and turns off player following. **Clear** removes it. You can also [pin a block from a PNG](/iris/37-image-maps#match-an-image-to-the-map).
+
+### Follow pack references
+
+Choose **Inspect → Pack references**. Filter on a folder or key such as `caves/shapes/lush/moss-pillars`. **Used by** lists files that name it. **Uses** lists the resources it names. Each row includes the JSON field and list position. Double-click a row to follow it, then choose **Back** to return.
+
+Select **Missing or unreadable** to find files needing attention. A loop shows the path back to the selected resource. Jigsaw pools can intentionally lead back to earlier pieces. Choose **Rescan** to read the current files again.
+
+### Inspect underground shapes
+
+Choose **Inspect → Cave explorer**. Set X, Y and Z in world coordinates and select **Sample**. Each sample covers a 64-block cube. **Combined carving** runs the pack’s carving stage on temporary terrain. Later decoration, blocks placed by players and the final hydrology pass are outside this preview.
+
+Select a named design such as `caves/shapes/lush/moss-pillars` to isolate its shape on the local terrain. The shape seed offset changes only that isolated shape. Zero uses its normal seed. Gold highlights rock retained by pillars. Purple indicates a request for the dimension palette. Pink indicates a pocket that failed the support check. Pockets reaching outside the available sample can fail this check.
+
+Use the slider to move through horizontal or vertical slices. Hover to read coordinates and biome keys. **3D cutaway** shows openings up to the selected height. **Turn** changes the viewing direction. **Density** shows the raw field of a selected noise profile, including enabled modules. Inline profiles are listed by the dimension, biome or region that owns them.
+
+**Compare loaded** compares openings with the recorded cavern data already in memory. Gray areas have no loaded carving record. Gold marks openings only in the sample and pink marks openings only in the loaded data. Other cave designs, hydrology or earlier versions of the pack can account for differences. This comparison never requests that an unexplored chunk be generated.
 
 ### Maps and water
 
@@ -143,17 +200,33 @@ Drag to pan and scroll to zoom. **Grid** shows chunk and region borders; **Shadi
 
 **Biomes** includes a **Water** overlay, enabled by default; press `W` to toggle it. It draws surface hydrology and recorded cave pools over the base biome colors. The inspector's **Noise** and **Both** displays show their selection values without this overlay.
 
+In the region and surface biome noise charts, **Weight** shows the list weight or inverse rarity. **Band** gives the share of the noise range assigned to that entry. **In view** measures the share of samples in the current preview. Repeated keys share one row. Pan or zoom to compare the observed shares in different areas.
+
 **Rivers** provides the water legend and draws streams, rivers, falls, ponds, lakes, dams, sea inlets, grottos and recorded cave pools at 16 blocks per pixel or closer. Previews refresh as water plans become available. Accepted pack hotloads refresh the map and its 3D terrain preview. See [36c - Water Inspection](/iris/36c-river-inspection).
 
 Resizing, panning, and zooming retain cached map coverage while additional detail loads. The map pauses rendering when you select another Studio view or minimize or hide the window. Returning to the map resumes from cached coverage.
 
 ### 3D and authoring views
 
-In **3D world**, inspect surface terrain colored by biome or region. This view shows the terrain surface without caves or placed objects. Drag to orbit, right-drag or middle-drag to pan, scroll to zoom and press `R` to reset. The same camera controls apply to 3D noise and object previews. A host without usable native graphics bindings uses software rendering.
+In **3D world**, inspect surface terrain colored by biome or region. This view shows the terrain surface without caves or placed objects. Water sits one eighth of a block below the rim so level shore blocks remain visible. Drag left or right to turn the preview in the direction of the drag. Drag vertically to tilt, right-drag or middle-drag to pan, scroll to zoom and press `R` to reset. The same camera controls apply to 3D noise and object previews. A host without usable native graphics bindings uses software rendering.
 
-**Palettes** shows biome layers and their block textures. Small decorations use recognizable previews from the front and above; switching palettes keeps the previous preview visible while the selected layer loads, then crossfades into it. **Objects** browses pack objects in 3D; **Procedural** browses generated trees, formations and other procedural placements. Select a block type to see through it, or use Page Up and Page Down to reveal interior layers. Procedural entries support seed changes, variant selection and **All variants** comparison. See [19 - Objects](/iris/19-objects).
+**Palettes**, **Objects** and **Procedural** use **VolmitAtlas** for all block previews. The desktop window runs on the server host. Open any of the three views to load the atlas automatically. Iris disables desktop windows in the singleplayer client.
+
+On the first preview, Studio requests [VolmitAtlas.zip](https://media.volmitsoftware.com/packs/iris/VolmitAtlas.zip) over HTTPS and compares the entire file with the copy bundled in VolmLib. If the request fails or the files differ, Studio uses the bundled copy. Studio keeps the atlas in memory for subsequent previews. No client installation, credentials or manual downloads are required. Studio ignores local resource packs, client files and previous texture imports. Players' resource packs are unaffected.
+
+VolmitAtlas provides original 16 × 16 artwork and simplified shapes for vanilla blocks. The preview shows a single animation frame. Blocks outside the atlas, including blocks added by mods, share a marker texture. Invisible blocks and the temporary moving piston have no visible model.
+
+**Palettes** shows biome layers and their blocks. Small decorations use recognizable previews from the front and above; switching palettes keeps the previous preview visible while the selected layer loads, then crossfades into it. **Objects** browses pack objects in 3D; **Procedural** browses generated trees, formations and other procedural placements. Select a block type to see through it, or use Page Up and Page Down to reveal interior layers. Procedural entries support seed changes, variant selection and **All variants** comparison. See [19 - Objects](/iris/19-objects).
 
 **Noise** browses pack generators and built-in noise styles. Choose a source, enter a seed and click **Apply**, then select a palette and **2D** or **3D**. The status bar reports coordinates, sampled values and render progress. **Image maps** imports PNGs, configures their interpretation, previews their effect and exports them into the active pack. See [14 - Generators, Noise & Expressions](/iris/14-generators-noise) and [37 - Image Maps](/iris/37-image-maps).
+
+### Compare objects and structure pieces
+
+Use **Inspect → Compare objects** to browse fixed and generated objects side by side. Select **Details** below a view to see dimensions and materials. On procedural objects, change the seed or variant to see which features vary. Each side has its own camera. Use the dimensions to compare sizes.
+
+**Prepare** measures the time to build the selected object's preview from its blocks. **Bake time** measures generating the set of procedural variants. In orbit views, **Draw** measures the latest frame’s drawing time and **fps** estimates the frame rate. [Object previews](/iris/19-objects#inspect-objects-on-the-desktop) explains the controls.
+
+Use **Inspect → Jigsaw connections** to check a structure's pieces, connector directions, target pools and possible rotations. See [Inspect a connection](/iris/21b-jigsaw-resources#inspect-a-connection).
 
 ### Configuration estimates
 
@@ -214,6 +287,12 @@ Object and Jigsaw Studio use flat authoring floors and the plains biome. Ordinar
 Open `<pack>/<packName>.code-workspace` in VSCode or Cursor. It enables JSON suggestions, hover descriptions and validation, and saves files when you switch focus. Iris also configures IntelliJ schemas in `<pack>/.idea/jsonSchemas.xml`.
 
 Run `/iris studio update dimension=<pack>` on Bukkit or `/iris studio update <pack>` on mod loaders to refresh the workspace. If the workspace file is invalid, Iris recreates it; custom workspace settings are lost, but pack content is preserved.
+
+## Edit a cave in Studio
+
+Open `biomes/carving/moss-pillars.json` in the Overworld workspace. Follow its `shapes/lush/moss-pillars` key to `caves/shapes/lush/moss-pillars.json`. Increase `cavern.pillars.spacing` to 32 and save. Generate fresh terrain in that biome to see the larger gaps. Editing a shared design affects every host that lists it. For an independent variant, copy the file to a new key and change just one list.
+
+The schema suggests keys in `caves` and accepts a number or a styled range for pillar thickness. See [15 - Caves and Carving](/iris/15-caves-carving).
 
 ## Schema generation
 

@@ -2,7 +2,7 @@
 title: "Integrations"
 description: "Iris documentation: Integrations"
 published: true
-date: 2026-10-18T02:23:31.381Z
+date: 2026-12-21T00:53:31.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -35,7 +35,7 @@ Use Multiverse to list, inspect, teleport to and configure Iris worlds. Use Iris
 | Operation | Behavior |
 |---|---|
 | World create or update | Iris registers the world with Multiverse itself, with generator `Iris:<pack>`, `auto-load` off, and spawn-adjust off. It re-asserts those values on every startup |
-| World remove | `/iris remove` clears the Multiverse entry along with the folder, the world generator entry in `bukkit.yml` (or `config/paper-global.yml` on Paper 26.4), and the Iris registry entry |
+| World remove | `/iris remove` clears the Multiverse entry along with the folder, the world generator entry in `bukkit.yml` (or `config/paper-global.yml` on Paper 26.4.1), and the Iris registry entry |
 | Destructive Multiverse commands | `/mv delete`, `/mv regen`, and `/mv clone` are refused with the Iris command to use instead |
 | `/mv load` | Iris performs the load and hands the world back to Multiverse |
 | Multiverse absent or disabled | Every Multiverse call is a no-op. Iris world creation and removal work normally |

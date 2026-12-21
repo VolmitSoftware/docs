@@ -2,7 +2,7 @@
 title: "Frost Vaults - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/frost-vaults"
 published: true
-date: 2026-10-12T01:13:58.426Z
+date: 2026-12-21T00:52:24.458Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -10,7 +10,29 @@ dateCreated: 2026-10-04T12:29:38.588Z
 
 `carving/frost-vaults` is selected through dimension `subterrainFeatures` in both built-in packs. Asymmetric pale chambers have uneven ice-lined roofs and banks. Layered snow, broken ice, small mineral growth and isolated thaw vegetation decorate the rock.
 
+## Named caves
+
+Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values list Overworld first and Underworld second.
+
+| Biome under `carving/` | Noise profile | Additional shapes |
+|---|---|---|
+| `frost-vaults` | `noise/shared/carving/frost-vaults` | `shapes/frozen/shard-vaults` |
+
+Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
+
+| Shape | Tunnel | Chamber | Pillars |
+|---|---|---|---|
+| `shapes/frozen/shard-vaults` | 3 × 5–7 | 32 × 27 | Variable, spacing 14 |
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Both packs** · `carving/frost-vaults` uses `procedural/formations/carving/frost-thaw-fragments`, `procedural/formations/carving/frost-short-icicles`, `procedural/fungi/carving/frost-thaw-fungi`, `procedural/crystals/carving/frost-shattered-ice`, `procedural/crystals/carving/frost-hanging-ice-splinters`.
+
 ## Selection and shape
+
+The dimension’s `subterrainFeatures` entry places and shapes this room. The biome supplies its materials and decorations.
 
 The feature ID is `frost-vaults`. Room frequency comes from its placement probability and spacing; biome rarity does not control these rooms. Both packs use the same room geometry and absolute Y band.
 
@@ -20,11 +42,11 @@ The feature ID is `frost-vaults`. Room frequency comes from its placement probab
 | Absolute world Y band | `-104..-20` |
 | Placement spacing | `1152 blocks` |
 | Placement probability | `0.2` |
-| Vault height | `36 blocks` |
-| Radius | `32 blocks` |
-| Continuous pillar spacing | `0` |
-| Roof and floor formation fraction | `0` |
-| Shape variation (`shapeWarp`) | `0.96` |
+| Vault height | `32 blocks` |
+| Radius | `23 blocks` |
+| Continuous pillar spacing | `15` |
+| Roof and floor formation fraction | `0.29` |
+| Shape variation (`shapeWarp`) | `0.72` |
 
 | Treatment | Overworld | Underworld |
 |---|---|---|

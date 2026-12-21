@@ -2,7 +2,7 @@
 title: "Lantern Grotto - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/lantern-grotto"
 published: true
-date: 2026-10-12T01:13:58.426Z
+date: 2026-12-21T00:52:24.458Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -10,7 +10,15 @@ dateCreated: 2026-10-04T12:29:38.588Z
 
 `carving/lantern-grotto` is selected through dimension `subterrainFeatures` in both built-in packs. An irregular planted chamber surrounds a shallow contained pool. Mossy banks, small mushrooms and calcite growth sit beneath leaf clusters, roots and berry vines.
 
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Both packs** · `carving/lantern-grotto` uses `procedural/formations/carving/lantern-mossy-rubble`, `procedural/fungi/carving/lantern-moss-fungi`, `procedural/fungi/carving/lantern-red-fungi`, `procedural/crystals/carving/lantern-calcite-growth`.
+
 ## Selection and shape
+
+The dimension’s `subterrainFeatures` entry places and shapes this room. The biome supplies its materials and decorations.
 
 The feature ID is `lantern-grottos`. Room frequency comes from its placement probability and spacing; biome rarity does not control these rooms. Both packs use the same room geometry and absolute Y band.
 
@@ -20,11 +28,11 @@ The feature ID is `lantern-grottos`. Room frequency comes from its placement pro
 | Absolute world Y band | `-110..-24` |
 | Placement spacing | `896 blocks` |
 | Placement probability | `0.22` |
-| Vault height | `28 blocks` |
-| Radius | `28 blocks` |
+| Vault height | `19 blocks` |
+| Radius | `21 blocks` |
 | Continuous pillar spacing | `0` |
-| Roof and floor formation fraction | `0` |
-| Shape variation (`shapeWarp`) | `0.92` |
+| Roof and floor formation fraction | `0.23` |
+| Shape variation (`shapeWarp`) | `0.95` |
 
 | Treatment | Overworld | Underworld |
 |---|---|---|

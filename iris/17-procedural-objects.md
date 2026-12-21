@@ -2,14 +2,106 @@
 title: "Procedural Objects"
 description: "Iris documentation: Procedural Objects"
 published: true
-date: 2026-12-10T12:00:00.000Z
+date: 2026-12-20T21:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Procedural objects are structures Iris builds from JSON parameters instead of loading from `.iob` files. Six families exist, all under `proceduralObjects` on a biome or a region: trees, fungi, coral, crystals, formations, ruins.
+Iris builds procedural objects from JSON. A named recipe holds the shape and materials in one file, so multiple biomes can share it and choose their own placement rules. Existing inline trees, fungi, coral, crystals, formations and ruins remain supported.
 
-Trees have their own page: [17b - Procedural Trees](/iris/17b-procedural-trees). This page covers the shared model, the other five families, and sapling overrides.
+## Make a reusable tree
+
+Start with a writable Studio pack and a surface biome that the dimension selects. Save this file as `procedural/trees/hill-oak.json`.
+
+```json
+{
+  "seed": 1337,
+  "variants": 6,
+  "rootRole": "wood",
+  "canopyRole": "crown",
+  "rootExtension": 3,
+  "materials": [
+    {"role": "wood", "block": "minecraft:oak_log"},
+    {"role": "crown", "block": "minecraft:oak_leaves"}
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": [7, 10],
+        "radius": 1,
+        "taper": [[0, 1.3], [0.4, 0.8], [1, 0.45]],
+        "lean": [2, 8]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": 5,
+            "along": {"from": 0.5, "to": 0.95},
+            "azimuth": "GOLDEN",
+            "pitch": [15, 45],
+            "part": {
+              "stem": {"length": [3, 5]},
+              "children": [
+                {"role": "crown", "mode": "FILL", "blob": {"radius": 2.4, "height": 2, "depth": 1.5}}
+              ]
+            }
+          }
+        },
+        {"role": "crown", "mode": "FILL", "blob": {"radius": 2.5}}
+      ]
+    }
+  ]
+}
+```
+
+Add this placement to the biome. If it already has a `proceduralObjects` section, append the entry to its `recipes` list.
+
+```json
+{
+  "proceduralObjects": {
+    "recipes": [
+      {"place": ["procedural/trees/hill-oak"], "chance": 0.4, "density": 2}
+    ]
+  }
+}
+```
+
+After the pack reloads, new chunks in this biome have a 40% chance of two attempts. Each oak has a tapered trunk and five limbs with overlapping leaf crowns. To use the third shape every time, change the key to `procedural/trees/hill-oak#2`. This selects the shape before placement rotation and terrain adjustment.
+
+You can also use the key in the ordinary `objects` list. For example, with `objects/trees/fallen.iob` installed, the following placement chooses between a saved model and an oak. Use one placement list for a given scatter rule to avoid two sets of attempts.
+
+```json
+{
+  "objects": [
+    {"place": ["trees/fallen", "procedural/trees/hill-oak"], "chance": 0.4, "density": 2}
+  ]
+}
+```
+
+## Named recipe fields
+
+| Field | Meaning |
+|---|---|
+| `seed`, `variants` | The seed defaults to 1337. A recipe has 1–64 shapes, six by default. Numbering starts at zero. A pin selects its original index even if another variant produced no blocks. |
+| `materials` | Give each material a unique `role` and a `block` or `palette`. A palette takes precedence. Use `bands` for the number of blocks per height band. The first matching entry in `rules` changes the material. Rules can test `face`, `height`, progress `along` a part and `chance`. |
+| `parts` | Use exactly one shape per part. A root defaults to the first material. Children inherit the parent role. Use `at` from 0 to 1 to move along a parent, or `offset` with `x`, `y`, `z` in blocks. |
+| `stem` | Set `length`, `radius`, `taper`, `lean` and `bend`. Cross sections are `ROUND`, `SQUARE`, `DIAMOND` or `HEX`. |
+| `blob` | Set `radius`, `height` above the center and `depth` below it. Positive `shell` keeps that many blocks near the surface. Use `open` for a shell without a floor. |
+| `branches` | Repeat a nested `part` along a parent. Set `count` or a per-block `chance`, an `along` interval, `pitch` in degrees and an `azimuth` layout. |
+| `cluster` | Repeat a nested `part` within a radius. Choose `RING`, `LINE`, `GOLDEN` or `RANDOM` for `layout`. Use `tilt` to spread the copies outward. |
+| `mode` | Each part can replace earlier blocks with `ADD`, use only open space with `FILL`, or cut space with `CARVE`. |
+| `decorations` | Each entry specifies a block or palette, optional roles in `on`, a `chance` and an `at` position. Use `TOP`, `BOTTOM`, `ABOVE`, `BELOW`, `SIDE`, `TIPS` or `GROUND`. Hanging strands can set `length`. Use `radius` for ground scatter. |
+| `rootRole`, `rootExtension`, `canopyRole` | For trees, use a role with blocks at or below the base for roots. They can extend 0–16 blocks down to terrain, four by default. Crown blocks yield to protected wood and structures. |
+| `sink`, `leafDecay`, `waterlogged` | Sink by a fraction of the height from 0 to 1. Leaf decay defaults on and preserves distant leaves beyond six blocks. Turning it off makes leaves persistent. Waterlogging defaults off and applies to blocks that support it in water. |
+
+A numeric shape field such as `length` accepts a constant, a range like `[7, 10]`, or a curve. In the example, `taper` multiplies the radius by 1.3 at the base, 0.8 at 40% of the length and 0.45 at the tip. The stem interpolates between those points. Use `roughness` for an uneven surface and `density` on a part to thin its blocks.
+
+Branches and clusters produce up to 256 copies per group. Nesting is limited to 24 levels and a variant can grow at most 16,384 parts. Keep attachments at scale 1. A placement that resizes the model omits its attachments. Rotated decorations need an adjacent support and an open destination. A waterloggable decoration can occupy water when waterlogging is enabled.
+
+## Inline generators
+
+The [tree reference](/iris/17b-procedural-trees) covers inline trees. The family tables below describe the inline fields. For a named recipe, set placement options on the [object placement](/iris/20-object-placement) and keep shape settings in its recipe file.
 
 ## Placement
 
@@ -27,6 +119,7 @@ Snippet key: `procedural-objects`. Valid on biomes and regions.
 
 | Field | Type | Family |
 |-------|------|--------|
+| `recipes` | `IrisObjectPlacement[]` | Named placements with their own `place`, `chance` and `density` |
 | `trees` | `IrisProceduralTree[]` | Trunk plus canopy, optionally branches, roots and forks. See [17b](/iris/17b-procedural-trees) |
 | `fungi` | `IrisFungus[]` | Stem plus cap, or sideways shelf brackets |
 | `coral` | `IrisCoral[]` | Waterlogged reef structures in five forms |
@@ -43,7 +136,7 @@ Snippet key: `procedural-objects`. Valid on biomes and regions.
 }
 ```
 
-## Shared placement fields
+## Shared inline placement fields
 
 Every family supports these placement fields. Defaults differ per family and are noted where they diverge.
 

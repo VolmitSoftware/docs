@@ -2,12 +2,19 @@
 title: "Biome Atlas — Cherry Grove"
 description: "Iris biome atlas entry for vanilla/cherry_grove in Overworld and Underworld"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-12-20T21:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `vanilla/cherry_grove` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Overworld** · `vanilla/cherry_grove` uses `procedural/formations/magnetics/glacial-needle-magical-glass-spikes-surface`, `procedural/formations/magnetics/glacial-leaning-lance-magical-glass-spikes-surface`, `procedural/formations/magnetics/glacial-shard-fan-magical-glass-spikes-surface`.
+- **Underworld** · `vanilla/cherry_grove` uses `procedural/formations/magnetics/glacial-needle-magical-glowstone-spikes-surface`, `procedural/formations/magnetics/glacial-leaning-lance-magical-glowstone-spikes-surface`, `procedural/formations/magnetics/glacial-shard-fan-magical-glowstone-spikes-surface`.
 
 ## Selection and weighting
 

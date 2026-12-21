@@ -2,7 +2,7 @@
 title: "Objects"
 description: "Iris documentation: Objects"
 published: true
-date: 2026-11-02T11:16:58.000Z
+date: 2026-12-21T00:48:10.950Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -31,11 +31,13 @@ Prerequisites: a writable pack, operator access on a Bukkit-family server, and s
 
 ## Inspect objects on the desktop
 
-On a graphical server host, open an Iris world from the pack and run `/iris studio map`. Choose **Objects** in the Studio view list, then select an object from its folder tree. The preview shows its dimensions, block count, block types and filled volume. Minecraft textures load automatically; unavailable textures use plain colors.
+On a graphical server host, open an Iris world from the pack and run `/iris studio ui`. Choose **Objects** in the Studio view list, then select an object from its folder tree. The preview shows its dimensions, block count, block types and filled volume. Studio uses [VolmitAtlas](/iris/10-studio-vscode-schemas) automatically. Its simplified models and textures can differ from what players see in game. Modded blocks share a marker texture.
 
 Drag to orbit, right-drag or middle-drag to pan, and scroll to zoom. Page Up and Page Down move the layer cut so you can inspect the interior. Click a block type in the inspector to see through it; **Show all solid** restores the complete view. `R` resets the camera.
 
 Choose **Procedural** to inspect the procedural placements declared by pack biomes and regions. Change the preview seed, step through variants with `[` and `]`, or use **All variants** (`G`) to compare them. Trying a seed changes the preview; save the desired seed in the pack to use it for generation. Accepted pack hotloads reload the object catalog and selected preview.
+
+For a side-by-side comparison, run `/iris studio ui` in an Iris world, choose **Inspect → Compare objects** and select an object on the left and a procedural entry on the right. Each camera fits its own object. Drag the divider to give either view more space. Use **Details** to compare block counts and dimensions, then change the procedural seed to compare another set of variants. The object files and recipe stay unchanged.
 
 ## 1. What an object is
 

@@ -2,15 +2,37 @@
 title: "Travertine Gardens - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/travertine-gardens"
 published: true
-date: 2026-10-12T01:13:58.426Z
+date: 2026-12-21T00:52:24.458Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
 ---
 
-`carving/travertine-gardens` is selected through dimension `subterrainFeatures` in both built-in packs. Four shallow mineral basins descend through a winding gallery with uneven roofs and curved retaining edges. Mossy banks, dripleaves, mushrooms and calcite growth surround the pools beneath hanging roots and vines.
+`carving/travertine-gardens` is selected through dimension `subterrainFeatures` in both built-in packs. Seven shallow mineral basins descend through a winding gallery with uneven roofs and curved retaining edges. Mossy banks, dripleaves, mushrooms and calcite growth surround the pools beneath hanging roots and vines.
+
+## Named caves
+
+Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values list Overworld first and Underworld second.
+
+| Biome under `carving/` | Noise profile | Additional shapes |
+|---|---|---|
+| `travertine-gardens` | `noise/shared/carving/travertine-gardens` | `shapes/stone/terraced-gardens` |
+
+Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
+
+| Shape | Tunnel | Chamber | Pillars |
+|---|---|---|---|
+| `shapes/stone/terraced-gardens` | 6–8 × 4 | 38 × 14 | Continuous, spacing 18 |
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Both packs** · `carving/travertine-gardens` uses `procedural/formations/carving/travertine-weathered-banks`, `procedural/formations/carving/travertine-short-pendants`, `procedural/fungi/carving/travertine-bank-fungi`, `procedural/fungi/carving/travertine-small-fungi`, `procedural/crystals/carving/travertine-calcite-blossoms`.
 
 ## Selection and shape
+
+The dimension’s `subterrainFeatures` entry places and shapes this room. The biome supplies its materials and decorations.
 
 The feature ID is `travertine-gardens`. Room frequency comes from its placement probability and spacing; biome rarity does not control these rooms. Both packs use the same room geometry and absolute Y band.
 
@@ -20,13 +42,13 @@ The feature ID is `travertine-gardens`. Room frequency comes from its placement 
 | Absolute world Y band | `-150..-52` |
 | Placement spacing | `1152 blocks` |
 | Placement probability | `0.2` |
-| Vault height | `30 blocks` |
-| Radius | `19 blocks` |
+| Vault height | `24 blocks` |
+| Radius | `17 blocks` |
 | Continuous pillar spacing | `0` |
-| Roof and floor formation fraction | `0` |
-| Shape variation (`shapeWarp`) | `0.9` |
-| Passage length | `112 blocks` |
-| Basin count | `4` |
+| Roof and floor formation fraction | `0.07` |
+| Shape variation (`shapeWarp`) | `0.78` |
+| Passage length | `122 blocks` |
+| Basin count | `7` |
 
 | Treatment | Overworld | Underworld |
 |---|---|---|

@@ -2,7 +2,7 @@
 title: "Frozen Biomes"
 description: "Navigation for the built-in frozen biomes across Overworld and Underworld"
 published: true
-date: 2026-10-24T00:00:00.000Z
+date: 2026-12-20T21:00:00.000Z
 tags: "iris, biomes, overworld, underworld, frozen"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -12,6 +12,13 @@ Snow, ice, spruce, frozen mountain, cold-water, and frozen-shore biomes selected
 This family has **7 child-only reachable variants**. Those variants are documented with the parent pages that reach them.
 
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld replaces ice with soul soil and bone, or blackstone and crying obsidian.
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Overworld** · `frozen/shore/beach` uses `procedural/formations/frozen/glacial-iceberg-magical-ice-surface`, `procedural/formations/frozen/glacial-fissure-magical-ice-surface`, `procedural/formations/frozen/glacial-spiral-magical-ice-surface`, `procedural/formations/frozen/glacial-overhang-magical-ice-surface`, `procedural/formations/frozen/glacial-arch-magical-ice-surface`, `procedural/formations/frozen/glacial-crooked-spire-magical-ice-surface`, `procedural/formations/frozen/glacial-drift`, `procedural/formations/frozen/glacial-shard-fan-magical-ice-surface`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
+- **Underworld** · `frozen/shore/beach` uses `procedural/formations/frozen/glacial-iceberg`, `procedural/formations/frozen/glacial-fissure`, `procedural/formations/frozen/glacial-spiral-magical-blackstone-surface`, `procedural/formations/frozen/glacial-overhang-magical-blackstone-surface`, `procedural/formations/frozen/glacial-arch`, `procedural/formations/frozen/glacial-crooked-spire`, `procedural/formations/frozen/glacial-drift`, `procedural/formations/frozen/glacial-shard-fan`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
 
 ## Direct roots
 

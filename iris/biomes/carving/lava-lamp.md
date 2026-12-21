@@ -2,7 +2,7 @@
 title: "Ochre Hollows - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/lava-lamp"
 published: true
-date: 2026-10-12T01:13:58.426Z
+date: 2026-12-21T00:52:24.458Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -10,7 +10,29 @@ dateCreated: 2026-10-04T12:29:38.588Z
 
 `carving/lava-lamp` is selected through dimension `subterrainFeatures` beneath the Hot region in both built-in packs. A narrow lava stream runs through a winding passage with uneven banks, changing widths and an irregular roof. Dripstone, mushrooms, mineral clusters and hanging growth decorate the ochre rock.
 
+## Named caves
+
+Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values list Overworld first and Underworld second.
+
+| Biome under `carving/` | Noise profile | Additional shapes |
+|---|---|---|
+| `lava-lamp` | `noise/biomes/carving/lava-lamp` | `shapes/volcanic/magma-tubes` |
+
+Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
+
+| Shape | Tunnel | Chamber | Pillars |
+|---|---|---|---|
+| `shapes/volcanic/magma-tubes` | 6–8 × 6 | 27 × 14 | — |
+
+## Procedural objects
+
+Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
+
+- **Both packs** · `carving/lava-lamp` uses `procedural/formations/carving/ochre-fallen-mineral`, `procedural/formations/carving/ochre-weathered-drips`, `procedural/fungi/carving/ochre-mineral-fungi`, `procedural/crystals/carving/ochre-mineral-flowers`.
+
 ## Selection and shape
+
+The dimension’s `subterrainFeatures` entry places and shapes this room. The biome supplies its materials and decorations.
 
 The feature ID is `lava-lamp-tubes`. Its `allowedRegions: ["hot"]` restriction selects the Hot region in both packs. Room frequency comes from its placement probability and spacing; biome rarity does not control these rooms. Both packs use the same room geometry and absolute Y band.
 
@@ -21,12 +43,12 @@ The feature ID is `lava-lamp-tubes`. Its `allowedRegions: ["hot"]` restriction s
 | Absolute world Y band | `-172..-68` |
 | Placement spacing | `1280 blocks` |
 | Placement probability | `0.2` |
-| Vault height | `29 blocks` |
-| Radius | `19 blocks` |
+| Vault height | `21 blocks` |
+| Radius | `12 blocks` |
 | Continuous pillar spacing | `0` |
-| Roof and floor formation fraction | `0` |
-| Shape variation (`shapeWarp`) | `0.94` |
-| Passage length | `152 blocks` |
+| Roof and floor formation fraction | `0.11` |
+| Shape variation (`shapeWarp`) | `0.84` |
+| Passage length | `172 blocks` |
 | Underground chimney height | `0` |
 
 | Treatment | Overworld | Underworld |

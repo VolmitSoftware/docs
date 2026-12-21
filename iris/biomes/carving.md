@@ -2,16 +2,22 @@
 title: "Carving Biomes"
 description: "Navigation for the built-in carving biomes across Overworld and Underworld"
 published: true
-date: 2026-10-24T00:00:00.000Z
+date: 2026-12-21T00:48:10.950Z
 tags: "iris, biomes, overworld, underworld, carving"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 Underground cave roots, authored rooms and the dimension-level Deep Dark carving band shared by both built-in packs.
 
-This family has **50 child-only reachable variants**. Those variants are documented with the parent pages that reach them.
+This family has **55 child variants in Overworld and 53 in Underworld**. Those variants are documented with the parent pages that reach them.
 
 Both packs disable standalone aquifers in their dimension and region cave profiles. Cave pools on the cave floors, and the rivers, ponds and lakes above the caves, are water in Overworld and lava in Underworld. Authored rooms retain their configured water or lava, including Overworld ochre hollows and sulfur chambers. Deep lava retains its separate controls.
+
+## Choose a cave design
+
+Each family lists its [named cave files](/iris/15-caves-carving). In both packs the dimension adds `shapes/passages/crossings`. Estranged, Forests, Temperate and Tundra also add `shapes/passages/foothills`. The deep dark band selects from six layouts under `shapes/deep/`.
+
+The Overworld files `carving/spider-infestation` and `carving/spider-infestation-child` each have a matching `noise/biomes/carving/` profile. The Rocky Cavebiome can select Spider Infestation and its Egg Sacs child in Overworld. In Underworld the Rocky child combines Rockfall with Web Maze.
 
 ## Direct roots
 
@@ -75,7 +81,7 @@ Both packs disable standalone aquifers in their dimension and region cave profil
 
 ## Authored room selection
 
-Nine dimension feature definitions place bounded rooms below Y=0. Their biomes own the occupied room volume; ordinary cave selectors supply the surrounding cave system. The six dedicated roots above are reached through these definitions. All nine use `shapeWarp: 0.9..1.0`, disabled continuous pillars and chimney shafts, and layered biome decoration. Small ground cover, hanging vegetation, fungi, irregular mineral clusters and local wildlife vary by room theme. Placement cells are 896–1536 blocks apart with probabilities of 0.16–0.22 per cell.
+Nine dimension feature definitions place bounded rooms below Y=0. Their biomes own the occupied room volume; ordinary cave selectors supply the surrounding cave system. The six dedicated roots above are reached through these definitions. The rooms use `shapeWarp` from 0.67 to 0.98. Pillar spacing and formation height vary by room. Small ground cover, hanging vegetation, fungi, irregular mineral clusters and local wildlife vary by room theme. Placement cells are 896–1536 blocks apart with probabilities of 0.16–0.22 per cell.
 
 | Feature ID | Biome | Geometry | Absolute world Y band | Overworld fluid | Underworld fluid |
 |---|---|---|---|---|---|
