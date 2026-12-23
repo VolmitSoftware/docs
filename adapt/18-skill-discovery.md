@@ -2,7 +2,7 @@
 title: "Skill - Discovery"
 description: "Discovery XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-23T18:15:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -10,6 +10,12 @@ dateCreated: 2026-08-09T00:00:00.000Z
 Discovery awards XP once for each new block state, item, food, recipe, enchantment, entity, player, effect, biome, dimension, and world. It also scans the targeted block, mirrors collected vanilla experience into Discovery XP, pays for entering new chunks and for opening untouched loot chests, barrels, and minecart chests, and pays for completing advancements from vanilla, datapacks, or other mods: `advancementTaskXP`, `advancementGoalXP`, or `advancementChallengeXP` by frame. Adapt's own advancements, recipe unlocks, and advancements without a display pay nothing. Its 14 adaptations add block and entity details, structure guidance, chest detection, archaeology loot, armor, damage resistance, villager discounts, and faster mending.
 
 [Watch the Discovery Masterwork walkthrough](/adapt/masterworks/discovery) to see **Naturalist**, the 4 masteries, the capstone and each adaptation’s bonuses.
+
+**Reaching level 15**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/discovery/level_up.c4d0e7022e28-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ## Player controls
 
@@ -37,7 +43,7 @@ Toggle defaults preserve the standard behavior. Size and rate presets default to
 ### Experimental Unity (`discovery-unity`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Experimental Unity" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/unity.bf8fe36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Experimental Unity" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/unity.674fc27d4a68-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Experimental Unity" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/unity.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -53,8 +59,8 @@ Each positive vanilla XP award requests 5 Discovery XP, then requests `amount * 
 ### World Armor (`discovery-world-armor`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of World Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of World Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of World Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor.edd27eee4076-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of World Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor.bd1c61f61cba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 3 knowledge, then 2 per level
@@ -72,8 +78,8 @@ Bonus armor scales with the hardness of the surrounding blocks, including stone 
 ### Experimental Resistance (`discovery-xp-resist`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Experimental Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Experimental Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Experimental Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist.600dd8b3eacb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Experimental Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist.dc7c819dc4dd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 5 per level
@@ -93,7 +99,7 @@ A hit that would fall below `triggerHealthThreshold` after armor, or kill, spend
 ### Villager Attraction (`discovery-villager-att`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Villager Attraction" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/villager_att.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Villager Attraction" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/villager_att.59a43bcca334-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Villager Attraction" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/villager_att.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -112,7 +118,7 @@ Right-clicking a villager with the main hand can apply a temporary Hero of the V
 ### Better Mending (`discovery-better-mending`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Better Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/better_mending.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Better Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/better_mending.a0e491e92885-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Better Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/better_mending.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -133,7 +139,7 @@ Sneak-left-click air or a block with a damaged Mending item in the main hand to 
 ### Archaeologist (`discovery-archaeologist`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Archaeologist" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/archaeologist.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Archaeologist" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/archaeologist.e32e31dd94cf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Archaeologist" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/archaeologist.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -157,7 +163,7 @@ Brushing `SUSPICIOUS_SAND` or `SUSPICIOUS_GRAVEL` to completion can add a common
 ### Cartographer Pulse (`discovery-cartographer-pulse`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cartographer Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/cartographer_pulse.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cartographer Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/cartographer_pulse.0befe6f7e629-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cartographer Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/cartographer_pulse.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -177,8 +183,14 @@ Sneak-right-click with a compass in the main hand to point it at the nearest sel
 
 ### Insight (`discovery-insight`)
 
+**Side view**
+
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Insight" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight-side.4955a0a634ba-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Insight" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight.54e01aad8fc4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Insight" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -202,7 +214,7 @@ With [Gloss entity overlays](/gloss/20-entity-overlays) enabled, look directly a
 ### Trailblazer (`discovery-trailblazer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trailblazer" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/trailblazer.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trailblazer" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/trailblazer.2f4765e47b79-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trailblazer" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/trailblazer.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -222,7 +234,7 @@ The first visit to each biome or structure type grants skill XP at that moment a
 ### Field Notes (`discovery-field-notes`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/field_notes.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/field_notes.0f4bacca3589-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/field_notes.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -238,11 +250,12 @@ The first kill of a mob species pays a skill XP bounty, and later kills of that 
 | `fieldGuideProgressFactor` | `2.0` | Field Guide Mastery: what a kill banks is multiplied by this while Insight is reading that species. |
 | `perSpeciesCapBase` | `0.5` | Cap on the banked bonus per species at level 0. |
 | `perSpeciesCapFactor` | `2.5` | Additional per-species cap unlocked across the level range. |
+| `observeCooldownMillis` | `600000` | Least time between two observations of one species that bank notes, in milliseconds. |
 
 ### Polymath (`discovery-polymath`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Polymath" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/polymath.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Polymath" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/polymath.a9eebecd3ae4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Polymath" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/polymath.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -260,7 +273,7 @@ Each skill line at or above the threshold adds a bonus to all XP gain, up to the
 ### Relic Appraiser (`discovery-relic-appraiser`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Relic Appraiser" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/relic_appraiser.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Relic Appraiser" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/relic_appraiser.b38d98874353-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Relic Appraiser" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/relic_appraiser.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -282,7 +295,7 @@ Sneak-right-click a head, skull, music disc, armor trim template, or pottery she
 ### Sixth Sense (`discovery-sixth-sense`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sixth Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/sixth_sense.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sixth Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/sixth_sense.d0f6c269f40d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sixth Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/sixth_sense.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -303,7 +316,7 @@ The action-bar center shows `{symbol} {structure} {direction} {distance}m` (N, N
 ### Keen Eye (`discovery-keen-eye`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Keen Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/keen_eye.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Keen Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/keen_eye.1a70e0756493-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Keen Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/keen_eye.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -402,6 +415,8 @@ Written to `plugins/Adapt/skills/adapt/discovery.toml` on first load.
 | `masterworkFightGapMillis` | `30000` | Milliseconds a Studied creature must go without hitting you before its next hit starts a new fight and deals nothing. |
 | `capstoneStudiedRange` | `32` | Capstone: how far from you a Studied creature glows for you through walls, in blocks. |
 | `capstoneCritMultiplier` | `1.5` | Capstone: damage multiplier of your first hit on a Studied creature in each fight; 1.5 is the vanilla critical hit. |
+| `insightReadRange` | `32` | Farthest creature a look counts as an Insight read for mutated Discovery abilities, in blocks. |
+| `insightReadHoldMillis` | `500` | How long a look must stay on one creature to count as a read, in milliseconds. Checks run every half second. |
 
 ### Challenges
 

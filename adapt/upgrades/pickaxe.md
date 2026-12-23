@@ -2,7 +2,7 @@
 title: "Upgrades - Pickaxes"
 description: "Pickaxes upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-22T19:53:37.162Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,8 +14,8 @@ These upgrades are available only after you mutate Pickaxes (see [Mutations](/ad
 ### Motherlode (`upgraded-pickaxe-motherlode`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Motherlode" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Motherlode" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Motherlode" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode.cd8a5d82d752-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Motherlode" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode.a6ff0cd04911-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Veinminer, Autosmelt and Ore Chisel
@@ -40,8 +40,8 @@ From level 2, a spawner mined while sneaking with a pickaxe without Silk Touch d
 ### Earthshaker (`upgraded-pickaxe-earthshaker`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Earthshaker" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-earthshaker.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Earthshaker" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-earthshaker.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Earthshaker" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-earthshaker.df99f5bb08aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Earthshaker" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-earthshaker.f4be0b022edf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Tunnel Bore, Deep Core and Obsidian Rush
@@ -67,8 +67,8 @@ Earthshaker also unlocks Prospector's Charges, crafted shapeless from gunpowder,
 ### Eternal Pick (`upgraded-pickaxe-eternal-pick`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Eternal Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-eternal_pick.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Eternal Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-eternal_pick.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Eternal Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-eternal_pick.1cf4df4980f6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Eternal Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-eternal_pick.bd99ef377f4a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Unbreakable Pact, Repair Rhythm and Stone Skin

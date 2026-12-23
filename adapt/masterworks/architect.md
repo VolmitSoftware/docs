@@ -2,7 +2,7 @@
 title: "Architect Masterwork"
 description: "How Master Plan works, which Architect adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-22T11:34:44.232Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Draw a rectangle up to 16 by 16 with Chalk Line. Hold the block you want in your
 Open [Architect](/adapt/12-skill-architect) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Master Plan for free. This permanently closes [mutations involving Architect](/adapt/mutation-abilities/architect).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Architect, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/architect.24cc738758b9-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Architect, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/architect.6b39a627bc90-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,11 +30,20 @@ Each mastery costs **20 Architect knowledge**. Its learned members share one pow
 
 ### High Steel
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of High Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/architect/high_steel.848197d1fc0a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of High Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/architect/high_steel.88c80a74c653-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Your temporary scaffolds and foundations stay up to 300 seconds past their timer while you stay within 10 blocks.
 
 **Shared slot** · Magic Foundation, Scaffolder, Steady Hands, Gravity Shift
 
 ### Site Stores
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Site Stores" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/architect/site_stores.dc334ecb74fb-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Mason's Eraser takes back a whole connected row of your placements at once, up to 64 blocks.
 

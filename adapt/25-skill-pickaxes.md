@@ -2,7 +2,7 @@
 title: "Skill - Pickaxes"
 description: "Pickaxes XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T02:10:41.075Z
+date: 2026-12-23T05:51:45.403Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -18,6 +18,12 @@ Breaking a block with a pickaxe pays from that block's material value, plus hard
 Modded pickaxes count as described in [Modded tools and blocks](/adapt/01-installation-configuration#modded-tools-and-blocks). A tool that is also an axe or a shovel pays Pickaxes XP only for Pickaxes work: a block in `minecraft:mineable/pickaxe`, `forge:ores`, `c:ores`, `forge:stone` or `c:stones`, or on `extraBlocks`. A block on `extraBlocks` pays its listed XP instead of the formula, and a block on `excludedBlocks` pays nothing.
 
 Base damage XP and its damage milestones use final damage after mitigation, capped at the target's remaining health. Each target supplies at most its maximum health in damage credit per skill over ten minutes; healing the target or reconnecting does not refresh that allowance. Self-hits, your own tamed pets, summoned minions, and grave mobs supply no base damage credit.
+
+**Reaching level 15**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/pickaxe/level_up.6d6f4154ef97-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ## Player preferences
 
@@ -41,7 +47,7 @@ Deep Core, Obsidian Rush, Repair Rhythm, Stone Skin, Gem Polish, and Glow Miner 
 ### Ore Chisel (`pickaxe-chisel`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ore Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/chisel.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ore Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/chisel.bc5b9825c473-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ore Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/chisel.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -68,7 +74,7 @@ A chip can give coal, raw copper, raw gold from gold or Nether gold ore, raw iro
 ### Veinminer (`pickaxe-veinminer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Veinminer" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/veinminer.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Veinminer" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/veinminer.0063a4e6e3b1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Veinminer" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/veinminer.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -86,7 +92,7 @@ Sneak-breaking ore, obsidian, or ancient debris with a pickaxe also breaks conne
 ### Autosmelt (`pickaxe-autosmelt`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Autosmelt" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/autosmelt.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Autosmelt" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/autosmelt.e2dd9bf55e72-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Autosmelt" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/autosmelt.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -97,7 +103,7 @@ Iron, gold, and copper ore, including deepslate variants, drop ingots when the p
 ### Pickaxe Drop to Inventory (`pickaxe-drop-to-inventory`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pickaxe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/drop_to_inventory.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pickaxe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/drop_to_inventory.7629b5eda15b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pickaxe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/drop_to_inventory.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -108,8 +114,8 @@ Pickaxe breaks put drops into the inventory. Overflow falls at the player's feet
 ### Pickaxe Silk-Spawner (`pickaxe-silk-spawner`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pickaxe Silk-Spawner" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/silk_spawner.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pickaxe Silk-Spawner" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/silk_spawner.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pickaxe Silk-Spawner" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/silk_spawner.f60b03be9c5d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pickaxe Silk-Spawner" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/silk_spawner.fc0fffb917ce-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 2 levels · 4 knowledge, then 6 per level
@@ -119,7 +125,7 @@ A spawner broken with the correct pickaxe drops a spawner item that keeps only t
 ### Quarry Sense (`pickaxe-quarry-sense`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quarry Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/quarry_sense.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quarry Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/quarry_sense.b72a92fa7821-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quarry Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/quarry_sense.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -148,7 +154,7 @@ A sneak-right-click with an iron, diamond, or netherite pickaxe consumes the cli
 ### Tunnel Bore (`pickaxe-tunnel-bore`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tunnel Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/tunnel_bore.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tunnel Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/tunnel_bore.4c210504368a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tunnel Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/tunnel_bore.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -163,7 +169,7 @@ Sneaking and breaking `STONE`, `COBBLESTONE`, `MOSSY_COBBLESTONE`, `DEEPSLATE`, 
 ### Deep Core (`pickaxe-deep-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Core" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/deep_core.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Core" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/deep_core.cac35ea8e2a2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deep Core" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/deep_core.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -180,7 +186,7 @@ Hitting `DEEPSLATE`, `COBBLED_DEEPSLATE`, `POLISHED_DEEPSLATE`, `DEEPSLATE_BRICK
 ### Obsidian Rush (`pickaxe-obsidian-rush`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Obsidian Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/obsidian_rush.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Obsidian Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/obsidian_rush.6dfeee4e8f9e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Obsidian Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/obsidian_rush.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -197,7 +203,7 @@ Hitting `OBSIDIAN` or `CRYING_OBSIDIAN` with a diamond or netherite pickaxe refr
 ### Unbreakable Pact (`pickaxe-unbreakable-pact`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unbreakable Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/unbreakable_pact.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unbreakable Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/unbreakable_pact.0abb814acee0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unbreakable Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/unbreakable_pact.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -214,7 +220,7 @@ A durability hit that would break the pickaxe stops at 1 remaining durability, i
 ### Repair Rhythm (`pickaxe-repair-rhythm`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Repair Rhythm" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/repair_rhythm.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Repair Rhythm" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/repair_rhythm.fbb506b57118-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Repair Rhythm" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/repair_rhythm.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -233,7 +239,7 @@ Any block broken with a pickaxe, not only stone, can cancel that break's durabil
 ### Trophy Polish (`pickaxe-gem-polish`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Polish" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/gem_polish.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trophy Polish" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/gem_polish.c16b4f03fdd4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trophy Polish" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/gem_polish.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -253,8 +259,8 @@ Breaking a naturally generated skeleton, wither skeleton, zombie, player, creepe
 ### Stone Skin (`pickaxe-stone-skin`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/stone_skin.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stone Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/stone_skin.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stone Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/stone_skin.fa9026776c33-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stone Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/stone_skin.48d4197a1c12-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 4 knowledge, then 5 per level
@@ -269,6 +275,10 @@ Each break of a Tunnel Bore block adds one stack and refreshes Resistance. Ampli
 | `maxAmplifier` | `3` | Cap on the Resistance amplifier, worth Resistance IV. |
 
 ### Glow Miner (`pickaxe-glow-miner`)
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Glow Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/glow_miner.aae0aebbd053-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 1 level · 6 knowledge
 

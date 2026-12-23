@@ -2,7 +2,7 @@
 title: "Upgrades - Hunter"
 description: "Hunter upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-23T10:23:40.478Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,8 +14,8 @@ These upgrades are available only after you merge Hunter into a mutated skill ([
 ### Blood Frenzy (`upgraded-hunter-blood-frenzy`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Frenzy" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blood Frenzy" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Frenzy" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy.9caf445fc30d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood Frenzy" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy.0e984a5501d8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Adrenaline, Hunter's Strength, Hunter's Speed and Hunter's Regen
@@ -50,7 +50,7 @@ Personal controls: Minimum hunger to activate (No extra reserve/At least 5 hunge
 ### Apex Predator (`upgraded-hunter-apex-predator`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Apex Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Apex Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator.ade81c5b5843-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Apex Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -83,7 +83,7 @@ Apex Predator also unlocks the Tracker's Compass, crafted from a compass, a leat
 ### Stalker's Trail (`upgraded-hunter-stalkers-trail`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stalker&#x27;s Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stalker&#x27;s Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail.aeecadb483cb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stalker&#x27;s Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

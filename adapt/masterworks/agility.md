@@ -2,7 +2,7 @@
 title: "Agility Masterwork"
 description: "How Flow State works, which Agility adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T12:21:11.466Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -23,7 +23,7 @@ You also get one midair jump. Each Wall Jump kick restores it. If you use double
 Open [Agility](/adapt/11-skill-agility) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Flow State for free. This permanently closes [mutations involving Agility](/adapt/mutation-abilities/agility).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Agility, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/agility.fa7286ef8c45-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Agility, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/agility.2ce6507a8faf-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -32,17 +32,32 @@ Each mastery costs **20 Agility knowledge**. Its learned members share one power
 
 ### Long Stride
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Long Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride.32fd2a6db451-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Long Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride.6083b31ac1b7-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Stop sprinting up to 2 seconds without losing built-up sprint speed and armor.
 
 **Shared slot** · Wind Up, Marathoner, Armor-Up, Featherfoot
 
 ### Freerunner
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Freerunner" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/freerunner.a3e9ef1467d1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Freerunner" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/freerunner.b9ba481215a7-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Wall Jump gives you two more wall grabs before you have to land.
 
 **Shared slot** · Wall Jump, Super Jump, Vault, Ladder Slide
 
 ### Momentum Line
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Momentum Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/momentum_line.9bd5c7894ba0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Momentum Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/momentum_line.2adba0b561c2-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Air Dash holds 2 dashes. Sliding gives 1 back.
 

@@ -2,7 +2,7 @@
 title: "Skill - TragOul"
 description: "TragOul XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-23T05:53:20.353Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -20,6 +20,12 @@ A survived hit that leaves you at 4 hearts or less also pays `lowHealthSurvivalX
 Nothing is credited if you are already dead, invulnerable, or blocking with a shield.
 
 If Adapt's global hardcore reset is on, death wipes all skill data. Otherwise, when `takeAwaySkillsOnDeath` is on, death removes up to `deathXpLoss` TragOul XP, never below zero, and drops every learned TragOul adaptation by one level. Dropped levels forfeit their Vault refunds, and the drop also removes learned adaptations in any skill whose requirement it breaks.
+
+**Reaching level 15**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/tragoul/level_up.1b39967bd7fe-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ## Player preferences
 
@@ -41,8 +47,8 @@ Blood Pact, Curse of Frailty, Last Rites, Soul Siphon, and Healing have the enab
 ### Thorns (`tragoul-thorns`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thorns" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Thorns" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thorns" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns.5f06771e4398-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thorns" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns.6050b2f1da00-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -57,8 +63,8 @@ A hit, including a projectile, reflects `damageMultiplierPerLevel` times the lea
 ### Globe of Pain (`tragoul-globe`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Globe of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Globe of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Globe of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe.55465ea7ce45-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Globe of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe.914444f4000a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -76,7 +82,7 @@ A melee hit is split as `originalDamage / (sharedTargets + 1)` plus the per-leve
 ### Will of Pain (`tragoul-healing`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Will of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/healing.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Will of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/healing.565342a84f84-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Will of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/healing.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -94,8 +100,8 @@ A living attacker that damages you loses a fixed amount of health, and you are h
 ### Corpse Lances (`tragoul-lance`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Corpse Lances" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/lance.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Corpse Lances" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/lance.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Corpse Lances" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/lance.325b49c0ce35-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Corpse Lances" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/lance.9e68d31713ba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -118,8 +124,8 @@ The health cost does not knock the affected player back.
 ### Blood Pact (`tragoul-blood-pact`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blood Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact.160bfffc0ec6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact.1a596032a8c0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -145,7 +151,7 @@ A hit at or above the damage trigger can grant a random set of Speed, Regenerati
 ### Bone Harvest (`tragoul-bone-harvest`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bone Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/bone_harvest.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bone Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/bone_harvest.bad5656f34f6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bone Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/bone_harvest.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -171,8 +177,8 @@ A kill can drop an owner-locked globe, chosen at random, tagged `adapt:tragoul-g
 ### Corpse Explosion (`tragoul-corpse-explosion`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Corpse Explosion" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/corpse_explosion.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Corpse Explosion" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/corpse_explosion.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Corpse Explosion" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/corpse_explosion.598d33df9e9a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Corpse Explosion" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/corpse_explosion.a8b027f62405-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -196,7 +202,7 @@ Every mob you or a servant kills damages nearby hostile mobs for a flat amount p
 ### Soul Siphon (`tragoul-soul-siphon`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soul Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/soul_siphon.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soul Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/soul_siphon.a1d3f0e375d7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Soul Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/soul_siphon.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -218,8 +224,8 @@ Damage you are credited for heals you, including melee, arrows, TNT you lit, lin
 ### Skeletal Servant (`tragoul-skeletal-servant`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skeletal Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Skeletal Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skeletal Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant.d3752ee6ccdf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skeletal Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant.76dbfdaa491d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge
@@ -289,8 +295,8 @@ Unlearning Skeletal Servant dismisses your ordinary servants and bound bone gole
 ### Marrow Armor (`tragoul-marrow-armor`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Marrow Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Marrow Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Marrow Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor.8ee15bc5dfee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Marrow Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor.7ea798c16bb2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -311,7 +317,7 @@ A hit at or above the trigger consumes one bone from your inventory and removes 
 ### Curse of Frailty (`tragoul-curse-of-frailty`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Curse of Frailty" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Curse of Frailty" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty.d55a4fb513bd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Curse of Frailty" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -333,7 +339,7 @@ An attacker gains Weakness, and Slowness once it is unlocked; the Weakness ampli
 ### Death Sense (`tragoul-death-sense`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Death Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Death Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense.a807828eed8c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Death Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -355,8 +361,8 @@ Wounded damageable entities and players inside the radius glow through walls for
 ### Plague Bearer (`tragoul-plague-bearer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Plague Bearer" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/plague_bearer.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Plague Bearer" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/plague_bearer.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Plague Bearer" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/plague_bearer.4f653d685844-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Plague Bearer" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/plague_bearer.d56c9788e6ee-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -379,8 +385,8 @@ Poison or Wither you applied, including a splash plus your own hit, jumps to nea
 ### Last Rites (`tragoul-last-rites`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Last Rites" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/last_rites.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Last Rites" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/last_rites.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Last Rites" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/last_rites.6d2cfd97c66e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Last Rites" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/last_rites.87050df02a55-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6 knowledge

@@ -2,7 +2,7 @@
 title: "Upgrades - Axes"
 description: "Axes upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-21T17:52:17.372Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,7 +14,7 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Axes, 
 ### Timberfall (`upgraded-axes-timberfall`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Timberfall" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Timberfall" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall.8167f8a2ae06-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Timberfall" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -42,7 +42,7 @@ Personal controls: Activation gesture (While sneaking/While not sneaking/Always)
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sundering Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sundering Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave.23c3bb1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sundering Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave.c6b50459fc11-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Sunder and Cleave
@@ -73,8 +73,8 @@ Personal controls: Ignore passive mobs (on/off); Affect players (on/off).
 ### Worldsplitter (`upgraded-axes-worldsplitter`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Worldsplitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-worldsplitter.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Worldsplitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-worldsplitter.23c3bb1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Worldsplitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-worldsplitter.d9640d312d02-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Worldsplitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-worldsplitter.21576a1a757e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Axe Ground Smash and Throwing Axe

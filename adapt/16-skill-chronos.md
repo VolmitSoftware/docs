@@ -2,7 +2,7 @@
 title: "Skill - Chronos"
 description: "Chronos XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-23T11:35:14.211Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -10,6 +10,12 @@ dateCreated: 2026-08-09T00:00:00.000Z
 Chronos gains XP from movement, sleep, Speed effects, and survival time. Carrying a clock raises payouts, with the largest bonus in the off hand. Low movement reduces XP, while varied recent actions add a bonus. Its 13 adaptations store and spend time, throw time bombs, create stasis, rewind players, extend potion effects, improve survival, and accelerate nearby blocks.
 
 [Watch the Chronos Masterwork walkthrough](/adapt/masterworks/chronos) to see **Stop the Clock**, the 3 masteries, the capstone and each adaptation’s bonuses.
+
+**Reaching level 15**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/chronos/level_up.8b489c0a4b5f-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ## Player controls
 
@@ -38,7 +44,7 @@ Toggle defaults preserve the standard behavior. Size and rate presets default to
 ### Time in a Bottle (`chronos-time-bottle`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Time in a Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Time in a Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle.ff64192f89e8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Time in a Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -131,7 +137,7 @@ The stored-second price of one growth step is `naturalSeconds / steps`, times th
 ### Aberrant Touch (`chronos-aberrant-touch`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Aberrant Touch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/aberrant_touch.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Aberrant Touch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/aberrant_touch.0cadc70b7f8f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Aberrant Touch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/aberrant_touch.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -166,9 +172,16 @@ Melee hits apply stacking slowness, and the stack threshold roots a mob. A playe
 
 ### Instant Recall (`chronos-instant-recall`)
 
+**15 seconds**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of 15 seconds" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall-full.aa13554f65d1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of 15 seconds" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall-full.12e682002059-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Instant Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Instant Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Instant Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall.cdb76caf4ef3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge
@@ -226,9 +239,15 @@ Recalling out of a Time Bomb restores your flight permissions. The server can al
 
 ### Time Bomb (`chronos-time-bomb`)
 
+**Four extra seconds**
+
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Time Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Time Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Four extra seconds" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb-extended.4c5d5bc3f876-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Time Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb.abb13ed13e30-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Time Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb.1e5877bb3918-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 7 knowledge, then 8 per level
@@ -287,9 +306,22 @@ Enemies in the field take 25% more damage from every source, and keep the bonus 
 
 ### Temporal Echo (`chronos-temporal-echo`)
 
+**Offensive rewind**
+
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Temporal Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo.da5d0e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Temporal Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Offensive rewind" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-return.e57eef76d6d0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Melee shade**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Melee shade" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-melee.5ff95822e6f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Melee shade" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-melee.087e5d1739dc-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Temporal Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo.834eb3ec25e3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Temporal Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo.01a93b0e0742-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge
@@ -316,9 +348,22 @@ Arrows, snowballs, eggs and ender pearls echo once after a delay at reduced velo
 
 ### Stasis Field (`chronos-stasis-field`)
 
+**Side view**
+
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stasis Field" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stasis Field" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-side.0157fd50f5f2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-side.accb3a7751a5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Four extra seconds**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Four extra seconds" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-extended.4760bfa7b3c9-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stasis Field" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field.e6da8f60cd0f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stasis Field" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field.1f344d667963-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6 knowledge, then 7 per level
@@ -355,14 +400,14 @@ Enemies in the bubble, other players included where PvP is allowed, take 25% mor
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rewind" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/rewind.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rewind" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/rewind.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rewind" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/rewind.6031a3af3222-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge, then 6 per level
 
 Rewind can rescue you when a nonlethal hit drops your health from above 25% to that threshold or lower. Change **Rescue** to 50% for an earlier return or choose manual only. A rescue uses an unexpired mark with more health, or up to three seconds of recent history if it can restore health. Hourglass Guard handles lethal hits.
 
-On Paper, sneak and press swap hands (F by default) to mark your position, health and hunger. Repeat within ten seconds to return. On servers with Adapt movement prediction, one press retraces your recent path. A completed rewind costs six food points by default.
+On Paper, sneak and press swap hands (F by default) to mark your position, health and hunger. A dark glass shade of you stands at the mark until you return or the mark runs out. Repeat within ten seconds to return. On servers with Adapt movement prediction, one press retraces your recent path. A completed rewind costs six food points by default.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
@@ -383,7 +428,7 @@ On Paper, sneak and press swap hands (F by default) to mark your position, healt
 ### Borrowed Time (`chronos-borrowed-time`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Borrowed Time" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/borrowed_time.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Borrowed Time" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/borrowed_time.efbc674b8629-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Borrowed Time" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/borrowed_time.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -405,7 +450,7 @@ Repaying deferred damage does not knock you back.
 ### Overtime (`chronos-overtime`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overtime" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/overtime.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overtime" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/overtime.05b6599b32bc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Overtime" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/overtime.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -429,37 +474,37 @@ Beneficial potion effects applied to the player gain extra duration. At max leve
 ### Accelerate (`chronos-accelerate`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate.7d41314bcfd9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge, then 5 per level
 
-An unaimed aura samples nearby blocks and advances crop growth or remaining cook and brew time on furnaces, smokers, blast furnaces, and brewing stands. Crops need block-place permission. Those stations need container access. Crops in the server's [`blacklistedGrowables`](/adapt/01-installation-configuration#growth-blacklist) list are not advanced.
+An unaimed aura samples nearby block columns every second and advances crop growth or remaining cook and brew time on furnaces, smokers, blast furnaces, and brewing stands. Crops need block-place permission. Those stations need container access. Crops in the server's [`blacklistedGrowables`](/adapt/01-installation-configuration#growth-blacklist) list are not advanced.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
-| `pulseIntervalMillis` | `3000` | Milliseconds between acceleration pulses. Also sets the adaptation tick interval. |
+| `pulseIntervalMillis` | `1000` | Milliseconds between acceleration pulses. Also sets the adaptation tick interval. |
 | `baseRadius` | `4` | Aura radius in blocks at level 0. |
 | `radiusPerLevel` | `0.8` | Extra aura radius in blocks per level. |
-| `baseSamplesPerPulse` | `3` | Random blocks sampled per pulse at level 0. |
-| `maxSamplesPerPulse` | `8` | Ceiling on blocks sampled per pulse. |
+| `baseSamplesPerPulse` | `6` | Random block columns sampled per pulse at level 0. A column runs from two blocks above your feet to two below, and its highest crop or station is sped up. |
+| `maxSamplesPerPulse` | `16` | Ceiling on block columns sampled per pulse. |
 | `maxPlayersPerPass` | `512` | Learned players prepared in one pass. |
 | `maxSamplesPerPass` | `8192` | Block jobs admitted in one pass across all players. |
-| `baseGrowChance` | `0.3` | Chance a sampled crop advances a stage at level 0, 0-1. |
-| `growChancePerLevel` | `0.06` | Extra crop growth chance per level, 0-1. |
+| `baseGrowChance` | `0.45` | Chance a sampled crop advances a stage at level 0, 0-1. |
+| `growChancePerLevel` | `0.07` | Extra crop growth chance per level, 0-1. |
 | `baseCookBoostFraction` | `0.25` | Fraction of total cook or brew time skipped per hit at level 0. |
 | `cookBoostFractionPerLevel` | `0.07` | Extra skipped fraction per level. |
 | `maxCookBoostFraction` | `0.6` | Ceiling on the skipped fraction per hit. |
-| `xpPerAcceleratedBlock` | `1.2` | XP per block actually accelerated. |
-| `masterworkBabyAgeTicks` | `600` | Masterwork: ticks each pulse ages the baby animals inside the aura toward adulthood. |
+| `xpPerAcceleratedBlock` | `0.05` | XP per block actually accelerated. |
+| `masterworkBabyAgeTicks` | `200` | Masterwork: ticks each pulse ages the baby animals inside the aura toward adulthood. |
 | `masterworkMaxBabiesPerPulse` | `8` | Masterwork: most baby animals one pulse ages. |
 
 ### Hourglass Guard (`chronos-hourglass-guard`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hourglass Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/hourglass_guard.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hourglass Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/hourglass_guard.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hourglass Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/hourglass_guard.e412ddff0fa6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hourglass Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/hourglass_guard.7b02a03ca2e7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 8 knowledge, then 9 per level
@@ -488,8 +533,8 @@ Personal controls include Death-save priority: First, Normal, or Last. Only one 
 ### Pocket Watch (`chronos-pocket-watch`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pocket Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pocket Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pocket Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch.0b65c061ef4d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pocket Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch.afe4ea261587-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 4 per level
@@ -512,7 +557,7 @@ Sneak while falling spends a per-airtime slow-falling budget. Each successful pu
 ### Deja Vu (`chronos-deja-vu`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deja Vu" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/deja_vu.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deja Vu" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/deja_vu.b08cbf35212e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deja Vu" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/deja_vu.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

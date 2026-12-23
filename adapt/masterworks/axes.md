@@ -2,7 +2,7 @@
 title: "Axes Masterwork"
 description: "How Heavy Blow works, which Axes adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T11:37:30.089Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Land three axe hits on one target within four seconds. The third hit launches th
 Open [Axes](/adapt/13-skill-axes) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Heavy Blow for free. This permanently closes [mutations involving Axes](/adapt/mutation-abilities/axes).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Axes, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/axes.0b43bb17de6f-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Axes, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/axes.eeb6055d90db-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,11 +30,21 @@ Each mastery costs **20 Axes knowledge**. Its learned members share one power sl
 
 ### Woodsman
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Woodsman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/woodsman.25a068405476-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Woodsman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/woodsman.8d12da4eb771-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Sneak while breaking a log to fell the whole tree, leaves included. You gain four blocks of reach.
 
 **Shared slot** · Axe Chop, Wood-Miner, Leaf-Miner, Axe Drop to Inventory, Lucy's Log-Swapper, Iris Feller (with Iris)
 
 ### Armor Breaker
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Armor Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/armor_breaker.ce5afc0cad7c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Armor Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/armor_breaker.18a548f3451c-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Extra hits from Cleave shred armor. At full shred, axe damage increases by 15% for four seconds.
 
@@ -42,11 +52,20 @@ Extra hits from Cleave shred armor. At full shred, axe damage increases by 15% f
 
 ### Hurler
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hurler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/hurler.703e5f687479-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 A thrown axe that splits a shield also deals Shield Splitter's bonus damage.
 
 **Shared slot** · Throwing Axe, Shield Splitter
 
 ### Ironbark
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ironbark" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/ironbark.6e3a8aaae1ce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ironbark" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/ironbark.af3d814b4057-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Ground Smash spends the absorption hearts you earned chopping wood. Each heart adds 20% to the radius and damage.
 

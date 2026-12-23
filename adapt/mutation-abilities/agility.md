@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Agility"
 description: "The abilities of every mutation Agility leads"
 published: true
-date: 2026-12-16T02:10:41.075Z
+date: 2026-12-23T16:07:04.863Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,10 +19,25 @@ Agility leading Architect makes the **Stonewrought Runner**. [Swap lead to Archi
 
 [← Previous](/adapt/mutation-abilities/unarmed#tragoul "Sanguine Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#axes "Cleaving Runner")
 
+**Surveyor's Run**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Surveyor&#x27;s Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/2-surveyors-run.dc9ca12944a1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Surveyor&#x27;s Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/2-surveyors-run.c77c30619e22-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Crow's Nest**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Crow&#x27;s Nest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/3-crows-nest.775c87ccce34-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Crow&#x27;s Nest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/3-crows-nest.dfe1bf727341-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Running Bridge
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Running Bridge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/1-running-bridge.e861c58d973e-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Running Bridge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/1-running-bridge.339c1b26a38a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Running Bridge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/1-running-bridge.a8429c942c45-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
@@ -78,10 +93,18 @@ Agility leading Axes makes the **Cleaving Runner**. [Swap lead to Axes](/adapt/m
 
 [← Previous](/adapt/mutation-abilities/agility#architect "Stonewrought Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#blocking "Shielded Runner")
 
+**Felling Blow**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Felling Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/3-felling-blow.ece4263e5bc3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Felling Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/3-felling-blow.16f8d6c65e3b-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Splitting Dash
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Splitting Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/1-splitting-dash.568c57325159-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Splitting Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/1-splitting-dash.199904838fc6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splitting Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/1-splitting-dash.6046b1366ba4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -101,7 +124,8 @@ Passive: a Skyrunner air dash (left-click the air while airborne, for one mid-ai
 ### Bark Sprint
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Bark Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/2-bark-sprint.751f0a0d4837-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bark Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/2-bark-sprint.7c4740017bd4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bark Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/2-bark-sprint.c96d0c8871b5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -137,6 +161,20 @@ Passive: make Untouchable's recovery jump (jump right after a mob or player hits
 Agility leading Blocking makes the **Shielded Runner**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#agility)
 
 [← Previous](/adapt/mutation-abilities/agility#axes "Cleaving Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#brewing "Distilled Runner")
+
+**Kite Shield**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Kite Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/2-kite-shield.52a284a3dbe6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kite Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/2-kite-shield.7401b034bc80-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Running Guard**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Running Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/1-running-guard.d484b107144e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Running Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/1-running-guard.97791f2bbb44-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Kite Shield
 
@@ -175,7 +213,8 @@ Passive: when Untouchable's roll (a fall up to a set height ends in a roll that 
 ### Slide Tackle
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Slide Tackle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/3-slide-tackle.eab67699d45d-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Slide Tackle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/3-slide-tackle.2c7a82d79c1c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slide Tackle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/3-slide-tackle.d99511bdf6fe-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -198,10 +237,25 @@ Agility leading Brewing makes the **Distilled Runner**. [Swap lead to Brewing](/
 
 [← Previous](/adapt/mutation-abilities/agility#blocking "Shielded Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#chronos "Timeless Runner")
 
+**Carried Venom**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Carried Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/2-carried-venom.139d9ec87bbf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Carried Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/2-carried-venom.8e35560fbf76-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Apex Volley**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Apex Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/3-apex-volley.31c14a083bbb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Apex Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/3-apex-volley.1009c9a3a73e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Running Dose
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Running Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/1-running-dose.6cafd8c164b0-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Running Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/1-running-dose.d2033c14c510-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Running Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/1-running-dose.2944b3d2b72c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -252,6 +306,27 @@ Passive: while you sprint, a splash potion someone else throws can miss you, at 
 Agility leading Chronos makes the **Timeless Runner**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#agility)
 
 [← Previous](/adapt/mutation-abilities/agility#brewing "Distilled Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#crafting "Forged Runner")
+
+**Time Wake**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Time Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/1-time-wake.c64b941325e8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Time Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/1-time-wake.1c1e629f8b1f-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Snapback**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Snapback" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/2-snapback.8a40bb5ccc99-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Snapback" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/2-snapback.0f473d5def77-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Banked Stride**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Banked Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/3-banked-stride.28365df08bac-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Banked Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/3-banked-stride.674c33c55400-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Wall Stasis
 
@@ -310,10 +385,25 @@ Agility leading Crafting makes the **Forged Runner**. [Swap lead to Crafting](/a
 
 [← Previous](/adapt/mutation-abilities/agility#chronos "Timeless Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#discovery "Wayfaring Runner")
 
+**Forged Line**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Forged Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/2-forged-line.70f711edb979-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Forged Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/2-forged-line.597db03d8897-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Spare Plates**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spare Plates" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/3-spare-plates.5af7d7e6de2e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spare Plates" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/3-spare-plates.0ea5456706ab-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Tailored Stride
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Tailored Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/1-tailored-stride.c44a2841b177-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tailored Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/1-tailored-stride.5a63eb146f12-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tailored Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/1-tailored-stride.029d1967722c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -365,6 +455,20 @@ Agility leading Discovery makes the **Wayfaring Runner**. [Swap lead to Discover
 
 [← Previous](/adapt/mutation-abilities/agility#crafting "Forged Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#enchanting "Runic Runner")
 
+**Waymark Run**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Waymark Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/2-waymark-run.0ec508f3c2c6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Waymark Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/2-waymark-run.34e635de07cf-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Lookout Leap**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lookout Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/1-lookout-leap.9bebe8d9d35d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lookout Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/1-lookout-leap.04da06ed2090-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Bearing Dash
 
 <div class="adapt-demo">
@@ -405,7 +509,8 @@ Passive: while you sprint with Armor-Up's plating on you (armor that builds whil
 ### Studied Dodge
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Studied Dodge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/3-studied-dodge.489d29859744-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Studied Dodge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/3-studied-dodge.61a056fe1dc5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Studied Dodge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/3-studied-dodge.8be82a874adc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -426,6 +531,20 @@ Passive: look at a mob or player to study it for a while. Its projectiles can th
 Agility leading Enchanting makes the **Runic Runner**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#agility)
 
 [← Previous](/adapt/mutation-abilities/agility#discovery "Wayfaring Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#excavation "Earthen Runner")
+
+**Rune Glide**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rune Glide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/1-rune-glide.04bb2efe688c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rune Glide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/1-rune-glide.8b3fd034d735-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Gathered Runes**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Gathered Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/2-gathered-runes.395127476a44-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gathered Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/2-gathered-runes.e75447a46357-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Roadworn Runes
 
@@ -464,7 +583,8 @@ Passive: when Untouchable's roll saves you from a long fall (a fall up to a set 
 ### Warded Reflexes
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Warded Reflexes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/3-warded-reflexes.4655170c9db2-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Warded Reflexes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/3-warded-reflexes.46fdcd889ed6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Warded Reflexes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/3-warded-reflexes.dbe969c9157c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -482,6 +602,20 @@ Passive: each level of Projectile Protection on your leggings and boots adds to 
 Agility leading Excavation makes the **Earthen Runner**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#agility)
 
 [← Previous](/adapt/mutation-abilities/agility#enchanting "Runic Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#golemancy "Clockwork Runner")
+
+**Earthswim**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Earthswim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/1-earthswim.fa0afed5aba7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Earthswim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/1-earthswim.964030246a72-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Rolling Loam**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rolling Loam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/2-rolling-loam.8fc03be60b1e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rolling Loam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/2-rolling-loam.3e7a91cb0a6d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Sand Swimmer
 
@@ -519,7 +653,8 @@ Passive: while you sprint on soft ground such as sand, gravel, dirt, grass or mu
 ### Kicked Dirt
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Kicked Dirt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/3-kicked-dirt.fce00510b464-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kicked Dirt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/3-kicked-dirt.be0e842c1c33-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kicked Dirt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/3-kicked-dirt.b5fd4c76090b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -538,6 +673,27 @@ Jump right after a mob or player hits you in melee, standing on soft ground such
 Agility leading Golemancy makes the **Clockwork Runner**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#agility)
 
 [← Previous](/adapt/mutation-abilities/agility#excavation "Earthen Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#herbalism "Verdant Runner")
+
+**Iron Exchange**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Iron Exchange" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/2-iron-exchange.d43479220487-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Exchange" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/2-iron-exchange.d8b0f62bf939-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Rally Charge**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rally Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/1-rally-charge.c59e3c711cde-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rally Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/1-rally-charge.b92c32500c0f-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Iron Stampede**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Iron Stampede" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/3-iron-stampede.5c75828a1800-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Stampede" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/3-iron-stampede.a8e4d97f43a4-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Iron Springboard
 
@@ -598,6 +754,27 @@ Agility leading Herbalism makes the **Verdant Runner**. [Swap lead to Herbalism]
 
 [← Previous](/adapt/mutation-abilities/agility#golemancy "Clockwork Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#hunter "Feral Runner")
 
+**Swarm Wake**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Swarm Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/3-swarm-wake.e74675d4f381-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Swarm Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/3-swarm-wake.0c6c5f56ae42-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Bramble Dash**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bramble Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/2-bramble-dash.84bd846b2e8f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bramble Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/2-bramble-dash.63f6aeed28ca-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Grazing Stride**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grazing Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/1-grazing-stride.2e03489c011f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grazing Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/1-grazing-stride.d312d558d932-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Running Harvest
 
 <div class="adapt-demo">
@@ -653,10 +830,18 @@ Agility leading Hunter makes the **Feral Runner**. [Swap lead to Hunter](/adapt/
 
 [← Previous](/adapt/mutation-abilities/agility#herbalism "Verdant Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#kinetics "Kinetic Runner")
 
+**Next Quarry**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Next Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/3-next-quarry.7cdb8cbff578-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Next Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/3-next-quarry.aec19c755a2a-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Run It Down
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Run It Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/1-run-it-down.d5aeb8d66280-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Run It Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/1-run-it-down.92289bd4d6c9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Run It Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/1-run-it-down.6ab9d8c4ffe6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -675,7 +860,8 @@ Passive: after you hit a mob in melee, sprint toward it while it is still hurt a
 ### Sliding Tackle
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sliding Tackle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/2-sliding-tackle.fe6b811fc8ca-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sliding Tackle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/2-sliding-tackle.3beb20988921-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sliding Tackle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/2-sliding-tackle.8149f3c64583-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 8 s.
@@ -716,10 +902,25 @@ Agility leading Kinetics makes the **Kinetic Runner**. [Swap lead to Kinetics](/
 
 [← Previous](/adapt/mutation-abilities/agility#hunter "Feral Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#nether "Infernal Runner")
 
+**Hopscotch**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hopscotch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/2-hopscotch.3c7d42be4e96-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hopscotch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/2-hopscotch.d420da656f2d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Homing Comet**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Homing Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/3-homing-comet.d32f9b31bc5a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Homing Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/3-homing-comet.bfcb323006c5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Sideways Smash
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Sideways Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/1-sideways-smash.4e42d94817e6-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sideways Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/1-sideways-smash.98d63d66e95a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sideways Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/1-sideways-smash.7491ff92403e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -777,6 +978,27 @@ Passive: when Untouchable's roll saves you from a fall (a fall up to a set heigh
 Agility leading Nether makes the **Infernal Runner**. [Swap lead to Nether](/adapt/mutation-abilities/nether#agility)
 
 [← Previous](/adapt/mutation-abilities/agility#kinetics "Kinetic Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#pickaxes "Deep Runner")
+
+**Blast Off**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blast Off" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/3-blast-off.16e39db85b4d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blast Off" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/3-blast-off.69738fec03b8-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Hellbounce**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hellbounce" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/1-hellbounce.d559d4f29ba4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellbounce" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/1-hellbounce.530cb097ba32-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Ember Wake**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ember Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/2-ember-wake.5c7c73b28f50-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ember Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/2-ember-wake.1ad8ab6ab44c-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Ember Skim
 
@@ -843,6 +1065,26 @@ Agility leading Pickaxes makes the **Deep Runner**. [Swap lead to Pickaxes](/ada
 
 [← Previous](/adapt/mutation-abilities/agility#nether "Infernal Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#ranged "Far-Sighted Runner")
 
+**Tunnel Runner**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tunnel Runner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/3-tunnel-runner.d65f8302c1cb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tunnel Runner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/3-tunnel-runner.e344408a2ee9-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Bore Dash**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bore Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/1-bore-dash.2618d1454ae8-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Ice Axe**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ice Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/2-ice-axe.9bf3e8c33f78-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ice Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/2-ice-axe.23b29ca23a66-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Breaching Dash
 
 <div class="adapt-demo">
@@ -900,6 +1142,20 @@ Agility leading Ranged makes the **Far-Sighted Runner**. [Swap lead to Ranged](/
 
 [← Previous](/adapt/mutation-abilities/agility#pickaxes "Deep Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#rift "Rifted Runner")
 
+**Hang Shot**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hang Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/1-hang-shot.8a1c713114be-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hang Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/1-hang-shot.c19129ab1664-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Run and Gun**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Run and Gun" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/2-run-and-gun.ab5c0651eb41-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Run and Gun" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/2-run-and-gun.52db131b5b76-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Arrow Pitons
 
 <div class="adapt-demo">
@@ -939,7 +1195,8 @@ Draw a bow during Slipstream's slide (sneak while sprinting to slide low along t
 ### Return Fire
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Return Fire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/3-return-fire.cfe055b13f3d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Return Fire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/3-return-fire.d398cde5fd14-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Return Fire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/3-return-fire.82e18427bd46-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -960,10 +1217,25 @@ Agility leading Rift makes the **Rifted Runner**. [Swap lead to Rift](/adapt/mut
 
 [← Previous](/adapt/mutation-abilities/agility#ranged "Far-Sighted Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#seaborne "Tidal Runner")
 
+**Return Rift**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Return Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/3-return-rift.9665c386d0d8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Return Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/3-return-rift.4e126f9515ae-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Rift Line**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rift Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/2-rift-line.33d8c98c205d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/2-rift-line.e946a26e8f35-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Phase Dash
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Phase Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/1-phase-dash.b4a575f6d002-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Phase Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/1-phase-dash.4139bb3f3ce5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Phase Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/1-phase-dash.354a4489e985-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -1014,6 +1286,20 @@ Agility leading Seaborne makes the **Tidal Runner**. [Swap lead to Seaborne](/ad
 
 [← Previous](/adapt/mutation-abilities/agility#rift "Rifted Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#stealth "Silent Runner")
 
+**Harpoon Leap**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Harpoon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/2-harpoon-leap.52837a36dd91-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Harpoon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/2-harpoon-leap.073a6ada726a-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Water Runner**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Water Runner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/1-water-runner.0c176d43bad7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Water Runner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/1-water-runner.f1f0fe4c1633-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Skipping Stone
 
 <div class="adapt-demo">
@@ -1052,7 +1338,8 @@ Sneak in the air beside water or a bubble column, with no solid wall in reach, t
 ### Ink Kick
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Ink Kick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/3-ink-kick.b881a5477d54-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ink Kick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/3-ink-kick.f16598e6ed16-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ink Kick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/3-ink-kick.68c1cd28f4a5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -1075,7 +1362,8 @@ Agility leading Stealth makes the **Silent Runner**. [Swap lead to Stealth](/ada
 ### Blur Sprint
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Blur Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/1-blur-sprint.cb5268f042a0-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blur Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/1-blur-sprint.f723d07c8359-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blur Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/1-blur-sprint.d22fb0c5d3dc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -1090,7 +1378,8 @@ Passive: while you sprint at the top speed of Slipstream's run (your sprint spee
 ### Shadow Dash
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Shadow Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/2-shadow-dash.9eb339d4c75e-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shadow Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/2-shadow-dash.41abe96c8aa8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shadow Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/2-shadow-dash.1610debdaaba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1106,7 +1395,8 @@ While invisible, left-click in midair to use Skyrunner’s air dash. If nearby m
 ### Tuck and Vanish
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Tuck and Vanish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/3-tuck-and-vanish.4bcf1f2ab5ad-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tuck and Vanish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/3-tuck-and-vanish.92d5a1e1372e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tuck and Vanish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/3-tuck-and-vanish.cbf45991eaa9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
@@ -1128,7 +1418,8 @@ Agility leading Swords makes the **Bladed Runner**. [Swap lead to Swords](/adapt
 ### Wall Spring Cut
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wall Spring Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-swords/1-wall-spring-cut.ba337cd2a0ac-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wall Spring Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-swords/1-wall-spring-cut.bc5611f535d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wall Spring Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-swords/1-wall-spring-cut.61bb5fb973fd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1149,7 +1440,8 @@ Wall jump toward a mob (release sneak while clinging to a wall in the air) with 
 ### Low Slash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Low Slash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-swords/2-low-slash.f29c4da79cd9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Low Slash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-swords/2-low-slash.c6a7070aa24c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Low Slash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-swords/2-low-slash.ead3ddf38a0c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1168,7 +1460,8 @@ Start Slipstream's slide (sneak while sprinting to slide low along the ground) w
 ### Springback Riposte
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Springback Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-swords/3-springback-riposte.700859642e39-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Springback Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-swords/3-springback-riposte.4250585b6c4f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Springback Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-swords/3-springback-riposte.baf0360ef5b8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -1192,7 +1485,8 @@ Agility leading Taming makes the **Wild Runner**. [Swap lead to Taming](/adapt/m
 ### Saddle Drop
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Saddle Drop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-taming/1-saddle-drop.04a75a2fecea-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Saddle Drop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-taming/1-saddle-drop.6ac5e4de5c24-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Saddle Drop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-taming/1-saddle-drop.faeabf211a1a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -1210,7 +1504,8 @@ Drop from a few blocks up onto a horse, donkey, mule or llama you tamed, or onto
 ### Running Pack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Running Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-taming/2-running-pack.30e4cde58329-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Running Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-taming/2-running-pack.c4b8f66fde52-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Running Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-taming/2-running-pack.f77b256ae3cc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1228,7 +1523,8 @@ Passive: once Slipstream's run (your sprint speed builds in steps up to a top sp
 ### Leap Frog
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Leap Frog" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-taming/3-leap-frog.9a1f44935519-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Leap Frog" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-taming/3-leap-frog.f7f653cf2472-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Leap Frog" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-taming/3-leap-frog.2a7c1bcb8285-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -1250,7 +1546,8 @@ Agility leading TragOul makes the **Sanguine Runner**. [Swap lead to TragOul](/a
 ### Bloodline Dash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bloodline Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-tragoul/1-bloodline-dash.e09307353f54-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bloodline Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-tragoul/1-bloodline-dash.be28c88f3a05-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bloodline Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-tragoul/1-bloodline-dash.189f371a4bba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1270,7 +1567,8 @@ Passive: when you air dash (left-click the air while airborne, for one Skyrunner
 ### Hamstring Slide
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hamstring Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-tragoul/2-hamstring-slide.36cbc9b8b3ed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hamstring Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-tragoul/2-hamstring-slide.baa4c22ed8d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hamstring Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-tragoul/2-hamstring-slide.a16860775f46-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1288,7 +1586,8 @@ Passive: each mob you pass through during Slipstream's slide (sneak while sprint
 ### Bone Roll
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bone Roll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-tragoul/3-bone-roll.ba7aed388f50-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bone Roll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-tragoul/3-bone-roll.c597e469cb01-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bone Roll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-tragoul/3-bone-roll.52ad0f745df0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1309,7 +1608,8 @@ Agility leading Unarmed makes the **Iron-Fisted Runner**. [Swap lead to Unarmed]
 ### Flying Kick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Flying Kick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-unarmed/1-flying-kick.9456634a851f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Flying Kick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-unarmed/1-flying-kick.81b17b8b41d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Flying Kick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-unarmed/1-flying-kick.1b06d79228fd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1328,7 +1628,8 @@ Passive: punch a mob or player with an empty main hand right after a wall jump o
 ### Wall Kick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wall Kick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-unarmed/2-wall-kick.39d8892297a3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wall Kick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-unarmed/2-wall-kick.185c1ef92ba5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wall Kick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-unarmed/2-wall-kick.981958644b6c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -1347,7 +1648,7 @@ While you cling to a wall (sneak beside it in the air, with Skyrunner), punch a 
 ### Light Plating
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Light Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-unarmed/3-light-plating.44edabd89a43-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Light Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-unarmed/3-light-plating.8b2ad279fb2c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

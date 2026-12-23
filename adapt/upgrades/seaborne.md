@@ -2,7 +2,7 @@
 title: "Upgrades - Seaborne"
 description: "Seaborne upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-23T07:43:59.968Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,8 +14,8 @@ These upgrades are available only after you mutate Seaborne (see [Mutations](/ad
 ### Leviathan (`upgraded-seaborne-leviathan`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Leviathan" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Leviathan" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Leviathan" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan.206d3c9f93c6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Leviathan" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan.e8b1bbc22736-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Organic Oxygen Tank, Dolphin's Grace and Brine Skin · Fuses Tidal Ward and Rain-Fed
@@ -57,8 +57,8 @@ The effects are yours alone; other players in the water get nothing from your sh
 ### Maelstrom (`upgraded-seaborne-maelstrom`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Maelstrom" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Maelstrom" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Maelstrom" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom.055aa5aa5283-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Maelstrom" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom.ee86a80ff9bb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Tidecaller, Hydro Jet and Trident Mastery · Fuses Storm Strike
@@ -98,7 +98,7 @@ Trident hits, thrown or melee, deal 43%, 57% or 70% more damage, and each hit on
 ### Deep Fortune (`upgraded-seaborne-deep-fortune`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Fortune" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Fortune" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune.8bf7fae4c8b3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deep Fortune" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

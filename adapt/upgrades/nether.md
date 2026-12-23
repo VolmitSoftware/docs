@@ -2,7 +2,7 @@
 title: "Upgrades - Nether"
 description: "Nether upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-23T10:24:08.299Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,8 +14,8 @@ These upgrades are available only after you mutate Nether (see [Mutations](/adap
 ### Hellwalker (`upgraded-nether-hellwalker`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hellwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker.a190e1006964-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker.3efb213af449-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Lava Walker, Fire Resistance, Ashwalker and Soul Strider
@@ -49,7 +49,7 @@ These upgrades are available only after you mutate Nether (see [Mutations](/adap
 ### Wither King (`upgraded-nether-wither-king`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wither King" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-wither_king.750fa26-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wither King" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-wither_king.7b2b8d8b2282-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wither King" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-wither_king.750fa26-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -82,7 +82,7 @@ Personal controls: Require sneak to throw (on/off).
 ### Brimstone (`upgraded-nether-brimstone`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brimstone" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-brimstone.750fa26-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brimstone" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-brimstone.6cf7c52403f5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Brimstone" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-brimstone.750fa26-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

@@ -2,7 +2,7 @@
 title: "Upgrades - Herbalism"
 description: "Herbalism upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-23T09:14:35.399Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,8 +14,8 @@ These upgrades are available only after you mutate Herbalism (see [Mutations](/a
 ### Wildgrowth (`upgraded-herbalism-wildgrowth`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wildgrowth" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-wildgrowth.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wildgrowth" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-wildgrowth.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wildgrowth" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-wildgrowth.a7affe43b095-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wildgrowth" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-wildgrowth.ac4fa8d6db6b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Growth Aura, Bee Shepherd and Seed Sower
@@ -43,8 +43,8 @@ At most once every 2 seconds the pulse also sows seeds from your hotbar onto emp
 ### Harvest Moon (`upgraded-herbalism-harvest-moon`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Harvest Moon" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-harvest_moon.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Harvest Moon" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-harvest_moon.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Harvest Moon" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-harvest_moon.82686b4bc60d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Harvest Moon" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-harvest_moon.9f7d4e216e4c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Harvest & Replant and Herbalist's Luck · Fuses Compost Cascade
@@ -79,7 +79,7 @@ Personal controls: enable switch; `materials` limits the sweep to all plants or 
 ### Iron Stomach (`upgraded-herbalism-iron-stomach`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Stomach" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-iron_stomach.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Iron Stomach" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-iron_stomach.2c4baa3e923f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Iron Stomach" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-iron_stomach.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

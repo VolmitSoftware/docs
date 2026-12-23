@@ -2,7 +2,7 @@
 title: "Rift Masterwork"
 description: "How Riftwalker works, which Rift adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-22T19:00:02.665Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Rift Blink holds three charges and deals you no damage. Each creature you pass t
 Open [Rift](/adapt/27-skill-rift) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Riftwalker for free. This permanently closes [mutations involving Rift](/adapt/mutation-abilities/rift).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Rift, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/rift.a85b576161b4-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Rift, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/rift.66b5cfeb9a0c-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,11 +30,21 @@ Each mastery costs **20 Rift knowledge**. Its learned members share one power sl
 
 ### Blinkstrider
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blinkstrider" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/blinkstrider.1a51a6c80981-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blinkstrider" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/blinkstrider.9206ddeffd19-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Sneak while your pearl flies to arrive instantly. Every teleport gives 3 seconds of Resistance.
 
 **Shared slot** · Rift Blink, Pearl Rebound, Anti-Levitation, Rift Resistance
 
 ### Last Door
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Last Door" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/last_door.72ca91b3e22b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Last Door" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/last_door.f8b6a1316147-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 When Void Skin saves your life, you turn invisible for 10 seconds.
 
@@ -55,7 +65,7 @@ Masterworking Rift adds one effective level to each adaptation you learn. The la
 | Rift Resistance | While it is active, ender pearl and blink landings deal no damage. | Yes |
 | Remote Access | Level bonus only | Yes |
 | Easy Enderchest | Sneak-punch the air with an empty hand to open your ender chest. | Yes |
-| Rift Gate | The channel takes half as long and leaves you without Blindness. | Yes |
+| Rift Gate | The channel takes half as long. | Yes |
 | Rift Blink | A sneak hit tags a creature, and your next blink swaps places with it. | Yes |
 | Anti-Levitation | No cooldown, and the full fall guard still follows each release. | Yes |
 | Rift Visage | Endermen stay calm even when you carry no ender pearls. | Yes |

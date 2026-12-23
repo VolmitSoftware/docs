@@ -2,7 +2,7 @@
 title: "Upgrades - Ranged"
 description: "Ranged upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-23T07:43:33.027Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,7 +14,7 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Ranged
 ### Stormshot (`upgraded-ranged-stormshot`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stormshot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-stormshot.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stormshot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-stormshot.91854866a30f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stormshot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-stormshot.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -42,7 +42,7 @@ Personal controls: Eligible projectiles (All permitted/Bow arrows/Crossbow arrow
 ### Hunter's Web (`upgraded-ranged-hunters-web`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunter&#x27;s Web" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-hunters_web.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hunter&#x27;s Web" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-hunters_web.7be4b9d05f9b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hunter&#x27;s Web" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-hunters_web.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -65,7 +65,7 @@ Hunter's Web lets you craft four Snare Arrows from four arrows and a cobweb. A S
 ### Trueflight (`upgraded-ranged-trueflight`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trueflight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trueflight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight.5e1086f14407-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trueflight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

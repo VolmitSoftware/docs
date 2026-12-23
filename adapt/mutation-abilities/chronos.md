@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Chronos"
 description: "The abilities of every mutation Chronos leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-23T15:37:55.606Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,10 +19,25 @@ Chronos leading Agility makes the **Fleet Timekeeper**. [Swap lead to Agility](/
 
 [← Previous](/adapt/mutation-abilities/brewing#unarmed "Iron-Fisted Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/chronos#architect "Stonewrought Timekeeper")
 
+**Retake**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Retake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-agility/2-retake.7b3ea0039c2f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Retake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-agility/2-retake.a8bd0c0244d5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Slow Wake**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Slow Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-agility/3-slow-wake.42169f2d9cdc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slow Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-agility/3-slow-wake.3e342c2b1f4a-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Borrowed Airtime
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Borrowed Airtime" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-agility/1-borrowed-airtime.45221ecf3c2c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Borrowed Airtime" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-agility/1-borrowed-airtime.3c0e84404d80-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Airtime" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-agility/1-borrowed-airtime.40bd3cc5ab00-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -74,6 +89,27 @@ Passive: when Second Chance saves you from a killing blow, you gain a burst of m
 Chronos leading Architect makes the **Stonewrought Timekeeper**. [Swap lead to Architect](/adapt/mutation-abilities/architect#chronos)
 
 [← Previous](/adapt/mutation-abilities/chronos#agility "Fleet Timekeeper") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/chronos#axes "Cleaving Timekeeper")
+
+**Restore Point**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Restore Point" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/1-restore-point.bb70b3c6ef1c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Restore Point" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/1-restore-point.997151d2f3b2-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Clockwork Crew**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Clockwork Crew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/3-clockwork-crew.dfd25c11a382-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Clockwork Crew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/3-clockwork-crew.9396102180bf-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Lent Masonry**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lent Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/2-lent-masonry.d95bf9c45b71-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lent Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/2-lent-masonry.5c6a66bb81c0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Long Undo
 
@@ -136,6 +172,13 @@ Chronos leading Axes makes the **Cleaving Timekeeper**. [Swap lead to Axes](/ada
 
 [← Previous](/adapt/mutation-abilities/chronos#architect "Stonewrought Timekeeper") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/chronos#blocking "Shielded Timekeeper")
 
+**Return Stroke**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Return Stroke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/1-return-stroke.2e0424ec96c3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Return Stroke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/1-return-stroke.1dd5824f442c-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Rewound Throw
 
 <div class="adapt-demo">
@@ -154,7 +197,8 @@ Sneak and click with a clock in either hand to rewind your last Worldsplitter th
 ### Echo Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Echo Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/2-echo-throw.254a87bc2e8d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Echo Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/2-echo-throw.44d37be7ebb8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Echo Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/2-echo-throw.0146f1662b8d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -170,7 +214,8 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 ### Petrified Bark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Petrified Bark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/3-petrified-bark.5bc6e452fdc8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Petrified Bark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/3-petrified-bark.d091778733bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Petrified Bark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/3-petrified-bark.c1f5ac673a55-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -193,6 +238,20 @@ Passive: when Second Chance saves you from a killing blow, you gain extra absorp
 Chronos leading Blocking makes the **Shielded Timekeeper**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#chronos)
 
 [← Previous](/adapt/mutation-abilities/chronos#axes "Cleaving Timekeeper") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/chronos#brewing "Distilled Timekeeper")
+
+**Banked Blows**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Banked Blows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/1-banked-blows.f21e5551c716-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Banked Blows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/1-banked-blows.17ce50ccf0f2-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Standing Shade**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Standing Shade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/2-standing-shade.5eeb0646177d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Standing Shade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/2-standing-shade.0b8d94fa8caf-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Guarded Debt
 
@@ -227,7 +286,8 @@ Passive: when Second Chance rewinds you to where you stood a few seconds ago, th
 ### Shield Bubble
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shield Bubble" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/3-shield-bubble.69026940c68a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shield Bubble" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/3-shield-bubble.c40a3c14e2de-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shield Bubble" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/3-shield-bubble.92dd77691ddc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -245,6 +305,20 @@ Passive: when your Frozen Moment stasis field opens while you hold a shield in y
 Chronos leading Brewing makes the **Distilled Timekeeper**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#chronos)
 
 [← Previous](/adapt/mutation-abilities/chronos#blocking "Shielded Timekeeper") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/chronos#crafting "Forged Timekeeper")
+
+**Ripened Venom**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ripened Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/3-ripened-venom.014d84cd1828-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ripened Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/3-ripened-venom.251af1740a81-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Aged Proof**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Aged Proof" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/1-aged-proof.6cd0d9bfba15-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Aged Proof" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/1-aged-proof.446e594d3156-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Paused Potions
 
@@ -266,7 +340,8 @@ Sneak and press swap hands with a clock in either hand to pause your beneficial 
 ### Steeped Bomb
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Steeped Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/2-steeped-bomb.7e5e7c26b9bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Steeped Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/2-steeped-bomb.eb253145ffb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steeped Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/2-steeped-bomb.e77beefe0402-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -299,6 +374,27 @@ Passive: a harmful effect such as Poison, Wither, Slowness or Weakness that hits
 Chronos leading Crafting makes the **Forged Timekeeper**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#chronos)
 
 [← Previous](/adapt/mutation-abilities/chronos#brewing "Distilled Timekeeper") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/chronos#discovery "Wayfaring Timekeeper")
+
+**Borrowed Makings**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Borrowed Makings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/3-borrowed-makings.45cb02ead42d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Makings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/3-borrowed-makings.708331923829-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Heirloom**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Heirloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/1-heirloom.bbed8ca45e30-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Heirloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/1-heirloom.de7a7fbe40da-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Unlost**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unlost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/2-unlost.d0de42fe9e54-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unlost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/2-unlost.8cdff53df874-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Unworn Edge
 
@@ -355,6 +451,26 @@ Passive: when Second Chance saves you from a killing blow, the armor you wear ge
 Chronos leading Discovery makes the **Wayfaring Timekeeper**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#chronos)
 
 [← Previous](/adapt/mutation-abilities/chronos#crafting "Forged Timekeeper") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/chronos#enchanting "Runic Timekeeper")
+
+**Retrace**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Retrace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-discovery/2-retrace.466782fa226e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Retrace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-discovery/2-retrace.1c3a0608ca21-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Foreseen Blow**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Foreseen Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-discovery/1-foreseen-blow.25dbafde678f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Foreseen Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-discovery/1-foreseen-blow.1af12da57843-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Foretold Road**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Foretold Road" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-discovery/3-foretold-road.6ca1ee10d238-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Remembered Foe
 
@@ -415,6 +531,20 @@ Chronos leading Enchanting makes the **Runic Timekeeper**. [Swap lead to Enchant
 
 [← Previous](/adapt/mutation-abilities/chronos#discovery "Wayfaring Timekeeper") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/chronos#excavation "Earthen Timekeeper")
 
+**Unwritten**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unwritten" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/3-unwritten.a236469ba53e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unwritten" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/3-unwritten.c40446314e31-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Borrowed Runes**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Borrowed Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/1-borrowed-runes.82cf220b7ec8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/1-borrowed-runes.0b9c5089aef0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Unworn Gear
 
 <div class="adapt-demo">
@@ -434,7 +564,8 @@ Passive: when Second Chance rewinds you to where you stood a few seconds ago, th
 ### Unworked Iron
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unworked Iron" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/2-unworked-iron.a1035de888c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unworked Iron" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/2-unworked-iron.c31835a31c45-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unworked Iron" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/2-unworked-iron.907309783c8c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -468,6 +599,27 @@ Passive: if Second Chance rewinds you shortly after you enchant an item at an en
 Chronos leading Excavation makes the **Earthen Timekeeper**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#chronos)
 
 [← Previous](/adapt/mutation-abilities/chronos#enchanting "Runic Timekeeper") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/chronos#golemancy "Clockwork Timekeeper")
+
+**Overburden**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Overburden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/2-overburden.e401c345dd4f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Overburden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/2-overburden.443d41bb769f-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Weathered Rock**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Weathered Rock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/3-weathered-rock.d923dafa322e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Weathered Rock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/3-weathered-rock.437c96158adb-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Erosion**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Erosion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/1-erosion.b0bea4daac9f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Erosion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/1-erosion.c5f77b4f583f-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Echo Clod
 
@@ -523,10 +675,18 @@ Chronos leading Golemancy makes the **Clockwork Timekeeper**. [Swap lead to Gole
 
 [← Previous](/adapt/mutation-abilities/chronos#excavation "Earthen Timekeeper") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/chronos#herbalism "Verdant Timekeeper")
 
+**Clockwork Guard**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Clockwork Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/2-clockwork-guard.3c97d52b515b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Clockwork Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/2-clockwork-guard.277c93c00cee-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Overclock
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overclock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/1-overclock.b690643296f4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overclock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/1-overclock.7825a1c32424-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Overclock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/1-overclock.cb5be4321268-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 3 min.
@@ -562,7 +722,8 @@ Passive: when Second Chance rewinds you to where you stood a few seconds ago, yo
 ### Golem Hourglass
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Hourglass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/3-golem-hourglass.448af0a3beb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Hourglass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/3-golem-hourglass.b6e3dbf6c0bc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Hourglass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/3-golem-hourglass.ebf47cc3025d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -588,7 +749,7 @@ Chronos leading Herbalism makes the **Verdant Timekeeper**. [Swap lead to Herbal
 ### Season Turn
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Season Turn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-herbalism/1-season-turn.e9ad013cf158-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Season Turn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-herbalism/1-season-turn.605f65062983-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -606,7 +767,7 @@ Sneak and press swap hands with a clock in either hand to grow every crop around
 ### Bottled Season
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Season" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-herbalism/2-bottled-season.ed850347599b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bottled Season" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-herbalism/2-bottled-season.1f106dcc1b3f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -625,7 +786,8 @@ Right-click with a chrono bottle (the bottle that stores time as you carry it) t
 ### Borrowed Harvest
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Borrowed Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-herbalism/3-borrowed-harvest.93a57ac21043-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Borrowed Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-herbalism/3-borrowed-harvest.e3301c6608dc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-herbalism/3-borrowed-harvest.59060d5f6ef6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -647,7 +809,8 @@ Chronos leading Hunter makes the **Feral Timekeeper**. [Swap lead to Hunter](/ad
 ### Back to the Wound
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Back to the Wound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-hunter/1-back-to-the-wound.b1855f38e1f3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Back to the Wound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-hunter/1-back-to-the-wound.356e4b53cf9e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Back to the Wound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-hunter/1-back-to-the-wound.e7218a6b3040-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
@@ -662,7 +825,8 @@ Hold a clock in either hand and click while Stalker's Trail shows a blood trail 
 ### Rooted Prey
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Rooted Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-hunter/2-rooted-prey.6b1a6a00cee8-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rooted Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-hunter/2-rooted-prey.15992395a69d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rooted Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-hunter/2-rooted-prey.d8dd262a12fa-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -682,7 +846,8 @@ Passive: with Frozen Moment, your melee hits on a badly wounded mob add a stack,
 ### Overtime Instinct
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overtime Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-hunter/3-overtime-instinct.58fd110794ae-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overtime Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-hunter/3-overtime-instinct.0cc7ac41fb8a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Overtime Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-hunter/3-overtime-instinct.825bd6110adf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -704,7 +869,8 @@ Chronos leading Kinetics makes the **Kinetic Timekeeper**. [Swap lead to Kinetic
 ### Suspended Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Suspended Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-kinetics/1-suspended-smash.3504432b5704-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Suspended Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-kinetics/1-suspended-smash.090c0abd2a1e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Suspended Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-kinetics/1-suspended-smash.171eca5e7202-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -721,7 +887,8 @@ Passive: when Pocket Watch slows your fall (sneak while falling with a clock in 
 ### Long Touch
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Long Touch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-kinetics/2-long-touch.4e3a58bdd4d9-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Long Touch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-kinetics/2-long-touch.4991ffa2887e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Long Touch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-kinetics/2-long-touch.e7d7be86ccbd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -740,7 +907,8 @@ Passive: with Frozen Moment, each hit you land with a spear adds more than one s
 ### Shattered Stillness
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shattered Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-kinetics/3-shattered-stillness.5f40c96f38f4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shattered Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-kinetics/3-shattered-stillness.6722acca1966-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shattered Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-kinetics/3-shattered-stillness.52311ddfe40c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -761,7 +929,8 @@ Chronos leading Nether makes the **Infernal Timekeeper**. [Swap lead to Nether](
 ### Held Fireballs
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Held Fireballs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/1-held-fireballs.808dd86b706f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Held Fireballs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/1-held-fireballs.bad1651c59bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Held Fireballs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/1-held-fireballs.17893aa3d101-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -777,7 +946,8 @@ Passive: your Frozen Moment stasis field catches up to a few ghast fireballs, bl
 ### Lava Hover
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Hover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover.726c3c3581d8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lava Hover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover.bbd7a767c348-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lava Hover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover.b63f75671039-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -793,7 +963,8 @@ Passive: when Pocket Watch slows your fall (sneak while falling with a clock in 
 ### Long Ember
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Long Ember" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/3-long-ember.99a82d969958-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Long Ember" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/3-long-ember.667e54b1a7dd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Long Ember" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/3-long-ember.6282ef1e84a6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -815,7 +986,8 @@ Chronos leading Pickaxes makes the **Deep Timekeeper**. [Swap lead to Pickaxes](
 ### Fast Hours
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fast Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/1-fast-hours.9dd2ed7f3f49-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fast Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/1-fast-hours.971c9a8e5c76-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fast Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/1-fast-hours.a9d57b24bc43-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -834,7 +1006,8 @@ When the field would end, the time it earned opens again on the same spot and ta
 ### Stilled Flow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stilled Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/2-stilled-flow.7b8e1b9865d2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stilled Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/2-stilled-flow.3c8e9e585f34-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stilled Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/2-stilled-flow.21267678d0c9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -849,7 +1022,8 @@ Passive: while your Frozen Moment stasis field (thrown with an amethyst shard) l
 ### Ore Furnace
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ore Furnace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/3-ore-furnace.360523869edc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ore Furnace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/3-ore-furnace.5a8e45f36edf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ore Furnace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/3-ore-furnace.60d0a58761be-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -872,7 +1046,8 @@ Chronos leading Ranged makes the **Far-Sighted Timekeeper**. [Swap lead to Range
 ### Arrow Stop
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arrow Stop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/1-arrow-stop.5749aed14b44-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arrow Stop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/1-arrow-stop.c5de533e6704-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Arrow Stop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/1-arrow-stop.3e355709ffc0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
@@ -889,7 +1064,8 @@ Sneak and right-click the air with a clock in either hand to freeze arrows, trid
 ### Hanging Draw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hanging Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/2-hanging-draw.44072bf10db1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hanging Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/2-hanging-draw.85dd15f3ee30-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hanging Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/2-hanging-draw.2cf2caa958a5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -904,7 +1080,8 @@ Passive: while Pocket Watch slows your fall (sneak while falling with a clock in
 ### Seen This Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seen This Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/3-seen-this-shot.508d16c205d8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seen This Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/3-seen-this-shot.3e5e2e2cc09c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Seen This Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/3-seen-this-shot.78367b0a39aa-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -932,7 +1109,8 @@ Chronos leading Rift makes the **Rifted Timekeeper**. [Swap lead to Rift](/adapt
 ### Recall the Blink
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Recall the Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/1-recall-the-blink.4346ad5caf71-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Recall the Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/1-recall-the-blink.4a4f97129940-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Recall the Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/1-recall-the-blink.ed59b714cf5b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 30 s.
@@ -948,7 +1126,8 @@ Sneak and press swap hands with a clock in either hand shortly after you telepor
 ### Pearl Stasis
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pearl Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/2-pearl-stasis.9df5f1f64dc9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pearl Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/2-pearl-stasis.61a5f5d77d1f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pearl Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/2-pearl-stasis.9dc2de1caecf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -963,7 +1142,8 @@ Passive: an ender pearl you throw while your Frozen Moment stasis field is open 
 ### Void Watch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/3-void-watch.6c47b4fb4203-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/3-void-watch.df9445a2ea3a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Void Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/3-void-watch.eb6c9a2aa437-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 2 min, 90 s, 1 min at levels 1, 2 and 3.
@@ -984,7 +1164,8 @@ Chronos leading Seaborne makes the **Tidal Timekeeper**. [Swap lead to Seaborne]
 ### Stopped Tide
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stopped Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/1-stopped-tide.c14a05d39a73-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stopped Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/1-stopped-tide.637e05c49f17-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stopped Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/1-stopped-tide.b8b46849f604-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -999,7 +1180,8 @@ Passive: when your Frozen Moment stasis field opens in water, the water inside s
 ### Tide Accelerate
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tide Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/2-tide-accelerate.fe98fbf1fbc6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tide Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/2-tide-accelerate.864ea8c91664-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tide Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/2-tide-accelerate.9e0b825bc3ce-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1016,7 +1198,8 @@ Passive: kelp, seagrass and sea pickles inside your time aura (Time Lord's area 
 ### Borrowed Breath
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Borrowed Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/3-borrowed-breath.f6bb8ce1ab6e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Borrowed Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/3-borrowed-breath.b44a746c7afe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/3-borrowed-breath.dd431f39d0c4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1038,7 +1221,8 @@ Chronos leading Stealth makes the **Silent Timekeeper**. [Swap lead to Stealth](
 ### Recall Decoy
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Recall Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/1-recall-decoy.bd71865d2af6-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Recall Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/1-recall-decoy.fe4ff0b1dbf4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Recall Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/1-recall-decoy.73fc64789b4f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1054,7 +1238,8 @@ Passive: when Second Chance rewinds you to where you stood a few seconds ago, a 
 ### Hidden Debt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hidden Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/2-hidden-debt.3ef0a13acfd6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hidden Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/2-hidden-debt.2c94e6393a7a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hidden Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/2-hidden-debt.2e8f58bd6435-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1069,7 +1254,8 @@ Stay hidden with Shadowmeld or Umbral Form to pause the damage you owe from Borr
 ### Frozen Prey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frozen Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/3-frozen-prey.2b2af890a3dc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Frozen Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/3-frozen-prey.36fbfbc81a15-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Frozen Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/3-frozen-prey.0cd9b84f9015-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1090,7 +1276,8 @@ Chronos leading Swords makes the **Bladed Timekeeper**. [Swap lead to Swords](/a
 ### Echo Strike
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Echo Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike.9ee5b32f33dc-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Echo Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike.9fb44f6fe9d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Echo Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike.22f25930959e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1108,7 +1295,8 @@ Passive: every few melee hits with a sword, the last one strikes again a moment 
 ### Held Bleed
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Held Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/2-held-bleed.0851ad0faf33-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Held Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/2-held-bleed.0215656c3867-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Held Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/2-held-bleed.6b0f070f09c5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1123,7 +1311,8 @@ Passive: Witherblade bleed (magic damage your sword hits keep dealing for a few 
 ### Last Second Parry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Last Second Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/3-last-second-parry.ed5b3a9ff2f7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Last Second Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/3-last-second-parry.927cc2ad0630-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Last Second Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/3-last-second-parry.b8c516555901-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1146,7 +1335,8 @@ Chronos leading Taming makes the **Wild Timekeeper**. [Swap lead to Taming](/ada
 ### Rewound Companion
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rewound Companion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-taming/1-rewound-companion.05dae2bf45ee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rewound Companion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-taming/1-rewound-companion.2f48e366cb1c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rewound Companion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-taming/1-rewound-companion.be5cbd912a16-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1162,7 +1352,8 @@ Passive: when one of your pets would die, it rewinds instead: it goes back to wh
 ### Pack in Stasis
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack in Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-taming/2-pack-in-stasis.0046a02f3b9f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack in Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-taming/2-pack-in-stasis.5a7c73620b18-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack in Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-taming/2-pack-in-stasis.36099ad7ee86-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1177,7 +1368,7 @@ Passive: your pets deal extra damage to mobs held in your Frozen Moment stasis f
 ### Bottled Recovery
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-taming/3-bottled-recovery.b9fd48082500-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bottled Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-taming/3-bottled-recovery.0dd02287272e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1198,7 +1389,8 @@ Chronos leading TragOul makes the **Sanguine Timekeeper**. [Swap lead to TragOul
 ### Echoed Deaths
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Echoed Deaths" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/1-echoed-deaths.e2d0daebeb0b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Echoed Deaths" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/1-echoed-deaths.98d21d22def7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Echoed Deaths" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/1-echoed-deaths.40ba18396335-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1215,7 +1407,8 @@ Passive: when Second Chance rewinds you to where you stood a few seconds ago, ea
 ### Frozen Tithe
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frozen Tithe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/2-frozen-tithe.9f07aa5982f4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Frozen Tithe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/2-frozen-tithe.1bccc9f5d5c4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Frozen Tithe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/2-frozen-tithe.fac09869819b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1231,7 +1424,8 @@ Passive: every second while your Frozen Moment stasis field (thrown with an amet
 ### Remembered Death
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Remembered Death" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/3-remembered-death.e8eaf0d26f10-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Remembered Death" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/3-remembered-death.09272d8537a1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Remembered Death" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/3-remembered-death.43c01badfdf4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1253,7 +1447,8 @@ Chronos leading Unarmed makes the **Iron-Fisted Timekeeper**. [Swap lead to Unar
 ### Held Combo
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Held Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/1-held-combo.8e634add757c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Held Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/1-held-combo.c46bdadd0852-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Held Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/1-held-combo.31646c28cab0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s.
@@ -1268,7 +1463,8 @@ Sneak and click with a clock in either hand while you have Unbroken Combo stacks
 ### Recall Grip
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Recall Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/2-recall-grip.076b17b381dc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Recall Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/2-recall-grip.b7ad37e4c590-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Recall Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/2-recall-grip.9c4c0c63543e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1283,7 +1479,8 @@ Passive: when Second Chance rewinds you to where you stood a few seconds ago whi
 ### Punch Interest
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Punch Interest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/3-punch-interest.e9caf2a155ab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Punch Interest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/3-punch-interest.e19442f9e6a2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Punch Interest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/3-punch-interest.90ca23566f18-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

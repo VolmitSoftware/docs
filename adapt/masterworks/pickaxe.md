@@ -2,7 +2,7 @@
 title: "Pickaxe Masterwork"
 description: "How Deep Reach works, which Pickaxe adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T11:38:18.633Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Mine with a pickaxe from three blocks farther away. Veinminer and Tunnel Bore st
 Open [Pickaxe](/adapt/25-skill-pickaxes) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Deep Reach for free. This permanently closes [mutations involving Pickaxe](/adapt/mutation-abilities/pickaxe).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Pickaxe, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/pickaxe.4db511fa3b96-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Pickaxe, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/pickaxe.9ebd78ebf6a0-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,17 +30,30 @@ Each mastery costs **20 Pickaxe knowledge**. Its learned members share one power
 
 ### Veinbreaker
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Veinbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker.0691a778ec2b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Veinbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker.bd58fcb7d8a3-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Veinminer jumps a 1-block stone gap to the same ore.
 
 **Shared slot** · Veinminer, Autosmelt, Pickaxe Drop to Inventory, Ore Chisel
 
 ### Borer
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Borer" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/borer.bfb97801b8bc-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Deepslate and obsidian speed boosts last 5 seconds longer.
 
 **Shared slot** · Tunnel Bore, Deep Core, Obsidian Rush, Stone Skin
 
 ### Ore Reader
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ore Reader" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/ore_reader.2bf1c38d6f2a-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Glow Miner's range is multiplied by 2 for 60 seconds after a Quarry Sense scan.
 

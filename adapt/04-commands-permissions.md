@@ -27,6 +27,7 @@ Commands name skills and adaptations by id: `swords`, `rift`, `herbalism/luck`, 
 | `/adapt debug dump [upload=true]` | `adapt.debugdump` | Save a diagnostic report, uploading by default |
 | `/adapt effects [enabled=toggle]` | `adapt.effects` | Turns the aesthetic particles and sounds of your own abilities on or off. `true`, `on`, `false` or `off` set it; omitted, it toggles. Refused while the server sets the preference |
 | `/adapt theme [tone=toggle]` | `adapt.theme` | Shows the Adapt book on light or dark paper. `light` or `dark` sets it; omitted, it switches. Refused while the server sets the preference |
+| `/adapt hud <line> [enabled=toggle]` | `adapt.hud` | Shows or hides one of your own HUD lines: `xp` (skill XP gains), `level` (level-up notices) or `widgets` (the resource pack's HUD widgets). `true`, `on`, `false` or `off` set it; omitted, it toggles. The server's `actionbarNotifyXp`, `actionbarNotifyLevel` and `pack.hud` set where each starts. The same three switches are in the settings menu |
 | `/adapt configure` | `adapt.configurator` | Open the configuration menu |
 | `/adapt reload` | `adapt.configurator` | Apply config and language files edited on disk. Needed when `hotload` is `false` |
 | `/adapt boost [seconds=10] [multiplier=10] [player]` | `adapt.boost` | Add a temporary player XP multiplier |
@@ -129,7 +130,7 @@ Items that only exist for something in a world are not given: Dormant Golems and
 
 ## Permissions
 
-Most command permissions default to operators. `adapt.effects`, `adapt.theme`, `adapt.mutate`, `adapt.masterwork`, `adapt.pack`, `adapt.language.self`, and `volmit.language.self` are available to players by default.
+Most command permissions default to operators. `adapt.effects`, `adapt.theme`, `adapt.hud`, `adapt.mutate`, `adapt.masterwork`, `adapt.pack`, `adapt.language.self`, and `volmit.language.self` are available to players by default.
 
 | Permission | Purpose |
 |---|---|
@@ -153,6 +154,7 @@ Most command permissions default to operators. `adapt.effects`, `adapt.theme`, `
 | `adapt.golemancy.admin` | List, release, and wake other players' golems, and manage node returns; node returns also require operator status |
 | `adapt.effects` | Use `/adapt effects` |
 | `adapt.theme` | Use `/adapt theme` |
+| `adapt.hud` | Use `/adapt hud` |
 | `adapt.debug` | Use debug mode |
 | `adapt.debugdump` | Save and optionally upload diagnostic reports; default `op` |
 | `adapt.update` | Receive Adapt update notices and see Adapt in `/volmit plugins updates`; default `op`. See [Update notifications](/volmlib/api/github-releases) |

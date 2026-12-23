@@ -2,7 +2,7 @@
 title: "Mutations"
 description: "Merge two skills into a mutated skill with upgrades and pair abilities"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-21T01:45:06.300Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -22,6 +22,12 @@ A mutation combines two skills into one. The new skill earns XP from both and tr
 - Both skills are enabled and have adaptations on this server. Kinetics cannot be mutated on Minecraft versions where it has no adaptations.
 
 ## Mutate two skills
+
+**Choosing a mutation**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Choosing a mutation" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutate.ce01955b2a5e-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 1. Open the skill menu and open the skill that should lead.
 2. Press Mutate and pick the partner. A skill that cannot join says why.
@@ -47,6 +53,12 @@ The Mutate screen shows this before you confirm, with a `Cost` line for the leve
 - The new level pays no level-up rewards. Your master level does not change.
 
 ## What you get
+
+**Mutated skill details**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mutated skill details" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutated-skill-page.88ad83b274e8-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 - One skill in place of two. Everything either parent earns XP for goes to it. When one action pays both parents, it gets the larger award plus a quarter of the smaller one. Its XP allowance is 1.5 times a normal skill's.
 - Six upgrades: the lead's three, then the partner's three. Each has 3 levels for 13, 13 and 16 knowledge and uses one power slot. Upgrades that give you a craftable tool or deployable cost 15, 14 and 18: Master Builder, Skyhook, Wrecking Hand, Pocket Realm, Earthshaker, Landshaper, Field Workshop, Harvest Moon, Leviathan, One Mind, Skyrunner, Omniscience, Forgemaster, Stormshot, Apex Predator, Tempest Flow and Master Distiller.
@@ -170,6 +182,12 @@ Tools that place or break many blocks work a few blocks per tick. Each placed bl
 {.dense}
 
 ## Undoing a mutation
+
+**Undoing a mutation**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Undoing a mutation" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unmutate.e460d273b55e-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Players cannot undo their own mutations. An admin can with `/adapt unmutate`. A player in debug mode (`/adapt debug mode`) also gets an Unmutate button on the mutated skill.
 

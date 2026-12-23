@@ -2,7 +2,7 @@
 title: "Taming Masterwork"
 description: "How Pack Mind works, which Taming adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T10:11:59.214Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Use Alpha's Command to send every combat pet within 32 blocks leaping at your ma
 Open [Taming](/adapt/31-skill-taming) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Pack Mind for free. This permanently closes [mutations involving Taming](/adapt/mutation-abilities/taming).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Taming, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/taming.33382b87fef8-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Taming, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/taming.d089b63f8bd7-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,17 +30,32 @@ Each mastery costs **20 Taming knowledge**. Its learned members share one power 
 
 ### Pack Strength
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/pack_strength.798e475f7d8b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/pack_strength.4b17c479ae53-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 The leader aura passes from pet to pet within 8 blocks of each other.
 
 **Shared slot** · Tame Health, Tame Damage, Tame Regeneration, Pack Leader Aura
 
 ### Whistle Call
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Whistle Call" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/whistle_call.bf7338c8acbd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Whistle Call" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/whistle_call.70d9f0ea99b6-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Beast Recall brings up to 6 pets, each with 5 seconds of Battle Bond buffs.
 
 **Shared slot** · Alpha's Command, Beast Recall, Fetch, Battle Bond
 
 ### Oathbound
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Oathbound" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound.24fc5260b1b0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Oathbound" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound.c672e0db12d0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 A pet that takes your share gains Resistance I for 3 seconds.
 

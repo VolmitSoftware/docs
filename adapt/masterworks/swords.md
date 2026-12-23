@@ -2,7 +2,7 @@
 title: "Swords Masterwork"
 description: "How Parry works, which Swords adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T10:11:24.450Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Swing your sword in the quarter second before a melee hit lands. A successful pa
 Open [Swords](/adapt/30-skill-swords) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Parry for free. This permanently closes [mutations involving Swords](/adapt/mutation-abilities/swords).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Swords, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/swords.dc518860b91e-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Swords, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/swords.d145c04d07c7-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,17 +30,31 @@ Each mastery costs **20 Swords knowledge**. Its learned members share one power 
 
 ### Venomed Edge
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Venomed Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/swords/venomed_edge.47244f02bb9b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Venomed Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/swords/venomed_edge.4e01a2260921-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 A target both poisoned and bleeding is slowed even when it stands still.
 
 **Shared slot** · Poisoned Blade, Bloody Blade, Hamstring
 
 ### Bladedance
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bladedance" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/swords/bladedance.44c9d4444b13-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bladedance" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/swords/bladedance.a45214bf7770-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Lunge and cyclone hits add 2 attack-speed stacks. Getting hit removes only 1.
 
 **Shared slot** · Blade Flow, Lunge Strike, Crimson Cyclone, Dual Wield Stance
 
 ### Single Combat
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Single Combat" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/swords/single_combat.056a3e93f7a0-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 One-on-one, your after-block strike gets the low-health bonus at any health.
 

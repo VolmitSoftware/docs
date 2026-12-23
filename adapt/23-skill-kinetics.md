@@ -2,7 +2,7 @@
 title: "Skill - Kinetics"
 description: "Kinetics XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-23T12:25:40.733Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -10,6 +10,13 @@ dateCreated: 2026-08-09T00:00:00.000Z
 Kinetics gains XP from mace smashes, spear charges, knockback, slime or bed bounces, piston launches, levitation, large survived falls, falling anvils, and working an anvil or grindstone. A fall that hurts you pays `fallXpPerBlock` per block past the first `fallXpFreeBlocks`, up to `fallXpCap`, at most once per `fallXpCooldownMs`; landing within `fallXpRepeatRadius` blocks of one of your last three paid landings pays nothing. Softened or cushioned falls pay the break-fall award instead. Taking an anvil result pays `anvilUseXpPerLevel` per experience level it cost. Taking a grindstone result pays `grindstoneXpPerEnchantLevel` per enchantment level removed, curses excluded; repairs that strip nothing pay nothing. Its 18 adaptations change movement, mace attacks, and spear combat. Most combat hooks require Paper events. Placed anvils stay tracked through piston movement and falling, so the owner and nearby players receive credit when an anvil hits.
 
 [Watch the Kinetics Masterwork walkthrough](/adapt/masterworks/kinetics) to see **Perpetual Motion**, the 3 masteries, the capstone and each adaptation’s bonuses.
+
+**Reaching level 15**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/kinetics/level_up.9786bd8fd4c9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/kinetics/level_up.76ee2b7c66f4-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ## Adaptations
 
@@ -21,7 +28,7 @@ A spear is any of the seven spear items, wooden through netherite, and a mace is
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Moon Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/moon_jump.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Moon Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/moon_jump.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Moon Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/moon_jump.33d9eaf57671-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 2 knowledge, then 4 per level
@@ -44,7 +51,7 @@ Personal controls: Base jump assistance (on/off); Floaty hop (While sneaking/Eve
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rubber Soul" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Rubber Soul" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Rubber Soul" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul.7f9dffbbe6fa-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 2 knowledge, then 4 per level
@@ -64,7 +71,7 @@ Personal controls: Base landing bounce (on/off); Extra springy-block bounce (on/
 ### Soft Catch (`kinetics-soft-catch`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soft Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/soft_catch.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Soft Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/soft_catch.3ed1153bbfe1-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Soft Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/soft_catch.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -84,7 +91,7 @@ Fall damage is reduced on slime, honey, any bed, a hay bale, powder snow, sponge
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Surface Skate" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/surface_skate.c2a5cbb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Surface Skate" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/surface_skate.c2a5cbb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Surface Skate" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/surface_skate.b713f5107ba7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 2 knowledge, then 4 per level
@@ -106,8 +113,8 @@ Personal controls: Skating control (While sprinting/Always, sneak to brake). Arm
 ### Terminal Toggle (`kinetics-terminal-toggle`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Terminal Toggle" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/terminal_toggle.c2a5cbb-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Terminal Toggle" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/terminal_toggle.c2a5cbb-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Terminal Toggle" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/terminal_toggle.00a8cc6c1771-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Terminal Toggle" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/terminal_toggle.3ec5f7a9ea84-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 3 levels · 2 knowledge, then 4 per level
@@ -130,8 +137,8 @@ Personal controls: Midair mode cycle (Dive then hang/Hang then dive/Dive only/Ha
 ### Heavy Frame (`kinetics-heavy-frame`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heavy Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/heavy_frame.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Heavy Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/heavy_frame.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Heavy Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/heavy_frame.8d552a5ad8b0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Heavy Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/heavy_frame.8f3d1efec259-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 2 knowledge, then 4 per level
@@ -155,7 +162,7 @@ Personal controls: Stance control (Hold sneak/Tap to toggle stance).
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mass Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/mass_shift.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Mass Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/mass_shift.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Mass Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/mass_shift.fbd63f0232d2-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 3 levels · 5 knowledge, then 6 per level
@@ -176,8 +183,8 @@ Personal controls: Form selection (Look direction/Cycle Titan, Pocket, normal).
 ### Meteor Cadence (`kinetics-meteor-cadence`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Meteor Cadence" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/meteor_cadence.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Meteor Cadence" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/meteor_cadence.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Meteor Cadence" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/meteor_cadence.90c73bcb1828-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Meteor Cadence" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/meteor_cadence.493a4945092f-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 2 knowledge, then 4 per level
@@ -199,9 +206,16 @@ Personal controls: Dive control (While sneaking/Every eligible fall).
 
 ### Breachwright (`kinetics-breachwright`)
 
+**Side view**
+
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Breachwright" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Breachwright" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright-side.1d5632162117-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright-side.77e2a7f1a9d4-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Breachwright" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright.d8a42b327b25-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Breachwright" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright.feae2a8133b6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 2 knowledge, then 4 per level
@@ -221,8 +235,8 @@ A landed mace smash removes armor and armor toughness from that target. At level
 ### Windburst (`kinetics-windburst`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Windburst" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/windburst.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Windburst" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/windburst.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Windburst" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/windburst.642450d4ce02-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Windburst" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/windburst.2e774ce5d2ea-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 2 knowledge, then 4 per level
@@ -245,6 +259,18 @@ Personal controls: Hostile targets only (on/off); Require sneak for shockwave (o
 | `masterworkDamageFactor` | `4` | Masterwork: additional shockwave damage at max level. |
 
 ### Quake Guard (`kinetics-quake-guard`)
+
+**Side view**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/quake_guard-side.00c35dbf0453-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/quake_guard-side.059fc5e72f78-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quake Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/quake_guard.b300b1697718-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quake Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/quake_guard.5665060c1c65-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quake Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/kinetics-quake-guard-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -269,8 +295,8 @@ Each landed mace smash grants a short brace of knockback resistance, armor tough
 ### Rebound Anvil (`kinetics-rebound-anvil`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rebound Anvil" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rebound_anvil.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Rebound Anvil" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rebound_anvil.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Rebound Anvil" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rebound_anvil.c5cad20f65ca-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Rebound Anvil" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rebound_anvil.23c865d7f294-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 3 levels · 4 knowledge, then 5 per level
@@ -292,7 +318,7 @@ Personal controls: Rebound bounce (on/off); Landing cushion (on/off).
 ### Phalanx Reach (`kinetics-phalanx-reach`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Phalanx Reach" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/phalanx_reach.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Phalanx Reach" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/phalanx_reach.84cc1bd3a663-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Phalanx Reach" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/phalanx_reach.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -307,9 +333,16 @@ Entity interaction range is higher while a spear is in the main hand, and it dro
 
 ### Charge Lance (`kinetics-charge-lance`)
 
+**Side view**
+
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Charge Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/charge_lance.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Charge Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/charge_lance.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/charge_lance-side.d685ce007f69-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/charge_lance-side.3806f0c69b93-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Charge Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/charge_lance.43113adc49f5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Charge Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/charge_lance.e13d2b623253-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 2 knowledge, then 4 per level
@@ -331,7 +364,7 @@ Spear damage scales with recent horizontal speed and does not apply while riding
 ### Impale Pin (`kinetics-impale-pin`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Impale Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/impale_pin.c2a5cbb-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Impale Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/impale_pin.a4e56e5d3bc5-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Impale Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/impale_pin.c2a5cbb-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -355,8 +388,8 @@ A spear hit inside the distance band applies Slowness. Distance is measured from
 ### Lunge Conductor (`kinetics-lunge-conductor`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lunge Conductor" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/lunge_conductor.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Lunge Conductor" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/lunge_conductor.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Lunge Conductor" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/lunge_conductor.d201a0604a8b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Lunge Conductor" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/lunge_conductor.a90fd964cbeb-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 3 levels · 3 knowledge, then 4 per level
@@ -377,8 +410,8 @@ Personal controls: Extra lunge travel (on/off).
 ### Mounted Shock (`kinetics-mounted-shock`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mounted Shock" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/mounted_shock.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Mounted Shock" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/mounted_shock.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Mounted Shock" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/mounted_shock.beb1e62537b0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Mounted Shock" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/mounted_shock.44c54fac2398-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 3 knowledge, then 4 per level
@@ -398,8 +431,8 @@ Spear hits while riding scale with the mount's speed, not the rider's, and stack
 ### Dead Zone (`kinetics-dead-zone`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dead Zone" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/dead_zone.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Dead Zone" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/dead_zone.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Dead Zone" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/dead_zone.06d48bca1311-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Dead Zone" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/dead_zone.1231a1686370-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 3 levels · 4 knowledge, then 5 per level

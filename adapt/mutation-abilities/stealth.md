@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Stealth"
 description: "The abilities of every mutation Stealth leads"
 published: true
-date: 2026-12-16T02:10:41.075Z
+date: 2026-12-23T15:34:09.501Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -18,6 +18,20 @@ Each ability's settings are in `adaptations/adapt/mutated/stealth/adapt/<partner
 Stealth leading Agility makes the **Fleet Shade**. [Swap lead to Agility](/adapt/mutation-abilities/agility#stealth)
 
 [← Previous](/adapt/mutation-abilities/seaborne#unarmed "Iron-Fisted Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#architect "Stonewrought Shade")
+
+**Gargoyle**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Gargoyle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/1-gargoyle.4e1e759b85fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gargoyle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/1-gargoyle.32294d8cbfba-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Rooftop Chain**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rooftop Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/2-rooftop-chain.9b09bbca39f5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rooftop Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/2-rooftop-chain.8d106aa3db8e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Clinging Shadow
 
@@ -58,7 +72,8 @@ Passive: once you have sprinted for a few seconds without stopping, drops near y
 ### Pounce Strike
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Pounce Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/3-pounce-strike.0a00031387e2-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pounce Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/3-pounce-strike.65f847f4f346-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pounce Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/3-pounce-strike.04724ce7f74c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
@@ -77,6 +92,27 @@ Passive: with Death Mark, a melee hit on a mob that cannot see you, landed right
 Stealth leading Architect makes the **Stonewrought Shade**. [Swap lead to Architect](/adapt/mutation-abilities/architect#stealth)
 
 [← Previous](/adapt/mutation-abilities/stealth#agility "Fleet Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#axes "Cleaving Shade")
+
+**Smoke Cage**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Smoke Cage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/1-smoke-cage.d84d6882b698-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smoke Cage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/1-smoke-cage.1b71bfc1d4d6-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Knockout Brick**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Knockout Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/2-knockout-brick.703beb8610fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Knockout Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/2-knockout-brick.ec02076561b3-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Vanishing Wall**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Vanishing Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/3-vanishing-wall.65f296b5e22e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Vanishing Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/3-vanishing-wall.e617f65afa7d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Smoke Blind
 
@@ -132,10 +168,25 @@ Stealth leading Axes makes the **Cleaving Shade**. [Swap lead to Axes](/adapt/mu
 
 [← Previous](/adapt/mutation-abilities/stealth#architect "Stonewrought Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#blocking "Shielded Shade")
 
+**Headsman's Hew**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Headsman&#x27;s Hew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-headsmans-hew.5e18c239591c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Headsman&#x27;s Hew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-headsmans-hew.3cf90884d44d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Woodsman's Switch**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Woodsman&#x27;s Switch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-woodsmans-switch.850478650434-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Woodsman&#x27;s Switch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-woodsmans-switch.f74ae6d488c4-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Ambush Cleave
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Ambush Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/1-ambush-cleave.a1b7ed720e04-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ambush Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/1-ambush-cleave.9131d0167249-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ambush Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/1-ambush-cleave.fd96b023071c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -190,6 +241,27 @@ Passive: while Umbral Form keeps you invisible (it turns you invisible while you
 Stealth leading Blocking makes the **Shielded Shade**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#stealth)
 
 [← Previous](/adapt/mutation-abilities/stealth#axes "Cleaving Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#brewing "Distilled Shade")
+
+**Bulwark Double**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bulwark Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/1-bulwark-double.e42cfb10ca04-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bulwark Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/1-bulwark-double.57797404a22e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Blindside Bash**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blindside Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash.372fd007cb37-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blindside Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash.2e9915706c80-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Shadow Guard**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shadow Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/3-shadow-guard.d10c4d61a0a9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shadow Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/3-shadow-guard.3802e66fd6af-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Shielded Decoy
 
@@ -250,10 +322,25 @@ Stealth leading Brewing makes the **Distilled Shade**. [Swap lead to Brewing](/a
 
 [← Previous](/adapt/mutation-abilities/stealth#blocking "Shielded Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#chronos "Timeless Shade")
 
+**Cataract**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cataract" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-cataract.cedfa3cb635f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cataract" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-cataract.ee766dcb9330-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Bottled Shadow**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bottled Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-bottled-shadow.c0b56cfd8802-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bottled Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-bottled-shadow.57f44ab9994d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Coated Ambush
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Coated Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/1-coated-ambush.e309018bc7ae-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Coated Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/1-coated-ambush.d014ef7fb78d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Coated Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/1-coated-ambush.a44924d76c50-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -305,7 +392,8 @@ Stealth leading Chronos makes the **Timeless Shade**. [Swap lead to Chronos](/ad
 ### Still Shadows
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Still Shadows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/1-still-shadows.691b0c82b2e3-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Still Shadows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/1-still-shadows.98508d5f7898-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Still Shadows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/1-still-shadows.33303bae7cd8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -326,7 +414,8 @@ Passive: while Umbral Form keeps you invisible (it turns you invisible while you
 ### Retracing Decoy
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Retracing Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/2-retracing-decoy.c132327e150e-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Retracing Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/2-retracing-decoy.18d163fe941e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Retracing Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/2-retracing-decoy.6483f18678af-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -343,7 +432,8 @@ Passive: each decoy you leave with Phantom Decoy (a copy of you that nearby mobs
 ### Felt Before
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Felt Before" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before.a4115f3f2c7e-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Felt Before" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before.26a843a95407-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Felt Before" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before.c04e2996d5dc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -365,7 +455,7 @@ Stealth leading Crafting makes the **Forged Shade**. [Swap lead to Crafting](/ad
 ### Quiet Disassembly
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quiet Disassembly" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/1-quiet-disassembly.b7600ebf86e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quiet Disassembly" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/1-quiet-disassembly.69adbce8e922-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -381,7 +471,8 @@ Passive: a melee hit on a mob that cannot see you (you sneak while it looks away
 ### Snatch and Pack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Snatch and Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/2-snatch-and-pack.13d82daf8832-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Snatch and Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/2-snatch-and-pack.8b7f782eefd5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Snatch and Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/2-snatch-and-pack.a60497a793e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -398,7 +489,8 @@ Passive: while you sneak, whenever your count of an ingot or gem rises to nine o
 ### Stolen Pattern
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stolen Pattern" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/3-stolen-pattern.525aafa0b467-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stolen Pattern" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/3-stolen-pattern.160d2ae5385f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stolen Pattern" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/3-stolen-pattern.910d5ab902bd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -420,7 +512,7 @@ Stealth leading Discovery makes the **Wayfaring Shade**. [Swap lead to Discovery
 ### Shadow Survey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shadow Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-discovery/1-shadow-survey.a108a60cd3bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shadow Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-discovery/1-shadow-survey.b352366e4a88-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -439,7 +531,7 @@ Passive: while Umbral Form keeps you invisible (it turns you invisible while you
 ### Relic Pilfer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Relic Pilfer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-discovery/2-relic-pilfer.c9a8858cafa5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Relic Pilfer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-discovery/2-relic-pilfer.797784f541b4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -454,7 +546,8 @@ Passive: your first melee hit on each mob that cannot see you (you sneak while i
 ### Stone Ghost
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Stone Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-discovery/3-stone-ghost.2218f20269c2-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stone Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-discovery/3-stone-ghost.617bcaf327a3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stone Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-discovery/3-stone-ghost.b8183f1aa576-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -477,7 +570,7 @@ Stealth leading Enchanting makes the **Runic Shade**. [Swap lead to Enchanting](
 ### Lifted Enchant
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lifted Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/1-lifted-enchant.5dcf392e8c57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lifted Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/1-lifted-enchant.d3e73086d896-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -492,7 +585,8 @@ Passive: a melee hit on a mob that cannot see you (you sneak while it looks away
 ### Thorny Double
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Thorny Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/2-thorny-double.e8f248fbaa7d-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thorny Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/2-thorny-double.533b42296d9e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thorny Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/2-thorny-double.71c3d37c6abe-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 0.5 s.
@@ -511,7 +605,8 @@ Passive: each mob that strikes your decoy (the copy of you Phantom Decoy leaves)
 ### Enchanted Snatch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Enchanted Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/3-enchanted-snatch.6e1677062168-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Enchanted Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/3-enchanted-snatch.dbad4558f338-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Enchanted Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/3-enchanted-snatch.5c982cf6d866-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -535,7 +630,8 @@ Stealth leading Excavation makes the **Earthen Shade**. [Swap lead to Excavation
 ### Dust Cloud
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Dust Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-excavation/1-dust-cloud.06778977c4cf-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dust Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-excavation/1-dust-cloud.6e9793dde74b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Dust Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-excavation/1-dust-cloud.e0556975ce93-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -552,8 +648,8 @@ Press sneak holding dirt, sand, gravel or another soft ground block, and no gunp
 ### Mound Decoy
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mound Decoy with the Adapt client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-excavation/2-mound-decoy.aa0afaf7e1db-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mound Decoy with the Adapt client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-excavation/2-mound-decoy.ff11f9dc5f04-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mound Decoy with the Adapt client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-excavation/2-mound-decoy.8ce920263b1a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mound Decoy with the Adapt client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-excavation/2-mound-decoy.5c902cf36a05-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 <details class="col-12 col-md-6 mx-0 pa-0">
@@ -595,7 +691,7 @@ Passive: when you leave a decoy with Phantom Decoy (a copy of you that nearby mo
 ### Sounding Steps
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sounding Steps" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-excavation/3-sounding-steps.4ed45c93c870-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sounding Steps" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-excavation/3-sounding-steps.58a36757bf3e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -615,6 +711,20 @@ Passive: while you sneak, ore blocks around you get an outline only you can see,
 Stealth leading Golemancy makes the **Clockwork Shade**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#stealth)
 
 [← Previous](/adapt/mutation-abilities/stealth#excavation "Earthen Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#herbalism "Verdant Shade")
+
+**Golem Cover**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/2-golem-cover.1a0228449edf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/2-golem-cover.3cef2395414d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Hollow Golem**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hollow Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/1-hollow-golem.5ef2bdd537a3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hollow Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/1-hollow-golem.4baa64909230-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Golem Double
 
@@ -655,7 +765,8 @@ Passive: while you sneak with your inventory and hotbar full, drops near you are
 ### Flanking Assassin
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Flanking Assassin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/3-flanking-assassin.a642275543d3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Flanking Assassin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/3-flanking-assassin.ea3644622b32-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Flanking Assassin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/3-flanking-assassin.ea346cb169ba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -674,6 +785,27 @@ Passive: with Death Mark, once a mob has been fighting one of your golems for a 
 Stealth leading Herbalism makes the **Verdant Shade**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#stealth)
 
 [← Previous](/adapt/mutation-abilities/stealth#golemancy "Clockwork Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#hunter "Feral Shade")
+
+**Greenstep**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Greenstep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-greenstep.6aafcef43fe2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Greenstep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-greenstep.9c0dc0096207-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Reaping**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Reaping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-reaping.f54c6c1a0450-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-reaping.29b98a818956-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Tall Grass**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tall Grass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/1-tall-grass.d312f74e6450-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tall Grass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/1-tall-grass.36f157f62146-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Hedge Hide
 
@@ -735,10 +867,24 @@ Stealth leading Hunter makes the **Feral Shade**. [Swap lead to Hunter](/adapt/m
 
 [← Previous](/adapt/mutation-abilities/stealth#herbalism "Verdant Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#kinetics "Kinetic Shade")
 
+**Wounded Prey**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wounded Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/3-wounded-prey.45d866788c38-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wounded Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/3-wounded-prey.f0c1a8d1642b-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Borrowed Bruises**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Borrowed Bruises" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises.f03ff29a8e71-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Bruises" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises.64ceb2516d13-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Stalker's Ramp
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stalker's Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/1-stalkers-ramp.fe7468b40786-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stalker's Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/1-stalkers-ramp.7703ca67501a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -794,7 +940,8 @@ Stealth leading Kinetics makes the **Kinetic Shade**. [Swap lead to Kinetics](/a
 ### Low Glide
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Low Glide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/1-low-glide.f3662e3ff9be-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Low Glide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/1-low-glide.ae1f673a7601-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Low Glide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/1-low-glide.d65f6887060f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -812,7 +959,8 @@ Sneak right out of a sprint to keep sliding at a share of your sprint speed, ins
 ### Pinned Pockets
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pinned Pockets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/2-pinned-pockets.dbf5f16c8908-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pinned Pockets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/2-pinned-pockets.a96af7de9d9b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pinned Pockets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/2-pinned-pockets.cc0ee8d12f84-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -830,7 +978,8 @@ Passive: a melee hit on a mob pinned by Lancer (slowed by your spear hit) has a 
 ### Grounded Ghost
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Grounded Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/3-grounded-ghost.4d7536dab456-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grounded Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/3-grounded-ghost.9ccf2d7251cc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grounded Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/3-grounded-ghost.a78b23217995-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -852,7 +1001,8 @@ Stealth leading Nether makes the **Infernal Shade**. [Swap lead to Nether](/adap
 ### Ember Pellet
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Ember Pellet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-nether/1-ember-pellet.246d4298f32d-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ember Pellet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-nether/1-ember-pellet.ecd5d63ca33f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ember Pellet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-nether/1-ember-pellet.1254d17e5d8d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -870,7 +1020,8 @@ Press sneak with gunpowder in either hand to throw a smoke cloud where you look,
 ### Lava Snatch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-nether/2-lava-snatch.982a8bb70e42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lava Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-nether/2-lava-snatch.7a020d7062e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lava Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-nether/2-lava-snatch.4027292038e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -887,6 +1038,7 @@ Passive: while you sneak, drops near you that sit in lava or fire, or are alread
 ### Crouched Ember
 
 <div class="adapt-demo">
+<video aria-label="First-person demonstration of Crouched Ember" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-nether/3-crouched-ember.186167be8915-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Crouched Ember" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-nether/3-crouched-ember.ddcb5c631e9d-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -908,7 +1060,7 @@ Stealth leading Pickaxes makes the **Deep Shade**. [Swap lead to Pickaxes](/adap
 ### Burglar's Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Burglar's Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-pickaxe/1-burglars-pick.80cd7cb12fbf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Burglar's Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-pickaxe/1-burglars-pick.c67eaebddab5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -924,7 +1076,7 @@ Sneak and break a tripwire, tripwire hook or pressure plate with a pickaxe to ta
 ### Sneak Rations
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sneak Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-pickaxe/2-sneak-rations.4d3d47eed662-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sneak Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-pickaxe/2-sneak-rations.bb52ccb9a943-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -939,7 +1091,8 @@ Passive: each ore block you break while sneaking gives you back part of a hunger
 ### Hidey Hole
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hidey Hole" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-pickaxe/3-hidey-hole.6585c8cdb4e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hidey Hole" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-pickaxe/3-hidey-hole.0a16671da5b8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hidey Hole" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-pickaxe/3-hidey-hole.172da999c9e4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 40 s, 30 s, 20 s at levels 1, 2 and 3.
@@ -963,7 +1116,8 @@ Stealth leading Ranged makes the **Far-Sighted Shade**. [Swap lead to Ranged](/a
 ### Decoy Archer
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Decoy Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/1-decoy-archer.86e76bf10af4-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Decoy Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/1-decoy-archer.a4fe57cdd126-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Decoy Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/1-decoy-archer.8cc8bc4a7e51-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -981,6 +1135,7 @@ Carry regular arrows to let your Phantom Decoy draw a bow and track a mob drawn 
 ### Smoke Arrow
 
 <div class="adapt-demo">
+<video aria-label="First-person demonstration of Smoke Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/2-smoke-arrow.5536c9abe812-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Smoke Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/2-smoke-arrow.88204edeba3a-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -998,7 +1153,7 @@ Shoot a fully drawn bow with gunpowder in your off hand, and the arrow bursts in
 ### Hunter's Sight Line
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunter's Sight Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/3-hunters-sight-line.8c6307329ffa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hunter's Sight Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/3-hunters-sight-line.20c029d9c04c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1022,7 +1177,8 @@ Stealth leading Rift makes the **Rifted Shade**. [Swap lead to Rift](/adapt/muta
 ### Void Step
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Void Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/1-void-step.074b65429fca-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/1-void-step.2a516e7116ef-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Void Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/1-void-step.3444ce65b9da-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1038,7 +1194,8 @@ Right-click a mob that cannot see you (you sneak while it looks away, or you are
 ### Pearl Decoy
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Pearl Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/2-pearl-decoy.60af2617e190-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pearl Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/2-pearl-decoy.c923ecc41d4c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pearl Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/2-pearl-decoy.ad650afeb6ec-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1055,6 +1212,7 @@ Throw an ender pearl while your decoy (the copy of you Phantom Decoy leaves) sta
 ### Quiet Spoils
 
 <div class="adapt-demo">
+<video aria-label="First-person demonstration of Quiet Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/3-quiet-spoils.57fca8e9f241-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quiet Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/3-quiet-spoils.e1c03aab6d03-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1078,7 +1236,8 @@ Stealth leading Seaborne makes the **Tidal Shade**. [Swap lead to Seaborne](/ada
 ### Below the Surface
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Below the Surface" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/1-below-the-surface.10b59d6abc16-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Below the Surface" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/1-below-the-surface.1461d50b59ac-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Below the Surface" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/1-below-the-surface.d4699fee9414-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1096,7 +1255,7 @@ Passive: while you sneak in water, you turn invisible and mobs near you cannot s
 ### Held Breath
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Held Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/2-held-breath.413770a8c866-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Held Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/2-held-breath.5f1fdddb0148-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1111,8 +1270,8 @@ Passive: each kill you make while sneaking in water gives you back some air bubb
 ### Bait Decoy
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bait Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/3-bait-decoy.5a653ff4c528-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bait Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/3-bait-decoy.d67ec161c36c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bait Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/3-bait-decoy.8667dd2606e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bait Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/3-bait-decoy.a973b6e1db6a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1135,7 +1294,8 @@ Stealth leading Swords makes the **Bladed Shade**. [Swap lead to Swords](/adapt/
 ### Shadow Riposte
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Shadow Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/1-shadow-riposte.fb31f3dade11-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shadow Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/1-shadow-riposte.965dfd33c8b8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shadow Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/1-shadow-riposte.465727f380b5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1152,7 +1312,8 @@ Passive: when a mob or player hits you in melee while you sneak and no other mob
 ### Decoy Blade
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Decoy Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/2-decoy-blade.ebc289864422-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Decoy Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/2-decoy-blade.a9bd45d27202-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Decoy Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/2-decoy-blade.429aa6b0200c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1169,7 +1330,8 @@ While you hold a sword, your Phantom Decoy swings back at mobs that hit it. The 
 ### Silent Lunge
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Silent Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/3-silent-lunge.8f73c42856db-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Silent Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/3-silent-lunge.5cb1a5771d20-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Silent Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/3-silent-lunge.2bcbfe7bedca-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1193,7 +1355,8 @@ Stealth leading Taming makes the **Wild Shade**. [Swap lead to Taming](/adapt/mu
 ### Silent Pack
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Silent Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/1-silent-pack.1f5a16041b9b-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Silent Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/1-silent-pack.15fdb78c7050-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Silent Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/1-silent-pack.b5264078a191-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1211,6 +1374,7 @@ Passive: while you are invisible, or sneaking with no mob seeing you, mobs canno
 ### Pack Swap
 
 <div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/2-pack-swap.c6de0c726736-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/2-pack-swap.d7c058623a55-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1226,6 +1390,7 @@ Sneak and press swap hands while you have no decoy standing to trade places with
 ### Den Meal
 
 <div class="adapt-demo">
+<video aria-label="First-person demonstration of Den Meal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/3-den-meal.34a8ad1e7fe4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Den Meal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/3-den-meal.b8ae994d1f2e-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1249,6 +1414,7 @@ Stealth leading TragOul makes the **Sanguine Shade**. [Swap lead to TragOul](/ad
 ### Silent Harvest
 
 <div class="adapt-demo">
+<video aria-label="First-person demonstration of Silent Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/1-silent-harvest.f7cdbe9d687b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Silent Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/1-silent-harvest.2f4a32485c56-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1267,7 +1433,8 @@ Passive: when a melee hit on a mob that cannot see you (you sneak while it looks
 ### Umbral Blood
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Umbral Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/2-umbral-blood.7ac15f72c4a6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Umbral Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/2-umbral-blood.e915bb0c38cd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Umbral Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/2-umbral-blood.3f8c55c9fd29-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1282,7 +1449,8 @@ Passive: with Crimson Tide, each kill you make while sneaking stores some blood 
 ### Plague Smoke
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Plague Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/3-plague-smoke.3f2f9e5321b5-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Plague Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/3-plague-smoke.463069d70480-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Plague Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/3-plague-smoke.d3488e5c4c74-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1304,6 +1472,7 @@ Stealth leading Unarmed makes the **Iron-Fisted Shade**. [Swap lead to Unarmed](
 ### Silent Chokehold
 
 <div class="adapt-demo">
+<video aria-label="First-person demonstration of Silent Chokehold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/1-silent-chokehold.814c8ba94621-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Silent Chokehold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/1-silent-chokehold.90efc0caf492-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1320,7 +1489,8 @@ Passive: a punch with an empty main hand on a target that cannot see you (you sn
 ### Swinging Decoy
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Swinging Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/2-swinging-decoy.9a25c1ad0e6e-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Swinging Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/2-swinging-decoy.53e338b5ed82-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Swinging Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/2-swinging-decoy.63dc9e5be594-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 2 s.
@@ -1335,7 +1505,8 @@ Keep tools out of your main hand to let your Phantom Decoy punch back when a mob
 ### Quiet Recovery
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quiet Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/3-quiet-recovery.47fd8833eaee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quiet Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/3-quiet-recovery.f879939444d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quiet Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/3-quiet-recovery.fbc6d0bcda3d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

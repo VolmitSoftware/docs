@@ -2,7 +2,7 @@
 title: "Golemancy Masterwork"
 description: "How Artificer's Presence works, which Golemancy adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T09:00:44.803Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -23,7 +23,7 @@ This choice affects your whole skill. To upgrade an individual golem, see [Maste
 Open [Golemancy](/adapt/34-skill-golemancy) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Artificer's Presence for free. This permanently closes [mutations involving Golemancy](/adapt/mutation-abilities/golemancy).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Golemancy, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/golemancy.dc1eee764bce-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Golemancy, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/golemancy.89e58b8ed364-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -61,6 +61,11 @@ Field Repair uses your repair items when a golem within 16 blocks falls below 30
 **Shared slot** · Overseer, Golem Mending, Stasis
 
 ### Bodyguards
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bodyguards" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens.f491c6d0bed3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bodyguards" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens.1b4ef29539d3-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Hit a creature near your guard golem or skeleton to slow the target by 20% and direct your guards to attack it.
 

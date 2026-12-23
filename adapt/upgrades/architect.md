@@ -2,7 +2,7 @@
 title: "Upgrades - Architect"
 description: "Architect upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-22T20:04:40.009Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -15,8 +15,14 @@ Each Architect upgrade works through the originals it fuses. While you hold the 
 
 ### Master Builder (`upgraded-architect-master-builder`)
 
+**Overcharge**
+
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Master Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder.bf8fe36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overcharge" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder-overcharge.54cf2a90a35a-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Master Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder.094f57a23bf4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Master Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -56,8 +62,14 @@ Personal controls: Chalk fill shape (Outline/Solid/Wall), Overcharge (On/Off).
 
 ### Skyhook (`upgraded-architect-skyhook`)
 
+**Overcharge**
+
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skyhook" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook.bf8fe36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overcharge" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook-overcharge.1f633fc55081-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skyhook" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook.46ed92b837f2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Skyhook" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -94,8 +106,14 @@ Personal controls: Gap between repeated stamps (None/1 block/2 blocks/4 blocks),
 
 ### Wrecking Hand (`upgraded-architect-wrecking-hand`)
 
+**Overcharge**
+
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wrecking Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand.bf8fe36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overcharge" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand-overcharge.00a88d825c31-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wrecking Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand.f9155da700a5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wrecking Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

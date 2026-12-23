@@ -2,7 +2,7 @@
 title: "Stealth Masterwork"
 description: "How Living Shadow works, which Stealth adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T11:38:46.429Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Your Shadow Decoy attacks creatures it has drawn in, dealing 40% of your weapon 
 Open [Stealth](/adapt/29-skill-stealth) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Living Shadow for free. This permanently closes [mutations involving Stealth](/adapt/mutation-abilities/stealth).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Stealth, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/stealth.4c2155490bde-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Stealth, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/stealth.a36f3860d3df-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,17 +30,30 @@ Each mastery costs **20 Stealth knowledge**. Its learned members share one power
 
 ### Nightcloak
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Nightcloak" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak.2e658fd449dd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Nightcloak" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak.f59e7bafe4ec-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 After you attack, invisibility returns twice as fast.
 
 **Shared slot** · Silent Step, Shadowmeld, Sneak Speed, Enderveil
 
 ### Second Self
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Second Self" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/second_self.d8fcf509a9c8-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Throw a Smoke Pellet while sneaking to place your decoy where it lands.
 
 **Shared slot** · Shadow Decoy, Decoy Swap, Smoke Pellet
 
 ### Knife Work
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Knife Work" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/knife_work.838b39440e59-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 An Assassinate kill hides you 2 seconds and refills your ghost armor.
 

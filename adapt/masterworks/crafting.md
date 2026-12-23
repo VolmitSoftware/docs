@@ -2,7 +2,7 @@
 title: "Crafting Masterwork"
 description: "How Workshop works, which Crafting adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-21T18:15:13.249Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -23,7 +23,7 @@ For bonuses on crafted tools and armor, see the Masterwork adaptation in [Crafti
 Open [Crafting](/adapt/17-skill-crafting) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Workshop for free. This permanently closes [mutations involving Crafting](/adapt/mutation-abilities/crafting).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Crafting, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/crafting.03e64534a758-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Crafting, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/crafting.50b84a453e7a-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -32,11 +32,19 @@ Each mastery costs **20 Crafting knowledge**. Its learned members share one powe
 
 ### Production Line
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Production Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/crafting/production_line.8ed8ec0b1b14-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Shift-click a stack into a furnace to split it across up to three touching furnaces.
 
 **Shared slot** · Bulk Artisan, Provisioner, Crafting XP
 
 ### Field Kit
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Field Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/crafting/field_kit.36fc3e9597f4-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Crafting with a full inventory puts the result in your backpack.
 

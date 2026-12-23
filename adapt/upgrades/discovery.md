@@ -2,7 +2,7 @@
 title: "Upgrades - Discovery"
 description: "Discovery upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-22T23:11:52.065Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,7 +14,7 @@ These upgrades are available only after you mutate Discovery (see [Mutations](/a
 ### Omniscience (`upgraded-discovery-omniscience`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Omniscience" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Omniscience" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience.795fa139fd23-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Omniscience" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -61,8 +61,8 @@ Craft it from a book, an empty map and a compass (shapeless). Right-click it to 
 ### Unity Prime (`upgraded-discovery-unity-prime`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unity Prime" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Unity Prime" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unity Prime" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime.f7b60a9d19e6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unity Prime" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime.2524fe4006c1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Experimental Unity and Polymath
@@ -86,7 +86,7 @@ At every level it also runs World Armor at level 3 and Better Mending at level 6
 ### Explorer's Luck (`upgraded-discovery-explorers-luck`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Explorer&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Explorer&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck.255846cb362d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Explorer&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

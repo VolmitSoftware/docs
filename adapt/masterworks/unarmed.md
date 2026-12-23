@@ -2,7 +2,7 @@
 title: "Unarmed Masterwork"
 description: "How Iron Body works, which Unarmed adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T09:02:45.155Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Sneak with empty hands to block half the damage from the front. Start sneaking i
 Open [Unarmed](/adapt/33-skill-unarmed) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Iron Body for free. This permanently closes [mutations involving Unarmed](/adapt/mutation-abilities/unarmed).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Unarmed, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/unarmed.0c4488e8f679-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Unarmed, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/unarmed.5989fd62bfd0-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,17 +30,32 @@ Each mastery costs **20 Unarmed knowledge**. Its learned members share one power
 
 ### Heavy Hands
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Heavy Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands.43787849bc92-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Heavy Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands.22ba624cd53d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Glass Cannon ignores leather and chainmail armor and an elytra.
 
 **Shared slot** · Unarmed Power, Iron Fists, Glass Cannon
 
 ### Rushdown
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rushdown" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown.e756714001fd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rushdown" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown.06ad0274bc41-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 A sprinting first punch starts your combo at 3 stacks.
 
 **Shared slot** · Sucker Punch, Battering Charge, Combo Chain
 
 ### Wrestler
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wrestler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler.85cbc9fb9c85-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wrestler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler.80f6187793eb-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 A player you hold gains Weakness. You disarm mobs you grab. Throwing a target creates a shockwave on landing.
 

@@ -2,7 +2,7 @@
 title: "Skill - Brewing"
 description: "Brewing XP sources, custom potions, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-21T09:04:22.003Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -14,6 +14,12 @@ Brewing gains XP from drinking potions and from splash hits; longer and stronger
 ## Earning XP
 
 Drinking a potion pays a base award plus a bonus from its custom effects, capped by `drinkEffectPowerCap`, and from upgraded (level II) status. Water, mundane, thick, and awkward potions are ignored. Throwing a splash pays the same base award plus a bonus for the splash's total effect power, and records how many entities the cloud caught. Both awards share one cooldown, so a stack does not pay per bottle. Placing a brewing stand records a placement-challenge stat and pays no XP.
+
+**Reaching level 15**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/brewing/level_up.9d913f5892ba-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ## Player controls
 
@@ -32,7 +38,7 @@ Toggle defaults preserve the standard behavior. Size and rate presets default to
 ### Lingering Brew (`brewing-lingering`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lingering Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/lingering.4de0f57-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Lingering Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/lingering.e44741caf0fc-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Lingering Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/lingering.4de0f57-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -51,7 +57,7 @@ Non-instant effects from the stand owner's brewing stand gain a flat tick bonus 
 ### Super Heated Brew (`brewing-super-heated`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Super Heated Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/super_heated.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Super Heated Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/super_heated.6994e60b09a0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Super Heated Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/super_heated.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -72,7 +78,7 @@ The eleven adaptations below add brewing-stand recipes. Each is permanent, canno
 ### Bottled Absorption (`brewing-absorption`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Absorption" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/absorption.4de0f57-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Bottled Absorption" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/absorption.8af150ab13aa-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Bottled Absorption" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/absorption.4de0f57-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -86,7 +92,7 @@ Menu icon: `QUARTZ`.
 ### Bottled Blindness (`brewing-blindness`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Blindness" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/blindness.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Bottled Blindness" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/blindness.691aca305d8b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Bottled Blindness" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/blindness.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -100,7 +106,7 @@ Menu icon: `INK_SAC`.
 ### Bottled Darkness (`brewing-darkness`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Darkness" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/darkness.4de0f57-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Bottled Darkness" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/darkness.9b2d48ed39d7-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Bottled Darkness" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/darkness.4de0f57-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -113,7 +119,7 @@ Menu icon: `BLACK_CONCRETE`. Menu lore claims Darkness stops the drinker sprinti
 ### Bottled Decay (`brewing-decay`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Decay" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/decay.4de0f57-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Bottled Decay" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/decay.4ceca094efa8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Bottled Decay" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/decay.4de0f57-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -131,7 +137,7 @@ Menu icon: `WITHER_ROSE`.
 ### Bottled Fatigue (`brewing-fatigue`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Fatigue" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/fatigue.4de0f57-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Bottled Fatigue" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/fatigue.f8604b95ecd6-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Bottled Fatigue" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/fatigue.4de0f57-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -150,7 +156,7 @@ Menu icon: `SLIME_BALL`.
 ### Bottled Haste (`brewing-haste`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Haste" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/haste.4de0f57-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Bottled Haste" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/haste.975a05a10fcc-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Bottled Haste" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/haste.4de0f57-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -164,7 +170,7 @@ Menu icon: `AMETHYST_SHARD`.
 ### Bottled Life (`brewing-healthboost`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Life" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/healthboost.4de0f57-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Bottled Life" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/healthboost.fdaca2911855-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Bottled Life" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/healthboost.4de0f57-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -178,7 +184,7 @@ Menu icon: `ENCHANTED_GOLDEN_APPLE`.
 ### Bottled Hunger (`brewing-hunger`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Hunger" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/hunger.4de0f57-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Bottled Hunger" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/hunger.a0dec6ef6f4c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Bottled Hunger" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/hunger.4de0f57-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -192,7 +198,7 @@ Menu icon: `ROTTEN_FLESH`.
 ### Bottled Nausea (`brewing-nausea`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Nausea" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/nausea.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Bottled Nausea" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/nausea.e6944467c4c6-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Bottled Nausea" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/nausea.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -211,7 +217,7 @@ Menu icon: `CRIMSON_FUNGUS`.
 ### Bottled Resistance (`brewing-resistance`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/resistance.4de0f57-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Bottled Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/resistance.7b3fae43a2b9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Bottled Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/resistance.4de0f57-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -225,7 +231,7 @@ Menu icon: `IRON_BLOCK`.
 ### Bottled Saturation (`brewing-saturation`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Saturation" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/saturation.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Bottled Saturation" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/saturation.8b5fb0fc00c0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Bottled Saturation" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/saturation.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 

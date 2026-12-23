@@ -2,7 +2,7 @@
 title: "Recipes, Brewing & Value"
 description: "Crafting recipes, custom brewing, and material value settings"
 published: true
-date: 2026-11-29T00:00:00.000Z
+date: 2026-12-21T01:11:44.918Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -32,6 +32,12 @@ Registered Adapt recipes are included in the walk. The value cache is `plugins/A
 ## Reference
 
 ### Crafting recipe catalog
+
+**Browsing recipes and tools**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Browsing recipes and tools" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/recipes-tools.099bf4018d11-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Shapes list rows top to bottom, and a space is an empty cell. Symbols are defined in the recipe column. Required level is the learned level of the owning adaptation. Every recipe is level 1 except the chalk wands, the netherite shield, and the Filter Node. Golemancy recipes are tables in their adaptation's configuration. Recipe fields: [Skill - Golemancy](/adapt/34-skill-golemancy#items-and-crafting).
 

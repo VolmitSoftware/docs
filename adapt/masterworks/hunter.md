@@ -2,7 +2,7 @@
 title: "Hunter Masterwork"
 description: "How Bloodrush works, which Hunter adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T10:10:06.190Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Each hit you take raises your Struck boons by one level for eight seconds, up to
 Open [Hunter](/adapt/22-skill-hunter) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Bloodrush for free. This permanently closes [mutations involving Hunter](/adapt/mutation-abilities/hunter).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Hunter, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/hunter.b45888e4db48-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Hunter, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/hunter.fecef8c31b8f-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,17 +30,30 @@ Each mastery costs **20 Hunter knowledge**. Its learned members share one power 
 
 ### Cornered
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cornered" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/cornered.b9483b3e9fd1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cornered" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/cornered.335eef9adf6c-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Below 60% health, your own hits also trigger your when-struck boons.
 
 **Shared slot** · Adrenaline, Hunter's Strength, Hunter's Resistance, Hunter's Regen
 
 ### Stalker
 
-A snared mob leaves a blood trail and keeps your damage ramp while snared.
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stalker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/stalker.794822451521-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Your first hit on a mob your snare holds lands at your full Predator Focus ramp.
 
 **Shared slot** · Blood Trail, Snare Line, Predator Focus
 
 ### Trophy Hunter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trophy Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/trophy_hunter.d52e32bc2015-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Big Game Hunter's bonus damage also hits any mob with 50+ max health.
 

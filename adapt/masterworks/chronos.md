@@ -2,7 +2,7 @@
 title: "Chronos Masterwork"
 description: "How Stop the Clock works, which Chronos adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T12:22:04.830Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -23,7 +23,7 @@ After you confirm, Chronos appears in your skills as **Master of Time**.
 Open [Chronos](/adapt/16-skill-chronos) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Stop the Clock for free. This permanently closes [mutations involving Chronos](/adapt/mutation-abilities/chronos).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Chronos, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/chronos.e53320a394ca-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Chronos, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/chronos.156b2b3e07ff-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -32,17 +32,32 @@ Each mastery costs **20 Chronos knowledge**. Its learned members share one power
 
 ### Backstep
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Backstep" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep.bef93d848e30-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Backstep" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep.10044f1f9179-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 After a Rewind, press again within 3 seconds to go back where you were.
 
 **Shared slot** · Rewind, Instant Recall, Pocket Watch
 
 ### Borrowed Hours
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Borrowed Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours.0b1afddbdec5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours.9ecc962a9092-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 An Hourglass Guard save makes Deja Vu remember every damage type for 10 seconds.
 
 **Shared slot** · Borrowed Time, Hourglass Guard, Deja Vu
 
 ### Still Point
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Still Point" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/still_point.50b3c957290a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Still Point" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/still_point.9d9b0075b4fc-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Hits on mobs in your Stasis Field add 2 Aberrant Touch stacks.
 

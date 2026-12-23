@@ -2,7 +2,7 @@
 title: "Upgrades - Rift"
 description: "Rift upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-23T05:55:06.570Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,8 +14,8 @@ These upgrades are available only after you merge Rift into a mutated skill ([Mu
 ### Phase Step (`upgraded-rift-phase-step`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Phase Step" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-phase_step.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Phase Step" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-phase_step.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Phase Step" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-phase_step.a768af47db82-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Phase Step" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-phase_step.c1ec7d9de596-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Rift Blink, Pearl Rebound and Rift Resistance
@@ -47,7 +47,7 @@ A plain ender pearl you throw bounces once off the first block it hits, steered 
 ### Pocket Realm (`upgraded-rift-pocket-realm`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pocket Realm" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-pocket_realm.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pocket Realm" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-pocket_realm.614f04c88dee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pocket Realm" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-pocket_realm.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -102,8 +102,8 @@ Personal controls: Collection control (While sneaking/Automatic collection).
 ### Voidborn (`upgraded-rift-voidborn`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Voidborn" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-voidborn.e33dbcd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Voidborn" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-voidborn.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Voidborn" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-voidborn.f532c9997066-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Voidborn" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-voidborn.98faa9698ddf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Void Skin, Rift Visage and Anti-Levitation

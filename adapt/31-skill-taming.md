@@ -2,7 +2,7 @@
 title: "Skill - Taming"
 description: "Taming XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-23T15:17:35.387Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -23,6 +23,12 @@ Its 14 adaptations improve pet health, damage, regeneration, targeting, recall, 
 Pet damage XP has a `cooldownDelay` millisecond cooldown. Tame and pet-kill XP have no cooldown.
 
 Base damage XP and its damage milestones use final damage after mitigation, capped at the target's remaining health. Each target supplies at most its maximum health in damage credit per skill over ten minutes; healing the target or reconnecting does not refresh that allowance. Self-hits, your own tamed pets, summoned minions, and grave mobs supply no base damage credit.
+
+**Reaching level 15**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/taming/level_up.64a796fa4db8-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ## Player preferences
 
@@ -47,7 +53,7 @@ Pet presets are all supported pets, wolves, cats, or equines (horses, donkeys, m
 ### Tame Health (`tame-health`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tame Health" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tame Health" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health.2f90b510e1a7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tame Health" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -66,7 +72,7 @@ While you are online, every animal you own gets the max-health scalar.
 ### Tame Damage (`tame-damage`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tame Damage" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/damage.7847cca-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tame Damage" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/damage.ae96cbb3e6f2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tame Damage" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/damage.7847cca-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -85,8 +91,8 @@ While you are online, every animal you own gets the attack-damage scalar.
 ### Tame Regeneration (`tame-health-regeneration`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tame Regeneration" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tame Regeneration" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tame Regeneration" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration.4a0934adfb84-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tame Regeneration" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration.af87082447ec-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 8 knowledge, then 7 per level
@@ -101,8 +107,8 @@ When one of your pets takes damage, it heals `regenBase` plus level percent squa
 ### Pack Leader Aura (`tame-pack-leader-aura`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Leader Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pack Leader Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Leader Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura.3bdcecbd0442-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Leader Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura.5bd6684969c7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge
@@ -122,8 +128,8 @@ Pets inside the radius gain Speed and Regeneration for as long as they stay ther
 ### Beast Recall (`tame-beast-recall`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Beast Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/beast_recall.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Beast Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/beast_recall.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Beast Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/beast_recall.3eac58610b56-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Beast Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/beast_recall.47a56f8de7a1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -146,8 +152,8 @@ Sneak-right-click with a lead in the main hand to teleport the nearest owned pet
 ### Shared Pain (`tame-shared-pain`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/shared_pain.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shared Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/shared_pain.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/shared_pain.586b23592efa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shared Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/shared_pain.aa8d8cc160a3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -169,8 +175,8 @@ A share of the damage that would reach you after armor is split across nearby pe
 ### Mounted Tactics (`tame-mounted-tactics`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mounted Tactics" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics.07c4673-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mounted Tactics" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics.07c4673-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mounted Tactics" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics.30b217ff5591-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mounted Tactics" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics.1f3c3fcc1a27-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -205,7 +211,7 @@ While you ride a horse-type mount (horses, donkeys, mules, and llamas), a stride
 ### Fetch (`tame-fetch`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/fetch.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/fetch.3d8b72366080-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/fetch.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -233,8 +239,8 @@ Idle tamed wolves path to a drop, pick it up within 1.5 blocks, return to within
 ### Alpha's Command (`tame-alphas-command`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Alpha&#x27;s Command" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Alpha&#x27;s Command" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Alpha&#x27;s Command" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command.a03e2d331a83-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Alpha&#x27;s Command" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command.f51294d11f06-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -256,8 +262,8 @@ With a bone in the main hand, sneak-left-click or sneak-melee to mark a target; 
 ### Guardian Instinct (`tame-guardian-instinct`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Guardian Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Guardian Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Guardian Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct.2814cca66dbe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Guardian Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct.4257203d065e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -281,8 +287,8 @@ A nearby pet can intercept an incoming projectile, lunge toward you, take the sh
 ### Stable Hand (`tame-stable-hand`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stable Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stable Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stable Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand.92074c80443e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stable Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand.86a91965fa91-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 5 per level
@@ -299,7 +305,7 @@ Taming or breeding an animal permanently applies the bias as a scalar on movemen
 ### Wild Empathy (`tame-wild-empathy`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wild Empathy" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/wild_empathy.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wild Empathy" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/wild_empathy.4795f3b7ce64-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wild Empathy" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/wild_empathy.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -320,8 +326,8 @@ Right-click an untamed animal with its taming food to roll an instant tame that 
 ### Battle Bond (`tame-battle-bond`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Battle Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/battle_bond.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Battle Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/battle_bond.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Battle Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/battle_bond.803b3cd4514b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Battle Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/battle_bond.c8b6256d7524-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge
@@ -341,8 +347,8 @@ When one of your pets lands a kill, you and nearby owned pets gain Speed, Regene
 ### Last Breath (`tame-last-breath`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Last Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Last Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Last Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath.5bce06591e8a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Last Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath.139242bd9bfc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge

@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Taming"
 description: "The abilities of every mutation Taming leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-23T15:42:23.622Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -18,6 +18,27 @@ Each ability's settings are in `adaptations/adapt/mutated/taming/adapt/<partner>
 Taming leading Agility makes the **Fleet Packmaster**. [Swap lead to Agility](/adapt/mutation-abilities/agility#taming)
 
 [← Previous](/adapt/mutation-abilities/swords#unarmed "Iron-Fisted Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#architect "Stonewrought Packmaster")
+
+**Quickstep Pack**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quickstep Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/1-quickstep-pack.a7c3c9d2645d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quickstep Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/1-quickstep-pack.6e9f21e2de7f-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Ankle Biters**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ankle Biters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/2-ankle-biters.1b586ab80bc9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ankle Biters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/2-ankle-biters.b4a1d27d8aa2-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Pack Line**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/3-pack-line.9b490a92ab88-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/3-pack-line.b50f3f821391-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Light Footed Pack
 
@@ -84,6 +105,27 @@ Taming leading Architect makes the **Stonewrought Packmaster**. [Swap lead to Ar
 
 [← Previous](/adapt/mutation-abilities/taming#agility "Fleet Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#axes "Cleaving Packmaster")
 
+**Pack Pen**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/3-pack-pen.54c5c2a9cbda-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/3-pack-pen.a2b2f11bd5b4-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Home Guard**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Home Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/2-home-guard.317afa027633-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Home Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/2-home-guard.544ff3347358-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Hoofed Road**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hoofed Road" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/1-hoofed-road.76edc217ebcc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hoofed Road" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/1-hoofed-road.923fe5285e84-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Safe Footing
 
 <div class="adapt-demo">
@@ -144,6 +186,27 @@ Taming leading Axes makes the **Cleaving Packmaster**. [Swap lead to Axes](/adap
 
 [← Previous](/adapt/mutation-abilities/taming#architect "Stonewrought Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#blocking "Shielded Packmaster")
 
+**Bloodied Axe**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bloodied Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe.f32d986188ae-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bloodied Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe.81416e63bf09-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Outrider**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Outrider" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/1-outrider.c4866f1159e8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Outrider" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/1-outrider.2237982641ce-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Hurled Hound**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hurled Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/3-hurled-hound.c14be701cee0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hurled Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/3-hurled-hound.1270a6eebe99-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Sundering Bite
 
 <div class="adapt-demo">
@@ -201,10 +264,24 @@ Taming leading Blocking makes the **Shielded Packmaster**. [Swap lead to Blockin
 
 [← Previous](/adapt/mutation-abilities/taming#axes "Cleaving Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#brewing "Distilled Packmaster")
 
+**Phalanx**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Phalanx" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/2-phalanx.e99ceafa818f-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Answering Pack**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Answering Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack.e0ccb7be545a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Answering Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack.f23e720b4820-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Living Shields
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Living Shields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/1-living-shields.e26c4c27d816-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Living Shields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/1-living-shields.24a52f6168d3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Living Shields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/1-living-shields.3e7dba88456f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -257,10 +334,25 @@ Taming leading Brewing makes the **Distilled Packmaster**. [Swap lead to Brewing
 
 [← Previous](/adapt/mutation-abilities/taming#blocking "Shielded Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#chronos "Timeless Packmaster")
 
+**Second Pour**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Second Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour.25a5b79b8078-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Second Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour.afa38fe2e01d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Carrier Fangs**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Carrier Fangs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/3-carrier-fangs.effc0e528e7a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Carrier Fangs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/3-carrier-fangs.edd691bf9a86-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Dosed Bite
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dosed Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/1-dosed-bite.bc823e28e92e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dosed Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/1-dosed-bite.76bb09e24461-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Dosed Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/1-dosed-bite.37aff91abac8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -315,7 +407,8 @@ Taming leading Chronos makes the **Timeless Packmaster**. [Swap lead to Chronos]
 ### Pack Debt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/1-pack-debt.23e2ace3285b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/1-pack-debt.502609cb077a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/1-pack-debt.4b7f25ef4447-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -331,7 +424,8 @@ Passive: when Blood Bond moves part of a hit you take onto your pets, each pet t
 ### Frozen Quarry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frozen Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/2-frozen-quarry.9ba09abb0007-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Frozen Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/2-frozen-quarry.b65d5c9c149f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Frozen Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/2-frozen-quarry.015f68fa26b0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -349,7 +443,8 @@ Send your pets at a mob with the Beastmaster's Whistle (One Mind's right-click),
 ### Lingering Aura
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lingering Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/3-lingering-aura.e45b36ae338e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lingering Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/3-lingering-aura.61b748e7c826-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lingering Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/3-lingering-aura.95d21c1a427d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -370,7 +465,8 @@ Taming leading Crafting makes the **Forged Packmaster**. [Swap lead to Crafting]
 ### Saddlebag Pets
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Saddlebag Pets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/1-saddlebag-pets.8b23acf64612-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Saddlebag Pets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/1-saddlebag-pets.4cfff2fa4a87-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Saddlebag Pets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/1-saddlebag-pets.5722adf4903d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -390,7 +486,8 @@ Right-click a wolf, llama, horse, donkey or mule you own with an empty Boutilier
 ### Hunting Spoils
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunting Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/2-hunting-spoils.dce951956171-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hunting Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/2-hunting-spoils.ee62b966cc02-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hunting Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/2-hunting-spoils.293186a7aeac-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -406,7 +503,8 @@ Passive: each raw meat an animal drops when one of your pets kills it may come o
 ### Armored Interception
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Armored Interception" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/3-armored-interception.6d29b54fd6a8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Armored Interception" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/3-armored-interception.6c3b3d0df2ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Armored Interception" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/3-armored-interception.8c8562bf82a7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -427,7 +525,8 @@ Taming leading Discovery makes the **Wayfaring Packmaster**. [Swap lead to Disco
 ### Pedigree Breeding
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pedigree Breeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/1-pedigree-breeding.b2d2b8732f89-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pedigree Breeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/1-pedigree-breeding.f4dfb9a7c684-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pedigree Breeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/1-pedigree-breeding.36cd92424694-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -442,7 +541,8 @@ Passive: while you hold Omniscience, a baby from animals you breed gets its spee
 ### Relic Hound
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Relic Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/2-relic-hound.fc6c36020fa9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Relic Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/2-relic-hound.0f5a1f9e6c07-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Relic Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/2-relic-hound.51d717dc098e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -462,7 +562,8 @@ Passive: while you hold One Mind, every so often an idle wolf of yours finds sus
 ### Scout Mount
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Scout Mount" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount.b174403f5bc7-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Scout Mount" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount.ddebc459622c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Scout Mount" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount.473f91a6a310-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -484,7 +585,8 @@ Taming leading Enchanting makes the **Runic Packmaster**. [Swap lead to Enchanti
 ### Pet Siphon
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pet Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/1-pet-siphon.d4cd8eddabcc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pet Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/1-pet-siphon.5fa00b3e0e15-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pet Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/1-pet-siphon.7af39be0adaf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -501,7 +603,8 @@ Passive: when one of your pets kills a mob that wears or holds enchanted gear, t
 ### Orb Fetch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Orb Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/2-orb-fetch.d0260750191a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Orb Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/2-orb-fetch.04890c5a5459-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Orb Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/2-orb-fetch.dd7411873b48-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -520,7 +623,8 @@ Passive: while you hold One Mind, your idle wolves run to experience orbs near y
 ### Warded Guardian
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Warded Guardian" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/3-warded-guardian.ee7f1cf3266b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Warded Guardian" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/3-warded-guardian.a691728a7f5b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Warded Guardian" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/3-warded-guardian.6b05510c6056-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -542,7 +646,8 @@ Taming leading Excavation makes the **Earthen Packmaster**. [Swap lead to Excava
 ### Truffle Hound
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Truffle Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/1-truffle-hound.602b9ddfbbe4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Truffle Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/1-truffle-hound.a9640c59570f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Truffle Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/1-truffle-hound.bc9478fec79c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -561,7 +666,7 @@ Passive: while you hold One Mind and Gravekeeper, every so often an idle wolf of
 ### Pack Mule
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Mule" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/2-pack-mule.71baf9ad2749-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Mule" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/2-pack-mule.174b691e89bc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -578,7 +683,8 @@ Passive: when you dig with a shovel and a drop does not fit in your inventory, a
 ### Dirt Shield
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dirt Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/3-dirt-shield.64e053e2805a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dirt Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/3-dirt-shield.24fef79e79a7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Dirt Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/3-dirt-shield.41ef525e6154-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -597,9 +703,17 @@ Taming leading Golemancy makes the **Clockwork Packmaster**. [Swap lead to Golem
 
 [← Previous](/adapt/mutation-abilities/taming#excavation "Earthen Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#herbalism "Verdant Packmaster")
 
+**Iron Ward**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Iron Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/3-iron-ward.977591917b26-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/3-iron-ward.92b72469c8b8-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Pack of Iron
 
 <div class="adapt-demo">
+<video aria-label="First-person demonstration of Pack of Iron" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/1-pack-of-iron.986542ac4456-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack of Iron" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/1-pack-of-iron.326f0159dc68-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -624,7 +738,8 @@ Passive: your golems count as pets. In Alpha's aura they hit harder, have more h
 ### Iron Steed
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Steed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/2-iron-steed.9fe6eb05338f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Iron Steed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/2-iron-steed.3b04fc5d2fab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Steed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/2-iron-steed.35228355c2f7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -662,6 +777,27 @@ Passive: while you hold Grand Overseer, when Blood Bond saves one of your pets f
 Taming leading Herbalism makes the **Verdant Packmaster**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#taming)
 
 [← Previous](/adapt/mutation-abilities/taming#golemancy "Clockwork Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#hunter "Feral Packmaster")
+
+**Fed for War**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fed for War" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/3-fed-for-war.709de0617905-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fed for War" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/3-fed-for-war.129adecc0103-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Grazing Herd**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grazing Herd" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/2-grazing-herd.5945686303b6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grazing Herd" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/2-grazing-herd.87ba68f76500-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Full Bellies**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Full Bellies" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/1-full-bellies.697792083d08-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Full Bellies" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/1-full-bellies.7551b5f5c5ce-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Pasture Watch
 
@@ -723,7 +859,8 @@ Taming leading Hunter makes the **Feral Packmaster**. [Swap lead to Hunter](/ada
 ### Hound's Quarry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hound's Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/1-hounds-quarry.f9d234853991-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hound's Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/1-hounds-quarry.b57178e3907d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hound&#x27;s Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/1-hounds-quarry.f011e08afe2d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -739,7 +876,8 @@ Passive: when your pet's bite leaves a mob badly wounded, the mob leaves Stalker
 ### Long Fetch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Long Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/2-long-fetch.bdc2a57051b7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Long Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/2-long-fetch.3e6f03b77b7c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Long Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/2-long-fetch.762e4d047c97-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -758,7 +896,8 @@ Passive: while you hold One Mind, when you kill a mob too far away for One Mind'
 ### Wounded Pack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wounded Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack.22d18703dec9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wounded Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack.8245631a0d4c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wounded Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack.478daa070a22-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -780,7 +919,8 @@ Taming leading Kinetics makes the **Kinetic Packmaster**. [Swap lead to Kinetics
 ### Bouncing Pack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bouncing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/1-bouncing-pack.04346f441cc7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bouncing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/1-bouncing-pack.51c97b9c625f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bouncing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/1-bouncing-pack.7804a01251fb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -799,7 +939,8 @@ Passive: while you hold Featherweight, your pets take less fall damage and bounc
 ### Catapult Recall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Catapult Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/2-catapult-recall.545cb2ea6353-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Catapult Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/2-catapult-recall.8d7500eef32a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Catapult Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/2-catapult-recall.d0c03f12a7e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -819,7 +960,8 @@ Sneak and right-click with the Beastmaster's Whistle to recall your nearest pet 
 ### Lunging Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lunging Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/3-lunging-guard.93261289c6ba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lunging Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/3-lunging-guard.bdecb526e005-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lunging Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/3-lunging-guard.5be747ce8272-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -842,7 +984,7 @@ Taming leading Nether makes the **Infernal Packmaster**. [Swap lead to Nether](/
 ### Hoglin Tamer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hoglin Tamer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-nether/1-hoglin-tamer.7f42962fe20d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hoglin Tamer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-nether/1-hoglin-tamer.2ad7ff14fd22-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -862,7 +1004,8 @@ Right-click a hoglin with crimson fungus to try to bond it, using one fungus per
 ### Lava Fetch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-nether/2-lava-fetch.c9cc3c2d6a31-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lava Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-nether/2-lava-fetch.884bac8f8d25-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lava Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-nether/2-lava-fetch.8b42e24316bd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -881,7 +1024,8 @@ Passive: while you hold One Mind and Hellwalker, an idle wolf of yours wades int
 ### Pack Harvest
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-nether/3-pack-harvest.1ad21b652bc7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-nether/3-pack-harvest.cc876e581ab5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-nether/3-pack-harvest.3756d73f26ef-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -902,7 +1046,8 @@ Taming leading Pickaxes makes the **Deep Packmaster**. [Swap lead to Pickaxes](/
 ### Stonebacked Pets
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stonebacked Pets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-pickaxe/1-stonebacked-pets.55c253b88d01-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stonebacked Pets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-pickaxe/1-stonebacked-pets.4d80724a04bc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stonebacked Pets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-pickaxe/1-stonebacked-pets.7a81f28d7ff2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -922,7 +1067,7 @@ Passive: while you hold Alpha, a pet of yours hit while standing on stone, deeps
 ### Cave Warning
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cave Warning" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-pickaxe/2-cave-warning.f3c01357b8ba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cave Warning" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-pickaxe/2-cave-warning.0e9d5bda9fcd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -941,7 +1086,8 @@ Passive: for a few seconds after you break a block with a pickaxe, a creeper com
 ### Den Strength
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Den Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-pickaxe/3-den-strength.7b54c5cf645b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Den Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-pickaxe/3-den-strength.0354eb535db4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Den Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-pickaxe/3-den-strength.2e2d13021ccf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -966,7 +1112,8 @@ Taming leading Ranged makes the **Far-Sighted Packmaster**. [Swap lead to Ranged
 ### Llama Artillery
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Llama Artillery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/1-llama-artillery.7b9ba3d8e5e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Llama Artillery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/1-llama-artillery.8ff9f28d1256-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Llama Artillery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/1-llama-artillery.e03dd55a03fa-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -986,7 +1133,8 @@ Passive: your llamas near you spit at any mob or player you hit with a projectil
 ### Arrow Hounds
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arrow Hounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds.8b181d8289b1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arrow Hounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds.835aef09b0b9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Arrow Hounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds.9462da89da94-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1004,7 +1152,8 @@ Passive: while you hold One Mind, your idle wolves fetch arrows you shot that ar
 ### Pack Volley
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/3-pack-volley.2fe36045bc06-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/3-pack-volley.1f6f5e9e59a2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/3-pack-volley.045f68d544b5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1025,7 +1174,8 @@ Taming leading Rift makes the **Rifted Packmaster**. [Swap lead to Rift](/adapt/
 ### Blinking Pets
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blinking Pets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/1-blinking-pets.abb678279c09-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blinking Pets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/1-blinking-pets.bcb13aff3789-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blinking Pets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/1-blinking-pets.85f2fa066cf2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1046,7 +1196,8 @@ Passive: while you hold Phase Step, a pet of yours that is far from the mob it i
 ### Void Fetch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/2-void-fetch.f6842156022e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/2-void-fetch.8430e5fe392e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Void Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/2-void-fetch.f023ef1a27a1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1066,7 +1217,8 @@ Passive: while you hold One Mind and Pocket Realm, your idle wolves fetch items 
 ### Gate Home
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gate Home" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/3-gate-home.6efdf97557c2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gate Home" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/3-gate-home.f92e6e4bdcfb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gate Home" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/3-gate-home.01a7426475a0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1088,7 +1240,8 @@ Taming leading Seaborne makes the **Tidal Packmaster**. [Swap lead to Seaborne](
 ### Sea Legs
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sea Legs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/1-sea-legs.b2397879950b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sea Legs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/1-sea-legs.df9d5acb8712-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sea Legs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/1-sea-legs.e6b2d217ac79-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1109,7 +1262,7 @@ Passive: a horse, donkey, mule or camel you own swims where you look while you r
 ### Tide Empathy
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tide Empathy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/2-tide-empathy.068cf290ab8c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tide Empathy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/2-tide-empathy.7696a9d5cd03-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1127,7 +1280,8 @@ Right-click an axolotl with a bucket of tropical fish, or a turtle with seagrass
 ### Drowned Glory
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Drowned Glory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/3-drowned-glory.fd1ff40c760d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Drowned Glory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/3-drowned-glory.a078c47b52c2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Drowned Glory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/3-drowned-glory.1af20529f5bd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1148,7 +1302,8 @@ Taming leading Stealth makes the **Silent Packmaster**. [Swap lead to Stealth](/
 ### Flanking Pack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Flanking Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/1-flanking-pack.59cf8c3fa8be-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Flanking Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/1-flanking-pack.ee62e9a52697-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Flanking Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/1-flanking-pack.9b33ef1156db-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1164,7 +1319,8 @@ Passive: while you hold Death Mark, a mob bitten by one of your pets loses track
 ### Cutpurse Hound
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cutpurse Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/2-cutpurse-hound.450268932d8d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cutpurse Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/2-cutpurse-hound.bb45e59faa43-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cutpurse Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/2-cutpurse-hound.bc5a1dffafb5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1182,7 +1338,8 @@ Passive: while you hold Death Mark, your pet's first bite on a pillager, vindica
 ### Covering Smoke
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Covering Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/3-covering-smoke.b26687ed660e-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Covering Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/3-covering-smoke.b5041fc6ea1d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Covering Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/3-covering-smoke.ac5aecf93e02-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
@@ -1204,7 +1361,8 @@ Taming leading Swords makes the **Bladed Packmaster**. [Swap lead to Swords](/ad
 ### Blade Pack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blade Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/1-blade-pack.a00a87d0be43-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blade Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/1-blade-pack.5dcc86be91a2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blade Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/1-blade-pack.50cc43650458-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1224,7 +1382,8 @@ Passive: your pets' bites slow a target that is running away. While you hold Due
 ### Flowing Pack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Flowing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/2-flowing-pack.c9509ac7189e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Flowing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/2-flowing-pack.44d2cc54f5ed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Flowing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/2-flowing-pack.f6b4520b66b6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1241,7 +1400,8 @@ Passive: while you have Tempest Flow stacks (built by your sword hits), each bit
 ### Whetted Fangs
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Whetted Fangs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/3-whetted-fangs.10aab5ff3a4c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Whetted Fangs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/3-whetted-fangs.434ae87f4417-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Whetted Fangs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/3-whetted-fangs.a40878fb4dba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1265,7 +1425,8 @@ Taming leading TragOul makes the **Sanguine Packmaster**. [Swap lead to TragOul]
 ### Pack Carrion
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Carrion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/1-pack-carrion.cf572f28078c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Carrion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/1-pack-carrion.f1c7edbd6a58-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Carrion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/1-pack-carrion.6c710b524b4f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1281,7 +1442,8 @@ Passive: when one of your pets kills a mob, the body bursts in Plague Nova's blo
 ### Bone Collar
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bone Collar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/2-bone-collar.42830e295f21-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bone Collar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/2-bone-collar.9025e47e9999-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bone Collar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/2-bone-collar.ea97555251e5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1297,7 +1459,8 @@ Passive: while you hold Blood Bond, when one of your pets dies anyway (its Blood
 ### Frailty Bite
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frailty Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/3-frailty-bite.1f881fc12add-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Frailty Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/3-frailty-bite.973537f334ca-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Frailty Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/3-frailty-bite.ba992aaaa022-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1319,7 +1482,8 @@ Taming leading Unarmed makes the **Iron-Fisted Packmaster**. [Swap lead to Unarm
 ### Brawling Pack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brawling Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/1-brawling-pack.be6c3f695f8d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brawling Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/1-brawling-pack.fad47845ba4c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brawling Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/1-brawling-pack.44ea5330b045-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1342,7 +1506,8 @@ Passive: while you hold Unbroken Combo, your pets' bites may knock the held item
 ### Shared Stillness
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/2-shared-stillness.ae4c1bbfba67-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/2-shared-stillness.56394f4f700b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shared Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/2-shared-stillness.7cc09b837b3d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1359,7 +1524,8 @@ Passive: while you sneak and have absorption hearts, such as from Meditation, yo
 ### Avenged Pet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Avenged Pet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/3-avenged-pet.39ec44bbcbe1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Avenged Pet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/3-avenged-pet.b22020fd22c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Avenged Pet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/3-avenged-pet.7e32a1a91bae-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

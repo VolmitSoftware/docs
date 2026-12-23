@@ -2,7 +2,7 @@
 title: "Progression and costs"
 description: "Adaptation prices, knowledge per level, power, and time-to-level estimates"
 published: true
-date: 2026-12-16T02:10:41.075Z
+date: 2026-12-23T18:15:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-23T00:00:00.000Z
@@ -178,7 +178,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Steady Hands | Bridging over open air gives no knockback, softer falls and a steadier rhythm. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Brickbat | Throw blocks at creatures. Heavier blocks hit harder, and the block drops where it lands. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Elevator | Build fast vertical elevators. | 1 | Core | 3 | 4 | 1 | 10 | 10 | 10 | no |
-| Gravity Shift | Turn your own gravity onto a wall or the ceiling. Needs the Adapt client mod. | 3 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8 | 20 | no |
+| Gravity Shift | Turn your own gravity onto a wall or the ceiling. Without the Adapt client mod, the ceiling only. | 3 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8 | 20 | no |
 | Magic Foundation | Magically lay a temporary foundation beneath you. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Redstone Remote | Toggle redstone remotely. | 1 | Core | 3 | 4 | 1 | 10 | 10 | 10 | yes |
 | Supply Line | Your hand refills from shulker boxes and bundles when a stack runs out. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
@@ -280,7 +280,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Insight | Look at a creature to reveal its health, armor, and attack. Higher levels add its effects, movement, defenses, and detection range, then nearby creatures (Adapt client). | 5 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2, 3, 3 | 12 | no |
 | Relic Appraiser | Appraise rare drops (heads, discs, armor trims, pottery sherds) for Discovery XP and XP in one random eligible skill. | 5 | Minor | 1 | 1 | 0.5 | 2 | 2, 2, 2, 3, 3 | 12 | no |
 | Archaeologist | Brushing suspicious blocks can yield bonus archaeology rewards. | 6 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7, 8 | 34 | no |
-| Cartographer Pulse | Lock a compass toward a nearby structure and see a private glowing direction line. Each pulse costs hunger. | 4 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6 | 19 | no |
+| Cartographer Pulse | Lock a compass toward a nearby structure and see a private glowing line in front of you pointing the way. With the Adapt client, a beam also stands over the structure and the top of the screen shows its bearing and distance. Each pulse costs hunger. | 4 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6 | 19 | no |
 | Keen Eye | Chests and spawners in your line of sight briefly appear as private glowing block displays. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Sixth Sense | A compact HUD cue names the nearest supported structure and shows its direction and distance. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Trailblazer | Your first visit to each biome or structure type grants a skill-XP burst and brief speed. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |

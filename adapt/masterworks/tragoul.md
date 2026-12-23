@@ -2,7 +2,7 @@
 title: "TragOul Masterwork"
 description: "How Lichform works, which TragOul adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T03:52:00.412Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Last Rites keeps you in spirit form twice as long. Get a kill as a spirit to ret
 Open [TragOul](/adapt/32-skill-tragoul) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Lichform for free. This permanently closes [mutations involving TragOul](/adapt/mutation-abilities/tragoul).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork TragOul, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/tragoul.367bbaedf715-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork TragOul, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/tragoul.e0421206b110-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,11 +30,20 @@ Each mastery costs **20 TragOul knowledge**. Its learned members share one power
 
 ### Blood Reserve
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood Reserve" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/blood_reserve.bd01daf42717-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Lifesteal past full health becomes absorption, up to one more full row of hearts.
 
 **Shared slot** · Soul Siphon, Will of Pain, Blood Pact
 
 ### Hexed Hide
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hexed Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/hexed_hide.7380382b24a2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hexed Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/hexed_hide.29cff4f9f86b-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Marrow Armor absorbs 2x as much from attackers under your curse.
 
@@ -42,11 +51,21 @@ Marrow Armor absorbs 2x as much from attackers under your curse.
 
 ### Charnel
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Charnel" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/charnel.a6f5af5ba199-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Charnel" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/charnel.40352d73390e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Corpse Lances deal 2x damage to mobs a corpse blast already hit.
 
 **Shared slot** · Corpse Explosion, Corpse Lances, Plague Bearer, Globe of Pain
 
 ### Bonecaller
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bonecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/bonecaller.afd590abb7e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bonecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/bonecaller.c2bec7b3cd2b-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Your skeleton servants attack the wounded creatures you see through walls.
 

@@ -2,13 +2,13 @@
 title: "Book Menus"
 description: "Serve the Adapt resource pack so vanilla clients get book menus"
 published: true
-date: 2026-12-17T00:00:00.000Z
+date: 2026-12-21T07:40:47.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-26T00:00:00.000Z
 ---
 
-On Paper, Purpur, Leaf, Folia, Canvas, and Spigot, and on Fabric, Forge, and NeoForge servers for Minecraft 26.1.2 to 26.4, Adapt builds a resource pack and offers it to players whose Java client has no Adapt mod. With the pack loaded, the Skills, skill, adaptation, and Mutate menus open as book pages in each skill's theme, with animated page art. Other Adapt menus open on a plain ledger page. A player who declines the pack, or whose client cannot load it, keeps the chest menus, unless `pack.required` is on.
+On Paper, Purpur, Leaf, Folia, Canvas, and Spigot, and on Fabric, Forge, and NeoForge servers for Minecraft 26.1.2 to 26.4.1, Adapt builds a resource pack and offers it to players whose Java client has no Adapt mod. With the pack loaded, the Skills, skill, adaptation, and Mutate menus open as book pages in each skill's theme, with animated page art. Other Adapt menus open on a plain ledger page. A player who declines the pack, or whose client cannot load it, keeps the chest menus, unless `pack.required` is on.
 
 Settings are the `pack` keys in `adapt.toml`. The keys that build, host and schedule the pack apply on restart; `reofferAfterDecline`, the nudge, menu item, mod, prompt, `required`, `uiSounds` and `hud` keys apply when the file is saved. What players see and click is in [Book menus for players](/adapt/55-book-menus-players).
 
@@ -18,12 +18,12 @@ Settings are the `pack` keys in `adapt.toml`. The keys that build, host and sche
 
 | Server | Book menus | Typed input, such as Search |
 |---|---|---|
-| Paper, Purpur, Leaf, Folia, or Canvas, Minecraft 26.1.2 to 26.4 | Through the pack | A dialog over the page |
-| Spigot, Minecraft 26.1.2 to 26.4 | Through the pack | Typed in chat. `cancel` stops |
-| Fabric, Forge, or NeoForge, Minecraft 26.1.2 to 26.4 | Through the pack | A dialog over the page |
+| Paper, Purpur, Leaf, Folia, or Canvas, Minecraft 26.1.2 to 26.4.1 | Through the pack | A dialog over the page |
+| Spigot, Minecraft 26.1.2 to 26.4.1 | Through the pack | Typed in chat. `cancel` stops |
+| Fabric, Forge, or NeoForge, Minecraft 26.1.2 to 26.4.1 | Through the pack | A dialog over the page |
 | Fabric, Forge, or NeoForge, Minecraft 1.20.1 or 1.21.1 | Through the Adapt client mod only | Handled by the client mod |
 
-Adapt builds one pack for 26.1.2 through 26.4 clients. Fabric, Forge, and NeoForge servers for 1.20.1 and 1.21.1 have no pack, no pack prompt, no `/adapt pack` command, and no pack folder, since those clients cannot load the pack, and nothing on this page applies to them. A player without the client mod on such a server gets the chest menus and the action bar.
+Adapt builds one pack for 26.1.2 through 26.4.1 clients. Fabric, Forge, and NeoForge servers for 1.20.1 and 1.21.1 have no pack, no pack prompt, no `/adapt pack` command, and no pack folder, since those clients cannot load the pack, and nothing on this page applies to them. A player without the client mod on such a server gets the chest menus and the action bar.
 
 Full pages draw over the player's inventory rows while a page is open. If a plugin server's build cannot open those windows, Adapt logs `Pack canvas windows are not available on this server build; pack menus use plain chests` once. Pages then use the chest rows only, and the player's inventory shows below the page.
 
@@ -40,9 +40,9 @@ A player who runs the Adapt client mod is recognised when the mod answers within
 
 ## How the pack reaches players
 
-1. On start, Adapt builds the pack off the main thread and stores it in `plugins/Adapt/pack/cache/`, or `config/adapt/pack/cache/` on a mod server. A later start with the same content loads the stored pack. When a [pack zip](#pack-zip) that fits is in that `pack/` folder, Adapt uses it instead of building.
+1. On start, Adapt builds the pack off the main thread and stores it in `plugins/Adapt/pack/cache/`, or `config/adapt/pack/cache/` on a mod server. A later start with the same content loads the stored pack. Adapt uses this local pack to check whether a [pack zip](#pack-zip) or the published copy covers the menus and art this server needs.
 2. The log reports the result: `Baked the Adapt pack in <seconds> s: <size> MB, sha1 <hash>.`, or `Loaded the cached Adapt pack ...` for a stored pack.
-3. Adapt picks where players download the pack, as described in [Hosting the pack](#hosting-the-pack). By default that is the published copy on GitHub.
+3. Adapt picks where players download the pack, as described in [Hosting the pack](#hosting-the-pack). By default that is the published copy on Cloudflare R2.
 4. Adapt offers the pack as `pack.offer` sets: on every join after the client mod window, on the player's first Adapt menu after each join, or only through `/adapt pack offer`.
 5. The client shows the vanilla prompt. With `pack.strongPrompt` on, it describes the book menus and, with `pack.mentionMod`, names the Adapt client mod; otherwise it shows the `pack.promptKey` message.
 6. When the client reports the pack loaded, Adapt menus open as book pages.
@@ -69,25 +69,11 @@ If the build fails, Adapt logs `Could not build the Adapt resource pack; players
 
 ## Pack zip
 
-Each Adapt release comes with `Adapt Pack v<version>.zip`. You do not need it: Adapt builds the same pack itself at startup. To skip that build, use the zip:
+Stock servers fetch the [published pack](https://media.volmitsoftware.com/packs/adapt/Adapt.Pack.v3.0.0.zip) automatically. For a manual install, download the same ZIP from Cloudflare or use [Adapt.Pack.zip on the GitHub prerelease](https://github.com/VolmitSoftware/Adapt/releases/download/ResourcePack/Adapt.Pack.zip). Put it directly in `plugins/Adapt/pack/` or `config/adapt/pack/` on a mod server, then restart.
 
-1. Download the zip from the same release as your Adapt jar.
-2. Put the zip in `plugins/Adapt/pack/`, or `config/adapt/pack/` on a mod server. Create the folder if it is missing.
-3. Restart the server.
+When the server's own pack matches the stock content, Adapt checks local ZIPs in filename order. It uses the first valid ZIP that covers all required content, then tries the published copy if none fit. Adapt logs the reason it skips an incompatible ZIP. If neither source works, it uses its own pack.
 
-When Adapt uses the zip, it logs `Using the Adapt pack zip <file>, nothing baked: <size> MB, sha1 <hash>.` Players then get the pack as they would a pack Adapt built: the same prompt, the same download address, and the same book menus. The zip only skips the local build; it does not change where players download from.
-
-The zip must come from the same Adapt release as the plugin jar. A zip that does not match gets one warning with the reason, and Adapt builds its own pack, so book menus still work:
-
-```none
-Ignoring the Adapt pack zip plugins/Adapt/pack/Adapt Pack v2.9.0.zip: it was made for Adapt 2.9.0 and this server runs Adapt 3.0.0; Adapt makes its own pack instead.
-```
-
-After an update, replace the zip with the one from the new release.
-
-The zip holds only Adapt's own skills and art. On a server with addon skills or addon art, Adapt ignores the zip and builds the whole pack, addon pages included. The same happens when the built-in skills differ from a default install, for example when a skill is turned off.
-
-Adapt reads the folder at start and whenever the pack content changes while the server runs. When the folder holds more than one `.zip`, Adapt tries them in file name order and uses the first that fits.
+A local ZIP takes priority over the published copy. Players then need a download address on your server or [your own host](#your-own-host). Remove the local ZIP and restart to use Cloudflare again. After an update, replace any manual ZIP with the matching release.
 
 ## Commands
 
@@ -131,7 +117,7 @@ Adapt reads the folder at start and whenever the pack content changes while the 
 | `pack.port` | `8164` | TCP port of the listener. `0` picks a free port at each start |
 | `pack.publicUrl` | `""` | Base address players download from, such as `http://play.example.com:8164`. Blank uses the bind address, or this machine's address when binding `0.0.0.0`. When that address is private, players connecting from the internet are not offered the pack |
 | `pack.externalUrl` | `""` | Address of a pack you host yourself. `{sha1}` is replaced with the pack hash. While set, players always download from it and the listener stays closed |
-| `pack.releaseUrl` | `"https://packs.volmitsoftware.com/adapt/Adapt.Pack.v{version}.zip"` | Address of the published pack. `{version}` is replaced with the Adapt version. Blank always hosts the pack on this server |
+| `pack.releaseUrl` | `"https://media.volmitsoftware.com/packs/adapt/Adapt.Pack.v3.0.0.zip"` | Full URL of the published pack. Leave blank to disable release downloads |
 | `pack.promptKey` | `"adapt.pack.prompt"` | Message key of the prompt text while `pack.strongPrompt` is off. An unknown key uses `adapt.pack.prompt` |
 | `pack.export` | `true` | Writes the pack to `pack/export/` when its hash differs from the export already there |
 | `pack.merged` | `false` | Players get Adapt's files inside another pack. Adapt still builds and exports the pack, but neither serves nor offers it. See [Merged packs](#merged-packs) |
@@ -146,26 +132,26 @@ To change the prompt text, edit the `adapt.pack.prompt_strong` message, or `adap
 Players download the pack over HTTP, separately from the Minecraft connection. Adapt picks the address in this order:
 
 1. `pack.externalUrl`, when set. See [Your own host](#your-own-host).
-2. The published copy at `pack.releaseUrl`, when this server's pack is byte for byte the published one.
+2. The published copy at `pack.releaseUrl`, when Adapt selects the fetched pack and the host is reachable.
 3. The built-in listener, while `pack.serve = true`.
 
 ### Published copy
 
-This is the default. Every Adapt release publishes its stock pack at:
+Adapt 3.0.0 uses Cloudflare R2 by default. On upgrade, Adapt switches the previous official GitHub address and the old published URL template to this address. It preserves custom URLs and blank settings.
 
 ```none
-https://packs.volmitsoftware.com/adapt/Adapt.Pack.v<version>.zip
+https://media.volmitsoftware.com/packs/adapt/Adapt.Pack.v3.0.0.zip
 ```
 
-A server whose pack is the stock one sends players there, so it opens no port and needs no setup. Adapt still builds its own pack, or uses a [pack zip](#pack-zip), and offers the published address only when the two are identical. The client checks the SHA-1, so a wrong or outdated file is never applied. The log shows:
+Adapt fetches the pack at startup and every 12 hours. It skips the fetch when `pack.externalUrl` is set, `pack.releaseUrl` is blank, or `pack.merged` is enabled. A stock server can use a published pack that passes validation and contains everything the local pack needs. The client verifies the SHA-1 of the selected ZIP. When players can download directly from Cloudflare, the server needs no HTTP port for the pack.
 
 ```none
-Players download the Adapt pack from https://packs.volmitsoftware.com/adapt/Adapt.Pack.v<version>.zip.
+Players download the Adapt pack from https://media.volmitsoftware.com/packs/adapt/Adapt.Pack.v3.0.0.zip.
 ```
 
 The pack differs from the published one on a server with addon skills or addon art, and on a server where a built-in skill is turned off. Such a server hosts its own pack on the built-in listener.
 
-When a player's download from the published address fails before any player has loaded the pack from there, Adapt logs one line and hosts the pack itself until the next restart:
+When a player's download from the published address fails before any player has loaded the pack from there, Adapt fetches the release again and switches that hash to local hosting:
 
 ```none
 A player could not download the Adapt pack from <address>; this server hosts it from now on.
@@ -173,7 +159,7 @@ A player could not download the Adapt pack from <address>; this server hosts it 
 
 With `pack.serve = false`, the line ends `pack.serve is false, so the pack is not offered.` instead. Once a player has loaded the pack from the published address, later failed downloads count as that player's own and change nothing.
 
-To host the published copy somewhere else, set `pack.releaseUrl` to that address; it must serve the same file. Set `pack.releaseUrl = ""` to always host the pack on this server.
+To use another mirror, set `pack.releaseUrl` to the full address of a compatible ZIP. Set `pack.releaseUrl = ""` to disable release downloads. Keep `pack.serve` enabled if the server should host the pack itself.
 
 ### Built-in listener
 
@@ -210,7 +196,7 @@ The offer carries the hash of the pack Adapt uses, so the hosted file must be th
 
 ### No host
 
-With `pack.serve = false`, `pack.externalUrl` blank, and `pack.merged = false`, players get only the published copy. When the pack differs from it, or a download from it failed, no player is offered the pack. With `pack.releaseUrl` also blank, Adapt logs this at start:
+With `pack.serve = false`, `pack.externalUrl` blank, and `pack.merged = false`, players get only the published copy. If Adapt cannot use the published address and no other host is available, it cannot offer a pack. With `pack.releaseUrl` also blank, Adapt logs this at start:
 
 ```none
 pack.serve is false and pack.externalUrl is blank, so the Adapt pack is not offered to players. Set one of them, or set pack.merged when players get the pack inside another pack.
@@ -267,6 +253,8 @@ The client holds Adapt's pack next to the `server.properties` pack and packs tha
 | `off` | The plain action bar text that players without the pack see |
 
 Short notices stay above the hotbar in every mode. Players without the pack always get the plain text.
+
+`pack.hud` is each player's starting point. A player hides or shows the widgets for themselves in the settings menu or with `/adapt hud widgets`. With `off`, players start with the plain text, and a player who turns the widgets on gets the corner rows.
 
 The corner rows are drawn by the pack's text shader, which replaces the vanilla text shader. When another server pack also replaces the text shader, only one of the two can apply: if the other pack's shader wins, players with both packs see no corner rows. Set `pack.hud = "hotbar"` on such a server; the hotbar line needs no shader.
 

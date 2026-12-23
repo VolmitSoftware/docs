@@ -2,7 +2,7 @@
 title: "Upgrades - TragOul"
 description: "TragOul upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-23T09:16:21.787Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,7 +14,7 @@ These upgrades are available only after you merge TragOul into a mutated skill (
 ### Crimson Tide (`upgraded-tragoul-crimson-tide`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Crimson Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Crimson Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide.61ad9af9eba0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Crimson Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -49,8 +49,8 @@ Personal controls: Ignore passive mobs (on/off), which keeps thorns off passive 
 ### Plague Nova (`upgraded-tragoul-plague-nova`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Plague Nova" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Plague Nova" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Plague Nova" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova.ce009b78ef1a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Plague Nova" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova.10db19dc23ae-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Corpse Explosion, Plague Bearer and Corpse Lances
@@ -92,8 +92,8 @@ Personal controls: Ignore passive mobs (on/off); Eligible target types (All perm
 ### Deathless (`upgraded-tragoul-deathless`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deathless" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Deathless" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deathless" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless.efd7b35041ee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deathless" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless.306ed4a9d42d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Last Rites and Marrow Armor

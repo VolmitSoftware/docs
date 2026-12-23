@@ -2,7 +2,7 @@
 title: "Upgrades - Taming"
 description: "Taming upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-23T02:46:32.382Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,8 +14,8 @@ These upgrades are available only after you mutate Taming (see [Mutations](/adap
 ### Alpha (`upgraded-taming-alpha`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Alpha" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-alpha.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Alpha" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-alpha.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Alpha" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-alpha.53611fba8c9d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Alpha" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-alpha.04af6180dd26-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Tame Damage, Tame Health, Tame Regeneration and Pack Leader Aura
@@ -61,8 +61,8 @@ Personal controls: Speed bonus (on/off); Pack regeneration (on/off).
 ### One Mind (`upgraded-taming-one-mind`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of One Mind" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of One Mind" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of One Mind" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind.49222f0b72c0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of One Mind" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind.337d06a72bb8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Alpha's Command, Beast Recall and Fetch
@@ -103,8 +103,8 @@ Personal controls: Eligible pet types; Command targets; Include sitting pets (on
 ### Blood Bond (`upgraded-taming-blood-bond`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-blood_bond.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blood Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-blood_bond.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-blood_bond.fced5b13d007-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-blood_bond.b54eed199115-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Shared Pain, Guardian Instinct and Last Breath

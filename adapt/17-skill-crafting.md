@@ -2,7 +2,7 @@
 title: "Skill - Crafting"
 description: "Crafting XP sources, adaptations, recipes, and configuration"
 published: true
-date: 2026-12-16T02:10:41.075Z
+date: 2026-12-23T02:58:21.619Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -16,6 +16,12 @@ Crafting gains XP from crafted output and nearby furnaces, scaled by material va
 Crafting XP and crafting milestones count the output actually taken from the result slot, including completed shift-click output. Cancelled clicks, clicks that produce no output, and cancelled furnace operations earn nothing.
 
 Reversible resource conversions earn neither crafting skill XP, crafting milestones, Bulk Artisan bonus XP or milestones, nor the Crafting XP adaptation's vanilla orb: iron, gold, and copper nugget/ingot/block conversions; netherite and raw-metal storage blocks; diamond, emerald, lapis, redstone, and coal blocks; wheat/hay, dried-kelp blocks, slime balls/blocks, honey bottles/blocks, and bone meal/blocks. Equipment, tools, and other recipes retain their normal rewards.
+
+**Reaching level 15**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/crafting/level_up.20bd6fab0c8c-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ## Player controls
 
@@ -39,7 +45,7 @@ Toggle defaults preserve the standard behavior. Size and rate presets default to
 ### Deconstruction (`crafting-deconstruction`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deconstruction" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/deconstruction.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deconstruction" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/deconstruction.bc4519ede6d8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deconstruction" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/deconstruction.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -54,7 +60,7 @@ Sneak-right-click a pickup-allowed dropped item with shears in the main hand to 
 ### Crafting XP (`crafting-xp`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Crafting XP" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/xp.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Crafting XP" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/xp.6e2e99c37df5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Crafting XP" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/xp.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -72,7 +78,7 @@ Taking the delivered result of an eligible committed craft can spawn one vanilla
 ### Craftable Leather (`crafting-leather`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Craftable Leather" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/leather.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Craftable Leather" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/leather.346d7a14d293-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Craftable Leather" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/leather.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -83,7 +89,7 @@ Right-click a campfire with rotten flesh to cook it into leather (`crafting-leat
 ### Craftable Skulls (`crafting-skulls`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Craftable Skulls" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/skulls.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Craftable Skulls" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/skulls.bd78bd02f7b4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Craftable Skulls" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/skulls.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -94,7 +100,7 @@ Five shaped recipes place eight of a ring material around one `BONE_BLOCK`: `cra
 ### A Boutilier's Backpacks (`crafting-backpacks`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Backpacks" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/backpacks.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Backpacks" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/backpacks.909ac0fdab85-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Backpacks" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/backpacks.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -113,7 +119,7 @@ Right-click a backpack crafted from `LEATHER` and `CHEST` to open its inventory.
 ### Portable Tables (`crafting-stations`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Portable Tables" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/stations.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Portable Tables" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/stations.644115862850-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Portable Tables" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/stations.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -130,7 +136,7 @@ Right-click air, left-click air, or left-click a block with the station in the m
 ### Ore Reconstruction (`crafting-reconstruction`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ore Reconstruction" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/reconstruction.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ore Reconstruction" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/reconstruction.fe6f8696d6a0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ore Reconstruction" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/reconstruction.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -141,7 +147,7 @@ Nineteen shapeless recipes turn eight drops plus one host into one ore: `STONE` 
 ### Bulk Artisan (`crafting-bulk-artisan`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bulk Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/bulk_artisan.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bulk Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/bulk_artisan.b16953365118-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bulk Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/bulk_artisan.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -159,7 +165,7 @@ A completed shift-click craft pulls matching ingredients from the inventory and 
 ### Thrifty Hands (`crafting-thrifty-hands`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thrifty Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/thrifty_hands.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thrifty Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/thrifty_hands.df633cd6ad53-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Thrifty Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/thrifty_hands.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -180,7 +186,7 @@ Ingredient refunds apply only after you take the result. Each occupied recipe sl
 ### Masterwork (`crafting-masterwork`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/masterwork.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/masterwork.944a24b0eade-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/masterwork.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -205,7 +211,7 @@ Each crafted tool or armor output, wolf armor included, rolls independently, inc
 ### Compactor (`crafting-compactor`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/compactor.fe5782f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/compactor.011a640c12a2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/compactor.fe5782f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -216,7 +222,7 @@ Sneak and press swap-hands while looking at a `CRAFTING_TABLE` within 5 blocks, 
 ### Tinkerer (`crafting-tinkerer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tinkerer" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/tinkerer.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tinkerer" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/tinkerer.6290a5457b16-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tinkerer" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/tinkerer.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -232,7 +238,7 @@ Combining two damaged tools of the same type writes the higher level of each enc
 ### Provisioner (`crafting-provisioner`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Provisioner" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/provisioner.f01732c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Provisioner" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/provisioner.ad1b367353ce-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Provisioner" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/provisioner.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

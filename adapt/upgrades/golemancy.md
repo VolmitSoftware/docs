@@ -2,7 +2,7 @@
 title: "Upgrades - Golemancy"
 description: "Golemancy upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-23T10:23:25.641Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -16,8 +16,8 @@ Each Golemancy upgrade works by giving you its fused adaptations back. While you
 ### Grand Overseer (`upgraded-golemancy-grand-overseer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grand Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grand Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grand Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer.711c65dd35d2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grand Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer.f38a3d6ab648-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Fuses Overseer, Golem Mending and Stasis
@@ -32,8 +32,8 @@ Gives you Overseer, Golem Mending and Stasis at the levels above, and extends th
 ### Forgemaster (`upgraded-golemancy-forgemaster`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Forgemaster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Forgemaster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Forgemaster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster.f7b6e919bb52-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Forgemaster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster.a4802e985620-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Fuses Animus Binding, Node Weaving, Guardian Core, Gatherer Core, Harvester Core, Lumber Core, Breaker Core, Rancher Core, Sorter Core, Angler Core, Frost Frame, Copper Frame, Iron Frame and Bone Frame
@@ -43,6 +43,10 @@ From level 1, gives you Animus Binding, Node Weaving and every core at their top
 No upgrade-specific config keys.
 
 ### Runeforged (`upgraded-golemancy-runeforged`)
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Runeforged" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-runeforged.cc5459a1ab41-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 3 levels · 13, 13 and 16 knowledge · Fuses Runic Augments and Masterwork
 

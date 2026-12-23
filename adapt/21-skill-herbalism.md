@@ -2,7 +2,7 @@
 title: "Skill - Herbalism"
 description: "Herbalism XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-23T05:49:21.327Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -10,6 +10,12 @@ dateCreated: 2026-08-09T00:00:00.000Z
 Herbalism gains XP from harvesting and planting crops, shearing, composting, and eating. Its 15 adaptations cover crop growth, replanting, area sowing, direct inventory drops, composting, food bonuses, farming drops, hunger-based defense, farmland protection, and recipes for mycelium, grass blocks, mushroom blocks, and cobwebs.
 
 [Watch the Herbalism Masterwork walkthrough](/adapt/masterworks/herbalism) to see **Harvest Moon**, the 3 masteries, the capstone and each adaptation’s bonuses.
+
+**Reaching level 15**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/herbalism/level_up.9aaa01e11662-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ## Player controls
 
@@ -40,8 +46,8 @@ Herbalist's Myconid, Herbalist's Terralid, Mushroom Maker, Webby Creator, and Ro
 ### Growth Aura (`herbalism-growth-aura`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Growth Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/growth_aura.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Growth Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/growth_aura.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Growth Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/growth_aura.baa47c8f7831-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Growth Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/growth_aura.996fba3f912e-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 7 levels · 12 knowledge, then 8 per level
@@ -87,7 +93,7 @@ Each toggle has its own server policy under `[playerPreferences.growable-<plant>
 ### Harvest & Replant (`herbalism-replant`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Harvest &amp; Replant" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/replant.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Harvest &amp; Replant" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/replant.0998665ee38a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Harvest &amp; Replant" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/replant.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -95,7 +101,7 @@ Each toggle has its own server policy under `[playerPreferences.growable-<plant>
 
 Right-click a fully grown crop with a hoe that is not on cooldown. Adapt checks the off hand first. The crop drops its loot and uses one seed from that loot to replant at age 0. If the loot has no seed, the crop is removed.
 
-- **Radius:** `level - radiusSub`. A radius of 0 harvests only the clicked crop. Larger radii cover `floor(radius)` vertically and `round(radius)` horizontally over the following ticks.
+- **Radius:** `level - radiusSub`. A radius of 0 harvests only the clicked crop. Larger radii cover `floor(radius)` vertically and `round(radius)` horizontally, one ring outward from the clicked crop every `sweepTicksPerRing` ticks.
 - **Tool damage:** `1 + ((level - 1) * 7)`.
 - **Cooldown:** `cooldownLvl1` ticks at level 1, otherwise `(baseCooldown - cooldownFactor * levelPercent) + bonusCooldown` ticks.
 - **XP:** `harvestPerAgeXP * age`, plus `plantCropSeedsXP` when a seed is reclaimed.
@@ -109,13 +115,14 @@ Hoe Drop to Inventory sends the loot to the inventory.
 | `cooldownFactor` | `30` | Ticks removed from that cooldown at full level. |
 | `bonusCooldown` | `20` | Flat ticks added to the scaled cooldown. |
 | `radiusSub` | `1` | Levels subtracted before the level becomes a block radius. |
-| `masterworkSowDelayTicks` | `8` | Ticks after a masterworked harvest sweep before its empty farmland is sown, so the sweep's own replanting lands first. |
+| `sweepTicksPerRing` | `3` | Ticks between each ring of an area harvest as it spreads outward. |
+| `masterworkSowDelayTicks` | `2` | Ticks after the last ring of a masterworked harvest sweep before its empty farmland is sown. |
 
 ### Hungry Shield (`herbalism-hungry-shield`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hungry Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hungry_shield.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Hungry Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hungry_shield.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Hungry Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hungry_shield.7656f9adec5b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Hungry Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hungry_shield.a1eb9325ebb6-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 10 knowledge, then 7 per level
@@ -136,7 +143,7 @@ Damage is reduced by moving `min(damage * effectiveness, max(0, foodLevel + satu
 ### Herbalist's Hippo (`herbalism-hippo`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Herbalist&#x27;s Hippo" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hippo.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Herbalist&#x27;s Hippo" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hippo.c12ea38a3755-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Herbalist&#x27;s Hippo" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hippo.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -147,7 +154,7 @@ Eating anything on the food list adds `2 + level` food, capped at 20, and the sa
 ### Hoe Drop to Inventory (`herbalism-drop-to-inventory`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hoe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/drop_to_inventory.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Hoe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/drop_to_inventory.cfce610c5d32-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Hoe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/drop_to_inventory.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -158,7 +165,7 @@ In survival, blocks broken with a hoe in the main hand send their drops to the i
 ### Herbalist's Luck (`herbalism-luck`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Herbalist&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/luck.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Herbalist&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/luck.b1d5dbd40f58-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Herbalist&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/luck.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -174,7 +181,7 @@ Breaking grass can drop melon seeds, pumpkin seeds, or cocoa beans, and breaking
 ### Herbalist's Myconid (`herbalism-myconid`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Herbalist&#x27;s Myconid" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/myconid.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Herbalist&#x27;s Myconid" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/myconid.978aedf166b7-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Herbalist&#x27;s Myconid" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/myconid.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -185,7 +192,7 @@ Shapeless recipe `adapt:herbalism-dirt-myconid` turns `DIRT` + `RED_MUSHROOM` + 
 ### Herbalist's Terralid (`herbalism-terralid`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Herbalist&#x27;s Terralid" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/terralid.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Herbalist&#x27;s Terralid" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/terralid.084cb12258a9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Herbalist&#x27;s Terralid" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/terralid.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -196,7 +203,7 @@ Shaped recipe `adapt:herbalism-dirt-terralid`, `SSS` over `DDD` with `S` = `WHEA
 ### Mushroom Maker (`herbalism-mushroom-blocks`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mushroom Maker" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/mushroom_blocks.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Mushroom Maker" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/mushroom_blocks.70104a92f1e5-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Mushroom Maker" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/mushroom_blocks.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -207,7 +214,7 @@ Four recipes: `adapt:herbalism-redmushblock` and `adapt:herbalism-brownmushblock
 ### Webby Creator (`herbalism-cobweb`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Webby Creator" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/cobweb.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Webby Creator" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/cobweb.1b462e8cbbf4-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Webby Creator" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/cobweb.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -218,7 +225,7 @@ Shaped recipe `adapt:herbalism-cobwebblock` turns a 3x3 of `STRING` into one `CO
 ### Seed Sower (`herbalism-seed-sower`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seed Sower" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/seed_sower.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Seed Sower" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/seed_sower.c778fb20ce8b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Seed Sower" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/seed_sower.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -239,8 +246,8 @@ Sneak-right-click with wheat seeds, carrots, potatoes, beetroot seeds, melon see
 ### Compost Cascade (`herbalism-compost-cascade`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Compost Cascade" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/compost_cascade.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Compost Cascade" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/compost_cascade.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Compost Cascade" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/compost_cascade.280f5dbddb64-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Compost Cascade" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/compost_cascade.c581a1323bc7-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 6 levels · 4 knowledge
@@ -284,8 +291,8 @@ Sneak-right-click a composter, or one looked at within 5 blocks, to pull in near
 ### Rooted Footing (`herbalism-rooted-footing`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rooted Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/rooted_footing.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Rooted Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/rooted_footing.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Rooted Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/rooted_footing.81fd8fd6a170-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Rooted Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/rooted_footing.38463ba6007b-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1 level · 3 knowledge
@@ -302,8 +309,8 @@ Walking or jumping on `FARMLAND` does not trample it, and part of fall damage on
 ### Bee Shepherd (`herbalism-bee-shepherd`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bee Shepherd" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/bee_shepherd.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Bee Shepherd" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/bee_shepherd.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Bee Shepherd" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/bee_shepherd.a50f5638990b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Bee Shepherd" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/bee_shepherd.6701e477666f-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 3 knowledge
@@ -342,8 +349,8 @@ Supported flowers include tulip, dandelion, poppy, blue orchid, allium, azure bl
 ### Spore Bloom (`herbalism-spore-bloom`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spore Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom.da5d0e0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Spore Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Spore Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom.2eb259a73485-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Spore Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom.7be0b7053939-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 4 knowledge

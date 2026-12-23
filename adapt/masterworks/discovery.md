@@ -2,7 +2,7 @@
 title: "Discovery Masterwork"
 description: "How Naturalist works, which Discovery adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T11:38:08.324Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Max out the Field Notes bonus for a species to mark it as Studied. Insight reads
 Open [Discovery](/adapt/18-skill-discovery) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Naturalist for free. This permanently closes [mutations involving Discovery](/adapt/mutation-abilities/discovery).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Discovery, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/discovery.7da9646cc220-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Discovery, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/discovery.35dcc1b0ef9c-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,11 +30,19 @@ Each mastery costs **20 Discovery knowledge**. Its learned members share one pow
 
 ### Field Guide
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Field Guide" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/field_guide.8d7124f7ed05-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Field Notes kills of a species Insight is reading bank 2x progress.
 
 **Shared slot** · Insight, Field Notes, Keen Eye
 
 ### Long Road
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Long Road" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/long_road.aba83df9e34f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Sixth Sense skips structure types Trailblazer already logged.
 
@@ -42,11 +50,19 @@ Sixth Sense skips structure types Trailblazer already logged.
 
 ### Scholar
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scholar" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/scholar.c199512e7eba-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Pick 5 skills that Experimental Unity never feeds. Your XP goes to the rest.
 
 **Shared slot** · Experimental Unity, Polymath, Relic Appraiser, Archaeologist
 
 ### Survivor
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Survivor" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/survivor.5edbc1c8e7fc-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 World Armor gives 3 more armor and stays 7 seconds after you leave cover.
 

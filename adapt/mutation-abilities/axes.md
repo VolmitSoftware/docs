@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Axes"
 description: "The abilities of every mutation Axes leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-23T15:26:21.395Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,10 +19,18 @@ Axes leading Agility makes the **Fleet Reaver**. [Swap lead to Agility](/adapt/m
 
 [← Previous](/adapt/mutation-abilities/architect#unarmed "Iron-Fisted Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#architect "Stonewrought Reaver")
 
+**Headlong**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Headlong" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong.5ea4f0652764-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Headlong" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong.cb0ac2e3e1e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Momentum Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Momentum Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/1-momentum-smash.8a9e5594a0de-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Momentum Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/1-momentum-smash.4f70191796d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Momentum Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/1-momentum-smash.c27f1af2ba10-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -42,7 +50,8 @@ Jump, then sneak in midair with an axe and land still sneaking for an Axe Ground
 ### Hatchet Tether
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hatchet Tether" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether.429125fe8262-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hatchet Tether" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether.fa721628253e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hatchet Tether" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether.c91f48ee3402-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 14 s, 11 s, 8 s at levels 1, 2 and 3.
@@ -79,6 +88,27 @@ Passive: when your axe hits a target that already carries several shred stacks f
 Axes leading Architect makes the **Stonewrought Reaver**. [Swap lead to Architect](/adapt/mutation-abilities/architect#axes)
 
 [← Previous](/adapt/mutation-abilities/axes#agility "Fleet Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#blocking "Shielded Reaver")
+
+**Thrown Wall**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Thrown Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-thrown-wall.649f46a5c175-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thrown Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-thrown-wall.20a0ece95de6-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Throwline**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Throwline" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/3-throwline.995684e9e2f6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Throwline" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/3-throwline.6626ba7b8c2d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Transplant**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Transplant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/1-transplant.3281e0a80ac5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Transplant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/1-transplant.22c5da2cb280-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Timber Frame
 
@@ -135,10 +165,25 @@ Axes leading Blocking makes the **Shielded Reaver**. [Swap lead to Blocking](/ad
 
 [← Previous](/adapt/mutation-abilities/axes#architect "Stonewrought Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#brewing "Distilled Reaver")
 
+**Bulwark Rush**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bulwark Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/2-bulwark-rush.73b68da55faa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bulwark Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/2-bulwark-rush.5e3bede612cf-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Splinter Guard**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splinter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/3-splinter-guard.0989b58eb906-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splinter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/3-splinter-guard.e9ea9320ba91-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Axe and Board
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Axe and Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/1-axe-and-board.e3f162783fbf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Axe and Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/1-axe-and-board.fbac6da781a6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Axe and Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/1-axe-and-board.ce27ab4ef5ee-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -191,6 +236,20 @@ Axes leading Brewing makes the **Distilled Reaver**. [Swap lead to Brewing](/ada
 
 [← Previous](/adapt/mutation-abilities/axes#blocking "Shielded Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#chronos "Timeless Reaver")
 
+**Steeped Edge**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Steeped Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/1-steeped-edge.e4fcff80a38b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steeped Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/1-steeped-edge.f739823631c4-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Drawn Venom**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Drawn Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/2-drawn-venom.02c3d5d2cb5d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Drawn Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/2-drawn-venom.c9a9b72d56bf-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Flask Axe
 
 <div class="adapt-demo">
@@ -227,7 +286,8 @@ Break logs with an axe while holding an empty glass bottle in your off hand. Eve
 ### Sundered Brew
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sundered Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew.600b61df2a2a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sundered Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew.2ab1329ef937-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sundered Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew.43c3abda0ff7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -249,7 +309,8 @@ Axes leading Chronos makes the **Timeless Reaver**. [Swap lead to Chronos](/adap
 ### Hanging Moment
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hanging Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment.398f55b7ec03-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hanging Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment.a88127c61311-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hanging Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment.966a3f059407-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 14 s, 12 s, 10 s at levels 1, 2 and 3.
@@ -265,7 +326,8 @@ Jump, then sneak in midair with an axe and land still sneaking for an Axe Ground
 ### Slowing Hatchet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Slowing Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet.abfd47d55f0c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Slowing Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet.ac5bc375e885-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slowing Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet.a83fb7ada9d7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -285,7 +347,8 @@ Passive: each time an axe you throw with Worldsplitter (left-click the air with 
 ### Growth Rings
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Growth Rings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/3-growth-rings.4d5a0aa75eae-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Growth Rings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/3-growth-rings.89f4d9ced932-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Growth Rings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/3-growth-rings.40836ee8c7b3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 20 s.
@@ -304,10 +367,25 @@ Axes leading Crafting makes the **Forged Reaver**. [Swap lead to Crafting](/adap
 
 [← Previous](/adapt/mutation-abilities/axes#chronos "Timeless Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#discovery "Wayfaring Reaver")
 
+**Honed Bit**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Honed Bit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-honed-bit.474a74d1c9f0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Honed Bit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-honed-bit.3aea2ad577a7-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Spare Hatchets**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spare Hatchets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/2-spare-hatchets.03f2869f71e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spare Hatchets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/2-spare-hatchets.7e55abf4304b-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Salvage Sunder
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Salvage Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder.06f3b9a48182-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Salvage Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder.54fd638dda6c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Salvage Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder.dde19dc245d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -357,6 +435,27 @@ Combine two axes of the same kind into one, the vanilla repair craft, and the ne
 Axes leading Discovery makes the **Wayfaring Reaver**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#axes)
 
 [← Previous](/adapt/mutation-abilities/axes#crafting "Forged Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#enchanting "Runic Reaver")
+
+**Hackles**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hackles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/3-hackles.a1c07f481d3f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hackles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/3-hackles.d724f0e40870-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Long Look**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Long Look" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/2-long-look.7846d65c17c6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Long Look" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/2-long-look.c4d080cddff2-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Weak Grain**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Weak Grain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/1-weak-grain.087173a7ab9d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Weak Grain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/1-weak-grain.583a89727145-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Clearing Sight
 
@@ -416,6 +515,27 @@ Axes leading Enchanting makes the **Runic Reaver**. [Swap lead to Enchanting](/a
 
 [← Previous](/adapt/mutation-abilities/axes#discovery "Wayfaring Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#excavation "Earthen Reaver")
 
+**Spellbark**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spellbark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/2-spellbark.040214a342bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spellbark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/2-spellbark.4e0d833a1a63-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Arcane Edge**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Arcane Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/1-arcane-edge.fdfad46c8785-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Arcane Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/1-arcane-edge.9c20c2c14cbb-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Inscribed Ground**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Inscribed Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/3-inscribed-ground.12cffef8a5f3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Inscribed Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/3-inscribed-ground.c8b801d9ffac-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Borrowed Edge
 
 <div class="adapt-demo">
@@ -468,6 +588,27 @@ Passive: when a Worldsplitter throw (left-click the air with an axe) would break
 Axes leading Excavation makes the **Earthen Reaver**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#axes)
 
 [← Previous](/adapt/mutation-abilities/axes#enchanting "Runic Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#golemancy "Clockwork Reaver")
+
+**Sapper's Throw**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sapper&#x27;s Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/1-sappers-throw.7a5eec6607be-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sapper&#x27;s Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/1-sappers-throw.6ce9121046c6-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Uproot**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Uproot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/2-uproot.097cd3e6fef5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Uproot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/2-uproot.5256150845a5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Riven Earth**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Riven Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/3-riven-earth.a067a9c0d39b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Riven Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/3-riven-earth.bff741cdb9ff-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Stump Puller
 
@@ -527,10 +668,25 @@ Axes leading Golemancy makes the **Clockwork Reaver**. [Swap lead to Golemancy](
 
 [← Previous](/adapt/mutation-abilities/axes#excavation "Earthen Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#herbalism "Verdant Reaver")
 
+**Carpenter's Mend**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Carpenter&#x27;s Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/3-carpenters-mend.05ee86bcc2b7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Carpenter&#x27;s Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/3-carpenters-mend.0a11906b0704-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Ironbark Bond**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ironbark Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/2-ironbark-bond.1d582e0bf877-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ironbark Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/2-ironbark-bond.f7c71b3c43aa-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Iron Echo Slam
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Echo Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/1-iron-echo-slam.3a0e1cf00649-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Iron Echo Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/1-iron-echo-slam.605e180cf1eb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Echo Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/1-iron-echo-slam.e848f520aa54-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -584,10 +740,25 @@ Axes leading Herbalism makes the **Verdant Reaver**. [Swap lead to Herbalism](/a
 
 [← Previous](/adapt/mutation-abilities/axes#golemancy "Clockwork Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#hunter "Feral Reaver")
 
+**Green Sap**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Green Sap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/2-green-sap.c1c7438155fd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Green Sap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/2-green-sap.ecb71516e10a-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Briar Haft**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Briar Haft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/3-briar-haft.b9bc54ac50f7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Briar Haft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/3-briar-haft.4c061d6d742b-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Forest Keeper
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Forest Keeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/1-forest-keeper.040160560c79-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Forest Keeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/1-forest-keeper.2d12521662de-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Forest Keeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/1-forest-keeper.bbadd34f4a46-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -642,6 +813,27 @@ Axes leading Hunter makes the **Feral Reaver**. [Swap lead to Hunter](/adapt/mut
 
 [← Previous](/adapt/mutation-abilities/axes#herbalism "Verdant Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#kinetics "Kinetic Reaver")
 
+**Culling Throw**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Culling Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/2-culling-throw.bce09c86a6e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Culling Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/2-culling-throw.4ea6fccb5aad-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Brought Low**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brought Low" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-brought-low.f4a40f9dd68e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brought Low" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-brought-low.d0f009b3d5ba-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Blood Up**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blood Up" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/1-blood-up.3a641bdc73c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood Up" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/1-blood-up.486fd5ba8b14-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Tracking Throw
 
 <div class="adapt-demo">
@@ -695,6 +887,27 @@ Passive: when Sundering Cleave's arc (the side targets each axe hit also strikes
 Axes leading Kinetics makes the **Kinetic Reaver**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#axes)
 
 [← Previous](/adapt/mutation-abilities/axes#hunter "Feral Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#nether "Infernal Reaver")
+
+**Counterweight**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Counterweight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/3-counterweight.87614942be7b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Counterweight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/3-counterweight.01017166fec0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Momentum Throw**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Momentum Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/1-momentum-throw.42612db4ce2c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Momentum Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/1-momentum-throw.26db1eb80385-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Timber**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Timber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/2-timber.6caf25f7c72d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Timber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/2-timber.1d5d0342d9c6-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Bouncing Hatchet
 
@@ -758,6 +971,27 @@ Axes leading Nether makes the **Infernal Reaver**. [Swap lead to Nether](/adapt/
 
 [← Previous](/adapt/mutation-abilities/axes#kinetics "Kinetic Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/axes#pickaxes "Deep Reaver")
 
+**Soulfire Throw**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Soulfire Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/2-soulfire-throw.5045d071123d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soulfire Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/2-soulfire-throw.ff3dff30ee1d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Withering Bite**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Withering Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/1-withering-bite.81829fae9195-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Withering Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/1-withering-bite.ae27e919c3d1-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Slag Burst**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Slag Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/3-slag-burst.4d19c463bae6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slag Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/3-slag-burst.528f828c5fe5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Stem Feller
 
 <div class="adapt-demo">
@@ -820,7 +1054,8 @@ Axes leading Pickaxes makes the **Deep Reaver**. [Swap lead to Pickaxes](/adapt/
 ### Floor Breaker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Floor Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/1-floor-breaker.2dab8fe21847-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Floor Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/1-floor-breaker.eeecdd9484a6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Floor Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/1-floor-breaker.332292478b56-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -837,7 +1072,7 @@ Jump, then sneak in midair with an axe and land still sneaking for an Axe Ground
 ### Ore Hatchet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ore Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/2-ore-hatchet.3729d18eccc7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ore Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/2-ore-hatchet.e4da83875e09-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -852,7 +1087,8 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 ### Quarry Swing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quarry Swing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/3-quarry-swing.e8f1d750f1c9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quarry Swing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/3-quarry-swing.7594fac9cf14-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quarry Swing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/3-quarry-swing.48461d0dcbca-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -877,7 +1113,7 @@ Axes leading Ranged makes the **Far-Sighted Reaver**. [Swap lead to Ranged](/ada
 ### Ranger's Hatchet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ranger's Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/1-rangers-hatchet.78f3dabc5a16-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ranger's Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/1-rangers-hatchet.2aed15d7e4c2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -898,7 +1134,8 @@ Passive: axes you throw with Worldsplitter (left-click the air with an axe) fly 
 ### Recoil Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Recoil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/2-recoil-throw.c4ab905e5e3f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Recoil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/2-recoil-throw.ca94bfc3934e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Recoil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/2-recoil-throw.9d9f98166b96-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -914,7 +1151,8 @@ Passive: throwing an axe with Worldsplitter (left-click the air with an axe) whi
 ### Felling Blow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Felling Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/3-felling-blow.8909e6b2d0c6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Felling Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/3-felling-blow.ca8be85f7e71-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Felling Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/3-felling-blow.5aea9a58d52c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -937,7 +1175,7 @@ Axes leading Rift makes the **Rifted Reaver**. [Swap lead to Rift](/adapt/mutati
 ### Homing Hatchet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Homing Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/1-homing-hatchet.6ebf7374feb0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Homing Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/1-homing-hatchet.fab57640103b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -955,7 +1193,7 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 ### Long Chop
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Long Chop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/2-long-chop.ae1302fff647-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Long Chop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/2-long-chop.71283a85d98f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 2 s, 1.5 s, 1 s at levels 1, 2 and 3.
@@ -971,7 +1209,8 @@ Right-click the air with an axe while looking at a log beyond arm's reach to bre
 ### Splitting Blink
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Splitting Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/3-splitting-blink.13a88dc52b55-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Splitting Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/3-splitting-blink.0ac1e05c403e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splitting Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/3-splitting-blink.9c0e6449b0bc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -992,7 +1231,7 @@ Axes leading Seaborne makes the **Tidal Reaver**. [Swap lead to Seaborne](/adapt
 ### Tidebound Axe
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tidebound Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/1-tidebound-axe.c03092dc134b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tidebound Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/1-tidebound-axe.190ea8f000a3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1010,7 +1249,8 @@ Passive: an axe you throw with Worldsplitter (left-click the air with an axe) fl
 ### Jet Cleave
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Jet Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/2-jet-cleave.5b56421df1b4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Jet Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/2-jet-cleave.dd65a01643ca-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Jet Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/2-jet-cleave.c179fa73cdda-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -1029,7 +1269,8 @@ Sneak while swimming with an axe in your main hand to jet forward with Maelstrom
 ### Driftwood Hide
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Driftwood Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/3-driftwood-hide.91ff4791d55b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Driftwood Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/3-driftwood-hide.14acb37db06c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Driftwood Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/3-driftwood-hide.4bc674f79c7e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1050,7 +1291,8 @@ Axes leading Stealth makes the **Silent Reaver**. [Swap lead to Stealth](/adapt/
 ### Silent Hatchet
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Silent Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/1-silent-hatchet.f2f4ea6d0d10-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Silent Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/1-silent-hatchet.da050c048b43-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Silent Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/1-silent-hatchet.ea847d43a8e2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1068,6 +1310,7 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 ### Leaf Curtain
 
 <div class="adapt-demo">
+<video aria-label="First-person demonstration of Leaf Curtain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/2-leaf-curtain.c084e485549d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Leaf Curtain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/2-leaf-curtain.370e02044d91-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1083,7 +1326,8 @@ Sneak and break leaves with an axe. Leaves fall from the branch as you and your 
 ### Blinding Splinter
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Blinding Splinter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/3-blinding-splinter.ea798ff745fb-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blinding Splinter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/3-blinding-splinter.ddb03cb5c3a6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blinding Splinter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/3-blinding-splinter.be84e02d214c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
@@ -1107,7 +1351,7 @@ Axes leading Swords makes the **Bladed Reaver**. [Swap lead to Swords](/adapt/mu
 ### Red Arc
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Red Arc" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/1-red-arc.fcb04e6cda5b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Red Arc" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/1-red-arc.c35df99b07ee-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1125,7 +1369,8 @@ Passive: when your axe hits a target, up to a few of the side targets Sundering 
 ### Axe Riposte
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Axe Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/2-axe-riposte.34d452e73b19-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Axe Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/2-axe-riposte.9d148c6474fd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Axe Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/2-axe-riposte.b1f08adaa5ee-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1140,7 +1385,8 @@ Block a hit with a raised shield to arm Riposte Window, a short window for a cou
 ### Flowing Axe
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Flowing Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/3-flowing-axe.7cb363a909a7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Flowing Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/3-flowing-axe.01f8829c8998-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Flowing Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/3-flowing-axe.ea7d8f7d5537-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1163,7 +1409,8 @@ Axes leading Taming makes the **Wild Reaver**. [Swap lead to Taming](/adapt/muta
 ### Fetch the Hatchet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fetch the Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/1-fetch-the-hatchet.f62eadcc0d81-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fetch the Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/1-fetch-the-hatchet.65d3374d2c2a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fetch the Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/1-fetch-the-hatchet.e165766eb982-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1182,7 +1429,8 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 ### Launch and Snap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Launch and Snap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/2-launch-and-snap.5ae02f326873-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Launch and Snap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/2-launch-and-snap.ea992081ee34-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Launch and Snap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/2-launch-and-snap.7c19a5c6a9d4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1202,7 +1450,8 @@ Jump, then sneak in midair with an axe and land still sneaking for an Axe Ground
 ### Bark Coat
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bark Coat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/3-bark-coat.ab1973a533d5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bark Coat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/3-bark-coat.5b81ecf33980-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bark Coat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/3-bark-coat.96608047e5b7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1226,7 +1475,8 @@ Axes leading TragOul makes the **Sanguine Reaver**. [Swap lead to TragOul](/adap
 ### Blood Cleave
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/1-blood-cleave.b00582d233d7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/1-blood-cleave.7f51932829fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/1-blood-cleave.03ad5902a330-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1247,7 +1497,7 @@ Passive: each extra target Sundering Cleave's arc strikes heals you a little, up
 ### Grave Hatchet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grave Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/2-grave-hatchet.c8f4c8fd6730-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grave Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/2-grave-hatchet.033038047377-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1266,7 +1516,8 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 ### Bone Bark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bone Bark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/3-bone-bark.42c071dcc44e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bone Bark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/3-bone-bark.2efa70c61c8d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bone Bark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/3-bone-bark.27cf09cfc11a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1285,10 +1536,17 @@ Axes leading Unarmed makes the **Iron-Fisted Reaver**. [Swap lead to Unarmed](/a
 
 [← Previous](/adapt/mutation-abilities/axes#tragoul "Sanguine Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#agility "Fleet Bulwark")
 
+**Splinter Knuckles**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splinter Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/3-splinter-knuckles.1d32cb92e40f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splinter Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/3-splinter-knuckles.611fb0c715f1-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Haft Shove
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Haft Shove" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/1-haft-shove.ef5a22b0fe0e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Haft Shove" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/1-haft-shove.27610ddd9951-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1306,7 +1564,8 @@ Passive: when your axe hits a target, every side target Sundering Cleave's arc s
 ### Empty Handed
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Empty Handed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/2-empty-handed.c4f82ebfbfe4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Empty Handed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/2-empty-handed.8f232f519c51-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Empty Handed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/2-empty-handed.98ad88c8fc9f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.

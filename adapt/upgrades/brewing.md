@@ -2,7 +2,7 @@
 title: "Upgrades - Brewing"
 description: "Brewing upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-22T18:35:19.506Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,7 +14,7 @@ These upgrades are available only after you mutate Brewing (see [Mutations](/ada
 ### Master Distiller (`upgraded-brewing-master-distiller`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Master Distiller" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller.0c72ea6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Master Distiller" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller.2acd38ee35a8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Master Distiller" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller.0c72ea6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -44,8 +44,8 @@ Personal controls: Extended potion lore (on/off).
 ### Witch's Shelf (`upgraded-brewing-witchs-shelf`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Witch&#x27;s Shelf" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf.0c72ea6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Witch&#x27;s Shelf" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf.0c72ea6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Witch&#x27;s Shelf" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf.4d9b20b56593-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Witch&#x27;s Shelf" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf.16468e4ef467-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Bottled Blindness, Bottled Darkness, Bottled Decay, Bottled Fatigue, Bottled Hunger and Bottled Nausea
@@ -67,6 +67,10 @@ Mixing: put two finished splash potions with only harmful effects and a glowston
 | `mixBrewTicks` | `400` | Ticks a mix takes to brew. |
 
 ### Apothecary (`upgraded-brewing-apothecary`)
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Apothecary" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-apothecary.32c8ea76bc8c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Bottled Absorption, Bottled Life, Bottled Resistance and Bottled Saturation
 

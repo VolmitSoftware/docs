@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Nether"
 description: "The abilities of every mutation Nether leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-23T15:41:00.857Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -18,6 +18,27 @@ Each ability's settings are in `adaptations/adapt/mutated/nether/adapt/<partner>
 Nether leading Agility makes the **Fleet Ashwalker**. [Swap lead to Agility](/adapt/mutation-abilities/agility#nether)
 
 [← Previous](/adapt/mutation-abilities/kinetics#unarmed "Iron-Fisted Meteor") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#architect "Stonewrought Ashwalker")
+
+**Brimstone Dash**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brimstone Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash.766f739dcf24-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brimstone Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash.d9bcb1a383ec-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Cinder Wake**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cinder Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/1-cinder-wake.71fa3898b804-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cinder Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/1-cinder-wake.3df6aac788b0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Thermals**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Thermals" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/3-thermals.652425ff1db3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thermals" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/3-thermals.db155bb58cde-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Blaze Stride
 
@@ -77,6 +98,27 @@ Nether leading Architect makes the **Stonewrought Ashwalker**. [Swap lead to Arc
 
 [← Previous](/adapt/mutation-abilities/nether#agility "Fleet Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#axes "Cleaving Ashwalker")
 
+**Lava Casting**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lava Casting" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/1-lava-casting.c118a369228b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lava Casting" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/1-lava-casting.d805e1447674-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Cooling Field**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cooling Field" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-cooling-field.8fc0ac8d0175-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cooling Field" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-cooling-field.1fbf86ba9072-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Hellroad**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hellroad" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/2-hellroad.0d2beddc06ab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellroad" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/2-hellroad.ec0e1d73b7f5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Brickfired Quarry
 
 <div class="adapt-demo">
@@ -131,6 +173,26 @@ Passive: while you ride a strider over lava, the lava just ahead of and beside i
 Nether leading Axes makes the **Cleaving Ashwalker**. [Swap lead to Axes](/adapt/mutation-abilities/axes#nether)
 
 [← Previous](/adapt/mutation-abilities/nether#architect "Stonewrought Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#blocking "Shielded Ashwalker")
+
+**Splitting Heat**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Splitting Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/3-splitting-heat.7d29c86fa5e8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splitting Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/3-splitting-heat.f86e82a21da7-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Brand Cleave**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brand Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/1-brand-cleave.0424f9c3dc02-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brand Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/1-brand-cleave.2f67c5c1bc04-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Hellfire Axe**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hellfire Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/2-hellfire-axe.a13aec1723a4-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Burning Cleave
 
@@ -189,6 +251,27 @@ Swing an axe (left-click) while a ghast fireball is close to you to destroy it i
 Nether leading Blocking makes the **Shielded Ashwalker**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#nether)
 
 [← Previous](/adapt/mutation-abilities/nether#axes "Cleaving Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#brewing "Distilled Ashwalker")
+
+**Heat Sink**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Heat Sink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/1-heat-sink.8095d92d4fd3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Heat Sink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/1-heat-sink.098c0f76971a-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Molten Wall**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Molten Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/2-molten-wall.925318778187-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Molten Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/2-molten-wall.b463a42d4d3c-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Scorched Rim**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scorched Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/3-scorched-rim.cd752d9f80f5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Scorched Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/3-scorched-rim.f1608d38a069-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Lava Plow
 
@@ -250,6 +333,20 @@ Nether leading Brewing makes the **Distilled Ashwalker**. [Swap lead to Brewing]
 
 [← Previous](/adapt/mutation-abilities/nether#blocking "Shielded Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#chronos "Timeless Ashwalker")
 
+**Sulphur Pool**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sulphur Pool" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/1-sulphur-pool.42d5058beeb2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sulphur Pool" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/1-sulphur-pool.7cbc43c6cc3e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Burning Draught**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Burning Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught.9c94a42445fd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Burning Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught.76558a132700-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Brimstone Flask
 
 <div class="adapt-demo">
@@ -274,7 +371,7 @@ Passive: a splash potion you throw leaves a ring of harmless soul fire where it 
 ### Skull Flask
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/2-skull-flask.2cf43696c609-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/2-skull-flask.3572e24fbc13-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -309,10 +406,25 @@ Nether leading Chronos makes the **Timeless Ashwalker**. [Swap lead to Chronos](
 
 [← Previous](/adapt/mutation-abilities/nether#brewing "Distilled Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#crafting "Forged Ashwalker")
 
+**Quickened Flame**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quickened Flame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-quickened-flame.562998bf1627-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quickened Flame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-quickened-flame.ded429acc46d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Borrowed Heat**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Borrowed Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/3-borrowed-heat.da90cf4a57eb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/3-borrowed-heat.82f0ade66aae-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Withering Hour
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Withering Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/1-withering-hour.9f42f8a35c97-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Withering Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/1-withering-hour.63eba959cc81-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Withering Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/1-withering-hour.4426ca403b6b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -371,7 +483,8 @@ Nether leading Crafting makes the **Forged Ashwalker**. [Swap lead to Crafting](
 ### Brick Mason
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brick Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/1-brick-mason.70f9b1a0f90f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brick Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/1-brick-mason.807f856599b2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brick Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/1-brick-mason.efd605610e54-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -386,7 +499,8 @@ Passive: netherrack you mine drops as a nether brick instead. From level 2, basa
 ### Double Barter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Double Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/2-double-barter.476131461c06-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Double Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/2-double-barter.d404ca3acae3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Double Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/2-double-barter.2978bb7d00de-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -401,7 +515,8 @@ Passive: when a piglin near you finishes a barter, it can hand over all of its i
 ### Smelted Wounds
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smelted Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds.4f5bb10a0a5f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smelted Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds.4a51aaa70ef2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smelted Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds.a26bbb75819b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -424,7 +539,8 @@ Nether leading Discovery makes the **Wayfaring Ashwalker**. [Swap lead to Discov
 ### Bastion Barter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bastion Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/1-bastion-barter.e1704f23c96d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bastion Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/1-bastion-barter.00ac3d2dde66-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bastion Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/1-bastion-barter.74ad5927c1b2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -440,7 +556,8 @@ Passive: when a piglin near you finishes a barter, it can give one bastion treas
 ### Rubble Finds
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rubble Finds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/2-rubble-finds.13cfa000a909-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rubble Finds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/2-rubble-finds.b199d8690bbd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rubble Finds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/2-rubble-finds.dba39e4bf046-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -456,7 +573,8 @@ Passive: Nether stone you break (netherrack, basalt, blackstone and their polish
 ### Skull Seek
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Seek" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/3-skull-seek.70863a83de5b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Seek" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/3-skull-seek.517b8c00773e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skull Seek" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/3-skull-seek.facb2cef7d21-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -477,6 +595,20 @@ Nether leading Enchanting makes the **Runic Ashwalker**. [Swap lead to Enchantin
 
 [← Previous](/adapt/mutation-abilities/nether#discovery "Wayfaring Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#excavation "Earthen Ashwalker")
 
+**Soulbrand**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Soulbrand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/3-soulbrand.46a3f7a384c0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soulbrand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/3-soulbrand.a1ace5e09e7c-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Soul Kindling**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Soul Kindling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/1-soul-kindling.d7252027ca2e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soul Kindling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/1-soul-kindling.5f0f8d757e85-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Ash Lettering
 
 <div class="adapt-demo">
@@ -495,7 +627,8 @@ Passive: when you kill a burning mob while you are on fire or hold a Fire Aspect
 ### Kindled Blade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Kindled Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/2-kindled-blade.41d09e10d333-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kindled Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/2-kindled-blade.25e7ff637772-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kindled Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/2-kindled-blade.f0abc328c0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s.
@@ -531,7 +664,7 @@ Nether leading Excavation makes the **Earthen Ashwalker**. [Swap lead to Excavat
 ### Blasting Skull
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blasting Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/1-blasting-skull.9320338dc1c4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blasting Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/1-blasting-skull.df5dcee84211-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -546,7 +679,8 @@ Passive: when a wither skull you throw with Wither King (right-click with a with
 ### Ash Treasure
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ash Treasure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/2-ash-treasure.e6dbe57c6e88-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ash Treasure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/2-ash-treasure.242733254a89-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ash Treasure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/2-ash-treasure.e02360a39401-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -562,7 +696,8 @@ Passive: Nether stone you break (netherrack, basalt, blackstone and their polish
 ### Crater Salvage
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Crater Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/3-crater-salvage.acc897774ba2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Crater Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/3-crater-salvage.cee4c164750c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Crater Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/3-crater-salvage.01c9b3d41cfd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 20 s.
@@ -581,10 +716,25 @@ Nether leading Golemancy makes the **Clockwork Ashwalker**. [Swap lead to Golema
 
 [← Previous](/adapt/mutation-abilities/nether#excavation "Earthen Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#herbalism "Verdant Ashwalker")
 
+**Furnace Heart**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Furnace Heart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-furnace-heart.36b81bd77629-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Furnace Heart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-furnace-heart.174d67e88f51-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Skull Battery**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skull Battery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-skull-battery.aaaff1c5af60-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skull Battery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-skull-battery.e1158cebb498-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Hellforge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge.2bdd9bc05ed8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge.160d733a3689-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge.bb67cf46ea1e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -639,7 +789,8 @@ Nether leading Herbalism makes the **Verdant Ashwalker**. [Swap lead to Herbalis
 ### Fungal Diet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fungal Diet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/1-fungal-diet.540ee78726cd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fungal Diet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/1-fungal-diet.7f066bd010e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fungal Diet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/1-fungal-diet.c5f496094582-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -654,7 +805,8 @@ Passive: each Nether plant you eat with Crimson Feast (right-click a fungus, roo
 ### Fungus Rein
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fungus Rein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/2-fungus-rein.b2b958560fe8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fungus Rein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/2-fungus-rein.8032d96df091-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fungus Rein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/2-fungus-rein.b2058f4291d1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s.
@@ -670,7 +822,8 @@ Passive: while you ride a strider and carry warped fungus, the strider eats one 
 ### Leech Feast
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Leech Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast.5e612b5b812b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Leech Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast.5f4c46b67c2a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Leech Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast.ddd8568b4a7d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -689,6 +842,27 @@ Passive: sometimes when fire, lava or magma hurts you, or you hit a burning targ
 Nether leading Hunter makes the **Feral Ashwalker**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#nether)
 
 [← Previous](/adapt/mutation-abilities/nether#herbalism "Verdant Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#kinetics "Kinetic Ashwalker")
+
+**Kindled Ramp**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Kindled Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-kindled-ramp.9c0521594ce4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kindled Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-kindled-ramp.4c50c218f07e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Hunting Skull**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hunting Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/1-hunting-skull.6de0ce4a575d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hunting Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/1-hunting-skull.cb512ea0d3dc-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Firebrand Quarry**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Firebrand Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/2-firebrand-quarry.cc8f106aac9e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Firebrand Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/2-firebrand-quarry.acc16d56c68a-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Trailing Skull
 
@@ -750,7 +924,8 @@ Nether leading Kinetics makes the **Kinetic Ashwalker**. [Swap lead to Kinetics]
 ### Lava Skater
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Skater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/1-lava-skater.556a1013549c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lava Skater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/1-lava-skater.57afb27c901a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lava Skater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/1-lava-skater.9499ea1015a8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1 s.
@@ -766,7 +941,8 @@ Passive: while you stride across lava with Hellwalker (moving on lava pushes you
 ### Ghast Launch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghast Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/2-ghast-launch.846c0bdac4fc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ghast Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/2-ghast-launch.644c0d8e515a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ghast Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/2-ghast-launch.1000363f6ce7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -784,7 +960,7 @@ Passive: a ghast fireball or explosion that hurts you throws you the way you are
 ### Strider Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Strider Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/3-strider-charge.d4c838dceba4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Strider Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/3-strider-charge.ace2badedc04-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -809,7 +985,8 @@ Nether leading Pickaxes makes the **Deep Ashwalker**. [Swap lead to Pickaxes](/a
 ### Forge Hands
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Forge Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/1-forge-hands.6d21a3723504-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Forge Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/1-forge-hands.0492de2413db-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Forge Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/1-forge-hands.9ddbca265700-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -825,7 +1002,7 @@ Passive: while you are on fire, iron, gold and copper ore you mine can drop ingo
 ### Skull Blast
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Blast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/2-skull-blast.3b9bbca9a924-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Blast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/2-skull-blast.43057e14d815-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -840,7 +1017,8 @@ Passive: when a wither skull you throw with Wither King (right-click with a with
 ### Brimstone Skin
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brimstone Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/3-brimstone-skin.9ba143b5378d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brimstone Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/3-brimstone-skin.3a2ebc844b03-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brimstone Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/3-brimstone-skin.b8c428387409-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -864,7 +1042,8 @@ Nether leading Ranged makes the **Far-Sighted Ashwalker**. [Swap lead to Ranged]
 ### Burning Quiver
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Burning Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/1-burning-quiver.9b2620acb667-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Burning Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/1-burning-quiver.642ac15437f7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Burning Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/1-burning-quiver.ec6fd50b177d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -885,7 +1064,8 @@ Passive: while you are on fire, arrows you shoot fly burning and set the mob or 
 ### Sighted Skull
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sighted Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/2-sighted-skull.58aaa0ae016c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sighted Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/2-sighted-skull.96a3c4e67560-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sighted Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/2-sighted-skull.d97e9cdc9b63-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -902,7 +1082,8 @@ Start sneaking with a wither skeleton skull in your main hand to see a line, sho
 ### Shrugged Wither
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shrugged Wither" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/3-shrugged-wither.8704026b96c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shrugged Wither" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/3-shrugged-wither.e28c847a938e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shrugged Wither" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/3-shrugged-wither.cf6f7329269e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -924,7 +1105,8 @@ Nether leading Rift makes the **Rifted Ashwalker**. [Swap lead to Rift](/adapt/m
 ### Ashen Return
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ashen Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return.e475b66a7068-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ashen Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return.c9802704432a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ashen Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return.c01b732aa135-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
@@ -940,7 +1122,8 @@ Passive: when lava hurts you after a fall into it, or would leave your health lo
 ### Warped Step
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Warped Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/2-warped-step.2dec1fd69399-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Warped Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/2-warped-step.9e45c41b7365-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Warped Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/2-warped-step.04c8b2654cdc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s.
@@ -955,7 +1138,8 @@ Eat a warped fungus with Crimson Feast (right-click it) to blink forward the way
 ### Strider Gate
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Strider Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/3-strider-gate.1c20f25b5a6b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Strider Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/3-strider-gate.4fe18862243e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Strider Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/3-strider-gate.dda3a2ae979e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -977,7 +1161,8 @@ Nether leading Seaborne makes the **Tidal Ashwalker**. [Swap lead to Seaborne](/
 ### Steam Walker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Steam Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/1-steam-walker.171fb6bb9952-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Steam Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/1-steam-walker.3c112a380b99-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steam Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/1-steam-walker.e3e071727c48-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 45 s.
@@ -1000,7 +1185,8 @@ Step onto lava while wet, or within a few seconds of leaving water or rain, to s
 ### Scalding Skin
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Scalding Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/2-scalding-skin.ef687c147134-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Scalding Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/2-scalding-skin.b381847e371b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Scalding Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/2-scalding-skin.2a118cb093a6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1016,7 +1202,8 @@ Passive: while you are wet (in water or rain) and not on fire, your melee hits d
 ### Hot Spring
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hot Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring.850ec79689b7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hot Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring.f0af82dff78d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hot Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring.9cf452a2c24f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 4 s.
@@ -1040,7 +1227,8 @@ Nether leading Stealth makes the **Silent Ashwalker**. [Swap lead to Stealth](/a
 ### Smoldering Veil
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smoldering Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/1-smoldering-veil.de37cd869608-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smoldering Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/1-smoldering-veil.e41c7967372d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smoldering Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/1-smoldering-veil.867c09df8953-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 6 s, 4 s, 3 s at levels 1, 2 and 3.
@@ -1056,7 +1244,8 @@ Passive: while fire, lava or magma is burning you, you leave a smoke cloud where
 ### Gilded Shadow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gilded Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/2-gilded-shadow.c6684807265e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gilded Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/2-gilded-shadow.ed7b66167ae9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gilded Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/2-gilded-shadow.f7bc54cff532-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1072,7 +1261,8 @@ Passive: piglins do not target you while you sneak, and at the top level not at 
 ### Ash Cover
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ash Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/3-ash-cover.a1f2f10aa3b5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ash Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/3-ash-cover.d1cef211218d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ash Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/3-ash-cover.5dcc814c6fc6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -1094,7 +1284,8 @@ Nether leading Swords makes the **Bladed Ashwalker**. [Swap lead to Swords](/ada
 ### Ember Bleed
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ember Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/1-ember-bleed.2c54e58e66eb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ember Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/1-ember-bleed.c1dbdd4b2965-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ember Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/1-ember-bleed.f451a1943fde-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1117,7 +1308,8 @@ Passive: while you are on fire, a sword hit makes the target bleed (takes small 
 ### Skull Opener
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Opener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/2-skull-opener.8c739d597fe4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Opener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/2-skull-opener.2c15b823b902-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skull Opener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/2-skull-opener.def220524702-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1133,7 +1325,8 @@ Passive: when a wither skull you throw with Wither King (right-click with a with
 ### Hot Flow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hot Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/3-hot-flow.aa3312cf2938-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hot Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/3-hot-flow.790555f7ccff-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hot Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/3-hot-flow.f04abe2dfec6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1156,7 +1349,8 @@ Nether leading Taming makes the **Wild Ashwalker**. [Swap lead to Taming](/adapt
 ### Hounds of Hell
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hounds of Hell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/1-hounds-of-hell.552b714dc5ae-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hounds of Hell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/1-hounds-of-hell.619651a6308a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hounds of Hell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/1-hounds-of-hell.6b18daa0e50d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1172,7 +1366,8 @@ Passive: your pets near you take no fire, lava or magma damage, and their melee 
 ### Lava Leash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Leash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/2-lava-leash.ab9ef1dd4134-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lava Leash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/2-lava-leash.01e4c47e0348-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lava Leash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/2-lava-leash.da2f86df8528-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 1 s.
@@ -1191,7 +1386,8 @@ Passive: while you stride across lava with Hellwalker (moving on lava pushes you
 ### Blast Cover
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blast Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/3-blast-cover.11f101c871c7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blast Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/3-blast-cover.fe5b5d601730-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blast Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/3-blast-cover.83f9dfd40a00-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1213,7 +1409,7 @@ Nether leading TragOul makes the **Sanguine Ashwalker**. [Swap lead to TragOul](
 ### Skull Siphon
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/1-skull-siphon.72eede72f541-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/1-skull-siphon.ee518f691473-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1233,7 +1429,8 @@ Passive: damage from a wither skull you throw with Wither King (right-click with
 ### Burning Siphon
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Burning Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/2-burning-siphon.2c3064323c82-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Burning Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/2-burning-siphon.ffc33c86b278-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Burning Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/2-burning-siphon.b5b65dfb9e22-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1248,7 +1445,8 @@ Passive: while you are on fire, damage you deal to a mob or player heals you for
 ### Hellfire Burial
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellfire Burial" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/3-hellfire-burial.ccd14f12e212-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellfire Burial" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/3-hellfire-burial.7233189f83b2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellfire Burial" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/3-hellfire-burial.b8fb6ecc0c13-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1270,7 +1468,8 @@ Nether leading Unarmed makes the **Iron-Fisted Ashwalker**. [Swap lead to Unarme
 ### Banked Embers
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Banked Embers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/1-banked-embers.36d97ada76f6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Banked Embers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/1-banked-embers.cc4c9254485a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Banked Embers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/1-banked-embers.70d2143d5736-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1287,7 +1486,8 @@ Passive: while you stand in fire or lava, on a magma block or campfire, or are b
 ### Burning Grip
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Burning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/2-burning-grip.901c8f624e72-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Burning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/2-burning-grip.b32a0556a735-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Burning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/2-burning-grip.51bbd2c55bfd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1304,7 +1504,8 @@ While you are on fire, sneak and punch a mob or player with no tool in either ha
 ### Hellfire Volley
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellfire Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/3-hellfire-volley.6be7950584d9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellfire Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/3-hellfire-volley.3d6d4ade14bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellfire Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/3-hellfire-volley.6562794391e7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Crafting"
 description: "The abilities of every mutation Crafting leads"
 published: true
-date: 2026-12-16T02:13:40.809Z
+date: 2026-12-23T15:47:28.131Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -18,6 +18,27 @@ Each ability's settings are in `adaptations/adapt/mutated/crafting/adapt/<partne
 Crafting leading Agility makes the **Fleet Artisan**. [Swap lead to Agility](/adapt/mutation-abilities/agility#crafting)
 
 [← Previous](/adapt/mutation-abilities/chronos#unarmed "Iron-Fisted Timekeeper") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#architect "Stonewrought Artisan")
+
+**Catwalk**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Catwalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/2-catwalk.d180a29a63c9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Catwalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/2-catwalk.23727e26c10a-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Cut for Motion**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Cut for Motion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/1-cut-for-motion.cda19f265af3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cut for Motion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/1-cut-for-motion.88fd4777525a-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Wound Spring**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wound Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/3-wound-spring.9363827a2b3c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wound Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/3-wound-spring.afceab439b6f-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Worn In Boots
 
@@ -74,10 +95,22 @@ Crafting leading Architect makes the **Stonewrought Artisan**. [Swap lead to Arc
 
 [← Previous](/adapt/mutation-abilities/crafting#agility "Fleet Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#axes "Cleaving Artisan")
 
+**Bill of Materials**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bill of Materials" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-architect/2-bill-of-materials.86ad94bb53c0-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Surveyor's Reach**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Surveyor&#x27;s Reach" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-architect/3-surveyors-reach.7dd05fae4a14-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Prefab Crate
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Prefab Crate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-architect/1-prefab-crate.27236786a755-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Prefab Crate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-architect/1-prefab-crate.5a8835a0247c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -129,6 +162,27 @@ Passive: Chalk Wands you craft for Master Builder (wands that draw build guides 
 Crafting leading Axes makes the **Cleaving Artisan**. [Swap lead to Axes](/adapt/mutation-abilities/axes#crafting)
 
 [← Previous](/adapt/mutation-abilities/crafting#architect "Stonewrought Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#blocking "Shielded Artisan")
+
+**Axe Volley**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Axe Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/1-axe-volley.e89bf0e82214-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Axe Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/1-axe-volley.f0baa50dfea8-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Balanced Haft**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Balanced Haft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/2-balanced-haft.5fa7db81e183-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Balanced Haft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/2-balanced-haft.e5376b0494a7-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Unmaking Blow**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unmaking Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/3-unmaking-blow.39ebf0e12a14-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unmaking Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/3-unmaking-blow.de0657f97b98-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Hewn Salvage
 
@@ -182,6 +236,25 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 Crafting leading Blocking makes the **Shielded Artisan**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#crafting)
 
 [← Previous](/adapt/mutation-abilities/crafting#axes "Cleaving Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#brewing "Distilled Artisan")
+
+**Tower Brace**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tower Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-blocking/2-tower-brace.6294c3142be6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tower Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-blocking/2-tower-brace.e6c23d138578-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Rim Throw**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rim Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-blocking/3-rim-throw.ec0c6b8f29fc-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Spare Strap**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spare Strap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-blocking/1-spare-strap.fb6269fab364-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Tuned Shield
 
@@ -238,10 +311,17 @@ Crafting leading Brewing makes the **Distilled Artisan**. [Swap lead to Brewing]
 
 [← Previous](/adapt/mutation-abilities/crafting#blocking "Shielded Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#chronos "Timeless Artisan")
 
+**Laced Steel**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Laced Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/2-laced-steel.24d330153b71-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Laced Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/2-laced-steel.b57764838705-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Brewed Rations
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brewed Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/1-brewed-rations.263a92123f0c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brewed Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/1-brewed-rations.6e2d6f56bf2e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -272,7 +352,8 @@ Craft a spliced potion to merge two drinkable potions of the same effect into on
 ### Steeped Lining
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Steeped Lining" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/3-steeped-lining.d4503bb77b01-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Steeped Lining" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/3-steeped-lining.e23502c6cd02-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steeped Lining" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/3-steeped-lining.77d611b945c3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -291,6 +372,27 @@ Craft steeped armor: an armor piece that holds a beneficial potion's effect, nam
 Crafting leading Chronos makes the **Timeless Artisan**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#crafting)
 
 [← Previous](/adapt/mutation-abilities/crafting#brewing "Distilled Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#discovery "Wayfaring Artisan")
+
+**Unexploded**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unexploded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/3-unexploded.4f8cdb4f9df1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unexploded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/3-unexploded.528ba969f1a8-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Clockwork Double**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Clockwork Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/1-clockwork-double.0e92321af86b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Clockwork Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/1-clockwork-double.30d414c99871-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Practiced Hands**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Practiced Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/2-practiced-hands.502f74c51a9c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Practiced Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/2-practiced-hands.0c9dcbf66dcf-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Undo the Craft
 
@@ -353,6 +455,27 @@ Crafting leading Discovery makes the **Wayfaring Artisan**. [Swap lead to Discov
 
 [← Previous](/adapt/mutation-abilities/crafting#chronos "Timeless Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#enchanting "Runic Artisan")
 
+**Seam Finder**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seam Finder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/2-seam-finder.128ebaf83190-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Seam Finder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/2-seam-finder.a3ab39b12558-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Studied Plate**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Studied Plate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/1-studied-plate.41ea84c30164-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Studied Plate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/1-studied-plate.57134ed8f788-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Relic Settings**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Relic Settings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/3-relic-settings.fe4f1c1bbcf7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Relic Settings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/3-relic-settings.32cf3bb3d1dd-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Charted Compass
 
 <div class="adapt-demo">
@@ -409,10 +532,16 @@ Crafting leading Enchanting makes the **Runic Artisan**. [Swap lead to Enchantin
 
 [← Previous](/adapt/mutation-abilities/crafting#discovery "Wayfaring Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#excavation "Earthen Artisan")
 
+**Scribed Library**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scribed Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/3-scribed-library.cb00f3637b7c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Etched Reforge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Etched Reforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/1-etched-reforge.6af75a3fc864-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Etched Reforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/1-etched-reforge.82c002c9af80-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -428,7 +557,7 @@ Use a smithing table to write an enchanted book's strongest enchantments onto a 
 ### Unpicked Runes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unpicked Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/2-unpicked-runes.db5a43463252-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unpicked Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/2-unpicked-runes.e21f41f077f0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -460,6 +589,25 @@ Passive: anvil work where either item carries a Masterwork bonus (extra durabili
 Crafting leading Excavation makes the **Earthen Artisan**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#crafting)
 
 [← Previous](/adapt/mutation-abilities/crafting#enchanting "Runic Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#golemancy "Clockwork Artisan")
+
+**Earthwork**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Earthwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/2-earthwork.9c69f11fb13b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Earthwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/2-earthwork.07c5edf6e812-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Packed Earth**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Packed Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/3-packed-earth.69c21d46c158-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Stonebiter**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stonebiter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/1-stonebiter.d9b1abf413ea-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Sifter's Grid
 
@@ -514,6 +662,27 @@ Passive: while you have Landshaper, digging with a shovel that carries a Masterw
 Crafting leading Golemancy makes the **Clockwork Artisan**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#crafting)
 
 [← Previous](/adapt/mutation-abilities/crafting#excavation "Earthen Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#herbalism "Verdant Artisan")
+
+**Golem Armory**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Armory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/1-golem-armory.d403bfbf4b40-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Armory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/1-golem-armory.b4eaac74818a-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Fuel Surge**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fuel Surge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/3-fuel-surge.b65bbc0cb235-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fuel Surge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/3-fuel-surge.e3833fa5d720-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Field Assembly**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Field Assembly" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/2-field-assembly.7d58f3e29060-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Field Assembly" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/2-field-assembly.ec47f777138d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Bench Runes
 
@@ -572,7 +741,8 @@ Crafting leading Herbalism makes the **Verdant Artisan**. [Swap lead to Herbalis
 ### Gardener's Masterwork
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gardener's Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/1-gardeners-masterwork.bf1b058f634d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gardener's Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/1-gardeners-masterwork.0d7afa8c73b1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gardener&#x27;s Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/1-gardeners-masterwork.3edf48db8590-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -588,7 +758,7 @@ Passive: hoes you craft may come out with a reach mark, shown on the hoe, coveri
 ### Homegrown Portions
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Homegrown Portions" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/2-homegrown-portions.277dae497624-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Homegrown Portions" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/2-homegrown-portions.4b955475b8cb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -605,7 +775,8 @@ Passive: crops you harvest fully grown remember you, and food you craft or smelt
 ### Seed Satchel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seed Satchel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/3-seed-satchel.faa80ff67126-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seed Satchel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/3-seed-satchel.5dd1c4d8d353-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Seed Satchel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/3-seed-satchel.08a0ce849ea2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -626,7 +797,7 @@ Crafting leading Hunter makes the **Feral Artisan**. [Swap lead to Hunter](/adap
 ### Trophy Forging
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Forging" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/1-trophy-forging.15c0ae03e186-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trophy Forging" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/1-trophy-forging.bbb5b6b36424-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -641,7 +812,7 @@ Passive: while you have Stalker's Trail, drops from mobs you kill remember their
 ### Snare Kit
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Snare Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/2-snare-kit.5d15b7d0201a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Snare Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/2-snare-kit.b5a5ffc25b0f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -657,7 +828,7 @@ Craft snares one at a time, not with a shift-click, and each craft makes more of
 ### Hunter's Rations
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunter's Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/3-hunters-rations.fa5b17d26a4e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hunter's Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/3-hunters-rations.94684e36acb5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -679,7 +850,7 @@ Crafting leading Kinetics makes the **Kinetic Artisan**. [Swap lead to Kinetics]
 ### Rolling Workshop
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rolling Workshop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/1-rolling-workshop.335ac2ee3825-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rolling Workshop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/1-rolling-workshop.1f3dfcb0e52d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -695,7 +866,7 @@ Passive: when you open a workstation from your hand with Field Workshop (click t
 ### Gust Batch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gust Batch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/2-gust-batch.60e20dd5c578-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gust Batch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/2-gust-batch.2627cf50bc3b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -714,7 +885,8 @@ Passive: crafting wind charges gives you a few extra per craft, except with shif
 ### Ballast Packs
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ballast Packs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/3-ballast-packs.f71fe6601f12-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ballast Packs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/3-ballast-packs.c21c4a5d7029-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ballast Packs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/3-ballast-packs.b3aa5bb6bce9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -736,7 +908,7 @@ Crafting leading Nether makes the **Infernal Artisan**. [Swap lead to Nether](/a
 ### Hellforged Smithing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellforged Smithing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/1-hellforged-smithing.bf8d0c29c340-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellforged Smithing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/1-hellforged-smithing.115314667b85-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -752,7 +924,7 @@ Passive: gear you upgrade to netherite at a smithing table can come out with Gra
 ### Crafted Skulls Burn
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Crafted Skulls Burn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/2-crafted-skulls-burn.d11e9d6a13d2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Crafted Skulls Burn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/2-crafted-skulls-burn.9b8d209dc48b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -769,7 +941,7 @@ Passive: wither skeleton skulls you craft can fly charged when you throw them wi
 ### Field Smelter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/3-field-smelter.84ba306b5840-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/3-field-smelter.f8c6c34712c5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s, 20 s, 10 s at levels 1, 2 and 3.
@@ -790,7 +962,7 @@ Crafting leading Pickaxes makes the **Deep Artisan**. [Swap lead to Pickaxes](/a
 ### Grid Smelter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grid Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/1-grid-smelter.e7445e9bb137-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grid Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/1-grid-smelter.a9c324d38c0f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -805,7 +977,7 @@ Put raw iron, gold or copper in the crafting grid to smelt it. One coal or charc
 ### Deep Masterwork
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/2-deep-masterwork.0a02aa3cd3bc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/2-deep-masterwork.8db3e1aebebb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -821,7 +993,7 @@ Passive: while you have Earthshaker, mining deepslate or obsidian with a pickaxe
 ### Chisel Kit
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chisel Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/3-chisel-kit.07727f7df1d8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chisel Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/3-chisel-kit.02d0d7298adb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 1 s.
@@ -843,7 +1015,8 @@ Crafting leading Ranged makes the **Far-Sighted Artisan**. [Swap lead to Ranged]
 ### Masterwork Fletching
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Masterwork Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-ranged/1-masterwork-fletching.0f7178613d50-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Masterwork Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-ranged/1-masterwork-fletching.116fd513b729-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Masterwork Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-ranged/1-masterwork-fletching.114872094e61-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -859,7 +1032,7 @@ Passive: arrows you craft can roll a Masterwork bonus, as Grand Artisan's tools 
 ### Tipping Batch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tipping Batch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-ranged/2-tipping-batch.1b1b5d9629b0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tipping Batch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-ranged/2-tipping-batch.ef6a4a1a2704-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -874,7 +1047,8 @@ Take the eight tipped arrows from the grid with a single click. The same potion 
 ### Masterwork Bowstring
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Masterwork Bowstring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-ranged/3-masterwork-bowstring.f5bbffb45f66-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Masterwork Bowstring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-ranged/3-masterwork-bowstring.7076416ca079-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Masterwork Bowstring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-ranged/3-masterwork-bowstring.de3b50ce5378-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -895,7 +1069,7 @@ Crafting leading Rift makes the **Rifted Artisan**. [Swap lead to Rift](/adapt/m
 ### Ender Workbench
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ender Workbench" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/1-ender-workbench.822351d97638-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ender Workbench" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/1-ender-workbench.47398bb5a3a8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -910,7 +1084,7 @@ Passive: when you open a crafting table, placed or opened from your hand with Fi
 ### Rift Artisan
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/2-rift-artisan.d6c9d8f68995-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/2-rift-artisan.ed72741d2f8c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -925,7 +1099,8 @@ Passive: when you craft a Rift Gate eye (an eye of ender that binds to a spot yo
 ### Void-Stitched Armor
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void-Stitched Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/3-void-stitched-armor.74d06ff7d6cb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void-Stitched Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/3-void-stitched-armor.03310c1200e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Void-Stitched Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/3-void-stitched-armor.70c040c00ca7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -946,7 +1121,7 @@ Crafting leading Seaborne makes the **Tidal Artisan**. [Swap lead to Seaborne](/
 ### Trident Pattern
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trident Pattern" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/1-trident-pattern.3d95a848ac06-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trident Pattern" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/1-trident-pattern.e38eb2f5d8c9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -961,7 +1136,7 @@ Craft a trident with the recipe this ability adds. A trident made this way can r
 ### Air Rations
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Air Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/2-air-rations.0ea306b988cc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Air Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/2-air-rations.521392edc8eb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -976,7 +1151,7 @@ Passive: fish you cook in a furnace or smoker, and food you craft with fish, giv
 ### Net Maker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Net Maker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/3-net-maker.523bde07ce9f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Net Maker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/3-net-maker.7ea456e4a0c1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -995,10 +1170,18 @@ Crafting leading Stealth makes the **Silent Artisan**. [Swap lead to Stealth](/a
 
 [← Previous](/adapt/mutation-abilities/crafting#seaborne "Tidal Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#swords "Bladed Artisan")
 
+**Smoke Hem**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Smoke Hem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/2-smoke-hem.bd88329e8da4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smoke Hem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/2-smoke-hem.f52060f57e78-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Felt Lining
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Felt Lining" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/1-felt-lining.0a195b578cbc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Felt Lining" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/1-felt-lining.86e68b70b119-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Felt Lining" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/1-felt-lining.e9a68a31d9f1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1029,7 +1212,8 @@ Passive: boots you craft carry your mark. While you wear your own marked boots, 
 ### Skull Mask
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Mask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/3-skull-mask.ba65c58173aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Mask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/3-skull-mask.2be3212a9bff-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skull Mask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/3-skull-mask.906948071a9e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1050,7 +1234,7 @@ Crafting leading Swords makes the **Bladed Artisan**. [Swap lead to Swords](/ada
 ### Bladesmith's Bench
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bladesmith's Bench" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-swords/1-bladesmiths-bench.31a78de77763-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bladesmith's Bench" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-swords/1-bladesmiths-bench.64b512c90496-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1066,7 +1250,8 @@ Passive: a sword you craft that comes out with Grand Artisan's Masterwork bonus 
 ### Pocket Whetstone
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pocket Whetstone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-swords/2-pocket-whetstone.07d2f7131505-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pocket Whetstone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-swords/2-pocket-whetstone.2312ce38991a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pocket Whetstone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-swords/2-pocket-whetstone.baf9e5ee0c3f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 1 min.
@@ -1081,7 +1266,7 @@ Sneak and right-click with a sword while holding a grindstone in your off hand t
 ### Mended Edge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mended Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-swords/3-mended-edge.bab476b0dd5e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mended Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-swords/3-mended-edge.0c415ce651bc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1102,7 +1287,7 @@ Crafting leading Taming makes the **Wild Artisan**. [Swap lead to Taming](/adapt
 ### Fitted Tack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fitted Tack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-taming/1-fitted-tack.78e96eacef6d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fitted Tack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-taming/1-fitted-tack.575099a42ef5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 8.5 s, 7 s, 5 s at levels 1, 2 and 3.
@@ -1117,7 +1302,7 @@ Passive: saddles, wolf armor and horse armor you craft can roll a Masterwork bon
 ### Crafted Treats
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Crafted Treats" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-taming/2-crafted-treats.b434a24d30b6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Crafted Treats" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-taming/2-crafted-treats.87660808b82a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1135,7 +1320,8 @@ Passive: food you craft becomes a treat. Right-click one of your pets with a tre
 ### Pet Collar
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pet Collar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-taming/3-pet-collar.c4639b48a183-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pet Collar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-taming/3-pet-collar.19f76cf1a06a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pet Collar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-taming/3-pet-collar.c1e5de58f39d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s.
@@ -1156,7 +1342,7 @@ Crafting leading TragOul makes the **Sanguine Artisan**. [Swap lead to TragOul](
 ### Blood Set Craft
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Set Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/1-blood-set-craft.22a4131b745e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Set Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/1-blood-set-craft.659a8a5633bf-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1171,7 +1357,7 @@ Sneak as you pick up a blood globe from Bone Harvest to save it. Place a saved g
 ### Ossuary Repair
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ossuary Repair" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/2-ossuary-repair.be095d5417a5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ossuary Repair" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/2-ossuary-repair.3932296ad461-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1189,7 +1375,7 @@ Craft a damaged armor piece with the repair recipe this ability adds to mend it,
 ### Charnel Compactor
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Charnel Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/3-charnel-compactor.c385137494be-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Charnel Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/3-charnel-compactor.8ea87028c491-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1213,7 +1399,7 @@ Crafting leading Unarmed makes the **Iron-Fisted Artisan**. [Swap lead to Unarme
 ### Hand Wraps
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hand Wraps" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-unarmed/1-hand-wraps.e07974a89a82-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hand Wraps" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-unarmed/1-hand-wraps.6c70c42150c2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1229,7 +1415,8 @@ Craft Hand Wraps and hold them in your off hand: your punches with an empty main
 ### Stitched Combo
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stitched Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-unarmed/2-stitched-combo.e3d382348d97-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stitched Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-unarmed/2-stitched-combo.b0f18bc22558-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stitched Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-unarmed/2-stitched-combo.69eb5e8e515b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1246,7 +1433,7 @@ Passive: while you have Unbroken Combo, your punches with an empty main hand dea
 ### Quick Rewrap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quick Rewrap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-unarmed/3-quick-rewrap.a81608e3f1e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quick Rewrap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-unarmed/3-quick-rewrap.6e004570bf06-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

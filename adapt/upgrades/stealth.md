@@ -2,7 +2,7 @@
 title: "Upgrades - Stealth"
 description: "Stealth upgraded adaptations for mutated skills"
 published: true
-date: 2026-12-15T22:07:45.438Z
+date: 2026-12-23T18:15:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,8 +14,8 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Stealt
 ### Umbral Form (`upgraded-stealth-umbral-form`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Umbral Form" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form.a01c712d2e94-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Umbral Form" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form.0d4356ed0e03-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Umbral Form" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form.67d03bf2f35a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Umbral Form" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form.7351cf37b16b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Shadowmeld, Ghost's Armor and Sneak Speed
@@ -29,11 +29,12 @@ While you sneak and no living creature within 16 blocks can see you, you turn in
 | `maxArmorPerLevel` | `4` | Armor points added to the layer cap per level. |
 | `armorPerPulseBase` | `0.5` | Armor built per unseen check before level scaling. |
 | `armorPerPulsePerLevel` | `0.5` | Armor built per check added per level. |
+| `maxExtensionMillis` | `10000` | Longest an ability may extend the invisibility past now, in milliseconds. |
 
 ### Death Mark (`upgraded-stealth-death-mark`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Death Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark.33b74a58277b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Death Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark.986f365f2e97-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Death Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark.c480a7577bcc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -60,7 +61,7 @@ After a Shadow Step from Phantom Decoy, your first hit within 2 seconds on the c
 ### Phantom Decoy (`upgraded-stealth-phantom-decoy`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Phantom Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy.47443baf7e57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Phantom Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy.a9cc68728f18-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Phantom Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy.52009160de8a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

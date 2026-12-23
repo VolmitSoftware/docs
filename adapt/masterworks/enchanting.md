@@ -2,7 +2,7 @@
 title: "Enchanting Masterwork"
 description: "How Steady Anvil works, which Enchanting adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-21T02:20:43.908Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Anvils ignore prior work penalties and let you finish jobs that would otherwise 
 Open [Enchanting](/adapt/19-skill-enchanting) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Steady Anvil for free. This permanently closes [mutations involving Enchanting](/adapt/mutation-abilities/enchanting).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Enchanting, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/enchanting.53cfc0ee5e1f-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Enchanting, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/enchanting.6862ac35fba7-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,11 +30,19 @@ Each mastery costs **20 Enchanting knowledge**. Its learned members share one po
 
 ### Grinder's Art
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grinder&#x27;s Art" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/grinders_art.d639376e7ab3-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Grindstone Recovery saves the highest-level enchantment.
 
 **Shared slot** · Grindstone Recovery, Curse Cleansing, Anvil Savant
 
 ### Soulwright
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Soulwright" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/soulwright.b93982d6ead7-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Bonus XP from killing enchanted mobs also charges your enchant-upgrade book, wherever it sits.
 

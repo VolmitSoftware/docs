@@ -2,7 +2,7 @@
 title: "Skill - Rift"
 description: "Rift XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-23T10:21:24.320Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -15,6 +15,12 @@ Rift (`rift`) gains XP from teleporting, throwing ender pearls or eyes of ender,
 
 Every teleport increments `rift.teleports`. Teleport XP is cooldown-gated. Throwing an ender pearl or an eye of ender pays immediately, with no cooldown. Damage to endermen, endermites, and the ender dragon pays per point of final damage after mitigation, capped at remaining health. Each target supplies up to its maximum health in Rift damage credit over ten minutes. Destroying an end crystal pays flat XP, except a crystal a player placed. Enderman kills and ender-dragon damage feed their own challenge chains.
 
+**Reaching level 15**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/rift/level_up.5b936c58aad2-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ## Adaptations
 
 Every adaptation has an Enabled control at the bottom of its level screen. Personal choices are saved per player; the server can lock controls and restrict choices. Full, half and quarter settings only reduce the earned server value. Defaults retain ordinary behavior unless a shared gesture needs one adaptation to take priority.
@@ -24,8 +30,8 @@ Anti-Levitation, Rift Visage, and Inflated Pocket Dimension are permanent. The m
 ### Rift Resistance (`rift-resist`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rift Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist.d20eec625417-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist.436fef2168c6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 5 knowledge
@@ -42,7 +48,7 @@ Right-clicking air with an eye of ender or an ender pearl in the main hand grant
 ### Remote Access (`rift-access`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Remote Access" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Remote Access" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access.ef2b5e774517-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Remote Access" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -55,7 +61,7 @@ Personal controls: Confirm unbinding (on/off); Confirm binding (on/off); Require
 ### Easy Enderchest (`rift-enderchest`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Easy Enderchest" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/enderchest.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Easy Enderchest" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/enderchest.fb726f3e21df-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Easy Enderchest" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/enderchest.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -68,13 +74,13 @@ Personal controls: Open gesture (Left click or right-click air/Left click only/R
 ### Rift Gate (`rift-gate`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/gate.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rift Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/gate.23c3bb1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/gate.0377e512b347-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/gate.a74d2c8daefd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 30 knowledge
 
-A sneak-left-click on a block with the crafted eye, made from an emerald, an amethyst shard, and an ender pearl, binds the current location; a sneak-left-click on air unbinds it, and a right-click starts an 85-tick channel with Blindness for 100 ticks and Levitation for 85 ticks. The eye and its cooldown are spent when the channel starts, so stowing or dropping the eye does not refund them, and a plain eye of ender can still be thrown to find a stronghold.
+A sneak-left-click on a block with the crafted eye, made from an emerald, an amethyst shard, and an ender pearl, binds the current location; a sneak-left-click on air unbinds it, and a right-click starts an 85-tick channel with Levitation for 85 ticks. The eye and its cooldown are spent when the channel starts, so stowing or dropping the eye does not refund them, and a plain eye of ender can still be thrown to find a stronghold.
 
 Personal controls: Confirm binding (on/off); Confirm unbinding (on/off); Channel countdown (on/off). Confirmation requires the same bind or unbind action again within five seconds. Countdown is private. Changing preferences never resets a committed recall cost or cooldown.
 
@@ -83,13 +89,13 @@ Personal controls: Confirm binding (on/off); Confirm unbinding (on/off); Channel
 | `consumeOnUse` | `true` | When true the bound eye is consumed by a completed teleport. When false the eye survives and a 150 tick cooldown gates reuse. |
 | `requireCraftedEye` | `true` | When true only the crafted bound eye works and the recipe is registered. When false any eye of ender can be bound. |
 | `doorwayOpenTicks` | `200` | On modded servers: ticks the gate doorway stays open after the channel. |
-| `masterworkChannelShare` | `0.5` | Share of the channel a masterworked gate keeps; its arrival also skips Blindness. |
+| `masterworkChannelShare` | `0.5` | Share of the channel a masterworked gate keeps. |
 
 ### Rift Blink (`rift-blink`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/blink.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rift Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/blink.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/blink.cf51949845c0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/blink.9f8d6dbc48c1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 1 knowledge, then 7 per level
@@ -141,8 +147,8 @@ Range is `baseDistance + (levelPercent * distanceFactor)`. Self-damage is `pearl
 ### Anti-Levitation (`rift-descent`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Anti-Levitation" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Anti-Levitation" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Anti-Levitation" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent.d7968ea128bc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Anti-Levitation" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent.4b5e9910fa06-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 3 knowledge
@@ -158,8 +164,8 @@ Personal controls: Levitation cancellation (Press sneak/Automatic).
 ### Rift Visage (`rift-visage`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Visage" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rift Visage" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Visage" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage.5be5b5ca389e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Visage" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage.6120454dfd7c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 2 knowledge
@@ -169,8 +175,8 @@ An enderman does not target a player who has at least one ender pearl anywhere i
 ### Ender Taglock (`rift-ender-taglock`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ender Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/ender_taglock.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ender Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/ender_taglock.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ender Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/ender_taglock.e69d9bb141e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ender Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/ender_taglock.76a75472d8ab-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 7 knowledge
@@ -198,7 +204,7 @@ The health cost does not knock the affected player back.
 ### Inflated Pocket Dimension (`rift-inflated-pocket-dimension`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Inflated Pocket Dimension" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Inflated Pocket Dimension" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension.deb2e511ca1e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Inflated Pocket Dimension" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -218,8 +224,8 @@ Personal controls: Pull on click (on/off); Refill building stack (on/off); Store
 ### Void Magnet (`rift-void-magnet`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Void Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet.f6378cac65dd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Void Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet.7109aa3757e2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -243,8 +249,8 @@ Personal controls: Collection control (While sneaking/Automatic collection); Pic
 ### Void Skin (`rift-void-skin`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_skin.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Void Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_skin.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_skin.c173aa435791-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Void Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_skin.dc2cc228c853-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 6 knowledge, then 8 per level
@@ -272,8 +278,8 @@ Personal controls: Death-save priority (First/Normal/Last); Plain pearl reserve 
 ### Pearl Rebound (`rift-pearl-rebound`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pearl Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pearl Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pearl Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound.1f32f677a6de-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pearl Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound.75e8ff8a8f9a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 3 knowledge, then 5 per level
@@ -295,7 +301,7 @@ Personal controls: Pearl rebound (on/off); Pearl damage reduction (on/off); Requ
 ### Rift Conduit (`rift-conduit`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Conduit" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Conduit" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit.56986722fe11-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rift Conduit" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

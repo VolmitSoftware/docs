@@ -2,7 +2,7 @@
 title: "Herbalism Masterwork"
 description: "How Harvest Moon works, which Herbalism adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T10:09:29.606Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Break a ripe crop with a hoe to harvest up to 128 connected ripe crops of the sa
 Open [Herbalism](/adapt/21-skill-herbalism) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Harvest Moon for free. This permanently closes [mutations involving Herbalism](/adapt/mutation-abilities/herbalism).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Herbalism, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/herbalism.f20b2be17bdf-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Herbalism, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/herbalism.ec15ce52e9f7-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,17 +30,31 @@ Each mastery costs **20 Herbalism knowledge**. Its learned members share one pow
 
 ### Tended Ground
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tended Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground.df1e45541361-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tended Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground.2d51c8210a12-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Hold a flower to apply Growth Aura where you look, up to five blocks away.
 
 **Shared slot** · Growth Aura, Bee Shepherd, Rooted Footing
 
 ### Field Hand
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Field Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand.384d0976bd7e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Field Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand.b73998ba957c-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Each replant sweep resets Seed Sower's cooldown. Compost Cascade reaches 4 blocks farther.
 
 **Shared slot** · Harvest & Replant, Seed Sower, Hoe Drop to Inventory, Compost Cascade
 
 ### Forager's Table
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Forager&#x27;s Table" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/foragers_table.d05ff794149f-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 A Hungry Hippo meal that runs past full gives Resistance I for 5 seconds.
 

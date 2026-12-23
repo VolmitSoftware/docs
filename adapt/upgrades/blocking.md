@@ -2,7 +2,7 @@
 title: "Upgrades - Blocking"
 description: "Blocking upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-23T10:22:34.630Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,8 +14,8 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Blocki
 ### Mirror Guard (`upgraded-blocking-mirror-guard`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mirror Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-mirror_guard.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mirror Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-mirror_guard.23c3bb1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mirror Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-mirror_guard.53e61f2fcd01-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mirror Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-mirror_guard.86ba30b5feea-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Perfect Guard, Mirror Block and Counter Guard
@@ -44,8 +44,8 @@ Personal controls: Affect players (on/off). With it off, hits from players are s
 ### Living Wall (`upgraded-blocking-living-wall`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Living Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-living_wall.0c72ea6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Living Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-living_wall.0c72ea6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Living Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-living_wall.8daf0ad81cad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Living Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-living_wall.fa9fbc05ec26-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Shield Wall, Interpose and Bastion Stance
@@ -83,8 +83,8 @@ Personal controls: Protected allies (All permitted nearby players/Same scoreboar
 ### Tempered Aegis (`upgraded-blocking-tempered-aegis`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tempered Aegis" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-tempered_aegis.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tempered Aegis" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-tempered_aegis.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tempered Aegis" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-tempered_aegis.c68982f786a5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tempered Aegis" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-tempered_aegis.9f20f913cea3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Tempered Guard and Shieldbearer's Resolve

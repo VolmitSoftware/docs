@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Golemancy"
 description: "The abilities of every mutation Golemancy leads"
 published: true
-date: 2026-12-15T22:15:53.865Z
+date: 2026-12-23T13:11:10.001Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -18,6 +18,27 @@ Each ability's settings are in `adaptations/adapt/mutated/golemancy/adapt/<partn
 Golemancy leading Agility makes the **Fleet Artificer**. [Swap lead to Agility](/adapt/mutation-abilities/agility#golemancy)
 
 [← Previous](/adapt/mutation-abilities/excavation#unarmed "Iron-Fisted Dredger") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#architect "Stonewrought Artificer")
+
+**Pounce Order**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pounce Order" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/2-pounce-order.014a9b54db4b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pounce Order" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/2-pounce-order.ab1e6d77f1ef-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Living Ledge**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Living Ledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/1-living-ledge.9a77e9a54714-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Living Ledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/1-living-ledge.9b340d8a2254-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Feint Reply**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Feint Reply" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/3-feint-reply.12a9b4af3a53-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Feint Reply" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/3-feint-reply.1ec0181ab7e0-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Running Frames
 
@@ -79,10 +100,25 @@ Golemancy leading Architect makes the **Stonewrought Artificer**. [Swap lead to 
 
 [← Previous](/adapt/mutation-abilities/golemancy#agility "Fleet Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#axes "Cleaving Artificer")
 
+**Siege Ladder**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Siege Ladder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder.f48d8049f6b8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Siege Ladder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder.c041d2a92890-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Mason's Watch**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mason&#x27;s Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/2-masons-watch.f5579b26b275-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mason&#x27;s Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/2-masons-watch.d215171412fb-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Builder Golem
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Builder Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/1-builder-golem.ac3cf069defb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Builder Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/1-builder-golem.7490a94a444a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Builder Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/1-builder-golem.4a550d6cfa65-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 45 s.
@@ -141,6 +177,20 @@ Golemancy leading Axes makes the **Cleaving Artificer**. [Swap lead to Axes](/ad
 
 [← Previous](/adapt/mutation-abilities/golemancy#architect "Stonewrought Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#blocking "Shielded Artificer")
 
+**Relay Throw**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Relay Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/3-relay-throw.7ce3a67ac48c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Relay Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/3-relay-throw.58a036282a70-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Felling Crew**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Felling Crew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/1-felling-crew.621554fe645d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Felling Crew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/1-felling-crew.c43d1ac0eeea-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Woodsman Golem
 
 <div class="adapt-demo">
@@ -166,7 +216,8 @@ Passive: when a Lumber golem (a golem that fells trees at a Lumber Node) chops a
 ### Golem Cleave
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/2-golem-cleave.5ebb56fd4e85-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/2-golem-cleave.7a2d6bba272d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/2-golem-cleave.c05f79646254-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -205,10 +256,18 @@ Golemancy leading Blocking makes the **Shielded Artificer**. [Swap lead to Block
 
 [← Previous](/adapt/mutation-abilities/golemancy#axes "Cleaving Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#brewing "Distilled Artificer")
 
+**Tower Shields**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tower Shields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/2-tower-shields.51815c41dcf2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tower Shields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/2-tower-shields.d376b64e3153-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Shieldbearing Golems
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shieldbearing Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/1-shieldbearing-golems.4a007508ce35-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shieldbearing Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/1-shieldbearing-golems.3dc959510432-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shieldbearing Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/1-shieldbearing-golems.8c645c89ac74-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -244,7 +303,8 @@ Passive: a shot that hits you deals less damage if it passed one of your golems 
 ### Bastion Rally
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bastion Rally" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/3-bastion-rally.e38aee5eb003-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bastion Rally" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/3-bastion-rally.c2c23ba48a8e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bastion Rally" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/3-bastion-rally.3ed1cda287a6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -263,6 +323,20 @@ While you sneak with a shield raised and have Living Wall, your hurt golems near
 Golemancy leading Brewing makes the **Distilled Artificer**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#golemancy)
 
 [← Previous](/adapt/mutation-abilities/golemancy#blocking "Shielded Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#chronos "Timeless Artificer")
+
+**Brewmaster**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brewmaster" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/1-brewmaster.f8f01ec4b85b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brewmaster" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/1-brewmaster.15215361025e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Censer Walk**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Censer Walk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/2-censer-walk.b221d6c460ec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Censer Walk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/2-censer-walk.eb8b217e5e7e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Alchemist Golem
 
@@ -305,7 +379,8 @@ Passive: a Guardian golem (a golem bound with a Guardian Core) near you uses spl
 ### Brewed Rune
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brewed Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/3-brewed-rune.93624626e413-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brewed Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/3-brewed-rune.55f866334e15-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brewed Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/3-brewed-rune.9840cd80541b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -326,10 +401,25 @@ Golemancy leading Chronos makes the **Timeless Artificer**. [Swap lead to Chrono
 
 [← Previous](/adapt/mutation-abilities/golemancy#brewing "Distilled Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#crafting "Forged Artificer")
 
+**Iron Debt**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Iron Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/3-iron-debt.bf8b4e2a1ed2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/3-iron-debt.bd3393eaf0cb-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Still Sentry**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Still Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/2-still-sentry.3829bf082e2d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Still Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/2-still-sentry.8a34b0070651-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Tick Keeper
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tick Keeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/1-tick-keeper.021d02fb1581-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tick Keeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/1-tick-keeper.51e5c076b7fa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tick Keeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/1-tick-keeper.bd889feeae23-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -384,6 +474,27 @@ Golemancy leading Crafting makes the **Forged Artificer**. [Swap lead to Craftin
 
 [← Previous](/adapt/mutation-abilities/golemancy#chronos "Timeless Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#discovery "Wayfaring Artificer")
 
+**Scrap Hands**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scrap Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/2-scrap-hands.93d1db02c00b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Scrap Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/2-scrap-hands.2b9a55a57d1e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Assembly Golem**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Assembly Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-assembly-golem.6be4f7d1bf6f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Assembly Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-assembly-golem.b572ea6d60f4-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Powder Gallery**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Powder Gallery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/3-powder-gallery.c2a8cfc65b57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Powder Gallery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/3-powder-gallery.83b639dde93e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Bench Golem
 
 <div class="adapt-demo">
@@ -437,6 +548,27 @@ Passive: iron and copper ingots, iron and copper blocks, snow blocks and bone me
 Golemancy leading Discovery makes the **Wayfaring Artificer**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#golemancy)
 
 [← Previous](/adapt/mutation-abilities/golemancy#crafting "Forged Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#enchanting "Runic Artificer")
+
+**Pathfinder**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pathfinder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/1-pathfinder.4d1127e0796e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pathfinder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/1-pathfinder.83978380bcc4-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Watchful Frames**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Watchful Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/3-watchful-frames.aede5dcc3d5c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Watchful Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/3-watchful-frames.48a8b2ec5fb3-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Hoarded Grit**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hoarded Grit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/2-hoarded-grit.37d5242fc5c9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hoarded Grit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/2-hoarded-grit.21e5c4d5612c-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Scout Golem
 
@@ -501,7 +633,8 @@ Golemancy leading Enchanting makes the **Runic Artificer**. [Swap lead to Enchan
 ### Essence Shelves
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Essence Shelves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/1-essence-shelves.e4bcc46ed3d4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Essence Shelves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/1-essence-shelves.1470a106f744-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Essence Shelves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/1-essence-shelves.a236abe147e7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -518,7 +651,7 @@ Passive: when you use an enchanting table, the essence (stored experience) your 
 ### Bookbound Runes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bookbound Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/2-bookbound-runes.7bd3d58f1c05-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bookbound Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/2-bookbound-runes.f0de9bb5f5fb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -534,7 +667,8 @@ Hold a single rune in your main hand and an enchanted book in your off hand, the
 ### Orb Collector
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Orb Collector" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/3-orb-collector.b8640641f53a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Orb Collector" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/3-orb-collector.351c1540ced5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Orb Collector" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/3-orb-collector.eeb8bb42f770-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -558,7 +692,8 @@ Golemancy leading Excavation makes the **Earthen Artificer**. [Swap lead to Exca
 ### Digger Golem
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Digger Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/1-digger-golem.03ea1125aad5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Digger Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/1-digger-golem.08ed0b4cf049-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Digger Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/1-digger-golem.68d0bb808cb7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -574,7 +709,8 @@ Passive: a Breaker golem mines the blocks a Breaker Node lists. When one with a 
 ### Golem Stomp
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Stomp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/2-golem-stomp.76b14ba1373c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Stomp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/2-golem-stomp.13674f065fe7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Stomp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/2-golem-stomp.78c9373df1e5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -592,7 +728,8 @@ Passive: when one of your iron golems punches a mob, the mob is knocked up into 
 ### Sinkhole Retreat
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sinkhole Retreat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/3-sinkhole-retreat.12765e915ef3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sinkhole Retreat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/3-sinkhole-retreat.a6db302ed770-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sinkhole Retreat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/3-sinkhole-retreat.452eb4e48a14-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -617,7 +754,8 @@ Golemancy leading Herbalism makes the **Verdant Artificer**. [Swap lead to Herba
 ### Green Hands
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Green Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/1-green-hands.2624127d9e0a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Green Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/1-green-hands.e2eee8b3af6c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Green Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/1-green-hands.a8d41163f730-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -640,7 +778,8 @@ Passive: with Wildgrowth, your Harvester golems (golems that harvest and replant
 ### Sowing Golems
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sowing Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/2-sowing-golems.aeac2267796d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sowing Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/2-sowing-golems.664283fd6aac-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sowing Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/2-sowing-golems.2615d147f1b0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -656,7 +795,8 @@ Passive: after each job a Harvester golem (a golem that harvests and replants cr
 ### Mossy Frame
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mossy Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/3-mossy-frame.d7fd1d18d35b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mossy Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/3-mossy-frame.13d0415b85b8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mossy Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/3-mossy-frame.5f26825df743-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -679,7 +819,8 @@ Golemancy leading Hunter makes the **Feral Artificer**. [Swap lead to Hunter](/a
 ### Trail Golems
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trail Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/1-trail-golems.e034c274b60e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trail Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/1-trail-golems.59e5af32a64c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Trail Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/1-trail-golems.f3ddc9e64558-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -697,7 +838,8 @@ Passive: with Stalker's Trail, when your hit leaves a mob badly wounded, your ne
 ### Clean Cull
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Clean Cull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/2-clean-cull.ff95c52e1e4a-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Clean Cull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/2-clean-cull.1f8758169004-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Clean Cull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/2-clean-cull.57331e4cbb6c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -712,7 +854,8 @@ Passive: with Stalker's Trail, animals your Rancher golems (golems that tend ani
 ### Giant Killers
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Giant Killers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/3-giant-killers.42b08d6f4359-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Giant Killers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/3-giant-killers.e9a018d92410-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Giant Killers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/3-giant-killers.3751680a1cdc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -733,7 +876,8 @@ Golemancy leading Kinetics makes the **Kinetic Artificer**. [Swap lead to Kineti
 ### Golem Springboard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Springboard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/1-golem-springboard.b91c54960f5c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Springboard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/1-golem-springboard.515eb187460d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Springboard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/1-golem-springboard.ea835b29765d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -757,7 +901,8 @@ Passive: fall onto one of your own golems, without sneaking, to take no fall dam
 ### Ground Pound
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ground Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/2-ground-pound.d36496dfdd97-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ground Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/2-ground-pound.3c4cee316ad2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ground Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/2-ground-pound.31802180320f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -777,7 +922,8 @@ Passive: when one of your iron golems punches a mob, that mob and a few mobs rig
 ### Pocket Rider
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Pocket Rider" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/3-pocket-rider.cc321e0e0a7d-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pocket Rider" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/3-pocket-rider.8a14e774a98b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pocket Rider" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/3-pocket-rider.a365cb9fd8c4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -799,7 +945,8 @@ Golemancy leading Nether makes the **Infernal Artificer**. [Swap lead to Nether]
 ### Golem Barterer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Barterer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/1-golem-barterer.229329b627c5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Barterer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/1-golem-barterer.0b169d2e1ef4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Barterer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/1-golem-barterer.7ebecea8d0d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -817,7 +964,8 @@ Passive: each of your golems with gold ingots in its home chest drops one at the
 ### Basalt Breakers
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Basalt Breakers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/2-basalt-breakers.9768b8271aca-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Basalt Breakers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/2-basalt-breakers.1c42b8a84f85-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Basalt Breakers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/2-basalt-breakers.68c1f0a756cb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -833,7 +981,8 @@ Passive: your Breaker golems (golems that mine the blocks a Breaker Node lists) 
 ### Ghast Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghast Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/3-ghast-guard.fc7f8d10d7d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ghast Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/3-ghast-guard.0a64700bc7f2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ghast Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/3-ghast-guard.54e5f878d1d1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -856,7 +1005,8 @@ Golemancy leading Pickaxes makes the **Deep Artificer**. [Swap lead to Pickaxes]
 ### Miner's Core
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Miner's Core" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-pickaxe/1-miners-core.d0a7052edfa9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Miner's Core" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-pickaxe/1-miners-core.340c0a7ecb3d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Miner&#x27;s Core" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-pickaxe/1-miners-core.ecfa91f32917-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -873,7 +1023,8 @@ Passive: when a Breaker golem with a pickaxe in its home chest breaks a block, i
 ### Golem Survey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-pickaxe/2-golem-survey.8cccac8db8e9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-pickaxe/2-golem-survey.24cbd1fccc50-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-pickaxe/2-golem-survey.41e2c1216988-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -892,7 +1043,8 @@ Passive: when a Breaker golem (a golem that mines the blocks a Breaker Node list
 ### Tempered Frames
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tempered Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-pickaxe/3-tempered-frames.cf08482ea854-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tempered Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-pickaxe/3-tempered-frames.19a8500a6e70-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tempered Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-pickaxe/3-tempered-frames.066fb05c8b31-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -916,7 +1068,8 @@ Golemancy leading Ranged makes the **Far-Sighted Artificer**. [Swap lead to Rang
 ### Archer Golems
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Archer Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/1-archer-golems.3d6c6b754c41-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Archer Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/1-archer-golems.44e313fedbbd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Archer Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/1-archer-golems.9f87129a24a5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -940,7 +1093,8 @@ Passive: every few seconds your iron golems and Guardian golems near you shoot t
 ### Pinning Snow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pinning Snow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/2-pinning-snow.333e0f117bf9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pinning Snow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/2-pinning-snow.9e18166cb1e3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pinning Snow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/2-pinning-snow.db2e042b1b78-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -956,7 +1110,8 @@ Passive: with Hunter's Web, each snowball from your frost golems pins the mob it
 ### Returned Fire
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Returned Fire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/3-returned-fire.cd8d1c1f9d26-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Returned Fire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/3-returned-fire.c91ab8a90c95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Returned Fire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/3-returned-fire.0d48136efcdf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -978,7 +1133,8 @@ Golemancy leading Rift makes the **Rifted Artificer**. [Swap lead to Rift](/adap
 ### Void Deposit
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Deposit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/1-void-deposit.907e9ce55c3d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void Deposit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/1-void-deposit.1dee3b11a89d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Void Deposit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/1-void-deposit.207c75ec3182-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -993,7 +1149,7 @@ Passive: a golem whose home chest is an ender chest puts everything it carries i
 ### Pocket Stasis
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pocket Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/2-pocket-stasis.7c3a858bbb15-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pocket Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/2-pocket-stasis.615da8428041-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1008,7 +1164,8 @@ Passive: when you pack a golem into a Dormant Golem with the Crook, the block mo
 ### Magnet Gatherers
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Magnet Gatherers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/3-magnet-gatherers.e12ba43a0b72-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Magnet Gatherers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/3-magnet-gatherers.c4a8b7c75c3b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Magnet Gatherers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/3-magnet-gatherers.77e8571d3739-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1034,7 +1191,8 @@ Golemancy leading Seaborne makes the **Tidal Artificer**. [Swap lead to Seaborne
 ### Fortune Anglers
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fortune Anglers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/1-fortune-anglers.b5494644a146-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fortune Anglers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/1-fortune-anglers.e83ba54e0fe3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fortune Anglers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/1-fortune-anglers.ca206b00ccd1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1051,7 +1209,8 @@ Passive: with Deep Fortune, each catch an Angler golem (a golem that fishes at a
 ### Swimming Gatherers
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Swimming Gatherers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/2-swimming-gatherers.07055c6cb51d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Swimming Gatherers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/2-swimming-gatherers.3800c35e7f2c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Swimming Gatherers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/2-swimming-gatherers.ec249859f248-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1071,7 +1230,8 @@ Passive: every second, your Gatherer golems (golems that pick up drops and deliv
 ### Brine Golems
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brine Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/3-brine-golems.dd7aff261812-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brine Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/3-brine-golems.e91b0ecc2f5f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brine Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/3-brine-golems.0e4bc146d895-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1096,7 +1256,8 @@ Golemancy leading Stealth makes the **Silent Artificer**. [Swap lead to Stealth]
 ### Silent Sentry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Silent Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/1-silent-sentry.d602170b898b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Silent Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/1-silent-sentry.477b79edb67b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Silent Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/1-silent-sentry.9e19bfd905b8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1117,7 +1278,8 @@ Passive: your Guardian golems (golems bound with a Guardian Core) near you turn 
 ### Smoking Frame
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Smoking Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/2-smoking-frame.fcd40723b0ef-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smoking Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/2-smoking-frame.6372414e117f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smoking Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/2-smoking-frame.8cb9933eb7d0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1137,7 +1299,8 @@ Passive: when one of your golems takes a heavy hit (one that costs it a large sh
 ### Shared Shadow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/3-shared-shadow.fb1163682137-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/3-shared-shadow.6761d5fa5d4e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shared Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/3-shared-shadow.02997d4e246e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1155,6 +1318,13 @@ Passive: while Umbral Form keeps you invisible (sneaking unseen), your nearest g
 Golemancy leading Swords makes the **Bladed Artificer**. [Swap lead to Swords](/adapt/mutation-abilities/swords#golemancy)
 
 [← Previous](/adapt/mutation-abilities/golemancy#stealth "Silent Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#taming "Wild Artificer")
+
+**Drilled Golems**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Drilled Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/1-drilled-golems.e4091386ac49-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Drilled Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/1-drilled-golems.0260fd45a8ec-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Drilled Skeletons
 
@@ -1180,7 +1350,8 @@ Passive: when one of your bone golems hits a mob while holding a sword, the hit 
 ### Golem Riposte
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/2-golem-riposte.d6e4e704512a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/2-golem-riposte.6e900c0bddee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/2-golem-riposte.d11958f69c78-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -1195,7 +1366,8 @@ Passive: when a mob hits one of your Guardian golems (golems bound with a Guardi
 ### Golem Whetstone
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Whetstone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/3-golem-whetstone.91c16bd04e97-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Whetstone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/3-golem-whetstone.db49890a3fd3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Whetstone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/3-golem-whetstone.5e294e8e35dc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1221,7 +1393,8 @@ Golemancy leading Taming makes the **Wild Artificer**. [Swap lead to Taming](/ad
 ### Kennel Core
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Kennel Core" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/1-kennel-core.14b3dccf7f3c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kennel Core" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/1-kennel-core.3a5b5ad4c96a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kennel Core" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/1-kennel-core.215e673149d1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -1243,7 +1416,8 @@ Passive: animals you feed their breeding food or breed become yours to keep. Eve
 ### Pet Warden
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pet Warden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/2-pet-warden.cd86dfd57a97-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pet Warden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/2-pet-warden.5d0001223776-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pet Warden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/2-pet-warden.9894538153d1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1259,7 +1433,7 @@ Passive: when a mob hurts one of your pets, your nearest Guardian golem (a golem
 ### Stasis Kennel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stasis Kennel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/3-stasis-kennel.2788dc329051-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stasis Kennel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/3-stasis-kennel.4deaedd020ae-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1280,7 +1454,8 @@ Golemancy leading TragOul makes the **Sanguine Artificer**. [Swap lead to TragOu
 ### Bone Legion
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bone Legion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/1-bone-legion.a5d2d53cfa38-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bone Legion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/1-bone-legion.5807e457c5b7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bone Legion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/1-bone-legion.0e1c27bb164e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1299,7 +1474,8 @@ Right-click one of your skeletal servants while holding a Blank Animus Core or a
 ### Bone Shift
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bone Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/2-bone-shift.d8ab71e71e8e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bone Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/2-bone-shift.bdd66ffbd070-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bone Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/2-bone-shift.35e97a151e8c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1315,7 +1491,8 @@ Passive: when one of your golems dies near you, a skeletal servant rises where i
 ### Painful Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Painful Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/3-painful-guard.34a903107ddf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Painful Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/3-painful-guard.c4befe13120e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Painful Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/3-painful-guard.7c9436804e63-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1336,7 +1513,8 @@ Golemancy leading Unarmed makes the **Iron-Fisted Artificer**. [Swap lead to Una
 ### Brawler Frame
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brawler Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame.a08f1680dbe7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brawler Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame.663e3876738f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brawler Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame.d2e6411d627a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1354,7 +1532,8 @@ Passive: each of your iron golems counts its punches, and when it lands enough i
 ### Golem Clap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/2-golem-clap.13044e865ad7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/2-golem-clap.4a8a5196cf6f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/2-golem-clap.d77c72fa7ec6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -1374,7 +1553,8 @@ Passive: when enough hostile mobs crowd close around you and one of your Guardia
 ### Opening Bell
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Opening Bell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/3-opening-bell.c98e35af4477-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Opening Bell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/3-opening-bell.2326be30df5c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Opening Bell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/3-opening-bell.75f8a5bd97c4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.

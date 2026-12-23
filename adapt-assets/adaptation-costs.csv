@@ -21,7 +21,7 @@ Architect,Silk-Touch Glass,Pick up glass blocks intact instead of shattering the
 Architect,Steady Hands,"Bridging over open air gives no knockback, softer falls and a steadier rhythm.",5,Utility,2,1,0.5,4,"4, 4, 5, 6, 7",26,no
 Architect,Brickbat,"Throw blocks at creatures. Heavier blocks hit harder, and the block drops where it lands.",5,Core,3,2,0.6,6,"6, 6, 8, 10, 12",42,no
 Architect,Elevator,Build fast vertical elevators.,1,Core,3,4,1,10,10,10,no
-Architect,Gravity Shift,Turn your own gravity onto a wall or the ceiling. Needs the Adapt client mod.,3,Core,3,2,0.6,6,"6, 6, 8",20,no
+Architect,Gravity Shift,"Turn your own gravity onto a wall or the ceiling. Without the Adapt client mod, the ceiling only.",3,Core,3,2,0.6,6,"6, 6, 8",20,no
 Architect,Magic Foundation,Magically lay a temporary foundation beneath you.,5,Core,3,2,0.6,6,"6, 6, 8, 10, 12",42,no
 Architect,Redstone Remote,Toggle redstone remotely.,1,Core,3,4,1,10,10,10,yes
 Architect,Supply Line,Your hand refills from shulker boxes and bundles when a stack runs out.,5,Core,3,2,0.6,6,"6, 6, 8, 10, 12",42,no
@@ -93,7 +93,7 @@ Crafting,Deconstruction,Snip a dropped item back into half of its main material.
 Discovery,Insight,"Look at a creature to reveal its health, armor, and attack. Higher levels add its effects, movement, defenses, and detection range, then nearby creatures (Adapt client).",5,Minor,1,1,0.5,2,"2, 2, 2, 3, 3",12,no
 Discovery,Relic Appraiser,"Appraise rare drops (heads, discs, armor trims, pottery sherds) for Discovery XP and XP in one random eligible skill.",5,Minor,1,1,0.5,2,"2, 2, 2, 3, 3",12,no
 Discovery,Archaeologist,Brushing suspicious blocks can yield bonus archaeology rewards.,6,Utility,2,1,0.5,4,"4, 4, 5, 6, 7, 8",34,no
-Discovery,Cartographer Pulse,Lock a compass toward a nearby structure and see a private glowing direction line. Each pulse costs hunger.,4,Utility,2,1,0.5,4,"4, 4, 5, 6",19,no
+Discovery,Cartographer Pulse,"Lock a compass toward a nearby structure and see a private glowing line in front of you pointing the way. With the Adapt client, a beam also stands over the structure and the top of the screen shows its bearing and distance. Each pulse costs hunger.",4,Utility,2,1,0.5,4,"4, 4, 5, 6",19,no
 Discovery,Keen Eye,Chests and spawners in your line of sight briefly appear as private glowing block displays.,5,Utility,2,1,0.5,4,"4, 4, 5, 6, 7",26,no
 Discovery,Sixth Sense,A compact HUD cue names the nearest supported structure and shows its direction and distance.,5,Utility,2,1,0.5,4,"4, 4, 5, 6, 7",26,no
 Discovery,Trailblazer,Your first visit to each biome or structure type grants a skill-XP burst and brief speed.,5,Utility,2,1,0.5,4,"4, 4, 5, 6, 7",26,no

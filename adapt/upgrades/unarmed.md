@@ -2,7 +2,7 @@
 title: "Upgrades - Unarmed"
 description: "Unarmed upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-23T18:15:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,8 +14,8 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Unarme
 ### Titan Fists (`upgraded-unarmed-titan-fists`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Titan Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Titan Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Titan Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists.39245ef86e35-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Titan Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists.a07f5ce248ab-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Unarmed Power, Iron Fists, Glass Cannon, Sucker Punch and Battering Charge
@@ -40,6 +40,7 @@ Personal controls: Unarmed damage bonus (on/off); Faster soft block breaking (on
 | `sprintCooldownMillisPerLevel` | `1000` | Milliseconds of sprint punch cooldown removed per level. |
 | `sprintHunger` | `1` | Hunger points a sprint punch costs. 0 removes the cost. |
 | `sprintKnockback` | `1.4` | Push of a sprint punch. |
+| `titanHitKnockback` | `0.4` | Push of a hit another ability lands as a Titan Fists punch. |
 | `sprintBlocksBroken` | `3` | Most soft blocks a sprint punch breaks behind the target. |
 | `sprintReach` | `3` | How far behind the target, in blocks, a sprint punch looks for soft blocks. |
 | `shieldLockTicks` | `100` | Ticks a raised shield stays down after a sprint punch. |
@@ -49,13 +50,13 @@ Personal controls: Unarmed damage bonus (on/off); Faster soft block breaking (on
 ### Unbroken Combo (`upgraded-unarmed-unbroken-combo`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unbroken Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Unbroken Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unbroken Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo.8cb00cad4247-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unbroken Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo.38be7d49f962-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Combo Chain, Pressure Point and Disarm
 
-Each hit with no tool or weapon in the main hand adds a combo stack and deals bonus damage equal to the stacks times 0.55, 0.7 and 0.85 at levels 1, 2 and 3. Combos hold up to 6, 8 and 10 stacks and last 2.6, 3 and 3.4 seconds after your last hit. Taking damage restarts that window instead of breaking the combo. A swing that misses more than 280 ms after your last hit, or a hit with a tool or weapon, drops the combo.
+Each hit with no tool or weapon in the main hand adds a combo stack and deals bonus damage equal to the stacks times 0.55, 0.7 and 0.85 at levels 1, 2 and 3. Combos hold up to 6, 8 and 10 stacks and last 2.6, 3 and 3.4 seconds after your last hit. Taking damage restarts that window instead of breaking the combo. A punch into a target that is still flinching from your last hit adds a stack too, at most one every 250 ms. A swing that misses more than 280 ms after your last hit costs one stack, and further misses within 280 ms of it cost nothing; the stack count shows on the HUD, or above the hotbar without the Adapt client. A hit with a tool or weapon drops the combo.
 
 Every combo hit also raises the target's Slowness by one level for 3 seconds. Slowness never exceeds one level below your current stack count, and tops out at Slowness II, III and IV.
 
@@ -69,7 +70,7 @@ A sneaking bare-hand hit at full stacks is a finisher, once every 8 seconds. It 
 | `damagePerStackPerLevel` | `0.15` | Bonus damage per stack added per level. |
 | `comboWindowMillisBase` | `2200` | Milliseconds a combo lasts without a hit, before level scaling. Being hit restarts it. |
 | `comboWindowMillisPerLevel` | `400` | Combo window in milliseconds added per level. |
-| `missResetGraceMillis` | `280` | Milliseconds after the last hit before a missed swing drops the combo. |
+| `missResetGraceMillis` | `280` | Milliseconds after the last hit before a missed swing costs one stack, and between misses that cost one. |
 | `maxSlownessAmplifierBase` | `0` | Highest Slowness amplifier before the level is added. |
 | `slownessDurationTicks` | `60` | Slowness duration in ticks per hit. |
 | `xpPerBonusDamage` | `4` | Skill XP per point of bonus damage to a natural target. |
@@ -83,8 +84,8 @@ A sneaking bare-hand hit at full stacks is a finisher, once every 8 seconds. It 
 ### Seismic Throw (`upgraded-unarmed-seismic-throw`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seismic Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-seismic_throw.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Seismic Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-seismic_throw.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seismic Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-seismic_throw.115b4ecbb373-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Seismic Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-seismic_throw.0874170a7149-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Grapple and Shockwave Clap

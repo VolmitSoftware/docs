@@ -2,7 +2,7 @@
 title: "Upgrades - Kinetics"
 description: "Kinetics upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-23T10:23:54.682Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,8 +14,8 @@ These upgrades are available only after you merge Kinetics into a mutated skill 
 ### Comet (`upgraded-kinetics-comet`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet.4b0031e65c28-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet.3725328ba075-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Meteor Cadence, Windburst and Breachwright
@@ -63,8 +63,8 @@ Personal controls: Dive control (While sneaking/Every eligible fall); Hostile ta
 ### Lancer (`upgraded-kinetics-lancer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lancer" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-lancer.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lancer" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-lancer.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lancer" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-lancer.6e7d7f688d40-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lancer" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-lancer.d705312ffddd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Charge Lance, Phalanx Reach and Impale Pin
@@ -91,8 +91,8 @@ A melee spear hit gains bonus damage from your horizontal speed when you move at
 ### Featherweight (`upgraded-kinetics-featherweight`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Featherweight" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight.c3c3e95-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Featherweight" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Featherweight" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight.421a13da22e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Featherweight" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight.6c775921d375-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Moon Jump, Rubber Soul and Soft Catch

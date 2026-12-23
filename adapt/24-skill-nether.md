@@ -2,7 +2,7 @@
 title: "Skill - Nether"
 description: "Nether XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-23T11:42:18.926Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -13,6 +13,12 @@ Breaking a player-placed wither rose or a rejected replacement earns neither bas
 
 [Watch the Nether Masterwork walkthrough](/adapt/masterworks/nether) to see **Lavaborn**, the 2 masteries, the capstone and each adaptation’s bonuses.
 
+**Reaching level 15**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/nether/level_up.5f423deee55f-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ## Adaptations
 
 Every adaptation has an Enabled control at the bottom of its level screen. Personal choices are saved per player; the server can lock controls and restrict choices. Full, half and quarter settings only reduce the earned server value. Defaults retain ordinary behavior unless a shared gesture needs one adaptation to take priority.
@@ -22,7 +28,7 @@ Every adaptation works in any dimension: lava, soul sand, blazes and Nether ston
 ### Wither Resistance (`nether-wither-resist`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wither Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_resist.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Wither Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_resist.ec9ba71cc330-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Wither Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_resist.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -40,7 +46,7 @@ Every wither damage attempt rolls for protection. Successful protection shows it
 ### Wither Skull Throw (`nether-skull-toss`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wither Skull Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/skull_toss.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Wither Skull Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/skull_toss.05357239c4e8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Wither Skull Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/skull_toss.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -64,8 +70,8 @@ Personal controls: Require sneak to throw (on/off).
 ### Fire Resistance (`nether-fire-resist`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fire Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Fire Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Fire Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist.1ea16f208a52-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Fire Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist.21c964375ba9-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 3 levels · 6 knowledge, then 4 per level
@@ -82,7 +88,7 @@ Each burn tick is cancelled with chance `fireResistBase + fireResistFactor * lev
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lava Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/lava_walker.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Lava Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/lava_walker.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Lava Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/lava_walker.f8081dda05af-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -107,8 +113,8 @@ Personal controls: Sneak to drop through (on/off); Food reserve (No reserve/Keep
 ### Ghast Ward (`nether-ghast-ward`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghast Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Ghast Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Ghast Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward.9b16b0fbee14-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Ghast Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward.0a20ee691932-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 6 levels · 4 knowledge
@@ -124,7 +130,7 @@ Ghast fireballs, other explosions, and wither-skeleton arrows deal less damage, 
 | `explosionReductionFactor` | `0.42` | Extra explosion reduction across levels. |
 | `maxExplosionReduction` | `0.65` | Ceiling on explosion reduction. |
 | `fireproofKnockbackFactor` | `0.5` | Fireproof Mastery: share of a warded fireball's knockback that is left; 0.5 is half. |
-| `fireproofKnockbackWindowMillis` | `500` | Fireproof Mastery: milliseconds after a warded fireball hit during which its blast knockback is cut. |
+| `fireproofBlastWindowMillis` | `500` | Fireproof Mastery: milliseconds after a warded fireball hit during which its blast knockback is cut and the fire it lights is put out. |
 | `witherSkeletonReductionBase` | `0.1` | Fraction of wither skeleton arrow damage removed at level 0, 0 to 1. |
 | `witherSkeletonReductionFactor` | `0.4` | Extra arrow reduction across levels. |
 | `maxWitherSkeletonReduction` | `0.55` | Ceiling on arrow reduction. |
@@ -135,7 +141,7 @@ Ghast fireballs, other explosions, and wither-skeleton arrows deal less damage, 
 ### Blaze Leech (`nether-blaze-leech`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blaze Leech" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/blaze_leech.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Blaze Leech" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/blaze_leech.c9454b6e28dc-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Blaze Leech" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/blaze_leech.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -163,7 +169,7 @@ Taking damage from fire, lava, or standing on magma blocks, or hitting a burning
 ### Piglin Broker (`nether-piglin-broker`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Piglin Broker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/piglin_broker.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Piglin Broker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/piglin_broker.837e1b6ea439-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Piglin Broker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/piglin_broker.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -188,8 +194,8 @@ When a piglin barter resolves, the nearest player with this adaptation inside ra
 ### Soul Strider (`nether-soul-strider`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soul Strider" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/soul_strider.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Soul Strider" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/soul_strider.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Soul Strider" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/soul_strider.7cb3c446d80f-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Soul Strider" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/soul_strider.56cef8b4cb06-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 3 knowledge
@@ -212,7 +218,7 @@ Personal controls: Soul-surface slow immunity (on/off); Mastery speed burst (on/
 ### Magma Skin (`nether-magma-skin`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Magma Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/magma_skin.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Magma Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/magma_skin.6c56daca819a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Magma Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/magma_skin.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -236,7 +242,7 @@ Personal controls: Burning retaliation (on/off); Ignite struck targets (on/off).
 ### Netherrack Mason (`nether-netherrack-mason`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Netherrack Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/netherrack_mason.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Netherrack Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/netherrack_mason.e7f5366075e4-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Netherrack Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/netherrack_mason.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -262,8 +268,8 @@ Personal controls: Mining assistance (on/off); Bonus drops (on/off).
 ### Strider Bond (`nether-strider-bond`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Strider Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Strider Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Strider Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond.a80f9b87f3a6-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Strider Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond.d2796497073b-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 4 levels · 4 knowledge, then 3 per level
@@ -289,7 +295,7 @@ Personal controls: Mounted speed (on/off); Dismount protection (on/off).
 ### Crimson Feast (`nether-crimson-feast`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Crimson Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/crimson_feast.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Crimson Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/crimson_feast.5ee232c32188-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Crimson Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/crimson_feast.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
@@ -317,7 +323,7 @@ Personal controls: Require sneak to eat flora (on/off); Nether meal protection (
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ashwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ashwalker.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Ashwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ashwalker.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Ashwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ashwalker.3e573f58b663-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 3 levels · 4 knowledge, then 3 per level
@@ -335,7 +341,7 @@ Standing on magma blocks causes no damage at any learned level, and campfire dam
 ### Wither Harvest (`nether-wither-harvest`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wither Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_harvest.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Wither Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_harvest.0b5b905898ca-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Wither Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_harvest.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 

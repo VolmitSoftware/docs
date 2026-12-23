@@ -2,7 +2,7 @@
 title: "Upgrades - Crafting"
 description: "Crafting upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-21T19:11:17.279Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -16,7 +16,7 @@ Grand Artisan and Field Workshop work through the originals they fuse, and Unmak
 ### Grand Artisan (`upgraded-crafting-grand-artisan`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grand Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-grand_artisan.ccad0e1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grand Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-grand_artisan.27a3fdd84ca2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Grand Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-grand_artisan.ccad0e1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -43,7 +43,7 @@ Personal controls: enable switch; `reforge-lock` keeps nothing, the durability b
 ### Unmaker (`upgraded-crafting-unmaker`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unmaker" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-unmaker.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unmaker" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-unmaker.d9d26bf2e7b7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unmaker" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-unmaker.23c3bb1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -63,7 +63,7 @@ Personal controls: enable switch; `materials` limits compacting to all, minerals
 ### Field Workshop (`upgraded-crafting-field-workshop`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Workshop" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-field_workshop.ccad0e1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Workshop" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-field_workshop.9d2af3dc0550-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Field Workshop" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-field_workshop.ccad0e1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

@@ -2,7 +2,7 @@
 title: "Brewing Masterwork"
 description: "How Volatile Mix works, which Brewing adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-22T20:14:46.529Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Hit a creature with a splash or lingering potion you brewed while a different br
 Open [Brewing](/adapt/15-skill-brewing) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Volatile Mix for free. This permanently closes [mutations involving Brewing](/adapt/mutation-abilities/brewing).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Brewing, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/brewing.625820b643e3-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Brewing, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/brewing.75d94780208c-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,11 +30,19 @@ Each mastery costs **20 Brewing knowledge**. Its learned members share one power
 
 ### Poisoner's Rack
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Poisoner&#x27;s Rack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/poisoners_rack.ebe594bd5de3-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Splash potions of the six harmful brews leave a 3-block cloud for 4 seconds.
 
 **Shared slot** · Bottled Blindness, Bottled Darkness, Bottled Decay, Bottled Fatigue, Bottled Hunger, Bottled Nausea
 
 ### Tonic Rack
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tonic Rack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/tonic_rack.17e02613cb1a-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Every tonic you drink except Saturation lasts 25% longer.
 

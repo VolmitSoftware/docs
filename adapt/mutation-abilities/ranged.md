@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Ranged"
 description: "The abilities of every mutation Ranged leads"
 published: true
-date: 2026-12-16T02:10:41.075Z
+date: 2026-12-23T12:33:42.602Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,10 +19,18 @@ Ranged leading Agility makes the **Fleet Marksman**. [Swap lead to Agility](/ada
 
 [← Previous](/adapt/mutation-abilities/pickaxe#unarmed "Iron-Fisted Delver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#architect "Stonewrought Marksman")
 
+**Slipped Guard**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Slipped Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/2-slipped-guard.8abb7263e6dc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slipped Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/2-slipped-guard.7e87e8293623-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Air Draw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Air Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/1-air-draw.0316cfb92642-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Air Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/1-air-draw.408f334e7c0c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Air Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/1-air-draw.e431b5102aa0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -58,7 +66,8 @@ Shoot a bow while you sneak in midair against a wall, as when clinging with Skyr
 ### Running Release
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Running Release" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/3-running-release.fdeedb818bde-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Running Release" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/3-running-release.c0f809efa0da-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Running Release" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/3-running-release.375cfafd0f66-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -77,6 +86,27 @@ Passive: if you start drawing a bow while sprinting, the arrow flies faster, mor
 Ranged leading Architect makes the **Stonewrought Marksman**. [Swap lead to Architect](/adapt/mutation-abilities/architect#ranged)
 
 [← Previous](/adapt/mutation-abilities/ranged#agility "Fleet Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#axes "Cleaving Marksman")
+
+**Watchtower**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Watchtower" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-watchtower.f7585f29aceb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Watchtower" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-watchtower.d3fa9e27219e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Span Shot**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Span Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/1-span-shot.d4719f0c4ccd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Span Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/1-span-shot.dd01203de337-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Long Trowel**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Long Trowel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/2-long-trowel.564ca379768b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Long Trowel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/2-long-trowel.6b8fdf84e53f-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Bank Shot Walls
 
@@ -134,7 +164,8 @@ Ranged leading Axes makes the **Cleaving Marksman**. [Swap lead to Axes](/adapt/
 ### Splitting Arrows
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Splitting Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/1-splitting-arrows.ff42dcfbe39b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Splitting Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/1-splitting-arrows.77e92243df2e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splitting Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/1-splitting-arrows.74c06550de05-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -154,6 +185,7 @@ Passive: each arrow hit strips a layer of armor from the target, stacking up to 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cleaving Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/2-cleaving-shot.f938fe2d7931-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cleaving Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/2-cleaving-shot.02e4269e2ee9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -171,7 +203,8 @@ Passive: when a fully drawn arrow hits a mob or player, the targets standing jus
 ### Felling Arrow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Felling Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/3-felling-arrow.4783fbbeb92b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Felling Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/3-felling-arrow.564fa9f05b53-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Felling Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/3-felling-arrow.edf58a750c45-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
@@ -193,7 +226,8 @@ Ranged leading Blocking makes the **Shielded Marksman**. [Swap lead to Blocking]
 ### Pavise Archer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pavise Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/1-pavise-archer.64a4f37d5ddd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pavise Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/1-pavise-archer.42f524d5302c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pavise Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/1-pavise-archer.02fd02b01030-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -209,7 +243,8 @@ Sneak and stand still with a shield in your off hand, then shoot a bow: the arro
 ### Bash Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bash Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/2-bash-shot.3909b81b2684-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bash Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/2-bash-shot.204e010aa7e6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bash Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/2-bash-shot.879c93851ce3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -226,7 +261,8 @@ Shoot a bow soon after a Bulwark Bash (sprint, jump and hit a target while falli
 ### Grudge Seeker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grudge Seeker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/3-grudge-seeker.0ca219ac4c67-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grudge Seeker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/3-grudge-seeker.3f1c1bf355ff-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grudge Seeker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/3-grudge-seeker.759c61e40fc3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -247,10 +283,25 @@ Ranged leading Brewing makes the **Distilled Marksman**. [Swap lead to Brewing](
 
 [← Previous](/adapt/mutation-abilities/ranged#blocking "Shielded Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#chronos "Timeless Marksman")
 
+**Contagion**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Contagion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/2-contagion.a7153c288ac1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Contagion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/2-contagion.72743a0bef2e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Battle Tonic**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Battle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/3-battle-tonic.293b12742d63-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Battle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/3-battle-tonic.51b7189c6ca3-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Vial Arrow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Vial Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/1-vial-arrow.24fc0d540062-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Vial Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/1-vial-arrow.96f12fc525e6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Vial Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/1-vial-arrow.c8e92b4f43a3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -304,10 +355,25 @@ Ranged leading Chronos makes the **Timeless Marksman**. [Swap lead to Chronos](/
 
 [← Previous](/adapt/mutation-abilities/ranged#brewing "Distilled Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#crafting "Forged Marksman")
 
+**Clockstop Arrows**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Clockstop Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/3-clockstop-arrows.ccc9e8bb2e06-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Clockstop Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/3-clockstop-arrows.1f80a4c445da-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Stopped Volley**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stopped Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/2-stopped-volley.7f569fd87e61-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stopped Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/2-stopped-volley.bdce3a59d8fb-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Replayed Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Replayed Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/1-replayed-shot.85c3dff8c9ae-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Replayed Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/1-replayed-shot.f144602c493d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Replayed Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/1-replayed-shot.6541f001fca2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 8 s.
@@ -368,7 +434,7 @@ Ranged leading Crafting makes the **Forged Marksman**. [Swap lead to Crafting](/
 ### Quiver Craft
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quiver Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/1-quiver-craft.4aeab4004960-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quiver Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/1-quiver-craft.7cd13435448f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -385,7 +451,8 @@ Right-click with a bow while you carry no arrows to turn flint, sticks and feath
 ### Kept Tips
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Kept Tips" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/2-kept-tips.7fde9d3c73a8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kept Tips" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/2-kept-tips.3fd14b91bbce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kept Tips" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/2-kept-tips.34955d34609a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -400,7 +467,7 @@ Passive: every few hits your tipped arrows land on a mob or player, one tipped a
 ### Bundled Volley
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bundled Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/3-bundled-volley.0ac28a044b97-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bundled Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/3-bundled-volley.0e4a2f6a4ac0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
@@ -423,7 +490,7 @@ Ranged leading Discovery makes the **Wayfaring Marksman**. [Swap lead to Discove
 ### Scout Arrow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Scout Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-discovery/1-scout-arrow.be11983cdecd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Scout Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-discovery/1-scout-arrow.9a05a3bc4278-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1.5 s.
@@ -441,7 +508,7 @@ Passive: when your arrow hits a block, chests, barrels, spawners and vaults arou
 ### Weak Spot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Weak Spot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-discovery/2-weak-spot.9422d2781ab4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Weak Spot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-discovery/2-weak-spot.edfd9d0fcd54-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -458,7 +525,7 @@ Start drawing a bow while looking at a mob or player to note its weak spot for a
 ### Brush Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brush Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-discovery/3-brush-shot.63149acb3c20-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brush Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-discovery/3-brush-shot.179c55cff0fc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 7 s, 4 s at levels 1, 2 and 3.
@@ -479,7 +546,8 @@ Ranged leading Enchanting makes the **Runic Marksman**. [Swap lead to Enchanting
 ### Disenchanting Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Disenchanting Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/1-disenchanting-shot.0f89eb4d0b36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Disenchanting Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/1-disenchanting-shot.1d963a1f8b8c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Disenchanting Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/1-disenchanting-shot.5f12e597e1b7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -496,7 +564,7 @@ Passive: when your arrow kills a mob wearing or holding enchanted gear, it may d
 ### Ward Breaker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ward Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/2-ward-breaker.0a0516a5253d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ward Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/2-ward-breaker.c773d6c2ebd2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -511,7 +579,7 @@ Passive: your piercing arrows, which is every arrow while you have Stormshot, ig
 ### Reroll Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Reroll Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/3-reroll-shot.0cd2d4c3902d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Reroll Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/3-reroll-shot.3d8cb293711a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s, 20 s, 10 s at levels 1, 2 and 3.
@@ -531,10 +599,23 @@ Ranged leading Excavation makes the **Earthen Marksman**. [Swap lead to Excavati
 
 [← Previous](/adapt/mutation-abilities/ranged#enchanting "Runic Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#golemancy "Clockwork Marksman")
 
+**Sleeper Shot**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sleeper Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/2-sleeper-shot.b757f378084b-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Clod Burst**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Clod Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/3-clod-burst.c51e115cdbb5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Clod Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/3-clod-burst.3b1e724d9050-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Digging Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Digging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/1-digging-shot.46427d3b66b3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Digging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/1-digging-shot.4d73b3cd1e5f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1 s, 0.5 s, 0.25 s at levels 1, 2 and 3.
@@ -587,10 +668,18 @@ Ranged leading Golemancy makes the **Clockwork Marksman**. [Swap lead to Goleman
 
 [← Previous](/adapt/mutation-abilities/ranged#excavation "Earthen Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#herbalism "Verdant Marksman")
 
+**Iron Mantlet**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Iron Mantlet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/2-iron-mantlet.aa8588efe854-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Mantlet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/2-iron-mantlet.c0f90060e954-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Spotter Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spotter Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/1-spotter-shot.cef433d95319-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spotter Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/1-spotter-shot.8970757d5189-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spotter Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/1-spotter-shot.19559c5ae78e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -626,7 +715,8 @@ Passive: an arrow that hits one of your iron golems bounces off it toward the mo
 ### Avenging Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Avenging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/3-avenging-shot.c79a49e8e4c8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Avenging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/3-avenging-shot.f5e5adec80f7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Avenging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/3-avenging-shot.3aedad003553-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -645,10 +735,25 @@ Ranged leading Herbalism makes the **Verdant Marksman**. [Swap lead to Herbalism
 
 [← Previous](/adapt/mutation-abilities/ranged#golemancy "Clockwork Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#hunter "Feral Marksman")
 
+**Thorn Seed**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Thorn Seed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/3-thorn-seed.74212b48cd35-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thorn Seed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/3-thorn-seed.ab2eaaf0a166-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Poultice Shot**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Poultice Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-poultice-shot.556fe2b3ed26-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Poultice Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-poultice-shot.a9ccee4ac4be-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Bramble Arrow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bramble Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/1-bramble-arrow.81facd6b88e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bramble Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/1-bramble-arrow.8ecfe62dc8a4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bramble Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/1-bramble-arrow.60210a06a6ee-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -700,7 +805,8 @@ Ranged leading Hunter makes the **Feral Marksman**. [Swap lead to Hunter](/adapt
 ### Blood Fletching
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/1-blood-fletching.7c074fe046e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/1-blood-fletching.90a9b3ae19d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/1-blood-fletching.27415f32aa1f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -721,7 +827,7 @@ Passive: when your arrow leaves a mob or player badly hurt, it is marked with a 
 ### Snare Bolt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Snare Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/2-snare-bolt.3d6422f253d8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Snare Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/2-snare-bolt.5490ea26bc24-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -738,7 +844,8 @@ Hold a crafted snare (the Stalker's Trail trap) in your off hand and shoot a ful
 ### Steady Aim
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Steady Aim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/3-steady-aim.faeaf50d74ac-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Steady Aim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/3-steady-aim.f41a4391bf1c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steady Aim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/3-steady-aim.2f3f3b7cd0d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -761,7 +868,8 @@ Ranged leading Kinetics makes the **Kinetic Marksman**. [Swap lead to Kinetics](
 ### Plunging Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Plunging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/1-plunging-shot.6523325b9203-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Plunging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/1-plunging-shot.9eadd7390dab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Plunging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/1-plunging-shot.d1550bcebc5e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -782,7 +890,8 @@ Passive: an arrow you shoot at a target far below you deals extra damage for eac
 ### Recoil Hop
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Recoil Hop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/2-recoil-hop.6ec13e4db696-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Recoil Hop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/2-recoil-hop.d7bc9c9f78e9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Recoil Hop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/2-recoil-hop.4087c4b8df4a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -798,7 +907,8 @@ Shoot a fully drawn arrow almost straight down while you are in the air to be ki
 ### Dropped Weight
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dropped Weight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/3-dropped-weight.ff967d3137e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dropped Weight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/3-dropped-weight.e41d696c0bf4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Dropped Weight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/3-dropped-weight.3d520a63475b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -822,7 +932,7 @@ Ranged leading Nether makes the **Infernal Marksman**. [Swap lead to Nether](/ad
 ### Skull Arrow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-nether/1-skull-arrow.7ff212d2127d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-nether/1-skull-arrow.14433b5426c6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -841,7 +951,7 @@ Hold a wither skeleton skull in your off hand and shoot a fully drawn bow to use
 ### Hot Ricochet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hot Ricochet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-nether/2-hot-ricochet.bcc3e3e110f4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hot Ricochet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-nether/2-hot-ricochet.4bfb0bc2098c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -857,7 +967,7 @@ Passive: your arrows bounce once off netherrack, magma blocks and basalt and lea
 ### Golden Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golden Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-nether/3-golden-shot.3e3815691a22-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golden Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-nether/3-golden-shot.333c14e0154e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 7 s, 4 s at levels 1, 2 and 3.
@@ -879,7 +989,7 @@ Ranged leading Pickaxes makes the **Deep Marksman**. [Swap lead to Pickaxes](/ad
 ### Mining Arrow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mining Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/1-mining-arrow.a958e7d99132-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mining Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/1-mining-arrow.90d5f501a21c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -894,7 +1004,8 @@ Passive: when your arrow hits stone, deepslate, similar rock or any ore, the blo
 ### Stone Recovery
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/2-stone-recovery.c02b74a80fcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stone Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/2-stone-recovery.3f8931799435-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stone Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/2-stone-recovery.9f91489cfdca-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -909,7 +1020,7 @@ Passive: some of your plain arrows that hit stone, deepslate, similar rock or an
 ### Sighted Ore
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sighted Ore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/3-sighted-ore.805f275bcc30-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sighted Ore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/3-sighted-ore.b5227211806c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 1 s.
@@ -932,7 +1043,8 @@ Ranged leading Rift makes the **Rifted Marksman**. [Swap lead to Rift](/adapt/mu
 ### Arrow Pearl
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arrow Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/1-arrow-pearl.a86e58218739-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arrow Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/1-arrow-pearl.ac6532b1520c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Arrow Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/1-arrow-pearl.6a687b1fd3a9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3.
@@ -947,7 +1059,8 @@ Shoot a bow with an ender pearl in your off hand to spend the pearl and teleport
 ### Rift Fetch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/2-rift-fetch.329034401d42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/2-rift-fetch.f7e4b5d195c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/2-rift-fetch.fd06793a5c55-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -964,7 +1077,7 @@ Passive: Fetch Shot pulls dropped items near your arrow's impact into your inven
 ### Anchor Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Anchor Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/3-anchor-shot.6546498aacf4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Anchor Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/3-anchor-shot.b01478349549-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -986,7 +1099,8 @@ Ranged leading Seaborne makes the **Tidal Marksman**. [Swap lead to Seaborne](/a
 ### Wet Fletching
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wet Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/1-wet-fletching.899f906a1c17-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wet Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/1-wet-fletching.a06dcc1b0b07-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wet Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/1-wet-fletching.6c239541cd89-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1005,7 +1119,8 @@ Passive: arrows you shoot from a bow while in water or rain lose less speed unde
 ### Sinker Arrows
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sinker Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/2-sinker-arrows.3018974aa138-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sinker Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/2-sinker-arrows.18d296b55eb3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sinker Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/2-sinker-arrows.43721b37255c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1022,7 +1137,8 @@ Passive: your arrow hits on a mob or player in water drag it down, and for a mom
 ### Skipping Shot
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Skipping Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/3-skipping-shot.391004a63c03-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skipping Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/3-skipping-shot.04f8b73d5135-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skipping Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/3-skipping-shot.2012b913c0c4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1047,7 +1163,7 @@ Ranged leading Stealth makes the **Silent Marksman**. [Swap lead to Stealth](/ad
 ### Silent Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Silent Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/1-silent-shot.af92fbc19d92-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Silent Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/1-silent-shot.578c14900213-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1066,7 +1182,7 @@ Passive: an arrow you shoot while hidden (invisible, or sneaking unseen by any m
 ### Trip Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trip Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/2-trip-shot.40b830a4c274-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trip Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/2-trip-shot.7c124af8a398-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1082,7 +1198,8 @@ Passive: an arrow that hits a tripwire, tripwire hook, pressure plate or sculk s
 ### Spotted Pin
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spotted Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin.69dda5b03415-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spotted Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin.9424174f6626-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spotted Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin.765b5604dd6d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
@@ -1106,7 +1223,7 @@ Ranged leading Swords makes the **Bladed Marksman**. [Swap lead to Swords](/adap
 ### Barbed Arrows
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Barbed Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/1-barbed-arrows.d5df39d485a6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Barbed Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/1-barbed-arrows.c0f9c8f71d5a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1125,7 +1242,8 @@ Passive: every arrow hit makes the target bleed (take damage over time) for a mo
 ### Hamstring Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hamstring Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/2-hamstring-shot.c982ebcfd476-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hamstring Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/2-hamstring-shot.a9b378644b66-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hamstring Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/2-hamstring-shot.86cd081d8560-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1142,7 +1260,8 @@ Passive: while you have Stormshot, your arrows slow a running mob or player they
 ### Juggling Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Juggling Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/3-juggling-shot.e42a7c0f6ca3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Juggling Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/3-juggling-shot.c121fab2d209-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Juggling Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/3-juggling-shot.1c4b9945453c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1161,10 +1280,17 @@ Ranged leading Taming makes the **Wild Marksman**. [Swap lead to Taming](/adapt/
 
 [← Previous](/adapt/mutation-abilities/ranged#swords "Bladed Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#tragoul "Sanguine Marksman")
 
+**Spotter Pet**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spotter Pet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/3-spotter-pet.cccc47345a67-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Marking Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Marking Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/1-marking-shot.7cae0e221400-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Marking Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/1-marking-shot.604bab24023a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Marking Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/1-marking-shot.c7f7fe63cd2e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 10 s.
@@ -1182,7 +1308,8 @@ Passive: when your arrow hits a mob or player, your nearest tamed wolves, cats a
 ### Horse Archer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Horse Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/2-horse-archer.01d169f85242-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Horse Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/2-horse-archer.aa4d4a9551ee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Horse Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/2-horse-archer.2d209a47d786-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1223,7 +1350,8 @@ Ranged leading TragOul makes the **Sanguine Marksman**. [Swap lead to TragOul](/
 ### Marrow Arrows
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Marrow Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/1-marrow-arrows.d1377ee9b62e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Marrow Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/1-marrow-arrows.a487bc7f583b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Marrow Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/1-marrow-arrows.a87360194b00-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1242,7 +1370,7 @@ Right-click with a bow while you carry no arrows to spend one bone and fire a bo
 ### Wound Seeker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wound Seeker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/2-wound-seeker.3e0fdb6623fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wound Seeker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/2-wound-seeker.e7a1c55ef01d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1262,7 +1390,8 @@ Passive: when you shoot a bow roughly toward mobs or players that are badly hurt
 ### Frail Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frail Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/3-frail-shot.a2ba4e58a010-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Frail Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/3-frail-shot.708d9a1af664-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Frail Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/3-frail-shot.9aade1a94a68-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1285,7 +1414,7 @@ Ranged leading Unarmed makes the **Iron-Fisted Marksman**. [Swap lead to Unarmed
 ### Softening Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Softening Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/1-softening-shot.e7a647e89a6a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Softening Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/1-softening-shot.06eb9ffc449b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1306,7 +1435,8 @@ Passive: each arrow hit gives the target Slowness and Weakness that grow stronge
 ### Disarming Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Disarming Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/2-disarming-shot.317eabebfa27-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Disarming Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/2-disarming-shot.44c5dfda2bee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Disarming Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/2-disarming-shot.1e3593a03321-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1322,7 +1452,8 @@ Passive: when your arrow hits a mob pinned by Hunter's Web (a Snare Arrow hit cu
 ### Bare Draw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bare Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/3-bare-draw.226222d8081d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bare Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/3-bare-draw.9416ab3b1721-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bare Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/3-bare-draw.b866841046ab-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

@@ -2,7 +2,7 @@
 title: "Upgrades - Swords"
 description: "Swords upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-23T10:24:23.357Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -13,8 +13,14 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Swords
 
 ### Witherblade (`upgraded-swords-witherblade`)
 
+**Overcharge**
+
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Witherblade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-witherblade.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overcharge" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-witherblade-overcharge.15c03a5e642a-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Witherblade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-witherblade.8bc4f54b42c4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Witherblade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-witherblade.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -40,8 +46,8 @@ Personal controls: Eligible targets (All permitted/Hostile mobs/Non-player targe
 ### Tempest Flow (`upgraded-swords-tempest-flow`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tempest Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-tempest_flow.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tempest Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-tempest_flow.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tempest Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-tempest_flow.a5d6dce38368-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tempest Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-tempest_flow.686506296a43-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Blade Flow and Crimson Cyclone
@@ -93,7 +99,7 @@ Personal controls: Ignore passive mobs (on/off); Bleed particles (on/off).
 ### Duelist's Verdict (`upgraded-swords-duelists-verdict`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Duelist&#x27;s Verdict" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-duelists_verdict.31bf2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Duelist&#x27;s Verdict" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-duelists_verdict.2371f395c61c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Duelist&#x27;s Verdict" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-duelists_verdict.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

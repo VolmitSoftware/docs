@@ -2,7 +2,7 @@
 title: "Ranged Masterwork"
 description: "How Called Shot works, which Ranged adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T11:38:33.869Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Hold a fully drawn bow for 1.5 seconds to Focus. The shot pins its target, pierc
 Open [Ranged](/adapt/26-skill-ranged) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Called Shot for free. This permanently closes [mutations involving Ranged](/adapt/mutation-abilities/ranged).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Ranged, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/ranged.0e8d0c8e50e1-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Ranged, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/ranged.3747c7ba2c6a-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,11 +30,19 @@ Each mastery costs **20 Ranged knowledge**. Its learned members share one power 
 
 ### Long Draw
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Long Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/long_draw.9c774ec67d77-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Hold a full draw for 0.75 seconds to remove spread and fire heavy arrows at full speed.
 
 **Shared slot** · Force Shot, Heavy Draw, Trajectory Sight
 
 ### Trickshot
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Trickshot" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/trickshot.2d9ed3a0d3fe-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Each bounce or pierce adds Pinning Shot's slow to the next creature hit.
 
@@ -42,11 +50,21 @@ Each bounce or pierce adds Pinning Shot's slow to the next creature hit.
 
 ### Hobbling Shots
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hobbling Shots" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots.e23c52398721-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hobbling Shots" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots.23cb81cb93e1-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Shoot while sneaking to pin a target or in midair to make it levitate. Each effect has its own five-second cooldown.
 
 **Shared slot** · Web Snare, Pinning Shot, Floaters
 
 ### Skirmisher
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skirmisher" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher.b5e59d138fbc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skirmisher" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher.0ea009bb3788-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Lunge Shot's backward kick cancels your fall damage.
 

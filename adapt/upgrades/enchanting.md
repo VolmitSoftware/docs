@@ -2,7 +2,7 @@
 title: "Upgrades - Enchanting"
 description: "Enchanting upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-23T07:42:31.561Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,7 +14,7 @@ These upgrades are available only after you mutate Enchanting (see [Mutations](/
 ### Arcane Hand (`upgraded-enchanting-arcane-hand`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arcane Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arcane Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand.beae52418f5a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Arcane Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -46,8 +46,8 @@ Take a result from a grindstone to pull one enchantment of the ground item onto 
 ### Fate Weaver (`upgraded-enchanting-fate-weaver`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fate Weaver" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fate Weaver" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fate Weaver" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver.478b447e4e93-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fate Weaver" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver.8c5a01a4f9f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Offer Reroll, Rune Sight and Bookshelf Attunement
@@ -70,8 +70,8 @@ Sneak and right-click an enchanting table, or right-click while sneaking and loo
 ### Soulforged (`upgraded-enchanting-soulforged`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soulforged" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Soulforged" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soulforged" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged.2bda62bb4ce6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soulforged" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged.dc600dc625e3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Soul Link, Echo of Knowledge and Curse Cleansing

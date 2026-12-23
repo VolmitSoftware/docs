@@ -2,7 +2,7 @@
 title: "Skill - Blocking"
 description: "Blocking XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-23T12:44:23.032Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -14,6 +14,12 @@ Blocking gains XP when damage is taken while a shield is raised. Its 14 adaptati
 ## Earning XP
 
 A shield must actually prevent damage for the hit to earn XP or advance blocked-hit milestones. Eligible hits pay `blockedDamageXpMultiplier` per point of damage prevented, at least `blockedAttackMinXp`, on the shared cooldown and record the damage prevented; more than five credited damage counts as a heavy block. Each attacker supplies up to your maximum health in blocked-damage credit over ten minutes. If `passiveXpForUsingShield` is above zero, silent pulse XP requires an actively raised shield and a qualifying block within the last 2500 ms.
+
+**Reaching level 15**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/blocking/level_up.9f3bf7980d70-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ## Player preferences
 
@@ -41,8 +47,8 @@ Damage to another entity also runs the normal PvP and PvE checks.
 ### Multi-Armor (`blocking-multiarmor`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Multi-Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/multiarmor.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Multi-Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/multiarmor.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Multi-Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/multiarmor.62022bae60fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Multi-Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/multiarmor.c687874ba40a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 3 knowledge
@@ -57,7 +63,7 @@ Left-click an elytra onto a chestplate, or the reverse, to merge them. One of th
 ### Chains of Mephistopheles (`blocking-chainarmorer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chains of Mephistopheles" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/chainarmorer.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chains of Mephistopheles" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/chainarmorer.edd02a76d6f0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Chains of Mephistopheles" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/chainarmorer.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -68,7 +74,7 @@ Adds the four vanilla armor shapes as `blocking-chainarmorer-helmet`, `blocking-
 ### Craftable Saddle (`blocking-saddlecrafter`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Craftable Saddle" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/saddlecrafter.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Craftable Saddle" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/saddlecrafter.b3ed5ec0d494-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Craftable Saddle" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/saddlecrafter.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -79,7 +85,7 @@ Adds `blocking-saddlecrafter`: five `LEATHER` shaped `I I` over `III`. `permanen
 ### Craftable Horse Armor (`blocking-horsearmorer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Craftable Horse Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/horsearmorer.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Craftable Horse Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/horsearmorer.014ed3e5b8e3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Craftable Horse Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/horsearmorer.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -94,7 +100,7 @@ Adds `blocking-horsearmorerleather`, `blocking-horsearmoreriron`, `blocking-hors
 ### Counter Guard (`blocking-counter-guard`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Counter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/counter_guard.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Counter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/counter_guard.3d55eab547e3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Counter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/counter_guard.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -118,8 +124,8 @@ Each hit blocked with a shield adds a counter stack. A later incoming hit can sp
 ### Bastion Stance (`blocking-bastion-stance`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bastion Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bastion_stance.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bastion Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bastion_stance.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bastion Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bastion_stance.d8e880d4c694-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bastion Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bastion_stance.f7d77a3b2bb3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -143,8 +149,8 @@ Sneak while standing still and blocking with a shield in either hand to hold kno
 ### Mirror Block (`blocking-mirror-block`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mirror Block" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/mirror_block.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mirror Block" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/mirror_block.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mirror Block" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/mirror_block.6c897123fa3e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mirror Block" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/mirror_block.27ce4f7de0eb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -172,8 +178,8 @@ While blocking with a shield, an incoming projectile can be sent back at its sho
 ### Bulwark Bash (`blocking-bulwark-bash`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bulwark Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bulwark Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bulwark Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash.09160e9c2803-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bulwark Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash.d9bbeee21f20-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -208,8 +214,8 @@ With a shield in the off hand and not on cooldown, sprint, jump, and strike whil
 ### Shield Wall (`blocking-shield-wall`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shield Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shield_wall.c2a5cbb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shield Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shield_wall.c2a5cbb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shield Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shield_wall.a30e685d7d81-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shield Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shield_wall.bdcc3a2a0c1c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -231,18 +237,19 @@ While blocking, projectile damage to players behind the shield is reduced for bl
 ### Perfect Guard (`blocking-perfect-guard`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Perfect Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/perfect_guard.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Perfect Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/perfect_guard.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Perfect Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/perfect_guard.ec19279b3b6d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Perfect Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/perfect_guard.97807821db88-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge, then 4 per level
 
-Raising a shield inside the parry window, facing the incoming melee or projectile hit, cancels that hit. A living attacker that can be damaged is slowed and knocked back.
+A hit that lands while the shield is still coming up, or soon after it is up, cancels when you face it, melee or projectile. A shield held longer blocks the ordinary way. A living attacker that can be damaged is slowed and knocked back.
 
 | Key | Code default | What it does |
 |-----|--------------|--------------|
-| `windowMillisBase` | `120` | Milliseconds after raising the shield in which a hit is parried, at level 1. |
-| `windowMillisFactor` | `240` | Extra window milliseconds added across the full level range. |
+| `raiseDelayMillis` | `250` | Milliseconds a raised shield takes to start blocking. Hits in this time are guarded too, and the timed window follows it. |
+| `windowMillisBase` | `150` | Milliseconds after the shield comes up in which a hit is parried, at level 1. |
+| `windowMillisFactor` | `150` | Extra window milliseconds added across the full level range. |
 | `staggerTicksBase` | `20` | Slowness duration in ticks put on the attacker at level 1. |
 | `staggerTicksFactor` | `40` | Extra stagger ticks added across the full level range. |
 | `staggerAmplifierBase` | `1` | Slowness amplifier at level 1. |
@@ -257,7 +264,7 @@ Raising a shield inside the parry window, facing the incoming melee or projectil
 ### Tempered Guard (`blocking-tempered-guard`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tempered Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/tempered_guard.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tempered Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/tempered_guard.46140284ef7a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tempered Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/tempered_guard.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -278,8 +285,8 @@ When a blocked hit spends shield durability, a roll may repair the shield first,
 ### Shieldbearer's Resolve (`blocking-shieldbearers-resolve`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shieldbearer&#x27;s Resolve" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shieldbearers_resolve.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shieldbearer&#x27;s Resolve" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shieldbearers_resolve.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shieldbearer&#x27;s Resolve" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shieldbearers_resolve.b7cbb51f946a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shieldbearer&#x27;s Resolve" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shieldbearers_resolve.01ea33a5496c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -301,7 +308,7 @@ An axe swing that puts the shield on cooldown grants Resistance and removes part
 ### Phalanx Crafter (`blocking-phalanx-crafter`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Phalanx Crafter" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/phalanx_crafter.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Phalanx Crafter" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/phalanx_crafter.ab193bcdccf1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Phalanx Crafter" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/phalanx_crafter.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -330,8 +337,8 @@ Recipe keys are `blocking-phalanx-field-shield` (`WHITE_WOOL` x3 on top, `OAK_PL
 ### Interpose (`blocking-interpose`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/interpose.c2a5cbb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/interpose.c2a5cbb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/interpose.4b4fb0375f70-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/interpose.51fff077c372-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge

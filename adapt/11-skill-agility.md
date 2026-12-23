@@ -2,7 +2,7 @@
 title: "Skill - Agility"
 description: "Agility XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-23T11:41:14.916Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -15,6 +15,12 @@ Agility gains XP from movement, sprinting, swimming, airtime, and climbing. Its 
 
 Movement on foot credits `move` and adds the distance to a running total. The next pulse pays `moveXpPassive` per block of that total in one award, so walking does not flood the XP integrity checks with one tiny award per movement packet. Sneaking, swimming, or sprinting also credits the matching distance milestone. Flying and gliding credit `move` and `move.fly` milestones without per-block or pulse XP. Teleports, vehicles, and individual movement changes above eight blocks earn no movement credit. Every 975 ms a pulse checks for at least a quarter block of displacement, then pays the matching sprinting, swimming, upward airborne movement, or climbing award; remaining stationary earns none. Sneaking blocks those four pulse awards, and sprinting and swimming exclude each other.
 
+**Reaching level 15**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/agility/level_up.e0379c631bfb-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ## Adaptations
 
 Every adaptation has an Enabled control at the bottom of its level screen. Personal choices are saved per player; the server can lock controls and restrict choices. Full, half and quarter settings only reduce the earned server value. Defaults retain ordinary behavior unless a shared gesture needs one adaptation to take priority.
@@ -22,8 +28,8 @@ Every adaptation has an Enabled control at the bottom of its level screen. Perso
 ### Wind Up (`agility-wind-up`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wind Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wind_up.bf8fe36-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wind Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wind_up.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wind Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wind_up.a6b231be56b9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wind Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wind_up.ee273509bc6b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 8 knowledge, then 2 per level
@@ -47,8 +53,8 @@ Personal controls: Maximum speed (full/half/quarter).
 ### Wall Jump (`agility-wall-jump`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wall Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wall Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wall Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump.fa1f5a9502c6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wall Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump.b31b5c3ef9bf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 8 knowledge, then 2 per level
@@ -71,8 +77,8 @@ Personal controls: Wall jump control (Hold then release sneak/Tap to latch and j
 ### Super Jump (`agility-super-jump`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Super Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Super Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Super Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump.342363e6691c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Super Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump.b28b215d7748-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 5 knowledge, then 2 per level
@@ -90,8 +96,8 @@ Personal controls: Jump control (Sneak and jump/Every jump); Jump height (full/h
 ### Armor-Up (`agility-armor-up`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Armor-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/armor_up.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Armor-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/armor_up.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Armor-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/armor_up.3f738cffa99a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Armor-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/armor_up.07fb7bff093d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 8 knowledge, then 2 per level
@@ -110,8 +116,8 @@ Sprinting builds temporary armor that drains after the sprint stops. Sneak, swim
 ### Ladder Slide (`agility-ladder-slide`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ladder Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/ladder_slide.07c4673-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ladder Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/ladder_slide.07c4673-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ladder Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/ladder_slide.90bd8b1f46e1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ladder Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/ladder_slide.17b21d27b270-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 1 knowledge
@@ -133,8 +139,8 @@ Personal controls: Upward assistance (on/off); Downward assistance (on/off); Ass
 ### Roll Landing (`agility-roll-landing`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Roll Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/roll_landing.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Roll Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/roll_landing.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Roll Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/roll_landing.303f7a1cf7a7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Roll Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/roll_landing.7f5feaaa0389-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge
@@ -163,8 +169,8 @@ Personal controls: Food reserve (No reserve/Keep 4 food/Keep 8 food).
 ### Slipstream Slide (`agility-slipstream-slide`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Slipstream Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Slipstream Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Slipstream Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide.9005fd43247b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slipstream Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide.c2484ce96e36-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 4 knowledge, then 3 per level
@@ -191,8 +197,8 @@ Personal controls: Slide control (Tap sneak/Hold sneak); Maximum slide duration 
 ### Air Dash (`agility-air-dash`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Air Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/air_dash.c23535a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Air Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/air_dash.c23535a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Air Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/air_dash.8672703bcdce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Air Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/air_dash.318e46f11fe3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 5 knowledge, then 3 per level
@@ -216,8 +222,8 @@ Personal controls: Dash trigger (Left click/While sneaking/Empty hand); Dash spe
 ### Cat Reflexes (`agility-cat-reflexes`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cat Reflexes" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/cat_reflexes.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cat Reflexes" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/cat_reflexes.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cat Reflexes" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/cat_reflexes.beb893c1dfc9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cat Reflexes" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/cat_reflexes.8846060e6b9a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge, then 3 per level
@@ -233,8 +239,8 @@ While sprinting, an incoming projectile can miss, cancelling the hit and applyin
 ### Featherfoot (`agility-featherfoot`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Featherfoot" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/featherfoot.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Featherfoot" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/featherfoot.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Featherfoot" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/featherfoot.cfaf817df07c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Featherfoot" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/featherfoot.49381cb30ba3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 1 knowledge
@@ -263,24 +269,25 @@ Personal controls: Farmland protection (on/off); Pressure plate protection (on/o
 ### Vault (`agility-vault`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/vault.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/vault.418ea31d8dec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/vault.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 4 knowledge
 
-While grounded, a fence in the path pre-arms a jump high enough to land on top. The vault effect does not scale if `maxLevel` is raised.
+Jump at a fence in your path to vault it: the jump lifts you over the rail, your hand plants on the top and throws you across at no less than your running pace. The vault effect does not scale if `maxLevel` is raised.
 
 Personal controls: Vault trigger (Any jump/While sprinting/While sneaking).
 
 | Key | Code default | What it does |
 |-----|--------------|--------------|
 | `jumpHeight` | `1.75` | Jump apex in blocks when clearing a fence. Values below the built-in minimum are clamped up. |
+| `plantSpeed` | `0.32` | Least level speed in blocks per tick the hand plant throws you over the rail. A faster runner keeps their own speed. |
 
 ### Marathoner (`agility-marathoner`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Marathoner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/marathoner.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Marathoner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/marathoner.cfaa81799e69-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Marathoner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/marathoner.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -299,8 +306,8 @@ Sprint and sprint-jump exhaustion is reduced. Walking, attacks, and swimming kee
 ### Kip-Up (`agility-kip-up`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Kip-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/kip_up.fe5782f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Kip-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/kip_up.fe5782f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kip-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/kip_up.b49f4609e769-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kip-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/kip_up.4306771239cf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 4 knowledge, then 3 per level

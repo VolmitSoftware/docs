@@ -2,7 +2,7 @@
 title: "Nether Masterwork"
 description: "How Lavaborn works, which Nether adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T12:41:59.114Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Swim through lava as you would through water. You can see through it and it cann
 Open [Nether](/adapt/24-skill-nether) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Lavaborn for free. This permanently closes [mutations involving Nether](/adapt/mutation-abilities/nether).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Nether, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/nether.bbe7392daf97-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Nether, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/nether.afb20b58c3e7-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,11 +30,20 @@ Each mastery costs **20 Nether knowledge**. Its learned members share one power 
 
 ### Fireproof
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Fireproof" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/nether/fireproof.db609be90b4a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fireproof" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/nether/fireproof.b5197a313537-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Ghast Ward fireballs leave no fire and 50% of the knockback.
 
 **Shared slot** · Fire Resistance, Ashwalker, Ghast Ward, Lava Walker
 
 ### Witherbound
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Witherbound" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/nether/witherbound.f6c2b331bb25-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 A mob that dies while withered by you spreads Wither to mobs within 8 blocks.
 

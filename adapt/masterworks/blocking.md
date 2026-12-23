@@ -2,7 +2,7 @@
 title: "Blocking Masterwork"
 description: "How Guard Chain works, which Blocking adaptations share power and what the capstone adds"
 published: true
-date: 2026-12-16T01:14:11.000Z
+date: 2026-12-23T09:00:15.865Z
 tags: "adapt, masterworks"
 editor: markdown
 dateCreated: 2026-12-16T01:14:11.000Z
@@ -21,7 +21,7 @@ Time a Perfect Guard to open three seconds of Riposte. During that window, Count
 Open [Blocking](/adapt/14-skill-blocking) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Guard Chain for free. This permanently closes [mutations involving Blocking](/adapt/mutation-abilities/blocking).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Blocking, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/blocking.bf4b8094b9b2-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Blocking, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/blocking.271c4fd55748-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -30,11 +30,21 @@ Each mastery costs **20 Blocking knowledge**. Its learned members share one powe
 
 ### Armorer
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Armorer" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer.d3043375dff0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Armorer" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer.7707a9ee086e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 While you ride with your shield raised, your mount takes 45% less damage.
 
 **Shared slot** · Multi-Armor, Chains of Mephistopheles, Craftable Saddle, Craftable Horse Armor, Phalanx Crafter
 
 ### Turnabout
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Turnabout" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout.c7d38abd98bf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Turnabout" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout.6752fd752463-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Perfect Guard timing is 0.1 seconds easier and sends arrows back at the shooter.
 
@@ -42,11 +52,21 @@ Perfect Guard timing is 0.1 seconds easier and sends arrows back at the shooter.
 
 ### Shield Line
 
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shield Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line.fb39f1543405-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shield Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line.17e742c53670-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 Bastion Stance works while sneak-walking. Allies behind your shield also resist knockback.
 
 **Shared slot** · Bastion Stance, Shield Wall, Interpose
 
 ### Shieldsmith
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Shieldsmith" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith.a2f5eaa4b1df-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shieldsmith" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith.170d0b6a8e0f-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 A shield bash ends your shield's cooldown and gives Resistance for 3 seconds.
 

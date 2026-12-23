@@ -2,7 +2,7 @@
 title: "Skill - Ranged"
 description: "Ranged XP sources, adaptations, controls, and configuration"
 published: true
-date: 2026-12-16T02:10:41.075Z
+date: 2026-12-23T01:36:33.849Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -16,6 +16,12 @@ Ranged gains XP from firing arrows, spectral arrows, or tridents, from projectil
 Firing an arrow, spectral arrow, or trident pays flat XP and counts a shot. A projectile hit on a valid target pays XP from damage dealt plus distance traveled. Snowballs and fishing hooks do not count as hits. Shots and hits share one cooldown. Hits over 30 blocks count as longshots and use their own challenge chain. A kill counts when a bow or crossbow is in hand as the target dies. In addition, Ricochet Bolt pays per bounce, Fetch Shot pays per item, Floaters and Pinning Shot pay per proc, and Heartseeker pays per seeking shot and per hit.
 
 Base damage XP and its damage milestones use final damage after mitigation, capped at the target's remaining health. Each target supplies at most its maximum health in damage credit per skill over ten minutes; healing the target or reconnecting does not refresh that allowance. Self-hits, your own tamed pets, summoned minions, and grave mobs supply no base damage credit. A hit needs positive damage credit to earn distance XP or advance hit, damage, and longshot milestones.
+
+**Reaching level 15**
+
+<div class="adapt-demo">
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/ranged/level_up.a5baaf716536-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ## Player preferences
 
@@ -42,7 +48,7 @@ Projectile changes do not apply to Heartseeker seeking arrows. Those shots use t
 ### Force Shot (`ranged-force`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Force Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/force.c2a5cbb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Force Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/force.a5540a1cf406-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Force Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/force.c2a5cbb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -60,7 +66,7 @@ Launch speed is multiplied by `1 + (levelPercent * speedFactor)`. Each hit pays 
 ### Arrow Piercing (`ranged-piercing`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arrow Piercing" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/piercing.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arrow Piercing" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/piercing.7d98de104a70-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Arrow Piercing" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/piercing.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -76,7 +82,7 @@ Arrows gain pierce levels equal to the adaptation level, applied once at launch.
 ### Arrow Recovery (`ranged-recovery`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arrow Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/recovery.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arrow Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/recovery.c0c290021e2a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Arrow Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/recovery.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -94,8 +100,8 @@ Hit a living target for a chance to recover an arrow you spent. It goes into you
 ### Lunge Shot (`ranged-lunge-shot`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lunge Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lunge Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lunge Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot.c71ab68e3ced-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lunge Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot.88345d3c9fd8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 8 knowledge, then 3 per level
@@ -110,7 +116,7 @@ Firing an arrow or trident while airborne subtracts the look direction times `le
 ### Web Snare (`ranged-webshot`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Web Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/webshot.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Web Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/webshot.61852bb1f0ed-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Web Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/webshot.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -125,7 +131,7 @@ Learning it registers a recipe of eight cobwebs around a snowball. The throw pla
 ### Trajectory Sight (`ranged-trajectory-sight`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trajectory Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/trajectory_sight.bf8fe36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trajectory Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/trajectory_sight.906a5bd3b0ca-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trajectory Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/trajectory_sight.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -175,7 +181,7 @@ Drawing a bow, or sneaking with a bow, crossbow, trident, snowball, egg, ender p
 ### Floaters (`ranged-floaters`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Floaters" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/floaters.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Floaters" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/floaters.b007950fa154-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Floaters" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/floaters.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -197,7 +203,7 @@ A projectile hit can apply Levitation, using the level and owner stamped on that
 ### Pinning Shot (`ranged-pinning-shot`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pinning Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/pinning_shot.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pinning Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/pinning_shot.0cf9602e0c9c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pinning Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/pinning_shot.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -226,7 +232,7 @@ A hit can apply a hardcoded movement-speed modifier of `-min(1.0, 0.15 * (amplif
 ### Ricochet Bolt (`ranged-ricochet-bolt`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ricochet Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/ricochet_bolt.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ricochet Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/ricochet_bolt.72ac8762054b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ricochet Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/ricochet_bolt.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -266,7 +272,7 @@ A block hit bounces the projectile and adds speed and flat damage on the next hi
 ### Fetch Shot (`ranged-fetch-shot`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fetch Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/fetch_shot.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fetch Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/fetch_shot.9e9fd1e245af-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fetch Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/fetch_shot.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -287,7 +293,7 @@ A projectile impact moves nearby dropped items into the inventory. Fish hooks an
 ### Heavy Draw (`ranged-heavy-draw`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heavy Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heavy_draw.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Heavy Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heavy_draw.45a003110c92-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Heavy Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heavy_draw.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -308,7 +314,7 @@ Arrow, trident, snowball, and egg launches interpolate a speed penalty and a dam
 ### Heartseeker (`ranged-heartseeker`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heartseeker" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heartseeker.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Heartseeker" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heartseeker.dc6749a9216c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Heartseeker" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heartseeker.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

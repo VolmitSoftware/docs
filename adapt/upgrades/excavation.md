@@ -2,7 +2,7 @@
 title: "Upgrades - Excavation"
 description: "Excavation upgraded adaptations for mutated skills"
 published: true
-date: 2026-11-30T00:00:00.000Z
+date: 2026-12-22T16:00:31.550Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,8 +14,8 @@ These upgrades are available only after you mutate Excavation (see [Mutations](/
 ### Landshaper (`upgraded-excavation-landshaper`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Landshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Landshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Landshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper.039ed4abef40-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Landshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper.4d42062257c6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Tunneler, Burrow and Hasty Excavator
@@ -68,7 +68,7 @@ In each column, soft ground above the plane is dug, up to 3 blocks at level 1, 5
 ### Deep Sight (`upgraded-excavation-deep-sight`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight.5ec294426692-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deep Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -99,7 +99,7 @@ Breaking any block with a shovel or pickaxe scans the ground around it and outli
 ### Gravekeeper (`upgraded-excavation-gravekeeper`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gravekeeper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper.bea76e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gravekeeper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper.59a852356264-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Gravekeeper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

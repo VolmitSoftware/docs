@@ -2,7 +2,7 @@
 title: "Player Usage"
 description: "Open the Adapt menu and learn or remove adaptations"
 published: true
-date: 2026-12-16T01:16:09.579Z
+date: 2026-12-21T01:21:54.610Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -11,6 +11,24 @@ dateCreated: 2026-08-09T00:00:00.000Z
 Open the menu by clicking a side of the activator block, which is a bookshelf by default. You can also use `/adapt gui` with the `adapt.gui` permission.
 
 ## Open and navigate the menu
+
+**Client panel**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Client panel" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/native-panel.a33c61b90b1d-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Skill details**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skill details" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skill-page.b2866720795a-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Browsing skills**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Browsing skills" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skills-tour.526975b1d83c-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 The block click opens the menu when all of these conditions hold:
 
@@ -26,6 +44,24 @@ A skill appears after the player has XP, knowledge, or a learned adaptation in i
 The Skills menu shows your level, knowledge and power. Each menu has **Back**, **Previous** and **Next**; `guiBackButton` controls whether **Back** appears.
 
 ## Learn and unlearn adaptations
+
+**Unlearning and refunds**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Unlearning and refunds" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unlearn-refund.11e8d1362bec-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Buying an upgrade**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Buying an upgrade" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn-upgrade.e563f64bcea1-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Learning an adaptation**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Learning an adaptation" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn.144f57400931-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 Buying levels charges knowledge for each level between your current and selected levels. Learning a new adaptation needs one free power unless another member of a mastery you own already holds the slot. Further levels use no extra power. Vault currency also applies when `learningEconomy.enabled` is true. Pick a level above yours to learn up to it, or a level you own to unlearn back down. The first purchase of a `permanent` adaptation asks you to confirm.
 
@@ -44,6 +80,36 @@ Turn the pages to buy masteries for 20 knowledge each. Each one lets its learned
 [Watch all 24 Masterwork walkthroughs](/adapt/masterworks) or [compare Masterwork and Mutation](/adapt/02-concepts#masterwork). Use `/adapt masterwork` to list your skills and their status. Specifying a skill with `/adapt masterwork skill=<skill>` makes the choice directly. Both commands need `adapt.masterwork`, which players have by default.
 
 ## Personal settings
+
+**Changing preferences**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Changing preferences" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/preferences.28417921f8ce-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Insight HUD**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Insight HUD" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/insight-hud.b615a91e52e2-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**XP tracker and notifications**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of XP tracker and notifications" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-xp-tracker-toast.5f82f0e86ef6-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Ability resources**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ability resources" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-ability-resources.72ede238b0f1-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Editing the HUD**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Editing the HUD" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-editor.3ec2167cc6a7-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 When the server permits personal settings, every adaptation has an enable switch and any additional personal controls along the bottom of its level screen. Each skill screen also has a master switch that suppresses your adaptations in that skill while preserving their individual choices. The skill pages list input modes, filters, personal limits, and other supported controls. When `playerSettingsEnabled` is `false`, these controls and resets are hidden and server defaults apply. You can still learn and unlearn under the normal rules.
 

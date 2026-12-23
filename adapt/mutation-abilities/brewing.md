@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Brewing"
 description: "The abilities of every mutation Brewing leads"
 published: true
-date: 2026-12-16T02:10:41.075Z
+date: 2026-12-23T15:37:27.255Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -18,6 +18,27 @@ Each ability's settings are in `adaptations/adapt/mutated/brewing/adapt/<partner
 Brewing leading Agility makes the **Fleet Alchemist**. [Swap lead to Agility](/adapt/mutation-abilities/agility#brewing)
 
 [← Previous](/adapt/mutation-abilities/blocking#unarmed "Iron-Fisted Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#architect "Stonewrought Alchemist")
+
+**Quicksilver**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quicksilver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/1-quicksilver.25656f524b63-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quicksilver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/1-quicksilver.ac6cd2da1873-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Hit and Run**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Hit and Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/3-hit-and-run.67a40061a24f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hit and Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/3-hit-and-run.04054734a5f3-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Blast Vault**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blast Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/2-blast-vault.db0a2bc4b9c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blast Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/2-blast-vault.af06771cbbc4-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Fleetfoot Draught
 
@@ -75,6 +96,27 @@ Brewing leading Architect makes the **Stonewrought Alchemist**. [Swap lead to Ar
 
 [← Previous](/adapt/mutation-abilities/brewing#agility "Fleet Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#axes "Cleaving Alchemist")
 
+**Glasswork Flask**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Glasswork Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/2-glasswork-flask.4c96ca98e839-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Glasswork Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/2-glasswork-flask.d3d4b8a83772-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Mortar Flask**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mortar Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/1-mortar-flask.65999e146869-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mortar Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/1-mortar-flask.60be4a65bbea-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Tonic Spire**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tonic Spire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/3-tonic-spire.90c7c15032a3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tonic Spire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/3-tonic-spire.6b6081174429-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Seeping Splash
 
 <div class="adapt-demo">
@@ -131,10 +173,25 @@ Brewing leading Axes makes the **Cleaving Alchemist**. [Swap lead to Axes](/adap
 
 [← Previous](/adapt/mutation-abilities/brewing#architect "Stonewrought Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#blocking "Shielded Alchemist")
 
+**Rending Mist**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rending Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/3-rending-mist.17080a3ed9f5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rending Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/3-rending-mist.f8ca7d6747ac-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Grove Tonic**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Grove Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/2-grove-tonic.971de9cafda1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grove Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/2-grove-tonic.f44ccdd2b2c7-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Splitting Draught
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Splitting Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/1-splitting-draught.b4c7ec023ab2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Splitting Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/1-splitting-draught.7c8108818eca-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splitting Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/1-splitting-draught.5f3ef7f2d72c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -188,6 +245,27 @@ Brewing leading Blocking makes the **Shielded Alchemist**. [Swap lead to Blockin
 
 [← Previous](/adapt/mutation-abilities/brewing#axes "Cleaving Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#chronos "Timeless Alchemist")
 
+**Bash Flask**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bash Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/1-bash-flask.4f2ac3095c7a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bash Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/1-bash-flask.5e6db239aed4-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Guard Draught**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Guard Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/3-guard-draught.c7b0976dbe1a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Guard Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/3-guard-draught.e3fa113c20d4-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Bulwark Cloud**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bulwark Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/2-bulwark-cloud.8faf5f3b668f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bulwark Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/2-bulwark-cloud.78942fae0d97-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Coated Rim
 
 <div class="adapt-demo">
@@ -239,6 +317,20 @@ Brewing leading Chronos makes the **Timeless Alchemist**. [Swap lead to Chronos]
 
 [← Previous](/adapt/mutation-abilities/brewing#blocking "Shielded Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#crafting "Forged Alchemist")
 
+**Stopwatch Flask**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stopwatch Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/3-stopwatch-flask.f8fcf38be92b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stopwatch Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/3-stopwatch-flask.cc168a6c84d8-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Mended Hour**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mended Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/1-mended-hour.5e69501dfd13-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mended Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/1-mended-hour.6f1e2eb1144b-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Cellar Aging
 
 <div class="adapt-demo">
@@ -259,7 +351,8 @@ Passive: finished potions left in a brewing stand you placed keep aging, gaining
 ### Echo Splash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Echo Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/2-echo-splash.1290861e19ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Echo Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/2-echo-splash.99b1abd5f267-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Echo Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/2-echo-splash.c3f5d4e49dcf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -292,6 +385,26 @@ Passive: when Second Chance saves you from a killing hit, the first potion you b
 Brewing leading Crafting makes the **Forged Alchemist**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#brewing)
 
 [← Previous](/adapt/mutation-abilities/brewing#chronos "Timeless Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#discovery "Wayfaring Alchemist")
+
+**Infused Gear**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Infused Gear" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/1-infused-gear.3985416c7037-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Infused Gear" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/1-infused-gear.4f36e25bf126-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Mosaic Flask**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mosaic Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/3-mosaic-flask.1ae7b3f3cbca-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mosaic Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/3-mosaic-flask.4cde8f1df29c-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Compact Vials**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Compact Vials" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/2-compact-vials.e48ee7830ada-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Batch Brewing
 
@@ -344,10 +457,22 @@ Brewing leading Discovery makes the **Wayfaring Alchemist**. [Swap lead to Disco
 
 [← Previous](/adapt/mutation-abilities/brewing#crafting "Forged Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#enchanting "Runic Alchemist")
 
+**Laid Bare**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Laid Bare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-discovery/2-laid-bare.bed74e1e6621-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Specimen Jar**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Specimen Jar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-discovery/3-specimen-jar.ba8086f14e5d-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Seer's Draught
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seer's Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-discovery/1-seers-draught.f030c361c6bf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seer's Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-discovery/1-seers-draught.104d783b0f50-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -397,10 +522,24 @@ Brewing leading Enchanting makes the **Runic Alchemist**. [Swap lead to Enchanti
 
 [← Previous](/adapt/mutation-abilities/brewing#discovery "Wayfaring Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#excavation "Earthen Alchemist")
 
+**Brimming Runes**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brimming Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/2-brimming-runes.60f2dd951c7d-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Charmed Flask**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Charmed Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/3-charmed-flask.ecc8d6764875-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Charmed Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/3-charmed-flask.e26f42bda84c-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Enchanted Vials
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Enchanted Vials" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/1-enchanted-vials.c4abbf80a6de-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Enchanted Vials" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/1-enchanted-vials.78ac365d168f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Enchanted Vials" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/1-enchanted-vials.edcb89e8b84a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -449,6 +588,27 @@ Throw a splash potion you brewed that carries Healing or Regeneration onto items
 Brewing leading Excavation makes the **Earthen Alchemist**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#brewing)
 
 [← Previous](/adapt/mutation-abilities/brewing#enchanting "Runic Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#golemancy "Clockwork Alchemist")
+
+**Sapper's Flask**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sapper&#x27;s Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/2-sappers-flask.c851dd2d7ef5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sapper&#x27;s Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/2-sappers-flask.7a4b9b28d933-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Quickmud**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quickmud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/1-quickmud.0017544b69db-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quickmud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/1-quickmud.944d448a3d20-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Mudslinger**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mudslinger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/3-mudslinger.9edf9ce6ba3e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mudslinger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/3-mudslinger.62cdd4a6c451-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Soaked Ground
 
@@ -506,6 +666,27 @@ Brewing leading Golemancy makes the **Clockwork Alchemist**. [Swap lead to Golem
 
 [← Previous](/adapt/mutation-abilities/brewing#excavation "Earthen Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#herbalism "Verdant Alchemist")
 
+**Quickened Frames**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quickened Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/1-quickened-frames.f5c2dd3078dd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quickened Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/1-quickened-frames.4650f881ed88-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Siege Flask**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Siege Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/3-siege-flask.7a717f36d265-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Siege Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/3-siege-flask.37248a8422c6-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Flask Bearer**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Flask Bearer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/2-flask-bearer.9a9190fbf0e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Flask Bearer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/2-flask-bearer.576507376a9a-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Tonic Golem
 
 <div class="adapt-demo">
@@ -558,6 +739,20 @@ Brewing leading Herbalism makes the **Verdant Alchemist**. [Swap lead to Herbali
 
 [← Previous](/adapt/mutation-abilities/brewing#golemancy "Clockwork Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#hunter "Feral Alchemist")
 
+**Reaping Splash**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Reaping Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/3-reaping-splash.8e5d743bc3e9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaping Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/3-reaping-splash.110a6c6bff8d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Strangling Ivy**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Strangling Ivy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/1-strangling-ivy.7e8c430a8908-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Strangling Ivy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/1-strangling-ivy.420a06b5d9fc-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Wild Ingredients
 
 <div class="adapt-demo">
@@ -577,7 +772,8 @@ Brew flower potions that bottle the effect each small flower gives in suspicious
 ### Tonic Rain
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tonic Rain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/2-tonic-rain.e827721654fa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tonic Rain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/2-tonic-rain.b5f268ab8735-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tonic Rain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/2-tonic-rain.88efd0091a9e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -610,6 +806,27 @@ Right-click a brewing stand you placed with bone meal to fuel it in place of bla
 Brewing leading Hunter makes the **Feral Alchemist**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#brewing)
 
 [← Previous](/adapt/mutation-abilities/brewing#herbalism "Verdant Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#kinetics "Kinetic Alchemist")
+
+**Adrenal Brew**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Adrenal Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-adrenal-brew.34d804972d20-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Adrenal Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-adrenal-brew.4ee1c6b087f1-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Homing Draught**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Homing Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/1-homing-draught.b0f7288b58be-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Homing Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/1-homing-draught.d3ec9b49a95a-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Lure Cloud**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Lure Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/2-lure-cloud.a64d080df61f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lure Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/2-lure-cloud.a606c1ed6cc8-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Scent Brew
 
@@ -670,7 +887,7 @@ Brewing leading Kinetics makes the **Kinetic Alchemist**. [Swap lead to Kinetics
 ### Concussion Flask
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Concussion Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-kinetics/1-concussion-flask.7cfd3ff5777c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Concussion Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-kinetics/1-concussion-flask.b34b53528751-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -687,7 +904,8 @@ Passive: any splash potion you throw also bursts where it lands, throwing every 
 ### Springing Mist
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Springing Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-kinetics/2-springing-mist.cb9087eae71b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Springing Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-kinetics/2-springing-mist.38029fdc5df6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Springing Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-kinetics/2-springing-mist.7d6ca5b1160d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -703,7 +921,7 @@ Passive: you and your teammates take no fall damage landing inside a lingering p
 ### Weighted Draught
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Weighted Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-kinetics/3-weighted-draught.4a91c09159af-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Weighted Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-kinetics/3-weighted-draught.323ea65c2a9e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -725,7 +943,7 @@ Brewing leading Nether makes the **Infernal Alchemist**. [Swap lead to Nether](/
 ### Soulfire Distillery
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soulfire Distillery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-nether/1-soulfire-distillery.b6fa101fb2aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soulfire Distillery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-nether/1-soulfire-distillery.599390d7c213-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 45 s.
@@ -742,7 +960,7 @@ Passive: when a brew finishes in a brewing stand you placed over soul fire, a li
 ### Fungal Base
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fungal Base" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-nether/2-fungal-base.bce2dcca874a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fungal Base" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-nether/2-fungal-base.e738af4c24f7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -758,7 +976,8 @@ Brew a fungal awkward potion that carries Fire Resistance or Slow Falling for a 
 ### Quenching Draught
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quenching Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-nether/3-quenching-draught.cd279605d611-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quenching Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-nether/3-quenching-draught.39ada84540e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quenching Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-nether/3-quenching-draught.1de45019b49f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -780,7 +999,7 @@ Brewing leading Pickaxes makes the **Deep Alchemist**. [Swap lead to Pickaxes](/
 ### Prospector's Draught
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Prospector's Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/1-prospectors-draught.2e0abefa19c3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Prospector's Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/1-prospectors-draught.8eb92e4fb6b3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -797,7 +1016,7 @@ Drink a potion you brewed to start scanning for ores around you, repeated every 
 ### Acid Flask
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Acid Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/2-acid-flask.d10a04f2fe5c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Acid Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/2-acid-flask.212da896d23b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -812,7 +1031,8 @@ Throw a harmful splash potion you brewed at stone, deepslate or ore while a pick
 ### Mineral Brew
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Mineral Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/3-mineral-brew.73f6bb6e75ec-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mineral Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/3-mineral-brew.08b1b17dff4a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mineral Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/3-mineral-brew.9290ffb01cd4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -833,7 +1053,7 @@ Brewing leading Ranged makes the **Far-Sighted Alchemist**. [Swap lead to Ranged
 ### Stand Fletching
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stand Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/1-stand-fletching.c60172ef7e49-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stand Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/1-stand-fletching.44f4716fa30c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -849,7 +1069,8 @@ Sneak and right-click a brewing stand you placed while holding plain arrows. A f
 ### Eagle Draught
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Eagle Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/2-eagle-draught.ea49f2f112d4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Eagle Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/2-eagle-draught.65581aedebfa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Eagle Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/2-eagle-draught.c53210d805c4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -866,7 +1087,8 @@ Brew an Eagle Draught and drink it. While it lasts, a ring marks where each arro
 ### Tipped Recovery
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tipped Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/3-tipped-recovery.ebdf25a961c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tipped Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/3-tipped-recovery.770e6cd48ca5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tipped Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/3-tipped-recovery.4f52d8ee2bf8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -887,7 +1109,8 @@ Brewing leading Rift makes the **Rifted Alchemist**. [Swap lead to Rift](/adapt/
 ### Bottled Blink
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-rift/1-bottled-blink.91241ebe0d99-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bottled Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-rift/1-bottled-blink.d5259ac8f60c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bottled Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-rift/1-bottled-blink.0563f8cbdb33-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -904,7 +1127,7 @@ Brew a Rift Potion. Drink it to blink forward where you look to a safe spot near
 ### Brewed Delivery
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brewed Delivery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-rift/2-brewed-delivery.bc9e32d0e0bb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brewed Delivery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-rift/2-brewed-delivery.bcad59dad5ab-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -919,7 +1142,8 @@ Passive: when a brew finishes in a brewing stand you placed while you are online
 ### Steady Rift
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Steady Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-rift/3-steady-rift.a49a4d193ad8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Steady Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-rift/3-steady-rift.f356c2d508c9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steady Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-rift/3-steady-rift.5727dd3a133e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -941,7 +1165,7 @@ Brewing leading Seaborne makes the **Tidal Alchemist**. [Swap lead to Seaborne](
 ### Cold Steep
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cold Steep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/1-cold-steep.300f7818a477-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cold Steep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/1-cold-steep.5fcbb9b9e11e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -957,7 +1181,8 @@ Passive: brewing stands you placed that touch water brew faster. Their potions l
 ### Kelp Tincture
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Kelp Tincture" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/2-kelp-tincture.b0e40e45a8c9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kelp Tincture" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/2-kelp-tincture.0237cf40d831-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kelp Tincture" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/2-kelp-tincture.358be371601a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -973,7 +1198,8 @@ Brew a Brine Draught or a Tide Draught. A Brine Draught makes you regenerate hea
 ### Ink Bottle
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ink Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/3-ink-bottle.209723b15e37-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ink Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/3-ink-bottle.72cfd172dd25-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ink Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/3-ink-bottle.f6786df17397-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -996,6 +1222,7 @@ Brewing leading Stealth makes the **Silent Alchemist**. [Swap lead to Stealth](/
 ### Veil Cloud
 
 <div class="adapt-demo">
+<video aria-label="First-person demonstration of Veil Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-stealth/1-veil-cloud.1e7e11b2d112-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Veil Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-stealth/1-veil-cloud.b887436bcb51-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1012,7 +1239,8 @@ Throw a lingering potion and, for a while after it lands, you and your teammates
 ### Vanishing Draught
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Vanishing Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-stealth/2-vanishing-draught.278577e5ea97-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Vanishing Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-stealth/2-vanishing-draught.264f7e07968c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Vanishing Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-stealth/2-vanishing-draught.b7f4334f6068-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 40 s, 30 s, 20 s at levels 1, 2 and 3.
@@ -1027,7 +1255,7 @@ Drink an Invisibility potion you brewed while sneaking to leave a decoy where yo
 ### Shaded Brew
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shaded Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-stealth/3-shaded-brew.fae1a4a7a75d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shaded Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-stealth/3-shaded-brew.6e9aeab204d9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1049,7 +1277,7 @@ Brewing leading Swords makes the **Bladed Alchemist**. [Swap lead to Swords](/ad
 ### Cutting Splash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cutting Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-swords/1-cutting-splash.7862fd6c6742-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cutting Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-swords/1-cutting-splash.b8dfb70c1829-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1068,7 +1296,7 @@ Throw a harmful splash potion you brewed: every target it hits bleeds (takes dam
 ### Whetstone Oil
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Whetstone Oil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-swords/2-whetstone-oil.18f010bf1ae4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Whetstone Oil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-swords/2-whetstone-oil.b398d0d8d8b6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1084,7 +1312,8 @@ Brew Whetstone Oil and drink it with a sword in your main hand. For a few minute
 ### Kill Draught
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Kill Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-swords/3-kill-draught.6e88f8c7431a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kill Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-swords/3-kill-draught.8da38e3b56fd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kill Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-swords/3-kill-draught.890b8a4d701e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1106,7 +1335,8 @@ Brewing leading Taming makes the **Wild Alchemist**. [Swap lead to Taming](/adap
 ### Pet Tonic
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pet Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/1-pet-tonic.7f579b938c03-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pet Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/1-pet-tonic.c1ddcda9d5c8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pet Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/1-pet-tonic.d8eba6da3293-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1121,7 +1351,7 @@ Passive: splash and lingering potions you brewed never hurt your own pets, and t
 ### Shared Bottle
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/2-shared-bottle.30c0c4f4b4de-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/2-shared-bottle.23c09334ba34-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1138,7 +1368,8 @@ Drink a potion you brewed that has only helpful effects to give the same effects
 ### Saving Draught
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Saving Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/3-saving-draught.cfe727920ca4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Saving Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/3-saving-draught.62274119be49-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Saving Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/3-saving-draught.b00f5f219ee4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1160,7 +1391,7 @@ Brewing leading TragOul makes the **Sanguine Alchemist**. [Swap lead to TragOul]
 ### Sanguine Distill
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sanguine Distill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/1-sanguine-distill.945af896d369-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sanguine Distill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/1-sanguine-distill.bee17f807fac-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1178,7 +1409,8 @@ Passive: picking up a blood globe (dropped by Bone Harvest kills) stores a blood
 ### Life Tincture
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Life Tincture" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/2-life-tincture.c339423f682d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Life Tincture" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/2-life-tincture.f7f86951bd8f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Life Tincture" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/2-life-tincture.7585ab31eaf4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 min.
@@ -1193,7 +1425,8 @@ Drink a Health Boost potion you brewed while Deathless's death save (the one tha
 ### Pact Vintage
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pact Vintage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/3-pact-vintage.ac2072345240-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pact Vintage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/3-pact-vintage.30b6a69fd750-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pact Vintage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/3-pact-vintage.970e54a5ff4e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1214,7 +1447,8 @@ Brewing leading Unarmed makes the **Iron-Fisted Alchemist**. [Swap lead to Unarm
 ### Knuckle Tonic
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Knuckle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-unarmed/1-knuckle-tonic.870996b20b74-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Knuckle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-unarmed/1-knuckle-tonic.997f6ef2369c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Knuckle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-unarmed/1-knuckle-tonic.19f2f3b53a80-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1230,7 +1464,8 @@ Drink a potion you brewed to coat your fists. Your next few hits with an empty m
 ### Brawler's Draught
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brawler's Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-unarmed/2-brawlers-draught.59e1ffafd07f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brawler's Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-unarmed/2-brawlers-draught.296f1d67d51e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brawler&#x27;s Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-unarmed/2-brawlers-draught.f6e4ebed5170-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1246,7 +1481,7 @@ Brew a Brawler's Draught and drink it. For a few minutes your hits with an empty
 ### Bare Tonic
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bare Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-unarmed/3-bare-tonic.1595edb74d1e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bare Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-unarmed/3-bare-tonic.4cf9821ad5f2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

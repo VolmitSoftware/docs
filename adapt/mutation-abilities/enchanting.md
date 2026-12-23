@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Enchanting"
 description: "The abilities of every mutation Enchanting leads"
 published: true
-date: 2026-12-16T02:10:41.075Z
+date: 2026-12-23T15:38:49.297Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -18,6 +18,27 @@ Each ability's settings are in `adaptations/adapt/mutated/enchanting/adapt/<part
 Enchanting leading Agility makes the **Fleet Runesmith**. [Swap lead to Agility](/adapt/mutation-abilities/agility#enchanting)
 
 [← Previous](/adapt/mutation-abilities/discovery#unarmed "Iron-Fisted Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#architect "Stonewrought Runesmith")
+
+**Blur Ward**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Blur Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/3-blur-ward.189ad0239360-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blur Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/3-blur-ward.87da610b2627-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Windcut**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Windcut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/1-windcut.f52d61baf0b7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Windcut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/1-windcut.c1b797ee37c4-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Updraft Edge**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Updraft Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/2-updraft-edge.99f2486831d3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Updraft Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/2-updraft-edge.d097bd986454-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Sprinter's Offer
 
@@ -77,10 +98,24 @@ Enchanting leading Architect makes the **Stonewrought Runesmith**. [Swap lead to
 
 [← Previous](/adapt/mutation-abilities/enchanting#agility "Fleet Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#axes "Cleaving Runesmith")
 
+**Wide Script**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Wide Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/2-wide-script.2d12d83de95a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wide Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/2-wide-script.856bd526f53e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Silken Erasure**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Silken Erasure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/3-silken-erasure.35fc617d2787-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Warded Masonry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Warded Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/1-warded-masonry.4286e761f5de-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Warded Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/1-warded-masonry.16336ccb5da2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Warded Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/1-warded-masonry.6a28fd3fc0bb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -131,6 +166,27 @@ Right-click an Elevator block while holding an enchanted book to use up the book
 Enchanting leading Axes makes the **Cleaving Runesmith**. [Swap lead to Axes](/adapt/mutation-abilities/axes#enchanting)
 
 [← Previous](/adapt/mutation-abilities/enchanting#architect "Stonewrought Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#blocking "Shielded Runesmith")
+
+**Sunder Rune**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sunder Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/1-sunder-rune.307b289bcf31-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sunder Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/1-sunder-rune.074ecc558dfb-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Ring Count**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ring Count" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/3-ring-count.6bfa6590f633-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ring Count" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/3-ring-count.21ef613102ef-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Runic Hurl**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Runic Hurl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/2-runic-hurl.3e96de7c2daa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Runic Hurl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/2-runic-hurl.a548c90202e5-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Heartwood Tome
 
@@ -184,10 +240,25 @@ Enchanting leading Blocking makes the **Shielded Runesmith**. [Swap lead to Bloc
 
 [← Previous](/adapt/mutation-abilities/enchanting#axes "Cleaving Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#brewing "Distilled Runesmith")
 
+**Spellguard**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spellguard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/2-spellguard.df779149373f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spellguard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/2-spellguard.412fd4fa5b34-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Sigil Circle**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sigil Circle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/3-sigil-circle.6843c456db91-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sigil Circle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/3-sigil-circle.8084dde74fc9-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Rune Shield
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rune Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/1-rune-shield.51a3091767ed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rune Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/1-rune-shield.6d0697f0b236-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rune Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/1-rune-shield.d211f3aafa6d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -243,6 +314,27 @@ Enchanting leading Brewing makes the **Distilled Runesmith**. [Swap lead to Brew
 
 [← Previous](/adapt/mutation-abilities/enchanting#blocking "Shielded Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#chronos "Timeless Runesmith")
 
+**Coated Steel**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Coated Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/2-coated-steel.6fd7989f2ef2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Coated Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/2-coated-steel.3681cb389760-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Ascendant Draught**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ascendant Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/1-ascendant-draught.98b8111d1e4b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ascendant Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/1-ascendant-draught.9b5cd6bc9780-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Runed Splash**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Runed Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/3-runed-splash.b13dffc6ac6f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Runed Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/3-runed-splash.9db0971c5067-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Steeped Enchant
 
 <div class="adapt-demo">
@@ -296,6 +388,26 @@ Passive: a mob you kill while it has potion effects drops extra experience for e
 Enchanting leading Chronos makes the **Timeless Runesmith**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#enchanting)
 
 [← Previous](/adapt/mutation-abilities/enchanting#brewing "Distilled Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#crafting "Forged Runesmith")
+
+**Stasis Script**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stasis Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/1-stasis-script.812a12769056-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stasis Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/1-stasis-script.dda2524e9cdb-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Replayed Runes**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Replayed Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/2-replayed-runes.ed6b011f5793-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Replayed Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/2-replayed-runes.14628ba4df39-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Quickened Edge**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Quickened Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/3-quickened-edge.d36fc2ef26c4-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Aged Tomes
 
@@ -354,7 +466,7 @@ Enchanting leading Crafting makes the **Forged Runesmith**. [Swap lead to Crafti
 ### Runed Reforge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Runed Reforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/1-runed-reforge.571ff8047103-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Runed Reforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/1-runed-reforge.bea541576b26-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -370,7 +482,7 @@ Craft the Runed Book, hold it in your main hand with masterwork gear from Grand 
 ### Masterwork Offers
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Masterwork Offers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/2-masterwork-offers.5ab48765d491-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Masterwork Offers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/2-masterwork-offers.d6d14b5953d7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -385,7 +497,7 @@ Passive: when you enchant gear that has a masterwork bonus (rolled by Grand Arti
 ### Donor Salvage
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Donor Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/3-donor-salvage.c4a66476d97e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Donor Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/3-donor-salvage.2600daba669a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -406,7 +518,7 @@ Enchanting leading Discovery makes the **Wayfaring Runesmith**. [Swap lead to Di
 ### Ruin Table
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ruin Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/1-ruin-table.73bb51cbf8f4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ruin Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/1-ruin-table.1e0d98c295ce-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -422,7 +534,7 @@ Passive: an enchanting table near an ancient city, bastion remnant, igloo or str
 ### Relic Grind
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Relic Grind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/2-relic-grind.b2035c5e9a7d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Relic Grind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/2-relic-grind.31d7b06706e8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -438,7 +550,7 @@ Passive: enchanted gear in a structure chest whose loot you open first is marked
 ### Seeking Tome
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seeking Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/3-seeking-tome.8ed624332883-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seeking Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/3-seeking-tome.63ce46ba3e79-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -460,7 +572,8 @@ Enchanting leading Excavation makes the **Earthen Runesmith**. [Swap lead to Exc
 ### Haunted Graves
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Haunted Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/1-haunted-graves.c78d51689618-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Haunted Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/1-haunted-graves.8889f1a3c363-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Haunted Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/1-haunted-graves.2e9d19f7d08a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -480,7 +593,7 @@ Passive: digging dirt, grass, podzol or similar soil with a shovel can open a gr
 ### Omni Binding
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Omni Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/2-omni-binding.2d8a417bded8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Omni Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/2-omni-binding.294719255fa9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -495,7 +608,7 @@ Pick up an enchanted book and click it onto your omni-tool (several tools merged
 ### Earthen Reroll
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Earthen Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/3-earthen-reroll.cba87f94a584-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Earthen Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/3-earthen-reroll.8c44c4c73f4c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -514,10 +627,25 @@ Enchanting leading Golemancy makes the **Clockwork Runesmith**. [Swap lead to Go
 
 [← Previous](/adapt/mutation-abilities/enchanting#excavation "Earthen Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#herbalism "Verdant Runesmith")
 
+**Golem Tooling**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Golem Tooling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/2-golem-tooling.1abfe11722a9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Tooling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/2-golem-tooling.57bab8517bbf-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Rune Link**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rune Link" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/3-rune-link.97f7f0d2da41-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rune Link" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/3-rune-link.043eaa458f56-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Golem Inscription
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Inscription" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/1-golem-inscription.495c53b26a59-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Inscription" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/1-golem-inscription.5786a5d84c6e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Inscription" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/1-golem-inscription.4c1e25a8b39e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -576,7 +704,7 @@ Enchanting leading Herbalism makes the **Verdant Runesmith**. [Swap lead to Herb
 ### Verdant Table
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Verdant Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/1-verdant-table.739a4aec8ea9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Verdant Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/1-verdant-table.879752153c6e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -593,7 +721,7 @@ Passive: flowers, azaleas and spore blossoms close to an enchanting table you us
 ### Fortune Seeds
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fortune Seeds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/2-fortune-seeds.92df70185077-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fortune Seeds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/2-fortune-seeds.d43fb301d466-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -609,7 +737,8 @@ Pick up a book with Fortune and click it onto a stack of seeds, carrots, potatoe
 ### Rooted Runes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rooted Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/3-rooted-runes.1dea1eddecbc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rooted Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/3-rooted-runes.9fe3259e194c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rooted Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/3-rooted-runes.3f6e11179748-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -632,7 +761,7 @@ Enchanting leading Hunter makes the **Feral Runesmith**. [Swap lead to Hunter](/
 ### Bane of the Trophy
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bane of the Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/1-bane-of-the-trophy.8d69fad1509d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bane of the Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/1-bane-of-the-trophy.99aff4656b74-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -647,7 +776,7 @@ Enchant a melee weapon at an enchanting table while holding a zombie, skeleton, 
 ### Trophy Reroll
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/2-trophy-reroll.a0c45b7dbb4d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trophy Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/2-trophy-reroll.6868a9c57229-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -663,7 +792,8 @@ Sneak and right-click an enchanting table to roll it new offers, paid with mob d
 ### Siphon Focus
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Siphon Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/3-siphon-focus.cbb842de31f0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Siphon Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/3-siphon-focus.1d5e90392138-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Siphon Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/3-siphon-focus.8c38cd8f2f17-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -683,10 +813,25 @@ Enchanting leading Kinetics makes the **Kinetic Runesmith**. [Swap lead to Kinet
 
 [← Previous](/adapt/mutation-abilities/enchanting#hunter "Feral Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#nether "Infernal Runesmith")
 
+**Gravity Well**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Gravity Well" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/2-gravity-well.290bfc1b7222-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gravity Well" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/2-gravity-well.810a7374ac09-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Joust**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Joust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/3-joust.ec8b32efa62c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Joust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/3-joust.499fa1891a00-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
 ### Weighted Books
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Weighted Books" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/1-weighted-books.98588a8190eb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Weighted Books" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/1-weighted-books.d1da7c01a67f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Weighted Books" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/1-weighted-books.6493b3bdad4a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -741,7 +886,7 @@ Enchanting leading Nether makes the **Infernal Runesmith**. [Swap lead to Nether
 ### Blackstone Library
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blackstone Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/1-blackstone-library.5bda589c0099-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blackstone Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/1-blackstone-library.b12a5f311fc9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -760,7 +905,8 @@ Passive: nether bricks and blackstone close to an enchanting table you use count
 ### Fireproof Bond
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fireproof Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/2-fireproof-bond.3156f6e177cf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fireproof Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/2-fireproof-bond.8cbb3a285773-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fireproof Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/2-fireproof-bond.e420eacb71dd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -776,7 +922,8 @@ Passive: when an item linked by Soulforged or Soul Link (sneak and right-click a
 ### Hellfire Study
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellfire Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/3-hellfire-study.31039fbb7319-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellfire Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/3-hellfire-study.1f7197017193-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellfire Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/3-hellfire-study.b4a993c3be07-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -798,7 +945,8 @@ Enchanting leading Pickaxes makes the **Deep Runesmith**. [Swap lead to Pickaxes
 ### Ore Fed Echo
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ore Fed Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/1-ore-fed-echo.8255e22fbef9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ore Fed Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/1-ore-fed-echo.c43b428bae35-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ore Fed Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/1-ore-fed-echo.b6250239a69c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -814,7 +962,8 @@ Passive: when you mine ore that drops experience while holding an enchanted book
 ### Salvaged Enchant
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Salvaged Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/2-salvaged-enchant.3887c051edec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Salvaged Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/2-salvaged-enchant.657fe4ec6856-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Salvaged Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/2-salvaged-enchant.307c46f257ca-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -829,7 +978,7 @@ Passive: when one of your enchanted pickaxes breaks from wear, it may leave one 
 ### Lapis Seam
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lapis Seam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/3-lapis-seam.e98f252e7382-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lapis Seam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/3-lapis-seam.770148bc284a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -851,7 +1000,7 @@ Enchanting leading Ranged makes the **Far-Sighted Runesmith**. [Swap lead to Ran
 ### Book Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Book Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/1-book-shot.7a3f4c374e8d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Book Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/1-book-shot.2d6b105115d4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -871,7 +1020,7 @@ Passive: while an enchanted book is in your off hand, your bow and crossbow shot
 ### Distant Mending
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Distant Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/2-distant-mending.4ab58076402b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Distant Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/2-distant-mending.b058afa361b9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -888,7 +1037,7 @@ Passive: when your shot kills a mob far from you while you hold a damaged bow or
 ### Orb Charged Draw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Orb Charged Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/3-orb-charged-draw.e4dba9fce03a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Orb Charged Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/3-orb-charged-draw.239a71c9cdaf-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -907,6 +1056,20 @@ Passive: when your shot kills a mob, its experience comes straight to you instea
 Enchanting leading Rift makes the **Rifted Runesmith**. [Swap lead to Rift](/adapt/mutation-abilities/rift#enchanting)
 
 [← Previous](/adapt/mutation-abilities/enchanting#ranged "Far-Sighted Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#seaborne "Tidal Runesmith")
+
+**Rift Rend**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Rift Rend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/1-rift-rend.6ee5117dbcc6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Rend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/1-rift-rend.b3af31816ccb-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+**Pearl Strike**
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pearl Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/3-pearl-strike.e193b44a5098-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pearl Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/3-pearl-strike.8d6abbc58e29-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
 
 ### Ender Shelf
 
@@ -928,6 +1091,7 @@ Passive: enchanted books stored in your ender chest count as bookshelves around 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Soulbound Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/2-soulbound-rift.0599228a7e33-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soulbound Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/2-soulbound-rift.9585ba1e3c93-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 30 min, 20 min, 15 min at levels 1, 2 and 3.
@@ -966,7 +1130,7 @@ Enchanting leading Seaborne makes the **Tidal Runesmith**. [Swap lead to Seaborn
 ### Drowned Library
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Drowned Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/1-drowned-library.f61633bb5eb7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Drowned Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/1-drowned-library.8692ee473097-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -984,7 +1148,8 @@ Passive: an enchanting table with water right above it counts nearby prismarine,
 ### Catch Echo
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Catch Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/2-catch-echo.f1f60e0ec8b0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Catch Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/2-catch-echo.44d7b68c7e1d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Catch Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/2-catch-echo.70002cef3a18-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1000,7 +1165,7 @@ Passive: when you reel in a catch while holding an enchanted book in your other 
 ### Tide Binding
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tide Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/3-tide-binding.293dc7e32bc7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tide Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/3-tide-binding.be5eaebdb932-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1023,7 +1188,7 @@ Enchanting leading Stealth makes the **Silent Runesmith**. [Swap lead to Stealth
 ### Shadow Rune
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shadow Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/1-shadow-rune.8bffdba87066-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shadow Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/1-shadow-rune.9f005c29c280-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1038,7 +1203,8 @@ Enchant leggings at an enchanting table while sneaking, and the top offer become
 ### Hidden Study
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hidden Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/2-hidden-study.3f163d04e4ab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hidden Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/2-hidden-study.67a2f1bc315d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hidden Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/2-hidden-study.b05c20917cc2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1054,7 +1220,8 @@ Passive: experience you collect while Umbral Form or Shadowmeld hides you (sneak
 ### Thorned Shadow
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Thorned Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/3-thorned-shadow.fa2b10ccd687-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thorned Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/3-thorned-shadow.71d5091619ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thorned Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/3-thorned-shadow.da6e21fc71ed-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1077,7 +1244,7 @@ Enchanting leading Swords makes the **Bladed Runesmith**. [Swap lead to Swords](
 ### Blood Ink
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/1-blood-ink.a604ae021b01-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/1-blood-ink.aa6d1228cc92-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1092,7 +1259,7 @@ Passive: when you kill a mob with a sword while holding an enchanted book in you
 ### Heirloom Ink
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heirloom Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/2-heirloom-ink.359afed28c9d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Heirloom Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/2-heirloom-ink.4f4560b670d2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1107,7 +1274,8 @@ Passive: anvil work on a sword that has banked damage from Heirloom Edge (a name
 ### Rune Reader
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rune Reader" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/3-rune-reader.131eaeeba45e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rune Reader" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/3-rune-reader.2c8106a85160-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rune Reader" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/3-rune-reader.ab4c0931d5a6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1131,7 +1299,7 @@ Enchanting leading Taming makes the **Wild Runesmith**. [Swap lead to Taming](/a
 ### Collar Binding
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Collar Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/1-collar-binding.f35b1b7fcaae-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Collar Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/1-collar-binding.cf6ca46af324-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1150,7 +1318,7 @@ Right-click your pet with an enchanted book in hand to bind the book's Protectio
 ### Library Cat
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Library Cat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/2-library-cat.71f641cd2e4c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Library Cat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/2-library-cat.48be7f972d6f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1166,7 +1334,8 @@ Passive: while a cat you tamed sits near an enchanting table you use, the table'
 ### Bred Knowledge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bred Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/3-bred-knowledge.32dc8253702a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bred Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/3-bred-knowledge.63bfd8ff9e53-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bred Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/3-bred-knowledge.02f79d5eb84e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1188,7 +1357,7 @@ Enchanting leading TragOul makes the **Sanguine Runesmith**. [Swap lead to TragO
 ### Blood Offer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Offer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/1-blood-offer.f1d08bd1399b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Offer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/1-blood-offer.d4d21fe9c7ce-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1205,7 +1374,8 @@ Passive: when you enchant at an enchanting table, the experience levels it takes
 ### Pained Echo
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pained Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/2-pained-echo.f7204d631c78-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pained Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/2-pained-echo.ac3362253481-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pained Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/2-pained-echo.ff1ae7f651a0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1221,7 +1391,8 @@ Passive: health that Crimson Tide or Will of Pain drains from a mob or player th
 ### Thorn Binding
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thorn Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/3-thorn-binding.5308da59e517-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thorn Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/3-thorn-binding.8c95a271d759-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thorn Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/3-thorn-binding.3b7469b97e3a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1243,7 +1414,8 @@ Enchanting leading Unarmed makes the **Iron-Fisted Runesmith**. [Swap lead to Un
 ### Knuckle Script
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Knuckle Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/1-knuckle-script.6089b7356269-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Knuckle Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/1-knuckle-script.306b1193b8a2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Knuckle Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/1-knuckle-script.d1b253f3ba62-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1259,7 +1431,8 @@ Sneak and right-click the air holding an enchanted book with Sharpness, Smite, F
 ### Thorny Knuckles
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thorny Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/2-thorny-knuckles.e7cd8559bba0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thorny Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/2-thorny-knuckles.92f4c95fd251-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thorny Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/2-thorny-knuckles.ac4c2d720147-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1275,7 +1448,8 @@ Passive: your bare-hand punches deal extra damage for each Thorns level on the a
 ### Hex Punch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hex Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/3-hex-punch.207377d3ff5e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hex Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/3-hex-punch.fa65d5c1597d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hex Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/3-hex-punch.414dffa0935b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

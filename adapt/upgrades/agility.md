@@ -2,7 +2,7 @@
 title: "Upgrades - Agility"
 description: "Agility upgraded adaptations for mutated skills"
 published: true
-date: 2026-12-15T05:59:00.000Z
+date: 2026-12-23T18:15:00.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -14,8 +14,8 @@ These upgrades are available only after you merge Agility into a mutated skill (
 ### Slipstream (`upgraded-agility-slipstream`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Slipstream" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream.bf8fe36-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Slipstream" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Slipstream" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream.d21ffbec6c3b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slipstream" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream.c766b49bab66-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Wind Up, Slipstream Slide and Marathoner
@@ -48,13 +48,21 @@ Personal controls: Slide control (Tap sneak/Hold sneak). With Hold sneak, releas
 | `carryGraceMillis` | `750` | Time after a slide ends during which the run still counts without sprinting, in milliseconds. |
 | `maximumSpeedBonusBase` | `0.4` | Highest extra movement speed a run can reach before level scaling, as a share of base speed. |
 | `maximumSpeedBonusPerLevel` | `0.2` | Highest extra movement speed added per level. |
+| `holdMinimumBonus` | `0.2` | Smallest run bonus, as a share of walking speed, that a hold keeps through a sprint stop. |
 | `featherfootLevelBase` | `1` | Featherfoot level at upgrade level 0; each upgrade level adds one. |
 
 ### Skyrunner (`upgraded-agility-skyrunner`)
 
+**Second jump**
+
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Second jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump.48790ba6f8a0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Second jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump.11fb70a1f9f1-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.f2bc50b27ad8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.2fa9f151162c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Wall Jump, Super Jump and Air Dash
@@ -95,8 +103,8 @@ Wall latching needs the gravity attribute and high jumps need the jump strength 
 ### Untouchable (`upgraded-agility-untouchable`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Untouchable" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable.3cfc1f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Untouchable" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Untouchable" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable.4a0ae09891c4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Untouchable" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable.bd97f5f477d5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Cat Reflexes, Roll Landing and Kip-Up
