@@ -2,7 +2,7 @@
 title: "Skill - Crafting"
 description: "Crafting XP sources, adaptations, recipes, and configuration"
 published: true
-date: 2026-12-23T02:58:21.619Z
+date: 2026-12-23T18:49:13.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -173,7 +173,7 @@ A completed shift-click craft pulls matching ingredients from the inventory and 
 
 Take the result of a recipe that uses at least three different materials for a chance to get one ingredient back. A shift-click batch gives Thrifty Hands one chance per click. Repeated slots of the same material count as one type. If the choice lands on a rare ingredient such as a smithing template or nether star, `rareRefundChance` decides whether you get it back. Otherwise you get a common ingredient if the recipe has one.
 
-Ingredient refunds apply only after you take the result. Each occupied recipe slot can pay one refund across all abilities. For example, if Clay Thrift returns the only clay ball in the recipe, Familiar Pattern can still return a different ingredient. A bucket of milk that leaves an empty bucket behind cannot also give you the milk back.
+Ingredient refunds apply only after you take the result. Each occupied recipe slot can pay one refund across all abilities. For example, if [Blood Set Craft](/adapt/mutation-abilities/crafting#blood-set-craft) returns the only diamond in the recipe, Thrifty Hands can still return a different ingredient. A bucket of milk that leaves an empty bucket behind cannot also give you the milk back.
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|

@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Crafting"
 description: "The abilities of every mutation Crafting leads"
 published: true
-date: 2026-12-23T15:47:28.131Z
+date: 2026-12-23T18:49:13.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,93 +19,82 @@ Crafting leading Agility makes the **Fleet Artisan**. [Swap lead to Agility](/ad
 
 [← Previous](/adapt/mutation-abilities/chronos#unarmed "Iron-Fisted Timekeeper") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#architect "Stonewrought Artisan")
 
-**Catwalk**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Catwalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/2-catwalk.d180a29a63c9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Catwalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/2-catwalk.23727e26c10a-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Cut for Motion**
+### Cut for Motion
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cut for Motion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/1-cut-for-motion.cda19f265af3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cut for Motion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/1-cut-for-motion.88fd4777525a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Wound Spring**
+First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3. Requires [Air Dash](/adapt/11-skill-agility#air-dash-agility-air-dash).
+
+A hit that lands just after you Air Dash, release a wall jump, vault or slide misses you, as long as you wear armor you crafted. Each dodge wears that armor a little.
+
+How to use: Air Dash, wall jump, vault or slide just before a hit lands.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillisByLevel` | `500, 600, 750` | Milliseconds after an Air Dash, wall jump, Vault or slide that a hit is dodged, at levels 1, 2 and 3. |
+| `wearByLevel` | `8, 6, 4` | Durability worn from your marked armor per dodge at levels 1, 2 and 3, taken from Masterwork bonus first. |
+| `dodgeableCauses` | `"ENTITY_ATTACK", "ENTITY_SWEEP_ATTACK", "PROJECTILE", "BLOCK_EXPLOSION", "ENTITY_EXPLOSION"` | Damage causes a dodge can cancel, by name. |
+| `slipBlocks` | `1` | Blocks the dodge slips you sideways. |
+| `awayShare` | `0.4` | Share of the slip that points away from the source rather than to the side. |
+| `contactReach` | `0.6` | Blocks toward the source where the missed hit is drawn. |
+| `contactHeight` | `1.1` | Height above the feet where the missed hit is drawn. |
+
+### Catwalk
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Catwalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/2-catwalk.d180a29a63c9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Catwalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/2-catwalk.23727e26c10a-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3, counted from when it ends. Requires [Air Dash](/adapt/11-skill-agility#air-dash-agility-air-dash).
+
+Air Dash over a drop while wearing boots you made and a walkway unrolls along your dash and on ahead while you sprint, climbing or falling with your look. Each block wears your boots a little and crumbles soon after you leave it.
+
+How to use: Air Dash over a drop, then keep sprinting.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `maxBlocksByLevel` | `12, 20, 28` | Most walkway blocks per dash at levels 1, 2 and 3. |
+| `minDrop` | `3` | Blocks the ground must lie below your feet, after a sprint jump's height, for a dash to start a walkway. |
+| `jumpClearance` | `1.25` | Height a sprint jump lifts the feet, taken off the measured drop. |
+| `maxPitchDegrees` | `30` | Steepest look up or down, in degrees, the walkway follows. |
+| `risePerBlock` | `0.5` | Blocks of rise or fall per block forward at the steepest look. |
+| `leadBlocks` | `2.5` | Blocks the walkway keeps laid ahead of you. |
+| `lingerMillis` | `6000` | Milliseconds a walkway block stays after you leave it. |
+| `wearPerBlock` | `1` | Boot durability per walkway block, taken from the Masterwork bonus first. |
+
+### Wound Spring
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wound Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/3-wound-spring.9363827a2b3c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wound Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/3-wound-spring.afceab439b6f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Worn In Boots
+Third slot. No cooldown. Requires [Air Dash](/adapt/11-skill-agility#air-dash-agility-air-dash).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Worn In Boots" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/1-worn-in-boots.cb588630ebfa-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+When Air Dash is out of charges, your Air Dash input fires an extra dash, one iron nugget each, up to three before you land on solid ground. Wall grabs, latches and wall jumps do not refill them.
 
-First slot. Cooldown: 3 s.
-
-Passive: boots you craft carry your mark. While you wear your own marked boots and have Slipstream, starting a sprint gives you a short burst of Speed that covers Slipstream's slow build-up.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `3000, 3000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `startByLevel` | `0.2, 0.3, 0.4` | How far toward top speed a sprint starts at levels 1, 2 and 3. |
-| `burstTicks` | `40` | Ticks of Speed I at the top start share, scaled down for lower levels. |
-
-### Hurdle Rails
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Hurdle Rails" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/2-hurdle-rails.c2cfd949a633-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: fences, walls and fence gates you craft carry your mark. When Vault (sprint and jump at a fence to clear it) takes you over one you placed, it carries you farther forward.
+How to use: Use your Air Dash input in mid-air with no charges left.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `carryByLevel` | `1, 2, 3` | Extra blocks of forward carry at levels 1, 2 and 3. |
-| `speedPerBlock` | `0.12` | Speed added for each block of carry. |
-
-### Running Bench
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Running Bench" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/3-running-bench.13dd7d052e39-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: when you open a workstation from your hand with Field Workshop (click the air holding it) while sprinting, each craft you take from it gives you bonus armor for a few seconds. More crafts add time, up to a cap.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdMillisByLevel` | `1000, 2000, 3000` | Milliseconds of armor each craft banks at levels 1, 2 and 3. |
-| `mostMillisByLevel` | `6000, 8000, 10000` | Most milliseconds banked at once at levels 1, 2 and 3. |
-| `armor` | `4` | Armor points held, standing in for Armor Up's armor. |
+| `extraDashesByLevel` | `1, 2, 3` | Springs per airtime at levels 1, 2 and 3. |
+| `strengthByLevel` | `0.7, 0.85, 1` | Share of the dash's strength a spring throws with at levels 1, 2 and 3. |
+| `minAirTicks` | `4` | Ticks off the ground before a landing on solid ground winds the springs back. |
+| `ringBehind` | `0.5` | Blocks behind you where the spring's ring is drawn. |
+| `ringHeight` | `0.9` | Height above the feet where the spring's ring is drawn. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
 Crafting leading Architect makes the **Stonewrought Artisan**. [Swap lead to Architect](/adapt/mutation-abilities/architect#crafting)
 
 [← Previous](/adapt/mutation-abilities/crafting#agility "Fleet Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#axes "Cleaving Artisan")
-
-**Bill of Materials**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bill of Materials" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-architect/2-bill-of-materials.86ad94bb53c0-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Surveyor's Reach**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Surveyor&#x27;s Reach" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-architect/3-surveyors-reach.7dd05fae4a14-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Prefab Crate
 
@@ -126,36 +115,41 @@ Craft the Prefab Crate to pack a build copied with a Mason's Template (Skyhook's
 | `previewSeconds` | `30` | Seconds a crate preview stays up waiting for the second right-click. |
 | `cooldownMillis` | `0` | Cooldown after a crate unfolds, in milliseconds. |
 
-### Template Copy
+### Bill of Materials
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Template Copy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-architect/2-template-copy.2258e5be5391-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bill of Materials" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-architect/2-bill-of-materials.86ad94bb53c0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Put a Mason's Template with a saved shape and one sheet of paper in the grid. Take the result one craft at a time. You keep the original, and the copies preserve its shape, rotation and mirror setting. At level 1 you need three more sheets of plain paper in your inventory. At levels 2 and 3 you can make up to two or three copies at once. Each builder supplies their own blocks.
+Your build tools take the blocks they are missing from your ender chest and the containers around you, and erased or folded blocks go back into the chest they came from.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `copiesByLevel` | `1, 2, 3` | Copies one craft makes at levels 1, 2 and 3. |
-| `paperPerCopyByLevel` | `4, 2, 1` | Paper each copy costs at levels 1, 2 and 3, counting the one in the grid. |
+| `radiusByLevel` | `16, 32, 48` | Blocks around you containers are used from at levels 1, 2 and 3. |
+| `maxContainers` | `64` | Most containers one scan uses, nearest first. |
+| `enderChest` | `true` | Whether the ender chest is drawn from before the containers. |
+| `scanMillis` | `1000` | Milliseconds a list of containers in range is reused. |
+| `cueGapMillis` | `500` | Milliseconds between flight cues for the same container. |
+| `settleTicks` | `1` | Ticks after an erase before returned blocks are sorted into storage. |
 
-### Fine Chalk
+### Surveyor's Reach
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fine Chalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-architect/3-fine-chalk.7c706457e40d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Surveyor&#x27;s Reach" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-architect/3-surveyors-reach.7dd05fae4a14-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: Chalk Wands you craft for Master Builder (wands that draw build guides only you see) can roll a Masterwork bonus, as Grand Artisan's tools and armor do. While you hold a Masterwork wand, your block reach is longer, so you can set its points far away.
+Chalk Line, Builder's Wand and Prefab Crates set points and place from much farther away. Breaking reach is unchanged.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `8, 12, 16` | Blocks past arm's reach a Masterwork wand sets points at levels 1, 2 and 3. |
+| `reachByLevel` | `64, 80, 96` | Blocks Architect aims reach while an Architect tool is in hand, at levels 1, 2 and 3. |
+| `cueTicks` | `10` | Ticks the chalk line to a far point stays drawn. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
@@ -163,73 +157,71 @@ Crafting leading Axes makes the **Cleaving Artisan**. [Swap lead to Axes](/adapt
 
 [← Previous](/adapt/mutation-abilities/crafting#architect "Stonewrought Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#blocking "Shielded Artisan")
 
-**Axe Volley**
+### Axe Volley
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Axe Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/1-axe-volley.e89bf0e82214-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Axe Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/1-axe-volley.f0baa50dfea8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Balanced Haft**
+First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
+
+When you throw an axe with Worldsplitter, the other axes you crafted on your hotbar fly with it in a fan. Each one smashes where it lands and returns to its slot.
+
+How to use: Throw an axe with Worldsplitter while axes you crafted sit in your hotbar.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `extraAxesByLevel` | `1, 2, 3` | Extra marked axes that fly with the throw at levels 1, 2 and 3. |
+| `fanDegrees` | `10` | Degrees between neighbouring axes of the fan. |
+| `volleyWindowMillis` | `6000` | Milliseconds after a volley in which a player it hits takes at most one smash and one axe strike from it. |
+| `cueReach` | `0.6` | Blocks ahead of the eyes where each extra axe's launch is drawn. |
+| `cueDrop` | `0.35` | Blocks below the eyes where each extra axe's launch is drawn. |
+| `whooshPitch` | `1.3` | Pitch of the first extra axe's whoosh. |
+| `whooshPitchStep` | `0.1` | Pitch added for each later extra axe's whoosh. |
+
+### Balanced Haft
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Balanced Haft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/2-balanced-haft.5fa7db81e183-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Balanced Haft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/2-balanced-haft.e5376b0494a7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Unmaking Blow**
+Second slot. No cooldown.
+
+Axes you crafted swing faster in your hands, a little less against players. A shield you disable stays safe from you for a few seconds after it comes back up.
+
+How to use: Hold an axe you crafted.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `speedByLevel` | `0.2, 0.35, 0.5` | Attack speed added to a held axe you crafted at levels 1, 2 and 3, as a share of its base. |
+| `playerSpeedByLevel` | `0.1, 0.18, 0.25` | Attack speed a swing at a player counts with at levels 1, 2 and 3, as a share of the axe's base. |
+| `shieldDisableSpacingMillis` | `8000` | Milliseconds after you disable a shield before your axe can disable it again. |
+
+### Unmaking Blow
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unmaking Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/3-unmaking-blow.39ebf0e12a14-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unmaking Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/3-unmaking-blow.de0657f97b98-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Hewn Salvage
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Hewn Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/1-hewn-salvage.c4f24496ee62-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Sneak and right-click a dropped item with any axe to take it apart into half of its main material, as Unmaker's take-apart does with shears. Wooden items give back a larger share of their planks. Each item taken apart costs the axe durability.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `woodShareByLevel` | `0.6, 0.8, 1` | Share of the planks a wooden item gives back at levels 1, 2 and 3. |
-
-### Timber Masterwork
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Timber Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/2-timber-masterwork.8bbdd1191235-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: logs you break carry your mark, and so do the planks and sticks you craft from them. Tools and armor you craft with any of your marked wood roll a Masterwork bonus (extra durability shown as Masterwork on the item) more often than your usual chance.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceScaleByLevel` | `1.25, 1.5, 2` | Masterwork chance times this for gear of your own wood, at levels 1, 2 and 3. |
-
-### Thrown Teardown
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Thrown Teardown" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/3-thrown-teardown.ad4bad630fa4-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Third slot. No cooldown.
 
-Passive: when an axe you throw with Worldsplitter (left-click the air with an axe) lands, the dropped items right around that spot are taken apart, as Unmaker's take-apart does. Each gives back a share of its main material, left where the item lay.
+An axe hit on a creature at full shred tears off its best armor piece for good and hits harder. Players only take durability loss on that piece.
+
+How to use: Hit a creature with an axe once your Sunder or Sundering Cleave shred on it is full.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `itemsByLevel` | `1, 2, 3` | Dropped stacks one throw takes apart at levels 1, 2 and 3. |
-| `shareByLevel` | `0.5, 0.5, 0.75` | Share of the ingredients given back at levels 1, 2 and 3. |
-| `reach` | `1.5` | Blocks from the landing spot searched for dropped items. |
+| `mobBonusByLevel` | `4, 6, 8` | Damage added to the blow on a creature at levels 1, 2 and 3. |
+| `playerBonusByLevel` | `2, 3, 4` | Damage added to the blow on a player at levels 1, 2 and 3. |
+| `playerWearShareByLevel` | `0.08, 0.12, 0.16` | Share of a player's armor piece's maximum durability the blow takes at levels 1, 2 and 3. |
+| `spacingMillisByLevel` | `6000, 5000, 4000` | Milliseconds before the same target can be unmade again at levels 1, 2 and 3. |
+| `maxTracked` | `256` | Most targets one player's spacing remembers at once. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
@@ -237,86 +229,94 @@ Crafting leading Blocking makes the **Shielded Artisan**. [Swap lead to Blocking
 
 [← Previous](/adapt/mutation-abilities/crafting#axes "Cleaving Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#brewing "Distilled Artisan")
 
-**Tower Brace**
+### Spare Strap
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spare Strap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-blocking/1-spare-strap.fb6269fab364-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+First slot. Cooldown: 20 s, 14 s, 8 s at levels 1, 2 and 3.
+
+When your off-hand shield is knocked down by an axe or breaks, a spare from your inventory or backpack straps on at once. The knocked shield cannot block until its own time is up.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `20000, 14000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `raisedFromLevel` | `3` | Level from which a spare straps on already raised when you were holding block. |
+| `settleTicks` | `2` | Ticks after a disable before a cooldown another hook put on the shield type moves onto the knocked shield. |
+| `blockPitch` | `1.6` | Pitch of the shield clack when the spare locks in. |
+| `flickSpread` | `0.12` | Spread of the leather flecks at the off hand. |
+| `flickSpeed` | `0.06` | Speed of the leather flecks at the off hand. |
+| `packRingSize` | `0.5` | Size in blocks of the strap ring resource pack viewers see. |
+| `packRingTicks` | `5` | Ticks the strap ring resource pack viewers see is held. |
+
+### Tower Brace
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tower Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-blocking/2-tower-brace.6294c3142be6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tower Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-blocking/2-tower-brace.e6c23d138578-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Rim Throw**
+Second slot. No cooldown. Requires [Bastion Stance](/adapt/14-skill-blocking#bastion-stance-blocking-bastion-stance).
+
+Stand your ground in Bastion Stance with a shield you crafted and it blocks hits from the side, then from every side. Hits off the front cost double durability, and at the top level shots blocked that way are turned away.
+
+How to use: Hold Bastion Stance with a shield you crafted and stand still.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `arcDegreesByLevel` | `135, 180, 180` | Degrees from your facing within which a hit is blocked at levels 1, 2 and 3; 180 covers every side. |
+| `wearMultiplier` | `2` | Shield wear for a side or rear block, as a multiple of a front block's. |
+| `deflectFromLevel` | `3` | Level from which a shot blocked off the front arc is turned away from you. |
+| `stillBlocks` | `0.2` | Blocks your feet may drift before the brace drops. |
+| `stillTicks` | `10` | Ticks your feet must stay set before the brace holds. |
+| `axeDisableTicks` | `100` | Ticks an axe hit from the side or back disables the shield for. |
+| `deflectShare` | `0.6` | Share of a deflected shot's speed it keeps. |
+| `minDeflectSpeed` | `0.5` | Least speed in blocks per tick a deflected shot leaves with. |
+| `deflectLift` | `0.15` | Upward speed added to a deflected shot. |
+| `sideBlockPitch` | `0.7` | Pitch of the shield clang for a side or rear block. |
+| `watchTicks` | `5` | Ticks between checks for the brace ring while in Bastion Stance. |
+| `ringRadius` | `0.7` | Radius in blocks of the brace ring. |
+| `ringTicks` | `10` | Ticks the brace ring resource pack viewers see is held. |
+
+### Rim Throw
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rim Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-blocking/3-rim-throw.ec0c6b8f29fc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Spare Strap**
+Third slot. Cooldown: 8 s, 7 s, 6 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Spare Strap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-blocking/1-spare-strap.fb6269fab364-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Sneak and left-click the air to throw the shield you crafted. It rebounds between enemies, hits harder for its Masterwork, and returns. You cannot block while it flies.
 
-### Tuned Shield
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Tuned Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-blocking/1-tuned-shield.97fb0c6622d2-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. Cooldown: 1.5 s.
-
-Passive: shields you craft can roll a Masterwork bonus (extra durability), as Grand Artisan's tools and armor do. With Mirror Guard, a Masterwork shield raised a little too early for the parry still cancels the hit, without reflecting it, and a bigger bonus allows an earlier raise.
+How to use: Sneak and left-click the air with a shield you crafted in your off hand.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `1500, 1500, 1500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `ticksPerStepByLevel` | `1, 1, 2` | Extra parry ticks per step of Masterwork points at levels 1, 2 and 3. |
-| `maxTicksByLevel` | `4, 6, 8` | Most extra parry ticks at levels 1, 2 and 3. |
-| `pointsPerStep` | `50` | Masterwork points per step. |
-| `minFacingAlignment` | `0.15` | How squarely the attacker must face the shield, from -1 to 1, as Perfect Guard asks. |
-
-### Patch Kit
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Patch Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-blocking/2-patch-kit.fdabc68c378f-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Craft a damaged shield together with the patch materials the recipe shows to repair it, with no anvil and no level cost. Each patch restores a set amount of durability, and one craft takes several patches.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `repairByLevel` | `25, 50, 100` | Durability each plank or ingot restores at levels 1, 2 and 3. |
-
-### Bench Cover
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bench Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-blocking/3-bench-cover.c0f1839dc3f9-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: while a workstation you opened from your hand with Field Workshop (click the air holding it) is open, a hit from in front of you is stopped by the shield in your off hand, which loses durability instead. A shield worn out this way breaks.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `wearByLevel` | `2, 3, 4` | Shield durability each stopped hit costs at levels 1, 2 and 3. |
-| `minFacingAlignment` | `0.15` | How squarely the attacker must face you, from -1 to 1. |
+| `cooldownMillisByLevel` | `8000, 7000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `targetsByLevel` | `2, 3, 4` | Creatures the disc can hit at levels 1, 2 and 3. |
+| `damageByLevel` | `4, 6, 8` | Damage each hit deals at levels 1, 2 and 3, before the Masterwork bonus. |
+| `pointsPerDamage` | `40` | Masterwork points per point of bonus damage. |
+| `maxBonus` | `4` | Most bonus damage the Masterwork points give. |
+| `chainRange` | `6` | Blocks from the last creature hit within which the disc finds the next. |
+| `throwRange` | `16` | Blocks the first creature may stand from you. |
+| `aimDegrees` | `20` | Degrees off your aim the first creature may stand. |
+| `flightTicks` | `24` | Ticks from the throw until the shield is back on your arm; you cannot block meanwhile. |
+| `durabilityCost` | `6` | Shield durability each throw costs. |
+| `staggerTicks` | `10` | Ticks a struck creature is staggered. |
+| `staggerAmplifier` | `2` | Slowness amplifier of the stagger. |
+| `staggerKnockback` | `0.3` | Knockback of the stagger. |
+| `spinDegreesPerTick` | `60` | Degrees the disc turns each tick. |
+| `discScale` | `0.8` | Scale of the flying disc. |
+| `viewRange` | `48` | Blocks within which players see the disc. |
+| `whirPitch` | `1.4` | Pitch of the throw's whir. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
 Crafting leading Brewing makes the **Distilled Artisan**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#crafting)
 
 [← Previous](/adapt/mutation-abilities/crafting#blocking "Shielded Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#chronos "Timeless Artisan")
-
-**Laced Steel**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Laced Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/2-laced-steel.24d330153b71-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Laced Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/2-laced-steel.b57764838705-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Brewed Rations
 
@@ -326,28 +326,43 @@ Crafting leading Brewing makes the **Distilled Artisan**. [Swap lead to Brewing]
 
 First slot. No cooldown.
 
-Craft brewed rations to stretch a potion over several meals: each portion gives the potion's first effect when eaten, for a share of the potion's length. Shift-click crafting does not work for them.
+Craft a food with a potion and you get portions that each give the potion's effect when eaten, for part of its length. Portions of an instant effect stack to 16.
+
+How to use: Craft a food and a potion together at a table.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `portionsByLevel` | `2, 3, 4` | Portions one food and one potion make at levels 1, 2 and 3. |
 | `lengthByLevel` | `0.5, 0.75, 1` | Share of the potion's length each portion gives at levels 1, 2 and 3. |
+| `instantStackSize` | `16` | Largest stack of portions that carry an instant effect such as Healing. |
 
-### Potion Splice
+### Laced Steel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Potion Splice" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/2-potion-splice.0e0fb2d0d353-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Laced Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/2-laced-steel.24d330153b71-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Laced Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/2-laced-steel.b57764838705-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Craft a spliced potion to merge two drinkable potions of the same effect into one bottle. It lasts as long as the longer one plus a share of the shorter, at the stronger level of the two.
+Craft a sword, axe, mace, spear or trident with a harmful potion and the weapon is coated. Each hit gives the target the potion's effects for a share of their length.
+
+How to use: Craft a melee weapon and a harmful potion together at a table.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shorterShareByLevel` | `0.25, 0.4, 0.6` | Share of the shorter potion's length added at levels 1, 2 and 3. |
+| `hitsByLevel` | `32, 48, 64` | Landed hits a coating lasts at levels 1, 2 and 3. |
+| `durationShareByLevel` | `0.3, 0.4, 0.5` | Share of the potion's length each hit gives at levels 1, 2 and 3. |
+| `harmingDamageByLevel` | `2, 3, 4` | Magic damage per hit from a coating of Instant Harming at levels 1, 2 and 3. |
+| `playerDurationShare` | `0.5` | Share of the length a player takes compared with a creature. |
+| `witherPlayerCapTicks` | `60` | Longest Wither a hit gives a player, in ticks. |
+| `harmingSpacingMillis` | `500` | Milliseconds between two Instant Harming damages from one player. |
+| `minEffectTicks` | `20` | Shortest length an effect carries, in ticks. |
+| `hitHeightShare` | `0.6` | Height of the hit puff on the target, as a share of its height. |
+| `packRingSize` | `0.9` | Size of the pack ring drawn when a weapon is coated, in blocks. |
+| `packRingTicks` | `8` | Ticks the pack ring stays. |
 
 ### Steeped Lining
 
@@ -358,14 +373,21 @@ Craft a spliced potion to merge two drinkable potions of the same effect into on
 
 Third slot. No cooldown.
 
-Craft steeped armor: an armor piece that holds a beneficial potion's effect, named on the piece. When a mob or player hits you while you wear it, it may give you that effect for a few seconds, and each piece has its own cooldown.
+Craft armor with a beneficial potion and the piece gives you that effect for as long as you wear it, until its steeped time runs out. Steep again to refill.
+
+How to use: Craft an armor piece and a potion together at a table.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.1, 0.15, 0.2` | Chance per hit a steeped piece gives its effect at levels 1, 2 and 3. |
-| `effectTicks` | `100` | Ticks of the effect a steeped piece gives. |
-| `pieceCooldownMillis` | `30000` | Milliseconds before the same piece can give its effect again. |
+| `storeMultiplierByLevel` | `2, 3, 4` | Times the potion's full length one potion adds to a piece's store at levels 1, 2 and 3. |
+| `maxPotionsStored` | `3` | Most potions' worth of store one piece holds. |
+| `allowed` | `"speed:2", "haste:2", "strength:2", "jump_boost:2", "night_vision:1", "water_breathing:1", "fire_resistance:1", "slow_falling:1", "luck:2", "resistance:1", "regeneration:1"` | Effects that can be steeped, each as a name and the highest level, such as speed:2. |
+| `applyTicks` | `600` | Most ticks one renewal gives the effect. |
+| `renewBelowTicks` | `200` | Ticks left on the effect under which it is renewed. |
+| `driftEveryPasses` | `2` | Passes between two drifts of colour from a steeped piece; a pass is two seconds. |
+| `packRingSize` | `0.9` | Size of the pack ring drawn when a piece is steeped, in blocks. |
+| `packRingTicks` | `8` | Ticks the pack ring stays. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
@@ -373,81 +395,95 @@ Crafting leading Chronos makes the **Timeless Artisan**. [Swap lead to Chronos](
 
 [← Previous](/adapt/mutation-abilities/crafting#brewing "Distilled Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#discovery "Wayfaring Artisan")
 
-**Unexploded**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Unexploded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/3-unexploded.4f8cdb4f9df1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Unexploded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/3-unexploded.528ba969f1a8-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Clockwork Double**
+### Clockwork Double
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Clockwork Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/1-clockwork-double.0e92321af86b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Clockwork Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/1-clockwork-double.30d414c99871-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Practiced Hands**
+First slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
+
+Spend stored time to wind up a clockwork double in your crafted armor. It draws nearby mobs and repeats your blows with the other weapon you crafted on your hotbar.
+
+How to use: Sneak and left-click air holding a clock.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `secondsCost` | `20` | Stored seconds a wind-up takes from a carried Time in a Bottle. |
+| `durationTicksByLevel` | `160, 200, 240` | Ticks the double stands at levels 1, 2 and 3. |
+| `echoShareByLevel` | `0.45, 0.6, 0.75` | Share of the hotbar weapon's damage each echo deals at levels 1, 2 and 3. |
+| `radius` | `6` | Blocks from the double within which your hits are echoed. |
+| `echoDelayTicks` | `5` | Ticks between your hit and the double's echo. |
+| `playerShare` | `0.5` | Share of the echo's damage a player takes. |
+| `fistDamage` | `1` | Damage an echo deals with no crafted weapon on the hotbar. |
+| `hotbarSlots` | `9` | Hotbar slots searched for the echo weapon. |
+| `fireTicksPerLevel` | `80` | Burn ticks per Fire Aspect level on an echo. |
+| `knockbackPerLevel` | `0.5` | Push per Knockback level on an echo, in blocks per tick. |
+| `knockbackLift` | `0.1` | Lift added to an echo's knockback, in blocks per tick. |
+| `tauntRadius` | `8` | Blocks within which hostile mobs turn on the double when it appears. |
+| `tauntTicks` | `40` | Ticks the mobs stay on the double. |
+| `baseHealth` | `20` | The double's health before the Masterwork bonus. |
+| `healthPerPoints` | `20` | Masterwork points on your worn armor per extra point of health. |
+| `maxHealth` | `40` | Most health the double can have. |
+| `tickPeriod` | `10` | Ticks between clock beats while the double stands. |
+| `chestHeight` | `1.2` | Height of the clock beat above the feet, in blocks. |
+| `viewRange` | `48` | Blocks within which players see the double. |
+
+### Practiced Hands
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Practiced Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/2-practiced-hands.502f74c51a9c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Practiced Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/2-practiced-hands.0c9dcbf66dcf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Undo the Craft
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Undo the Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/1-undo-the-craft.37438e67edda-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: when you take apart an unstackable item you crafted a short while ago with Unmaker's take-apart (drop it, then sneak and right-click it with shears), you get back a larger share of its main material.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.75, 0.9, 1` | Share of the ingredients given back inside the window at levels 1, 2 and 3. |
-| `windowMillisByLevel` | `120000, 300000, 600000` | How long after the craft the larger refund lasts at levels 1, 2 and 3, in milliseconds. |
-
-### Clockwork Edge
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Clockwork Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/2-clockwork-edge.5126ec51c6b7-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Second slot. No cooldown.
 
-Craft a Clockwork Edge sword or axe. While you have Frozen Moment, its hits on mobs add stacks of Slowness, each stack one level stronger, and a few stacks root the target (stop it in place) for a moment, then the count starts over. Players are not affected.
+Food, crossbows and shields you crafted are quicker in your hands: you eat faster, load faster and block sooner.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hitsPerStackByLevel` | `2, 1, 1` | Hits for one slowness stack at levels 1, 2 and 3. |
-| `levelsBelowByLevel` | `2, 1, 0` | Levels below your Aberrant Touch the stacks cap at, at levels 1, 2 and 3. |
-| `rootAtStacks` | `4` | Stacks that root the target. |
-| `slownessTicks` | `60` | Ticks each slowness stack lasts. |
-| `rootTicks` | `30` | Ticks a root holds. |
-| `rootAmplifier` | `6` | Slowness amplifier of the root. |
+| `eatShareByLevel` | `0.6, 0.5, 0.4` | Share of the normal eating time your crafted food takes at levels 1, 2 and 3. |
+| `minEatTicks` | `12` | Fewest ticks a hurried eat can take. |
+| `crossbowShareByLevel` | `0.8, 0.7, 0.6` | Share of the normal charge time your crafted crossbows take at levels 1, 2 and 3. |
+| `instantShieldFromLevel` | `2` | Level from which shields you crafted block from the first tick of raising. |
+| `eatTicks` | `32` | Vanilla ticks to eat most food. |
+| `quickEatItems` | `"minecraft:dried_kelp"` | Foods vanilla eats in the short time. |
+| `quickEatTicks` | `16` | Vanilla ticks to eat the quick foods. |
+| `slowEatItems` | `"minecraft:honey_bottle"` | Foods vanilla takes longer to finish. |
+| `slowEatTicks` | `40` | Vanilla ticks to finish the slow foods. |
+| `excludedItems` | `"minecraft:potion", "minecraft:milk_bucket", "minecraft:ominous_bottle"` | Items that count as food to the game but are not hurried. |
+| `crossbowChargeTicks` | `25` | Vanilla ticks a crossbow takes to charge without Quick Charge. |
+| `quickChargeTicksPerLevel` | `5` | Ticks each Quick Charge level takes off the charge. |
+| `crossbowReleaseTicks` | `3` | Ticks a crossbow's use runs past its charge. |
+| `raiseCheckTicks` | `2` | Ticks after raising at which a shield no longer raised loses its stamp. |
 
-### Familiar Pattern
+### Unexploded
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Familiar Pattern" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/3-familiar-pattern.626a3d308fc0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unexploded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/3-unexploded.4f8cdb4f9df1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unexploded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/3-unexploded.528ba969f1a8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-Passive: when you take a craft from the same recipe as your last one within a few seconds, some of the materials it used come back to your inventory. Each repeat restarts the timer, and only recipes made from several different materials count. Rare materials such as nether stars and smithing templates come back only at `rareRefundChance`; otherwise a common material comes back in their place.
+Sneak and right-click with a clock soon after an explosion or fire to rewind the blocks it destroyed nearby, paying stored time.
+
+How to use: Sneak and right-click a block holding a clock.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `refundByLevel` | `1, 1, 2` | Ingredients handed back per repeat at levels 1, 2 and 3. |
-| `windowMillisByLevel` | `10000, 20000, 30000` | How long a craft is remembered at levels 1, 2 and 3, in milliseconds. |
-| `minimumMaterials` | `3` | Different materials a recipe needs before repeats refund, as Thrifty Hands asks. |
-| `rareIngredients` | smithing templates, `nether_star`, netherite, `heart_of_the_sea`, `heavy_core`, `echo_shard`, `totem_of_undying`, `elytra` and other rare items | Ingredients refunded only rarely. Item ids; a leading `*` matches any id ending with the rest, as in `*_smithing_template`. |
-| `rareRefundChance` | `0.02` | Chance a refund that lands on a rare ingredient hands it back; otherwise a common ingredient comes back instead. |
+| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillisByLevel` | `120000, 300000, 600000` | How long after the loss a block can be rewound at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `12, 16, 24` | Blocks from the clicked block within which losses are rewound at levels 1, 2 and 3. |
+| `blocksPerSecond` | `16` | Blocks rewound per stored second paid. |
+| `spreadTicks` | `40` | Ticks the rewind is spread over. |
+| `maxPerTick` | `64` | Most blocks placed in one tick. |
+| `maxPerChunk` | `4096` | Most lost blocks remembered per chunk. |
+| `neverRestored` | `"minecraft:tnt", "minecraft:respawn_anchor"` | Blocks never rewound, besides anything that holds items and beds. |
+| `droplessInBlasts` | `"minecraft:tnt"` | Blocks that drop nothing when a blast takes them, as primed TNT. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
 
@@ -455,88 +491,86 @@ Crafting leading Discovery makes the **Wayfaring Artisan**. [Swap lead to Discov
 
 [← Previous](/adapt/mutation-abilities/crafting#chronos "Timeless Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#enchanting "Runic Artisan")
 
-**Seam Finder**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Seam Finder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/2-seam-finder.128ebaf83190-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Seam Finder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/2-seam-finder.a3ab39b12558-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Studied Plate**
+### Studied Plate
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Studied Plate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/1-studied-plate.41ea84c30164-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Studied Plate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/1-studied-plate.57134ed8f788-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Relic Settings**
+First slot. No cooldown. Requires [Explorer's Luck](/adapt/upgrades/discovery#explorers-luck-upgraded-discovery-explorers-luck).
+
+Armor you crafted takes less damage from every species you have banked damage against, more with more crafted pieces worn. Players are never affected.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `multiplierByLevel` | `1, 1.5, 2` | Times the species' banked damage cut from each hit with four crafted pieces worn, at levels 1, 2 and 3. |
+| `pieceShare` | `0.25, 0.5, 0.75, 1` | Share of the full cut with one, two, three and four of your crafted pieces worn. |
+| `maxShare` | `0.6` | Most of one hit the cut can take, as a share of the hit. |
+| `cueSpacingMillis` | `250` | Shortest time between two cut effects on one player, in milliseconds. |
+| `faceOffset` | `0.3` | How far toward the attacker the effect sits off the body, in blocks. |
+| `fallbackMotes` | `4` | Ink motes in the cut effect on plain clients. |
+| `packRingSize` | `0.35` | Size of the pack ring drawn on a cut, in blocks. |
+| `packRingTicks` | `6` | Ticks the pack ring stays. |
+
+### Seam Finder
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Seam Finder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/2-seam-finder.128ebaf83190-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Seam Finder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/2-seam-finder.a3ab39b12558-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown. Requires [Omniscience](/adapt/upgrades/discovery#omniscience-upgraded-discovery-omniscience).
+
+Look at a creature for a second, then hit it with a weapon you crafted: the blow ignores its armor and lands as a critical. Against players it ignores part of the armor.
+
+How to use: Rest Omniscience's readout on a creature, then hit it with a weapon or arrow from gear you crafted.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `studyTicks` | `20` | Ticks the readout must rest on a creature before it is studied. |
+| `windowTicks` | `120` | Ticks a study stays open after the readout last rested on the creature. |
+| `criticalMultiplier` | `1.5` | Damage multiplier of the forced critical against creatures; a hit that is already critical is not raised again. |
+| `playerArmorIgnoreByLevel` | `0.25, 0.35, 0.5` | Share of a player's armor and toughness the hit ignores at levels 1, 2 and 3. |
+| `spacingMillisByLevel` | `6000, 5000, 4000` | Milliseconds before the same target can take another seam hit, at levels 1, 2 and 3. |
+| `spacingMemory` | `32` | Targets remembered per player before spent spacing is cleared. |
+| `studyCueTicks` | `12` | Ticks the study mark draws on the player's own client. |
+| `fallbackSpecks` | `4` | Dust specks in the plain-client effects. |
+| `fallbackCrits` | `6` | Critical sparks in the plain-client hit. |
+
+### Relic Settings
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Relic Settings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/3-relic-settings.fe4f1c1bbcf7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Relic Settings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/3-relic-settings.32cf3bb3d1dd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Charted Compass
+Third slot. No cooldown. Requires [Grand Artisan](/adapt/upgrades/crafting#grand-artisan-upgraded-crafting-grand-artisan).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Charted Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/1-charted-compass.357a6328c5fa-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Set a relic you found into gear you crafted at the smithing table: an Echo Shard, Heart of the Sea, Heavy Core, Dragon Head, or a found Silence or Eye template. Each gives that piece a power. More settings at higher levels.
 
-First slot. No cooldown.
-
-Passive: when you craft a compass, every ordinary compass you carry points at the nearest structure within range, such as a village, desert pyramid, igloo or buried treasure. It needs Omniscience.
+How to use: With Grand Artisan, put armor you crafted, its own material and a relic in a smithing table.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `500, 1000, 2000` | Blocks searched for a structure at levels 1, 2 and 3. |
-| `mostSearches` | `4` | Structure kinds searched per craft, in Sixth Sense's order. |
-
-### Sherd Mold
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Sherd Mold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/2-sherd-mold.3b3b566c925a-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Put one pottery sherd and one clay ball in the grid. Keep the rest of the clay in your inventory. At level 1 you spend four clay balls in total and can make one copy per real-world day. At levels 2 and 3 you spend three or two clay balls per copy and can make two or three copies a day. You keep the original sherd.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `clayByLevel` | `4, 3, 2` | Clay balls one copy costs at levels 1, 2 and 3, counting the one in the grid. |
-| `copiesPerDayByLevel` | `1, 2, 3` | Copies a day at levels 1, 2 and 3. |
-
-### Dissected Gear
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Dissected Gear" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/3-dissected-gear.afb3c3e16cd1-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: unstackable items a mob drops when a player kills it remember the mob's kind. With Explorer's Luck, taking one apart with Unmaker's take-apart (drop it, then sneak and right-click it with shears) counts as kills toward Explorer's Luck's bonus damage against that kind.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `killsByLevel` | `1, 2, 3` | Kills counted per piece taken apart at levels 1, 2 and 3. |
-| `dailyCap` | `10` | Most kills a day counted this way for one species. |
-| `bonusPerKill` | `0.15` | Field Notes bonus banked per counted kill, as Field Notes banks for a real kill. |
-| `speciesCap` | `2` | Most Field Notes bonus this can bank for one species. |
+| `relics` | `"echo_shard", "heart_of_the_sea", "heavy_core", "dragon_head", "silence", "eye"` | Relics that can be set: echo_shard, heart_of_the_sea, heavy_core, dragon_head, silence and eye. |
+| `settingsByLevel` | `1, 2, 4` | Set relics that act at levels 1, 2 and 3, counting pieces you crafted, worn or carried, at the table. |
+| `detectionScale` | `0.5` | Share of a hostile mob's sight range at which it notices a player wearing a Silence setting. |
+| `conduitTicks` | `60` | Ticks of Conduit Power one renewal gives a wet player wearing a Heart of the Sea setting. |
+| `conduitRenewTicks` | `30` | Ticks left on Conduit Power under which it is renewed. |
+| `markSpacingMillis` | `2000` | Shortest time between two marks of one relic's trait acting, in milliseconds. |
+| `fallbackSpecks` | `6` | Dust specks in the plain-client setting effect. |
+| `brushWindowMillis` | `500` | Milliseconds after a brush finishes in which a trim template dropped beside it counts as found. |
+| `brushReach` | `1.5` | Blocks from a brushed block's centre within which its dropped find is stamped found. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
 
 Crafting leading Enchanting makes the **Runic Artisan**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#crafting)
 
 [← Previous](/adapt/mutation-abilities/crafting#discovery "Wayfaring Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#excavation "Earthen Artisan")
-
-**Scribed Library**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Scribed Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/3-scribed-library.cb00f3637b7c-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Etched Reforge
 
@@ -546,7 +580,9 @@ Crafting leading Enchanting makes the **Runic Artisan**. [Swap lead to Enchantin
 
 First slot. No cooldown.
 
-Use a smithing table to write an enchanted book's strongest enchantments onto a tool, weapon or armor piece, using up the book. At level 3, a piece with a Masterwork bonus (extra durability shown as Masterwork on the item) also raises its lowest enchantment by one level.
+Reforge gear with an enchanted book to write the book's enchantments onto it. At level 3 a Masterwork piece also raises its lowest enchantment one level, once per piece.
+
+How to use: Smithing table, enchanted book in the template slot.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -562,27 +598,38 @@ Use a smithing table to write an enchanted book's strongest enchantments onto a 
 
 Second slot. No cooldown.
 
-Passive: when you take apart an enchanted item with Unmaker's take-apart (drop it, then sneak and right-click it with shears), you may also get one of its enchantments back on an enchanted book. Level 1 returns its lowest enchantment, level 2 a random one and level 3 its highest.
+Take apart enchanted gear with shears to get its enchantments back as books: the best one at first, all of them at the top level. Curses are lost.
+
+How to use: Sneak and right-click a dropped enchanted item with shears.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.2, 0.35, 0.5` | Chance of the book at levels 1, 2 and 3. |
+| `booksByLevel` | `1, 2, 99` | Books returned at levels 1, 2 and 3, best enchantments first; a number past the item's count returns all. |
+| `rareFirst` | `"mending", "frost_walker", "swift_sneak", "soul_speed"` | Enchantments that rank ahead of others of the same level, as vanilla names without the minecraft prefix. |
+| `cursed` | `"binding_curse", "vanishing_curse"` | Curses, as vanilla names without the minecraft prefix. |
+| `allFrom` | `99` | A books count at or above this shows as All in the tooltip. |
 
-### Masterwork Discount
+### Scribed Library
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Masterwork Discount" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/3-masterwork-discount.c3a0589062a2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Scribed Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/3-scribed-library.cb00f3637b7c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: anvil work where either item carries a Masterwork bonus (extra durability shown as Masterwork on the item) costs fewer experience levels, never less than one.
+Enchantments you unpick, reforge or enchant are remembered. Sneak and right-click a crafting table with a book to write any of them again for lapis and levels.
+
+How to use: Sneak and right-click a crafting table holding a book.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `levelsByLevel` | `1, 2, 3` | Levels taken off each anvil combine at levels 1, 2 and 3. |
+| `lapisPerLevelByLevel` | `3, 2, 1` | Lapis per enchantment level of a written book at levels 1, 2 and 3. |
+| `xpLevelsPerLevelByLevel` | `3, 2, 2` | Experience levels per enchantment level of a written book at levels 1, 2 and 3. |
+| `treasureFromLevel` | `3` | The ability level from which treasure enchantments can be written. |
+| `treasure` | `"mending", "frost_walker", "swift_sneak", "soul_speed"` | Treasure enchantments, as vanilla names without the minecraft prefix. |
+| `cursed` | `"binding_curse", "vanishing_curse"` | Curses, as vanilla names without the minecraft prefix. |
 
 ## Excavation {#excavation .pt-4 .pt-md-0}
 
@@ -590,72 +637,76 @@ Crafting leading Excavation makes the **Earthen Artisan**. [Swap lead to Excavat
 
 [← Previous](/adapt/mutation-abilities/crafting#enchanting "Runic Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#golemancy "Clockwork Artisan")
 
-**Earthwork**
+### Stonebiter
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stonebiter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/1-stonebiter.d9b1abf413ea-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+First slot. No cooldown.
+
+A shovel you crafted digs stone like a pickaxe of its tier, and Landshaper carves stone too. Ores are left alone.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `stoneBlocks` | `"stone", "netherrack"` | Block ids, without the minecraft prefix, the shovel digs from level 1. |
+| `deepBlocks` | `"deepslate", "tuff", "calcite", "granite", "diorite", "andesite", "basalt", "blackstone", "end_stone"` | Block ids, without the minecraft prefix, the shovel also digs from the deep level. |
+| `deepFromLevel` | `2` | Level from which the deep blocks join. |
+| `shaftFromLevel` | `3` | Level from which Landshaper's sneak shaft passes through the stone. |
+| `wrongToolPenalty` | `3.333` | How much slower the game breaks a block with a tool that cannot harvest it. |
+| `speedTicks` | `100` | Ticks the stone speed lasts once a dig starts. |
+| `maxHaste` | `255` | Highest Haste amplifier used where the break speed attribute is missing. |
+| `fallbackDust` | `4` | Dust bits of the stone a plain viewer sees per dig. |
+
+### Earthwork
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Earthwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/2-earthwork.9c69f11fb13b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Earthwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/2-earthwork.07c5edf6e812-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Packed Earth**
+Second slot. Cooldown: 12 s, 9 s, 6 s at levels 1, 2 and 3.
+
+Sneak and swap hands with a shovel to raise a rampart of packed earth in front of you, from the dirt and mud you carry.
+
+How to use: Sneak and swap hands holding a shovel.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `12000, 9000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `widthByLevel` | `5, 7, 9` | Rampart width in blocks at levels 1, 2 and 3. |
+| `height` | `3` | Rampart height in blocks. |
+| `distance` | `2` | Blocks between you and the rampart. |
+| `riseTicks` | `10` | Ticks the rampart takes to rise, bottom row first. |
+| `maxDrop` | `2` | Blocks a column may step down to reach the ground over a dip. |
+| `dirtItems` | `"dirt", "coarse_dirt", "rooted_dirt", "grass_block", "podzol", "mycelium", "dirt_path"` | Item ids, without the minecraft prefix, laid as coarse dirt. |
+| `mudItems` | `"mud", "packed_mud", "muddy_mangrove_roots"` | Item ids, without the minecraft prefix, laid as packed mud. |
+| `fallbackDustPerColumn` | `4` | Dust bits per column a plain viewer sees as the rampart rises. |
+
+### Packed Earth
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Packed Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/3-packed-earth.69c21d46c158-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Stonebiter**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Stonebiter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/1-stonebiter.d9b1abf413ea-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-### Sifter's Grid
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Sifter's Grid" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/1-sifters-grid.df750cfbc8b3-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Craft flint, clay balls and packed mud with the sieve recipes this ability adds. Every so many items you sift this way roll for treasure, as Gravekeeper's digging does, and a find such as a pottery sherd or an emerald drops at your feet.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `siftsPerRollByLevel` | `16, 12, 8` | Sifted items between treasure rolls at levels 1, 2 and 3. |
-| `lootTable` | `"BONE:30:1:2", "FLINT:30:1:2", "CLAY_BALL:15:1:3", "ANGLER_POTTERY_SHERD:6:1:1", "ARMS_UP_POTTERY_SHERD:6:1:1", "SKULL_POTTERY_SHERD:4:1:1", "EMERALD:3:1:1"` | Weighted treasure entries formatted as MATERIAL:weight:min:max. |
-
-### Clay Thrift
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Clay Thrift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/2-clay-thrift.1d3c298f6617-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: each craft that uses sand, gravel, clay, mud, soul sand or similar soft ground has a chance to hand one of that material back to your inventory, even when the recipe uses nothing else.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.1, 0.2, 0.3` | Chance per craft to hand back a unit at levels 1, 2 and 3. |
-| `softMaterials` | `"sand", "red_sand", "clay", "clay_ball", "mud", "packed_mud", "gravel", "soul_sand", "soul_soil"` | Item ids, without the minecraft prefix, that count as soft ground materials. |
-
-### Masterwork Spade
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Masterwork Spade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/3-masterwork-spade.023691531b95-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Third slot. No cooldown.
 
-Passive: while you have Landshaper, digging with a shovel that carries a Masterwork bonus breaks a few more soft blocks around the dug block, in the plane you face, reaching one block further out than Landshaper. The bonus is extra durability shown as Masterwork on the item. Each extra block costs shovel durability.
+Digging natural earth with a shovel while wearing at least two pieces of armor you crafted builds a layer of absorption hearts that stays until it is hit away.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `cellsByLevel` | `1, 2, 3` | Extra cells taken around each block at levels 1, 2 and 3. |
-| `durabilityPerCell` | `1` | Shovel durability each extra cell costs, as Tunneler charges. |
+| `capByLevel` | `8, 12, 16` | Most absorption points the layer holds at levels 1, 2 and 3; two points are one heart. |
+| `blocksPerPoint` | `4` | Natural blocks dug per absorption point. |
+| `fullSetBlocksPerPoint` | `2` | Natural blocks dug per absorption point with a full set of marked armor. |
+| `minPieces` | `2` | Marked armor pieces needed to build and keep the layer. |
+| `fullSetPieces` | `4` | Marked armor pieces that count as a full set. |
+| `pointsPerTamp` | `1` | Absorption points each tamp adds. |
+| `checkTicks` | `20` | Ticks between checks that the marked armor is still worn. |
+| `renewTicks` | `1200` | Ticks between renewals of the absorption ceiling while the layer stands. |
+| `chestHeight` | `1.2` | Height above the feet where the crumbs settle. |
+| `fallbackCrumbs` | `5` | Crumbs of the dug block a plain viewer sees per point. |
 
 ## Golemancy {#golemancy .pt-4 .pt-md-0}
 
@@ -663,74 +714,76 @@ Crafting leading Golemancy makes the **Clockwork Artisan**. [Swap lead to Golema
 
 [← Previous](/adapt/mutation-abilities/crafting#excavation "Earthen Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#herbalism "Verdant Artisan")
 
-**Golem Armory**
+### Golem Armory
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Golem Armory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/1-golem-armory.d403bfbf4b40-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Golem Armory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/1-golem-armory.b4eaac74818a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Fuel Surge**
+First slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Fuel Surge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/3-fuel-surge.b65bbc0cb235-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fuel Surge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/3-fuel-surge.e3833fa5d720-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Give your iron, copper and frost golems a weapon and armor you crafted. They fight with its damage, enchantments and protection, and the gear wears as they fight.
 
-**Field Assembly**
+How to use: Sneak and right-click your golem holding a weapon or armor piece you crafted; with an empty hand to take the gear back.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `armorSlotsByLevel` | `1, 2, 4` | Armor pieces a golem can wear at levels 1, 2 and 3. |
+| `ignoredEnchantments` | `"minecraft:looting", "minecraft:mending"` | Enchantments a golem's gear never uses: its kills drop as with no Looting, and Mending never repairs it. |
+| `fireTicksPerLevel` | `80` | Ticks a struck creature burns per Fire Aspect level. |
+| `knockbackPerLevel` | `0.5` | Extra push per Knockback level, in blocks per tick. |
+| `damagePerArmorPoint` | `4` | Damage a golem takes for each point of durability its armor loses. |
+| `fallbackSparkles` | `6` | Sparkles drawn for players without the Adapt client. |
+
+### Field Assembly
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Field Assembly" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/2-field-assembly.7d58f3e29060-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Field Assembly" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/2-field-assembly.ec47f777138d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Bench Runes
+Second slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bench Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/1-bench-runes.5c4b90c1756e-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Sneak and right-click the ground with the Artificer's Crook to assemble an iron sentinel there from ingots you carry. It fights mobs near you for a while, then falls apart.
 
-First slot. No cooldown.
-
-Craft tier 1 runes (the golem upgrades Runeforged infuses at the Animus Plinth) without the plinth ritual, paying a share of the experience levels the ritual costs. The craft is refused if you lack the levels. At level 3, with Grand Artisan, a craft may hand back one of its materials.
+How to use: Sneak and right-click the ground with the Artificer's Crook.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `levelShareByLevel` | `0.75, 0.6, 0.5` | Share of the ritual's levels a bench rune costs at levels 1, 2 and 3. |
-| `thriftChance` | `0.25` | Chance at level 3 that Thrifty Hands hands back one of the four plinth items. |
+| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `ingotsByLevel` | `9, 7, 5` | Iron ingots one sentinel costs at levels 1, 2 and 3, from your inventory and then your backpacks. |
+| `lifetimeTicksByLevel` | `400, 600, 900` | Ticks a sentinel stands at levels 1, 2 and 3. |
+| `maxActiveByLevel` | `1, 1, 2` | Sentinels you may have standing at once at levels 1, 2 and 3. |
+| `health` | `100` | Sentinel health, as a vanilla iron golem's. |
+| `attack` | `15` | Sentinel attack damage, as a vanilla iron golem's. |
+| `reach` | `6` | Farthest blocks from you the clicked ground may be. |
+| `watchTicks` | `10` | Ticks between checks of the sentinel's life. |
+| `fallbackParts` | `12` | Iron flakes drawn for players without the Adapt client. |
 
-### Workshop Golems
+### Fuel Surge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Workshop Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/2-workshop-golems.991a08000199-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fuel Surge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/3-fuel-surge.b65bbc0cb235-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fuel Surge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/3-fuel-surge.e3833fa5d720-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-Passive: when you open a crafting table, stacks from the home chests of your golems nearby (the chest each golem works from) move into your free inventory slots so you can craft with them. What is left goes back when you close it.
+Sneak and right-click air with the Artificer's Crook to overclock every golem you own nearby for a short time: faster, harder-hitting, unshakable and partly healed. Costs iron nuggets per golem.
+
+How to use: Sneak and right-click air with the Artificer's Crook.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `16, 24, 32` | Blocks to the farthest home chest read at levels 1, 2 and 3. |
-| `mostChests` | `8` | Most home chests one table reads. |
-| `mostStacks` | `27` | Most stacks one table lends, never more than your free slots. |
-
-### Walking Workshop
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Walking Workshop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/3-walking-workshop.0c7bcfb6ff98-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Sneak and right-click one of your golems with an empty hand to use a workstation kept in its home chest, with no hunger cost, while the golem is near that chest. Level 1 opens crafting tables, level 2 adds stonecutters, looms and cartography tables, level 3 anvils and grindstones. It needs Field Workshop.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `homeChestReach` | `96` | Farthest a golem can be from its home chest and still open its stations, in blocks. |
+| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radius` | `16` | Blocks from you a golem may stand to surge. |
+| `nuggetsPerGolem` | `2` | Iron nuggets each golem costs, from your inventory and then your backpacks. |
+| `durationTicksByLevel` | `200, 300, 400` | Ticks a surge lasts at levels 1, 2 and 3. |
+| `boostByLevel` | `0.6, 0.8, 1` | Extra attack damage, attack speed and work speed as a share at levels 1, 2 and 3; 1 doubles them. |
+| `healShare` | `0.2` | Share of its maximum health a golem heals when its surge starts. |
+| `fallbackPuffs` | `8` | Steam puffs drawn per golem for players without the Adapt client. |
 
 ## Herbalism {#herbalism .pt-4 .pt-md-0}
 
@@ -745,14 +798,14 @@ Crafting leading Herbalism makes the **Verdant Artisan**. [Swap lead to Herbalis
 <video aria-label="Third-person demonstration of Gardener&#x27;s Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/1-gardeners-masterwork.3edf48db8590-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Harvest & Replant](/adapt/21-skill-herbalism#harvest-replant-herbalism-replant).
 
 Passive: hoes you craft may come out with a reach mark, shown on the hoe, covering a 3 by 3 square or, from a rare roll at level 3, a wider one. While you have Harvest Moon, right-clicking a fully grown crop with a reach hoe also harvests and replants the grown crops in that square around it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachChanceByLevel` | `0.2, 0.35, 0.5` | Share of crafted hoes that roll reach at levels 1, 2 and 3. |
+| `reachChanceByLevel` | `0.5, 0.75, 1` | Share of crafted hoes that roll reach at levels 1, 2 and 3. |
 | `topRollChance` | `0.25` | Share of level 3 reach rolls that reach 5 by 5 instead of 3 by 3. |
 
 ### Homegrown Portions
@@ -768,7 +821,7 @@ Passive: crops you harvest fully grown remember you, and food you craft or smelt
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.3, 0.5, 0.7` | Chance of the second roll at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.5, 0.75, 1` | Chance of the second roll at levels 1, 2 and 3. |
 | `portions` | `1` | Extra portions the second roll gives. |
 | `dishes` | `"bread", "cookie", "pumpkin_pie", "cake", "baked_potato", "mushroom_stew", "beetroot_soup", "rabbit_stew", "suspicious_stew"` | Dishes that count as food besides what the server calls edible, as ids without the minecraft prefix. |
 
@@ -779,7 +832,7 @@ Passive: crops you harvest fully grown remember you, and food you craft or smelt
 <video aria-label="Third-person demonstration of Seed Satchel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/3-seed-satchel.08a0ce849ea2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Seed Sower](/adapt/21-skill-herbalism#seed-sower-herbalism-seed-sower).
 
 Passive: when a right-click uses up the last seeds, carrots, potatoes or nether wart in your hand, your hand refills with up to a stack of the same item from the Backpacks you carry. It needs Wildgrowth.
 
@@ -807,7 +860,7 @@ Passive: while you have Stalker's Trail, drops from mobs you kill remember their
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bonusByLevel` | `0.1, 0.15, 0.2` | Extra damage against the remembered species at levels 1, 2 and 3. |
+| `bonusByLevel` | `0.2, 0.35, 0.5` | Extra damage against the remembered species at levels 1, 2 and 3. |
 
 ### Snare Kit
 
@@ -838,7 +891,7 @@ Passive: meat and fish that drop from mobs you kill, and food you cook or craft 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedMillisByLevel` | `3000, 5000, 8000` | How long the speed lasts at levels 1, 2 and 3, in milliseconds. |
+| `speedMillisByLevel` | `12000, 20000, 30000` | How long the speed lasts at levels 1, 2 and 3, in milliseconds. |
 | `speedAmplifier` | `1` | Speed amplifier, 0 for Speed I. |
 
 ## Kinetics {#kinetics .pt-4 .pt-md-0}
@@ -853,14 +906,14 @@ Crafting leading Kinetics makes the **Kinetic Artisan**. [Swap lead to Kinetics]
 <video aria-label="First-person demonstration of Rolling Workshop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/1-rolling-workshop.1f3dfcb0e52d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Portable Tables](/adapt/17-skill-crafting#portable-tables-crafting-stations).
 
 Passive: when you open a workstation from your hand with Field Workshop (click the air holding it) while moving, your speed and direction are saved, and closing it sends you on with a share of that speed.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `keptByLevel` | `0.6, 0.8, 1` | Share of your speed given back at levels 1, 2 and 3. |
+| `keptByLevel` | `0.8, 0.9, 1` | Share of your speed given back at levels 1, 2 and 3. |
 | `minimumSpeed` | `0.05` | Least speed, in blocks per tick, that counts as moving. |
 
 ### Gust Batch
@@ -876,7 +929,7 @@ Passive: crafting wind charges gives you a few extra per craft, except with shif
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraByLevel` | `1, 2, 3` | Extra wind charges per craft at levels 1, 2 and 3. |
+| `extraByLevel` | `2, 4, 6` | Extra wind charges per craft at levels 1, 2 and 3. |
 | `burstScaleByLevel` | `1.1, 1.2, 1.3` | How much wider a crafted charge bursts at levels 1, 2 and 3. |
 | `vanillaRadius` | `2.5` | Blocks a plain wind charge bursts across; only what lies past it gets the extra push. |
 | `push` | `0.8` | Outward push given past the plain burst. |
@@ -889,15 +942,15 @@ Passive: crafting wind charges gives you a few extra per craft, except with shif
 <video aria-label="Third-person demonstration of Ballast Packs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/3-ballast-packs.b3aa5bb6bce9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Heavy Frame](/adapt/23-skill-kinetics#heavy-frame-kinetics-heavy-frame).
 
-Passive: when you start sneaking with a mace or spear in your main hand, each completely full Backpack you carry adds knockback resistance until you stand up, on top of Heavy Frame's (sneaking with a mace or spear steadies you). Only a few Backpacks count.
+Backpacks you carry weigh down Heavy Frame's plant: each closes part of the gap to full knockback immunity by how full it is.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `perPackByLevel` | `0.05, 0.08, 0.1` | Knockback resistance per full backpack at levels 1, 2 and 3. |
-| `mostPacks` | `3` | Most backpacks that count. |
+| `perPackGapShareByLevel` | `0.2, 0.26, 0.3` | Share of the gap to full knockback immunity each full backpack closes at levels 1, 2 and 3. |
+| `mostPacks` | `3` | Most backpacks' worth that counts. |
 
 ## Nether {#nether .pt-4 .pt-md-0}
 
@@ -918,7 +971,7 @@ Passive: gear you upgrade to netherite at a smithing table can come out with Gra
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `masterworkChanceByLevel` | `0.4, 0.7, 1` | Chance a netherite upgrade rolls Masterwork at levels 1, 2 and 3. |
+| `masterworkChanceByLevel` | `0.75, 0.9, 1` | Chance a netherite upgrade rolls Masterwork at levels 1, 2 and 3. |
 | `resistPerPieceByLevel` | `0.05, 0.07, 0.1` | Resist chance each worn Masterwork netherite piece adds at levels 1, 2 and 3. |
 
 ### Crafted Skulls Burn
@@ -934,7 +987,7 @@ Passive: wither skeleton skulls you craft can fly charged when you throw them wi
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chargedByLevel` | `0.25, 0.5, 0.75` | Chance a thrown crafted skull flies charged at levels 1, 2 and 3. |
+| `chargedByLevel` | `0.5, 0.75, 1` | Chance a thrown crafted skull flies charged at levels 1, 2 and 3. |
 | `damageScale` | `1.5` | Damage times this for a charged skull. |
 | `witherTicks` | `160` | Ticks of Wither II a charged skull leaves. |
 
@@ -944,14 +997,16 @@ Passive: wither skeleton skulls you craft can fly charged when you throw them wi
 <video aria-label="First-person demonstration of Field Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/3-field-smelter.f8c6c34712c5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 30 s, 20 s, 10 s at levels 1, 2 and 3.
+Third slot. Cooldown: 16 s, 10 s, 6 s at levels 1, 2 and 3.
 
-Right-click lava or a magma block with a blast furnace in your main hand to smelt the raw iron, gold and copper and the ancient debris you carry, up to a set amount per use. Raw ores become ingots and ancient debris becomes netherite scrap, with no fuel.
+Smelt ore over lava or magma. A held blast furnace processes a mixed load. Sneak with raw ore or ancient debris to smelt just that material, also at a lit furnace or blast furnace.
+
+How to use: Right-click heat with a blast furnace, or sneak and right-click with the ore.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `30000, 20000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `itemsByLevel` | `8, 16, 32` | Raw ore smelted per use at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `16000, 10000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `itemsByLevel` | `16, 32, 64` | Raw ore smelted per use at levels 1, 2 and 3. |
 
 ## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
@@ -967,12 +1022,12 @@ Crafting leading Pickaxes makes the **Deep Artisan**. [Swap lead to Pickaxes](/a
 
 First slot. No cooldown.
 
-Put raw iron, gold or copper in the crafting grid to smelt it. One coal or charcoal from your inventory pays for 8, 12 or 16 ingots at levels 1, 2 and 3. You can split that fuel across several crafts. Shift-clicking requires enough fuel for the whole stack. At level 3, Motherlode gives each ingot a chance to produce a second one.
+Put raw iron, gold or copper in the crafting grid to smelt it. One coal or charcoal from your inventory pays for 12, 20 or 32 ingots at levels 1, 2 and 3. You can split that fuel across several crafts. Shift-clicking requires enough fuel for the whole stack. At level 3, Motherlode gives each ingot a chance to produce a second one.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `orePerCoalByLevel` | `8, 12, 16` | Raw ore smelted per coal or charcoal burned at levels 1, 2 and 3. |
+| `orePerCoalByLevel` | `12, 20, 32` | Raw ore smelted per coal or charcoal burned at levels 1, 2 and 3. |
 
 ### Deep Masterwork
 
@@ -987,7 +1042,7 @@ Passive: while you have Earthshaker, mining deepslate or obsidian with a pickaxe
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedByLevel` | `0.1, 0.2, 0.3` | Extra break speed at levels 1, 2 and 3. |
+| `speedByLevel` | `0.2, 0.4, 0.65` | Extra break speed at levels 1, 2 and 3. |
 | `durationTicks` | `40` | Ticks each surge of speed lasts, renewed while you keep digging. |
 
 ### Chisel Kit
@@ -996,14 +1051,14 @@ Passive: while you have Earthshaker, mining deepslate or obsidian with a pickaxe
 <video aria-label="First-person demonstration of Chisel Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/3-chisel-kit.02d0d7298adb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 1 s.
+Third slot. Cooldown: 1 s. Requires [Ore Chisel](/adapt/25-skill-pickaxes#ore-chisel-pickaxe-chisel).
 
 Craft a Chisel Kit and right-click natural ore with it while you have Motherlode. An attempt spends one use of the kit and leaves your pickaxe untouched. All chisel abilities and players share [one bonus per natural ore](/adapt/25-skill-pickaxes). A miss can still break the block.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `1000, 1000, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `usesByLevel` | `8, 16, 24` | Uses a chisel lasts at levels 1, 2 and 3. |
+| `usesByLevel` | `16, 32, 64` | Uses a chisel lasts at levels 1, 2 and 3. |
 | `dropChance` | `0.25` | Chance each use chips off a piece of the ore. |
 
 ## Ranged {#ranged .pt-4 .pt-md-0}
@@ -1027,7 +1082,8 @@ Passive: arrows you craft can roll a Masterwork bonus, as Grand Artisan's tools 
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `speedByLevel` | `0.1, 0.2, 0.3` | Extra speed of a Masterwork arrow at levels 1, 2 and 3. |
-| `pierceByLevel` | `0, 0, 1` | Extra mobs a Masterwork arrow pierces at levels 1, 2 and 3. |
+| `pierceByLevel` | `0, 1, 2` | Extra mobs a Masterwork arrow pierces at levels 1, 2 and 3. |
+| `launchers` | `"*"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
 
 ### Tipping Batch
 
@@ -1037,12 +1093,12 @@ Passive: arrows you craft can roll a Masterwork bonus, as Grand Artisan's tools 
 
 Second slot. No cooldown.
 
-Take the eight tipped arrows from the grid with a single click. The same potion tips up to 8, 16 or 24 more plain arrows from your inventory at levels 1, 2 and 3. Those extras go straight into your inventory. Shift-clicking gives you the standard batch.
+Take the eight tipped arrows from the grid with a single click. The same potion tips up to 16, 32 or 56 more plain arrows from your inventory at levels 1, 2 and 3. Those extras go straight into your inventory. Shift-clicking gives you the standard batch.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `arrowsByLevel` | `16, 24, 32` | Arrows one potion tips at levels 1, 2 and 3. |
+| `arrowsByLevel` | `24, 40, 64` | Arrows one potion tips at levels 1, 2 and 3. |
 
 ### Masterwork Bowstring
 
@@ -1058,7 +1114,7 @@ Passive: bows and crossbows you craft can roll a Masterwork bonus (extra durabil
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `drawByLevel` | `0.1, 0.15, 0.2` | How much further along a part draw counts at levels 1, 2 and 3. |
+| `drawByLevel` | `0.15, 0.25, 0.35` | How much further along a part draw counts at levels 1, 2 and 3. |
 
 ## Rift {#rift .pt-4 .pt-md-0}
 
@@ -1094,7 +1150,7 @@ Passive: when you craft a Rift Gate eye (an eye of ender that binds to a spot yo
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.15, 0.25, 0.35` | Chance of the pair at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.4, 0.65, 1` | Chance of the pair at levels 1, 2 and 3. |
 
 ### Void-Stitched Armor
 
@@ -1103,14 +1159,14 @@ Passive: when you craft a Rift Gate eye (an eye of ender that binds to a spot yo
 <video aria-label="Third-person demonstration of Void-Stitched Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/3-void-stitched-armor.70c040c00ca7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Void Skin](/adapt/27-skill-rift#void-skin-rift-void-skin).
 
 Passive: when a hit would kill you and you carry no ender pearl, a worn armor piece with a Masterwork bonus pays for Voidborn's rescue (a teleport to safety) instead. It loses part of that bonus, which is extra durability shown as Masterwork on the item.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `costByLevel` | `0.4, 0.3, 0.2` | Share of the piece's Masterwork bonus a save burns at levels 1, 2 and 3. |
+| `costByLevel` | `0.3, 0.2, 0.1` | Share of the piece's Masterwork bonus a save burns at levels 1, 2 and 3. |
 
 ## Seaborne {#seaborne .pt-4 .pt-md-0}
 
@@ -1131,7 +1187,7 @@ Craft a trident with the recipe this ability adds. A trident made this way can r
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceScaleByLevel` | `0.5, 0.75, 1` | Share of your Masterwork chance a crafted trident rolls at levels 1, 2 and 3. |
+| `chanceScaleByLevel` | `1, 1.75, 2.5` | Share of your Masterwork chance a crafted trident rolls at levels 1, 2 and 3. |
 
 ### Air Rations
 
@@ -1146,7 +1202,7 @@ Passive: fish you cook in a furnace or smoker, and food you craft with fish, giv
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `breathMillisByLevel` | `5000, 8000, 12000` | How long Water Breathing lasts at levels 1, 2 and 3, in milliseconds. |
+| `breathMillisByLevel` | `30000, 60000, 120000` | How long Water Breathing lasts at levels 1, 2 and 3, in milliseconds. |
 
 ### Net Maker
 
@@ -1154,28 +1210,22 @@ Passive: fish you cook in a furnace or smoker, and food you craft with fish, giv
 <video aria-label="First-person demonstration of Net Maker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/3-net-maker.7ea456e4a0c1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Fisher's Fantasy](/adapt/28-skill-seaborne#fishers-fantasy-seaborne-fishers-fantasy).
 
 Passive: fishing rods you craft can roll a Masterwork bonus (extra durability), as Grand Artisan's tools and armor do. With Deep Fortune, each catch on a Masterwork rod has an extra chance to also bring a bonus item and some experience orbs.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.05, 0.1, 0.15` | Extra bonus chance per catch at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.15, 0.25, 0.4` | Extra bonus chance per catch at levels 1, 2 and 3. |
 | `bonusXp` | `4` | Experience orbs a bonus catch awards, as Fisher's Fantasy does. |
+| `lineBlocks` | `5` | Blocks out along your look where the bonus catch starts its flight in where clients draw fly-ins. |
 
 ## Stealth {#stealth .pt-4 .pt-md-0}
 
 Crafting leading Stealth makes the **Silent Artisan**. [Swap lead to Stealth](/adapt/mutation-abilities/stealth#crafting)
 
 [← Previous](/adapt/mutation-abilities/crafting#seaborne "Tidal Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/crafting#swords "Bladed Artisan")
-
-**Smoke Hem**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Smoke Hem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/2-smoke-hem.bd88329e8da4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Smoke Hem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/2-smoke-hem.f52060f57e78-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Felt Lining
 
@@ -1184,30 +1234,40 @@ Crafting leading Stealth makes the **Silent Artisan**. [Swap lead to Stealth](/a
 <video aria-label="Third-person demonstration of Felt Lining" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/1-felt-lining.e9a68a31d9f1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Umbral Form](/adapt/upgrades/stealth#umbral-form-upgraded-stealth-umbral-form).
 
-Passive: armor you craft carries your mark. While you wear enough of your own marked pieces and are not sneaking, a mob that is not facing you cannot start targeting you.
+Armor lined with wool keeps you unseen while you walk, then sprint, then jump, as long as nothing sees you.
+
+How to use: Craft an armor piece with two wool at any crafting grid, then wear your lined pieces.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `piecesByLevel` | `4, 3, 2` | Own crafted pieces needed at levels 1, 2 and 3. |
-| `lookingAlignment` | `0.3` | How squarely a mob must face you to still notice you, from -1 to 1. |
+| `piecesByLevel` | `4, 3, 2` | Own lined pieces worn that keep you unseen at levels 1, 2 and 3. |
+| `posturesByLevel` | `1, 2, 3` | How many of walking, sprinting and jumping keep you unseen at levels 1, 2 and 3. |
+| `playerSightRange` | `24` | Blocks within which another player can see you. |
+| `playerSightHalfAngle` | `70` | Degrees either side of a player's look inside which they see you. |
+| `breakMillis` | `1500` | Milliseconds the unseen state stays off after you strike or take a hit. |
+| `wispIntervalMillis` | `900` | Milliseconds between the wisps at your boots while you move unseen. |
 
-### Soft Soles
+### Smoke Hem
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soft Soles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/2-soft-soles.58b5a45d69a6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smoke Hem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/2-smoke-hem.bd88329e8da4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smoke Hem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/2-smoke-hem.f52060f57e78-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 20 s, 14 s, 8 s at levels 1, 2 and 3. Requires [Silent Step](/adapt/29-skill-stealth#silent-step-stealth-silent-step).
 
-Passive: boots you craft carry your mark. While you wear your own marked boots, sculk sensors and shriekers do not pick up your footsteps, from level 2 also your landings, swimming and splashing, and at level 3 your eating, drinking and handling of items.
+When a mob spots you while you are unseen, a smoke pellet from your pack bursts and the mob loses you again.
+
+How to use: Carry a smoke pellet; gunpowder and an ink sac craft four.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `quietWindowMillis` | `4000` | After a hushed vibration, how long later ones are hushed without a new cue, in milliseconds. |
+| `cooldownMillisByLevel` | `20000, 14000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `spotRange` | `16` | Blocks within which a mob that spots you triggers the hem. |
+| `pelletsPerSave` | `1` | Smoke pellets spent per save. |
 
 ### Skull Mask
 
@@ -1216,14 +1276,21 @@ Passive: boots you craft carry your mark. While you wear your own marked boots, 
 <video aria-label="Third-person demonstration of Skull Mask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-stealth/3-skull-mask.906948071a9e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Silent Step](/adapt/29-skill-stealth#silent-step-stealth-silent-step).
 
-Passive: a zombie head, skeleton skull, creeper head or wither skeleton skull you craft with Craftable Skulls works as a mask. Wearing it, mobs of that kind (their variants such as husks and strays included) ignore you until you come close, though a mob you hit still fights back.
+Craft a mob head into your helmet. Mobs of that kind ignore you unless you hit one or come very close. The helmet keeps its armor.
+
+How to use: Craft a helmet with a mob head at any crafting grid, then wear it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `noticeDistanceByLevel` | `8, 5, 2` | Blocks within which a mob of the mask's kind still notices you at levels 1, 2 and 3. |
+| `distanceByLevel` | `6, 3, 0` | Blocks within which a mob of the mask's family still notices you at levels 1, 2 and 3. |
+| `halfRangeFromLevel` | `3` | The first level at which every other hostile notices you from a shorter distance. |
+| `halfRangeScale` | `0.5` | Share of a hostile's usual notice range that remains for it from that level on. |
+| `struckMillis` | `60000` | Milliseconds a mob you struck keeps seeing you through the mask. |
+| `struckCap` | `64` | Most struck mobs remembered per player. |
+| `families` | `creeper_head = [creeper], dragon_head = [enderman], piglin_head = [piglin, piglin_brute], skeleton_skull = [skeleton, stray, bogged], wither_skeleton_skull = [wither_skeleton], zombie_head = [zombie, husk, drowned, zombie_villager]` | Mob kinds each head fools, by head item name. |
 
 ## Swords {#swords .pt-4 .pt-md-0}
 
@@ -1254,14 +1321,16 @@ Passive: a sword you craft that comes out with Grand Artisan's Masterwork bonus 
 <video aria-label="Third-person demonstration of Pocket Whetstone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-swords/2-pocket-whetstone.baf9e5ee0c3f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 1 min.
+Second slot. Cooldown: 35 s, 25 s, 15 s at levels 1, 2 and 3. Requires [Whetstone Ritual](/adapt/30-skill-swords#whetstone-ritual-sword-whetstone-ritual).
 
-Sneak and right-click with a sword while holding a grindstone in your off hand to get Whetstone Ritual's sharpening (bonus damage on sword hits for a while) without placing the grindstone. It gives a share of the ritual's bonus and costs no durability or experience levels.
+Sharpen a sword anywhere with a carried grindstone. At top rank the portable ritual gives a quarter more sharpness damage.
+
+How to use: Sneak and right-click with a sword. Hold a grindstone off hand or keep that hand free.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `60000, 60000, 60000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.5, 0.75, 1` | Share of the ritual's sharpness a held grindstone gives at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `35000, 25000, 15000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shareByLevel` | `0.8, 1, 1.25` | Share of the ritual's sharpness a portable grindstone gives at levels 1, 2 and 3. |
 
 ### Mended Edge
 
@@ -1271,11 +1340,12 @@ Sneak and right-click with a sword while holding a grindstone in your off hand t
 
 Third slot. No cooldown.
 
-Passive: each mob you kill with a sword that carries a Masterwork bonus (extra durability shown as Masterwork on the item) restores some of the sword's durability. Player kills do not count.
+Kills with a worn Masterwork sword repair the edge and grant Strength for the next fight.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `temperTicksByLevel` | `60, 100, 160` | Duration of Strength in ticks after a Masterwork repair. |
 | `repairByLevel` | `1, 2, 3` | Durability regained per kill at levels 1, 2 and 3. |
 
 ## Taming {#taming .pt-4 .pt-md-0}
@@ -1290,14 +1360,14 @@ Crafting leading Taming makes the **Wild Artisan**. [Swap lead to Taming](/adapt
 <video aria-label="First-person demonstration of Fitted Tack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-taming/1-fitted-tack.575099a42ef5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 8.5 s, 7 s, 5 s at levels 1, 2 and 3.
+First slot. Cooldown: 7 s, 5 s, 3 s at levels 1, 2 and 3. Requires [Tame Regeneration](/adapt/31-skill-taming#tame-regeneration-tame-health-regeneration).
 
 Passive: saddles, wolf armor and horse armor you craft can roll a Masterwork bonus, as Grand Artisan's tools and armor do. With Alpha, when a mob or player hurts a pet wearing a Masterwork piece, the pet heals extra on top of Alpha's healing.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `8500, 7000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healScaleByLevel` | `1.25, 1.5, 2` | Tame Regeneration healing times this for a pet in Masterwork tack, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `7000, 5000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `healScaleByLevel` | `1.5, 2, 3` | Tame Regeneration healing times this for a pet in Masterwork tack, at levels 1, 2 and 3. |
 
 ### Crafted Treats
 
@@ -1312,7 +1382,7 @@ Passive: food you craft becomes a treat. Right-click one of your pets with a tre
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedMillisByLevel` | `5000, 10000, 15000` | How long a treat speeds the pet at levels 1, 2 and 3, in milliseconds. |
+| `speedMillisByLevel` | `20000, 40000, 60000` | How long a treat speeds the pet at levels 1, 2 and 3, in milliseconds. |
 | `healing` | `8` | Health a treat restores, twice what a plain feed gives. |
 | `speedAmplifier` | `0` | Speed amplifier a treat gives, 0 for Speed I. |
 | `dishes` | `"bread", "cookie", "pumpkin_pie", "cake", "baked_potato", "mushroom_stew", "beetroot_soup", "rabbit_stew"` | Dishes that count as food besides what the server calls edible, as ids without the minecraft prefix. |
@@ -1324,14 +1394,14 @@ Passive: food you craft becomes a treat. Right-click one of your pets with a tre
 <video aria-label="Third-person demonstration of Pet Collar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-taming/3-pet-collar.c1e5de58f39d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 30 s.
+Third slot. Cooldown: 25 s, 18 s, 12 s at levels 1, 2 and 3. Requires [Beast Recall](/adapt/31-skill-taming#beast-recall-tame-beast-recall).
 
 Craft a Pet Collar and put it on a pet by right-clicking your pet with it, up to a cap of collared pets. Sneak and right-click the air holding another collar to teleport every collared pet in a loaded area to you. It needs One Mind. A collared pet that dies or passes to another owner frees its collar.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `30000, 30000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `petsByLevel` | `1, 2, 3` | Pets you can collar at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `25000, 18000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `petsByLevel` | `2, 4, 6` | Pets you can collar at levels 1, 2 and 3. |
 
 ## TragOul {#tragoul .pt-4 .pt-md-0}
 
@@ -1347,12 +1417,15 @@ Crafting leading TragOul makes the **Sanguine Artisan**. [Swap lead to TragOul](
 
 First slot. No cooldown.
 
-Sneak as you pick up a blood globe from Bone Harvest to save it. Place a saved globe in your off hand and craft one tool or piece of armor. A blood globe can give the item a high Masterwork durability bonus, guaranteed at level 3. A bone globe from Charnel Compactor refunds one of each plain stackable ingredient. For example, crafting an iron pickaxe returns one ingot and one stick.
+A kept globe is spent by your next iron or diamond tool or armor craft, or any gear craft while it is in your off hand. Blood rolls Masterwork from the top of its range, sure at level 3; bone hands back one of every input.
+
+How to use: Sneak over a Bone Harvest blood globe to keep it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `topShareByLevel` | `0.5, 0.333, 0.25` | Top share of the Masterwork bonus range a blood globe rolls from at levels 1, 2 and 3. |
+| `inventoryTiers` | `"iron", "diamond"` | Material prefixes of gear that spends a globe kept anywhere in the inventory; other gear spends only an off-hand globe. |
 
 ### Ossuary Repair
 
@@ -1367,7 +1440,7 @@ Craft a damaged armor piece with the repair recipe this ability adds to mend it,
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `repairPerBoneByLevel` | `8, 12, 16` | Durability each bone restores at levels 1, 2 and 3. |
+| `repairPerBoneByLevel` | `12, 20, 32` | Durability each bone restores at levels 1, 2 and 3. |
 | `marrowByLevel` | `0.05, 0.1, 0.15` | Marrow Armor bonus written on a mended piece at levels 1, 2 and 3. |
 | `marrowShare` | `0.25` | Share of a hit one full point of bonus takes off, standing in for Marrow Armor's own absorb. |
 | `mostReduction` | `0.15` | Most of a hit the mended pieces together take off. |
@@ -1378,7 +1451,7 @@ Craft a damaged armor piece with the repair recipe this ability adds to mend it,
 <video aria-label="First-person demonstration of Charnel Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/3-charnel-compactor.8ea87028c491-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Compactor](/adapt/17-skill-crafting#compactor-crafting-compactor).
 
 Sneak and press swap hands while looking at a crafting table to press the bones you carry into bone blocks and your rotten flesh into leather. Every few bone blocks pressed roll for a bone globe, which Blood Set Craft spends from your off hand to hand back one of each material of a tool or armor craft.
 
@@ -1419,16 +1492,16 @@ Craft Hand Wraps and hold them in your off hand: your punches with an empty main
 <video aria-label="Third-person demonstration of Stitched Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-unarmed/2-stitched-combo.69eb5e8e515b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Combo Chain](/adapt/33-skill-unarmed#combo-chain-unarmed-combo-chain).
 
-Passive: while you have Unbroken Combo, your punches with an empty main hand deal extra damage when the Hand Wraps in your off hand carry a Masterwork bonus. A bigger bonus adds more damage, up to a cap.
+Each 25 Masterwork points in your hand wraps adds a step of bonus damage to every punch, up to three steps. Your normal Combo Chain builds on top.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `stacksByLevel` | `1, 2, 3` | Most damage steps at levels 1, 2 and 3. |
 | `pointsPerStack` | `25` | Masterwork points per damage step. |
-| `damagePerStack` | `0.05` | Damage each step adds, as a share of the punch. |
+| `damagePerStack` | `0.25` | Damage each step adds, as a share of the punch. |
 
 ### Quick Rewrap
 
@@ -1436,7 +1509,7 @@ Passive: while you have Unbroken Combo, your punches with an empty main hand dea
 <video aria-label="First-person demonstration of Quick Rewrap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-unarmed/3-quick-rewrap.6e004570bf06-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Iron Fists](/adapt/33-skill-unarmed#iron-fists-unarmed-iron-fists).
 
 Passive: when you punch with an empty main hand and the Hand Wraps in your off hand are worn out, they rewrap at once from string in your inventory, restoring part of their uses, so that punch already counts. It needs Titan Fists.
 

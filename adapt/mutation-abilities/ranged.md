@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Ranged"
 description: "The abilities of every mutation Ranged leads"
 published: true
-date: 2026-12-23T12:33:42.602Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,13 +19,6 @@ Ranged leading Agility makes the **Fleet Marksman**. [Swap lead to Agility](/ada
 
 [← Previous](/adapt/mutation-abilities/pickaxe#unarmed "Iron-Fisted Delver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#architect "Stonewrought Marksman")
 
-**Slipped Guard**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Slipped Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/2-slipped-guard.8abb7263e6dc-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Slipped Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/2-slipped-guard.7e87e8293623-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 ### Air Draw
 
 <div class="adapt-demo">
@@ -35,7 +28,9 @@ Ranged leading Agility makes the **Fleet Marksman**. [Swap lead to Agility](/ada
 
 First slot. No cooldown.
 
-Draw a bow in midair to fall slowly while you draw, for a limited time each jump. An arrow you shoot in midair, even when only partly drawn, flies as a fully drawn critical shot, and your first arrow hit before you land refills your Skyrunner mid-air charges.
+Drawing a bow in the air slows your fall. Half draws fly as full shots, and your first hit before landing refills Skyrunner.
+
+How to use: Draw a bow while airborne.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -44,24 +39,31 @@ Draw a bow in midair to fall slowly while you draw, for a limited time each jump
 | `fullDrawSpeed` | `3` | Speed of a fully drawn arrow, in blocks per tick. |
 | `minimumDraw` | `0.5` | Least draw an air shot needs to fly fully drawn, from 0 to 1. 0.5 is half a draw. |
 | `cooldownMillis` | `0` | Cooldown after an air shot, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 
-### Kick Shot
+### Slipped Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Kick Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/2-kick-shot.8640dab66de0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Slipped Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/2-slipped-guard.8abb7263e6dc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slipped Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/2-slipped-guard.7e87e8293623-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-Shoot a bow while you sneak in midair against a wall, as when clinging with Skyrunner, and the shot kicks you off the wall, away from where you aimed. Your kicks refill when you land.
+While you draw a bow, the first melee blow that would hit you is sidestepped. You slip clear, keep your draw, and your next shot flies at full strength.
+
+How to use: Get hit in melee while drawing a bow.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `kickByLevel` | `1, 1.5, 2` | How many times Lunge Shot's push the kick gives at levels 1, 2 and 3. |
-| `kicksPerAirtimeByLevel` | `1, 2, 2` | Kicks allowed per airtime at levels 1, 2 and 3. |
-| `lungePush` | `0.9` | Lunge Shot's push the kick is measured against, in blocks per tick. |
-| `lift` | `0.25` | Least upward speed of a kick, in blocks per tick. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow", "minecraft:crossbow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `slipBlocksByLevel` | `2, 2.5, 3` | Blocks you slip clear of the blow at levels 1, 2 and 3. |
+| `fullDrawWindowMillis` | `1500` | Milliseconds after a slip in which your next shot flies fully drawn. |
+| `fullDrawSpeed` | `3` | Speed of a fully drawn arrow, in blocks per tick. |
+| `minimumDraw` | `0.5` | Least draw the answering shot needs to fly fully drawn, from 0 to 1. 0.5 is half a draw. |
 
 ### Running Release
 
@@ -72,14 +74,20 @@ Shoot a bow while you sneak in midair against a wall, as when clinging with Skyr
 
 Third slot. No cooldown.
 
-Passive: if you start drawing a bow while sprinting, the arrow flies faster, more the faster you were running, and you keep sprinting after the shot.
+Drawing a bow no longer slows you down. Run at full pace with the string drawn; shots loosed on the run fly faster. Full speed needs the Adapt client.
+
+How to use: Draw a bow while moving.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedBonusByLevel` | `0.1, 0.2, 0.3` | Extra arrow speed at Wind Up's top speed, at levels 1, 2 and 3. |
-| `sprintSpeed` | `0.2` | Least running speed, in blocks per tick, that counts as a sprint shot. |
-| `topSpeed` | `0.4` | Running speed, in blocks per tick, that gives the full bonus, Wind Up's top speed. |
+| `launchers` | `"minecraft:bow", "minecraft:crossbow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `keepSpeedByLevel` | `0.5, 0.75, 1` | Share of your movement speed the Adapt client keeps while drawing, at levels 1, 2 and 3. Vanilla keeps 0.2. |
+| `keepSprintLevel` | `3` | Least level at which starting a draw no longer drops your sprint on the Adapt client. |
+| `fallbackSpeedCap` | `0.3` | Largest movement speed bonus a vanilla client gets while drawing, as a share of its speed. |
+| `releaseSpeedBonusByLevel` | `0.1, 0.2, 0.3` | Extra arrow speed for a shot loosed faster than a walk, at levels 1, 2 and 3. |
+| `walkSpeed` | `0.22` | Ground speed, in blocks per tick, a shot has to beat to count as loosed on the run. A walk is about 0.22. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
@@ -87,73 +95,73 @@ Ranged leading Architect makes the **Stonewrought Marksman**. [Swap lead to Arch
 
 [← Previous](/adapt/mutation-abilities/ranged#agility "Fleet Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#axes "Cleaving Marksman")
 
-**Watchtower**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Watchtower" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-watchtower.f7585f29aceb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Watchtower" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-watchtower.d3fa9e27219e-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Span Shot**
+### Span Shot
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Span Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/1-span-shot.d4719f0c4ccd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Span Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/1-span-shot.dd01203de337-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Long Trowel**
+First slot. No cooldown.
+
+Sneak and shoot with a block in your off hand: a path of that block builds from your feet to where the arrow lands, as a staircase where it climbs.
+
+How to use: Sneak and shoot with a block in your off hand.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `maxLengthByLevel` | `24, 40, 64` | Most blocks one span lays at levels 1, 2 and 3. |
+| `blocksPerTick` | `4` | Blocks laid per tick, before the server-wide buildBlocksPerTick cap. |
+| `stairSlopeDegrees` | `30` | Slope in degrees above which the span is laid as a staircase. |
+
+### Long Trowel
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Long Trowel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/2-long-trowel.564ca379768b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Long Trowel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/2-long-trowel.6b8fdf84e53f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Bank Shot Walls
+Second slot. Cooldown: 1 s, 0.75 s, 0.5 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bank Shot Walls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/1-bank-shot-walls.fbbd6db4ef09-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Shoot a block face with a block in your off hand and Builder's Wand covers it from where you stand, up to 48 blocks away.
 
-First slot. No cooldown.
-
-Passive: your arrows bounce off blocks you placed, keeping their speed, and each bounce adds damage to the arrow's next hit. Only blocks you placed since you last joined count.
+How to use: Shoot a block face with a block in your off hand.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bouncesByLevel` | `2, 3, 4` | Most bounces off your blocks per arrow at levels 1, 2 and 3. |
-| `damagePerBounceByLevel` | `1, 1.5, 2` | Damage an arrow gains per bounce at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `1000, 750, 500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `areaByLevel` | `9, 16, 25` | Most blocks one shot adds to the struck face at levels 1, 2 and 3. |
+| `rangeByLevel` | `32, 40, 48` | Farthest a struck face may be from you, in blocks, at levels 1, 2 and 3. |
+| `blocksPerTick` | `8` | Blocks laid per tick, before the server-wide buildBlocksPerTick cap. |
 
-### Nailed Down
+### Watchtower
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Nailed Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/2-nailed-down.64e3ca169d50-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Watchtower" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-watchtower.f7585f29aceb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Watchtower" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-watchtower.d3fa9e27219e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Third slot. Cooldown: 1 min, 50 s, 40 s at levels 1, 2 and 3.
 
-Passive: when your arrow hits a mob or player pinned by Hunter's Web (a Snare Arrow hit cuts its movement hard) while it stands against a block you placed, it cannot move at all for a moment. Only blocks you placed since you last joined count.
+Press swap-hands with your bow on the ground and a block pillar lifts you up, ringed with a parapet. It folds back down after a while.
+
+How to use: Press swap-hands with a bow in hand.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rootTicksByLevel` | `20, 30, 40` | Ticks a nailed creature cannot move at levels 1, 2 and 3. |
-| `perTargetTicksByLevel` | `200, 160, 120` | Ticks before the same creature can be nailed again at levels 1, 2 and 3. |
-
-### Ladder Arrow
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Ladder Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-ladder-arrow.616795edfc4b-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Hold ladders or scaffolding in your off hand and shoot the side of a block: a column of them is placed from where the arrow hit down to the ground. Each one placed uses one from your off hand.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rungsByLevel` | `6, 10, 14` | Most ladders or scaffolds one arrow lays at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `60000, 50000, 40000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `heightByLevel` | `4, 6, 8` | Blocks the tower lifts you at levels 1, 2 and 3. |
+| `lifeTicksByLevel` | `600, 900, 1200` | Ticks the tower stands before it folds at levels 1, 2 and 3. |
+| `stepTicks` | `3` | Ticks between lifts while the tower rises. |
+| `foldStepTicks` | `4` | Ticks between blocks as the tower folds. |
+| `liftVelocity` | `0.42` | Upward velocity of each lift, in blocks per tick. |
+| `foldWaitTicks` | `40` | Ticks a fold step waits for you to land on the top block before the rest folds at once. |
+| `spareLifts` | `3` | Lifts allowed beyond one per level before a tower that cannot rise stops where it is. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
@@ -170,16 +178,19 @@ Ranged leading Axes makes the **Cleaving Marksman**. [Swap lead to Axes](/adapt/
 
 First slot. No cooldown.
 
-Passive: each arrow hit strips a layer of armor from the target, stacking up to a cap, and the layers fade a few seconds after your last hit. An arrow that hits a player holding up a shield disables the shield for a moment instead.
+Every arrow hit shreds armor as Sundering Cleave does, and your arrows hit harder for each stack. An arrow on a raised shield knocks it down briefly.
+
+How to use: Hit creatures with arrows.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `capShareByLevel` | `0.5, 0.75, 1` | Share of Sunder's stack cap arrows reach at levels 1, 2 and 3. |
-| `shieldTicksByLevel` | `20, 40, 60` | Ticks a raised shield is disabled by an arrow at levels 1, 2 and 3. |
-| `sunderCap` | `4` | Sunder's stack cap the share applies to. |
-| `armorPerStack` | `1` | Armor points each layer strips. |
-| `fadeTicks` | `100` | Ticks the layers last after the last arrow. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `stacksByLevel` | `3, 4, 5` | Most shred stacks arrows build at levels 1, 2 and 3 when Sundering Cleave is not held. Held, its own cap applies. |
+| `fallbackArmorByLevel` | `2, 2.5, 3` | Armor each stack removes at levels 1, 2 and 3 when Sundering Cleave is not held. |
+| `damagePerStack` | `0.05` | Share of the arrow's damage each stack adds on that target. |
+| `shieldDisableTicksByLevel` | `30, 40, 50` | Ticks an arrow disables a raised shield at levels 1, 2 and 3. |
+| `shieldLockMillis` | `8000` | Milliseconds before the same target's shield can be disabled by you again. |
 
 ### Cleaving Shot
 
@@ -190,15 +201,19 @@ Passive: each arrow hit strips a layer of armor from the target, stacking up to 
 
 Second slot. No cooldown.
 
-Passive: when a fully drawn arrow hits a mob or player, the targets standing just behind it, along the arrow's path, take a share of the hit's damage.
+An arrow hit from at least half a draw cleaves into the creatures around the target and shreds their armor. A full draw that kills cleaves once more.
+
+How to use: Hit a creature in a crowd.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraMobsByLevel` | `1, 2, 3` | Mobs behind the target that are hit at levels 1, 2 and 3. |
-| `shareByLevel` | `0.3, 0.4, 0.5` | Share of the arrow's damage each mob behind takes at levels 1, 2 and 3. |
-| `reach` | `3` | Blocks behind the target the split reaches. |
-| `coneCosine` | `0.5` | How tightly behind the target a mob must stand, as the cosine of the cone. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `minDraw` | `0.5` | Draw, from 0 to 1, an arrow needs to cleave. |
+| `targetsByLevel` | `2, 3, 5` | Creatures around the target one cleave hits at levels 1, 2 and 3. |
+| `shareByLevel` | `0.4, 0.6, 0.8` | Share of the arrow's damage each cleaved creature takes at levels 1, 2 and 3. |
+| `radius` | `3` | Blocks around the target the cleave reaches. |
 
 ### Felling Arrow
 
@@ -207,15 +222,20 @@ Passive: when a fully drawn arrow hits a mob or player, the targets standing jus
 <video aria-label="Third-person demonstration of Felling Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/3-felling-arrow.edf58a750c45-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
+Third slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
-Passive: a fully drawn arrow that hits a log or nether stem knocks logs off the top of that trunk, and they go straight into your inventory.
+A full draw arrow into a natural tree fells all of it as Timberfall would, and the wood flies back to you. Your best hotbar axe pays the wear.
+
+How to use: Shoot a tree trunk with a full draw.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `logsByLevel` | `1, 2, 3` | Logs knocked off per arrow at levels 1, 2 and 3. |
-| `maxTrunk` | `32` | Most trunk blocks climbed to find the top. |
+| `cooldownMillisByLevel` | `4000, 3000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `maxRange` | `48` | Blocks between you and the struck trunk the arrow can fell from. |
+| `maxTrunk` | `32` | Most trunk blocks searched below the struck block to find the foot of the tree. |
+| `wearPerLog` | `1` | Axe durability spent for each log felled. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
@@ -232,13 +252,17 @@ Ranged leading Blocking makes the **Shielded Marksman**. [Swap lead to Blocking]
 
 First slot. No cooldown.
 
-Sneak and stand still with a shield in your off hand, then shoot a bow: the arrow gets an extra share of the damage bonus Stormshot gives your arrows. While you draw in that stance, projectiles that hit you deal less damage.
+With a shield in your off hand, drawing a bow keeps the shield up. Mob shots from the front are blocked, melee is softened, and one player shot per rest is blocked.
+
+How to use: Draw a bow with a shield in your off hand.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bonusShareByLevel` | `0.5, 0.75, 1` | Share of Heavy Draw's damage bonus that stance arrows get at levels 1, 2 and 3. Stormshot's bonus counts when held; Heavy Draw counts as level 1 when not learned. |
-| `stillSpeedSquared` | `0.0025` | Largest squared horizontal speed, in blocks per tick, that still counts as standing still. |
+| `frontArcDegrees` | `120` | Width of the covered arc in front of you, in degrees. |
+| `meleeReductionByLevel` | `0.5, 0.65, 0.8` | Share of a melee hit the shield takes while you draw, at levels 1, 2 and 3. |
+| `restMillisByLevel` | `1500, 1250, 1000` | Milliseconds after a blocked player shot in which further player shots get through, at levels 1, 2 and 3. Mob shots are always blocked. |
+| `axeDisableTicks` | `100` | Ticks an axe hit takes the shield out after the blow it softens, as vanilla disables a shield. |
 
 ### Bash Shot
 
@@ -249,13 +273,20 @@ Sneak and stand still with a shield in your off hand, then shoot a bow: the arro
 
 Second slot. No cooldown.
 
-Shoot a bow soon after a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) and the arrow flies as a fully drawn critical shot. If it hits the target you bashed, Levitation lifts it.
+A melee hit on your shield while you draw bashes the attacker back and slows it, and your next arrow at it flies at full draw speed as a critical hit.
+
+How to use: Take a melee hit on your shield while drawing.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowTicksByLevel` | `20, 30, 40` | Ticks after a bash in which an arrow gets the full draw, at levels 1, 2 and 3. |
-| `floatersLevelByLevel` | `1, 2, 3` | Floaters level used for the lift at levels 1, 2 and 3. |
+| `launchers` | `"minecraft:bow", "minecraft:crossbow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `shoveBlocksByLevel` | `3, 4, 5` | Blocks the attacker is bashed back at levels 1, 2 and 3. |
+| `slowTicks` | `30` | Ticks the bashed attacker is slowed. |
+| `critWindowMillis` | `3000` | Milliseconds after a bash in which your next shot at the attacker flies at full draw as a critical hit. |
+| `perAttackerMillis` | `4000` | Milliseconds before the same attacker can be bashed again. |
+| `aimConeDegrees` | `25` | Widest sideways angle between your shot and the attacker, in degrees, for a shot to count as aimed at it. |
 | `fullDrawSpeed` | `3` | Speed of a fully drawn arrow, in blocks per tick. |
 
 ### Grudge Seeker
@@ -267,13 +298,22 @@ Shoot a bow soon after a Bulwark Bash (sprint, jump and hit a target while falli
 
 Third slot. No cooldown.
 
-Passive: when a mob or player hits you while you hold up a shield, arrows you shoot from a bow in the next few seconds curve toward that attacker while it stays in range. You do not need to aim at it.
+Shots your shield blocks build a grudge. Your next arrow from at least a half draw seeks the latest shooter and hits harder for every shot it blocked. It does not seek players.
+
+How to use: Block shots, then shoot back.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `memoryTicksByLevel` | `100, 160, 200` | Ticks a shield attacker is remembered at levels 1, 2 and 3. |
-| `range` | `32` | Blocks within which the arrow keeps seeking the attacker. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `bonusPerGrudgeByLevel` | `0.2, 0.3, 0.4` | Extra damage of the grudge arrow for each blocked shot, at levels 1, 2 and 3. |
+| `maxGrudgesByLevel` | `3, 4, 5` | Most blocked shots from one shooter that count, at levels 1, 2 and 3. |
+| `playerGrudgeCap` | `2` | Most blocked shots from a player that count at any level. |
+| `seekPlayers` | `false` | Whether the grudge arrow also turns toward a player shooter. |
+| `minForce` | `0.5` | Least draw the answering shot needs, from 0 to 1. 0.5 is half a draw. |
+| `windowMillis` | `10000` | Milliseconds after the last blocked shot in which a grudge can still be answered. |
+| `range` | `48` | Blocks within which the arrow keeps seeking the shooter. |
 | `turnDegreesPerTick` | `12` | Largest turn of the arrow per tick, in degrees. |
 | `seekTicks` | `60` | Ticks the arrow keeps seeking after it leaves the bow. |
 
@@ -282,20 +322,6 @@ Passive: when a mob or player hits you while you hold up a shield, arrows you sh
 Ranged leading Brewing makes the **Distilled Marksman**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#ranged)
 
 [← Previous](/adapt/mutation-abilities/ranged#blocking "Shielded Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#chronos "Timeless Marksman")
-
-**Contagion**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Contagion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/2-contagion.a7153c288ac1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Contagion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/2-contagion.72743a0bef2e-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Battle Tonic**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Battle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/3-battle-tonic.293b12742d63-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Battle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/3-battle-tonic.51b7189c6ca3-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Vial Arrow
 
@@ -311,63 +337,58 @@ Hold a splash or lingering potion in your off hand and shoot a fully drawn bow: 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `shotsPerPotionByLevel` | `2, 3, 4` | Shots one potion lasts at levels 1, 2 and 3. |
 | `strengthByLevel` | `0.4, 0.6, 0.8` | Share of the potion's strength each arrow's splash carries at levels 1, 2 and 3. |
 | `splashRadius` | `4` | Radius of an arrow's splash, in blocks. |
+| `lingerTicks` | `200` | Ticks a lingering cloud stays where the arrow landed, where the server can leave one. |
 
-### Shattering Shot
+### Contagion
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shattering Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/2-shattering-shot.5d3b789983f6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Contagion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/2-contagion.a7153c288ac1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Contagion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/2-contagion.72743a0bef2e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: when your arrow passes through a thrown splash or lingering potion in midair, yours or anyone's, the potion bursts on the spot and splashes a wider area than normal. Its harmful effects never touch you.
+An arrow kill on a creature carrying your harmful potions bursts them onto everything nearby, and those creatures burst too when they fall.
+
+How to use: Kill a dosed creature with an arrow.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusScaleByLevel` | `1.5, 1.75, 2` | How many times a normal splash radius the burst reaches at levels 1, 2 and 3. |
-| `splashRadius` | `4` | Radius of a normal splash, in blocks. |
-| `catchRadius` | `0.75` | Blocks from the arrow within which a potion counts as hit. |
-| `flightTicks` | `60` | Ticks an arrow is watched for potions after it leaves the bow. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `radiusByLevel` | `4, 5, 6` | Blocks around the body each burst reaches at levels 1, 2 and 3. |
+| `chainCapByLevel` | `3, 5, 8` | How many bursts one chain can make at levels 1, 2 and 3. |
 
-### Lofted Dose
+### Battle Tonic
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lofted Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/3-lofted-dose.4be86f7dc82d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Battle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/3-battle-tonic.293b12742d63-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Battle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/3-battle-tonic.51b7189c6ca3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: when your arrow hit lifts a mob or player with Levitation, as a Snare Arrow from Hunter's Web does, every harmful effect already on it lasts longer. Each target can be affected only once every few seconds.
+Arrow hits on enemies add time back to the potions you drank, up to their full length, so your buffs last as long as you keep hitting.
+
+How to use: Drink potions, then keep hitting.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stretchByLevel` | `1.25, 1.5, 2` | How many times their remaining time harmful effects last after the lift, at levels 1, 2 and 3. |
-| `perTargetTicks` | `200` | Ticks before the same creature can be stretched again. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `refillTicksByLevel` | `40, 60, 80` | Ticks each hit adds back to every helpful potion effect you drank at levels 1, 2 and 3. |
+| `regenerationBonusTicksByLevel` | `0, 0, 20` | Extra ticks each hit adds to Regeneration at levels 1, 2 and 3, still never past its drunk length. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
 Ranged leading Chronos makes the **Timeless Marksman**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#ranged)
 
 [← Previous](/adapt/mutation-abilities/ranged#brewing "Distilled Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#crafting "Forged Marksman")
-
-**Clockstop Arrows**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Clockstop Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/3-clockstop-arrows.ccc9e8bb2e06-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Clockstop Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/3-clockstop-arrows.1f80a4c445da-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Stopped Volley**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Stopped Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/2-stopped-volley.7f569fd87e61-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stopped Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/2-stopped-volley.bdce3a59d8fb-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Replayed Shot
 
@@ -376,54 +397,72 @@ Ranged leading Chronos makes the **Timeless Marksman**. [Swap lead to Chronos](/
 <video aria-label="Third-person demonstration of Replayed Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/1-replayed-shot.6541f001fca2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 8 s.
+First slot. Cooldown: 3 s, 2 s, 1.5 s at levels 1, 2 and 3.
 
-Passive: a moment after a fully drawn bow shot, a second arrow fires from the spot where yours left, along the same path, without using an arrow. It deals a share of the shot's damage, sets off none of your other ranged abilities and never hits you.
+Every full draw is followed by an echo that leaves your bow a moment later and flies at the creature your arrow hit, or along the shot's path if it missed. Echoes spend no arrow, cannot be picked up and cannot echo.
+
+How to use: Shoot with a full draw.
 
 | Key | Default | What it does |
 |---|---|---|
-| `damageShareAtFirstLevel` | `0.6` | Share of the shot's base damage the replay deals at level 1. |
-| `damageShareAtTopLevel` | `1` | Share of the shot's base damage the replay deals at the top level. |
-| `delayTicks` | `30` | Ticks between the shot and its replay. |
+| `cooldownMillisByLevel` | `3000, 2000, 1500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `damageShareByLevel` | `0.6, 0.8, 1` | Share of the shot's damage the echo deals at levels 1, 2 and 3. |
+| `delayTicks` | `12` | Ticks between the shot and its echo. |
 | `fullDrawForce` | `1` | Draw strength a shot needs, from 0 to 1. |
-| `cooldownMillis` | `8000` | Cooldown after a replay, in milliseconds. |
+| `range` | `48` | Furthest the echo aims at the creature the shot hit, in blocks. |
+| `turnDegreesPerTick` | `5` | Largest turn of the echo per tick toward its target, in degrees. |
+| `seekTicks` | `30` | Ticks the echo keeps turning toward its target after it leaves the bow. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 
-### Unspent Quiver
+### Stopped Volley
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unspent Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/2-unspent-quiver.d0027249dd95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stopped Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/2-stopped-volley.7f569fd87e61-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stopped Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/2-stopped-volley.bdce3a59d8fb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 25 s, 20 s, 15 s at levels 1, 2 and 3.
 
-When Second Chance rewinds you, recover 50%, 75% or 100% of the plain arrows you spent and lost in the last ten seconds, rounded down. Free shots, arrows still in the world and arrows anyone has already collected or recovered do not count.
+Press swap-hands while drawing to stop time for your arrows: every shot hangs a block in front of the bow, aimed where you aimed. Press it again, or wait out the hold, and they all fly together with bonus damage.
+
+How to use: Press swap-hands while drawing, shoot, press again.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `refundByLevel` | `0.5, 0.75, 1` | Share of the rewound window's arrows put back at levels 1, 2 and 3. |
-| `rewindWindowTicks` | `200` | How far back Second Chance looks for lost arrows, in ticks. |
+| `cooldownMillisByLevel` | `25000, 20000, 15000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `maxArrowsByLevel` | `3, 4, 5` | Most arrows the stopped moment holds at levels 1, 2 and 3. |
+| `damageBonusByLevel` | `0.2, 0.3, 0.4` | Damage added to every held arrow on release at levels 1, 2 and 3, as a share. |
+| `sessionMillis` | `6000` | Milliseconds the stopped moment lasts before it lets go by itself. |
+| `holdDistance` | `1` | Blocks in front of the bow where a held arrow hangs. |
 
-### Slowing Pin
+### Clockstop Arrows
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Slowing Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/3-slowing-pin.8ab6e68ae845-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Clockstop Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/3-clockstop-arrows.ccc9e8bb2e06-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Clockstop Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/3-clockstop-arrows.1f80a4c445da-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: each arrow hit on a mob or player pinned by Hunter's Web (a Snare Arrow hit cuts its movement hard) adds a stack and more Slowness. Enough stacks root it (stop it in place) for a moment, and stacks reset after a few seconds without a hit.
+Each arrow hit slows the creature's clock, and the third hit within a few seconds stops it in place for a moment. Bosses are stopped for half as long, a creature can be stopped once per lock, and players are only slowed.
+
+How to use: Hit the same creature three times.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stacksPerHitByLevel` | `1, 1, 2` | Aberrant Touch stacks each pinning hit adds at levels 1, 2 and 3. |
-| `rootTicksByLevel` | `20, 30, 40` | Ticks a rooted creature stays in place at levels 1, 2 and 3. |
-| `rootAtStacks` | `5` | Stacks that root the creature, as Aberrant Touch roots at five. |
-| `rootAmplifier` | `10` | Slowness amplifier of the root. |
-| `stackResetTicks` | `100` | Ticks without a pinning hit after which the stacks start over. |
-| `maxSlownessAmplifier` | `3` | Highest slowness amplifier the stacks build to before the root. |
-| `slownessTicks` | `60` | Ticks of slowness each stack gives at least. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `stacksToStop` | `3` | Hits on one creature that stop it. |
+| `stackWindowTicks` | `80` | Ticks after a hit within which the next hit stacks. |
+| `slowTicks` | `80` | Ticks a stack of slowed time lasts. |
+| `stopTicksByLevel` | `20, 30, 40` | Ticks a stopped creature stays stopped at levels 1, 2 and 3. |
+| `bossStopShare` | `0.5` | Share of the stop a boss gets. |
+| `stopLockTicks` | `160` | Ticks after a stop before the same creature can be stopped again. |
+| `playerMaxStacks` | `2` | Most stacks a player can be given; players are never stopped. |
+| `rootAmplifier` | `10` | Slowness amplifier the stop gets where the server cannot scale a creature's ticks. |
+| `trackedTargetLimit` | `256` | Creatures tracked before spent stacks are swept. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
@@ -444,7 +483,8 @@ Right-click with a bow while you carry no arrows to turn flint, sticks and feath
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `arrowsByLevel` | `2, 4, 8` | Arrows one empty draw crafts at levels 1, 2 and 3. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `arrowsByLevel` | `4, 8, 12` | Arrows one empty draw crafts at levels 1, 2 and 3. |
 | `arrowsPerSet` | `4` | Arrows made from one flint, one stick and one feather. |
 | `bulkArtisanMultiplier` | `2` | How many times as many arrows a draw crafts while Bulk Artisan is learned. |
 
@@ -455,13 +495,14 @@ Right-click with a bow while you carry no arrows to turn flint, sticks and feath
 <video aria-label="Third-person demonstration of Kept Tips" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/2-kept-tips.34955d34609a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Arrow Recovery](/adapt/26-skill-ranged#arrow-recovery-ranged-recovery).
 
 Passive: every few hits your tipped arrows land on a mob or player, one tipped arrow with the same effect comes back to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `keepEveryByLevel` | `4, 3, 2` | One in this many tipped arrow hits comes back with its tip, at levels 1, 2 and 3. |
 
 ### Bundled Volley
@@ -470,13 +511,15 @@ Passive: every few hits your tipped arrows land on a mob or player, one tipped a
 <video aria-label="First-person demonstration of Bundled Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/3-bundled-volley.0e4a2f6a4ac0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
+Third slot. Cooldown: 4.5 s, 3.5 s, 2.5 s at levels 1, 2 and 3.
 
 Shoot a bow with a bundle holding plain arrows in your off hand to fire extra arrows from the bundle, fanned out beside your shot. Each extra arrow deals a share of the main arrow's damage.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `4500, 3500, 2500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `extraArrowsByLevel` | `1, 2, 3` | Extra arrows a split shot spends from the bundle at levels 1, 2 and 3. |
 | `extraDamageShare` | `0.4` | Share of the shot's damage each extra arrow deals. |
 | `spreadDegrees` | `5` | Angle between the shot and each pair of extra arrows, in degrees. |
@@ -500,8 +543,9 @@ Passive: when your arrow hits a block, chests, barrels, spawners and vaults arou
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `1500, 1500, 1500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `radiusByLevel` | `3, 5, 6` | Blocks around the arrow searched at levels 1, 2 and 3. |
-| `outlineTicksByLevel` | `100, 160, 200` | Ticks the outlines stay at levels 1, 2 and 3. |
+| `outlineTicksByLevel` | `180, 240, 320` | Ticks the outlines stay at levels 1, 2 and 3. |
 | `oreLevel` | `3` | Level from which ores are outlined too. |
 | `maxOutlines` | `32` | Most outlines one arrow shows. |
 
@@ -518,6 +562,8 @@ Start drawing a bow while looking at a mob or player to note its weak spot for a
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `armorIgnoredByLevel` | `0.2, 0.35, 0.5` | Share of the target's armor arrows ignore at levels 1, 2 and 3. |
 | `markTicks` | `600` | Ticks a looked-over creature stays marked. |
 | `lookRange` | `48` | Blocks a drawn bow reads a creature from. |
@@ -528,14 +574,16 @@ Start drawing a bow while looking at a mob or player to note its weak spot for a
 <video aria-label="First-person demonstration of Brush Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-discovery/3-brush-shot.179c55cff0fc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 10 s, 7 s, 4 s at levels 1, 2 and 3.
+Third slot. Cooldown: 7.5 s, 5 s, 3 s at levels 1, 2 and 3.
 
-Passive: an arrow that hits suspicious sand or suspicious gravel turns it into plain sand or gravel and puts a random archaeology find in your inventory. The find is rolled at random, not the item buried in that block.
+An arrow that lands in sand, gravel or soft earth brushes out the nearest suspicious block close by with Archaeologist's rolls, and Fetch Shot brings the find to you.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 7000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `7500, 5000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `rareChance` | `0.15` | Chance the find is one of Archaeologist's rare rewards. |
+| `searchRadiusByLevel` | `3, 4, 5` | Blocks around the arrow searched for suspicious sand or gravel at levels 1, 2 and 3. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
 
@@ -557,7 +605,8 @@ Passive: when your arrow kills a mob wearing or holding enchanted gear, it may d
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bookChanceByLevel` | `0.2, 0.35, 0.5` | Chance a bow kill drops a book at levels 1, 2 and 3. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `bookChanceByLevel` | `0.3, 0.45, 0.65` | Chance a bow kill drops a book at levels 1, 2 and 3. |
 | `rangeMultiplierByLevel` | `1.5, 2, 3` | How many times the book chance a long range kill gets at levels 1, 2 and 3. |
 | `longRange` | `20` | Blocks from the mob from which a kill counts as long range. |
 
@@ -569,12 +618,19 @@ Passive: when your arrow kills a mob wearing or holding enchanted gear, it may d
 
 Second slot. No cooldown.
 
-Passive: your piercing arrows, which is every arrow while you have Stormshot, ignore the target's Protection and Projectile Protection. Each level of those enchantments it wears adds damage instead.
+A full draw or crossbow bolt steals one beneficial effect from a mob. Protective enchantments on its armor lose strength and add damage to your shot.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damagePerLevelByLevel` | `0.5, 0.75, 1` | Damage each worn Protection level adds at levels 1, 2 and 3. |
+| `stolenTicksByLevel` | `100, 160, 240` | Longest borrowed enchantment in ticks. |
+| `stealableEffects` | `"resistance", "strength", "regeneration", "speed", "fire_resistance", "invisibility"` | Beneficial effects a charged shot can steal, in priority order. |
+| `launchers` | `"minecraft:bow", "minecraft:crossbow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `pointsIgnoredByLevel` | `4, 6, 8` | Protection points against arrows the shot ignores at levels 1, 2 and 3; Protection gives 1 per level and Projectile Protection 2. |
+| `damagePerLevelByLevel` | `0.25, 0.375, 0.5` | Damage each worn protective enchantment level adds at levels 1, 2 and 3. |
+| `maxLevelsCounted` | `8` | Most protective enchantment levels that add damage. |
+| `perTargetTicks` | `60` | Ticks before the same target can be broken again. |
 
 ### Reroll Shot
 
@@ -582,14 +638,16 @@ Passive: your piercing arrows, which is every arrow while you have Stormshot, ig
 <video aria-label="First-person demonstration of Reroll Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/3-reroll-shot.3d8cb293711a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 30 s, 20 s, 10 s at levels 1, 2 and 3.
+Third slot. Cooldown: 16 s, 10 s, 6 s at levels 1, 2 and 3.
 
-Shoot a fully drawn arrow into an enchanting table near you to reroll its enchantment offers for you, as Fate Weaver's reroll does. Each reroll uses lapis lazuli and experience levels.
+Shoot an enchanting table and its offers reshuffle for you, for one lapis and one level. Cheaper than Offer Reroll.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `30000, 20000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `8, 12, 16` | Farthest the table may be from you, in blocks, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `16000, 10000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow", "minecraft:crossbow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `rangeByLevel` | `12, 20, 32` | Farthest the table may be from you, in blocks, at levels 1, 2 and 3. |
 | `lapisCost` | `1` | Lapis lazuli each reroll costs. |
 | `levelCost` | `1` | Experience levels each reroll costs. |
 
@@ -599,81 +657,79 @@ Ranged leading Excavation makes the **Earthen Marksman**. [Swap lead to Excavati
 
 [← Previous](/adapt/mutation-abilities/ranged#enchanting "Runic Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#golemancy "Clockwork Marksman")
 
-**Sleeper Shot**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Sleeper Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/2-sleeper-shot.b757f378084b-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Clod Burst**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Clod Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/3-clod-burst.c51e115cdbb5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Clod Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/3-clod-burst.3b1e724d9050-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 ### Digging Shot
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Digging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/1-digging-shot.4d73b3cd1e5f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 1 s, 0.5 s, 0.25 s at levels 1, 2 and 3.
+First slot. Cooldown: 0.5 s, 0.35 s, 0.25 s at levels 1, 2 and 3.
 
-Passive: when your arrow hits soft ground such as dirt, sand, gravel, clay, mud or snow within range, the block breaks and its drops go straight into your inventory. From level 2, a few soft blocks around it break too, across the face the arrow hit.
+An arrow into soft ground digs a 3 by 3 patch around it and the blocks fly to you, with your finds rolled as if you had dug them.
+
+How to use: Shoot soft ground.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `1000, 500, 250` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `24, 32, 40` | Farthest a dug block may be from you, in blocks, at levels 1, 2 and 3. |
-| `neighboursByLevel` | `0, 2, 4` | Neighbours dug with the hit block at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `500, 350, 250` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `rangeByLevel` | `32, 40, 48` | Farthest a dug block may be from you, in blocks, at levels 1, 2 and 3. |
 
-### Soft Landing Recovery
+### Sleeper Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soft Landing Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/2-soft-landing-recovery.0ebfb51364c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sleeper Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/2-sleeper-shot.b757f378084b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: your plain arrows that land in soft ground such as dirt, sand, gravel or mud come straight back to your inventory, if they land within range of you.
+Arrows that land in soft ground burrow in and erupt under the next hostile to cross them.
+
+How to use: Shoot into dirt, sand or gravel.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `16, 32, 48` | Farthest a stuck arrow may be from you, in blocks, at levels 1, 2 and 3. |
+| `projectiles` | `"minecraft:arrow"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `lifeTicksByLevel` | `400, 600, 800` | Ticks a buried arrow stays armed at levels 1, 2 and 3. |
+| `armedByLevel` | `3, 4, 5` | Arrows armed at once at levels 1, 2 and 3; a new one retires the oldest. |
+| `bonusByLevel` | `1.25, 1.5, 1.75` | Multiplier on the damage the arrow carried at impact, at levels 1, 2 and 3. |
+| `pinTicksByLevel` | `20, 30, 40` | Ticks Pinning Shot's slowness holds the mob hit, at levels 1, 2 and 3. |
+| `pinAmplifier` | `2` | Amplifier of the slowness the eruption applies. |
+| `playerShare` | `0.5` | Share of the damage a player standing on the exact block takes. |
+| `killCreditRange` | `32` | Blocks from the buried arrow's mob within which the shooter must stand for the kill to pay XP and loot. |
+| `puffTicks` | `40` | Ticks between the dust puffs a buried arrow gives off. |
+| `fallbackCap` | `6` | Damage cap used when neither hand holds a bow or crossbow. |
 
-### Spray Ricochet
+### Clod Burst
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spray Ricochet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/3-spray-ricochet.47918c066667-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Clod Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/3-clod-burst.c51e115cdbb5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Clod Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-excavation/3-clod-burst.3b1e724d9050-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: when your arrow hits soft ground such as dirt, sand, gravel or mud, a clod of that block flies at the nearest hostile mob around it and hurts what it hits.
+Arrows that hit a creature on soft ground fling clods of earth into the hostiles around it.
+
+How to use: Shoot creatures standing on soft ground.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `clodsByLevel` | `1, 1, 2` | Clods each bounce throws at levels 1, 2 and 3. |
-| `damageShareByLevel` | `0.5, 0.75, 1` | Share of a normal clod's damage each clod deals at levels 1, 2 and 3. |
-| `clodDamage` | `4` | Damage of a normal clod. |
-| `reach` | `12` | Blocks around the bounce searched for a hostile mob. |
-| `clodSpeed` | `1.2` | Speed of a clod, in blocks per tick. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `clodsByLevel` | `2, 3, 4` | Clods one arrow flings, one per hostile, at levels 1, 2 and 3. |
+| `damageByLevel` | `5, 6, 7` | Damage of each clod at levels 1, 2 and 3. |
+| `reach` | `8` | Blocks around the impact searched for hostiles to fling clods at. |
+| `missRadius` | `3` | Blocks from a hostile an arrow striking soft ground still counts, with no creature hit. |
+| `slownessAmplifier` | `1` | Amplifier of the slowness a clod applies; 1 is Slowness II. |
+| `slownessTicks` | `40` | Ticks of slowness a clod applies. |
 
 ## Golemancy {#golemancy .pt-4 .pt-md-0}
 
 Ranged leading Golemancy makes the **Clockwork Marksman**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#ranged)
 
 [← Previous](/adapt/mutation-abilities/ranged#excavation "Earthen Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#herbalism "Verdant Marksman")
-
-**Iron Mantlet**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Mantlet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/2-iron-mantlet.aa8588efe854-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Iron Mantlet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/2-iron-mantlet.c0f90060e954-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Spotter Shot
 
@@ -684,33 +740,51 @@ Ranged leading Golemancy makes the **Clockwork Marksman**. [Swap lead to Goleman
 
 First slot. No cooldown.
 
-Passive: when one of your golems near you is fighting a mob or player, arrows you shoot from a bow curve toward its target. Your arrows never hit your own golems.
+Your arrows pass through your golems and curve onto the creature your nearest golem is fighting.
+
+How to use: Shoot near your golems.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `golemRangeByLevel` | `12, 18, 24` | Blocks from you within which a fighting golem guides your arrows, at levels 1, 2 and 3. |
 | `turnShareByLevel` | `0.5, 0.75, 1` | Share of Heartseeker's turn the arrows get at levels 1, 2 and 3. |
 | `heartseekerTurnDegrees` | `12` | Heartseeker's turn per tick, in degrees, that the share applies to. |
 | `seekRange` | `48` | Blocks within which an arrow keeps seeking the mob. |
 | `seekTicks` | `60` | Ticks an arrow keeps seeking after it leaves the bow. |
 
-### Golem Ricochet
+### Iron Mantlet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Ricochet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/2-golem-ricochet.bd6829bcb544-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Iron Mantlet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/2-iron-mantlet.aa8588efe854-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Mantlet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/2-iron-mantlet.c0f90060e954-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: an arrow that hits one of your iron golems bounces off it toward the mob or player that golem is fighting, with extra damage for each bounce. If the golem is not fighting, the arrow passes through it harmlessly.
+Your golems near a line of fire jump in and take arrows meant for you, and your shots past them hit harder.
+
+How to use: Fight with your golems between you and the enemy.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bouncesByLevel` | `1, 1, 2` | Golem bounces per arrow at levels 1, 2 and 3. |
-| `bonusByLevel` | `0.1, 0.2, 0.3` | Extra damage per bounce at levels 1, 2 and 3. |
-| `leastSpeed` | `1.5` | Least speed of a bounced arrow, in blocks per tick. |
+| `interceptProjectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `reductionByLevel` | `0.5, 0.65, 0.8` | Share of the arrow's damage the golem is spared, at levels 1, 2 and 3. |
+| `interceptMillisByLevel` | `2000, 1500, 1000` | Milliseconds before the same golem can take another arrow, at levels 1, 2 and 3. |
+| `playerInterceptMillis` | `2000` | Milliseconds after a golem takes a player's arrow before another player arrow is taken for you, however many golems you have. |
+| `damageBonusByLevel` | `0.15, 0.2, 0.25` | Extra damage of your arrows with a golem ahead of you on the line to the target, at levels 1, 2 and 3. |
+| `searchBlocks` | `12` | Blocks from you within which golems are looked at for cover. |
+| `coverBlocks` | `3` | Blocks from the line between shooter and you within which a golem steps in. |
+| `lungeSpeed` | `0.6` | Blocks a golem is pushed toward the line each tick of its lunge, as speed. |
+| `lungeLift` | `0.2` | Upward speed of the lunge. |
+| `leastDamage` | `2` | Damage a taken arrow counts for at the least, before the reduction. |
+| `unknownShooterBlocks` | `16` | Blocks behind an arrow with no known shooter that the shot is taken to come from. |
+| `behindRangeBlocks` | `4` | Blocks from you within which a golem ahead of you adds to your arrows. |
+| `behindLineBlocks` | `2` | Blocks from the line to your target within which a golem ahead of you adds to your arrows. |
 
 ### Avenging Shot
 
@@ -721,33 +795,24 @@ Passive: an arrow that hits one of your iron golems bounces off it toward the mo
 
 Third slot. No cooldown.
 
-Passive: when a mob or player hits one of your golems, your next arrow hit on that attacker within a few seconds deals extra damage.
+Arrows on a creature that recently hit your golem deal much more damage and mend the golem it struck.
+
+How to use: Shoot what attacks your golems.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowTicksByLevel` | `60, 80, 100` | Ticks after the golem is hit in which the arrow avenges it, at levels 1, 2 and 3. |
-| `doubledForce` | `0.5` | Extra damage of the avenging arrow, Force Shot's push doubled. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `windowTicks` | `100` | Ticks after a creature hits one of your golems in which your arrows on it are avenging. |
+| `bonusByLevel` | `0.5, 0.75, 1` | Extra damage of an avenging arrow at levels 1, 2 and 3. |
+| `healShareByLevel` | `0.2, 0.3, 0.4` | Share of the damage an avenging arrow deals that mends the golem struck, at levels 1, 2 and 3. |
+| `mendRangeBlocks` | `48` | Blocks from you within which the struck golem is mended. |
 
 ## Herbalism {#herbalism .pt-4 .pt-md-0}
 
 Ranged leading Herbalism makes the **Verdant Marksman**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#ranged)
 
 [← Previous](/adapt/mutation-abilities/ranged#golemancy "Clockwork Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#hunter "Feral Marksman")
-
-**Thorn Seed**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Thorn Seed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/3-thorn-seed.74212b48cd35-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Thorn Seed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/3-thorn-seed.ab2eaaf0a166-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Poultice Shot**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Poultice Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-poultice-shot.556fe2b3ed26-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Poultice Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-poultice-shot.a9ccee4ac4be-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Bramble Arrow
 
@@ -756,45 +821,82 @@ Ranged leading Herbalism makes the **Verdant Marksman**. [Swap lead to Herbalism
 <video aria-label="Third-person demonstration of Bramble Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/1-bramble-arrow.60210a06a6ee-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
+First slot. No cooldown.
 
-Passive: when your arrow lands on top of grass, dirt or farmland, it plants a sweet berry bush there, using one sweet berry from your inventory. Mobs that walk into the bush are slowed and hurt, as by any berry bush.
+Every arrow that hits a creature standing on natural ground wraps its legs in a berry bush that holds it and scratches it. Players are only slowed.
 
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bushAgeByLevel` | `1, 2, 3` | Age the bush is planted at, at levels 1, 2 and 3. |
-
-### Pollen Arrow
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Pollen Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-pollen-arrow.c5c37018c687-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
-
-Hold any flower in your off hand and shoot a bow: crops around the spot where the arrow lands grow. The flower is not used up.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `3, 4, 5` | Blocks around the landing that crops grow in at levels 1, 2 and 3. |
-| `stages` | `1` | Growth stages each crop gains. |
-
-### Scarecrow Stance
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Scarecrow Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/3-scarecrow-stance.eef067b8d760-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: arrows you shoot from a bow while standing on farmland fly faster, which also makes them hit harder.
+How to use: Hit mobs with arrows.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedBonusByLevel` | `0.1, 0.2, 0.3` | Extra arrow speed from farmland at levels 1, 2 and 3. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `surfaces` | `"grass_block", "dirt", "coarse_dirt", "rooted_dirt", "podzol", "mycelium", "mud", "moss_block", "sand", "red_sand", "gravel", "clay", "stone", "granite", "diorite", "andesite", "deepslate", "tuff", "netherrack", "sandstone", "red_sandstone"` | Blocks a creature must stand on, by block name. |
+| `bindTicksByLevel` | `40, 50, 60` | Ticks the creature is held in the bush, and the bush stands, at levels 1, 2 and 3. |
+| `scratchTicks` | `10` | Ticks between thorn scratches while bound. |
+| `scratchDamage` | `1` | Damage of each thorn scratch. |
+| `perMobMillis` | `8000` | Milliseconds before the same creature can be bound again. |
+| `perPlayerMillis` | `10000` | Milliseconds before the same player can be slowed again. |
+| `playerSlowTicks` | `20` | Ticks of slowness a struck player gets. |
+| `playerSlowAmplifier` | `1` | Slowness amplifier a struck player gets; 1 is Slowness II. |
+| `trackedTargetLimit` | `256` | Creatures tracked before expired lockouts are swept. |
+
+### Poultice Shot
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Poultice Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-poultice-shot.556fe2b3ed26-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Poultice Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-poultice-shot.a9ccee4ac4be-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown.
+
+Arrows heal your pets, golems and allies instead of hurting them. Each heal costs one crop. Iron Stomach adds extra healing.
+
+How to use: Carry crops and shoot an ally.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `foods` | `minecraft:beetroot = 1, minecraft:carrot = 3, minecraft:glistering_melon_slice = 2, minecraft:glow_berries = 2, minecraft:golden_carrot = 6, minecraft:melon_slice = 2, minecraft:potato = 1, minecraft:sweet_berries = 2, minecraft:wheat = 1` | Crops that work as medicine, with the health each heals before the level scale. |
+| `doubled` | `"minecraft:golden_carrot", "minecraft:glistering_melon_slice"` | Crops that heal double. |
+| `healScaleByLevel` | `1, 1.25, 1.5` | Share of a crop's health that heals at levels 1, 2 and 3. |
+| `regenTicksByLevel` | `60, 80, 100` | Ticks of Regeneration I the target gets at levels 1, 2 and 3. |
+| `capByLevel` | `20, 30, 40` | Most health one target can be healed in a minute at levels 1, 2 and 3. |
+| `perTargetMillis` | `3000` | Milliseconds before the same target can be mended again. |
+| `windowMillis` | `60000` | Milliseconds the per-target health cap covers. |
+| `trackedTargetLimit` | `256` | Targets tracked before expired timers are swept. |
+
+### Thorn Seed
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Thorn Seed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/3-thorn-seed.74212b48cd35-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thorn Seed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/3-thorn-seed.ab2eaaf0a166-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
+
+Press swap-hands, then shoot: a thicket of thorns grows where the arrow lands, slowing and hurting what walks in.
+
+How to use: Press swap-hands with a bow, then shoot.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow", "minecraft:crossbow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `sizeByLevel` | `5, 7, 9` | Width of the square thicket at levels 1, 2 and 3. |
+| `lifeTicksByLevel` | `200, 240, 300` | Ticks the thicket stands at levels 1, 2 and 3. |
+| `armTicks` | `100` | Ticks after the Bow Key within which the next arrow carries the seed. |
+| `rippleTicks` | `2` | Ticks between each ring of the ripple as the thicket grows outward. |
+| `groundReach` | `3` | Blocks above and below the landing the thicket looks for ground and crops. |
+| `vines` | `true` | Whether vines cling to walls beside the bushes. |
+| `slowShare` | `0.6` | Share of its speed a creature in the thicket loses. |
+| `thornDamage` | `1` | Damage a creature in the thicket takes each damage interval. |
+| `damageTicks` | `20` | Ticks between thorn damage. |
+| `pulseTicks` | `10` | Ticks between checks of what stands in the thicket. |
+| `slowGraceTicks` | `5` | Ticks the slow outlasts one check. |
+| `growStages` | `1` | Growth stages each crop in the thicket gains. |
 
 ## Hunter {#hunter .pt-4 .pt-md-0}
 
@@ -816,6 +918,8 @@ Passive: when your arrow leaves a mob or player badly hurt, it is marked with a 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `woundedShareByLevel` | `0.3, 0.4, 0.5` | Health share at or under which a hit mob leaves a trail, at levels 1, 2 and 3. |
 | `extraRangeByLevel` | `8, 16, 24` | Blocks of lock range past Trueflight's at levels 1, 2 and 3. |
 | `trueflightRange` | `24` | Trueflight's lock range the bonus adds to, in blocks. |
@@ -830,13 +934,15 @@ Passive: when your arrow leaves a mob or player badly hurt, it is marked with a 
 <video aria-label="First-person demonstration of Snare Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/2-snare-bolt.5490ea26bc24-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+Second slot. Cooldown: 14 s, 10 s, 7 s at levels 1, 2 and 3.
 
 Hold a crafted snare (the Stalker's Trail trap) in your off hand and shoot a fully drawn bow to send it with the arrow. A target it hits is held in place for a moment, and if it hits a block, the snare is set there and holds the first hostile mob that steps on it. Bosses, wardens and elder guardians are never held.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `14000, 10000, 7000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `holdTicksByLevel` | `20, 30, 40` | Ticks a snared mob is held at levels 1, 2 and 3. |
 | `armedTicks` | `600` | Ticks an armed snare waits for a mob. |
 | `triggerRadius` | `1` | Blocks from an armed snare within which a hostile mob sets it off. |
@@ -850,11 +956,14 @@ Hold a crafted snare (the Stalker's Trail trap) in your off hand and shoot a ful
 
 Third slot. No cooldown.
 
-Passive: repeated arrow hits on the same mob or player build stacks, and each stack makes your arrows on it hit harder. Your next melee hit on that target spends all the stacks for bonus damage. Hitting a different target with an arrow starts over.
+Consecutive arrows snare and reveal your quarry as you build Predator Focus. Close in and spend the stacks on a melee hit before the trail goes cold.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `focusTicks` | `120` | Ticks before an untouched quarry loses its focus stacks. |
+| `snareTicksByLevel` | `20, 28, 36` | Ticks a monster is snared as a shot builds a focus stack. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `hitsPerStackByLevel` | `3, 2, 2` | Arrow hits needed per stack at levels 1, 2 and 3. |
 | `maxStacksByLevel` | `3, 4, 5` | Most stacks arrows build at levels 1, 2 and 3. |
 | `perStackBonus` | `0.07` | Extra damage per stack, as Predator Focus adds. |
@@ -874,14 +983,18 @@ Ranged leading Kinetics makes the **Kinetic Marksman**. [Swap lead to Kinetics](
 
 First slot. No cooldown.
 
-Passive: an arrow you shoot at a target far below you deals extra damage for each block it dropped past a set height. From level 2 the hit also throws the mobs and players around the target away from it.
+Shoot downhill to scatter the crowd around your target. Each block past the first three adds damage, up to a limit.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `maxDrop` | `24` | Most blocks credited after the initial drop. |
+| `playerDrop` | `8` | Most blocks credited against another player. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `damagePerBlockByLevel` | `0.3, 0.4, 0.5` | Extra damage per block dropped past the free drop, at levels 1, 2 and 3. |
-| `throwShareByLevel` | `0, 0.5, 1` | Share of a Windburst throw nearby mobs take at levels 1, 2 and 3. |
-| `freeDrop` | `10` | Blocks of drop that add nothing. |
+| `throwShareByLevel` | `0.4, 0.7, 1` | Share of a Windburst throw nearby mobs take at levels 1, 2 and 3. |
+| `freeDrop` | `3` | Blocks of drop that add nothing. |
 | `throwRadius` | `3.5` | Blocks around the target within which mobs are thrown. |
 | `throwForce` | `1.2` | Horizontal speed of a full throw, in blocks per tick. |
 | `throwLift` | `0.45` | Upward speed of a full throw, in blocks per tick. |
@@ -896,11 +1009,18 @@ Passive: an arrow you shoot at a target far below you deals extra damage for eac
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-Shoot a fully drawn arrow almost straight down while you are in the air to be kicked upward. The kick also clears any fall you had built up.
+Advance while you release a full draw to put your speed into the arrow. Fire down in midair to kick yourself upward instead.
+
+How to use: Move toward the target while shooting or aim down in midair.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `startSpeed` | `0.8` | Forward speed in blocks per second where a full draw starts taking your momentum. |
+| `topSpeed` | `5.6` | Forward speed giving a full transfer in blocks per second. |
+| `speedBonusByLevel` | `0.35, 0.55, 0.8` | Maximum projectile speed bonus when advancing at each level. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `heightByLevel` | `2, 3, 4` | Blocks the kick lifts you at levels 1, 2 and 3. |
 | `downwardness` | `0.8` | How straight down the shot must go, from 0 to 1, where 1 is straight down. |
 
@@ -911,13 +1031,18 @@ Shoot a fully drawn arrow almost straight down while you are in the air to be ki
 <video aria-label="Third-person demonstration of Dropped Weight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/3-dropped-weight.3d520a63475b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Floaters](/adapt/26-skill-ranged#floaters-ranged-floaters).
 
-Passive: when your arrow hit lifts a mob or player with Levitation, as a Snare Arrow from Hunter's Web does, its cobweb cage is torn away so it rises freely. When it lands, it takes extra fall damage and loses some armor for a few seconds.
+A full draw drives creatures back. Pin one against a wall to daze it and crack its armor. Creatures lifted by Floaters also hit the ground harder and lose armor.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Launchers whose full draw drives creatures back. |
+| `pushByLevel` | `0.75, 1, 1.25` | Horizontal force of a full draw at each level. |
+| `crushDamageByLevel` | `4, 6, 8` | Extra damage when the target has its back against a solid wall. |
+| `dazeTicks` | `30` | How long a wall impact dazes a mob in ticks. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `fallMultiplierByLevel` | `1.5, 1.75, 2` | How many times its fall damage a lifted creature takes at levels 1, 2 and 3. |
 | `armorStrippedByLevel` | `2, 3, 4` | Armor points the landing strips at levels 1, 2 and 3. |
 | `crackTicks` | `100` | Ticks the armor stays cracked. |
@@ -937,11 +1062,16 @@ Ranged leading Nether makes the **Infernal Marksman**. [Swap lead to Nether](/ad
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-Hold a wither skeleton skull in your off hand and shoot a fully drawn bow to use up the skull: where the arrow hits, it bursts in a small explosion that breaks no blocks and gives Wither to everything nearby but you.
+A full draw sends a spectral skull that withers monsters around the impact. Carry a wither skeleton skull in your off hand to spend it for a longer, explosive burst.
+
+How to use: Release a full draw at a group of monsters.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `spectralShare` | `0.6` | Fraction of Wither duration on a shot without a physical skull. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `strengthByLevel` | `0.5, 0.75, 1` | Share of a thrown skull's burst the arrow carries at levels 1, 2 and 3. |
 | `blastPower` | `1` | Explosion power of a full skull burst; it never breaks blocks. |
 | `witherRadius` | `2.5` | Blocks around the burst that are withered. |
@@ -961,7 +1091,8 @@ Passive: your arrows bounce once off netherrack, magma blocks and basalt and lea
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `burnTicksByLevel` | `40, 60, 80` | Ticks a target struck by the burning arrow burns at levels 1, 2 and 3. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `burnTicksByLevel` | `80, 120, 160` | Ticks a target struck by the burning arrow burns at levels 1, 2 and 3. |
 | `speedKept` | `0.8` | Share of its speed the arrow keeps off the bounce. |
 
 ### Golden Shot
@@ -970,13 +1101,15 @@ Passive: your arrows bounce once off netherrack, magma blocks and basalt and lea
 <video aria-label="First-person demonstration of Golden Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-nether/3-golden-shot.333c14e0154e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 10 s, 7 s, 4 s at levels 1, 2 and 3.
+Third slot. Cooldown: 7 s, 4.5 s, 2.5 s at levels 1, 2 and 3.
 
-Hold a gold ingot in your off hand and shoot a piglin: the arrow deals no damage, the piglin gets the ingot, and what it gives you in the barter goes straight into your inventory. Your arrows never hurt piglins while you hold gold in your off hand.
+A soft, half-drawn arrow at a calm piglin hands it a gold ingot from your pack instead of hurting it, and what it barters flies back to you. Full-draw shots hurt as usual.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 7000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `7000, 4500, 2500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `ingotsPerShot` | `1` | Gold ingots one shot hands over. |
 | `barterTicks` | `300` | Ticks the handed ingot's barter is still sent to you. |
 
@@ -999,6 +1132,7 @@ Passive: when your arrow hits stone, deepslate, similar rock or any ore, the blo
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `deepLevel` | `3` | Level from which the arrow also breaks the stone, deepslate or ore behind the block it hit. |
 
 ### Stone Recovery
@@ -1015,6 +1149,7 @@ Passive: some of your plain arrows that hit stone, deepslate, similar rock or an
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `projectiles` | `"minecraft:arrow"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `returnEveryByLevel` | `3, 2, 1` | One in this many arrows that hit stone come back, at levels 1, 2 and 3. |
 
 ### Sighted Ore
@@ -1030,7 +1165,8 @@ Right-click with a bow while there are blocks above your head, such as undergrou
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `1000, 1000, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `8, 12, 16` | Blocks along the aim that are searched at levels 1, 2 and 3. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `reachByLevel` | `12, 18, 24` | Blocks along the aim that are searched at levels 1, 2 and 3. |
 | `outlineTicks` | `60` | Ticks an outline stays. |
 | `maxOutlines` | `24` | Most ore outlines one draw shows. |
 
@@ -1054,6 +1190,8 @@ Shoot a bow with an ender pearl in your off hand to spend the pearl and teleport
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `8000, 6000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `rangeByLevel` | `30, 45, 60` | Farthest landing, in blocks from where you shot, at levels 1, 2 and 3. |
 
 ### Rift Fetch
@@ -1070,7 +1208,8 @@ Passive: Fetch Shot pulls dropped items near your arrow's impact into your inven
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `itemsByLevel` | `8, 16, 32` | Most items one shot sends to the ender chest at levels 1, 2 and 3. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `itemsByLevel` | `16, 32, 64` | Most items one shot sends to the ender chest at levels 1, 2 and 3. |
 | `radius` | `4` | Blocks around the impact searched for items. |
 | `afterFetchTicks` | `3` | Ticks after the impact before the leftovers go to the ender chest, so Fetch Shot takes its share first. |
 
@@ -1087,6 +1226,7 @@ Passive: your arrows hit endermen instead of letting them teleport away. A hit e
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `anchorTicksByLevel` | `60, 80, 100` | Ticks a struck enderman stays anchored at levels 1, 2 and 3. |
 | `driftAllowed` | `4` | Blocks an anchored enderman may move before it is pulled back. |
 
@@ -1110,6 +1250,8 @@ Passive: arrows you shoot from a bow while in water or rain lose less speed unde
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `dragCutByLevel` | `0.5, 0.75, 1` | Share of water drag taken away at levels 1, 2 and 3. |
 | `stormLevel` | `2` | Level from which wet arrow hits count toward lightning. |
 | `hitsPerStrike` | `3` | Wet arrow hits on the same creature that call lightning. |
@@ -1130,8 +1272,9 @@ Passive: your arrow hits on a mob or player in water drag it down, and for a mom
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `dragBlocksByLevel` | `2, 3, 4` | Blocks a hit drags the creature down at levels 1, 2 and 3. |
-| `noSwimTicksByLevel` | `40, 60, 80` | Ticks the creature cannot swim up at levels 1, 2 and 3. |
+| `noSwimTicksByLevel` | `60, 90, 120` | Ticks the creature cannot swim up at levels 1, 2 and 3. |
 | `dragSpeedPerRootBlock` | `0.35` | Downward speed per square root block of drag, in blocks per tick. |
 
 ### Skipping Shot
@@ -1148,7 +1291,9 @@ Passive: an arrow you shoot from a bow at a low angle skips off water when it co
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `skipsByLevel` | `1, 2, 3` | Skips per arrow at levels 1, 2 and 3. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `skipsByLevel` | `2, 3, 5` | Skips per arrow at levels 1, 2 and 3. |
 | `shallowness` | `0.35` | Steepest shot that still skims, as the share of its speed that goes up or down. |
 | `speedGainPerSkip` | `0.1` | Speed an arrow gains per skip. |
 | `skipLift` | `0.7` | Share of its downward speed a skip turns upward. |
@@ -1173,6 +1318,7 @@ Passive: an arrow you shoot while hidden (invisible, or sneaking unseen by any m
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `multiplierShareByLevel` | `0.4, 0.6, 0.8` | Share of Assassinate's multiplier a hidden arrow gets at levels 1, 2 and 3. |
 | `assassinateMultiplier` | `2` | Assassinate's multiplier the share applies to. |
 | `quietTicks` | `60` | Ticks the target and the mobs around it cannot turn on you. |
@@ -1192,7 +1338,8 @@ Passive: an arrow that hits a tripwire, tripwire hook, pressure plate or sculk s
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `16, 24, 32` | Farthest a trap may be from you, in blocks, at levels 1, 2 and 3. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `rangeByLevel` | `24, 36, 48` | Farthest a trap may be from you, in blocks, at levels 1, 2 and 3. |
 | `silentBreakLevel` | `2` | Level from which the arrow breaks traps silently instead of setting them off. |
 
 ### Spotted Pin
@@ -1204,11 +1351,15 @@ Passive: an arrow that hits a tripwire, tripwire hook, pressure plate or sculk s
 
 Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
 
-Passive: when a mob starts targeting you, your next arrow hit on it within a few seconds pins it (cuts its movement hard) for a few seconds.
+Shoot the monster that spotted you to pin it, vanish from view and shake off nearby pursuers.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `15000, 12000, 9000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `vanishTicksByLevel` | `40, 60, 80` | How long the archer vanishes after pinning a spotter. |
+| `escapeRadius` | `12` | Range at which visible pursuers lose your trail. |
+| `maxPursuers` | `12` | Most pursuers checked by a single escape. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `windowTicksByLevel` | `40, 60, 80` | Ticks after being spotted in which the arrow pins, at levels 1, 2 and 3. |
 | `pinAmplifier` | `3` | Slowness tier of the pin, Pinning Shot's full strength. |
 | `pinTicks` | `120` | Ticks the pin lasts, Pinning Shot's full length. |
@@ -1228,11 +1379,14 @@ Ranged leading Swords makes the **Bladed Marksman**. [Swap lead to Swords](/adap
 
 First slot. No cooldown.
 
-Passive: every arrow hit makes the target bleed (take damage over time) for a moment. Arrows that hit a target at low health also deal extra damage.
+Arrows leave bleeding wounds. A hit on a badly wounded monster deals extra damage and scatters barbs that make nearby monsters bleed too.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `splinterTargetsByLevel` | `2, 4, 6` | Monsters struck by splinters from a finishing shot. |
+| `splinterRadius` | `5` | Maximum distance a barb travels from the target. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `bleedMillisByLevel` | `1000, 1500, 2000` | Milliseconds an arrow's bleed lasts at levels 1, 2 and 3. |
 | `executeShareByLevel` | `0.5, 0.75, 1` | Share of Executioner's Edge's bonus arrows get at levels 1, 2 and 3. |
 | `damagePerPulse` | `0.5` | Damage of each bleed pulse. |
@@ -1248,11 +1402,13 @@ Passive: every arrow hit makes the target bleed (take damage over time) for a mo
 
 Second slot. No cooldown.
 
-Passive: while you have Stormshot, your arrows slow a running mob or player they hit for a few seconds, and a hit player stops sprinting.
+A heavy arrow steals a runner’s momentum. Monsters stop in their tracks, players lose their sprint, and you gain Speed II for the chase.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rootTicksByLevel` | `15, 25, 35` | Ticks a heavy shot holds a running monster in place. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `slowTicksByLevel` | `40, 60, 80` | Ticks the target is slowed at levels 1, 2 and 3. |
 | `slow` | `0.45` | Share of its speed the target loses. |
 | `runSpeed` | `0.14` | Horizontal speed, in blocks per tick, from which a target counts as running. |
@@ -1266,25 +1422,21 @@ Passive: while you have Stormshot, your arrows slow a running mob or player they
 
 Third slot. No cooldown.
 
-Passive: when your arrow hit lifts a mob or player with Levitation, as a Snare Arrow from Hunter's Web does, its cobweb cage is torn away. For a few seconds after, your critical sword hits (hits while falling) on it while it floats deal extra damage.
+Carry a sword on your hotbar to launch grounded creatures with arrows. Follow a launched or airborne hit with a sprinting sword cut or critical hit for extra damage.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchByLevel` | `0.5, 0.7, 0.9` | Lift of a grounded mob shot while you have a sword ready. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `bonusDamageByLevel` | `2, 3, 4` | Extra damage of the falling swing at levels 1, 2 and 3. |
-| `liftTicks` | `100` | Ticks after the lift in which the swing counts. |
+| `liftTicks` | `100` | Ticks after the arrow hit in which the swing counts. |
 
 ## Taming {#taming .pt-4 .pt-md-0}
 
 Ranged leading Taming makes the **Wild Marksman**. [Swap lead to Taming](/adapt/mutation-abilities/taming#ranged)
 
 [← Previous](/adapt/mutation-abilities/ranged#swords "Bladed Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#tragoul "Sanguine Marksman")
-
-**Spotter Pet**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Spotter Pet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/3-spotter-pet.cccc47345a67-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Marking Shot
 
@@ -1293,15 +1445,16 @@ Ranged leading Taming makes the **Wild Marksman**. [Swap lead to Taming](/adapt/
 <video aria-label="Third-person demonstration of Marking Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/1-marking-shot.c7f7fe63cd2e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 10 s.
+First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 Passive: when your arrow hits a mob or player, your nearest tamed wolves, cats and llamas attack it, and their hits on it deal extra damage for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 10000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `petsByLevel` | `1, 2, 3` | Pets sent after the mark at levels 1, 2 and 3. |
-| `chaseTicksByLevel` | `80, 120, 160` | Ticks the pets chase with the bonus at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `petsByLevel` | `2, 3, 4` | Pets sent after the mark at levels 1, 2 and 3. |
+| `chaseTicksByLevel` | `120, 180, 240` | Ticks the pets chase with the bonus at levels 1, 2 and 3. |
 | `bonusDamageByLevel` | `1, 2, 3` | Extra damage each bite on the mark deals at levels 1, 2 and 3. |
 | `petReach` | `16` | Blocks from you within which pets answer the mark. |
 
@@ -1319,26 +1472,29 @@ Passive: arrows you shoot from a bow while riding your own horse, donkey, mule o
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `maxBonusByLevel` | `0.15, 0.25, 0.35` | Most extra damage, at full gallop, at levels 1, 2 and 3. |
 | `gallopSpeed` | `0.1` | Least horizontal mount speed that counts as galloping, in blocks per tick. |
 | `fullSpeed` | `0.5` | Mount speed that gives the full bonus, in blocks per tick. |
 | `carriedSpeed` | `0.5` | Share of the mount's speed added to the arrow. |
 
-### Spotter Parrot
+### Spotter Pet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spotter Parrot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/3-spotter-parrot.77d62a9a6ec3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spotter Pet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/3-spotter-pet.cccc47345a67-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Draw a bow while your tamed parrot is off your shoulder within a few blocks of you: hostile mobs near you that you cannot see get a red outline only you see, until you stop drawing.
+With one of your pets close by, hostiles you cannot see are outlined while you draw your bow.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `12, 16, 20` | Blocks within which hidden hostiles are outlined at levels 1, 2 and 3. |
-| `parrotReach` | `4` | Blocks from you within which your parrot must be. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `reachByLevel` | `16, 24, 32` | Blocks within which hidden hostiles are outlined at levels 1, 2 and 3. |
+| `petReach` | `16` | Blocks from you within which one of your pets must be. |
 | `maxOutlines` | `12` | Most hostiles outlined at once. |
 
 ## TragOul {#tragoul .pt-4 .pt-md-0}
@@ -1361,7 +1517,8 @@ Right-click with a bow while you carry no arrows to spend one bone and fire a bo
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `drainByLevel` | `0.5, 1, 2` | Health a bone hit drains from the target to you at levels 1, 2 and 3. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `drainByLevel` | `1, 1.5, 2.5` | Health a bone hit drains from the target to you at levels 1, 2 and 3. |
 | `damageShareByLevel` | `0.7, 0.85, 1` | Share of an arrow's damage a bone deals at levels 1, 2 and 3. |
 | `arrowDamage` | `2` | Base damage of an arrow that bones are measured against. |
 | `boneSpeed` | `2.4` | Speed a bone leaves the bow at, in blocks per tick. |
@@ -1380,7 +1537,9 @@ Passive: when you shoot a bow roughly toward mobs or players that are badly hurt
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraRangeByLevel` | `4, 8, 12` | Blocks of seeking range wounded creatures add at levels 1, 2 and 3. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `extraRangeByLevel` | `8, 14, 20` | Blocks of seeking range wounded creatures add at levels 1, 2 and 3. |
 | `baseRange` | `16` | Seeking range before the wounded bonus, in blocks. |
 | `woundedShare` | `0.5` | Health share below which a creature counts as badly wounded. |
 | `aimCone` | `0.9` | How close to the aim a creature must be, as the cosine of the angle. |
@@ -1396,11 +1555,15 @@ Passive: when you shoot a bow roughly toward mobs or players that are badly hurt
 
 Third slot. No cooldown.
 
-Passive: while your health is low, every arrow hit you land gives the target Weakness for a few seconds.
+A full draw weakens its target. Shoot it again to spread a stronger curse to nearby monsters. Below half health even a quick shot spreads the curse immediately.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `spreadLimitByLevel` | `3, 5, 8` | Most nearby monsters infected by a second strike. |
+| `spreadRadius` | `6` | Range of the spreading curse in blocks. |
+| `launchers` | `"minecraft:bow"` | Launchers whose shots can charge this ability. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `weaknessTicksByLevel` | `60, 80, 100` | Ticks of weakness each hit lays at levels 1, 2 and 3. |
 | `weaknessAmplifier` | `0` | Weakness amplifier, where 0 is Weakness I. |
 | `woundedShare` | `0.5` | Your health share below which the curse rides your arrows. |
@@ -1419,11 +1582,14 @@ Ranged leading Unarmed makes the **Iron-Fisted Marksman**. [Swap lead to Unarmed
 
 First slot. No cooldown.
 
-Passive: each arrow hit gives the target Slowness and Weakness that grow stronger with more hits. If you then punch that target with no weapon in your hand within a few seconds, the punch deals extra damage.
+Your arrow slows and weakens its target. Follow with a punch to spend the stored pressure points, launch the monster and leave it dazed.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchPerStack` | `0.3` | How hard each stored pressure point lifts a punched monster. |
+| `stunPerStack` | `12` | Ticks of daze per pressure point spent. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `openingStacksByLevel` | `1, 2, 3` | Combo stacks the opening punch counts as having at levels 1, 2 and 3. |
 | `damagePerStack` | `0.5` | Extra damage per opening stack, as a Combo Chain stack adds. |
 | `punchWindowTicks` | `60` | Ticks after the arrow hit in which a punch opens with the stacks. |
@@ -1439,14 +1605,15 @@ Passive: each arrow hit gives the target Slowness and Weakness that grow stronge
 <video aria-label="Third-person demonstration of Disarming Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/2-disarming-shot.1e3593a03321-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Pinning Shot](/adapt/26-skill-ranged#pinning-shot-ranged-pinning-shot).
 
 Passive: when your arrow hits a mob pinned by Hunter's Web (a Snare Arrow hit cuts its movement hard), it may lose the item in its hand or its shield, which drops only at that slot's own death drop chance. Players keep their items.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.1, 0.15, 0.2` | Chance a pinning hit disarms at levels 1, 2 and 3. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
+| `chanceByLevel` | `0.5, 0.75, 1` | Chance a pinning hit disarms at levels 1, 2 and 3. |
 | `pickupDelayTicks` | `40` | Ticks before a knocked weapon can be picked up. |
 
 ### Bare Draw
@@ -1458,11 +1625,16 @@ Passive: when your arrow hits a mob pinned by Hunter's Web (a Snare Arrow hit cu
 
 Third slot. No cooldown.
 
-Passive: while you wear no armor, your arrows deal extra damage: a further share of the damage bonus Stormshot gives them is added on top.
+Keep your off hand free to punch monsters back with a close full draw. Heavy Draw also hits harder without armor.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reach` | `5` | Range in blocks for a close punch shot. |
+| `punchDamageByLevel` | `3, 5, 7` | Extra point blank damage with an empty off hand. |
+| `push` | `1.4` | Knockback applied by a point blank hit. |
+| `launchers` | `"minecraft:bow"` | Launchers whose shots can charge this ability. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 | `bonusGrowthByLevel` | `0.1, 0.15, 0.2` | Share of Heavy Draw's bonus added on top while unarmored, at levels 1, 2 and 3. |
 
 ## Fuel

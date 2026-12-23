@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Rift"
 description: "The abilities of every mutation Rift leads"
 published: true
-date: 2026-12-23T15:48:27.922Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,20 +19,6 @@ Rift leading Agility makes the **Fleet Voidwalker**. [Swap lead to Agility](/ada
 
 [← Previous](/adapt/mutation-abilities/ranged#unarmed "Iron-Fisted Marksman") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#architect "Stonewrought Voidwalker")
 
-**Slip Through**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Slip Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through.5c9f49ae0767-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Slip Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through.6ed3f3b1bc56-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Skywalk**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Skywalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk.6e58e441f4fc-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Skywalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk.e7b1a04c718c-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 ### Running Blink
 
 <div class="adapt-demo">
@@ -40,49 +26,52 @@ Rift leading Agility makes the **Fleet Voidwalker**. [Swap lead to Agility](/ada
 <video aria-label="Third-person demonstration of Running Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink.7f5fddb39141-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream).
 
-Passive: a Phase Step blink (double jump to teleport where you look) keeps a share of your running speed, so you land still moving the way you blinked. If you land in midair, your Skyrunner charges (each pays for a midair jump, wall jump or air dash) refill.
+Blink, pearl or step through an anchor while sprinting and you land sprinting at Slipstream's full speed.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `keptSpeedByLevel` | `0.5, 0.75, 1` | Share of your level run speed kept through the blink at levels 1, 2 and 3. |
+| `fullHoldTicksByLevel` | `120, 160, 200` | How long Slipstream's full speed is held while you keep sprinting, in ticks, at levels 1, 2 and 3. |
+| `carryShareByLevel` | `0.75, 1, 1` | Share of your run speed kept along the blink at levels 1, 2 and 3. |
+| `sprintGraceMillis` | `500` | How soon after the last sprint a blink still counts as taken at a run, in milliseconds. |
 | `minSpeed` | `0.1` | Least kept speed, in blocks per tick, worth carrying; slower runs keep the blink's own push. |
 
-### Gate Sprint
+### Slip Through
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gate Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-gate-sprint.524185d8b697-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Slip Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through.5c9f49ae0767-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slip Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through.6ed3f3b1bc56-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot.
 
-Passive: if you have been sprinting without a break for a few seconds when you start a Rift Gate channel (the wait, floating, before a recall gate teleports you), the channel is shorter.
+While you sprint, a melee hit passes through you and you flicker a step ahead. It recharges between phases.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `channelShareByLevel` | `0.75, 0.6, 0.45` | Share of the Rift Gate channel kept at levels 1, 2 and 3. |
-| `windUpMillis` | `3000` | Unbroken sprint that counts as full Wind Up, in milliseconds. |
+| `mobCooldownMillisByLevel` | `4000, 3000, 2000` | Time between phases against mobs, in milliseconds, at levels 1, 2 and 3. |
+| `playerCooldownMillis` | `6000` | Time between phases against players, in milliseconds, at every level. |
+| `shiftBlocks` | `1.5` | How far the flicker moves you along your run, in blocks. |
 
-### Void Kip
+### Skywalk
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Kip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-void-kip.6284fb9dd84e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skywalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk.6e58e441f4fc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skywalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk.e7b1a04c718c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Phase Step](/adapt/upgrades/rift#phase-step-upgraded-rift-phase-step) and [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
 
-Passive: after Voidborn saves you from a killing hit (an ender pearl teleports you to a safe spot), your next jump within a few seconds launches you forward the way you face, with a burst of speed.
+In mid-air, Phase Step recharges at once after each blink, a few times before you must land, and every blink refills your air charges.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `launchMultiplierByLevel` | `1.2, 1.5, 2` | Kip-Up launch strength multiplier at levels 1, 2 and 3. |
-| `windowMillisByLevel` | `2000, 3000, 4000` | Time after a save in which a jump launches you, in milliseconds, at levels 1, 2 and 3. |
-| `launchSpeed` | `0.5` | Horizontal speed of a plain Kip-Up launch before the multiplier. |
-| `speedBurstTicks` | `40` | How long the Kip-Up speed burst lasts after the launch, in ticks. |
+| `chainBlinksByLevel` | `2, 3, 4` | Blinks after the first of an airtime that skip Phase Step's recharge, at levels 1, 2 and 3. |
+| `minGapMillis` | `400` | Least time between chained blinks, in milliseconds. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
@@ -90,93 +79,88 @@ Rift leading Architect makes the **Stonewrought Voidwalker**. [Swap lead to Arch
 
 [← Previous](/adapt/mutation-abilities/rift#agility "Fleet Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#axes "Cleaving Voidwalker")
 
-**Mortar Mark**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Mortar Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/2-mortar-mark.eea256ca53ff-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mortar Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/2-mortar-mark.dde8d465aa49-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Sky Footing**
+### Sky Footing
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sky Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing.be59e3cd955e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sky Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing.6c0422df9439-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Beat the Bounds**
+First slot. No cooldown.
+
+Blink into open air and you land on a glass floor that holds you for a while. Build from it.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `sizeByLevel` | `3, 3, 5` | Floor width in blocks at levels 1, 2 and 3; odd numbers center it on you. |
+| `holdTicksByLevel` | `400, 800, 1200` | How long the floor lasts once you have left it, in ticks, at levels 1, 2 and 3. |
+| `groundScanDepth` | `5` | Blocks under your feet searched for ground; any found means no floor. |
+| `leaveDistance` | `8` | Distance from the floor in blocks that counts as having left it at once. |
+| `offFloorGraceTicks` | `60` | Ticks off the floor before its timer starts. |
+| `warnTicks` | `60` | Ticks the floor shows as cracked white glass before it goes. |
+| `rejoinSlowFallTicks` | `200` | Ticks of Slow Falling given on your next login when you logged out standing on the floor. |
+| `checkTicks` | `10` | Ticks between checks of whether you stand on the floor. |
+| `attachedLimit` | `512` | Most blocks built off the floor that are tracked as part of it. |
+
+### Mortar Mark
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Mortar Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/2-mortar-mark.eea256ca53ff-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mortar Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/2-mortar-mark.dde8d465aa49-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown. Requires [Phase Step](/adapt/upgrades/rift#phase-step-upgraded-rift-phase-step) and [Brickbat](/adapt/12-skill-architect#brickbat-architect-brickbat).
+
+Brickbat hits tag the creature for Phase Step, so your next blink swaps with it from farther away.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `bonusRangeByLevel` | `0, 8, 16` | Blocks added to Phase Step's swap range for a Brickbat tag, at levels 1, 2 and 3. |
+| `slowTicksByLevel` | `30, 40, 50` | Slowness on a mob after a swap, in ticks, at levels 1, 2 and 3. |
+| `slowAmplifier` | `2` | Slowness amplifier on a swapped mob; 2 is Slowness III. |
+| `tagMillis` | `30000` | How long a Brickbat tag waits for your blink, in milliseconds. |
+| `minPhaseStepLevel` | `2` | Phase Step level needed before a Brickbat hit tags. |
+
+### Beat the Bounds
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Beat the Bounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-beat-the-bounds.9e4b3f7ec3c5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Beat the Bounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-beat-the-bounds.b95bdfa8b5a5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Landing Pad
+Third slot. No cooldown. Requires [Chalk Line](/adapt/12-skill-architect#chalk-line-architect-chalk-line).
 
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Landing Pad" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-landing-pad.cf73ac67b9f5-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Raise a chalk guide as a ward: hostile mobs that cross it are moved back outside.
 
-First slot. Cooldown: 5 s, 5 s, 0 s at levels 1, 2 and 3.
-
-Passive: when an ender pearl lands you with open air or lava under your feet, a tinted glass floor appears beneath you for a few seconds and stops your fall.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `5000, 5000, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `widthByLevel` | `1, 3, 3` | Width of the floor in blocks at levels 1, 2 and 3; odd numbers center it on you. |
-| `floorMillis` | `5000` | How long the floor stands, in milliseconds. |
-| `dropDepth` | `3` | Blocks of open air under you that count as a drop. |
-
-### Conduit Supply
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Conduit Supply" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/2-conduit-supply.96679a2b4cc6-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: the Rift Conduit container (one you linked to another with an ender pearl) you last closed becomes your home supply. When you place the last block of a stack and nothing on you refills it, a matching stack comes from that container, from anywhere in its world. Needs Master Builder.
+How to use: Sneak and swap hands holding a chalk wand with a finished guide.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `budgetMultiplierByLevel` | `1.5, 2, 3` | Refills from the linked container per minute, as a multiple of Supply Line's own budget, at levels 1, 2 and 3. |
-
-### Panic Room
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Panic Room" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-panic-room.920dc4e7e570-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: when Voidborn saves you from a killing hit (an ender pearl teleports you to a safe spot), tinted glass walls you in where you land for a few seconds, then breaks away.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdTicksByLevel` | `60, 80, 100` | How long the glass box stands, in ticks, at levels 1, 2 and 3. |
+| `radiusByLevel` | `16, 24, 32` | Largest ward radius, or box half width, in blocks, at levels 1, 2 and 3. |
+| `durationMillisByLevel` | `600000, 900000, 1200000` | How long the ward stands, in milliseconds, at levels 1, 2 and 3. |
+| `movesPerSecondByLevel` | `2, 3, 4` | Most mobs moved out each second, at levels 1, 2 and 3. |
+| `ownerRange` | `64` | How far you may go from the ward's center before it ends, in blocks. |
+| `recastMillis` | `60000` | Wait after a ward ends before you can raise another, in milliseconds. |
+| `slowTicks` | `60` | Slowness on a moved mob, in ticks. |
+| `slowAmplifier` | `1` | Slowness amplifier on a moved mob; 1 is Slowness II. |
+| `outsideBlocks` | `3` | Blocks past the line where a moved mob is set down. |
+| `pushSpeed` | `1.2` | Speed of the push given to a mob that has no spot to be moved to. |
+| `pushLift` | `0.35` | Upward speed of that push. |
+| `scanTicks` | `10` | Ticks between scans for mobs inside the ward. |
+| `wardDepth` | `4` | Blocks below the guide that still count as inside. |
+| `wardHeight` | `24` | Blocks above the guide that still count as inside. |
+| `lineTicks` | `40` | Ticks between redraws of the ward's line. |
+| `lineSpacing` | `2` | Blocks between the motes of the ward's line. |
+| `lineMaxPoints` | `128` | Most motes in the ward's line. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
 Rift leading Axes makes the **Cleaving Voidwalker**. [Swap lead to Axes](/adapt/mutation-abilities/axes#rift)
 
 [← Previous](/adapt/mutation-abilities/rift#architect "Stonewrought Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#blocking "Shielded Voidwalker")
-
-**Hatchet Door**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Hatchet Door" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door.887a6a7e3e05-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hatchet Door" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door.1d4f4d6a6f69-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Next in Line**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Next in Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line.b4b15cf9839d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Next in Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line.60b637d08286-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Splitting Arrival
 
@@ -201,58 +185,56 @@ Passive: when you Phase Step blink (double jump to teleport where you look) or l
 | `sunderToughnessRatio` | `0.5` | Share of the stack's armor shred also taken from armor toughness. |
 | `sunderTicks` | `120` | Ticks the Sunder stack lasts. |
 
-### Axe Anchor
+### Next in Line
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Axe Anchor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-axe-anchor.327934aba037-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Next in Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line.b4b15cf9839d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Next in Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line.60b637d08286-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: if you Phase Step blink (double jump to teleport where you look) while your Worldsplitter axe (left-click the air with an axe to throw it) is still flying nearby, you land where the axe is and it returns to your hand.
+A full axe swing that kills blinks you to the next enemy nearby, swing recharged, armor shred carried over.
+
+How to use: Kill a creature with a fully charged axe swing while another enemy is in sight.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `12, 16, 20` | How near your thrown axe must be for the blink to go to it at levels 1, 2 and 3, in blocks. |
+| `reachByLevel` | `6, 8, 10` | How far the next enemy may be at levels 1, 2 and 3, in blocks. |
+| `linksByLevel` | `3, 4, 5` | Most blinks in one chain at levels 1, 2 and 3. |
+| `chainWindowMillis` | `2000` | Time without a kill that ends a chain, in milliseconds. |
+| `minGapMillis` | `1000` | Least time between two blinks of a chain, in milliseconds. |
+| `strengthGate` | `0.9` | Attack charge the killing swing needs, from 0 to 1. |
+| `attackSpeedSurge` | `9` | Attack speed added, as a share of base, to refill the swing where the server cannot set the charge. |
+| `surgeTicks` | `20` | Longest the attack-speed refill lasts, in ticks, when no hit ends it sooner. |
 
-### Tree Taglock
+### Hatchet Door
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tree Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-tree-taglock.3fb2bb0c4570-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hatchet Door" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door.887a6a7e3e05-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hatchet Door" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door.1d4f4d6a6f69-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
+Third slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3. Requires [Worldsplitter](/adapt/upgrades/axes#worldsplitter-upgraded-axes-worldsplitter), [Sundering Cleave](/adapt/upgrades/axes#sundering-cleave-upgraded-axes-sundering-cleave) and [Phase Step](/adapt/upgrades/rift#phase-step-upgraded-rift-phase-step).
 
-Sneak and left-click a log while holding a plain ender pearl to tag that tree with the pearl. Right-click the tagged pearl later to use it up and fell the tree's logs from afar, up to a cap, straight into your inventory. Leaves are left standing.
+Throw your axe and follow it: the moment it hits, you blink to where it struck and land mid-cleave.
+
+How to use: Press swap-hands within 2 seconds after a thrown axe hits, then swing.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `maxLogsByLevel` | `32, 64, 96` | Most logs one throw fells, at levels 1, 2 and 3. |
-| `range` | `48` | Farthest the tagged log can be when you throw the pearl, in blocks. |
-| `radius` | `7` | Log search radius around the tagged log and the trunk top, in blocks. |
-| `trunkHeight` | `32` | Tallest trunk followed up from the tagged log, in blocks. |
+| `cooldownMillisByLevel` | `8000, 6000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillis` | `2000` | Time after the axe hits in which swap-hands still opens the door, in milliseconds. |
+| `cleaveWindowMillis` | `1000` | Time after arriving in which the next axe swing is the cleave, in milliseconds. |
+| `bonusByLevel` | `0.3, 0.45, 0.6` | Extra damage on the arrival swing at levels 1, 2 and 3, as a share of the hit. |
+| `arcHalfDegrees` | `180` | Half the angle of the arrival cleave, in degrees; 180 strikes all round you. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
 Rift leading Blocking makes the **Shielded Voidwalker**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#rift)
 
 [← Previous](/adapt/mutation-abilities/rift#axes "Cleaving Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#brewing "Distilled Voidwalker")
-
-**Rift Wall**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall.6279ec007a80-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rift Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall.e599dbb99db4-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Stepping Between**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Stepping Between" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between.d03950c06ddd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stepping Between" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between.ba15f01c0c3e-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Blink Bulwark
 
@@ -261,7 +243,7 @@ Rift leading Blocking makes the **Shielded Voidwalker**. [Swap lead to Blocking]
 <video aria-label="Third-person demonstration of Blink Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/1-blink-bulwark.9fa616ca1581-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Rift Blink](/adapt/27-skill-rift#rift-blink-rift-blink).
 
 Passive: for a moment after each Phase Step blink (double jump to teleport where you look), hits from mobs and players cannot hurt you, and projectiles that hit you fly back at whoever shot them with a share of their damage. No shield is needed.
 
@@ -272,36 +254,56 @@ Passive: for a moment after each Phase Step blink (double jump to teleport where
 | `sentBackByLevel` | `0.5, 0.75, 1` | Share of a projectile's damage it deals when it hits its shooter, at levels 1, 2 and 3. |
 | `returnSpeedFactor` | `0.9` | Speed of a sent back projectile as a share of its incoming speed. |
 
-### Shield Locker
+### Rift Wall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shield Locker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-shield-locker.846cfe013c07-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall.6279ec007a80-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall.e599dbb99db4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 1 min, 40 s, 20 s at levels 1, 2 and 3.
+Second slot. No cooldown. Requires [Living Wall](/adapt/upgrades/blocking#living-wall-upgraded-blocking-living-wall).
 
-Passive: when a shield you hold breaks, the next shield in your ender chest moves into your off hand, as long as that hand is empty.
+Your Living Wall becomes a rift. Projectiles that hit its front fly back at their shooter, and hostile mobs that touch it are thrown back from it and slowed.
 
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `60000, 40000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-
-### Arrow Hoard
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Arrow Hoard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-arrow-hoard.c2d492b0df7e-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: arrows your raised shield blocks are moved into your ender chest once they come to rest near you, sneaking or not. At higher levels blocked tridents are taken too. Arrows that could not be picked up, such as Infinity arrows, are left alone.
+How to use: Plant Living Wall as usual: sneak with the shield raised for a second, then let go.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `4, 6, 8` | Blocks from you a stopped projectile may rest and still be pulled, at levels 1, 2 and 3. |
-| `tridentLevel` | `3` | Level from which stopped tridents are pulled too. |
-| `settleTicks` | `10` | Ticks a stopped projectile gets to bounce and settle before it is pulled. |
+| `returnShareByLevel` | `0.6, 0.8, 1` | Share of a projectile's damage it deals when it hits its shooter, at levels 1, 2 and 3. |
+| `throwByLevel` | `6, 8, 10` | How far a hostile mob that touches the wall is thrown back from it, at levels 1, 2 and 3, in blocks. |
+| `perMobSpacingTicks` | `40` | Ticks before the same mob can be thrown again. |
+| `returnSpeedFactor` | `0.9` | Speed of a returned projectile as a share of its incoming speed. |
+| `exitOffset` | `0.9` | How far in front of the glass a returned projectile restarts, in blocks. |
+| `returnTrackTicks` | `60` | How long a returned projectile keeps its damage share, in ticks. |
+| `contactReach` | `0.3` | How far from the glass a mob still counts as touching the wall, in blocks. |
+| `scanTicks` | `5` | Ticks between checks for mobs touching the wall. |
+| `shimmerTicks` | `20` | Ticks between redraws of the wall's shimmer, a multiple of the scan interval. |
+| `slowTicks` | `40` | How long a thrown mob is slowed, in ticks. |
+| `slowAmplifier` | `1` | Slowness amplifier on a thrown mob, where 1 is Slowness II. |
+
+### Stepping Between
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stepping Between" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between.d03950c06ddd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stepping Between" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between.ba15f01c0c3e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Third slot. Cooldown: 12 s, 9 s, 7 s at levels 1, 2 and 3. Requires [Phase Step](/adapt/upgrades/rift#phase-step-upgraded-rift-phase-step).
+
+Raise your shield just after an ally is struck and you blink in front of them, facing the attacker. For a few seconds their hits from in front of you land on your shield instead.
+
+How to use: Raise a shield within a second of a teammate, pet or golem being hit.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `12000, 9000, 7000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `24, 32, 40` | How far from you an ally may be struck for you to step in, at levels 1, 2 and 3, in blocks. |
+| `raiseWindowTicks` | `20` | Ticks after an ally is struck in which raising a shield steps you in. |
+| `coverTicksByLevel` | `60, 80, 100` | How long you cover the ally at levels 1, 2 and 3, in ticks. |
+| `frontArcDegrees` | `120` | Width of the arc in front of you, in degrees, from which covered hits land on your shield. |
+| `standOffset` | `1` | How far from the ally toward the attacker you arrive, in blocks. |
+| `tetherTicks` | `10` | Ticks between redraws of the line from your shield to the ally. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
@@ -309,90 +311,76 @@ Rift leading Brewing makes the **Distilled Voidwalker**. [Swap lead to Brewing](
 
 [← Previous](/adapt/mutation-abilities/rift#blocking "Shielded Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#chronos "Timeless Voidwalker")
 
-**True Pour**
+### True Pour
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of True Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour.b6f5d7f02cf7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of True Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour.168f60628a6d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Slow Drip**
+First slot. Cooldown: 1 s.
+
+Sneak-throw a splash or lingering potion and it breaks right where you aim. Harmful effects spare friends, helpful ones spare foes.
+
+How to use: Sneak and throw a splash or lingering potion at something in sight.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `1000, 1000, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `24, 36, 48` | Blocks the bottle can be sent, at levels 1, 2 and 3. |
+| `splashRadius` | `4` | Blocks round the break point that count as the splash when looking for players. |
+| `playerTellTicks` | `15` | Ticks a visible rift ring shows before a bottle breaks near a player you may fight. |
+| `playerSpacingMillis` | `4000` | Milliseconds before the next throw near a player after one that gave a warning. |
+| `maxTargets` | `16` | Most players looked for round the break point. |
+
+### Slow Drip
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Slow Drip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-slow-drip.2775a212121d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Slow Drip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-slow-drip.13f41a9f6ed5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Left Behind**
+Second slot. No cooldown.
+
+Beneficial potions in your ender chest are drunk one by one as their effects run out, and each lasts longer.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `slotsByLevel` | `2, 3, 4` | Effects that can drip at once at levels 1, 2 and 3. |
+| `durationMultiplierByLevel` | `2, 2.5, 3` | Multiple of the bottle's listed duration each effect runs for, at levels 1, 2 and 3. |
+| `refillBelowTicks` | `60` | Ticks of an effect left when the next bottle is drawn. |
+| `milkPauseMillis` | `10000` | Milliseconds the drip stops after milk. |
+| `cappedEffects` | `"minecraft:resistance", "minecraft:health_boost"` | Effects whose dripped level is limited to cappedAmplifier. |
+| `cappedAmplifier` | `0` | Highest level a capped effect drips at, counted from 0 for level I. |
+| `neverDrip` | `"minecraft:absorption"` | Effects that never drip. |
+
+### Left Behind
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Left Behind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-left-behind.02e78877f8d5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Left Behind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-left-behind.72592b873a94-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Arrival Splash
+Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Arrival Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-arrival-splash.326a5f72d810-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+A Phase Step blink or pearl landing strips your harmful effects and leaves them on the creatures where you stood.
 
-First slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
-
-Passive: when an ender pearl lands you while you hold a potion in your off hand, one potion breaks over your arrival. Its helpful effects go to you, players near you and your pets, and its harmful effects go to the other mobs around you.
+How to use: Blink with Phase Step or land a thrown pearl while an effect afflicts you.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `15000, 12000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `2, 3, 4` | Splash radius in blocks at levels 1, 2 and 3. |
-
-### Void Refill
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Refill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-void-refill.b5fe2fe6574e-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
-
-Passive: when a potion effect on you runs out, a drinkable potion with that effect is drunk straight from your ender chest, giving you all of its effects again. The empty bottle stays in your ender chest. Splash and lingering potions are never used.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-
-### Rebound Splash
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Rebound Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-rebound-splash.da95a7048e39-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: splash and lingering potions you throw bounce off walls instead of breaking, then break on the next thing they hit, letting you bank one past a corner. Floors and ceilings break them as usual.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reboundsByLevel` | `1, 1, 2` | Walls a thrown potion rebounds off before it breaks, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `4, 5, 6` | Radius in blocks round the departure point that takes the effects, at levels 1, 2 and 3. |
+| `targetsByLevel` | `3, 4, 6` | Most creatures that take the effects, at levels 1, 2 and 3. |
+| `durationShareByLevel` | `1, 1.25, 1.5` | Share of each effect's remaining time its new bearer gets, at levels 1, 2 and 3. |
+| `harmfulEffects` | `"minecraft:poison", "minecraft:wither", "minecraft:slowness", "minecraft:weakness", "minecraft:mining_fatigue", "minecraft:hunger", "minecraft:nausea", "minecraft:blindness", "minecraft:darkness"` | Effects a blink strips from you and moves. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
 Rift leading Chronos makes the **Timeless Voidwalker**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#rift)
 
 [← Previous](/adapt/mutation-abilities/rift#brewing "Distilled Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#crafting "Forged Voidwalker")
-
-**Taken Back**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Taken Back" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back.5400ce14be8c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Taken Back" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back.97f6b78d61e3-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Second Hand**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Second Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand.d52ef6ec7d7a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Second Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand.1d9778e79bcc-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Blink Wake
 
@@ -413,36 +401,50 @@ Passive: each Phase Step blink (double jump to teleport where you look) or ender
 | `slownessAmplifier` | `5` | Slowness amplifier on mobs inside the bubble. |
 | `jumpLockAmplifier` | `-6` | Jump lock on mobs inside the bubble, from 0 (none) to -6 (no jumping). |
 
-### Quick Gate
+### Taken Back
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quick Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-quick-gate.b412437ee550-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Taken Back" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back.5400ce14be8c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Taken Back" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back.97f6b78d61e3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
-Passive: your Rift Gate channel (the wait, floating, before a recall gate teleports you to its bound spot) is shorter, so you stand exposed for less time.
+A blink restores the health you had a few seconds before. Damage players dealt counts at half and doubles the cooldown.
+
+How to use: Phase Step or land an ender pearl.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `channelShareByLevel` | `0.75, 0.6, 0.5` | Share of the Rift Gate channel kept at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `20000, 16000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillisByLevel` | `2000, 3000, 4000` | How far back the health peak is looked up at levels 1, 2 and 3, in milliseconds. |
+| `capByLevel` | `8, 12, 16` | Most health one blink restores at levels 1, 2 and 3, in health points. |
+| `playerDamageShare` | `0.5` | Share of damage other players dealt that counts toward the restore. |
+| `playerCooldownFactor` | `2` | Factor on the cooldown when any restored health came from player damage. |
+| `blockingEffects` | `"minecraft:wither"` | Effects that stop the restore while you carry them. |
 
-### Frozen Arrival
+### Second Hand
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frozen Arrival" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-frozen-arrival.4bd098d0a83c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Second Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand.d52ef6ec7d7a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Second Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand.1d9778e79bcc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 8 s, 7 s, 6 s at levels 1, 2 and 3.
 
-Passive: a mob you send with Ender Taglock (sneak and hit it holding an ender pearl, then throw that pearl to teleport the mob where it lands) arrives rooted (stopped in place) and cannot hurt anyone until the hold ends.
+Blink out of a melee and a shade stays behind, repeating your blows on whatever stands next to it.
+
+How to use: Phase Step within 4 seconds of landing a melee hit.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdTicksByLevel` | `20, 40, 60` | How long the mob is held after it arrives, at levels 1, 2 and 3, in ticks. |
-| `arrivalWaitTicks` | `60` | Longest the hold waits for the taglocked mob to arrive after the pearl lands, in ticks. |
+| `cooldownMillisByLevel` | `8000, 7000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillis` | `4000` | How long after a melee hit a Phase Step blink still leaves the shade, in milliseconds. |
+| `lifeMillisByLevel` | `3000, 4000, 5000` | How long the shade stays at levels 1, 2 and 3, in milliseconds. |
+| `shareByLevel` | `0.45, 0.6, 0.75` | Share of each melee hit the shade repeats on mobs at levels 1, 2 and 3. |
+| `playerShare` | `0.45` | Share of each melee hit the shade repeats on players, at every level. |
+| `reach` | `3` | How far from the shade a hostile creature may stand to take the echo, in blocks. |
+| `delayTicks` | `5` | Ticks between your blow and the shade's echo. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
@@ -457,13 +459,13 @@ Rift leading Crafting makes the **Forged Voidwalker**. [Swap lead to Crafting](/
 <video aria-label="Third-person demonstration of Void Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/1-void-compactor.c246b2ba3678-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 1 min, 30 s, 10 s at levels 1, 2 and 3.
+First slot. Cooldown: 30 s, 15 s, 6 s at levels 1, 2 and 3. Requires [Void Magnet](/adapt/27-skill-rift#void-magnet-rift-void-magnet).
 
 Passive: Pocket Realm's magnet pulls nearby drops into your ender chest. While you sneak with it, any ingot, raw ore, coal, redstone, lapis, glowstone dust, diamond or emerald your ender chest holds enough of is pressed into blocks there. Blocks that do not fit go to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `60000, 30000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `30000, 15000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `threshold` | `64` | Units of one material the ender chest must hold before a pass compacts it. |
 
 ### Conduit Crafter
@@ -496,7 +498,7 @@ Passive: when a tool, weapon or piece of armor breaks, a share of the main mater
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.25, 0.4, 0.5` | Share of the main crafting material returned at levels 1, 2 and 3. |
+| `shareByLevel` | `0.4, 0.6, 0.8` | Share of the main crafting material returned at levels 1, 2 and 3. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
 
@@ -504,64 +506,68 @@ Rift leading Discovery makes the **Wayfaring Voidwalker**. [Swap lead to Discove
 
 [← Previous](/adapt/mutation-abilities/rift#crafting "Forged Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/rift#enchanting "Runic Voidwalker")
 
-**Far Glance**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Far Glance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance.a7788aaf353c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Far Glance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance.39b5a05c8e4b-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Horizon Leap**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Horizon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap.7d27b907ef48-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Horizon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap.008cd1fc9371-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 ### Waystones
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Waystones" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/1-waystones.d1849ed343fe-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Pocket Realm](/adapt/upgrades/rift#pocket-realm-upgraded-rift-pocket-realm).
 
-Right-click a structure in your Explorer's Atlas (Omniscience's list of your finds) to make it a waystone: a Rift Anchor with no block, which you travel to from Pocket Realm's anchor menu like any anchor, paying its ender pearl and channel. Waystones count against your anchor cap.
+Make a structure in your Atlas a waystone and travel to it from the Rift Eye: a 2 second channel and one ender pearl, in your world at levels 1 and 2 and from any dimension at level 3. Waystones never use up Rift Anchor slots.
 
 | Key | Default | What it does |
 |---|---|---|
-| `waystonesBase` | `0` | Waystones a player may set, before adding the level; they also count against the Rift Anchor cap. |
+| `waystonesByLevel` | `8, 16, 24` | Waystones a player may keep at levels 1, 2 and 3; they never count against the Rift Anchor cap. |
+| `channelMillis` | `2000` | How long a waystone trip channels before the player arrives, in milliseconds. |
+| `crossDimensionLevel` | `3` | Level from which a waystone in another dimension can be reached. |
 
-### Tagged Study
+### Horizon Leap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tagged Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-tagged-study.b2889b93d217-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Horizon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap.7d27b907ef48-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Horizon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap.008cd1fc9371-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 45 s, 30 s, 20 s at levels 1, 2 and 3. Requires [Phase Step](/adapt/upgrades/rift#phase-step-upgraded-rift-phase-step).
 
-Passive: when you tag a mob with Ender Taglock (sneak and hit it holding an ender pearl), its Insight readout (health and other details) shows on your action bar, and it glows for you alone, through walls, for a while.
+Leap far along your heading and land on the surface. Sneaking first shows the landing's biome and the nearest structure there. Costs 3 ender pearls after you land, and has a cooldown of its own.
+
+How to use: Sneak, look level and press Phase Step's blink.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `outlineTicksByLevel` | `200, 400, 600` | How long the tagged creature stays outlined, at levels 1, 2 and 3, in ticks. |
+| `cooldownMillisByLevel` | `45000, 30000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `192, 320, 512` | How far the leap carries you at levels 1, 2 and 3, in blocks. |
+| `pearls` | `3` | Plain ender pearls one leap costs, taken only after you land. |
+| `levelDegrees` | `20` | How far from level your view may tilt for the leap to start, in degrees. |
+| `loadTimeoutMillis` | `3000` | How long the landing chunk may take to load before the leap is dropped, in milliseconds. |
+| `landingSearch` | `3` | Blocks around the target column searched for a safe place to stand. |
+| `previewStructureRadius` | `96` | Radius of the structure look at the landing, in blocks. |
+| `previewSpacingMillis` | `5000` | Least time between two looks at the landing, in milliseconds. |
 
-### Ruin Magnet
+### Far Glance
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ruin Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-ruin-magnet.756d055e42c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Far Glance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance.a7788aaf353c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Far Glance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance.39b5a05c8e4b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into your ender chest) inside a structure such as a village, temple or stronghold, it reaches farther. Only structure types Explorer's Luck has recorded you entering count.
+Throw a pearl while sneaking to scout instead of travel: the creatures and containers around where it lands are outlined for you through walls, studied for Field Notes, and take extra damage from you for 15 seconds.
+
+How to use: Sneak and throw an ender pearl.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bonusRadiusByLevel` | `2, 4, 6` | Blocks added to your Void Magnet's radius at levels 1, 2 and 3. |
-| `maxDropsPerPulse` | `16` | Most drops one pulse pulls. |
+| `radiusByLevel` | `12, 16, 24` | Radius around the landing that is scouted at levels 1, 2 and 3, in blocks. |
+| `durationTicks` | `300` | How long the outlines and the damage bonus last, in ticks. |
+| `bonusByLevel` | `0.15, 0.2, 0.25` | Extra damage you deal to outlined creatures at levels 1, 2 and 3, as a fraction. |
+| `maxCreatures` | `32` | Most creatures one glance outlines. |
+| `maxContainers` | `16` | Most containers one glance outlines. |
+| `containerTypes` | `"minecraft:chest", "minecraft:trapped_chest", "minecraft:barrel", "minecraft:spawner"` | Block types counted as containers to outline. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
 
@@ -575,14 +581,14 @@ Rift leading Enchanting makes the **Runic Voidwalker**. [Swap lead to Enchanting
 <video aria-label="First-person demonstration of Lapis Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/1-lapis-rift.091f72af2836-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Inflated Pocket Dimension](/adapt/27-skill-rift#inflated-pocket-dimension-rift-inflated-pocket-dimension).
 
 Passive: when you put an item in an enchanting table, lapis from your ender chest tops up the table's lapis slot, more at higher levels. Lapis left in the table goes to your inventory when you close it, as usual. Needs Pocket Realm.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lapisByLevel` | `1, 2, 3` | Lapis the table is topped up to at levels 1, 2 and 3. 3 covers every offer. |
+| `lapisByLevel` | `1, 2, 3` | Lapis the table is topped up to at levels 1, 2 and 3. |
 
 ### Orb Rift
 
@@ -598,7 +604,7 @@ Passive: when you Phase Step blink (double jump to teleport where you look) or l
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `6, 9, 12` | Blocks from where you left within which orbs come along, at levels 1, 2 and 3. |
+| `reachByLevel` | `8, 12, 16` | Blocks from where you left within which orbs come along, at levels 1, 2 and 3. |
 | `maxOrbs` | `32` | Most orb entities moved by one teleport, at most 32. |
 
 ### Void Grind
@@ -608,14 +614,14 @@ Passive: when you Phase Step blink (double jump to teleport where you look) or l
 <video aria-label="Third-person demonstration of Void Grind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/3-void-grind.37c7f2d53e75-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Void Magnet](/adapt/27-skill-rift#void-magnet-rift-void-magnet).
 
 Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into your ender chest), enchanted tools, weapons and armor that drop within its reach are destroyed for experience, a share of what a grindstone gives. Your Soulforged linked item, thrown gear and gear near a recent player death are spared.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.5, 0.75, 1` | Share of the grindstone's experience paid at levels 1, 2 and 3. |
+| `shareByLevel` | `0.75, 1, 1.25` | Share of the grindstone's experience paid at levels 1, 2 and 3. |
 | `deathDropGuardMillis` | `300000` | Milliseconds after a player dies during which gear near the death spot is never ground. |
 | `deathDropRadius` | `8` | Blocks from a recent player death within which gear is never ground. |
 
@@ -632,16 +638,17 @@ Rift leading Excavation makes the **Earthen Voidwalker**. [Swap lead to Excavati
 <video aria-label="Third-person demonstration of Crater Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/1-crater-landing.6facfc9cb6cc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+First slot. Cooldown: 10 s, 8 s, 5 s at levels 1, 2 and 3.
 
 Passive: when an ender pearl lands you on soft ground (dirt, sand, gravel, clay, mud or snow), the ground under you is blown out and drops as items, and clods of it strike the nearest mobs, or players where PvP is allowed, for damage.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `10000, 8000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `widthByLevel` | `1, 2, 3` | Width of the hollow in blocks at levels 1, 2 and 3. |
-| `clodsByLevel` | `2, 4, 6` | Clods thrown at levels 1, 2 and 3, shared among the nearest mobs. |
+| `clodsByLevel` | `4, 6, 9` | Clods thrown at levels 1, 2 and 3, shared among the nearest mobs. |
 | `clodDamage` | `3` | Damage of one clod; the clods that hit one mob land as one hit. |
+| `playerDamageCapByLevel` | `6, 9, 12` | Maximum combined clod damage to one player at each level. |
 | `clodRange` | `8` | Blocks from the hollow within which mobs are hit. |
 
 ### Blink Burrow
@@ -651,13 +658,13 @@ Passive: when an ender pearl lands you on soft ground (dirt, sand, gravel, clay,
 <video aria-label="Third-person demonstration of Blink Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/2-blink-burrow.da28fedd3f08-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+Second slot. Cooldown: 15 s, 10 s, 6 s at levels 1, 2 and 3.
 
 Passive: when you Phase Step blink (double jump to teleport where you look) while looking steeply down and land on dirt, sand, gravel or other shovel ground, a shaft is dug straight down from there and you drop to its bottom.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `15000, 10000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `depthByLevel` | `3, 5, 7` | Blocks the shaft digs down at levels 1, 2 and 3. |
 | `minDownwardAim` | `0.5` | How steeply down you must look for the blink to dig, as the downward part of your aim from 0 to 1. |
 | `safeFloorMargin` | `16` | Blocks above the bottom of the world the shaft always stops at. |
@@ -671,11 +678,13 @@ Passive: when you Phase Step blink (double jump to teleport where you look) whil
 
 Third slot. No cooldown.
 
-Passive: when an ender pearl lands you on soft ground (dirt, grass, sand, gravel, clay, mud, soul sand or snow), the landing hurts you less.
+Take less damage from every pearl jump. Soft ground doubles the protection and gives you Haste II to dig in.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `hardGroundShare` | `0.5` | Fraction of the normal protection applied to hard ground. |
+| `hasteTicksByLevel` | `120, 200, 300` | Duration of Haste II after a soft landing in ticks. |
 | `reductionByLevel` | `0.5, 0.75, 1` | Share of ender pearl damage taken away at levels 1, 2 and 3. |
 
 ## Golemancy {#golemancy .pt-4 .pt-md-0}
@@ -698,8 +707,8 @@ Passive: when you Phase Step blink (double jump to teleport where you look), lan
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `golemsByLevel` | `1, 2, 3` | Most golems brought along at levels 1, 2 and 3. |
-| `reachByLevel` | `8, 12, 16` | Blocks from where you left within which a following golem is brought, at levels 1, 2 and 3. |
+| `golemsByLevel` | `2, 4, 6` | Most golems brought along at levels 1, 2 and 3. |
+| `reachByLevel` | `12, 18, 24` | Blocks from where you left within which a following golem is brought, at levels 1, 2 and 3. |
 
 ### Taglock Swap
 
@@ -708,13 +717,13 @@ Passive: when you Phase Step blink (double jump to teleport where you look), lan
 <video aria-label="Third-person demonstration of Taglock Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap.b5a4a84d7556-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+Second slot. Cooldown: 12 s, 8 s, 5 s at levels 1, 2 and 3.
 
 Sneak and hit one of your own golems while holding a plain ender pearl to tag it with the pearl. Right-click the tagged pearl later to use it up and swap places with that golem.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `12000, 8000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `rangeByLevel` | `16, 24, 32` | Farthest the golem can be when you throw the pearl, at levels 1, 2 and 3, in blocks. |
 
 ### Remote Cargo
@@ -730,7 +739,7 @@ Sneak and right-click one of your golems with a Reliquary Portkey (Remote Access
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `golemsByLevel` | `1, 2, 3` | Golems you can keep bound at levels 1, 2 and 3; binding another forgets the oldest. |
+| `golemsByLevel` | `2, 3, 5` | Golems you can keep bound at levels 1, 2 and 3; binding another forgets the oldest. |
 
 ## Herbalism {#herbalism .pt-4 .pt-md-0}
 
@@ -744,16 +753,16 @@ Rift leading Herbalism makes the **Verdant Voidwalker**. [Swap lead to Herbalism
 <video aria-label="First-person demonstration of Chorus Orchard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/1-chorus-orchard.8f98fe105b65-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot.
 
-Passive: harvesting a ripe crop grows the chorus flowers near it one step each, a few flowers per harvest. Eating chorus fruit teleports you to the spot you look at, within range, instead of a random spot.
+Each mature crop or chorus stem you harvest grows the living chorus flowers on nearby plants one step, as forced growth. Chorus fruit sends you to the spot you look at instead of a random one.
 
 | Key | Default | What it does |
 |---|---|---|
 | `rangeBase` | `4` | Aimed chorus range before level scaling, in blocks. |
 | `rangePerLevel` | `4` | Aimed chorus range added per level, in blocks. |
 | `flowersBase` | `0` | Chorus flowers one harvest grows, before adding the level. |
-| `reachBase` | `2` | Sideways reach from the harvested crop to the flowers, before adding the level, in blocks (at most 8). |
+| `reachBase` | `2` | Sideways reach from the harvested crop or chorus stem to the flowers, before adding the level, in blocks (at most 8). |
 | `reachHeight` | `2` | Reach above and below the harvested crop, in blocks (at most 4). |
 | `maxStemHeight` | `4` | Tallest straight stem a flower grows on before it stops rising. |
 | `aimCooldownMillis` | `1000` | Cooldown after an aimed landing, in milliseconds. |
@@ -766,14 +775,14 @@ Passive: harvesting a ripe crop grows the chorus flowers near it one step each, 
 <video aria-label="Third-person demonstration of Seed Supply" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/2-seed-supply.270fd12d26c4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Seed Sower](/adapt/21-skill-herbalism#seed-sower-herbalism-seed-sower) and [Inflated Pocket Dimension](/adapt/27-skill-rift#inflated-pocket-dimension-rift-inflated-pocket-dimension).
 
-Passive: when a stack of seeds in your hotbar runs out, the same seeds come from your ender chest into that slot, so Wildgrowth's sowing keeps going. Needs Wildgrowth and Pocket Realm.
+When Wildgrowth empties a hotbar seed stack, refill it from your ender chest. Named and special seeds stay put.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `seedsByLevel` | `16, 32, 64` | Most seeds one refill takes from the ender chest at levels 1, 2 and 3. |
+| `seedsByLevel` | `24, 48, 64` | Most seeds one refill takes from the ender chest at levels 1, 2 and 3. |
 
 ### Chorus Escape
 
@@ -782,9 +791,9 @@ Passive: when a stack of seeds in your hotbar runs out, the same seeds come from
 <video aria-label="Third-person demonstration of Chorus Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/3-chorus-escape.4d7578bf4530-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Void Skin](/adapt/27-skill-rift#void-skin-rift-void-skin).
 
-Passive: when a hit would kill you and you carry no plain ender pearl, Voidborn can spend chorus fruit instead to save you (teleport you to a safe spot). Each save uses some chorus fruit, fewer at higher levels.
+Void Skin and Voidborn use ordinary chorus fruit before pearls. A failed escape returns the same fruit, even if every slot was occupied.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -823,13 +832,13 @@ Passive: your first melee hit soon after a Phase Step blink (double jump to tele
 <video aria-label="Third-person demonstration of Trail Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/2-trail-pearl.02b6b4ef21d5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
+Second slot. Cooldown: 18 s, 14 s, 9 s at levels 1, 2 and 3.
 
 Passive: while one of your Stalker's Trail blood trails shows (a trail only you see, left by a badly wounded mob), an ender pearl you land teleports you next to that mob instead of where the pearl fell.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `18000, 14000, 9000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `rangeByLevel` | `24, 32, 48` | Farthest the trail's newest point can be from where you threw, in blocks, at levels 1, 2 and 3. |
 
 ### Cornered Void
@@ -841,11 +850,12 @@ Passive: while one of your Stalker's Trail blood trails shows (a trail only you 
 
 Third slot. No cooldown.
 
-Passive: when Voidborn saves you from a killing hit (an ender pearl teleports you to a safe spot), you get Hunter's Regeneration, Speed and Resistance at once for a few seconds, each at the level your Hunter skill gives it.
+Blink out of a pack to trigger all your learned Hunter hit reactions together. A Voidborn save always triggers them.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reach` | `6` | Hostile detection radius at the start of a blink in blocks. |
 | `strengthByLevel` | `0.5, 0.75, 1` | Share of the reactions' usual time they last, at levels 1, 2 and 3. |
 | `reactionTicks` | `60` | How long each reaction lasts at full strength, in ticks. |
 | `maxAmplifier` | `2` | Highest effect amplifier a reaction gives, whatever its level. |
@@ -865,7 +875,7 @@ Rift leading Kinetics makes the **Kinetic Voidwalker**. [Swap lead to Kinetics](
 
 First slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
-Passive: when an ender pearl lands you, mobs, and players where PvP is allowed, around you are thrown back. For a few seconds after, you resist knockback, gain armor toughness and can fall a few blocks farther without damage.
+Blink at a sprint or land an ender pearl to throw nearby mobs back and brace yourself against knockback and falls.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -891,7 +901,7 @@ Passive: when you Phase Step blink (double jump to teleport where you look) whil
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `maxExtraBlocksByLevel` | `2, 3, 4` | Most blocks your running speed can add to a blink at levels 1, 2 and 3. |
+| `maxExtraBlocksByLevel` | `3, 5, 7` | Most blocks your running speed can add to a blink at levels 1, 2 and 3. |
 | `blocksPerSpeed` | `12` | Blocks added for each block per tick of level speed you had before the blink. |
 | `minSpeed` | `0.15` | Least level speed, in blocks per tick, that counts as running. |
 | `maxCarriedSpeed` | `1.2` | Most level speed, in blocks per tick, kept after the blink. |
@@ -903,13 +913,13 @@ Passive: when you Phase Step blink (double jump to teleport where you look) whil
 <video aria-label="Third-person demonstration of Anchor Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/3-anchor-rift.6d2c057ae0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 5 s, 4 s, 3 s at levels 1, 2 and 3. Requires [Anti-Levitation](/adapt/27-skill-rift#anti-levitation-rift-descent).
 
-Passive: when you end Levitation with Voidborn (sneak while levitating) while holding a mace in midair, you dive down fast. On landing, mobs and players around you take damage that grows with how far you fell, up to a cap.
+Press Rift Descent with a mace in hand while levitating or during a wind-charge or Kinetics launch: your climb stops dead and you dive, and landing smashes the ground around you harder the farther you fell.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `5000, 4000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `fallCapByLevel` | `8, 12, 16` | Most blocks of fall the landing smash counts, at levels 1, 2 and 3. |
 | `damagePerBlock` | `0.75` | Damage the landing smash deals for each block fallen. |
 | `radius` | `3` | Reach of the landing smash around you, in blocks. |
@@ -918,6 +928,9 @@ Passive: when you end Levitation with Voidborn (sneak while levitating) while ho
 | `dragCut` | `0.4` | Air drag reduction while diving. |
 | `acceleration` | `0.35` | Downward velocity added each tick while diving, in blocks per tick. |
 | `terminalFallSpeed` | `3.5` | Fastest fall speed the dive itself produces, in blocks per tick. |
+| `launchSpeed` | `0.5` | Upward speed in one move that counts as a launch, in blocks per tick; a jump is 0.42. |
+| `launchFallGrace` | `1.5` | Blocks below a launch's peak you may fall and still anchor it. |
+| `anchorClearance` | `3` | Open blocks needed straight below your feet to anchor a launch. |
 
 ## Nether {#nether .pt-4 .pt-md-0}
 
@@ -933,12 +946,12 @@ Rift leading Nether makes the **Infernal Voidwalker**. [Swap lead to Nether](/ad
 
 First slot. No cooldown.
 
-Passive: a Rift Gate channel (the wait, floating, before a recall gate teleports you) is shorter.
+A Rift Gate channel takes less time.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `channelShareByLevel` | `0.75, 0.6, 0.5` | Share of a Rift Gate channel kept at levels 1, 2 and 3. |
+| `channelShareByLevel` | `0.6, 0.4, 0.25` | Share of a Rift Gate channel kept at levels 1, 2 and 3. |
 
 ### Lava Catch
 
@@ -947,14 +960,14 @@ Passive: a Rift Gate channel (the wait, floating, before a recall gate teleports
 <video aria-label="Third-person demonstration of Lava Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/2-lava-catch.45cf3e665610-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Void Magnet](/adapt/27-skill-rift#void-magnet-rift-void-magnet).
 
 Passive: an item on the ground near you that lava or fire starts to burn goes into your ender chest instead, if there is room. Needs Pocket Realm.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `4, 6, 8` | How near the burning item must be, in blocks, at levels 1, 2 and 3. |
+| `reachByLevel` | `6, 9, 12` | How near the burning item must be, in blocks, at levels 1, 2 and 3. |
 
 ### Molten Rebound
 
@@ -987,13 +1000,13 @@ Rift leading Pickaxes makes the **Deep Voidwalker**. [Swap lead to Pickaxes](/ad
 <video aria-label="Third-person demonstration of Burrowing Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl.8bf1b86f27ef-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+First slot. Cooldown: 12 s, 8 s, 5 s at levels 1, 2 and 3.
 
-Passive: when an ender pearl you throw hits stone, cobblestone, deepslate, tuff, andesite, diorite, granite or calcite, it bores a hole into that rock and you arrive inside. The mined rock goes into your inventory.
+Pearl into stone to cut a room and collect its drops. The bore checks claims before digging and rechecks the opening before you arrive.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `12000, 8000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `widthByLevel` | `1, 2, 3` | Plug width across the struck face, in blocks, at levels 1, 2 and 3. |
 | `depthByLevel` | `1, 2, 3` | Plug depth into a wall, or second floor dimension, in blocks, at levels 1, 2 and 3. |
 | `heightByLevel` | `2, 2, 3` | Plug height on a wall, or depth into a floor or ceiling, in blocks, at levels 1, 2 and 3; at least 2 leaves room to stand. |
@@ -1005,14 +1018,15 @@ Passive: when an ender pearl you throw hits stone, cobblestone, deepslate, tuff,
 <video aria-label="Third-person demonstration of Ore Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/2-ore-taglock.15f0651a0b15-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 30 s, 20 s, 10 s at levels 1, 2 and 3.
+Second slot. Cooldown: 18 s, 12 s, 7 s at levels 1, 2 and 3.
 
-Sneak and left-click an ore while holding a plain ender pearl to tag that ore with the pearl. Right-click the tagged pearl later to use it up and mine the ore from afar with a pickaxe from your off hand or hotbar. The drops go to your inventory, smelted when you hold Motherlode.
+With a pickaxe in your main hand, a pearl thrown from your off hand mines the ore it strikes and its vein instead of moving you, and pulls the drops to you, smelted when Autosmelt works for you.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `30000, 20000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `16, 24, 32` | Farthest a tagged ore can be when you throw the pearl, at levels 1, 2 and 3, in blocks. |
+| `cooldownMillisByLevel` | `18000, 12000, 7000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `24, 36, 48` | Farthest an ore can be from you when the pearl strikes it, at levels 1, 2 and 3, in blocks. |
+| `veinByLevel` | `5, 9, 14` | Ore blocks one pearl mines, the struck ore included, at levels 1, 2 and 3. |
 
 ### Petrified Escape
 
@@ -1023,11 +1037,12 @@ Sneak and left-click an ore while holding a plain ender pearl to tag that ore wi
 
 Third slot. No cooldown.
 
-Passive: when Voidborn saves you from a killing hit (an ender pearl teleports you to a safe spot), you also gain Resistance for a few seconds, stronger at higher levels.
+Blink with a pickaxe to gain brief Resistance up to level II. A Voidborn escape grants the full Stone Skin guard.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `miningTicks` | `60` | Duration of the mining blink guard in ticks. |
 | `stacksByLevel` | `2, 3, 4` | Stone Skin stacks granted at levels 1, 2 and 3; each is one Resistance level, at most 4. |
 | `durationTicks` | `200` | How long the stacks last, in ticks. |
 
@@ -1051,7 +1066,7 @@ Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `6, 10, 16` | Arrow pull radius in blocks at levels 1, 2 and 3. |
+| `radiusByLevel` | `8, 12, 20` | Arrow pull radius in blocks at levels 1, 2 and 3. |
 | `maxArrowsPerPulse` | `16` | Most arrows one pulse pulls. |
 | `arrowsFromEnderChest` | `16` | Arrows taken from the ender chest when you draw with none on you. |
 
@@ -1064,14 +1079,16 @@ Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into 
 
 Second slot. No cooldown.
 
-Passive: if you Phase Step blink (double jump to teleport where you look) while drawing a bow, the arrow you loose right after landing homes in on the mob or player in your sights. It does nothing while you hold Trueflight, which steers your shots itself.
+Blink while drawing or sprinting with a bow, or land a pearl with your bow ready. Your next shot homes in on the creature in your sights.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `lockRangeByLevel` | `12, 16, 20` | How far the arrow loosed after the blink can lock on at levels 1, 2 and 3, in blocks. |
-| `windowMillis` | `1000` | How long after the blink the loosed arrow still locks on, in milliseconds. |
+| `windowMillis` | `2500` | How long after the blink the loosed arrow still locks on, in milliseconds. |
 | `seekTicks` | `60` | Longest the arrow steers toward its target, in ticks. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 
 ### Banked Pearl
 
@@ -1080,14 +1097,14 @@ Passive: if you Phase Step blink (double jump to teleport where you look) while 
 <video aria-label="Third-person demonstration of Banked Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl.2ca106faefe5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Ricochet Bolt](/adapt/26-skill-ranged#ricochet-bolt-ranged-ricochet-bolt).
 
 Passive: ender pearls you throw bounce off blocks a few more times, after Phase Step's own bounce, before they land you, and each bounce keeps the pearl's speed. Needs Trueflight.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraReboundsByLevel` | `1, 1, 2` | Rebounds added to a thrown pearl at levels 1, 2 and 3. |
+| `extraReboundsByLevel` | `1, 2, 3` | Rebounds added to a thrown pearl at levels 1, 2 and 3. |
 
 ## Seaborne {#seaborne .pt-4 .pt-md-0}
 
@@ -1110,7 +1127,7 @@ Passive: a Phase Step blink (double jump to teleport where you look) that you st
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `distanceMultiplierByLevel` | `1.25, 1.5, 2` | Blink length multiplier underwater at levels 1, 2 and 3. |
-| `bubblesByLevel` | `3, 5, 10` | Air bubbles refilled by an underwater blink at levels 1, 2 and 3; one bubble is 30 ticks of air. |
+| `bubblesByLevel` | `5, 8, 10` | Air bubbles refilled by an underwater blink at levels 1, 2 and 3; one bubble is 30 ticks of air. |
 | `straightPearlTicks` | `60` | Longest time an underwater pearl keeps flying straight, in ticks. |
 
 ### Salvage Portkey
@@ -1122,12 +1139,14 @@ Passive: a Phase Step blink (double jump to teleport where you look) that you st
 
 Second slot. No cooldown.
 
-Sneak and left-click the air with a Reliquary Portkey (Remote Access's key for opening a bound container from anywhere) to bind the underwater chest or barrel you are looking at, from far beyond normal reach. Right-click the Portkey to open it.
+Aim a Reliquary Portkey through the water at a sunken chest or barrel and open it right where you float, without diving or binding it.
+
+How to use: Right-click with a Portkey, looking at the chest.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `32, 64, 128` | Farthest a sunken container can be bound from at levels 1, 2 and 3, in blocks; never above 128. |
+| `reachByLevel` | `32, 64, 128` | Farthest a sunken container can be opened from at levels 1, 2 and 3, in blocks; never above 128. |
 
 ### Surface Shift
 
@@ -1136,14 +1155,14 @@ Sneak and left-click the air with a Reliquary Portkey (Remote Access's key for o
 <video aria-label="Third-person demonstration of Surface Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/3-surface-shift.6f3021eaac52-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 90 s, 1 min, 45 s at levels 1, 2 and 3.
+Third slot. Cooldown: 50 s, 35 s, 20 s at levels 1, 2 and 3.
 
 Passive: when you start to drown, you teleport straight up to the nearest open air above you instead of taking the damage. It fails when no such spot lies within reach above you.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `90000, 60000, 45000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `maxRiseByLevel` | `8, 16, 24` | Most blocks searched upward for air at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `50000, 35000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `maxRiseByLevel` | `16, 24, 32` | Most blocks searched upward for air at levels 1, 2 and 3. |
 
 ## Stealth {#stealth .pt-4 .pt-md-0}
 
@@ -1160,7 +1179,7 @@ Rift leading Stealth makes the **Silent Voidwalker**. [Swap lead to Stealth](/ad
 
 First slot. Cooldown: 16 s, 12 s, 8 s at levels 1, 2 and 3.
 
-Double jump to blink with Phase Step. A double appears where you took off and draws nearby mobs away from your landing spot. The blink uses no Smoke Pellet.
+Phase Step or throw an ender pearl to leave a decoy at your departure point. It draws pursuit without spending a Smoke Pellet.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1175,14 +1194,14 @@ Double jump to blink with Phase Step. A double appears where you took off and dr
 <video aria-label="Third-person demonstration of Hushed Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet.75bce8821564-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Void Magnet](/adapt/27-skill-rift#void-magnet-rift-void-magnet).
 
 Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into your ender chest), a second pull with no sound or particles draws nearby drops into your inventory, reaching farther at higher levels. From level 2, what you cannot carry goes into your ender chest.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bonusRadiusByLevel` | `0, 2, 4` | Blocks added to your Void Magnet's radius at levels 1, 2 and 3. |
+| `bonusRadiusByLevel` | `2, 4, 6` | Blocks added to your Void Magnet's radius at levels 1, 2 and 3. |
 | `enderOverflowLevel` | `2` | Level from which drops you cannot carry go into your ender chest. |
 | `maxDropsPerPulse` | `16` | Most drops one pulse pulls. |
 
@@ -1195,7 +1214,7 @@ Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into 
 
 Third slot. No cooldown.
 
-Passive: when Voidborn saves you from a killing hit (an ender pearl teleports you to a safe spot), you turn invisible for a few seconds and mobs cannot target you. Hitting anything ends it.
+Blink from a crouch or escape with Voidborn to vanish from sight and evade mob targeting. Strike to break the veil.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1215,13 +1234,13 @@ Rift leading Swords makes the **Bladed Voidwalker**. [Swap lead to Swords](/adap
 <video aria-label="Third-person demonstration of Through Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/1-through-cut.967290fae962-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+First slot. Cooldown: 8 s, 6 s, 4.5 s at levels 1, 2 and 3.
 
 Passive: a Phase Step blink is a double jump to teleport where you look. When you blink with a sword in your main hand, each mob, or player where PvP is allowed, along the path takes a share of your sword's damage. Each also starts to bleed (small damage over a few seconds).
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 6000, 4500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `damageShareByLevel` | `0.5, 0.75, 1` | Share of your sword's damage each cut deals at levels 1, 2 and 3. |
 | `sweepWidth` | `0.6` | How far from the blink's line a creature is still cut, in blocks, beyond its own width. |
 | `maxTargets` | `8` | Most creatures one blink cuts. |
@@ -1237,11 +1256,12 @@ Passive: a Phase Step blink is a double jump to teleport where you look. When yo
 
 Second slot. No cooldown.
 
-Passive: when Voidborn saves you from a killing hit (an ender pearl teleports you to a safe spot) while you hold a sword, the attacker takes a cut for a share of your attack damage, if it was near where you stood.
+Blink with a sword and your afterimage cuts the nearest hostile mob you leave behind. On a Voidborn save it strikes the attacker instead.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `meleeReach` | `4` | Reach of the afterimage on an ordinary blink in blocks. |
 | `damageShareByLevel` | `0.5, 0.75, 1` | Share of your sword's attack damage the cut deals, at levels 1, 2 and 3. |
 | `reach` | `8` | Farthest the attacker can be from where you stood for the cut to reach, in blocks. |
 
@@ -1252,7 +1272,7 @@ Passive: when Voidborn saves you from a killing hit (an ender pearl teleports yo
 <video aria-label="Third-person demonstration of Bleeding Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/3-bleeding-pull.ed9f3617c042-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Void Magnet](/adapt/27-skill-rift#void-magnet-rift-void-magnet).
 
 Passive: a mob you hit with a sword while it has Witherblade's Wither (your sword hits give Wither and a bleed) is marked. While you sneak with Pocket Realm's magnet, each marked mob that still has Wither is dragged a step toward you every second.
 
@@ -1283,8 +1303,8 @@ Passive: when you Phase Step blink (double jump to teleport where you look) or l
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `petsByLevel` | `1, 1, 2` | Most pets brought along at levels 1, 2 and 3. |
-| `reachByLevel` | `8, 10, 12` | Blocks from where you left within which a pet is brought, at levels 1, 2 and 3. |
+| `petsByLevel` | `1, 2, 4` | Most pets brought along at levels 1, 2 and 3. |
+| `reachByLevel` | `10, 14, 18` | Blocks from where you left within which a pet is brought, at levels 1, 2 and 3. |
 | `alreadyNearBlocks` | `4` | Blocks from your arrival within which a pet already counts as beside you and stays put. |
 
 ### Void Rations
@@ -1293,14 +1313,14 @@ Passive: when you Phase Step blink (double jump to teleport where you look) or l
 <video aria-label="First-person demonstration of Void Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/2-void-rations.2eb802ab1bde-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Inflated Pocket Dimension](/adapt/27-skill-rift#inflated-pocket-dimension-rift-inflated-pocket-dimension).
 
 Sneak and right-click one of your hurt pets with an empty hand to feed it a food it likes from your ender chest, which heals it. Wolves take meat, cats and ocelots fish, horses and llamas wheat, apples or hay, camels cactus and foxes berries. Needs Pocket Realm.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healByLevel` | `4, 6, 8` | Health one bite heals at levels 1, 2 and 3. |
+| `healByLevel` | `8, 12, 18` | Health one bite heals at levels 1, 2 and 3. |
 
 ### Pet Anchor
 
@@ -1309,14 +1329,14 @@ Sneak and right-click one of your hurt pets with an empty hand to feed it a food
 <video aria-label="Third-person demonstration of Pet Anchor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor.5f51bfa0cafd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Void Skin](/adapt/27-skill-rift#void-skin-rift-void-skin).
 
 Passive: when Voidborn saves you from a killing hit (an ender pearl teleports you to a safe spot), you land beside your nearest pet instead, if one is close enough.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `16, 24, 32` | Farthest a pet can be from where you were hit, in blocks, at levels 1, 2 and 3. |
+| `radiusByLevel` | `24, 36, 48` | Farthest a pet can be from where you were hit, in blocks, at levels 1, 2 and 3. |
 
 ## TragOul {#tragoul .pt-4 .pt-md-0}
 
@@ -1338,7 +1358,7 @@ Passive: when you Phase Step blink (double jump to teleport where you look) or l
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `servantsByLevel` | `1, 2, 3` | Most servants brought along at levels 1, 2 and 3. |
+| `servantsByLevel` | `2, 3, 4` | Most servants brought along at levels 1, 2 and 3. |
 | `reachByLevel` | `8, 16, 24` | Blocks from where you left within which a servant is brought, at levels 1, 2 and 3. |
 
 ### Void Ossuary
@@ -1348,13 +1368,13 @@ Passive: when you Phase Step blink (double jump to teleport where you look) or l
 <video aria-label="Third-person demonstration of Void Ossuary" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary.95b71c8a641e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 2.5 s.
+Second slot. Cooldown: 2.5 s, 2 s, 1.5 s at levels 1, 2 and 3. Requires [Marrow Armor](/adapt/32-skill-tragoul#marrow-armor-tragoul-marrow-armor).
 
 Passive: when a hit lands and you carry no bones, Deathless spends a bone from your ender chest to absorb part of it, as it would a bone from your inventory. That bone absorbs a share of the usual part, rising with level. Light hits do not spend one.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `2500, 2500, 2500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `2500, 2000, 1500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `shareByLevel` | `0.6, 0.8, 1` | Share of Marrow Armor's usual absorbed part a bone from the ender chest absorbs, at levels 1, 2 and 3. |
 | `minDamage` | `2` | Smallest hit, after armor, that spends a bone from the ender chest. |
 
@@ -1372,7 +1392,7 @@ Passive: Bone Harvest globes (blood or bone globes your kills can drop, giving a
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bankAfterMillisByLevel` | `5000, 4000, 3000` | Milliseconds a globe lies uncollected before it goes to the ender chest, at levels 1, 2 and 3. |
+| `bankAfterMillisByLevel` | `3000, 2000, 1000` | Milliseconds a globe lies uncollected before it goes to the ender chest, at levels 1, 2 and 3. |
 
 ## Unarmed {#unarmed .pt-4 .pt-md-0}
 
@@ -1387,13 +1407,13 @@ Rift leading Unarmed makes the **Iron-Fisted Voidwalker**. [Swap lead to Unarmed
 <video aria-label="Third-person demonstration of Blink Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/1-blink-jab.6ff421139fc7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+First slot. Cooldown: 7 s, 5.5 s, 4 s at levels 1, 2 and 3.
 
 Passive: when you Phase Step blink (double jump to teleport where you look) while facing a mob close by, you land just behind it, facing it. Punch it with an empty main hand right after landing for bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `7000, 5500, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `rangeByLevel` | `4, 5, 6` | How near a mob must be to pull the blink behind it at levels 1, 2 and 3, in blocks. |
 | `punchBonusByLevel` | `0.4, 0.55, 0.75` | Extra punch damage, as a share of your fist damage, for the punch after the blink at levels 1, 2 and 3. |
 | `punchWindowMillis` | `1000` | How long after the blink the punch still counts, in milliseconds. |
@@ -1413,7 +1433,7 @@ Passive: while both your hands are empty, a melee hit on you has a chance to mis
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `8000, 8000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.1, 0.15, 0.2` | Chance a melee hit passes through you at levels 1, 2 and 3, from 0 to 1. |
+| `chanceByLevel` | `0.5, 0.75, 1` | Chance a melee hit passes through you at levels 1, 2 and 3, from 0 to 1. |
 | `stepBlocks` | `1.5` | How far the dodge moves you to the side, in blocks. |
 
 ### Knuckle Stash
@@ -1422,14 +1442,14 @@ Passive: while both your hands are empty, a melee hit on you has a chance to mis
 <video aria-label="First-person demonstration of Knuckle Stash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/3-knuckle-stash.c3d3c4d40772-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Void Magnet](/adapt/27-skill-rift#void-magnet-rift-void-magnet).
 
 Passive: when you kill a mob with your bare hand, its drops go straight into your ender chest, up to a cap per kill, and the rest fall as usual. Needs Pocket Realm.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `itemsByLevel` | `4, 8, 16` | Most items one kill sends to the ender chest at levels 1, 2 and 3. |
+| `itemsByLevel` | `12, 24, 48` | Most items one kill sends to the ender chest at levels 1, 2 and 3. |
 
 ## Fuel
 

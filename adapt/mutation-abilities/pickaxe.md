@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Pickaxes"
 description: "The abilities of every mutation Pickaxes leads"
 published: true
-date: 2026-12-23T12:33:25.908Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,98 +19,95 @@ Pickaxes leading Agility makes the **Fleet Delver**. [Swap lead to Agility](/ada
 
 [← Previous](/adapt/mutation-abilities/nether#unarmed "Iron-Fisted Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/pickaxe#architect "Stonewrought Delver")
 
-**Seam Hook**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Seam Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook.9eaddd2eb1ab-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Seam Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook.051b127884a9-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Cragbite**
+### Cragbite
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cragbite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-cragbite.34d4cbff15c1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cragbite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-cragbite.2a75a7e915bb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Tunnel Sprint**
+First slot. No cooldown. Requires [Wall Jump](/adapt/11-skill-agility#wall-jump-agility-wall-jump).
+
+Walk into natural rock with a pickaxe in hand and hold jump to climb it as you would a ladder. Sneak to hang still and mine. At the top you vault onto the ledge. From level 2 you can crawl a short way along an overhang ceiling, and at level 3 you mine at full speed while you hang. Blocks a player placed cannot be climbed.
+
+How to use: Hold jump against natural rock.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `climbSpeedByLevel` | `0.12, 0.16, 0.2` | Climb speed in blocks per tick at levels 1, 2 and 3; a ladder is about 0.12. |
+| `overhangBlocksByLevel` | `0, 3, 3` | Blocks of overhang ceiling you can crawl along at levels 1, 2 and 3. |
+| `blocksPerDurabilityByLevel` | `4, 6, 8` | Blocks climbed for each point of pickaxe durability at levels 1, 2 and 3. |
+| `hangingBreakMultiplierByLevel` | `1, 1, 5` | Break speed multiplier while you hang on the face at levels 1, 2 and 3; 5 cancels the airborne penalty. |
+| `reach` | `0.4` | Blocks between you and the face that still count as touching it. |
+| `slideSpeed` | `0.15` | Downward speed while you hold the face with neither jump nor sneak. |
+| `ceilingPress` | `0.02` | Upward speed that keeps you pressed to an overhang ceiling. |
+| `checkTicks` | `2` | Ticks between checks of the face. |
+| `gripTicks` | `10` | Ticks between the grit falls of each grip. |
+
+### Tunnel Sprint
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tunnel Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/2-tunnel-sprint.5e9518026ef1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Chimney Climb
+Second slot. No cooldown. Requires [Wind Up](/adapt/11-skill-agility#wind-up-agility-wind-up).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Chimney Climb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-chimney-climb.724229eaff79-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Sprint into natural rock with a pickaxe in hand and it breaks ahead of you, so you run on through a 1 by 2 tunnel. Deepslate slows you to what you can cut. Ores in the path drop and their veins glow, but the vein stays for you to mine, so Motherlode does not take it. Placed blocks, obsidian and anything holding back water or lava stop you.
 
-First slot. No cooldown.
-
-Cling to the side of a shaft (sneak in the air beside a wall) while you hold Skyrunner, and mine the block just above your head with a pickaxe to be lifted a block. Keep mining upward to climb the shaft, up to a few lifts per climb.
+How to use: Sprint into natural rock with a pickaxe.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `liftsByLevel` | `4, 6, 8` | Lifts given during one climb at levels 1, 2 and 3. |
-| `lift` | `0.42` | Upward speed of each lift. |
+| `blocksPerSecondByLevel` | `12, 16, 20` | Blocks broken per second at levels 1, 2 and 3; a tunnel column is 2 blocks. |
+| `deepslateWeight` | `2` | Break cost of a deepslate or tuff block against the rate. |
+| `lookaheadBase` | `2` | Columns broken ahead of you before your ping is counted. |
+| `lookaheadMax` | `4` | Most columns broken ahead, counting ping. |
+| `graceMillis` | `750` | Milliseconds the run lasts after you stop pressing forward or lose sprint. |
+| `slipstreamCapShare` | `0.5` | Most of Slipstream's running bonus that raises the rate, as a share. |
+| `maxBlocksPerTick` | `3` | Most blocks broken in one tick. |
+| `bucketTicks` | `5` | Ticks of rate the bucket can bank. |
+| `sprintBlocksPerSecond` | `5.6` | Sprint speed in blocks per second that the deepslate hold is measured against. |
+| `miningExhaustion` | `0.005` | Exhaustion each broken block costs, as vanilla mining does. |
+| `forwardStep` | `0.05` | Smallest step along your heading, in blocks per move, that counts as pressing forward where keys are not sent. |
+| `veinGlowTicks` | `200` | Ticks the rest of a path ore's vein glows for you. |
+| `veinGlowRadius` | `4` | Blocks around a path ore searched for the rest of its vein. |
+| `veinGlowMax` | `24` | Most vein blocks shown for one path ore. |
 
-### Ore Rush
+### Seam Hook
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ore Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/2-ore-rush.07cc6c36d98f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seam Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook.9eaddd2eb1ab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Seam Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook.051b127884a9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Third slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3. Requires [Wall Jump](/adapt/11-skill-agility#wall-jump-agility-wall-jump).
 
-Passive: with Slipstream, each ore Motherlode breaks along a vein (the connected ores after the one you mine) banks some running speed. Start sprinting within a few seconds to spend it all at once: more ore means a faster and longer burst.
+Right-click ore out of reach with a pickaxe and the vein breaks and flies back to you; you are then pulled onto the wall unless you sneak. On plain rock it pulls you over and you hold on as a wall jump latch does until you jump or sneak.
+
+How to use: Right-click distant ore or rock with a pickaxe.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stepsPerOreByLevel` | `1, 2, 3` | Wind Up steps banked per ore at levels 1, 2 and 3. |
-| `maxStepsByLevel` | `8, 12, 16` | Most steps banked at levels 1, 2 and 3. |
-| `holdMillis` | `5000` | Milliseconds banked steps wait for you to sprint. |
-| `speedPerStep` | `0.025` | Movement speed share each step adds. |
-| `ticksPerStep` | `10` | Ticks of speed each step lasts. |
-
-### Seam Leap
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Seam Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-leap.30fb43106f24-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
-
-Right-click with a pickaxe while aiming at an ore a few blocks away, beyond arm's reach, to be pulled up to it, as long as you hold Motherlode and Skyrunner. You get Slow Falling for a moment on the way, so you can mine a high seam without building up.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `5, 7, 9` | Blocks to the ore you can leap at levels 1, 2 and 3. |
-| `nearReach` | `3` | Blocks within which an ore counts as in reach and is left to Ore Chisel alone. |
+| `cooldownMillisByLevel` | `4000, 3000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `12, 16, 20` | Blocks you can hook at levels 1, 2 and 3. |
+| `minReach` | `4` | Blocks within which the hook does nothing, left to your normal reach. |
+| `hookDurability` | `1` | Durability each hook costs on top of each block mined. |
+| `maxVein` | `64` | Most extra vein blocks broken with Motherlode, under Motherlode's own cap. |
+| `releaseTicks` | `4` | Ticks after the hook before the reel starts; sneaking then stays put. |
 | `speedPerBlock` | `0.25` | Pull speed per block of distance. |
 | `maxSpeed` | `2` | Highest pull speed. |
 | `lift` | `0.2` | Extra upward speed so the pull clears the floor. |
-| `holdTicks` | `40` | Ticks you hang at the face on arrival. |
+| `arriveDistance` | `1.2` | Blocks from the arrival that count as arrived. |
+| `travelSlackTicks` | `6` | Ticks past the expected travel time before the reel latches wherever you are. |
+| `maxLatchTicks` | `200` | Most ticks you hold the face before you let go on your own. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
 Pickaxes leading Architect makes the **Stonewrought Delver**. [Swap lead to Architect](/adapt/mutation-abilities/architect#pickaxes)
 
 [← Previous](/adapt/mutation-abilities/pickaxe#agility "Fleet Delver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/pickaxe#axes "Cleaving Delver")
-
-**Cut to Plan**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Cut to Plan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/2-cut-to-plan.d829edfdec10-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Spanwork**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Spanwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/3-spanwork.36c93f68bf6b-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Tunnel Builder
 
@@ -120,49 +117,65 @@ Pickaxes leading Architect makes the **Stonewrought Delver**. [Swap lead to Arch
 
 First slot. No cooldown.
 
-Passive: each time Earthshaker bores a face (mining rock with a pickaxe also breaks the 3 by 3 face around it) while you look ahead, the floor around it becomes the block in your off hand, plus the walls from level 2 and the ceiling from level 3. A torch from your inventory goes down every few blocks.
-
-| Key | Default | What it does |
-|---|---|---|
-| `wallsLevel` | `2` | Level from which the walls are lined as well as the floor. |
-| `ceilingLevel` | `3` | Level from which the ceiling is lined too. |
-| `torchSpacing` | `8` | Blocks between two torches along a tunnel. |
-| `durabilityPerSwap` | `1` | Extra pickaxe durability lost per stone block swapped for lining. |
-| `blocksPerTick` | `16` | Blocks lined per tick, before the server-wide cap. |
-| `delayTicks` | `2` | Ticks after the swing before the ring is lined, once Earthshaker has bored. |
-| `cooldownMillis` | `0` | Cooldown after a ring is lined, in milliseconds. |
-
-### Chalked Bore
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Chalked Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/2-chalked-bore.04f0dfba605f-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Sneak and mine stone or deepslate that lies on your chalk guide (the markers a Chalk Wand from Master Builder draws), with the wand in your off hand or hotbar. Earthshaker bores along the guide, breaking the rock on it as one passage, curves included. Each block costs pickaxe durability.
+Passive: each Earthshaker bore finishes its tunnel with cobblestone or cobbled deepslate from your inventory, up to 16 blocks per bore. Level 1 fills gaps and caps lava and water in the floor, level 2 also seals openings in the walls and ceiling, level 3 also cuts a sloped bore into stairs. A block in your off hand still lines the walls.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `4, 8, 12` | Guide blocks bored by one swing at levels 1, 2 and 3. |
-| `durabilityPerBlock` | `1` | Pickaxe durability spent per guide block bored. |
+| `placementsPerBore` | `16` | Most blocks placed by one bore. |
+| `sealLevel` | `2` | Level from which wall and ceiling openings are sealed. |
+| `stairLevel` | `3` | Level from which a sloped bore gets stairs. |
+| `stairPitchDegrees` | `20` | Look pitch in degrees from which a bore counts as sloped. |
+| `gapDepth` | `3` | Most blocks under a floor gap before it counts as a chasm and is left alone. |
+| `blocksPerTick` | `16` | Blocks placed per tick, before the server-wide cap. |
+| `liningCeilingLevel` | `3` | Level from which the off-hand block also lines the ceiling. |
+| `liningPerBore` | `9` | Most stone blocks swapped for the off-hand block per bore. |
+| `durabilityPerSwap` | `1` | Pickaxe durability lost per stone block swapped for the off-hand block. |
+| `cuesPerBore` | `16` | Most placed blocks that get their own effect per bore. |
 
-### Backfill Vein
+### Cut to Plan
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Backfill Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/3-backfill-vein.0d1640f17199-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cut to Plan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/2-cut-to-plan.d829edfdec10-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Second slot. No cooldown. Requires [Master Builder](/adapt/upgrades/architect#master-builder-upgraded-architect-master-builder).
 
-Passive: after Motherlode breaks a vein (mining one ore breaks every connected block of it), the holes it left are filled with cobblestone or cobbled deepslate from your inventory, deepslate for deepslate ores when you have it. It stops when you run out, and never fills the spot you stand in.
+Sneak-mine inside a rectangle you chalked and that layer of it is dug out at three times your pickaxe's speed, a durability point per block. Earthshaker does not bore inside your rectangle. Ore drops as usual; stone can be discarded from this page.
+
+How to use: Sneak-mine inside your chalk rectangle.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holesByLevel` | `8, 16, 32` | Holes filled after one vein at levels 1, 2 and 3. |
-| `maxTracked` | `64` | Most holes remembered from one vein. |
+| `maxSideByLevel` | `7, 9, 12` | Longest side of the layer dug at levels 1, 2 and 3. |
+| `speedFactor` | `3` | How many times faster than the pickaxe's own break speed the layer is dug. |
+| `durabilityPerBlock` | `1` | Pickaxe durability spent per block dug. |
+| `minDurabilityLeft` | `2` | Durability the pickaxe must keep; the job stops rather than go below it. |
+| `blocksPerTick` | `64` | Most blocks dug in one tick, kept at or under the server-wide build cap. |
+| `flatDepth` | `48` | How far below a flat chalk rectangle the plan reaches, in blocks. |
+| `leashBlocks` | `24` | Blocks you may walk from the swung block before the job stops. |
+| `cueRepeatTicks` | `30` | Ticks between repeats of the chalk pulse while a long job runs. |
+
+### Spanwork
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spanwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/3-spanwork.36c93f68bf6b-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Third slot. No cooldown. Requires [Master Builder](/adapt/upgrades/architect#master-builder-upgraded-architect-master-builder).
+
+Passive: when an Earthshaker bore breaks into a ravine, a deep gap or a fluid, the rock it cut runs on ahead as a 3-wide floor, then cobblestone from your inventory. At the top level the span gets a curb.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `spanLengthByLevel` | `8, 16, 24` | Blocks the span runs at levels 1, 2 and 3. |
+| `width` | `3` | Width of the span in blocks. |
+| `curbLevel` | `3` | Level from which the span gets a 1-high curb on both edges. |
+| `blocksPerTick` | `4` | Blocks laid per tick, before the server-wide cap. |
+| `stairPitchDegrees` | `20` | Look pitch in degrees from which a bore counts as sloped and the span is laid as stairs. |
+| `rubbleItems` | `"minecraft:cobblestone", "minecraft:cobbled_deepslate", "minecraft:andesite", "minecraft:diorite", "minecraft:granite", "minecraft:tuff"` | Item ids of dropped rock the span takes from the bore before the inventory. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
@@ -170,53 +183,65 @@ Pickaxes leading Axes makes the **Cleaving Delver**. [Swap lead to Axes](/adapt/
 
 [← Previous](/adapt/mutation-abilities/pickaxe#architect "Stonewrought Delver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/pickaxe#blocking "Shielded Delver")
 
-**Pick Throw**
+### Pick Throw
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pick Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-pick-throw.85fd0580c00a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pick Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-pick-throw.5363281fd4c5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Pillar Fell**
+First slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3. Requires [Worldsplitter](/adapt/upgrades/axes#worldsplitter-upgraded-axes-worldsplitter).
+
+Press swap-hands with a pickaxe to throw it. It mines the ore vein or bores the rock it hits, or smashes the creature it hits and the hostiles around it, then flies back with the drops.
+
+How to use: Swap-hands with a pickaxe.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `4000, 3000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `24, 32, 40` | Blocks the pickaxe flies at levels 1, 2 and 3. |
+| `speed` | `2` | Blocks the thrown pickaxe travels each tick. |
+| `smashRadiusByLevel` | `2, 3, 3` | Blocks around the impact where hostiles take the smash, at levels 1, 2 and 3. |
+| `smashShare` | `0.5` | Share of the throw's damage the smash deals to each hostile around the impact. |
+| `smashForce` | `1` | Knockback strength of the smash, 0.2 to 2. |
+| `minDamage` | `1` | Damage of a throw when the pickaxe has less attack damage than this. |
+| `throwDurability` | `2` | Durability the pickaxe loses for each throw, on top of each block it breaks. |
+| `maxVein` | `64` | Most vein blocks broken beyond the struck ore with Motherlode, under Motherlode's own cap. |
+| `faceRadius` | `1` | Blocks out from the struck block that a rock bore reaches in each direction. |
+| `returnGraceMillis` | `4000` | Milliseconds past its flight time before a new throw is allowed again regardless of the return. |
+| `pollTicks` | `2` | Ticks between checks that the pickaxe is back in its slot. |
+| `deliveryTicks` | `200` | Ticks after the impact before the drops are handed over even if the pickaxe is not back. |
+
+### Pillar Fell
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pillar Fell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/2-pillar-fell.0fe24c8cd1c3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pillar Fell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/2-pillar-fell.25fdc8d72431-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Bark Chisel
+Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3. Requires [Timberfall](/adapt/upgrades/axes#timberfall-upgraded-axes-timberfall).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bark Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-bark-chisel.8a15f0c08f8d-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Break the foot of a natural rock pillar with a pickaxe and the whole pillar topples away from you. Every block is mined into your pack, and whatever it lands on is crushed and sundered.
 
-First slot. No cooldown.
-
-With Motherlode, right-click a natural log with a pickaxe to chip off one plank and one stick. Each log gives up to two, three or four chips at levels 1, 2 and 3, shared across players. Logs placed by players give none. With Bark Hide, repeated chips also grant absorption.
+How to use: Mine the base of a free-standing natural rock pillar with a pickaxe.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chipsByLevel` | `2, 3, 4` | Chips one log gives at levels 1, 2 and 3. |
-| `chipsPerStackByLevel` | `2, 1, 1` | Chips per point of Bark Hide absorption at levels 1, 2 and 3. |
-| `maxAbsorption` | `4` | Most absorption the chips give. |
-| `hideTicks` | `600` | Ticks the extra absorption room lasts. |
-| `cooldownTicks` | `10` | Ticks of pickaxe cooldown after each chip. |
-
-### Mineshaft Bore
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Mineshaft Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/2-mineshaft-bore.ec069e88ee6f-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-While you hold Earthshaker, sneak and mine stone, planks or a fence with a pickaxe to also clear the planks and fences in the face around that block, and rails and cobwebs too from level 2, so an old mineshaft opens as you dig. What it clears goes to your inventory.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `railsLevel` | `2` | Level from which rails and cobwebs are cleared too. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `maxBlocksByLevel` | `16, 32, 48` | Most blocks of one column that fall, at levels 1, 2 and 3. |
+| `damageCapByLevel` | `8, 12, 16` | Most crush damage a fall deals to one creature, at levels 1, 2 and 3. |
+| `sunderByLevel` | `0, 1, 2` | Sunder layers each creature in the strip gains, at levels 1, 2 and 3. |
+| `damagePerBlock` | `1` | Crush damage for each felled block, before the cap. |
+| `playerShare` | `0.5` | Share of the crush damage a player in the strip takes. |
+| `minHeight` | `4` | Fewest layers a column must have to fall. |
+| `maxWidth` | `3` | Most blocks across, along either axis, a column may be. |
+| `durabilityPerBlock` | `1` | Durability the pickaxe loses for each felled block. |
+| `toppleTicks` | `8` | Ticks the column takes to tip over before it lands. |
+| `landingSample` | `2` | Blocks along the landing strip between protection checks. |
+| `stripMargin` | `0.6` | Blocks beside the column's width that still count as in the strip. |
+| `stripHeight` | `1.5` | Blocks above the column's width that still count as in the strip. |
+| `pushStrength` | `0.9` | Horizontal push, away from you, on what the column lands on. |
+| `pushLift` | `0.15` | Upward push on what the column lands on. |
 
 ### Hafted Pick
 
@@ -225,35 +250,34 @@ While you hold Earthshaker, sneak and mine stone, planks or a fence with a picka
 <video aria-label="Third-person demonstration of Hafted Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/3-hafted-pick.3faab44d851b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Cleave](/adapt/13-skill-axes#cleave-axe-cleave).
 
-Passive: when you hit a silverfish, cave spider or endermite with a pickaxe, a few other such pests near it in front of you take a share of the hit.
+Passive: a full pickaxe swing also hits the hostiles beside your target and shreds their armor. While you mine with hostiles close in front, each block you break sweeps them too. At the top level every third hit on one target breaks its guard.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.3, 0.45, 0.6` | Share of the hit dealt to each other pest at levels 1, 2 and 3. |
-| `targetsByLevel` | `1, 2, 3` | Other pests struck per hit at levels 1, 2 and 3. |
-| `radius` | `3` | Blocks around the target that other pests are struck within. |
-| `halfArcDegrees` | `60` | Half the width of the cone in degrees. |
+| `arcByLevel` | `90, 120, 150` | Full width of the cleave arc in degrees at levels 1, 2 and 3. |
+| `shareByLevel` | `0.5, 0.7, 0.9` | Share of a charged hit the other hostiles in the arc take, at levels 1, 2 and 3. |
+| `sweepShareByLevel` | `0.4, 0.55, 0.7` | Share of the pickaxe's attack damage each mining sweep deals, at levels 1, 2 and 3. |
+| `sweepGapMillisByLevel` | `500, 400, 300` | Milliseconds between mining sweeps, at levels 1, 2 and 3. |
+| `minCharge` | `0.9` | Attack charge, 0 to 1, a hit needs to cleave. |
+| `radius` | `3` | Blocks around the target the charged cleave reaches. |
+| `miningReach` | `3` | Blocks in front of you a hostile must be within for the mining sweep to start. |
+| `frontHalfArcDegrees` | `60` | Half the width in degrees of the cone in front of you that starts a mining sweep. |
+| `maxTargets` | `6` | Most other creatures one cleave or sweep strikes. |
+| `cleavePlayers` | `true` | Whether a charged hit also cleaves other players where PvP is allowed. |
+| `ignorePassive` | `false` | Whether the arc skips passive and neutral mobs. |
+| `heavyLevel` | `3` | Level from which the third hit on one target breaks its guard. |
+| `heavyHits` | `3` | Charged hits on one target in a row that land the guard break. |
+| `heavyWindowMillis` | `4000` | Milliseconds, from the first hit, a run of charged hits has to complete. |
+| `cueHeight` | `0.9` | Blocks above your feet the sweep is drawn at. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
 Pickaxes leading Blocking makes the **Shielded Delver**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#pickaxes)
 
 [← Previous](/adapt/mutation-abilities/pickaxe#axes "Cleaving Delver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/pickaxe#brewing "Distilled Delver")
-
-**Ore Plate**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Ore Plate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/3-ore-plate.b3b6e84a0793-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Quarried Wall**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Quarried Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/2-quarried-wall.3bc4c970f289-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Miner's Bulwark
 
@@ -264,45 +288,66 @@ Pickaxes leading Blocking makes the **Shielded Delver**. [Swap lead to Blocking]
 
 First slot. No cooldown.
 
-Passive: while Earthshaker bores (mining rock with a pickaxe also breaks the 3 by 3 face around it) with a shield in your off hand, hits from behind you are partly blocked for a few seconds after each bore. Each bored block also puts durability back on the shield.
+Passive: for 2 seconds after each natural block you break with a pickaxe, the shield in your off hand blocks mob hits as if you had raised it: from behind and the sides, then from every side at levels 2 and 3, and explosions are cut by 75 percent at level 3. Swapping off the pickaxe or attacking ends it, and players still need a raised shield.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reductionByLevel` | `0.4, 0.6, 0.8` | Share of each hit from behind the shield catches at levels 1, 2 and 3. |
-| `repairPerFaceByLevel` | `1, 1, 2` | Shield durability restored per bored face at levels 1, 2 and 3. |
-| `guardMillis` | `3000` | Milliseconds after a bored face that the shield keeps guarding your back. |
+| `windowTicks` | `40` | Ticks after a natural pickaxe break that the shield keeps guarding. |
+| `arcDegreesByLevel` | `240, 360, 360` | Degrees around straight behind you that the shield covers at levels 1, 2 and 3; 360 is every direction. |
+| `explosionCutLevel` | `3` | Lowest level at which the shield also cuts explosion damage. |
+| `explosionCut` | `0.75` | Share of explosion damage the shield cuts at and above the explosion level. |
+| `explosionWear` | `10` | Shield durability an explosion cut wears off. |
+| `axeDisableTicks` | `100` | Ticks the shield stays disabled after an axe-wielding mob strikes it. |
+| `mobsOnly` | `true` | Only hits from mobs are blocked; players still need a raised shield. |
+| `flickTicks` | `4` | Ticks the shield shows in view after a block. |
+| `impactReach` | `0.7` | Blocks from you to the rock dust at the impact. |
+| `impactHeight` | `1.2` | Blocks above your feet where the impact cue is anchored. |
 
-### Shield Prop
+### Quarried Wall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shield Prop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/2-shield-prop.4122473ab3d3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quarried Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/2-quarried-wall.3bc4c970f289-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Living Wall](/adapt/upgrades/blocking#living-wall-upgraded-blocking-living-wall).
 
-Passive: while you hold a pickaxe with a shield in your off hand, sand, gravel and other falling blocks that land where you stand drop as items instead of burying you, up to a few each minute.
+With a pickaxe on your hotbar, Living Wall seals the tunnel or cave opening in front of you with its own rock, whatever its shape, and your shield comes straight back. Mine one block for a firing slit; mining three opens the whole plug. The plug drops nothing.
+
+How to use: Face an opening, sneak still with the shield raised for 1 second, then release.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `catchesPerMinuteByLevel` | `4, 8, 16` | Falling blocks caught per minute at levels 1, 2 and 3. |
+| `reach` | `3` | Blocks ahead of you within which the opening is read. |
+| `widthByLevel` | `5, 7, 9` | Widest opening sealed at levels 1, 2 and 3. |
+| `heightByLevel` | `3, 4, 5` | Tallest opening sealed at levels 1, 2 and 3. |
+| `maxCellsByLevel` | `15, 28, 45` | Most cells one plug fills at levels 1, 2 and 3. |
+| `durationTicksByLevel` | `600, 1200, 2400` | Ticks the plug stands at levels 1, 2 and 3. |
+| `cellsToEnd` | `3` | Plug blocks you mine before the whole plug opens; fewer than this only cut firing slits. |
 
-### Stone Steady
+### Ore Plate
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Steady" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/3-stone-steady.8fc3ee3f5149-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ore Plate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/3-ore-plate.b3b6e84a0793-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: while Eternal Pick's mining Resistance is built up past its first level (every few blocks you mine raise it a level), an axe hit that disables your raised shield takes it out for less time.
+Passive: natural ore you mine plates your shield, rarer ore more. A blocked hit spends a plate: no wear on the shield, the attacker is hurt and shoved back, and a blocked arrow drops dead.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shorterTicksByLevel` | `20, 40, 60` | Ticks taken off the shield cooldown at levels 1, 2 and 3. |
-| `minimumStacks` | `2` | Stone Skin stacks needed. |
+| `oreFamilies` | `"copper", "iron", "gold", "redstone", "lapis", "coal", "diamond", "emerald", "ancient_debris"` | Ore names a plated ore path contains, matched in order; ancient debris is matched by its whole name. |
+| `platesByFamily` | `1, 1, 1, 1, 1, 1, 3, 3, 5` | Plates each family in the ore list gives per block, in the same order. |
+| `capByLevel` | `12, 20, 32` | Most plates held at levels 1, 2 and 3. |
+| `thornsByLevel` | `2, 3, 4` | Damage a plated block deals to a melee attacker at levels 1, 2 and 3. |
+| `knockbackBlocks` | `1.5` | Blocks a plated block shoves a melee attacker. |
+| `blocksPerSpeed` | `2.2` | Blocks of travel per unit of launch speed on level ground. |
+| `knockbackLift` | `0.2` | Upward speed of the shove. |
+| `faceReach` | `0.6` | Blocks from you to the spark on the shield face. |
+| `faceHeight` | `1.1` | Blocks above your feet where the spark is anchored. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
@@ -310,70 +355,70 @@ Pickaxes leading Brewing makes the **Distilled Delver**. [Swap lead to Brewing](
 
 [← Previous](/adapt/mutation-abilities/pickaxe#blocking "Shielded Delver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/pickaxe#chronos "Timeless Delver")
 
-**Rush Tonic**
+### Rush Tonic
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rush Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/1-rush-tonic.9f3fbdf194fb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Blackdamp**
+First slot. No cooldown.
+
+Passive: Haste from a potion you brewed and drank works one level higher while you hold a pickaxe, two at level 3, and the bonus lasts 10 seconds after the pickaxe leaves your hand. Each natural block you mine gives a little time back to drunk Haste, Night Vision and Fire Resistance, never past the length the potion was brewed with. Needs Bottled Haste or Apothecary.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `extraLevelsByLevel` | `1, 1, 2` | Haste levels added while a pickaxe is in hand at levels 1, 2 and 3. |
+| `refillSecondsByLevel` | `0.5, 0.75, 1` | Seconds given back to each sustained effect per natural block at levels 1, 2 and 3. |
+| `sustainedEffects` | `"minecraft:haste", "minecraft:night_vision", "minecraft:fire_resistance"` | Drunk effects a mined block tops up, never past their brewed length. |
+| `graceTicks` | `200` | Ticks the extra Haste lasts after the last dig or after the pickaxe leaves the hand. |
+| `hasteStepPerLevel` | `0.2` | Dig speed share vanilla Haste gives per level. |
+| `cueEveryBlocks` | `4` | Refilling blocks between swirls on the pickaxe. |
+| `brewVolume` | `0.15` | Volume of the brew bubble when time comes back. |
+
+### Blackdamp
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blackdamp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-blackdamp.e0d1b58612a5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blackdamp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-blackdamp.ac4b4909a52d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Philter Skin**
+Second slot. No cooldown. Requires [Earthshaker](/adapt/upgrades/pickaxe#earthshaker-upgraded-pickaxe-earthshaker).
+
+Your Prospector's Charges carry a quarter dose of a harmful splash or lingering brew you brewed from your Alchemist's Bandolier. The blast leaves a cloud of it in the hole, one block past the blast, on hostile mobs only. From level 2 a mob already carrying another of your brews spreads both to hostiles within 4 blocks; level 3 loads two brews into one cloud. A charge with no brew blasts as normal. Needs Earthshaker and Witch's Shelf or Lingering Brew.
+
+How to use: Set a Prospector's Charge with a harmful brew in your Bandolier; pick the brew in this ability's settings.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cloudTicksByLevel` | `120, 160, 200` | Ticks the cloud lasts at levels 1, 2 and 3. |
+| `extraRadius` | `1` | Blocks the cloud reaches past the blast radius. |
+| `mixLevel` | `2` | Lowest level at which a mob carrying another of your brews spreads them by Volatile Mix's rule. |
+| `mixRadius` | `4` | Blocks a Volatile Mix spread reaches from the carrier. |
+| `twinLevel` | `3` | Lowest level at which a charge loads two brews into one cloud. |
+| `pulseTicks` | `5` | Ticks between cloud pulses. |
+| `reapplyTicks` | `20` | Ticks before the cloud doses the same mob again, as vanilla's reapply delay. |
+| `lingerDivisor` | `4` | Each dose gives the brew's length divided by this, as a vanilla lingering cloud does. |
+| `fallbackMotes` | `12` | Brew motes the plain fallback scatters through the hole. |
+
+### Philter Skin
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Philter Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/3-philter-skin.3041f3467f06-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Bottled Vein
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/1-bottled-vein.834cc9435968-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: each ore Motherlode breaks along a vein (the connected ores after the one you mine) adds a little time back to the helpful potion effects on you. An effect never gets more time than it had left when this first touched it, so veins hold your potions steady rather than lengthen them.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `ticksPerOreByLevel` | `20, 40, 60` | Ticks added to each helpful effect per ore at levels 1, 2 and 3. |
-
-### Tempered Draught
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Tempered Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-tempered-draught.358146a64dd5-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. Cooldown: 1 min.
-
-Drink any potion, water bottles included, while your other hand holds a damaged pickaxe, and the pickaxe gets some durability back. It works only while you hold Eternal Pick (your pickaxe never breaks and mining repairs it).
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `60000, 60000, 60000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `repairByLevel` | `20, 35, 50` | Durability restored per drink at levels 1, 2 and 3. |
-
-### Blazing Smelt
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Blazing Smelt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/3-blazing-smelt.7380d9e7de29-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Third slot. No cooldown.
 
-Passive: iron, gold and copper ore that Motherlode smelts (those ores drop ingots when mined with a pickaxe) may drop one more ingot while you carry blaze powder. One blaze powder burns for every few ores mined this way. Silk Touch turns it off.
+Passive: while you hold a pickaxe and a beneficial potion you brewed is on you, harmful effects from mobs and the world, such as cave spider poison, mining fatigue and the warden's darkness, are refused. Each one refused shortens your longest brewed effect. Effects from players still land.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraChanceByLevel` | `0.05, 0.1, 0.15` | Chance of one extra ingot per smelted ore at levels 1, 2 and 3. |
-| `oresPerPowder` | `16` | Ores smelted with the bonus for each blaze powder burned. |
+| `costSecondsByLevel` | `20, 15, 10` | Seconds taken from the longest brewed effect per refusal at levels 1, 2 and 3. |
+| `coveredEffects` | `"minecraft:poison", "minecraft:mining_fatigue", "minecraft:darkness", "minecraft:wither", "minecraft:slowness", "minecraft:weakness", "minecraft:hunger", "minecraft:blindness", "minecraft:nausea"` | Harmful effects that can be refused. |
+| `chestShare` | `0.7` | Share of your height where the refusal ring sits. |
+| `fallbackMotes` | `8` | Brew motes the plain fallback rings round the chest. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
@@ -388,13 +433,13 @@ Pickaxes leading Chronos makes the **Timeless Delver**. [Swap lead to Chronos](/
 <video aria-label="Third-person demonstration of Rewound Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick.80c5184d9547-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 20 min, 15 min, 10 min at levels 1, 2 and 3.
+First slot. Cooldown: 2 min, 90 s, 1 min at levels 1, 2 and 3.
 
-Passive: when Eternal Pick saves your pickaxe from breaking (it stops at its last point of durability), the durability it lost over the last stretch of mining comes back at once.
+Sneak and right-click air to rewind wear from the pick type in this slot. Unbreakable Pact triggers the same rewind at the last point of durability.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `1200000, 900000, 600000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `120000, 90000, 60000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `windowMillisByLevel` | `30000, 60000, 120000` | How far back the wound back wear reaches at levels 1, 2 and 3, in milliseconds. |
 
 ### Stone Debt
@@ -404,14 +449,14 @@ Passive: when Eternal Pick saves your pickaxe from breaking (it stops at its las
 <video aria-label="Third-person demonstration of Stone Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/2-stone-debt.f537db83df57-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Stone Skin](/adapt/25-skill-pickaxes#stone-skin-pickaxe-stone-skin).
 
 Passive: while Eternal Pick's mining Resistance is on you (every few blocks you mine raise it a level), an extra share of each hit you take is held back and dealt to you over the next few seconds, as Borrowed Time does. These payments never take you below half a heart.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `deferByLevel` | `0.1, 0.15, 0.2` | Extra share of each hit deferred at levels 1, 2 and 3. |
+| `deferByLevel` | `0.15, 0.22, 0.3` | Extra share of each hit deferred at levels 1, 2 and 3. |
 | `pulses` | `5` | One second pulses the deferred share is paid back over. |
 | `minimumDamage` | `1` | Smallest hit that is deferred. |
 
@@ -430,7 +475,7 @@ Passive: each Quarry Sense scan (sneak and right-click with an iron or better pi
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `baseGlowTicks` | `120` | Ticks an outline lasts before the level factor. |
 | `glowFactorByLevel` | `2, 3, 4` | How many times the base outline time they last at levels 1, 2 and 3. |
-| `memoryMillisByLevel` | `120000, 240000, 360000` | How long a scanned spot is remembered at levels 1, 2 and 3, in milliseconds. |
+| `memoryMillisByLevel` | `240000, 480000, 900000` | How long a scanned spot is remembered at levels 1, 2 and 3, in milliseconds. |
 | `returnRadius` | `3` | Blocks around the scanned spot that count as returning to it. |
 | `radius` | `16` | Radius of the remembered scan in blocks. |
 | `maxOres` | `16` | Most ores remembered per scan. |
@@ -454,7 +499,7 @@ After Motherlode breaks a vein, Vein to Block packs matching materials from your
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `experiencePerBlockByLevel` | `2, 3, 4` | Experience paid per storage block made at levels 1, 2 and 3. |
+| `experiencePerBlockByLevel` | `3, 5, 8` | Experience paid per storage block made at levels 1, 2 and 3. |
 
 ### Maker Mending
 
@@ -463,13 +508,14 @@ After Motherlode breaks a vein, Vein to Block packs matching materials from your
 <video aria-label="Third-person demonstration of Maker Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending.baf12f65403c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Repair Rhythm](/adapt/25-skill-pickaxes#repair-rhythm-pickaxe-repair-rhythm).
 
-Passive: each time Eternal Pick repairs your pickaxe as you mine, the damaged tool, armor piece or shield in your off hand is mended a little too.
+Carry damaged gear in your off hand. Each natural ore you strike repairs it in bulk. Repair Rhythm also mends it between veins.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `oreRepairByLevel` | `8, 16, 32` | Durability returned to offhand gear per hand-mined ore. |
 | `repairByLevel` | `2, 3, 4` | Durability restored to the off-hand item per repair at levels 1, 2 and 3. |
 
 ### Field Mend
@@ -481,11 +527,12 @@ Passive: each time Eternal Pick repairs your pickaxe as you mine, the damaged to
 
 Third slot. No cooldown.
 
-Passive: when Eternal Pick saves your pickaxe from breaking (it stops at its last point of durability), it uses one piece of its repair material from your inventory, such as an iron ingot for an iron pickaxe, to win back a good chunk of durability.
+Put one matching repair material in your off hand. Sneak and right-click air for a major repair. Unbreakable Pact still uses a smaller emergency patch.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `manualShareByLevel` | `0.25, 0.5, 0.75` | Fraction of maximum durability restored with one matching material in the off hand. |
 | `repairByLevel` | `25, 40, 60` | Durability restored per ingot or gem at levels 1, 2 and 3. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
@@ -494,75 +541,77 @@ Pickaxes leading Discovery makes the **Wayfaring Delver**. [Swap lead to Discove
 
 [← Previous](/adapt/mutation-abilities/pickaxe#crafting "Forged Delver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/pickaxe#enchanting "Runic Delver")
 
-**Cave Map**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Cave Map" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/3-cave-map.ab02f0d98444-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Mineral Notes**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Mineral Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/2-mineral-notes.9c10a6e90d30-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Deep Survey**
+### Deep Survey
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deep Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/1-deep-survey.945cb2d715b0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Seam Survey
+First slot. No cooldown. Requires [Quarry Sense](/adapt/25-skill-pickaxes#quarry-sense-pickaxe-quarry-sense).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Seam Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/1-seam-survey.8ef72084d0dd-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Passive: each Quarry Sense scan also outlines the structures stored in the loaded chunks around you through the rock, and marks spawners, ancient debris and geodes a shorter way out. The action bar names each structure kind found and its distance.
 
-First slot. No cooldown.
-
-Passive: each Quarry Sense scan (sneak and right-click with an iron or better pickaxe) also outlines budding amethyst nearby, so you can find geodes. From level 2 it outlines spawners and mineshafts too, and from level 3 every other structure around you.
+How to use: Scan with Quarry Sense.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusShareByLevel` | `0.5, 0.75, 1` | Share of the survey radius searched at levels 1, 2 and 3. |
-| `scanRadius` | `24` | Full survey radius in blocks before the level share. |
-| `mineshaftLevel` | `2` | Level from which mineshafts and dungeons are outlined. |
-| `structuresLevel` | `3` | Level from which every other structure is outlined. |
-| `maxMarks` | `8` | Most outlines of each kind per scan. |
-| `glowTicks` | `200` | Ticks the outlines last. |
+| `outlineRadiusByLevel` | `32, 48, 64` | Blocks around you whose structures are outlined, at levels 1, 2 and 3. |
+| `oreRadiusByLevel` | `16, 24, 32` | Blocks around you searched for spawners, ancient debris and geodes, at levels 1, 2 and 3. |
+| `outlineTicks` | `300` | Ticks the outlines stay shown. |
+| `perKindCap` | `12` | Most outlines of each structure or block kind per scan. |
+| `blockKinds` | `"ancient_debris", "spawner", "budding_amethyst"` | Block kinds, as vanilla names, the block search marks. |
+| `maxBlockChecks` | `2048` | World blocks the block search reads per scan. |
+| `denseRadius` | `6` | Radius around you read block by block before the rest of the budget is spread out. |
+| `barKinds` | `4` | Structure kinds named on the action bar. |
 
-### Polished Relic
+### Mineral Notes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Polished Relic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/2-polished-relic.9decc496e8e6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mineral Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/2-mineral-notes.9c10a6e90d30-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Quarry Sense](/adapt/25-skill-pickaxes#quarry-sense-pickaxe-quarry-sense).
 
-Passive: with Explorer's Luck, each natural head or skull you mine with a pickaxe, the kind Trophy Polish rewards, also drops a burst of extra experience orbs.
+Passive: mining natural ore studies its kind: 64 of coal, copper, iron, redstone, lapis, quartz or nether gold, 32 of gold or emerald, 16 of diamond or ancient debris. Quarry Sense then reaches farther for Studied kinds, outlines their whole vein and lists them first.
+
+How to use: Mine natural ore, then scan with Quarry Sense.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `appraisalExperience` | `8` | Experience one appraisal is worth before the level multiplier. |
-| `multiplierByLevel` | `1.5, 2, 2.5` | Times an appraisal's experience paid at levels 1, 2 and 3. |
+| `studyKinds` | `"coal_ore", "copper_ore", "iron_ore", "redstone_ore", "lapis_ore", "nether_quartz_ore", "nether_gold_ore", "gold_ore", "emerald_ore", "diamond_ore", "ancient_debris"` | Ore kinds that can be studied, as vanilla block names without the deepslate prefix. |
+| `studyCounts` | `64, 64, 64, 64, 64, 64, 64, 32, 32, 16, 16` | Blocks of each study kind that must be mined to study it, in the same order as the kinds. |
+| `reachFactorByLevel` | `1.5, 1.75, 2` | Times a Quarry Sense scan reaches for studied ores at levels 1, 2 and 3. |
+| `shellChecks` | `2048` | World blocks the far pass reads per scan. |
+| `stepPercent` | `20` | Study progress, in percent of the total, between action bar notes. |
+| `shellVeins` | `8` | Most veins the far pass outlines per scan. |
+| `veinCap` | `48` | Most blocks of one vein outlined. |
+| `veinRadius` | `8` | Blocks from the found ore a vein is followed. |
 
-### Assay Chisel
+### Cave Map
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Assay Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/3-assay-chisel.0ebeb731c6b8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cave Map" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/3-cave-map.ab02f0d98444-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 3 s.
+Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-While you hold Motherlode, right-click an ore with a pickaxe to read its vein: the connected ore of that kind glows for you for a while, and your action bar shows how many blocks the vein has.
+Passive: when a block you mine opens onto a cave, its exposed ore, lava pools, deep drops and water pools are outlined for you for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `3000, 3000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `glowTicksByLevel` | `200, 300, 400` | Ticks the vein glows at levels 1, 2 and 3. |
-| `maxBlocksByLevel` | `16, 32, 64` | Most vein blocks read at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `16, 24, 32` | Blocks around the break that are read, at levels 1, 2 and 3. |
+| `ticksByLevel` | `160, 240, 320` | Ticks the outlines stay shown, at levels 1, 2 and 3. |
+| `markers` | `48` | Most markers one map shows, nearest first. |
+| `caveAirKinds` | `"cave_air"` | Block names, vanilla or modded, that count as cave air when a break is checked for a cave. |
+| `minCaveAir` | `8` | Connected cave air blocks a broken block must touch to count as a breakthrough. |
+| `connectChecks` | `32` | Blocks read while counting the connected cave air. |
+| `dropDepth` | `6` | Blocks of air under a ledge before it counts as a drop. |
+| `maxBlockChecks` | `2048` | World blocks the map reads, matching Quarry Sense's own budget. |
+| `denseRadius` | `6` | Radius around the break read block by block before the rest of the budget is spread out. |
+| `fadeTicks` | `10` | Ticks the outlines take to spread from the break to the edge of the map. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
 
@@ -579,12 +628,13 @@ Pickaxes leading Enchanting makes the **Runic Delver**. [Swap lead to Enchanting
 
 First slot. No cooldown.
 
-Passive: carry an enchanted book of Fortune or Silk Touch, and ore you mine with a pickaxe that has neither enchantment borrows it. Sneak while mining to get the ore block itself as with Silk Touch, or mine normally for Fortune's extra drops. The book is never used up.
+Passive: when the enchanting table gives your pickaxe neither Fortune nor Silk Touch, its book binds some Fortune into the pickaxe instead. Higher offers bind stronger Fortune for more ore.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fortuneCapByLevel` | `1, 2, 3` | Highest Fortune level a book lends at levels 1, 2 and 3. |
+| `fortuneCapByLevel` | `1, 2, 3` | Highest Fortune level bound at levels 1, 2 and 3. |
+| `oresPerLevelByLevel` | `48, 72, 96` | Ores bound per level the table offer cost, at levels 1, 2 and 3. |
 
 ### Mending Pact
 
@@ -593,15 +643,17 @@ Passive: carry an enchanted book of Fortune or Silk Touch, and ore you mine with
 <video aria-label="Third-person demonstration of Mending Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact.5edfdcbe4161-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 4.5 s, 3.5 s, 2.5 s at levels 1, 2 and 3.
 
-Passive: when Eternal Pick saves a pickaxe enchanted with Mending from breaking (it stops at its last point of durability), experience orbs around you are pulled to you, so Mending can start repairing it.
+Passive: when your Mending pickaxe wears below a quarter of its durability, experience orbs around you are pulled in to mend it. With no orbs near, it mends from your partly filled experience bar instead, but never costs you a level.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `4500, 3500, 2500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `pullRadiusByLevel` | `6, 8, 10` | Pull radius in blocks at levels 1, 2 and 3. |
 | `maxOrbs` | `32` | Most orbs pulled at once. |
+| `lowShare` | `0.25` | Share of the pickaxe's durability left at or below which it starts drawing experience. |
+| `barPointsByLevel` | `5, 8, 12` | Most bar points spent per draw when no orbs are near, at levels 1, 2 and 3. |
 
 ### Vein Experience
 
@@ -616,7 +668,7 @@ Passive: blocks Motherlode breaks along a vein (the connected blocks after the o
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bonusByLevel` | `0.25, 0.5, 0.75` | Extra experience share per chained ore at levels 1, 2 and 3. |
+| `bonusByLevel` | `0.5, 0.75, 1` | Extra experience share per chained ore at levels 1, 2 and 3. |
 
 ## Excavation {#excavation .pt-4 .pt-md-0}
 
@@ -649,14 +701,14 @@ Passive: your pickaxe digs dirt, sand, gravel, mud and clay at close to shovel s
 <video aria-label="First-person demonstration of Clay Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/2-clay-vein.4aa544666b89-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Veinminer](/adapt/25-skill-pickaxes#veinminer-pickaxe-veinminer).
 
 While you hold Motherlode, sneak and mine clay or gravel with a pickaxe to break the connected blocks of the same kind too, with their drops sent to your inventory. Each block costs pickaxe durability.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `8, 16, 24` | Most blocks one chain breaks at levels 1, 2 and 3. |
+| `blocksByLevel` | `12, 24, 36` | Most blocks one chain breaks at levels 1, 2 and 3. |
 
 ### Shared Rhythm
 
@@ -665,13 +717,14 @@ While you hold Motherlode, sneak and mine clay or gravel with a pickaxe to break
 <video aria-label="Third-person demonstration of Shared Rhythm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm.2e093e0978b1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Repair Rhythm](/adapt/25-skill-pickaxes#repair-rhythm-pickaxe-repair-rhythm).
 
-Passive: each time Eternal Pick repairs your pickaxe as you mine, the first damaged shovel on your hotbar gets a share of the same repair.
+Each natural ore strike sends a repair to a shovel on your hotbar. Repair Rhythm also shares the wear it fixes on your pickaxe.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `oreRepairByLevel` | `12, 20, 32` | Base durability shared with a shovel for mining natural ore. |
 | `shareByLevel` | `0.5, 0.75, 1` | Share of each pickaxe repair given to the shovel at levels 1, 2 and 3. |
 
 ## Golemancy {#golemancy .pt-4 .pt-md-0}
@@ -686,15 +739,15 @@ Pickaxes leading Golemancy makes the **Clockwork Delver**. [Swap lead to Goleman
 <video aria-label="First-person demonstration of Ember Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/1-ember-smelter.a5224fe19ba9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Autosmelt](/adapt/25-skill-pickaxes#autosmelt-pickaxe-autosmelt).
 
-Passive: while one of your golems carrying an Ember rune is near, iron, gold and copper ore you mine with a pickaxe is smelted into ingots with a better chance at an extra one, and the ingots go straight to your inventory. Silk Touch turns it off.
+Passive: while one of your golems is near, iron, gold and copper ore you mine with a pickaxe is smelted into ingots and the ingots go straight to your inventory. A golem carrying an Ember rune (Runic Augments) also raises the chance at an extra one. It works only while you hold Motherlode (mined ore comes out smelted). Silk Touch turns it off.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `golemRadiusByLevel` | `8, 12, 16` | Blocks to the golem at levels 1, 2 and 3. |
-| `extraChanceFactorByLevel` | `1.25, 1.5, 2` | Times Autosmelt's extra ingot chance at levels 1, 2 and 3. |
+| `golemRadius` | `8` | Blocks to the golem. |
+| `extraChanceFactorByLevel` | `1.5, 2, 3` | Times Autosmelt's extra ingot chance at levels 1, 2 and 3. |
 
 ### Chisel Feed
 
@@ -703,7 +756,7 @@ Passive: while one of your golems carrying an Ember rune is near, iron, gold and
 <video aria-label="Third-person demonstration of Chisel Feed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed.c0aa8aad5862-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 1 s.
+Second slot. Cooldown: 1 s. Requires [Ore Chisel](/adapt/25-skill-pickaxes#ore-chisel-pickaxe-chisel).
 
 While you hold Motherlode, right-click iron or copper ore with a pickaxe while one of your golems nearby is hurt, and the chips you knock off mend that golem. Each chip costs pickaxe durability, and the ore stays in place.
 
@@ -711,7 +764,7 @@ While you hold Motherlode, right-click iron or copper ore with a pickaxe while o
 |---|---|---|
 | `cooldownMillisByLevel` | `1000, 1000, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `golemRadiusByLevel` | `6, 8, 12` | Blocks to the hurt golem at levels 1, 2 and 3. |
-| `healByLevel` | `2, 3, 4` | Health each chip mends at levels 1, 2 and 3. |
+| `healByLevel` | `4, 6, 10` | Health each chip mends at levels 1, 2 and 3. |
 | `durability` | `2` | Pickaxe durability spent per chip. |
 
 ### Spare Pick
@@ -721,13 +774,14 @@ While you hold Motherlode, right-click iron or copper ore with a pickaxe while o
 <video aria-label="Third-person demonstration of Spare Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick.ab3343af6442-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 5 min, 4 min, 3 min at levels 1, 2 and 3.
+Third slot. Cooldown: 3 min, 2 min, 1 min at levels 1, 2 and 3.
 
-Passive: when Eternal Pick saves your pickaxe from breaking (it stops at its last point of durability), your nearest copper golem or golem with a Gatherer core brings you the best spare pickaxe from its home chest.
+Passive: when your pickaxe is about to break, your nearest copper golem or golem with a Gatherer core brings you the best spare pickaxe from its home chest.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `300000, 240000, 180000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `180000, 120000, 60000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lowDurability` | `10` | Durability left on your pickaxe at or below which a spare is fetched. |
 | `golemRadiusByLevel` | `32, 48, 64` | Blocks to the golem at levels 1, 2 and 3. |
 | `minimumDurability` | `16` | Durability a spare pickaxe needs left to be brought. |
 
@@ -750,7 +804,7 @@ Passive: an amethyst cluster, glow lichen or cave vines you mine with a pickaxe 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `replantChanceByLevel` | `0.5, 0.75, 1` | Chance each cave plant replants at levels 1, 2 and 3. |
+| `replantChanceByLevel` | `0.75, 0.9, 1` | Chance each cave plant replants at levels 1, 2 and 3. |
 
 ### Lush Sense
 
@@ -765,7 +819,7 @@ Passive: each Quarry Sense scan (sneak and right-click with an iron or better pi
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusShareByLevel` | `0.5, 0.75, 1` | Share of the survey radius searched at levels 1, 2 and 3. |
+| `radiusShareByLevel` | `0.75, 1, 1.25` | Share of the survey radius searched at levels 1, 2 and 3. |
 | `scanRadius` | `24` | Full survey radius in blocks before the level share. |
 | `maxMarks` | `10` | Most lush markers outlined per scan. |
 | `glowTicks` | `200` | Ticks the outlines last. |
@@ -776,7 +830,7 @@ Passive: each Quarry Sense scan (sneak and right-click with an iron or better pi
 <video aria-label="First-person demonstration of Fungus Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/3-fungus-vein.4fd41b31fcfd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Veinminer](/adapt/25-skill-pickaxes#veinminer-pickaxe-veinminer).
 
 While you hold Motherlode, sneak and mine part of a huge mushroom or nether fungus tree with a pickaxe to break the connected caps, stems, wart blocks and shroomlights too, with the drops sent to your inventory. Each block costs pickaxe durability.
 
@@ -798,15 +852,15 @@ Pickaxes leading Hunter makes the **Feral Delver**. [Swap lead to Hunter](/adapt
 <video aria-label="Third-person demonstration of Stone Listener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener.77b41cb66c08-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 10 s.
+First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 Passive: when Earthshaker bores a face or Motherlode breaks a vein (every connected block of an ore you mine), hostile mobs around you get a red outline you can see through rock for a few seconds. With Earthshaker, mining rock with a pickaxe also breaks the 3 by 3 face around it.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 10000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `radiusByLevel` | `6, 9, 12` | Blocks around you mobs are shown within at levels 1, 2 and 3. |
-| `shownTicksByLevel` | `40, 60, 80` | Ticks the outlines stay at levels 1, 2 and 3. |
+| `shownTicksByLevel` | `100, 160, 200` | Ticks the outlines stay at levels 1, 2 and 3. |
 | `maxMobs` | `12` | Most mobs outlined at once. |
 
 ### Spawner Trophy
@@ -823,7 +877,7 @@ Passive: a natural spawner you break with a pickaxe also drops trophy materials 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rollsByLevel` | `1, 2, 3` | Trophy rolls per spawner at levels 1, 2 and 3. |
+| `rollsByLevel` | `2, 4, 6` | Trophy rolls per spawner at levels 1, 2 and 3. |
 | `maxPerRoll` | `3` | Most items one roll drops. |
 
 ### Pit Trap
@@ -833,14 +887,14 @@ Passive: a natural spawner you break with a pickaxe also drops trophy materials 
 <video aria-label="Third-person demonstration of Pit Trap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/3-pit-trap.a2555314848f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+Third slot. Cooldown: 9 s, 7 s, 5 s at levels 1, 2 and 3.
 
-Break the block a hostile mob stands on with a pickaxe to drop it into the hole, slowed for a few seconds. With Stalker's Trail it also starts its blood trail on the mob (a glowing trail only you can see) at any health.
+Hit a hostile mob standing on stone or deepslate with your pickaxe and, instead of being knocked back, it drops into the floor as the stone under it cracks away, slowed for a few seconds. With Stalker's Trail it also starts its blood trail on the mob at any health.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `slowTicksByLevel` | `40, 60, 80` | Ticks the trapped mob is slowed at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `9000, 7000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `slowTicksByLevel` | `60, 80, 100` | Ticks the trapped mob is slowed at levels 1, 2 and 3. |
 | `trailTicks` | `200` | Ticks the Blood Trail on a trapped mob lasts. |
 | `trailRange` | `32` | Blocks within which the trail can be followed. |
 | `maxTrails` | `8` | Most Blood Trails a hunter keeps at once. |
@@ -850,19 +904,6 @@ Break the block a hostile mob stands on with a pickaxe to drop it into the hole,
 Pickaxes leading Kinetics makes the **Kinetic Delver**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#pickaxes)
 
 [← Previous](/adapt/mutation-abilities/pickaxe#hunter "Feral Delver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/pickaxe#nether "Infernal Delver")
-
-**Titan Bore**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Titan Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore.9343746da01d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Titan Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore.54cc71ff3a04-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Rockhammer**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Rockhammer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/2-rockhammer.b518e004a3ed-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Drop Shaft
 
@@ -882,38 +923,50 @@ Break the block under your feet with a pickaxe, without sneaking, and you keep d
 | `maxHardness` | `5` | Hardest block the shaft breaks through. |
 | `fallKept` | `0.2` | Share of fall distance kept each step, so the landing hurts as little as one on hay. |
 
-### Quarry Quake
+### Rockhammer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quarry Quake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/2-quarry-quake.f5b5c50dca97-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rockhammer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/2-rockhammer.b518e004a3ed-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 4 s.
 
-Passive: every few blocks you mine raise Eternal Pick's mining Resistance a level. Each mace smash (a mace hit while falling) that lands while it is on you gives you extra armor toughness for a few seconds. It grows with each level of that Resistance and stacks on Quake Guard's brace.
+Passive: every natural block you break with a pickaxe stores 1 momentum (blocks a bore or vein breaks for you store a quarter), and it fades 20 seconds after you stop mining. Your next mace hit on a creature while you stand on the ground, with at least 8 momentum, spends it all and counts as a smash from a fall of the momentum divided by 4 blocks, with your Windburst, Breachwright and Quake Guard firing as on a real smash. Against players it counts as at most 4 blocks. 4 seconds between releases.
+
+How to use: Mine natural blocks until your mace glints, then hit a creature with it from the ground.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `4000, 4000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `capByLevel` | `24, 32, 40` | Most momentum stored at levels 1, 2 and 3. |
+| `bonusBreakWeight` | `0.25` | Share of a block's momentum a bore or vein break adds. |
+| `momentumPerBlock` | `4` | Momentum that counts as one block of smash height. |
+| `minimumMomentum` | `8` | Least momentum a release needs. |
+| `playerCapBlocks` | `4` | Tallest smash, in blocks, against another player. |
+| `fadeMillis` | `20000` | Milliseconds without mining before the momentum is gone. |
+| `glintShare` | `0.5` | Share of the cap at which the mace glints and hums. |
+
+### Titan Bore
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Titan Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore.9343746da01d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Titan Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore.54cc71ff3a04-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Third slot. No cooldown. Requires [Mass Shift](/adapt/23-skill-kinetics#mass-shift-kinetics-mass-shift) and [Earthshaker](/adapt/upgrades/pickaxe#earthshaker-upgraded-pickaxe-earthshaker).
+
+Passive: Mass Shift sets the size of Earthshaker's bore. In Titan form a sneaking bore cuts a face 5 wide and 3 high (5 by 5 from level 2) with Earthshaker's deepslate speed on every block. In Pocket form you mine blocks in a one block high gap 50% faster (75% at level 2, 100% at level 3) and a sneaking bore is a single block drill 3 deep. Normal form bores as usual.
+
+How to use: Shift into Titan or Pocket form, then sneak and mine rock with a pickaxe.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `toughnessPerStackByLevel` | `0.5, 0.75, 1` | Armor toughness per Stone Skin stack at levels 1, 2 and 3. |
-| `braceTicks` | `60` | Ticks the extra toughness lasts after the smash. |
-
-### Vein Burst
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Vein Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-vein-burst.3ee5549865c6-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
-
-Passive: when Motherlode breaks a vein (mining one ore breaks every connected block of it), a gust bursts from the last block of the vein and throws the hostile mobs around it away from you, without damaging them.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `2, 3, 4` | Burst radius in blocks at levels 1, 2 and 3. |
-| `strength` | `1.2` | Horizontal speed given to each thrown mob. |
-| `lift` | `0.45` | Upward speed given to each thrown mob. |
+| `titanWidthByLevel` | `5, 5, 5` | Titan bore face width at levels 1, 2 and 3, in blocks. |
+| `titanHeightByLevel` | `3, 5, 5` | Titan bore face height at levels 1, 2 and 3, in blocks. |
+| `pocketSpeedByLevel` | `0.5, 0.75, 1` | Extra break speed in a one block high gap in Pocket form at levels 1, 2 and 3. |
+| `pocketDrillDepth` | `3` | Blocks deep the Pocket drill bores. |
+| `speedTicks` | `60` | Ticks the Pocket speed lasts after you start on a block. |
 
 ## Nether {#nether .pt-4 .pt-md-0}
 
@@ -921,75 +974,72 @@ Pickaxes leading Nether makes the **Infernal Delver**. [Swap lead to Nether](/ad
 
 [← Previous](/adapt/mutation-abilities/pickaxe#kinetics "Kinetic Delver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/pickaxe#ranged "Far-Sighted Delver")
 
-**Hellforge Pick**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellforge Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick.e9a05ee162d3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hellforge Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick.0d25e680d648-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Hellblast Charge**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellblast Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge.d860197594da-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hellblast Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge.ca2722208daf-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Highway Bore**
+### Highway Bore
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Highway Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore.ce679786740c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Highway Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore.5899eca6aeb2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Molten Bore
+First slot. No cooldown. Requires [Earthshaker](/adapt/upgrades/pickaxe#earthshaker-upgraded-pickaxe-earthshaker) and [Netherrack Mason](/adapt/24-skill-nether#netherrack-mason-nether-netherrack-mason).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Molten Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-molten-bore.89a54e526928-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Passive: with Earthshaker and Netherrack Mason, a sneaking pickaxe break bores netherrack, basalt, blackstone, soul sand, soul soil, magma blocks and nether gold and quartz ore in a 3 by 3 face. Netherrack, basalt and blackstone also mine faster, by a multiple of Netherrack Mason's speed. Lava sources touching the bored face turn to obsidian, up to 16 blocks per bore; level 3 also seals lava within 2 blocks behind the walls, sources to obsidian and flows to blackstone.
 
-First slot. No cooldown.
-
-Passive: with Netherrack Mason, your pickaxe mines netherrack, basalt and blackstone faster. While you hold Earthshaker, sneak and mine those blocks to bore out the face around them too, and from level 2 lava sources the bore opens turn to obsidian.
+How to use: Sneak and mine netherrack, basalt or blackstone with a pickaxe.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedShareByLevel` | `0.6, 0.8, 1` | Share of Netherrack Mason's speed bonus on nether stone at levels 1, 2 and 3. |
-| `masonSpeed` | `0.5` | Break speed Netherrack Mason's full bonus is taken to be. |
-| `coolingLevel` | `2` | Level from which lava sources a bore opens cool to obsidian. |
+| `speedMultiplierByLevel` | `1, 1.5, 2` | Times Netherrack Mason's speed bonus the bore adds on nether stone at levels 1, 2 and 3. |
+| `sealDepthByLevel` | `1, 1, 2` | Blocks behind the bored face lava is sealed at levels 1, 2 and 3. |
+| `sealCapPerBore` | `16` | Most lava blocks one bore seals. |
+| `flowSealDepth` | `2` | Distance from the bored face from which flowing lava turns to blackstone instead of being left to drain. |
+| `speedTicks` | `40` | Ticks the nether stone speed lasts after you start on a block. |
 
-### Piglin Pass
+### Hellblast Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Piglin Pass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-piglin-pass.ffdba6963ee6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellblast Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge.d860197594da-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellblast Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge.ca2722208daf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Earthshaker](/adapt/upgrades/pickaxe#earthshaker-upgraded-pickaxe-earthshaker).
 
-Passive: for a few seconds after you mine nether gold ore with a pickaxe, piglins will not target you, so mining gold near them does not start a fight. Gilded blackstone counts from level 2, and gold and raw gold blocks from level 3.
+Passive: a Prospector's Charge set on netherrack, basalt, blackstone or nether ore blows a sphere 2 blocks wider than usual. It breaks nether stone and nether ores, leaves ancient debris standing and outlines every debris within the sphere and 3 blocks past it for you alone for 20 seconds. The fuse is shorter at each level. At level 3 you can set a charge while swimming in lava with Hellwalker. Needs Earthshaker.
+
+How to use: Set a Prospector's Charge on netherrack, basalt, blackstone or nether ore.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `passMillis` | `10000` | Milliseconds after a gold break that piglins stay calm toward you. |
+| `extraRadius` | `2` | Blocks the blast sphere is wider than a plain charge's. |
+| `fuseTicksByLevel` | `60, 40, 20` | Fuse of a charge on nether stone at levels 1, 2 and 3, in ticks. |
+| `outlineTicks` | `400` | Ticks the ancient debris outline stays. |
+| `outlineMargin` | `3` | Blocks past the blast sphere in which ancient debris is outlined. |
+| `maxOutlines` | `64` | Most ancient debris one blast outlines. |
+| `lavaSetLevel` | `3` | Lowest level at which a charge can be set while swimming in lava, with Hellwalker. |
+| `blastVolume` | `0.5` | Volume of the blast sound; a plain charge plays it louder. |
 
-### Lava Seal
+### Hellforge Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Seal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-lava-seal.2136b1fe36d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellforge Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick.e9a05ee162d3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellforge Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick.0d25e680d648-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 45 s, 35 s, 25 s at levels 1, 2 and 3.
+Third slot. No cooldown. Requires [Hellwalker](/adapt/upgrades/nether#hellwalker-upgraded-nether-hellwalker).
 
-Passive: when you mine a block next to lava with a pickaxe, close to you, you get Fire Resistance and a burst of speed for a few seconds, and any fire on you goes out.
+Passive: natural ancient debris you mine with a pickaxe drops netherite scrap instead of the block, and sometimes a second scrap. Nether gold ore drops gold ingots, one per 4 nuggets rolled, rounded up. Nether quartz ore mines as if Fortune were one level higher. Placed blocks give nothing extra, and Silk Touch turns it off. Needs Hellwalker.
+
+How to use: Mine ancient debris, nether gold ore or nether quartz ore with a pickaxe.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `45000, 35000, 25000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `immunityTicksByLevel` | `60, 80, 100` | Ticks of fire immunity at levels 1, 2 and 3. |
-| `reach` | `3` | Blocks from your body the opened lava must be to count. |
-| `escapeSpeed` | `0.3` | Movement speed share added while you escape. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `extraScrapChanceByLevel` | `0.3, 0.5, 0.75` | Chance of a second netherite scrap from one debris block at levels 1, 2 and 3. |
+| `quartzFortuneBonus` | `1` | Fortune levels nether quartz ore mines above the pickaxe's own. |
+| `fortuneCap` | `4` | Highest Fortune level the quartz roll is worked out at. |
+| `nuggetsPerIngot` | `4` | Nuggets worth one ingot when nether gold ore drops are forged. |
 
 ## Ranged {#ranged .pt-4 .pt-md-0}
 
@@ -1003,14 +1053,14 @@ Pickaxes leading Ranged makes the **Far-Sighted Delver**. [Swap lead to Ranged](
 <video aria-label="First-person demonstration of Stone Splinters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/1-stone-splinters.5e85bb5b4529-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Tunnel Bore](/adapt/25-skill-pickaxes#tunnel-bore-pickaxe-tunnel-bore).
 
 Passive: each extra block Earthshaker bores (mining rock with a pickaxe also breaks the 3 by 3 face around it) may fire a stone shard that damages the nearest hostile mob in range. With Stormshot a shard also hits the next hostile mob behind it, and with Hunter's Web it slows its target.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `oneInByLevel` | `8, 6, 4` | One shard per this many bored blocks at levels 1, 2 and 3. |
+| `oneInByLevel` | `5, 3, 2` | One shard per this many bored blocks at levels 1, 2 and 3. |
 | `reach` | `16` | Blocks a shard flies to find a hostile. |
 | `damage` | `3` | Damage of one shard. |
 | `pierceReach` | `3` | Blocks past the first target Arrow Piercing carries a shard. |
@@ -1022,14 +1072,14 @@ Passive: each extra block Earthshaker bores (mining rock with a pickaxe also bre
 <video aria-label="First-person demonstration of Chisel Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/2-chisel-shot.8614f090fc7c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
+Second slot. Cooldown: 3 s, 2 s, 1.2 s at levels 1, 2 and 3. Requires [Ore Chisel](/adapt/25-skill-pickaxes#ore-chisel-pickaxe-chisel).
 
 With Motherlode, aim at natural ore beyond arm’s reach and right-click the air with a pickaxe. The shot costs pickaxe durability and can knock a piece loose if the ore is still there when it lands. All chisel abilities and players share [one bonus per natural ore](/adapt/25-skill-pickaxes). A miss can still break the block.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `4000, 3000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraReachByLevel` | `5, 10, 15` | Blocks of reach past arm's length at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `3000, 2000, 1200` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `extraReachByLevel` | `8, 14, 20` | Blocks of reach past arm's length at levels 1, 2 and 3. |
 | `chipChance` | `0.3` | Chance a far chisel knocks a chip loose. |
 | `durability` | `2` | Pickaxe durability spent per far chisel. |
 
@@ -1040,14 +1090,16 @@ With Motherlode, aim at natural ore beyond arm’s reach and right-click the air
 <video aria-label="Third-person demonstration of Quarry Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer.f71e6f156869-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Stone Skin](/adapt/25-skill-pickaxes#stone-skin-pickaxe-stone-skin).
 
 Passive: arrows you shoot while standing on stone or deepslate, with Eternal Pick's mining Resistance on you (every few blocks you mine raise it a level), deal extra damage for each level of that Resistance.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damagePerStackByLevel` | `0.03, 0.04, 0.05` | Extra arrow damage per Stone Skin stack at levels 1, 2 and 3. |
+| `damagePerStackByLevel` | `0.04, 0.06, 0.08` | Extra arrow damage per Stone Skin stack at levels 1, 2 and 3. |
+| `launchers` | `"*"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"*"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 
 ## Rift {#rift .pt-4 .pt-md-0}
 
@@ -1068,7 +1120,7 @@ Passive: when your inventory is full, drops from blocks you mine with a pickaxe 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `pullRadiusByLevel` | `1, 1.5, 2` | Radius around each vein block that loose drops are pulled from at levels 1, 2 and 3. |
+| `pullRadiusByLevel` | `2, 3, 4` | Radius around each vein block that loose drops are pulled from at levels 1, 2 and 3. |
 
 ### Spare Pick Pull
 
@@ -1079,7 +1131,7 @@ Passive: when your inventory is full, drops from blocks you mine with a pickaxe 
 
 Second slot. Cooldown: 2 min, 1 min, 30 s at levels 1, 2 and 3.
 
-Passive: when Eternal Pick saves the pickaxe in your hand from breaking (it stops at its last point of durability), it trades places with the best spare pickaxe in your ender chest, highest material first, then most durability left.
+Sneak and right-click air with a pick to exchange it for the best spare in your ender chest. Unbreakable Pact swaps a nearly broken pick automatically.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1093,14 +1145,14 @@ Passive: when Eternal Pick saves the pickaxe in your hand from breaking (it stop
 <video aria-label="Third-person demonstration of End Stone Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush.689e5747eb0d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Obsidian Rush](/adapt/25-skill-pickaxes#obsidian-rush-pickaxe-obsidian-rush).
 
 Passive: while you hold Earthshaker, hitting end stone, end stone bricks or purpur blocks with a pickaxe makes you mine them faster for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedByLevel` | `0.2, 0.35, 0.5` | Extra break speed on end blocks at levels 1, 2 and 3. |
+| `speedByLevel` | `0.35, 0.55, 0.8` | Extra break speed on end blocks at levels 1, 2 and 3. |
 | `durationTicks` | `60` | Ticks the speed lasts after you start on a block. |
 
 ## Seaborne {#seaborne .pt-4 .pt-md-0}
@@ -1115,14 +1167,14 @@ Pickaxes leading Seaborne makes the **Tidal Delver**. [Swap lead to Seaborne](/a
 <video aria-label="First-person demonstration of Dry Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/1-dry-bore.c24a3827d5d1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Tunnel Bore](/adapt/25-skill-pickaxes#tunnel-bore-pickaxe-tunnel-bore).
 
 Passive: when Earthshaker bores a face (mining rock with a pickaxe also breaks the 3 by 3 face around it) next to water, each block it cuts there is kept clear of water for a while, so you can tunnel under water and breathe in the gap.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdTicksByLevel` | `200, 400, 600` | Ticks each cut face is kept clear of water at levels 1, 2 and 3. |
+| `holdTicksByLevel` | `400, 800, 1200` | Ticks each cut face is kept clear of water at levels 1, 2 and 3. |
 
 ### Salvage Scan
 
@@ -1137,7 +1189,7 @@ Passive: a Quarry Sense scan (sneak and right-click with an iron or better picka
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `containersByLevel` | `3, 4, 6` | Most containers outlined at levels 1, 2 and 3. |
+| `containersByLevel` | `4, 7, 10` | Most containers outlined at levels 1, 2 and 3. |
 | `radius` | `24` | Radius of the container scan in blocks. |
 | `glowTicks` | `200` | Ticks the container outlines last. |
 
@@ -1149,12 +1201,13 @@ Passive: a Quarry Sense scan (sneak and right-click with an iron or better picka
 
 Third slot. No cooldown.
 
-Passive: while you stand in water or rain, mining a block next to lava with a pickaxe turns the lava touching that block into obsidian, or cobblestone where the lava is flowing, before it can reach you.
+Passive: for a while after you leave water, and while you stand in water or rain, mining a block next to lava with a pickaxe turns the lava touching that block into obsidian, or cobblestone where it flows.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `quenchesByLevel` | `1, 2, 4` | Lava blocks quenched per mined block at levels 1, 2 and 3. |
+| `wetMemoryMillis` | `45000` | How long after leaving water you still count as wet, in milliseconds. |
+| `quenchesByLevel` | `2, 4, 8` | Lava blocks quenched per mined block at levels 1, 2 and 3. |
 
 ## Stealth {#stealth .pt-4 .pt-md-0}
 
@@ -1176,7 +1229,7 @@ Passive: while you sneak with a pickaxe in hand, sculk sensors and shriekers may
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `ignoreChanceByLevel` | `0.5, 0.75, 1` | Share of sneaking mining sculk ignores at levels 1, 2 and 3. |
+| `ignoreChanceByLevel` | `0.75, 0.9, 1` | Share of sneaking mining sculk ignores at levels 1, 2 and 3. |
 
 ### Cave Ambush
 
@@ -1184,14 +1237,14 @@ Passive: while you sneak with a pickaxe in hand, sculk sensors and shriekers may
 <video aria-label="First-person demonstration of Cave Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/2-cave-ambush.5dc1ef64f24b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 3 s.
+Second slot. Cooldown: 3 s. Requires [Assassinate](/adapt/29-skill-stealth#assassinate-stealth-assassinate).
 
 While you hold Death Mark, sneak and hit a mob with a pickaxe before it targets you for an ambush strike that deals extra damage, more at each level.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `3000, 3000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `armorIgnoredByLevel` | `2, 3, 4` | Armor points the point goes through at levels 1, 2 and 3. |
+| `armorIgnoredByLevel` | `3, 5, 7` | Armor points the point goes through at levels 1, 2 and 3. |
 | `strikeMultiplier` | `1.5` | Damage multiplier of the ambush strike. |
 | `reductionPerArmor` | `0.04` | Share of damage one armor point would have stopped, given back by the pierce. |
 | `maxPierceShare` | `0.5` | Largest share the pierce can add. |
@@ -1203,14 +1256,14 @@ While you hold Death Mark, sneak and hit a mob with a pickaxe before it targets 
 <video aria-label="Third-person demonstration of Rock Skin Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost.a373701fa519-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Ghost's Armor](/adapt/29-skill-stealth#ghosts-armor-stealth-ghost-armor) and [Stone Skin](/adapt/25-skill-pickaxes#stone-skin-pickaxe-stone-skin).
 
 Passive: while you hold Umbral Form, mining stone or deepslate with Eternal Pick's mining Resistance on you (every few blocks you mine raise it a level) stores a stone buffer, bigger for each level of that Resistance. The next damage you take is reduced by the buffer, and blocked if it is smaller.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bufferPerStackByLevel` | `1, 1.5, 2` | Damage soaked per Stone Skin stack at levels 1, 2 and 3. |
+| `bufferPerStackByLevel` | `1.5, 2, 2.5` | Damage soaked per Stone Skin stack at levels 1, 2 and 3. |
 
 ## Swords {#swords .pt-4 .pt-md-0}
 
@@ -1232,7 +1285,7 @@ Passive: while a sword is on your hotbar, every so many ores Motherlode breaks a
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `oresPerStepByLevel` | `24, 16, 12` | Ores per honing step at levels 1, 2 and 3. |
+| `oresPerStepByLevel` | `12, 8, 4` | Ores per honing step at levels 1, 2 and 3. |
 | `maxStepsByLevel` | `1, 2, 3` | Most honing steps at levels 1, 2 and 3. |
 | `damagePerStep` | `1` | Attack damage each step adds. |
 | `edgeTicks` | `2400` | Ticks the honed edge lasts after the last step. |
@@ -1243,7 +1296,7 @@ Passive: while a sword is on your hotbar, every so many ores Motherlode breaks a
 <video aria-label="First-person demonstration of Shared Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/2-shared-pact.ae0d7a8c4a51-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Unbreakable Pact](/adapt/25-skill-pickaxes#unbreakable-pact-pickaxe-unbreakable-pact).
 
 Passive: while you hold Eternal Pick, damage that would break one of your swords may leave it at its last point of durability instead, with a better chance at each level.
 
@@ -1260,24 +1313,18 @@ Passive: while you hold Eternal Pick, damage that would break one of your swords
 
 Third slot. No cooldown.
 
-Passive: each natural head or skull you mine with a pickaxe, the kind Trophy Polish rewards, counts as kills for the Heirloom Edge sword on your hotbar (a sword named at an anvil that grows stronger every few kills).
+Passive: a hostile mob you kill with your pickaxe may count toward the Heirloom Edge sword on your hotbar (a sword named at an anvil that grows stronger every few kills), so cave fights fought with the pick still grow the blade.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `killsByLevel` | `1, 1, 2` | Kills added per skull at levels 1, 2 and 3. |
+| `notchChanceByLevel` | `0.75, 0.9, 1` | Chance a pickaxe kill adds one heirloom kill at levels 1, 2 and 3. |
 
 ## Taming {#taming .pt-4 .pt-md-0}
 
 Pickaxes leading Taming makes the **Wild Delver**. [Swap lead to Taming](/adapt/mutation-abilities/taming#pickaxes)
 
 [← Previous](/adapt/mutation-abilities/pickaxe#swords "Bladed Delver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/pickaxe#tragoul "Sanguine Delver")
-
-**Pack Animal**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Animal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-animal.ea68e2643320-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Ore Hound
 
@@ -1286,33 +1333,34 @@ Pickaxes leading Taming makes the **Wild Delver**. [Swap lead to Taming](/adapt/
 <video aria-label="Third-person demonstration of Ore Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/1-ore-hound.6727849bc63c-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+First slot. Cooldown: 12 s, 8 s, 5 s at levels 1, 2 and 3.
 
 Passive: when you mine an ore with a pickaxe, your nearest tamed wolf runs to the closest other block of that ore nearby and then sits down, and that ore glows for you for a few seconds, even through rock.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `12000, 8000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `searchRadiusByLevel` | `8, 12, 16` | Blocks searched for the next ore at levels 1, 2 and 3. |
 | `wolfRadius` | `24` | Blocks within which your wolf answers. |
 | `wolfSpeed` | `1.2` | Speed your wolf runs to the ore. |
 | `sitAfterTicks` | `60` | Ticks after setting off that your wolf sits down. |
 | `glowTicks` | `100` | Ticks the found ore glows. |
 
-### Pack Llama
+### Pack Animal
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Llama" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-llama.1617c79cb69a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Animal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-animal.ea68e2643320-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: when your inventory has no room, drops from blocks you mine with a pickaxe are moved next to your tamed llama nearby, where they wait for you without despawning and only you can pick them up.
+Passive: when your inventory has no room, drops from ore and blocks you mine with a pickaxe are carried to a tamed pet of yours sitting or parked nearby, where they wait for you without despawning and only you can pick them up. Plain stone is left where it falls.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `8, 12, 16` | Blocks to your llama at levels 1, 2 and 3. |
+| `radiusByLevel` | `12, 16, 20` | Blocks to your pet at levels 1, 2 and 3. |
+| `maxHeldStacks` | `36` | Most stacks held beside one pet at once; past this, drops fall as usual. |
 
 ### Rhythm Mend
 
@@ -1321,13 +1369,14 @@ Passive: when your inventory has no room, drops from blocks you mine with a pick
 <video aria-label="Third-person demonstration of Rhythm Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend.214671bbe5cf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Repair Rhythm](/adapt/25-skill-pickaxes#repair-rhythm-pickaxe-repair-rhythm).
 
-Passive: each time Eternal Pick repairs your pickaxe as you mine, your nearest hurt pet is healed a little.
+Mining ore heals your closest wounded pet. The smaller repairs from Repair Rhythm keep the pet recovering between veins.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `oreHealByLevel` | `4, 6, 8` | Health returned to the nearest wounded pet per hand-mined ore. |
 | `healByLevel` | `1, 2, 3` | Health healed per repair at levels 1, 2 and 3. |
 | `radius` | `16` | Blocks within which a pet is healed. |
 
@@ -1346,11 +1395,12 @@ Pickaxes leading TragOul makes the **Sanguine Delver**. [Swap lead to TragOul](/
 
 First slot. No cooldown.
 
-Passive: while you are above half health, every so many blocks you mine with a damaged pickaxe take a little of your health and put durability back on the pickaxe.
+Natural ore repairs the pick and gives you health back. Between veins a worn pick trades health above half for durability.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `healByLevel` | `0.5, 1, 1.5` | Health paid back on mining natural ore with a worn pickaxe. |
 | `blocksByLevel` | `16, 12, 8` | Blocks mined between drinks at levels 1, 2 and 3. |
 | `repairByLevel` | `4, 6, 8` | Durability restored per drink at levels 1, 2 and 3. |
 | `healthCost` | `1` | Health taken per drink. |
@@ -1363,11 +1413,12 @@ Passive: while you are above half health, every so many blocks you mine with a d
 
 Second slot. No cooldown.
 
-Break a natural bone block, such as one from a buried fossil, with a pickaxe to raise a Skeletal Servant (a skeleton that fights for you) from it for a limited time, with no bones spent. Only one servant raised this way stands at a time.
+Mine a vein to raise a skeletal servant to guard the dig. A fossil calls one immediately. Only one can guard you at a time.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `oresByLevel` | `8, 5, 3` | Natural ore blocks that wake one servant in the absence of a fossil. |
 | `lifetimeTicksByLevel` | `600, 1200, 1800` | Ticks the raised servant lasts at levels 1, 2 and 3. |
 
 ### Grave Robber
@@ -1377,27 +1428,22 @@ Break a natural bone block, such as one from a buried fossil, with a pickaxe to 
 <video aria-label="Third-person demonstration of Grave Robber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber.aef4b71a61f2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 4 s. Requires [Bone Harvest](/adapt/32-skill-tragoul#bone-harvest-tragoul-bone-harvest).
 
-Passive: a natural head or skull you mine with a pickaxe may also drop a bone globe from Bone Harvest. Pick it up before it fades to get short random buffs.
+Kill an undead with a pickaxe to raise it as a temporary Skeletal Servant for no bones. These recruits use their own cap. The kill can also drop a Bone Harvest globe.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.333, 0.5, 1` | Chance of a globe per polished head at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `4000, 4000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `chanceByLevel` | `0.25, 0.35, 0.5` | Chance of a globe per undead kill at levels 1, 2 and 3. |
+| `durationTicksByLevel` | `600, 900, 1200` | Servant lifetime at each level in ticks. |
+| `capByLevel` | `2, 3, 4` | Maximum living recruits at each level. |
 
 ## Unarmed {#unarmed .pt-4 .pt-md-0}
 
 Pickaxes leading Unarmed makes the **Iron-Fisted Delver**. [Swap lead to Unarmed](/adapt/mutation-abilities/unarmed#pickaxes)
 
 [← Previous](/adapt/mutation-abilities/pickaxe#tragoul "Sanguine Delver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/ranged#agility "Fleet Marksman")
-
-**Warmed Grip**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Warmed Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/2-warmed-grip.d63ed11324ec-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Warmed Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/2-warmed-grip.5eb786810682-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Quarry Knuckles
 
@@ -1417,21 +1463,22 @@ Passive: each stone or deepslate block you mine with a pickaxe stores a little e
 | `maxStoredByLevel` | `2, 4, 6` | Most fist damage stored at levels 1, 2 and 3. |
 | `storeMillis` | `10000` | Milliseconds stored damage lasts after the last stone block. |
 
-### Last Swing Hands
+### Warmed Grip
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Last Swing Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/2-last-swing-hands.119e781f5ece-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Warmed Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/2-warmed-grip.d63ed11324ec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Warmed Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/2-warmed-grip.5eb786810682-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: with Titan Fists, when Eternal Pick saves your pickaxe from breaking (it stops at its last point of durability), your bare hands mine stone and deepslate at a share of that pickaxe's speed for a while.
+Passive: after you kill a hostile mob with your bare hands, your pickaxe bites into stone and deepslate faster for a while, your arms still warm from the fight.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `durationMillisByLevel` | `15000, 30000, 45000` | How long your hands take over at levels 1, 2 and 3, in milliseconds. |
-| `speedShareByLevel` | `0.5, 0.75, 1` | Share of the pickaxe's speed your hands reach at levels 1, 2 and 3. |
+| `durationMillisByLevel` | `20000, 35000, 50000` | How long the warmed grip lasts at levels 1, 2 and 3, in milliseconds. |
+| `speedBonusByLevel` | `0.2, 0.35, 0.5` | Extra pickaxe break speed on stone and deepslate at levels 1, 2 and 3. |
 
 ### Rockslide Charge
 
@@ -1440,17 +1487,18 @@ Passive: with Titan Fists, when Eternal Pick saves your pickaxe from breaking (i
 <video aria-label="Third-person demonstration of Rockslide Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/3-rockslide-charge.099399280bf8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Stone Skin](/adapt/25-skill-pickaxes#stone-skin-pickaxe-stone-skin) and [Battering Charge](/adapt/33-skill-unarmed#battering-charge-unarmed-battering-charge).
 
-Passive: with Titan Fists, a sprinting punch with an empty hand while Eternal Pick's mining Resistance is on you (every few blocks you mine raise it a level) spends that Resistance to throw the target away from you, farther for each level spent.
+Passive: with Titan Fists, a sprinting punch with an empty hand within a few seconds of mining spends Eternal Pick's mining Resistance (every few blocks you mine raise it a level) to throw the target away from you, farther for each level spent.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksPerStackByLevel` | `1, 1.5, 2` | Blocks of throw per Stone Skin stack at levels 1, 2 and 3. |
+| `blocksPerStackByLevel` | `1.5, 2, 2.5` | Blocks of throw per Stone Skin stack at levels 1, 2 and 3. |
 | `maxStacks` | `4` | Most Stone Skin stacks one hit spends. |
 | `speedPerBlock` | `0.3` | Push speed per block of throw. |
 | `maxSpeed` | `2.5` | Highest push speed one hit gives. |
+| `bankMillis` | `10000` | Milliseconds a Stone Skin tier from natural stone mining stays banked for the punch. |
 
 ## Fuel
 

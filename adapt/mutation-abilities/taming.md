@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Taming"
 description: "The abilities of every mutation Taming leads"
 published: true
-date: 2026-12-23T15:42:23.622Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,85 +19,89 @@ Taming leading Agility makes the **Fleet Packmaster**. [Swap lead to Agility](/a
 
 [← Previous](/adapt/mutation-abilities/swords#unarmed "Iron-Fisted Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#architect "Stonewrought Packmaster")
 
-**Quickstep Pack**
+### Quickstep Pack
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quickstep Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/1-quickstep-pack.a7c3c9d2645d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quickstep Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/1-quickstep-pack.6e9f21e2de7f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Ankle Biters**
+First slot. No cooldown. Requires [Untouchable](/adapt/upgrades/agility#untouchable-upgraded-agility-untouchable) and [Blood Bond](/adapt/upgrades/taming#blood-bond-upgraded-taming-blood-bond).
+
+Passive: your running pets sidestep arrows at your Untouchable dodge rate and never take falls Untouchable would roll for you. Blood Bond takes a shot for you from farther away, still once a second, and every save or nearby dodge sends you sprinting.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `dodgeShareByLevel` | `0.6, 0.8, 1` | Share of your Untouchable dodge chance a running pet gets, at levels 1, 2 and 3. |
+| `reachBlocksByLevel` | `16, 20, 24` | How far a pet can take a shot for you, in blocks, at levels 1, 2 and 3. |
+| `runSpeed` | `0.12` | Horizontal speed in blocks per tick from which a pet counts as running. |
+| `nudge` | `0.4` | Sideways push a dodging pet gets. |
+| `leapStrength` | `1.2` | Strength of a far intercept's leap. |
+| `dodgeBurstRadius` | `16` | How near a dodging pet must be to you for the dodge to give you Untouchable's speed burst, in blocks. |
+
+### Ankle Biters
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ankle Biters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/2-ankle-biters.1b586ab80bc9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ankle Biters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/2-ankle-biters.b4a1d27d8aa2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Pack Line**
+Second slot. No cooldown. Requires [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream).
+
+A Slipstream slide trips the hostile creatures it passes. Your pets leap at the nearest tripped creature and their next bite lands much harder.
+
+How to use: Slide through creatures with your pets nearby.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `tripTicksByLevel` | `20, 30, 40` | How long a tripped mob is slowed, in ticks, at levels 1, 2 and 3. |
+| `biteBonusByLevel` | `0.6, 0.9, 1.2` | Extra damage of a pet's next bite as a share of its attack damage, at levels 1, 2 and 3. |
+| `maxTrippedByLevel` | `4, 6, 8` | Most creatures one slide trips, at levels 1, 2 and 3. |
+| `knockUp` | `0.35` | Upward velocity a tripped mob is thrown with. |
+| `playerSlowTicks` | `10` | Slowness a tripped player gets, in ticks. Players are never thrown up. |
+| `retripMillis` | `4000` | Time before the same creature can be tripped again, in milliseconds. |
+| `reach` | `2` | How close a creature must be to the slide's path to be tripped, in blocks. |
+| `petRadius` | `16` | Radius around you in which pets join the pounce, in blocks. |
+| `maxPets` | `12` | Most pets that pounce after one slide. |
+| `biteWindowMillis` | `3000` | How long a pet's marked bite stays ready, in milliseconds. |
+| `playerBiteShare` | `0.5` | Share of the bite bonus a bitten player takes. |
+| `fallbackBiteDamage` | `4` | Attack damage assumed for a pet that reports none. |
+| `leapStrength` | `1` | Strength of a pet's leap at its prey. |
+| `fallbackSlideTicks` | `30` | Ticks the sweep follows when Slipstream's slide length is unknown. |
+
+### Pack Line
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/3-pack-line.9b490a92ab88-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/3-pack-line.b50f3f821391-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Light Footed Pack
+Third slot. No cooldown. Requires [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Light Footed Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/1-light-footed-pack.ed8d1cfd5936-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Your Grappling Line carries the pack. Pets near you are thrown after you, land beside where you land and pounce on the nearest hostile, their first bite landing harder on mobs. Hook one of your own pets to reel yourself to it and sprint off.
 
-First slot. No cooldown.
-
-Passive: while you hold Untouchable, a projectile that hits one of your pets while it runs may miss, and the pet hops aside. While you hold Blood Bond, a shot that no pet leapt in front of gets a second intercept roll, and a pet from farther away can take it.
+How to use: Use your Grappling Line, or hook one of your pets with it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `missChanceByLevel` | `0.15, 0.25, 0.35` | Chance a shot at a running pet misses, at levels 1, 2 and 3. |
-| `reachMultiplierByLevel` | `1.25, 1.5, 2` | Multiplier on Guardian Instinct's reach at levels 1, 2 and 3. |
-| `runSpeed` | `0.12` | Horizontal speed in blocks per tick from which a pet counts as running. |
-| `nudge` | `0.4` | Sideways push a dodging pet gets. |
-| `leapStrength` | `1.2` | Strength of a far intercept's leap. |
-| `gapMillis` | `1000` | Time between two far intercepts, in milliseconds. |
-
-### Sure Hooves
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Sure Hooves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/2-sure-hooves.54bfbc637be3-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: while you ride a mount you own, it hops over fences and walls in its path, never tramples farmland and is not slowed by berry bushes. Higher levels clear taller walls and add powder snow, then cobwebs, honey blocks and soul sand.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `vaultHeightByLevel` | `1, 1, 2` | Tallest fence or wall the mount hops at levels 1, 2 and 3, in blocks. |
-| `lookAhead` | `1.2` | Blocks ahead of the mount checked for a fence. |
-| `minSpeed` | `0.08` | Slowest the server must move the mount to hop, in blocks per tick; a ridden mount hops while its rider holds forward. |
-| `forward` | `0.35` | Forward push of the hop. |
-| `hopOne` | `0.55` | Upward speed of a hop over a one block wall. |
-| `hopTwo` | `0.8` | Upward speed of a hop over a two block wall. |
-| `carryLift` | `0.2` | Upward speed given with the forward push once the mount is above the wall. |
-
-### Kill Rush
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Kill Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/3-kill-rush.6bf881f5ceab-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
-
-Passive: when one of your pets kills a mob, you gain Speed for a few seconds and dash forward in the direction you face.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedAmplifierByLevel` | `0, 1, 1` | Speed amplifier at levels 1, 2 and 3, 0 for Speed I. |
-| `speedTicksByLevel` | `60, 80, 100` | Speed duration at levels 1, 2 and 3, in ticks. |
-| `dashStrength` | `0.9` | Forward push of the dash. |
-| `dashLift` | `0.2` | Upward lift of the dash. |
+| `radiusByLevel` | `16, 20, 24` | How far from you pets are thrown after your grapple, in blocks, at levels 1, 2 and 3. |
+| `biteBonusByLevel` | `0.5, 0.75, 1` | Extra damage of a landed pet's first bite as a share of its attack damage, at levels 1, 2 and 3. |
+| `maxPets` | `8` | Most pets one grapple carries. |
+| `pounceRadius` | `8` | How far from a landed pet it looks for something to pounce on, in blocks. |
+| `pounceStrength` | `0.9` | Strength of the pounce leap at the prey. |
+| `biteWindowMillis` | `5000` | How long a landed pet's marked bite stays ready, in milliseconds. |
+| `fallbackBiteDamage` | `4` | Attack damage assumed for a pet that reports none. |
+| `maxLaunchSpeed` | `2.6` | Fastest a pet is thrown, in blocks per tick. |
+| `flightTicks` | `100` | Ticks a flight is watched before the pet counts as landed. |
+| `firstSpread` | `0.8` | Distance from your landing point to the first pet's landing point, in blocks. |
+| `spreadStep` | `0.3` | Distance added for each further pet, in blocks. |
+| `maxSpread` | `2.5` | Farthest a pet lands from your landing point, in blocks. |
+| `anchorRadius` | `0.75` | How close the line's anchor must be to a pet's middle to count as hooking it, in blocks. |
+| `arriveRadius` | `2.5` | How close to a hooked pet you must get for Untouchable's burst, in blocks. |
+| `arriveWatchTicks` | `60` | Ticks the reel to a pet is watched for your arrival. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
@@ -105,80 +109,82 @@ Taming leading Architect makes the **Stonewrought Packmaster**. [Swap lead to Ar
 
 [← Previous](/adapt/mutation-abilities/taming#agility "Fleet Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#axes "Cleaving Packmaster")
 
-**Pack Pen**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/3-pack-pen.54c5c2a9cbda-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pack Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/3-pack-pen.a2b2f11bd5b4-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Home Guard**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Home Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/2-home-guard.317afa027633-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Home Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/2-home-guard.544ff3347358-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Hoofed Road**
+### Hoofed Road
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hoofed Road" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/1-hoofed-road.76edc217ebcc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hoofed Road" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/1-hoofed-road.923fe5285e84-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Safe Footing
+First slot. No cooldown. Requires [Skyhook](/adapt/upgrades/architect#skyhook-upgraded-architect-skyhook) and [Alpha](/adapt/upgrades/taming#alpha-upgraded-taming-alpha).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Safe Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/1-safe-footing.816050a9bb37-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+With Road mode on, your bonded mount lays temporary glass under its hooves over gaps, water and lava, and climbs a glass ramp when you look up, up to a height above the ground.
 
-First slot. No cooldown.
-
-Passive: while you hold Skyhook, when one of your pets near you falls from a height or ends up in lava, a tinted glass block forms under it to catch it and turns back after a few seconds.
+How to use: Swap hands while riding your bonded mount to turn Road mode on or off.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fallByLevel` | `6, 5, 4` | Fall height in blocks from which a pet is caught, at levels 1, 2 and 3. |
-| `petGapMillisByLevel` | `30000, 20000, 10000` | Time before the same pet is caught again, at levels 1, 2 and 3, in milliseconds. |
-| `holdTicks` | `200` | Ticks the glass stays before it turns back. |
-| `radius` | `32` | Radius around you in which pets are watched, in blocks. |
+| `widthByLevel` | `1, 2, 3` | Width of the road in blocks, at levels 1, 2 and 3. |
+| `lifeTicksByLevel` | `200, 300, 400` | Ticks each road block stands before it goes away, at levels 1, 2 and 3. |
+| `budgetByLevel` | `64, 128, 256` | Road blocks that can be laid before the mount must stand on real ground again, at levels 1, 2 and 3. |
+| `refillPerSecond` | `8` | Road blocks the budget regains each second while the mount stands on real ground. |
+| `climbPitch` | `30` | Degrees above or below level the rider must look to ramp the road up, or to lay nothing. |
+| `maxHeightByLevel` | `8, 12, 16` | Highest the road may stand above the ground beneath it, in blocks, at levels 1, 2 and 3. |
+| `raiseEveryBlocks` | `2` | Blocks the mount must travel between two one-block rises of the road. |
+| `lookahead` | `1` | How far ahead of the mount the next road row is laid, in blocks, before its speed is added. |
+| `blocksPerTick` | `3` | Most road blocks laid in one tick. |
+| `minSpeed` | `0.02` | Slowest the mount may move and still lay road, in blocks per tick. |
 
-### Pen Breeding
+### Home Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pen Breeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/2-pen-breeding.ff014166f412-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Home Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/2-home-guard.317afa027633-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Home Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/2-home-guard.544ff3347358-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [One Mind](/adapt/upgrades/taming#one-mind-upgraded-taming-one-mind) and [Master Builder](/adapt/upgrades/architect#master-builder-upgraded-architect-master-builder).
 
-Passive: an animal you tame or breed inside a pen of fences, gates or walls you placed, closed on at least three sides, gets extra speed, jump and health on top of Stable Hand's bonus.
+Your guard pets watch a much wider ground and keep your aura while you are away. Near a guard, containers and signs you placed survive explosions and other blocks you placed are rebuilt.
+
+How to use: Set a pet to guard a spot with the Beastmaster's Whistle.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `multiplierByLevel` | `1.25, 1.5, 2` | Multiplier on Stable Hand's bias at levels 1, 2 and 3. |
-| `penReach` | `8` | Farthest a pen fence may stand from the animal on each side, in blocks. |
-| `sidesNeeded` | `3` | Sides out of four that must meet a placed fence. |
+| `radiusByLevel` | `24, 32, 48` | Radius a spot guard watches and protects around its spot, in blocks, at levels 1, 2 and 3. |
+| `spotsByLevel` | `2, 3, 4` | Guard spots that get this ability, at levels 1, 2 and 3. |
+| `rebuildDelayTicks` | `60` | Ticks between a blast and the first rebuilt layer. |
+| `layerGapTicks` | `2` | Ticks between two rebuilt layers. |
+| `rebuildPerTick` | `64` | Most blocks rebuilt in one tick. |
+| `budgetBlocks` | `256` | Blocks one guard spot may rebuild in each budget window. |
+| `budgetWindowMillis` | `600000` | Length of the rebuild budget window, and how long blocks taken while you are away wait for you, in milliseconds. |
+| `speedShare` | `0.3` | Share of base movement speed a guard gains. |
+| `scanRadius` | `96` | Radius around you in which guard pets are enlisted each second, in blocks. |
 
-### Tidy Hounds
+### Pack Pen
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tidy Hounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/3-tidy-hounds.840f779549c2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/3-pack-pen.54c5c2a9cbda-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/3-pack-pen.a2b2f11bd5b4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3. Requires [Skyhook](/adapt/upgrades/architect#skyhook-upgraded-architect-skyhook) and [One Mind](/adapt/upgrades/taming#one-mind-upgraded-taming-one-mind).
 
-Passive: while you hold One Mind and either Skyhook or Wrecking Hand, block items that drop near you, such as leftovers from building, are fetched by your idle wolves and put straight into your inventory.
+With Pen on send turned on, a whistle send at a mob raises a glass pen around it and the pets you sent, keeping the rest out. Penned pets take less damage from it.
+
+How to use: Turn on Pen on send in the whistle's menu, then send your pack at a mob.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `16, 24, 32` | Reach of the fetch at levels 1, 2 and 3, in blocks. |
-| `spawnNear` | `6` | Farthest from you a block item may spawn and still count as your refund, in blocks. |
-| `walkSpeed` | `1.3` | Walking speed of a fetching wolf. |
-| `tripMillis` | `15000` | Longest one trip may take before it is given up, in milliseconds. |
-| `maxTrips` | `3` | Most trips running for one player at a time. |
+| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `marginBlocks` | `3` | Blocks between the target's hitbox and the ring. |
+| `heightBlocks` | `3` | Height of the ring in blocks. |
+| `lifeTicksByLevel` | `120, 160, 200` | Ticks the pen stands, at levels 1, 2 and 3. |
+| `damageCutByLevel` | `0.2, 0.3, 0.4` | Share of the penned target's damage your pets inside are spared, at levels 1, 2 and 3. |
+| `maxBlocks` | `64` | Most glass blocks one pen raises. |
+| `delayTicks` | `30` | Ticks after the send before the pen rises, so the pets reach the target. |
+| `retargetRadius` | `16` | Blocks past the ring in which mobs after a penned pet are turned away. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
@@ -186,96 +192,92 @@ Taming leading Axes makes the **Cleaving Packmaster**. [Swap lead to Axes](/adap
 
 [← Previous](/adapt/mutation-abilities/taming#architect "Stonewrought Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#blocking "Shielded Packmaster")
 
-**Bloodied Axe**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bloodied Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe.f32d986188ae-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bloodied Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe.81416e63bf09-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Outrider**
+### Outrider
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Outrider" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/1-outrider.c4866f1159e8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Outrider" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/1-outrider.2237982641ce-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Hurled Hound**
+First slot. No cooldown. Requires [Sundering Cleave](/adapt/upgrades/axes#sundering-cleave-upgraded-axes-sundering-cleave).
+
+While you ride a mount you own, axe swings cleave both of its flanks, harder the faster it runs.
+
+How to use: Swing an axe at a creature while riding your mount.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `flankLengthByLevel` | `4, 5, 6` | How far each flank cut reaches out from the mount, in blocks, at levels 1, 2 and 3. |
+| `flankWidth` | `3` | How wide each flank cut is along the mount's length, in blocks. |
+| `shareByLevel` | `0.7, 0.85, 1` | Share of the swing's damage each flank hit deals, at levels 1, 2 and 3. 1.0 is the full swing. |
+| `speedBonusPerBps` | `0.12` | Damage added per block per second the mount runs above the floor speed, as a share of the swing. |
+| `speedFloorBps` | `4` | Mount speed in blocks per second below which speed adds nothing. |
+| `speedCapByLevel` | `0.4, 0.6, 0.8` | Most damage speed adds, as a share of the swing, at levels 1, 2 and 3. |
+| `maxPerSide` | `8` | Most creatures struck on each flank. |
+| `playerShare` | `0.5` | Share of the flank damage a player takes. |
+| `durabilityCost` | `1` | Axe durability a swing costs when its flanks hit anything. |
+| `gallopKnockback` | `0.8` | Sideways push on creatures struck at a gallop, in blocks per tick. |
+| `gallopLift` | `0.25` | Upward push on creatures struck at a gallop, in blocks per tick. |
+
+### Bloodied Axe
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bloodied Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe.f32d986188ae-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bloodied Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe.81416e63bf09-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown. Requires [Sundering Cleave](/adapt/upgrades/axes#sundering-cleave-upgraded-axes-sundering-cleave) and [Alpha](/adapt/upgrades/taming#alpha-upgraded-taming-alpha).
+
+Axe hits on a creature your pets are biting heal those pets and keep its armor shredded. Your Sundering Cleave arc refreshes Battle Bond on every pet within 8 blocks.
+
+How to use: Hit what your pack is biting with an axe.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `healShareByLevel` | `0.25, 0.35, 0.45` | Share of the swing's damage healed into the pets biting the target, split between them, at levels 1, 2 and 3. |
+| `biteWindowMillis` | `4000` | How recently a pet must have bitten the target to be healed, in milliseconds. |
+| `bondRadius` | `8` | How far from you pets get Battle Bond when your cleave arc lands, in blocks. |
+| `bondTicks` | `60` | Ticks of Battle Bond a cleave arc gives each pet. |
+| `bondAmplifier` | `0` | Battle Bond tier a cleave arc gives, 0 for the first. |
+
+### Hurled Hound
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hurled Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/3-hurled-hound.c14be701cee0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hurled Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/3-hurled-hound.1270a6eebe99-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Sundering Bite
+Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3. Requires [Worldsplitter](/adapt/upgrades/axes#worldsplitter-upgraded-axes-worldsplitter).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Sundering Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/1-sundering-bite.c6cb9e3909a7-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Sneak and throw with an axe while a wolf, cat or fox is beside you: the pet flies instead of the axe, lands with a ground smash and bites hard.
 
-First slot. No cooldown.
-
-Passive: while you hold Sundering Cleave, each bite from your pets adds a shred stack (it lowers the target's armor for a few seconds), up to part of Sundering Cleave's cap. A bite on a player raising a shield disables the shield for a few seconds.
+How to use: Sneak + left-click the air with an axe beside your pet.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `capShareByLevel` | `0.5, 0.75, 1` | Share of Sunder's stack cap a pet's bites reach at levels 1, 2 and 3. |
-| `toughnessRatio` | `0.5` | Toughness stripped per point of armor stripped. |
-| `shredTicks` | `120` | Ticks the stripped armor stays gone. |
-| `shieldTicksByLevel` | `60, 80, 100` | Ticks a bite knocks a raised shield out at levels 1, 2 and 3. |
-| `shieldGapMillis` | `10000` | Time before the same target's shield can be knocked out again, in milliseconds. |
-
-### Pack Edge
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-pack-edge.021b09db9863-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: after one of your pets kills a mob, your next axe hit within a few seconds also strikes the nearest hostile mob beside your target for part of the damage. Works only while you hold Sundering Cleave.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowMillisByLevel` | `4000, 6000, 8000` | How long after a pet's kill the extra cleave waits for your axe hit, at levels 1, 2 and 3, in milliseconds. |
-| `cleaveShare` | `0.5` | Share of your axe hit dealt to the extra creature. |
-| `cleaveReach` | `3` | Farthest the extra creature stands from the one you hit, in blocks. |
-
-### Bark Shared Pain
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bark Shared Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/3-bark-shared-pain.4442c0caef48-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: when Blood Bond moves part of a hit you take onto your pets, your Bark Hide stacks (absorption from breaking logs with an axe) take that damage off your pets instead. Each stack soaks a little and then breaks.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `soakByLevel` | `2, 3, 4` | Shared damage one Bark Hide stack soaks before it breaks, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `24, 28, 32` | How far you can throw the pet, in blocks, at levels 1, 2 and 3. |
+| `smashShareByLevel` | `0.7, 0.85, 1` | Share of Worldsplitter's smash damage the landing deals, at levels 1, 2 and 3. |
+| `smashEdgeRatio` | `0.4` | Share of the smash's centre damage dealt at its edge. |
+| `smashForce` | `1` | Knockback at the centre of the landing smash. |
+| `firstBiteBonus` | `1` | Extra damage of the landed pet's first bite as a share of its attack damage. |
+| `fallbackBiteDamage` | `4` | Attack damage assumed for a pet that reports none. |
+| `biteWindowMillis` | `5000` | How long the landed pet's first-bite bonus waits for its bite, in milliseconds. |
+| `speedTicks` | `80` | Ticks of Speed the pet gets on landing. |
+| `speedAmplifier` | `1` | Speed amplifier the pet gets on landing, 1 for Speed II. |
+| `petRadius` | `3` | How close to you a pet must stand to be thrown, in blocks. |
+| `maxLaunchSpeed` | `3.2` | Fastest the pet is thrown, in blocks per tick. |
+| `flightTicks` | `40` | Ticks a throw is watched before the pet counts as landed. |
+| `pounceRadius` | `8` | How far from a landed pet it looks for a hostile to attack, in blocks. |
+| `wallStandOff` | `0.6` | How far short of a wall the throw aims, in blocks. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
 Taming leading Blocking makes the **Shielded Packmaster**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#taming)
 
 [← Previous](/adapt/mutation-abilities/taming#axes "Cleaving Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#brewing "Distilled Packmaster")
-
-**Phalanx**
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Phalanx" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/2-phalanx.e99ceafa818f-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Answering Pack**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Answering Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack.e0ccb7be545a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Answering Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack.f23e720b4820-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Living Shields
 
@@ -284,69 +286,74 @@ Taming leading Blocking makes the **Shielded Packmaster**. [Swap lead to Blockin
 <video aria-label="Third-person demonstration of Living Shields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/1-living-shields.3e7dba88456f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Blood Bond](/adapt/upgrades/taming#blood-bond-upgraded-taming-blood-bond) and [Mirror Guard](/adapt/upgrades/blocking#mirror-guard-upgraded-blocking-mirror-guard).
 
-Passive: while you hold Mirror Guard, when a pet leaps in front of a shot for you through Blood Bond, it sends the shot back at the shooter. Each such save also repairs a little of a shield you hold.
+When a pet takes a shot for you, the shot flies back at the shooter harder than it came and your shield regains durability. A shooter hit twice in 5 seconds is pinned with Slowness III for 1 second.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedShareByLevel` | `0.5, 0.75, 1` | Speed of the returned shot as a share of its own, at levels 1, 2 and 3. |
-| `durabilityByLevel` | `2, 3, 4` | Shield durability put back per save at levels 1, 2 and 3. |
+| `damageByLevel` | `1, 1.25, 1.5` | Damage of the returned shot as a share of its own, at levels 1, 2 and 3. |
+| `repairByLevel` | `2, 3, 4` | Shield durability put back per shot from a natural mob or player, at levels 1, 2 and 3. |
+| `pinTicks` | `20` | Ticks a pinned shooter is slowed. |
+| `pinAmplifier` | `2` | Slowness amplifier of the pin. 2 is Slowness III. |
+| `pinWindowMillis` | `5000` | Time within which a second returned shot on the same creature pins it, in milliseconds. |
 
-### Shield Hound
+### Phalanx
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shield Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/2-shield-hound.cf4ec5a99926-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Phalanx" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/2-phalanx.e99ceafa818f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Living Wall](/adapt/upgrades/blocking#living-wall-upgraded-blocking-living-wall).
 
-Passive: while you hold Living Wall, your wolves wearing wolf armor take less damage from hits in front of them and are not knocked back by those hits.
+While your shield is up, pets near you take much less damage and no knockback. Planting your wall pulls the pack behind it.
+
+How to use: Hold up your shield near your pets.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reductionByLevel` | `0.2, 0.3, 0.4` | Share of a frontal hit taken off at levels 1, 2 and 3. |
-| `frontCosine` | `0.5` | Cosine of the widest angle from the wolf's facing that counts as the front. 0.5 is 60 degrees. |
-| `braceMillis` | `250` | How long after a guarded hit knockback is cancelled, in milliseconds. |
+| `reductionByLevel` | `0.4, 0.55, 0.7` | Share of damage taken off covered pets at levels 1, 2 and 3. |
+| `radiusByLevel` | `8, 10, 12` | How far from you a pet is covered while your shield is up, in blocks, at levels 1, 2 and 3. |
+| `pullRadius` | `16` | How far a pet can be and still be pulled behind a planted wall or covered while it stands, in blocks. |
+| `maxPulled` | `12` | Most pets one plant pulls. |
+| `behindDepth` | `1.5` | How far behind the wall the first row of pets is set down, in blocks. |
+| `perRow` | `4` | Pets set down side by side in one row. |
+| `braceMillis` | `250` | How long after a covered hit knockback is cancelled, in milliseconds. |
+| `linkIdleRuns` | `2` | Link checks in a row with no covered pet before the links stop. |
 
-### Behind the Line
+### Answering Pack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Behind the Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-behind-the-line.52b54e9f9430-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Answering Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack.e0ccb7be545a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Answering Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack.f23e720b4820-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Mirror Guard](/adapt/upgrades/blocking#mirror-guard-upgraded-blocking-mirror-guard).
 
-Passive: when Blood Bond saves one of your pets from death, the pet is set down just behind you instead of beside you. If you are blocking with a shield when it lands, it also heals.
+Every hit you cancel with Mirror Guard sends your pack leaping at the attacker, biting harder for a few seconds.
+
+How to use: Parry a hit with your shield.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healByLevel` | `4, 6, 8` | Health the pet heals when you are blocking as it lands, at levels 1, 2 and 3. |
-| `distance` | `2` | How far behind you the pet is set down, in blocks. |
-| `delayTicks` | `3` | Ticks after the save the pet is moved, so it lands after Last Breath's own recall. |
+| `radiusByLevel` | `16, 24, 32` | How far from you pets answer the parry, in blocks, at levels 1, 2 and 3. |
+| `biteBonusByLevel` | `0.5, 0.75, 1` | Extra damage of each bite as a share of the pet's attack damage, at levels 1, 2 and 3. |
+| `focusTicks` | `80` | How long the pack keeps its Battle Bond and bite bonus on the quarry, in ticks. |
+| `bondAmplifier` | `0` | Battle Bond amplifier the pets get. 0 is tier I. |
+| `staggerTicks` | `20` | Slowness II time on a melee attacker that is a mob, in ticks. |
+| `playerStaggerTicks` | `10` | Slowness I time on a melee attacker that is a player, in ticks. |
+| `playerBiteShare` | `0.5` | Share of the bite bonus a bitten player takes. |
+| `fallbackBiteDamage` | `4` | Attack damage assumed for a pet that reports none. |
+| `leapStrength` | `1` | Strength of each pet's leap at the quarry. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
 Taming leading Brewing makes the **Distilled Packmaster**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#taming)
 
 [← Previous](/adapt/mutation-abilities/taming#blocking "Shielded Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#chronos "Timeless Packmaster")
-
-**Second Pour**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Second Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour.25a5b79b8078-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Second Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour.afa38fe2e01d-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Carrier Fangs**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Carrier Fangs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/3-carrier-fangs.effc0e528e7a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Carrier Fangs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/3-carrier-fangs.edd691bf9a86-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Dosed Bite
 
@@ -366,37 +373,45 @@ Right-click one of your pets with a drinkable potion to feed it to the pet, leav
 | `helpfulTicksByLevel` | `1200, 2400, 4800` | Ticks a helpful potion stays on the pet at levels 1, 2 and 3. |
 | `biteTicksCap` | `100` | Longest effect one dosed bite gives, in ticks. |
 
-### Pain Draught
+### Second Pour
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pain Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-pain-draught.37ffa07b682f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Second Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour.25a5b79b8078-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Second Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour.afa38fe2e01d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Apothecary](/adapt/upgrades/brewing#apothecary-upgraded-brewing-apothecary).
 
-Passive: when Blood Bond moves part of a hit you take onto your pets, a pet with any helpful potion effect on it gets back a share of the damage it took.
+A helpful splash or lingering potion that touches your pets stays on them. Each kill they make bursts the potion again from the corpse on you and your pets.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `cutByLevel` | `0.2, 0.35, 0.5` | Share of the shared damage taken off a helped pet at levels 1, 2 and 3. |
+| `carryTicks` | `600` | Ticks a thrown potion stays on a pet it touched. |
+| `radiusByLevel` | `5, 6, 7` | Radius around the corpse a burst reaches you and your pets, at levels 1, 2 and 3, in blocks. |
+| `durationShareByLevel` | `0.5, 0.65, 0.8` | Share of the thrown length a burst gives, at levels 1, 2 and 3. |
+| `burstsByLevel` | `3, 4, 5` | Bursts one throw can make, at levels 1, 2 and 3. |
+| `instantHealShare` | `0.5` | Share of the thrown Instant Health a burst heals. |
 
-### Splash Guard Pet
+### Carrier Fangs
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Splash Guard Pet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/3-splash-guard-pet.05ba9508e0f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Carrier Fangs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/3-carrier-fangs.effc0e528e7a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Carrier Fangs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/3-carrier-fangs.edd691bf9a86-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Witch's Shelf](/adapt/upgrades/brewing#witchs-shelf-upgraded-brewing-witchs-shelf).
 
-Passive: while you hold Blood Bond, when someone else's harmful splash potion hits you, your nearest pet leaps in and takes it, so you get none of its effects. The pet gets the effects for a shorter time.
+Your pets' bites spread your harmful potion effects from the bitten creature to the hostile creatures around it, at the same level and the time they have left.
+
+How to use: Throw a harmful potion, then let the pack fight.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `4, 6, 8` | Farthest pet that leaps in, at levels 1, 2 and 3, in blocks. |
-| `cutByLevel` | `0.5, 0.75, 1` | Share of the splash's effect time taken off the pet, at levels 1, 2 and 3. |
-| `leapStrength` | `0.8` | Strength of the pet's leap. |
+| `spreadTargetsByLevel` | `2, 3, 4` | Most creatures one bite spreads to, at levels 1, 2 and 3. |
+| `spreadRadius` | `4` | Radius around the bitten creature a spread reaches, in blocks. |
+| `reinfectMillis` | `10000` | Milliseconds before a creature can catch the same effect from a spread again, and before a caught effect spreads on. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
@@ -411,14 +426,14 @@ Taming leading Chronos makes the **Timeless Packmaster**. [Swap lead to Chronos]
 <video aria-label="Third-person demonstration of Pack Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/1-pack-debt.4b7f25ef4447-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Borrowed Time](/adapt/16-skill-chronos#borrowed-time-chronos-borrowed-time).
 
 Passive: when Blood Bond moves part of a hit you take onto your pets, each pet takes that damage slowly instead of all at once, up to a cap. It loses a little health each second until the debt is paid, never below half a heart, and healing the pet pays the debt first.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `capByLevel` | `4, 6, 8` | Most debt one pet carries at levels 1, 2 and 3, in health. |
+| `capByLevel` | `6, 9, 12` | Most debt one pet carries at levels 1, 2 and 3, in health. |
 | `paybackPerSecond` | `1` | Health a pet pays back each second. |
 
 ### Frozen Quarry
@@ -428,7 +443,7 @@ Passive: when Blood Bond moves part of a hit you take onto your pets, each pet t
 <video aria-label="Third-person demonstration of Frozen Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/2-frozen-quarry.015f68fa26b0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Aberrant Touch](/adapt/16-skill-chronos#aberrant-touch-chronos-aberrant-touch).
 
 Send your pets at a mob with the Beastmaster's Whistle (One Mind's right-click), and the first bite on it within a few seconds roots it (stops it in place) for a moment. Works only while you hold Frozen Moment.
 
@@ -454,7 +469,7 @@ Passive: while you hold Alpha, a pet that leaves your aura keeps the aura's Spee
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lingerTicksByLevel` | `100, 200, 300` | Ticks the aura's effects linger at levels 1, 2 and 3. |
+| `lingerTicksByLevel` | `300, 600, 1200` | Ticks the aura's effects linger at levels 1, 2 and 3. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
@@ -469,7 +484,7 @@ Taming leading Crafting makes the **Forged Packmaster**. [Swap lead to Crafting]
 <video aria-label="Third-person demonstration of Saddlebag Pets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/1-saddlebag-pets.5722adf4903d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [A Boutilier's Backpacks](/adapt/17-skill-crafting#a-boutiliers-backpacks-crafting-backpacks) and [Fetch](/adapt/31-skill-taming#fetch-tame-fetch).
 
 Right-click a wolf, llama, horse, donkey or mule you own with an empty Boutilier backpack to strap it on as a saddlebag. Sneak and right-click the pet with an empty hand to open the bag. While you hold One Mind, a bagged wolf puts the drops it fetches near you into its bag. Contents are lost if the pet dies.
 
@@ -490,15 +505,17 @@ Right-click a wolf, llama, horse, donkey or mule you own with an empty Boutilier
 <video aria-label="Third-person demonstration of Hunting Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/2-hunting-spoils.293186a7aeac-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Craftable Leather](/adapt/17-skill-crafting#craftable-leather-crafting-leather).
 
-Passive: each raw meat an animal drops when one of your pets kills it may come out already cooked. Hide animals (cows, mooshrooms, horses, donkeys, mules, llamas, hoglins and camels) may also drop one extra leather.
+When your pets hunt, cooked meat heals every nearby pet once per kill. At full level all raw meat drops cook. Hide animals can drop extra leather.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `cookedShareByLevel` | `0.25, 0.5, 0.75` | Chance each raw meat drop comes out cooked, at levels 1, 2 and 3. |
+| `cookedShareByLevel` | `0.5, 0.75, 1` | Chance each raw meat drop comes out cooked, at levels 1, 2 and 3. |
 | `leatherChanceByLevel` | `0.25, 0.5, 0.75` | Chance a hide animal drops one extra leather, at levels 1, 2 and 3. |
+| `packHealByLevel` | `2, 4, 8` | Health each nearby pet regains per kill that cooks meat. |
+| `packRadius` | `16` | Range of a shared meal in blocks. |
 
 ### Armored Interception
 
@@ -529,7 +546,7 @@ Taming leading Discovery makes the **Wayfaring Packmaster**. [Swap lead to Disco
 <video aria-label="Third-person demonstration of Pedigree Breeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/1-pedigree-breeding.36cd92424694-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Insight](/adapt/18-skill-discovery#insight-discovery-insight).
 
 Passive: while you hold Omniscience, a baby from animals you breed gets its speed, jump and health raised toward the better parent's, closing part of the gap.
 
@@ -545,14 +562,16 @@ Passive: while you hold Omniscience, a baby from animals you breed gets its spee
 <video aria-label="Third-person demonstration of Relic Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/2-relic-hound.51d717dc098e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Fetch](/adapt/31-skill-taming#fetch-tame-fetch) and [Archaeologist](/adapt/18-skill-discovery#archaeologist-discovery-archaeologist).
 
-Passive: while you hold One Mind, every so often an idle wolf of yours finds suspicious sand or gravel near it, digs it up and brings you one of Archaeologist's bonus rewards. The block turns to plain sand or gravel, so its normal brushing loot is lost.
+Stand a wolf up empty-handed to search for buried relics immediately. Idle wolves also search on their own and leave the relic for your brush.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `radiusByLevel` | `8, 12, 16` | Radius around the wolf searched for suspicious blocks at levels 1, 2 and 3, in blocks. |
+| `sniffDepth` | `6` | How many blocks below a wolf's feet it sniffs for buried relics. |
+| `triedMillis` | `300000` | How long a relic a wolf was sent for is skipped afterwards, in milliseconds. |
 | `digMillisByLevel` | `60000, 45000, 30000` | Time between two digs at levels 1, 2 and 3, in milliseconds. |
 | `rareChance` | `0.1` | Chance a find is one of Archaeologist's rare rewards. |
 | `wolfRadius` | `16` | Radius around you searched for an idle wolf, in blocks. |
@@ -566,7 +585,7 @@ Passive: while you hold One Mind, every so often an idle wolf of yours finds sus
 <video aria-label="Third-person demonstration of Scout Mount" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount.473f91a6a310-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Trailblazer](/adapt/18-skill-discovery#trailblazer-discovery-trailblazer).
 
 Passive: while you hold Explorer's Luck and ride a mount you own, any Speed effect on you is shared with the mount, up to a Speed level that rises with this ability's level.
 
@@ -575,6 +594,7 @@ Passive: while you hold Explorer's Luck and ride a mount you own, any Speed effe
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `speedCapByLevel` | `0, 1` | Highest Speed amplifier the mount gets at levels 1 and 2, 0 for Speed I; level 3 matches your reward. |
 | `holdTicks` | `40` | Ticks each refresh of the mount's Speed lasts. |
+| `paceScale` | `2.2` | Blocks per tick a mount covers per point of its movement speed attribute. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
 
@@ -589,9 +609,9 @@ Taming leading Enchanting makes the **Runic Packmaster**. [Swap lead to Enchanti
 <video aria-label="Third-person demonstration of Pet Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/1-pet-siphon.7af39be0adaf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Arcane Siphon](/adapt/19-skill-enchanting#arcane-siphon-enchanting-arcane-siphon).
 
-Passive: when one of your pets kills a mob that wears or holds enchanted gear, the mob drops extra experience orbs for each enchantment on that gear. It may also drop an enchanted book with one of those enchantments. Arcane Siphon itself does not run on your pets' kills of mobs.
+Your pets recover Arcane Siphon experience and the strongest enchantment as a book. Enough different enchantments guarantee the book.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -599,6 +619,7 @@ Passive: when one of your pets kills a mob that wears or holds enchanted gear, t
 | `payoutByLevel` | `0.5, 0.75, 1` | Share of the siphoned experience paid at levels 1, 2 and 3. |
 | `experiencePerEnchant` | `3` | Experience points dropped per enchantment on the victim's gear at the full payout. |
 | `bookOneInByLevel` | `20, 15, 10` | One kill in this many drops an enchanted book, at levels 1, 2 and 3. |
+| `guaranteedAtByLevel` | `4, 3, 2` | Different enchantments on a victim needed for one guaranteed book. |
 
 ### Orb Fetch
 
@@ -607,9 +628,9 @@ Passive: when one of your pets kills a mob that wears or holds enchanted gear, t
 <video aria-label="Third-person demonstration of Orb Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/2-orb-fetch.dd7411873b48-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Fetch](/adapt/31-skill-taming#fetch-tame-fetch).
 
-Passive: while you hold One Mind, your idle wolves run to experience orbs near you that are out of your pickup reach and bring the experience back to you.
+Idle wolves carry distant experience orbs to you. Stand a wolf up empty-handed to send it for an orb immediately.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -650,9 +671,9 @@ Taming leading Excavation makes the **Earthen Packmaster**. [Swap lead to Excava
 <video aria-label="Third-person demonstration of Truffle Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/1-truffle-hound.bc9478fec79c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Fetch](/adapt/31-skill-taming#fetch-tame-fetch) and [Treasure Hunter](/adapt/20-skill-excavation#treasure-hunter-excavation-treasure-hunter).
 
-Passive: while you hold One Mind and Gravekeeper, every so often an idle wolf of yours digs at dirt, sand or gravel near it and brings you a treasure find from Gravekeeper's loot. The ground is left as it was.
+Stand a wolf up empty-handed to dig for treasure in nearby soft ground. Idle wolves also dig on their own.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -669,14 +690,14 @@ Passive: while you hold One Mind and Gravekeeper, every so often an idle wolf of
 <video aria-label="First-person demonstration of Pack Mule" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/2-pack-mule.174b691e89bc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Shovel Drop to Inventory](/adapt/20-skill-excavation#shovel-drop-to-inventory-excavation-drop-to-inventory).
 
 Passive: when you dig with a shovel and a drop does not fit in your inventory, a donkey, mule or llama of yours nearby catches it in its saddlebag instead. Sneak and right-click the animal with an empty hand to take everything out. Contents are lost if it dies.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `8, 12, 16` | Farthest the pack animal can be from you at levels 1, 2 and 3, in blocks. |
+| `reachByLevel` | `16, 24, 32` | Farthest the pack animal can be from you at levels 1, 2 and 3, in blocks. |
 | `slots` | `15` | Slots in the pack animal's saddlebag. |
 | `digMillis` | `1000` | How long after a shovel break its spilled drops are caught, in milliseconds. |
 
@@ -687,7 +708,7 @@ Passive: when you dig with a shovel and a drop does not fit in your inventory, a
 <video aria-label="Third-person demonstration of Dirt Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/3-dirt-shield.41ef525e6154-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Clod Hurler](/adapt/20-skill-excavation#clod-hurler-excavation-clod-hurler).
 
 Passive: when a pet leaps in front of a shot for you through Blood Bond, it kicks a clod of dirt back at the shooter, damaging it.
 
@@ -702,13 +723,6 @@ Passive: when a pet leaps in front of a shot for you through Blood Bond, it kick
 Taming leading Golemancy makes the **Clockwork Packmaster**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#taming)
 
 [← Previous](/adapt/mutation-abilities/taming#excavation "Earthen Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#herbalism "Verdant Packmaster")
-
-**Iron Ward**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/3-iron-ward.977591917b26-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Iron Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/3-iron-ward.92b72469c8b8-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Pack of Iron
 
@@ -742,35 +756,52 @@ Passive: your golems count as pets. In Alpha's aura they hit harder, have more h
 <video aria-label="Third-person demonstration of Iron Steed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/2-iron-steed.35228355c2f7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Requires [Iron Frame](/adapt/34-skill-golemancy#iron-frame-golem-iron-frame) and [Alpha](/adapt/upgrades/taming#alpha-upgraded-taming-alpha).
 
-Right-click one of your iron golems with a saddle to ride it, keeping the saddle. It walks where you look, slower than a horse, your melee hits from its back deal extra damage, and the golem attacks whatever you hit. Works only while you hold Forgemaster.
+Ride a saddled iron golem you own. Steer it directly at horse speed, and it throws creatures it runs into.
+
+How to use: Right-click your iron golem with a saddle.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedShareByLevel` | `0.6, 0.75, 0.9` | Walking speed as a share of a horse's at levels 1, 2 and 3. |
-| `horseSpeed` | `1.6` | A horse's walking speed in the golem's path speed units. |
-| `stride` | `4` | Blocks ahead of the golem it walks toward each step. |
-| `mountedBonus` | `0.15` | Extra melee damage from the golem's back with Mounted Tactics. 0.15 is 15%. |
-| `fightMillis` | `6000` | How long the golem fights what you hit, in milliseconds. |
+| `speedByLevel` | `0.9, 1.05, 1.2` | Riding speed as a share of a horse's at levels 1, 2 and 3. 0.9 is 90%. |
+| `horseBlocksPerTick` | `0.485` | A horse's walking speed in blocks per tick. |
+| `horsePathSpeed` | `1.6` | A horse's walking speed in the golem's path speed units, used where movement is not predicted. |
+| `pathStride` | `4` | Blocks ahead the golem walks toward each step where movement is not predicted. |
+| `stepHeight` | `1.5` | Height in blocks the golem steps up while ridden. |
+| `trampleCooldownMillis` | `2000` | Minimum milliseconds between tramples of the same creature. |
+| `trampleReach` | `1` | How far in front of the golem it tramples, in blocks. |
+| `trampleLeeway` | `0.25` | Blocks above and below the golem's body that the trample box also reaches. |
+| `fallbackAttack` | `15` | Attack damage assumed for a golem that reports none; the throw deals half of it plus up to all of it. |
+| `pushForward` | `0.5` | Horizontal push of a trampled creature, in blocks per tick. |
+| `lift` | `0.5` | Upward speed of a trampled creature, in blocks per tick. |
+| `strideVolume` | `0.9` | Volume of each footfall. |
+| `gateCap` | `256` | Trample entries kept before expired ones are dropped. |
 
-### Last Breath Home
+### Iron Ward
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Last Breath Home" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/3-last-breath-home.7fed585410a0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Iron Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/3-iron-ward.977591917b26-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/3-iron-ward.92b72469c8b8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: while you hold Grand Overseer, when Blood Bond saves one of your pets from death, the pet is sent to the home spot of your nearest golem and heals there over several seconds.
+Creatures that hit your pets near one of your golems turn on the golem instead, and hurt pets heal beside your golems.
+
+This ability is passive.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healPerSecondByLevel` | `1, 2, 3` | Health healed each second at the home, at levels 1, 2 and 3. |
-| `healSeconds` | `10` | Seconds the mending lasts. |
-| `delayTicks` | `3` | Ticks after the save the pet is sent, so it lands after Last Breath's own recall. |
+| `golemRadius` | `16` | How far from the pet a golem of yours still guards it, in blocks. |
+| `tauntTicksByLevel` | `100, 140, 180` | How long the attacker is held on the golem, in ticks, at levels 1, 2 and 3. |
+| `regenByLevel` | `2, 3, 4` | Health a hurt pet regenerates each second beside a golem, at levels 1, 2 and 3. |
+| `healRadius` | `4` | How close to a golem a pet must stand to regenerate, in blocks. |
+| `healThreshold` | `0.5` | Share of its maximum health a pet must be below to regenerate. 0.5 is half. |
+| `perAttackerMillis` | `5000` | Minimum milliseconds between taunts of the same attacker. |
+| `gateCap` | `256` | Attacker entries kept before expired ones are dropped. |
 
 ## Herbalism {#herbalism .pt-4 .pt-md-0}
 
@@ -778,77 +809,74 @@ Taming leading Herbalism makes the **Verdant Packmaster**. [Swap lead to Herbali
 
 [← Previous](/adapt/mutation-abilities/taming#golemancy "Clockwork Packmaster") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/taming#hunter "Feral Packmaster")
 
-**Fed for War**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Fed for War" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/3-fed-for-war.709de0617905-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fed for War" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/3-fed-for-war.129adecc0103-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Grazing Herd**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Grazing Herd" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/2-grazing-herd.5945686303b6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grazing Herd" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/2-grazing-herd.87ba68f76500-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Full Bellies**
+### Full Bellies
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Full Bellies" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/1-full-bellies.697792083d08-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Full Bellies" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/1-full-bellies.7551b5f5c5ce-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Pasture Watch
+First slot. No cooldown. Requires [Iron Stomach](/adapt/upgrades/herbalism#iron-stomach-upgraded-herbalism-iron-stomach).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Pasture Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/1-pasture-watch.bd89d531b7d2-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Part of the damage your pets take within reach comes out of your food and saturation instead, using Iron Stomach's absorb. It stops when your food would fall below the floor, so you can still sprint.
 
-First slot. No cooldown.
-
-Passive: while you hold Wildgrowth, your sitting pets make the crops around them grow every few seconds, up to a number of pets that rises with level. Your pets never trample farmland.
+This ability is passive.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `3, 4, 6` | Radius of each pet's pulse at levels 1, 2 and 3, in blocks. |
-| `petsByLevel` | `2, 3, 4` | Most sitting pets that pulse at levels 1, 2 and 3. |
-| `penaltyByLevel` | `2, 1, 0` | Wildgrowth levels taken off the pulse's strength at levels 1, 2 and 3; never below one step. |
-| `samplesPerPet` | `6` | Blocks sampled around each pet per pulse. |
-| `petRadius` | `64` | Radius around you in which sitting pets are found, in blocks. |
+| `shareByLevel` | `0.35, 0.5, 0.65` | Share of a pet's hit paid from your food and saturation at levels 1, 2 and 3. |
+| `radius` | `24` | Farthest a pet can be from you for its hits to be paid from your food, in blocks. |
+| `foodFloor` | `7` | Food and saturation your bar never drops below to pay for a pet. |
+| `cueGapMillis` | `400` | Least time between two absorb cues for one owner, in milliseconds. |
+| `bellyHeight` | `0.9` | Height above your feet the absorb ribbon starts from, in blocks. |
 
-### Reaping Ride
+### Grazing Herd
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Reaping Ride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/2-reaping-ride.058d9ce3a361-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grazing Herd" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/2-grazing-herd.5945686303b6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grazing Herd" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/2-grazing-herd.87ba68f76500-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Wildgrowth](/adapt/upgrades/herbalism#wildgrowth-upgraded-herbalism-wildgrowth).
 
-Passive: while you hold Harvest Moon and ride a mount you own, ripe crops it walks over are harvested and replanted, in a row that widens with level. Each replant takes one seed from the harvest, or from your inventory when the harvest has none; with no seed the ground is left bare. From level 2 the harvest goes straight into your inventory.
+Each Wildgrowth pulse ages baby animals in its reach and shortens the breeding wait of adults. Animals bred inside your Wildgrowth aura can come with a twin. Other players' tamed animals are skipped, and nothing happens in a crowded herd.
+
+This ability is passive.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `widthByLevel` | `1, 2, 3` | Width of the harvested row at levels 1, 2 and 3, in blocks. |
-| `inventoryLevel` | `2` | Ability level from which the harvest goes into your inventory with Hoe Drop to Inventory. |
+| `ageSecondsByLevel` | `20, 40, 60` | Seconds each pulse ages a baby and takes off an adult's breeding wait, at levels 1, 2 and 3. |
+| `twinChanceByLevel` | `0.25, 0.5, 0.75` | Chance an animal bred inside your aura comes with a twin, at levels 1, 2 and 3. |
+| `herdCap` | `24` | Animals within the herd radius at which the ability stops working. |
+| `herdRadius` | `16` | Radius around you in which animals count toward the herd cap, in blocks. |
+| `babyAgeTicks` | `-24000` | Age a twin is born with, in ticks; negative is a baby. |
+| `cueCap` | `8` | Most animals that show the growth cue per pulse. |
 
-### Pet Rations
+### Fed for War
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pet Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/3-pet-rations.9549ea5d2626-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fed for War" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/3-fed-for-war.709de0617905-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fed for War" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/3-fed-for-war.129adecc0103-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: when one of your pets near you takes a hit, it eats one crop from your inventory (wheat, carrots, potatoes, beetroot, berries or melon slices) and heals again by the amount Alpha heals it. Works only while you hold Alpha.
+Food you eat heals the pets near you by twice its hunger value and gives them Strength and Speed. A new meal refreshes the effects, and each pet can be fed again after a short wait.
+
+How to use: Eat near your pets.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `petGapMillisByLevel` | `10000, 8000, 6000` | Time before the same pet eats again, at levels 1, 2 and 3, in milliseconds. |
-| `reach` | `24` | Farthest a hurt pet can be from you to eat, in blocks. |
+| `healMultiplier` | `2` | Health a pet gets per point of the food's hunger value. |
+| `strengthByLevel` | `0, 1, 1` | Strength amplifier at levels 1, 2 and 3; 0 is Strength I, 1 is Strength II. |
+| `speedAmplifier` | `0` | Amplifier of the Speed effect; 0 is Speed I. |
+| `durationTicksByLevel` | `400, 600, 900` | How long the effects last at levels 1, 2 and 3, in ticks. |
+| `petGapMillisByLevel` | `10000, 8000, 6000` | Time before the same pet is fed again, at levels 1, 2 and 3, in milliseconds. |
+| `radius` | `24` | Farthest a pet can be from you when you eat, in blocks. |
+| `mouthHeight` | `1.4` | Height above your feet the crumbs start from, in blocks. |
 
 ## Hunter {#hunter .pt-4 .pt-md-0}
 
@@ -870,7 +898,7 @@ Passive: when your pet's bite leaves a mob badly wounded, the mob leaves Stalker
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `woundShareByLevel` | `0.4, 0.5, 0.5` | Health share at or below which a pet's bite starts the blood trail, at levels 1, 2 and 3. |
+| `woundShareByLevel` | `0.5, 0.6, 0.75` | Health share at or below which a pet's bite starts the blood trail, at levels 1, 2 and 3. |
 | `trophyRollByLevel` | `0.33, 0.66, 1` | Chance a pet's kill rolls your trophies as a precise kill, at levels 1, 2 and 3. |
 
 ### Long Fetch
@@ -880,14 +908,14 @@ Passive: when your pet's bite leaves a mob badly wounded, the mob leaves Stalker
 <video aria-label="Third-person demonstration of Long Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/2-long-fetch.762e4d047c97-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Fetch](/adapt/31-skill-taming#fetch-tame-fetch).
 
 Passive: while you hold One Mind, when you kill a mob too far away for One Mind's fetch, such as with a bow, your idle wolves run out to its drops and bring them back to your feet.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `16, 24, 32` | Farthest kill whose drops are fetched at levels 1, 2 and 3, in blocks. |
+| `reachByLevel` | `24, 36, 48` | Farthest kill whose drops are fetched at levels 1, 2 and 3, in blocks. |
 | `fetchRange` | `9` | Distance within which Fetch already brings drops, so these are left to it, in blocks. |
 | `maxWolves` | `3` | Most wolves sent for one kill. |
 | `walkSpeed` | `1.3` | Walking speed of a fetching wolf. |
@@ -923,7 +951,7 @@ Taming leading Kinetics makes the **Kinetic Packmaster**. [Swap lead to Kinetics
 <video aria-label="Third-person demonstration of Bouncing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/1-bouncing-pack.7804a01251fb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Rubber Soul](/adapt/23-skill-kinetics#rubber-soul-kinetics-rubber-soul).
 
 Passive: while you hold Featherweight, your pets take less fall damage and bounce when they land. A pet that bites while dropping from a few blocks up hits harder, like a small mace smash. It needs the bounciness attribute and is left out on server versions without it.
 
@@ -943,14 +971,14 @@ Passive: while you hold Featherweight, your pets take less fall damage and bounc
 <video aria-label="Third-person demonstration of Catapult Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/2-catapult-recall.d0c03f12a7e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Windburst](/adapt/23-skill-kinetics#windburst-kinetics-windburst).
 
 Sneak and right-click with the Beastmaster's Whistle to recall your nearest pet within range (One Mind's recall). The pet lands beside you with a gust that throws hostile mobs near you away. Works only while you hold Comet.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `16, 24, 32` | Farthest pet the recall brings back at levels 1, 2 and 3, in blocks. |
+| `reachByLevel` | `24, 36, 48` | Farthest pet the recall brings back at levels 1, 2 and 3, in blocks. |
 | `landedWithin` | `4` | Distance in blocks within which the recalled pet counts as already beside you. |
 | `burstRadius` | `4` | Radius of the landing Windburst, in blocks. |
 | `burstStrength` | `1.1` | Outward push of the Windburst. |
@@ -964,16 +992,15 @@ Sneak and right-click with the Beastmaster's Whistle to recall your nearest pet 
 <video aria-label="Third-person demonstration of Lunging Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/3-lunging-guard.5be747ce8272-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Lunge Conductor](/adapt/23-skill-kinetics#lunge-conductor-kinetics-lunge-conductor).
 
 Passive: while you hold Blood Bond, a shot that no pet leapt in front of gets a second roll at Blood Bond's intercept chance, and this time a pet from farther away can dash in and take it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraReachByLevel` | `2, 3, 4` | Blocks added to Guardian Instinct's reach at levels 1, 2 and 3. |
+| `extraReachByLevel` | `3, 5, 8` | Blocks added to Guardian Instinct's reach at levels 1, 2 and 3. |
 | `dashStrength` | `1.4` | Strength of the pet's dash toward you. |
-| `gapMillis` | `1000` | Time between two far intercepts, in milliseconds. |
 
 ## Nether {#nether .pt-4 .pt-md-0}
 
@@ -987,14 +1014,14 @@ Taming leading Nether makes the **Infernal Packmaster**. [Swap lead to Nether](/
 <video aria-label="First-person demonstration of Hoglin Tamer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-nether/1-hoglin-tamer.2ad7ff14fd22-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Wild Empathy](/adapt/31-skill-taming#wild-empathy-tame-wild-empathy).
 
 Right-click a hoglin with crimson fungus to try to bond it, using one fungus per try. A bonded hoglin follows you, never attacks you or your pets, and fights mobs that hurt you or that you hit. Like any hoglin, it turns into a zoglin outside the Nether.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.2, 0.35, 0.5` | Chance one fungus bonds the hoglin at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.45, 0.7, 1` | Chance one fungus bonds the hoglin at levels 1, 2 and 3. |
 | `maxByLevel` | `1, 2, 3` | Most bonded hoglins near you at levels 1, 2 and 3. |
 | `countRadius` | `64` | Radius in which your bonded hoglins are counted, in blocks. |
 | `followRadius` | `32` | Radius around you in which bonded creatures follow, in blocks. |
@@ -1008,18 +1035,20 @@ Right-click a hoglin with crimson fungus to try to bond it, using one fungus per
 <video aria-label="Third-person demonstration of Lava Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-nether/2-lava-fetch.8b42e24316bd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Fetch](/adapt/31-skill-taming#fetch-tame-fetch) and [Fire Resistance](/adapt/24-skill-nether#fire-resistance-nether-fire-resist).
 
-Passive: while you hold One Mind and Hellwalker, an idle wolf of yours wades into lava near you, with Fire Resistance, for an item still floating there, such as netherite gear, and brings it back to your feet. A wolf also sets off the moment an item near you starts to burn.
+Wolves can cross lava to rescue burning drops. Stand a wolf up empty-handed to search immediately. Fire protection on a drop lasts only during the rescue.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `4, 6, 8` | Reach of the fetch at levels 1, 2 and 3, in blocks. |
+| `reachByLevel` | `12, 20, 32` | Horizontal reach of the fetch at levels 1, 2 and 3, in blocks. |
+| `verticalReach` | `3` | How far above or below your feet a burning drop may be, in blocks. |
+| `wadeHeight` | `2` | How far above or below the drop a wolf may stand to be sent, in blocks. |
 | `wolfRadius` | `16` | Radius around you searched for idle wolves, in blocks. |
 | `maxWolves` | `2` | Most wolves sent each second. |
 | `walkSpeed` | `1.3` | Walking speed of a fetching wolf. |
-| `tripMillis` | `20000` | Longest one trip may take before it is given up, in milliseconds. |
+| `tripMillis` | `30000` | Longest one trip may take before it is given up, in milliseconds. |
 
 ### Pack Harvest
 
@@ -1057,7 +1086,7 @@ Passive: while you hold Alpha, a pet of yours hit while standing on stone, deeps
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healMultiplierByLevel` | `1.5, 1.75, 2` | Multiplier on Tame Regeneration's heal while a pet stands on stone, at levels 1, 2 and 3. |
+| `healMultiplierByLevel` | `1.75, 2, 2.5` | Multiplier on Tame Regeneration's heal while a pet stands on stone, at levels 1, 2 and 3. |
 | `healGapMillis` | `6000` | Time between two extra heals of the same pet, in milliseconds, matching Tame Regeneration. |
 | `resistanceLevel` | `3` | Ability level from which deep pets have Resistance I. |
 | `resistanceBelowY` | `40` | Height below which pets have Resistance I. |
@@ -1077,7 +1106,7 @@ Passive: for a few seconds after you break a block with a pickaxe, a creeper com
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `8, 12, 16` | How close a creeper comes before the warning, at levels 1, 2 and 3, in blocks. |
+| `radiusByLevel` | `12, 18, 24` | How close a creeper comes before the warning, at levels 1, 2 and 3, in blocks. |
 | `miningMillis` | `10000` | How long after breaking a block with a pickaxe you count as mining, in milliseconds. |
 | `wolfRadius` | `16` | Farthest the warning wolf can be from you, in blocks. |
 | `rewarnMillis` | `10000` | Time before the same creeper is warned about again, in milliseconds. |
@@ -1090,14 +1119,14 @@ Passive: for a few seconds after you break a block with a pickaxe, a creeper com
 <video aria-label="Third-person demonstration of Den Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-pickaxe/3-den-strength.2e2d13021ccf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Stone Skin](/adapt/25-skill-pickaxes#stone-skin-pickaxe-stone-skin).
 
 Passive: when one of your pets kills a mob deep underground, you gain a stack, and every few stacks raise your Resistance by a level, up to a cap. The stacks fade a few seconds after the last such kill. Works only while you hold Eternal Pick.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `maxStacksByLevel` | `2, 3, 4` | Most Stone Skin stacks pet kills build at levels 1, 2 and 3. |
+| `maxStacksByLevel` | `3, 4, 5` | Most Stone Skin stacks pet kills build at levels 1, 2 and 3. |
 | `stacksPerTier` | `2` | Stacks that make one Resistance tier. |
 | `stackMillis` | `8000` | How long stacks last without another pet kill, in milliseconds. |
 | `effectTicks` | `100` | Ticks the Resistance lasts after each pet kill. |
@@ -1118,17 +1147,25 @@ Taming leading Ranged makes the **Far-Sighted Packmaster**. [Swap lead to Ranged
 
 First slot. No cooldown.
 
-Passive: your llamas near you spit at any mob or player you hit with a projectile, and at any mob that hurts you. While you hold Hunter's Web, the spit slows its target, and from level 3 it also lifts it with Levitation.
+Your llamas within 32 blocks come to your side when you fight and spit at whatever you shoot or whatever hurts you. The spit slows, harder with Pinning Shot, and floats with Floaters at level 3.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `spitMillisByLevel` | `4000, 3000, 2000` | Time between two spits of one llama at levels 1, 2 and 3, in milliseconds. |
-| `radius` | `16` | Radius around you in which your llamas spit, in blocks. |
+| `spitMillisByLevel` | `3000, 2000, 1250` | Time between two spits of one llama at levels 1, 2 and 3, in milliseconds. |
+| `spitRange` | `16` | Radius around you in which your llamas spit, in blocks. |
+| `rallyRadius` | `32` | Radius around you from which your unleashed llamas walk over when you fight, in blocks. |
+| `rallyStartDistance` | `6` | How far from you a llama must be before it walks over, in blocks. |
+| `rallyMillis` | `10000` | Shortest time between two walks of one llama, in milliseconds. |
+| `rallySpeed` | `1.2` | Walking speed of a llama coming to you. |
+| `baseSlowTicks` | `20` | Ticks of Slowness the spit gives without Pinning Shot. |
+| `baseSlowAmplifier` | `0` | Amplifier of the spit's Slowness without Pinning Shot, 0 for Slowness I. |
 | `pinTicks` | `40` | Ticks of Slowness the spit's Pinning Shot gives. |
 | `pinAmplifier` | `1` | Amplifier of the spit's Slowness, 0 for Slowness I. |
 | `floatTicks` | `30` | Ticks of Levitation the spit's Floaters gives. |
 | `floatersLevel` | `3` | Ability level from which the spit carries Floaters. |
+| `spitSpeed` | `1.5` | Launch speed of a llama's spit bolt, in blocks per tick. |
+| `spitGravity` | `0.06` | Downward pull on a llama's spit bolt each tick. |
 
 ### Arrow Hounds
 
@@ -1137,9 +1174,9 @@ Passive: your llamas near you spit at any mob or player you hit with a projectil
 <video aria-label="Third-person demonstration of Arrow Hounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds.9462da89da94-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Fetch](/adapt/31-skill-taming#fetch-tame-fetch).
 
-Passive: while you hold One Mind, your idle wolves fetch arrows you shot that are stuck in blocks near you and put them back in your inventory. Arrows you could not pick up anyway, such as Infinity arrows, are left.
+Idle wolves retrieve missed arrows. Stand a wolf up empty-handed to send it for your arrow immediately.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1163,7 +1200,7 @@ Passive: each mob one of your pets kills charges your next arrows, and each char
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `arrowsByLevel` | `1, 2, 3` | Arrows charged by one pet kill at levels 1, 2 and 3; a new kill refills, it does not add. |
+| `arrowsByLevel` | `2, 4, 6` | Arrows charged by one pet kill at levels 1, 2 and 3; a new kill refills, it does not add. |
 
 ## Rift {#rift .pt-4 .pt-md-0}
 
@@ -1178,7 +1215,7 @@ Taming leading Rift makes the **Rifted Packmaster**. [Swap lead to Rift](/adapt/
 <video aria-label="Third-person demonstration of Blinking Pets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/1-blinking-pets.85f2fa066cf2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Rift Blink](/adapt/27-skill-rift#rift-blink-rift-blink).
 
 Passive: while you hold Phase Step, a pet of yours that is far from the mob it is chasing, or lagging behind you, teleports a short way toward it and arrives with Resistance for a moment. Sitting pets stay put.
 
@@ -1186,7 +1223,7 @@ Passive: while you hold Phase Step, a pet of yours that is far from the mob it i
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `blinkByLevel` | `6, 8, 10` | Longest blink at levels 1, 2 and 3, in blocks. |
-| `petGapMillisByLevel` | `10000, 7000, 5000` | Time between two blinks of the same pet at levels 1, 2 and 3, in milliseconds. |
+| `petGapMillisByLevel` | `6500, 4500, 3000` | Time between two blinks of the same pet at levels 1, 2 and 3, in milliseconds. |
 | `targetGap` | `6` | Distance from its target past which a pet blinks toward it, in blocks. |
 | `lagGap` | `8` | Distance from you past which a pet blinks after you, in blocks. Keep it under 12, where the game already teleports a following pet to you. |
 | `stopShort` | `2` | Blocks a blink stops short of its goal. |
@@ -1200,9 +1237,9 @@ Passive: while you hold Phase Step, a pet of yours that is far from the mob it i
 <video aria-label="Third-person demonstration of Void Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/2-void-fetch.f023ef1a27a1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Fetch](/adapt/31-skill-taming#fetch-tame-fetch) and [Void Magnet](/adapt/27-skill-rift#void-magnet-rift-void-magnet).
 
-Passive: while you hold One Mind and Pocket Realm, your idle wolves fetch items lying near you and put them straight into your ender chest, up to a number of items each minute. What does not fit is dropped beside you.
+Wolves carry nearby drops into your ender chest. Stand a wolf up empty-handed to send it out immediately.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1265,14 +1302,14 @@ Passive: a horse, donkey, mule or camel you own swims where you look while you r
 <video aria-label="First-person demonstration of Tide Empathy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/2-tide-empathy.7696a9d5cd03-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Wild Empathy](/adapt/31-skill-taming#wild-empathy-tame-wild-empathy).
 
 Right-click an axolotl with a bucket of tropical fish, or a turtle with seagrass, to try to bond it. Each try uses the fish (you keep a water bucket) or one seagrass. A bonded axolotl or turtle follows you around.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.3, 0.5, 0.7` | Chance one feeding bonds the creature at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.45, 0.7, 1` | Chance one feeding bonds the creature at levels 1, 2 and 3. |
 | `followRadius` | `32` | Radius around you in which bonded creatures follow, in blocks. |
 | `followGap` | `6` | Distance from you past which a bonded creature walks back, in blocks. |
 | `followSpeed` | `1.2` | Walking speed of a following creature. |
@@ -1286,12 +1323,13 @@ Right-click an axolotl with a bucket of tropical fish, or a turtle with seagrass
 
 Third slot. No cooldown.
 
-Passive: when one of your pets kills a mob while the pet or the mob is in water, you gain Dolphin's Grace and Conduit Power for a few seconds.
+A pet kill in water gives you Dolphin's Grace and Conduit Power. Your nearby pets gain Water Breathing and Speed II.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `ticksByLevel` | `100, 160, 240` | Duration of both effects at levels 1, 2 and 3, in ticks. |
+| `packRadius` | `16` | Range in blocks for the pack's breathing and speed effects. |
 
 ## Stealth {#stealth .pt-4 .pt-md-0}
 
@@ -1330,7 +1368,7 @@ Passive: while you hold Death Mark, your pet's first bite on a pillager, vindica
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.5, 0.75, 1` | Chance the first bite steals, at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.75, 0.9, 1` | Chance the first bite steals, at levels 1, 2 and 3. |
 | `lootQuality` | `1` | Loot quality of the steal, as Cutpurse rolls it. |
 | `walkSpeed` | `1.3` | Walking speed of a fetching wolf. |
 | `tripMillis` | `20000` | Longest one trip may take before it is given up, in milliseconds. |
@@ -1342,7 +1380,7 @@ Passive: while you hold Death Mark, your pet's first bite on a pillager, vindica
 <video aria-label="Third-person demonstration of Covering Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/3-covering-smoke.ac5aecf93e02-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
+Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3. Requires [Smoke Pellet](/adapt/29-skill-stealth#smoke-pellet-stealth-smoke-pellet).
 
 Passive: while you hold Phantom Decoy, when a pet leaps in front of a shot for you through Blood Bond, it bursts into smoke. You turn invisible for a few seconds, and mobs hunting you nearby lose track of you.
 
@@ -1372,7 +1410,7 @@ Passive: your pets' bites slow a target that is running away. While you hold Due
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `strengthByLevel` | `0.5, 0.75, 1` | Share of your Swords strength the bites carry at levels 1, 2 and 3. |
+| `strengthByLevel` | `0.7, 0.85, 1` | Share of your Swords strength the bites carry at levels 1, 2 and 3. |
 | `hamstringTicks` | `60` | Slowness ticks a bite gives a fleeing target at the full share. |
 | `hamstringAmplifier` | `1` | Amplifier of the bite's Slowness, 0 for Slowness I. |
 | `fleeSpeed` | `0.18` | Horizontal speed in blocks per tick from which a target counts as fleeing. |
@@ -1393,7 +1431,7 @@ Passive: while you have Tempest Flow stacks (built by your sword hits), each bit
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `8, 10, 12` | Radius around you in which pets share your flow at levels 1, 2 and 3, in blocks. |
+| `radiusByLevel` | `12, 18, 24` | Radius around you in which pets share your flow at levels 1, 2 and 3, in blocks. |
 | `stackShareByLevel` | `0.5, 0.75, 1` | Share of your stacks the pets get at levels 1, 2 and 3. |
 | `bonusPerStack` | `0.06` | Extra bite damage per shared stack. 0.06 is 6%. |
 
@@ -1404,15 +1442,17 @@ Passive: while you have Tempest Flow stacks (built by your sword hits), each bit
 <video aria-label="Third-person demonstration of Whetted Fangs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/3-whetted-fangs.a40878fb4dba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Whetstone Ritual](/adapt/30-skill-swords#whetstone-ritual-sword-whetstone-ritual).
 
-Sneak and right-click a grindstone while holding a bone to sharpen every pet of yours nearby, so their bites deal extra damage for several minutes. Each sharpening costs experience levels.
+Sharpen the bites of nearby pets for ten minutes with a placed or carried grindstone. Higher ranks cost fewer levels.
+
+How to use: Sneak and use a bone on a grindstone or in the air with a grindstone in your pack.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `damageByLevel` | `1, 2, 3` | Bite damage added at levels 1, 2 and 3. |
-| `levelCostByLevel` | `3, 4, 5` | Experience levels the sharpening costs at levels 1, 2 and 3. |
+| `levelCostByLevel` | `3, 2, 1` | Experience levels the sharpening costs at levels 1, 2 and 3. |
 | `sharpTicks` | `12000` | How long the sharpening lasts, in ticks. |
 | `radius` | `24` | Radius around you in which pets are sharpened, in blocks. |
 
@@ -1446,7 +1486,7 @@ Passive: when one of your pets kills a mob, the body bursts in Plague Nova's blo
 <video aria-label="Third-person demonstration of Bone Collar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/2-bone-collar.ea97555251e5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Skeletal Servant](/adapt/32-skill-tragoul#skeletal-servant-tragoul-skeletal-servant).
 
 Passive: while you hold Blood Bond, when one of your pets dies anyway (its Blood Bond save was still on cooldown), a skeletal servant rises where it fell and fights for you for a while. Each pet can rise at most once every several minutes.
 
@@ -1463,15 +1503,16 @@ Passive: while you hold Blood Bond, when one of your pets dies anyway (its Blood
 <video aria-label="Third-person demonstration of Frailty Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/3-frailty-bite.ba992aaaa022-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Curse of Frailty](/adapt/32-skill-tragoul#curse-of-frailty-tragoul-curse-of-frailty).
 
-Passive: each bite from your pets gives the target Weakness for a few seconds. From level 3 the bite also gives Slowness.
+Your pets weaken what they bite. Biting a weakened hostile mob heals the pet. At level 3 bites also slow the target.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `weaknessTicksByLevel` | `40, 60, 80` | Weakness ticks a bite gives at levels 1, 2 and 3. |
 | `slownessLevel` | `3` | Ability level from which bites also give Slowness. |
+| `healByLevel` | `1, 2, 4` | Health regained by a pet biting an already weakened hostile mob. |
 
 ## Unarmed {#unarmed .pt-4 .pt-md-0}
 
@@ -1486,14 +1527,14 @@ Taming leading Unarmed makes the **Iron-Fisted Packmaster**. [Swap lead to Unarm
 <video aria-label="Third-person demonstration of Brawling Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/1-brawling-pack.44ea5330b045-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Disarm](/adapt/33-skill-unarmed#disarm-unarmed-disarm).
 
 Passive: while you hold Unbroken Combo, your pets' bites may knock the held item out of a mob's hand; it drops only at that slot's own death drop chance. From level 2 each bite also slows the target, building up to a stronger Slowness, and from level 3 each pet's repeated bites on one target deal more damage with every bite.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `disarmChanceByLevel` | `0.05, 0.075, 0.1` | Chance a bite knocks a mob's held item away at levels 1, 2 and 3. |
+| `disarmChanceByLevel` | `0.1, 0.15, 0.2` | Chance a bite knocks a mob's held item away at levels 1, 2 and 3. |
 | `disarmPickupDelayTicks` | `60` | Ticks before a disarmed mob can pick its item up again. |
 | `pressureLevel` | `2` | Ability level from which bites press a Pressure Point. |
 | `pressureMaxAmplifier` | `1` | Highest Slowness amplifier pressure points stack to. |
@@ -1517,7 +1558,7 @@ Passive: while you sneak and have absorption hearts, such as from Meditation, yo
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.5, 0.75, 1` | Share of your absorption your pets gain at levels 1, 2 and 3. |
+| `shareByLevel` | `0.75, 1, 1.25` | Share of your absorption your pets gain at levels 1, 2 and 3. |
 | `radius` | `8` | Radius around you in which pets share it, in blocks. |
 | `holdTicks` | `60` | Ticks each refresh of the pets' absorption lasts. |
 
@@ -1528,7 +1569,7 @@ Passive: while you sneak and have absorption hearts, such as from Meditation, yo
 <video aria-label="Third-person demonstration of Avenged Pet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/3-avenged-pet.7e32a1a91bae-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Sucker Punch](/adapt/33-skill-unarmed#sucker-punch-unarmed-sucker-punch).
 
 Passive: while you hold Titan Fists, when Blood Bond saves one of your pets from death, your next punch with an empty main hand within a few seconds deals extra damage.
 

@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Enchanting"
 description: "The abilities of every mutation Enchanting leads"
 published: true
-date: 2026-12-23T15:38:49.297Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,97 +19,82 @@ Enchanting leading Agility makes the **Fleet Runesmith**. [Swap lead to Agility]
 
 [← Previous](/adapt/mutation-abilities/discovery#unarmed "Iron-Fisted Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#architect "Stonewrought Runesmith")
 
-**Blur Ward**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Blur Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/3-blur-ward.189ad0239360-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blur Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/3-blur-ward.87da610b2627-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Windcut**
+### Windcut
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Windcut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/1-windcut.f52d61baf0b7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Windcut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/1-windcut.c1b797ee37c4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Updraft Edge**
+First slot. No cooldown.
+
+Your air dash carries your weapon: every creature you pass through takes its swing with all its enchantments. At the top level a dash kill readies another dash.
+
+How to use: Sprint-jump, then left-click the air with a weapon in your main hand.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `weaponShareByLevel` | `0.6, 0.8, 1` | Share of your attack damage each creature passed takes at levels 1, 2 and 3, before the weapon's damage enchantments. |
+| `maxTargetsByLevel` | `3, 4, 6` | Most creatures one dash strikes at levels 1, 2 and 3. |
+| `playerShare` | `0.5` | Share of the strike a player takes. |
+| `rearmAtLevel` | `3` | Lowest level at which killing a natural mob readies another dash, once per airtime. |
+| `hitRadius` | `1.2` | Blocks around the dash path a creature's body may be and still be struck. |
+| `sweepTicks` | `8` | Ticks after the dash starts that the path keeps striking. |
+| `pushSpeed` | `0.3` | Speed each struck creature is pushed along the dash, in blocks per tick. |
+| `pushLift` | `0.1` | Upward speed each struck creature is given. |
+
+### Updraft Edge
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Updraft Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/2-updraft-edge.99f2486831d3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Updraft Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/2-updraft-edge.d097bd986454-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Sprinter's Offer
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Sprinter's Offer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/1-sprinters-offer.ce6f2e7c1a61-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: enchanting boots or leggings at an enchanting table may stamp them with a landing mark. Whoever wears a stamped piece takes less fall damage from then on, even a player without this ability. A piece is stamped only once.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stampChanceByLevel` | `0.333, 0.5, 1` | Chance an enchant on boots or leggings stamps them, at levels 1, 2 and 3. |
-| `fallCutByLevel` | `0.15, 0.25, 0.35` | Share of fall damage a stamped piece takes, by the level it was stamped at. |
-
-### Grindstone Spring
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Grindstone Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/2-grindstone-spring.5d3cdae759f1-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Second slot. No cooldown.
 
-Use a grindstone to remove the enchantments from boots and store them as air dashes, one per enchantment level removed. While in the air, sneak and left-click to dash forward where you look, using one dash. Stored dashes fade after a while.
+Hits you land in the air carry more of your weapon's enchantments, and every airborne kill gives back a mid-air charge.
+
+How to use: Hit and kill creatures while airborne.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `maximumChargesByLevel` | `2, 4, 6` | Most dashes banked at once at levels 1, 2 and 3. |
-| `fadeMillisByLevel` | `600000, 900000, 1200000` | Milliseconds banked dashes last at levels 1, 2 and 3. |
-| `dashSpeed` | `1.2` | Horizontal speed of a banked dash. |
-| `dashLift` | `0.25` | Upward speed of a banked dash. |
+| `airborneBonusByLevel` | `0.5, 0.75, 1` | Extra share of the weapon's Sharpness, Smite, Bane or Impaling bonus an airborne hit adds at levels 1, 2 and 3. |
+| `playerFactor` | `0.5` | Share of the airborne bonus a player takes. |
+| `refundSpacingMillis` | `400` | Fewest milliseconds between two refunds. |
+| `chargesPerKillByLevel` | `1, 2, 2` | Mid-air charges an airborne kill gives back at levels 1, 2 and 3; from level 2 the second one is the dash's. |
+| `airborneTicks` | `6` | Ticks your feet must be off the ground before a hit counts as airborne. |
 
-### Lightfoot Blessing
+### Blur Ward
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lightfoot Blessing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/3-lightfoot-blessing.502de56b76cd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blur Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/3-blur-ward.189ad0239360-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blur Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/3-blur-ward.87da610b2627-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: each enchant you make at an enchanting table gives you Jump Boost and cuts your fall damage for a while. Cheap offers with a small level requirement do not count.
+While you sprint, slide or fly, your armor's Protection gives a chance to dodge melee hits outright.
+
+How to use: Keep moving: sprint, slide or stay airborne.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `minimumCost` | `3` | Fewest levels an enchant must cost to bless you. |
-| `durationMillisByLevel` | `30000, 45000, 60000` | Milliseconds the blessing lasts at levels 1, 2 and 3. |
-| `jumpAmplifierByLevel` | `0, 1, 1` | Jump Boost amplifier while blessed at levels 1, 2 and 3; 0 is Jump Boost I. |
-| `fallCutByLevel` | `0.3, 0.5, 0.7` | Share of fall damage taken away while blessed at levels 1, 2 and 3. |
+| `chancePerLevelByLevel` | `0.02, 0.025, 0.03` | Dodge chance per Protection level on your armor at levels 1, 2 and 3; Fire, Blast and Projectile Protection count too. |
+| `capByLevel` | `0.3, 0.4, 0.5` | Highest dodge chance against mobs at levels 1, 2 and 3. |
+| `playerFactor` | `0.5` | Share of the dodge chance that holds against players. |
+| `playerCapByLevel` | `0.15, 0.2, 0.25` | Highest dodge chance against players at levels 1, 2 and 3. |
+| `playerRepeatMillis` | `1000` | Milliseconds after dodging a player in which that player's next hits always land. |
+| `refundAtLevel` | `3` | Lowest level at which a dodge of a natural mob gives back a Skyrunner mid-air charge. |
+| `refundGateMillis` | `3000` | Fewest milliseconds between two charge refunds. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
 Enchanting leading Architect makes the **Stonewrought Runesmith**. [Swap lead to Architect](/adapt/mutation-abilities/architect#enchanting)
 
 [← Previous](/adapt/mutation-abilities/enchanting#agility "Fleet Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#axes "Cleaving Runesmith")
-
-**Wide Script**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Wide Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/2-wide-script.2d12d83de95a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wide Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/2-wide-script.856bd526f53e-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Silken Erasure**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Silken Erasure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/3-silken-erasure.35fc617d2787-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Warded Masonry
 
@@ -120,46 +105,65 @@ Enchanting leading Architect makes the **Stonewrought Runesmith**. [Swap lead to
 
 First slot. No cooldown.
 
-Pick up a book with Blast Protection or Unbreaking and click it onto a stack of blocks to ward it, using up the book. Blocks you place from a Blast Protection stack survive explosions, and anyone but you who starts mining an Unbreaking block gets Mining Fatigue for a moment.
+Blocks your Architect tools place are warded against creepers, ghasts, withers, fire and endermen; player TNT still breaks them. Costs a level per block count, and the oldest ward lapses past the cap.
+
+How to use: Build with the Builder's Wand, Chalk Line or Mason's Template (at the top level, any block you place).
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksPerBookByLevel` | `16, 32, 64` | Blocks one book wards at levels 1, 2 and 3. |
-| `fatigueTicks` | `60` | Ticks of Mining Fatigue an Unbreaking ward gives anyone else who starts mining it. |
-| `fatigueAmplifier` | `0` | Mining Fatigue amplifier an Unbreaking ward gives; 0 is Mining Fatigue I, about three times slower. |
+| `capByLevel` | `4096, 8192, 16384` | Most warded blocks per player at levels 1, 2 and 3; past it the oldest ward lapses first. |
+| `blocksPerLevelByLevel` | `256, 192, 128` | Blocks one experience level of cost wards at levels 1, 2 and 3. |
+| `handPlacedAtLevel` | `3` | Ability level from which blocks you place by hand are warded too. |
+| `wardsResistPlayerExplosives` | `false` | Whether wards also hold against player-lit TNT, TNT minecarts, end crystals, beds and respawn anchors. |
+| `mobExplosionTypes` | `"creeper", "wither", "wither_skull", "fireball"` | Entity types whose explosions never break a ward; a fireball only counts when no player shot it. |
+| `mobChangerTypes` | `"enderman", "wither"` | Entity types that cannot lift or smash a warded block. |
+| `flashCap` | `6` | Most warded blocks that flash glyphs in one blast. |
+| `shimmerRadiusCap` | `8` | Widest the placement shimmer spreads, in blocks. |
+| `shimmerCountCap` | `12` | Most glints one placement shimmer draws. |
 
-### Builder's Echo
+### Wide Script
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Builder's Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/2-builders-echo.20c14bfddfb0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wide Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/2-wide-script.2d12d83de95a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wide Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/2-wide-script.856bd526f53e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: while an enchanted book is in your off hand, every few blocks you place add a little charge to it. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
+Efficiency on your Chalk Wand widens your builder's wand faces and speeds up your chalk fills, to larger sizes at higher levels.
+
+How to use: Apply an Efficiency book to your Chalk Wand.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksPerChargeByLevel` | `8, 6, 4` | Blocks laid for one charge at levels 1, 2 and 3. |
-| `echoPerCharge` | `5` | Echo of Knowledge points in one charge; 120 points raise one enchantment a level. |
+| `blocksPerSidePerTwoLevels` | `2` | Blocks added to each side of a wand face for every two Efficiency levels; any Efficiency counts as one step. |
+| `faceCapByLevel` | `9, 11, 13` | Widest a wand face grows at levels 1, 2 and 3, in blocks across. |
+| `fillStepCapByLevel` | `1, 2, 3` | Most Efficiency steps that count toward a chalk fill's block limit at levels 1, 2 and 3. |
+| `fillSpeedByLevel` | `1.5, 2, 3` | Blocks per tick multiplier on chalk fills at levels 1, 2 and 3. |
+| `fillLimitPerStep` | `0.5` | Share added to a chalk fill's block limit for each width step the face cap allows. |
+| `scanMillis` | `250` | How long a read of the Efficiency on the player's Chalk Wands is reused, in milliseconds. |
 
-### Swift Lift
+### Silken Erasure
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Swift Lift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/3-swift-lift.afb017a50f4d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Silken Erasure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/3-silken-erasure.35fc617d2787-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Right-click an Elevator block while holding an enchanted book to use up the book. Efficiency links the elevator to another one farther above or below than it normally reaches, and Feather Falling removes the fall damage after you ride it down.
+Your Chalk Wand erases natural terrain at the speed of your Silk Touch tool, a column or a 3x3 face at once, into your inventory as Silk Touch drops. Ores and blocks harder than deepslate are never erased. Each block costs the tool 1 durability, and Wrecking Hand can undo it.
+
+How to use: Break a natural block with the Chalk Wand while a Silk Touch tool is on your hotbar. Sneak to set a chalk point on it instead.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeBonusByLevel` | `4, 8, 12` | Extra blocks an Efficiency book lets the elevator link across at levels 1, 2 and 3. |
-| `landingWindowMillis` | `3000` | Milliseconds after a trip down in which fall damage is taken away. |
+| `faceByLevel` | `1, 2, 9` | Blocks one break erases at levels 1, 2 and 3: one, a column of two, a 3x3 face. |
+| `hardnessCap` | `3` | Hardest block the wand erases; ores, containers and spawners are never erased. |
+| `maxBlocks` | `9` | Most blocks erased by one break. |
+| `speedTicks` | `100` | Ticks the wand's break speed lasts after you start on a block. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
@@ -167,92 +171,78 @@ Enchanting leading Axes makes the **Cleaving Runesmith**. [Swap lead to Axes](/a
 
 [← Previous](/adapt/mutation-abilities/enchanting#architect "Stonewrought Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#blocking "Shielded Runesmith")
 
-**Sunder Rune**
+### Sunder Rune
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sunder Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/1-sunder-rune.307b289bcf31-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sunder Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/1-sunder-rune.074ecc558dfb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Ring Count**
+First slot.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Ring Count" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/3-ring-count.6bfa6590f633-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ring Count" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/3-ring-count.21ef613102ef-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+An axe hit on a target at full shred detonates it: extra damage for every enchantment level on your axe, half of it to the creatures around, and the shred starts over.
 
-**Runic Hurl**
+How to use: Hit a creature at Sundering Cleave's full shred with an axe.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `perLevelDamageByLevel` | `1, 1.5, 2` | Damage per enchantment level on the axe at levels 1, 2 and 3. |
+| `splashShare` | `0.5` | Share of the detonation each creature around the target takes. |
+| `mobCap` | `30` | Most damage one detonation deals to a mob. |
+| `playerCap` | `8` | Most damage one detonation deals to a player; their armor reduces it further. |
+| `targetCooldownMillisByLevel` | `6000, 5000, 4000` | Milliseconds before the same target can detonate again for you, at levels 1, 2 and 3. |
+| `thrownSplashRadius` | `4` | Blocks around a thrown detonation that take the splash when Sundering Cleave cannot give its reach. |
+
+### Runic Hurl
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Runic Hurl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/2-runic-hurl.3e96de7c2daa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Runic Hurl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/2-runic-hurl.a548c90202e5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Heartwood Tome
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Heartwood Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/1-heartwood-tome.fc7f22ef0b62-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: each log you break while holding an enchanted book in your off hand adds charge to the book. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chargePerLogByLevel` | `2, 3, 4` | Charge each log adds to the off hand book at levels 1, 2 and 3; 120 charge raises one enchantment a level. |
-
-### Timber Reroll
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Timber Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/2-timber-reroll.3cbc25759507-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Second slot. No cooldown.
 
-Sneak and right-click an enchanting table to roll it new offers, paid with logs from your inventory. It steps in only when you cannot pay for the lapis reroll (Fate Weaver or Offer Reroll), and the table then waits a few seconds before the next reroll.
+Your thrown axe cuts through creatures on the way out, adds its enchantment bonus to every hit, fills their shred to full, and sets off Sunder Rune on anything already fully shredded.
+
+How to use: Left-click the air with an axe.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `costByLevel` | `16, 12, 8` | Items one reroll takes at levels 1, 2 and 3. |
-| `tableCooldownTicks` | `100` | Ticks the enchanting table waits after a reroll, shared with Offer Reroll. |
+| `piercesByLevel` | `3, 5, 8` | Creatures the outbound flight passes through before it stops, at levels 1, 2 and 3. |
+| `bonusFactorByLevel` | `1, 1.25, 1.5` | Share of the axe's Sharpness, Smite or Bane bonus each creature the throw hits takes on top, at levels 1, 2 and 3. |
+| `maxPlayers` | `3` | Most players one throw cuts with the bonus, the shred fill and the detonation. |
 
-### Chopping Block
+### Ring Count
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chopping Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/3-chopping-block.aa976bb86365-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ring Count" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/3-ring-count.6bfa6590f633-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ring Count" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-axes/3-ring-count.21ef613102ef-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Hold a book of two or more enchantments in your off hand and right-click a log with an axe to split single-enchantment books off it into your inventory. The original book always keeps at least one enchantment.
+Natural logs you fell with Timberfall are banked as grain. Each axe swing that hits a mob spends one grain and counts the axe's enchantments a level higher, two at level 3, with no durability lost.
+
+How to use: Fell trees, then fight with your axe.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `booksByLevel` | `1, 2, 3` | Single books split off per chop at levels 1, 2 and 3. |
+| `bankByLevel` | `64, 128, 192` | Most grain the bank holds at levels 1, 2 and 3. |
+| `deltaByLevel` | `1, 1, 2` | Enchantment levels a grain swing adds at levels 1, 2 and 3. |
+| `damageEnchantCap` | `7` | Highest Sharpness, Smite or Bane of Arthropods level a grain swing reaches. |
+| `fireAspectCap` | `4` | Highest Fire Aspect level a grain swing reaches. |
+| `knockbackCap` | `4` | Highest Knockback level a grain swing reaches. |
+| `lootingCap` | `5` | Highest Looting level a grain swing reaches. |
+| `maxTracked` | `256` | Most creatures waiting for raised Looting at once. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
 Enchanting leading Blocking makes the **Shielded Runesmith**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#enchanting)
 
 [← Previous](/adapt/mutation-abilities/enchanting#axes "Cleaving Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#brewing "Distilled Runesmith")
-
-**Spellguard**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Spellguard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/2-spellguard.df779149373f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spellguard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/2-spellguard.412fd4fa5b34-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Sigil Circle**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Sigil Circle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/3-sigil-circle.6843c456db91-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sigil Circle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/3-sigil-circle.8084dde74fc9-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Rune Shield
 
@@ -263,50 +253,80 @@ Enchanting leading Blocking makes the **Shielded Runesmith**. [Swap lead to Bloc
 
 First slot. No cooldown.
 
-Click a book with Protection, Thorns or Sharpness onto a shield to put those enchantments on it, using up the book (Thorns and Sharpness at higher levels). While the shield is raised, Protection cuts damage and Thorns hurts mobs that hit you. Sharpness adds to your melee hits while the shield is in your off hand.
+Your shield takes weapon and armor books. Its Sharpness strengthens your hits and your parries' reflected damage, Fire Aspect burns and Knockback shoves what you parry, and Thorns and Protection guard you.
+
+How to use: Apply books to your shield.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `levelCapByLevel` | `2, 3, 4` | Highest enchantment level a shield takes at levels 1, 2 and 3. |
-| `thornsLevel` | `2` | Level from which Thorns books apply. |
-| `sharpnessLevel` | `3` | Level from which Sharpness books apply. |
-| `protectionPerLevel` | `0.04` | Share of damage each Protection level cuts while the shield is raised. |
+| `maxLevelByLevel` | `3, 4, 5` | Highest enchantment level a shield takes at levels 1, 2 and 3. |
+| `reflectPerSharpnessByLevel` | `0.1, 0.15, 0.2` | Extra share of Mirror Guard's reflected melee damage per Sharpness level on the shield, at levels 1, 2 and 3. |
+| `fireTicksPerLevel` | `80` | Ticks a parried attacker burns for each Fire Aspect level. |
+| `shovePerLevel` | `1` | Blocks a parried attacker is shoved for each Knockback level. |
+| `speedPerBlock` | `0.4` | Velocity that moves a creature one block across the ground. |
+| `shoveLift` | `0.1` | Upward velocity added to a shove. |
+| `protectionPerLevel` | `0.04` | Share of damage each shield Protection level cuts from hits the shield does not cover. |
 | `maximumProtection` | `0.6` | Largest share of damage shield Protection can cut. |
-| `thornsPerLevel` | `1` | Damage each shield Thorns level deals back while raised. |
+| `thornsPerLevel` | `1` | Damage each shield Thorns level deals back to a mob whose hit the shield blocked. |
+| `frontArcAlignment` | `0` | Lowest alignment between your facing and an attacker for the shield to cover the hit; 0 is the half plane in front. |
 
-### Held Knowledge
+### Spellguard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Held Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/2-held-knowledge.0d9fcb917f7b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spellguard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/2-spellguard.df779149373f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spellguard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/2-spellguard.412fd4fa5b34-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: each hit that lands on you while you hold up a shield in your off hand and an enchanted book in your main hand charges the book. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
+Your raised enchanted shield blocks magic from the front: fangs, beams, harmful potions, wither skulls and at the top level a warden's sonic boom. Blocked magic charges the shield, and your next timed block or bash releases it.
+
+How to use: Raise an enchanted shield toward the caster.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `experiencePerBlockByLevel` | `2, 3, 4` | Experience each blocked hit counts as at levels 1, 2 and 3. |
-| `chargePerExperience` | `2` | Charge each point of that experience gives; 120 charge raises one enchantment a level. |
+| `levelOneSources` | `"evoker_fangs", "guardian", "elder_guardian", "shulker_bullet"` | Damage sources stopped from level 1: an entity type or a damage cause. |
+| `levelTwoSources` | `"wither_skull", "dragon_fireball", "dragon_breath"` | Damage sources also stopped from level 2. |
+| `levelThreeSources` | `"sonic_boom"` | Damage sources also stopped at level 3. |
+| `harmfulEffects` | `"instant_damage", "poison", "wither", "slowness", "weakness", "blindness", "nausea", "hunger", "mining_fatigue", "levitation", "darkness"` | Potion effects a ward keeps off you. |
+| `harmfulPotions` | `"harming", "strong_harming", "poison", "long_poison", "strong_poison", "slowness", "long_slowness", "strong_slowness", "weakness", "long_weakness", "turtle_master", "long_turtle_master", "strong_turtle_master"` | Base potions of a lingering cloud a ward treats as harmful. |
+| `maxCharges` | `3` | Most rune charges the shield holds. |
+| `chargeLifeMillis` | `30000` | Milliseconds a charge lasts. |
+| `chargeDamage` | `4` | Magic damage each charge deals in the burst. |
+| `perEnchantLevel` | `0.1` | Extra share of burst damage per enchantment level on the shield. |
+| `burstRadius` | `4` | Blocks the burst spreads from where the timed block or bash landed. |
+| `playerFactor` | `0.5` | Share of the burst a player takes. |
+| `playerCap` | `6` | Most burst damage a player takes. |
+| `frontArcAlignment` | `0` | Lowest alignment between your facing and the caster for the shield to cover a spell; 0 is the half plane in front. |
+| `wardMillis` | `250` | Milliseconds after a block in which harmful effects from that spell are refused. |
+| `cloudChargeGapMillis` | `1000` | Fewest milliseconds between two charges from one lingering cloud. |
 
-### Warding Tome
+### Sigil Circle
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Warding Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/3-warding-tome.b0b27cdc939d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sigil Circle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/3-sigil-circle.6843c456db91-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sigil Circle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/3-sigil-circle.8084dde74fc9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
+Third slot. No cooldown.
 
-Passive: while you sneak with an enchanted book in your off hand and no shield in your main hand, the book takes a share of the next hit from a mob or player. A book that stores Protection takes a larger share.
+While your shield is up, a rune circle cuts hits to your sides and back, more with Protection armor. Against players it cuts at most 30% and breaks after 4 hits.
+
+How to use: Raise your shield.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `baseReduction` | `0.5` | Share of the hit any raised book takes. |
-| `reductionPerProtection` | `0.1` | Extra share of the hit for each Protection level stored in the book. |
-| `maximumReduction` | `0.9` | Largest share of a hit the book can take. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `baseCutByLevel` | `0.2, 0.3, 0.4` | Share of a flank hit the circle cuts at levels 1, 2 and 3, before Protection. |
+| `perProtectionLevel` | `0.02` | Extra share cut for each Protection level on your worn armor. |
+| `capByLevel` | `0.5, 0.6, 0.7` | Largest share the circle and Rune Shield together cut from a flank hit by a mob, at levels 1, 2 and 3. |
+| `playerCap` | `0.3` | Largest share cut from a flank hit by a player. |
+| `playerHitsToBreak` | `4` | Player hits the circle absorbs before it breaks. |
+| `reformMillis` | `8000` | Milliseconds a broken circle needs before it reforms when the shield is lowered and raised. |
+| `hitMemoryMillis` | `10000` | Milliseconds without a player hit after which the circle forgets the hits it absorbed. |
+| `frontArcAlignment` | `0` | Lowest alignment between your facing and an attacker for the shield to cover the hit; 0 is the half plane in front. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
@@ -314,74 +334,80 @@ Enchanting leading Brewing makes the **Distilled Runesmith**. [Swap lead to Brew
 
 [← Previous](/adapt/mutation-abilities/enchanting#blocking "Shielded Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#chronos "Timeless Runesmith")
 
-**Coated Steel**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Coated Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/2-coated-steel.6fd7989f2ef2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Coated Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/2-coated-steel.3681cb389760-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Ascendant Draught**
+### Ascendant Draught
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ascendant Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/1-ascendant-draught.98b8111d1e4b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ascendant Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/1-ascendant-draught.9b5cd6bc9780-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Runed Splash**
+First slot. No cooldown.
+
+Brew an enchanted book into a draught only you can use. Drinking it raises that enchantment past its maximum on every item you carry for minutes. Looting and Fortune cannot be brewed.
+
+How to use: Brew an Awkward potion with an enchanted book, then drink it.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `extraLevelsByLevel` | `1, 1, 2` | Levels past the vanilla maximum a draught gives at levels 1, 2 and 3. |
+| `minutesByLevel` | `3, 5, 8` | Minutes a draught lasts at levels 1, 2 and 3. |
+| `distillerMultiplier` | `2` | Duration multiplier when you also hold Master Distiller. |
+| `longestMinutes` | `16` | Longest a draught lasts in minutes, after Master Distiller. |
+| `brewable` | `"minecraft:sharpness", "minecraft:smite", "minecraft:bane_of_arthropods", "minecraft:power", "minecraft:impaling", "minecraft:efficiency", "minecraft:unbreaking", "minecraft:protection", "minecraft:fire_protection", "minecraft:blast_protection", "minecraft:projectile_protection", "minecraft:feather_falling", "minecraft:density", "minecraft:breach"` | Enchantments a book can brew into a draught. Looting, Fortune and Luck of the Sea are left out on purpose. |
+| `brewingTicks` | `400` | Ticks a draught brews. |
+| `fuelCost` | `20` | Blaze fuel a draught brew uses; 20 is one blaze powder. |
+| `pulseMillis` | `1000` | Milliseconds between checks that put the draught's levels on newly held gear and end it on time. |
+
+### Coated Steel
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Coated Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/2-coated-steel.6fd7989f2ef2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Coated Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/2-coated-steel.3681cb389760-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown.
+
+Coat a weapon with a harmful potion to poison, slow or wither on every hit, or a piece of armor with a helpful one to keep it running while worn. Unbreaking makes coatings last longer. One armor coating runs at a time; instant potions cannot be coated.
+
+How to use: Left-click a potion onto a weapon or armor piece in your inventory.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `secondsPerHitByLevel` | `4, 6, 8` | Seconds a coated weapon's effects last on each hit at levels 1, 2 and 3. |
+| `hitsByLevel` | `40, 80, 150` | Hits a weapon coating lasts at levels 1, 2 and 3, before Unbreaking. |
+| `hitsPerUnbreaking` | `0.5` | Extra share of hits for each Unbreaking level on the weapon. |
+| `wornFactorByLevel` | `1, 1.5, 2` | Multiplier on the potion's duration for an armor coating at levels 1, 2 and 3. |
+| `wornPerUnbreaking` | `0.25` | Extra share of worn time for each Unbreaking level on the armor piece. |
+| `playerShare` | `0.5` | Share of the per-hit duration a player target gets. |
+| `pulseMillis` | `1000` | Milliseconds between armor coating pulses. |
+| `overlapTicks` | `40` | Extra ticks each armor pulse's effect lasts past the next pulse, so it never blinks off. |
+
+### Runed Splash
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Runed Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/3-runed-splash.b13dffc6ac6f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Runed Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/3-runed-splash.9db0971c5067-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Steeped Enchant
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Steeped Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/1-steeped-enchant.bac4885ccc82-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Enchant an item at an enchanting table with a potion in your off hand to soak the potion's effect into the item, leaving an empty bottle. While you hold or wear the item you have that effect at level one, until its total time of use runs out.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `useMillisByLevel` | `300000, 600000, 1200000` | Milliseconds of use the soaked effect lasts at levels 1, 2 and 3. |
-
-### Brewed Insight
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Brewed Insight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/2-brewed-insight.b2997b883b07-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: drinking a potion while holding an enchanted book in your other hand charges the book, more for potions with longer effects. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `secondsPerChargeByLevel` | `30, 20, 15` | Seconds of potion for one charge at levels 1, 2 and 3. |
-| `echoPerCharge` | `5` | Echo of Knowledge points in one charge; 120 points raise one enchantment a level. |
-
-### Witch Siphon
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Witch Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/3-witch-siphon.a33af036a7fd-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Third slot. No cooldown.
 
-Passive: a mob you kill while it has potion effects drops extra experience for each effect and may also drop a splash potion of one of them.
+Your harmful splash potions deal damage from the brew's own strength and carry the enchantments of the best weapon on your hotbar to every creature they dose.
+
+How to use: Throw a harmful splash or lingering potion.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `experiencePerEffect` | `3` | Bonus experience for each effect on the mob. |
-| `potionChanceByLevel` | `0.2, 0.3, 0.4` | Chance of a matching splash potion at levels 1, 2 and 3. |
-| `maximumPotionTicks` | `600` | Longest effect a dropped potion carries, in ticks. |
+| `perEffectLevelByLevel` | `2, 3, 4` | Magic damage per harmful effect level in the brew at levels 1, 2 and 3; an effect counts its amplifier plus one. |
+| `fireTicksPerLevel` | `60` | Ticks of fire per Fire Aspect level on the weapon. |
+| `maxTargets` | `12` | Most creatures one splash or cloud strikes. |
+| `playerShare` | `0.5` | Share of the damage a player takes. |
+| `playerCap` | `8` | Most damage one splash deals to a player. |
+| `lootingChance` | `0.5` | Chance each Looting level of the weapon adds a drop to a creature the splash killed. |
+| `lootWindowMillis` | `1000` | Milliseconds after a strike in which the creature's death still counts for Looting. |
+| `cloudMemoryMillis` | `60000` | Milliseconds a lingering cloud's struck list is kept. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
@@ -389,73 +415,74 @@ Enchanting leading Chronos makes the **Timeless Runesmith**. [Swap lead to Chron
 
 [← Previous](/adapt/mutation-abilities/enchanting#brewing "Distilled Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#crafting "Forged Runesmith")
 
-**Stasis Script**
+### Stasis Script
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stasis Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/1-stasis-script.812a12769056-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stasis Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/1-stasis-script.dda2524e9cdb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Replayed Runes**
+First slot. No cooldown. Requires [Frozen Moment](/adapt/upgrades/chronos#frozen-moment-upgraded-chronos-frozen-moment).
+
+Mobs held in your Frozen Moment field take damage every second from the best damage enchantment on your weapon, burn with its Fire Aspect, and are thrown out by its Knockback when the field ends.
+
+How to use: Throw a Frozen Moment shard with an enchanted weapon in hand or on your hotbar.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `perLevelDpsByLevel` | `0.4, 0.6, 0.8` | Damage per second for each level of the weapon's best damage enchantment, at levels 1, 2 and 3. |
+| `knockPerLevel` | `1` | Blocks a held mob is thrown per Knockback level when the field ends. |
+| `fireTicksPerLevel` | `80` | Burning kept on held mobs per Fire Aspect level, in ticks. |
+
+### Replayed Runes
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Replayed Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/2-replayed-runes.ed6b011f5793-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Replayed Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/2-replayed-runes.14628ba4df39-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Quickened Edge**
+Second slot. No cooldown. Requires [Second Chance](/adapt/upgrades/chronos#second-chance-upgraded-chronos-second-chance).
+
+After a rewind your hits deal double their enchantment bonus for a few seconds, the first one replays the hits you took back, and each kill shortens Second Chance's cooldown.
+
+How to use: Rewind with Second Chance, then fight.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillisByLevel` | `6000, 8000, 10000` | How long the window after a rewind lasts at levels 1, 2 and 3, in milliseconds. |
+| `replayCapByLevel` | `20, 30, 40` | Most replayed enchantment damage the first hit adds against mobs at levels 1, 2 and 3. |
+| `refundMillisByLevel` | `10000, 15000, 20000` | Second Chance cooldown each natural mob kill in the window takes off at levels 1, 2 and 3, in milliseconds. |
+| `maxRefundShare` | `0.5` | Most of the Second Chance cooldown one window can take off, as a share. |
+| `factor` | `2` | How many times the enchantment bonus counts on mobs in the window. |
+| `playerFactor` | `1.5` | How many times the enchantment bonus counts on players in the window. |
+| `playerReplayCap` | `10` | Most replayed enchantment damage the first hit adds against a player. |
+| `keepMillis` | `6000` | How far back hits are remembered for a replay, in milliseconds. |
+| `maxHits` | `64` | Most hits remembered per player. |
+
+### Quickened Edge
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quickened Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/3-quickened-edge.d36fc2ef26c4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Aged Tomes
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Aged Tomes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/1-aged-tomes.26152e9bfb15-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: every so often, each enchanted book in your inventory gains a little charge. When a book's charge fills, one of its enchantments rises a level, up to the vanilla maximum.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `ageMillisByLevel` | `900000, 720000, 600000` | Milliseconds between agings at levels 1, 2 and 3. |
-| `chargeShareByLevel` | `0.05, 0.08, 0.1` | Share of one enchantment level each aging adds at levels 1, 2 and 3. |
-
-### Fate Glimpse
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Fate Glimpse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/2-fate-glimpse.dfd7400d3347-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Sneak and right-click an enchanting table with a chrono bottle (Time in a Bottle) in your off hand to roll it new offers, paid with time stored in the bottle. It steps in when the lapis reroll does not go through, even while that reroll is cooling down.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `secondsPerLookByLevel` | `30, 20, 10` | Bottled seconds one reroll costs at levels 1, 2 and 3. |
-| `tableCooldownTicks` | `20` | Ticks the enchanting table waits after a reroll, shared with Offer Reroll. |
-
-### Spent Hours
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Spent Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/3-spent-hours.49c7e732bcd0-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Third slot. No cooldown.
 
-Passive: each enchant you make at an enchanting table adds stored time to the first chrono bottle (Time in a Bottle) in your inventory, up to a cap.
+In a fight, every enchantment level on your melee weapon makes its swing recharge faster, up to 40%. Against players, at most 15%.
+
+How to use: Fight with an enchanted melee weapon.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `secondsByLevel` | `10, 20, 30` | Seconds poured in per enchant at levels 1, 2 and 3. |
-| `maximumSeconds` | `3600` | Most seconds a bottle can hold through this ability. |
+| `cutPerLevelByLevel` | `0.02, 0.025, 0.03` | Recharge cut per non-curse enchantment level at levels 1, 2 and 3, as a share. |
+| `capByLevel` | `0.2, 0.3, 0.4` | Largest recharge cut at levels 1, 2 and 3, as a share. |
+| `pvpCap` | `0.15` | Largest recharge cut while a player is in the fight, as a share. |
+| `combatMillis` | `5000` | How long after the last hit dealt or taken the fight lasts, in milliseconds. |
+| `refreshMillis` | `500` | How often the cut is checked while it runs, in milliseconds. |
+| `glintGapMillis` | `1000` | Shortest time between two recharge glints, in milliseconds. |
+| `glintTicks` | `6` | How long the pack tier's dial mark shows, in ticks. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
@@ -492,7 +519,7 @@ Passive: when you enchant gear that has a masterwork bonus (rolled by Grand Arti
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `powerByLevel` | `2, 4, 6` | Bookshelf power added at levels 1, 2 and 3. |
+| `powerByLevel` | `4, 8, 12` | Bookshelf power added at levels 1, 2 and 3. |
 
 ### Donor Salvage
 
@@ -507,7 +534,7 @@ Sneak while using Arcane Hand to move the last enchantment off a piece of gear (
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `returnByLevel` | `0.25, 0.4, 0.5` | Share of the main ingredient returned at levels 1, 2 and 3. |
+| `returnByLevel` | `0.4, 0.55, 0.75` | Share of the main ingredient returned at levels 1, 2 and 3. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
 
@@ -523,13 +550,13 @@ Enchanting leading Discovery makes the **Wayfaring Runesmith**. [Swap lead to Di
 
 First slot. No cooldown.
 
-Passive: an enchanting table near an ancient city, bastion remnant, igloo or stronghold may turn some offers into that structure's treasure enchantment at level one, Swift Sneak, Soul Speed, Frost Walker or Mending in that order. Taking such an offer puts that enchantment on the item.
+Looting a chest in a structure attunes your enchanting tables to its treasure: Swift Sneak from an ancient city, Soul Speed from a bastion, Frost Walker from an igloo or Mending from a stronghold.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `range` | `32` | Blocks from a structure the table may stand. |
-| `chanceByLevel` | `0.1, 0.2, 0.3` | Chance each offer turns into the treasure enchantment at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.45, 0.75, 1` | Chance each offer turns into the treasure enchantment at levels 1, 2 and 3. |
+| `chargesByLevel` | `1, 2, 3` | Treasure enchants stored from looted chests at levels 1, 2 and 3. |
 
 ### Relic Grind
 
@@ -553,15 +580,18 @@ Passive: enchanted gear in a structure chest whose loot you open first is marked
 <video aria-label="First-person demonstration of Seeking Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/3-seeking-tome.63ce46ba3e79-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot.
 
-Pick up a book with Mending, Frost Walker, Soul Speed or Swift Sneak and click it onto a compass to charge it, using up the book. Right-click with the compass to point it at the nearest stronghold, igloo, bastion remnant or ancient city matching that enchantment and show the distance, using one charge.
+Any enchanted book turns a compass into a guide to treasure that fits it: frost to an igloo, fire to a ruined portal, tide to a wreck, blades to a temple, the rest to buried treasure.
+
+How to use: Click the book onto a compass, then use the compass.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `pulsesByLevel` | `1, 2, 3` | Pulses one book charges at levels 1, 2 and 3. |
-| `searchChunks` | `64` | Chunks searched for the structure. |
+| `pulsesByLevel` | `3, 6, 10` | Pulses one book charges at levels 1, 2 and 3. |
+| `searchChunks` | `64` | Chunks searched for each structure. |
+| `pulseCooldownMillis` | `2000` | Milliseconds between two pulses of one player. |
 
 ## Excavation {#excavation .pt-4 .pt-md-0}
 
@@ -576,7 +606,7 @@ Enchanting leading Excavation makes the **Earthen Runesmith**. [Swap lead to Exc
 <video aria-label="Third-person demonstration of Haunted Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/1-haunted-graves.2e9d19f7d08a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot.
 
 Passive: digging dirt, grass, podzol or similar soil with a shovel can open a grave that raises a zombie or skeleton against you, at most once every few seconds. The mob wears one enchanted piece, and killing it gives extra experience and may drop that enchantment as a book.
 
@@ -584,10 +614,10 @@ Passive: digging dirt, grass, podzol or similar soil with a shovel can open a gr
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `graveChance` | `0.03` | Chance an earthen shovel dig opens a grave. |
-| `graveCooldownMillis` | `20000` | Time between two graves for one player, in milliseconds. |
+| `graveCooldownMillis` | `20000` | Milliseconds between graves for one player. |
 | `payoutByLevel` | `1.5, 2, 3` | Experience a haunted grave mob drops, as a multiple of its own, at levels 1, 2 and 3. |
 | `bonusExperience` | `5` | Flat experience added to a haunted grave mob's drop. |
-| `bookChanceByLevel` | `0.3, 0.45, 0.6` | Chance a haunted grave mob gives up its enchantment as a book, at levels 1, 2 and 3. |
+| `bookChanceByLevel` | `0.45, 0.65, 0.9` | Chance a haunted grave mob gives up its enchantment as a book, at levels 1, 2 and 3. |
 | `maxPieceLevel` | `2` | Highest level of the enchantment on a grave mob's piece. |
 
 ### Omni Binding
@@ -611,14 +641,14 @@ Pick up an enchanted book and click it onto your omni-tool (several tools merged
 <video aria-label="First-person demonstration of Earthen Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/3-earthen-reroll.8c44c4c73f4c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot.
 
 Sneak and right-click an enchanting table to roll it new offers, paid with clay balls or mud from your inventory. It steps in only when you cannot pay for the lapis reroll (Fate Weaver or Offer Reroll), and the table then waits a few seconds before the next reroll.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `costByLevel` | `4, 3, 2` | Items one reroll takes at levels 1, 2 and 3. |
+| `costByLevel` | `3, 2, 1` | Items one reroll takes at levels 1, 2 and 3. |
 | `tableCooldownTicks` | `100` | Ticks the enchanting table waits after a reroll, shared with Offer Reroll. |
 
 ## Golemancy {#golemancy .pt-4 .pt-md-0}
@@ -626,20 +656,6 @@ Sneak and right-click an enchanting table to roll it new offers, paid with clay 
 Enchanting leading Golemancy makes the **Clockwork Runesmith**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#enchanting)
 
 [← Previous](/adapt/mutation-abilities/enchanting#excavation "Earthen Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#herbalism "Verdant Runesmith")
-
-**Golem Tooling**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Tooling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/2-golem-tooling.1abfe11722a9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Golem Tooling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/2-golem-tooling.57bab8517bbf-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Rune Link**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Rune Link" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/3-rune-link.97f7f0d2da41-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rune Link" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/3-rune-link.043eaa458f56-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Golem Inscription
 
@@ -662,38 +678,54 @@ Right-click a golem you built with Golemancy while holding an enchanted book to 
 | `maximumProtection` | `0.6` | Largest share of damage Protection can cut. |
 | `workSpeedPerLevel` | `0.1` | Extra work speed each Efficiency level gives. |
 
-### Siphoning Golems
+### Golem Tooling
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Siphoning Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/2-siphoning-golems.951b31bbd491-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Tooling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/2-golem-tooling.1abfe11722a9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Tooling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/2-golem-tooling.57bab8517bbf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: when one of your golems kills a mob that wears or holds enchanted gear, you receive experience points, more for each different enchantment on that gear. You do not need to be near the kill.
+Bind tool books into your golems: Breaker golems mine with Fortune or Silk Touch, Guardian golems burn and throw what they punch, frost golems throw Power snowballs.
+
+How to use: Use a Fortune, Silk Touch, Fire Aspect, Knockback, Thorns, Power, Punch or Flame book on your golem.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `experiencePerEnchantment` | `12` | Experience a full siphon pays for each enchantment on the mob's gear. |
-| `shareByLevel` | `0.3, 0.5, 0.7` | Share of the siphon you get from a golem's kill at levels 1, 2 and 3. |
+| `slotsByLevel` | `1, 2, 3` | Tool inscriptions one golem can hold at levels 1, 2 and 3, apart from Golem Inscription's. |
+| `levelCost` | `3` | Experience levels each tool inscription costs when it is written. |
+| `powerPerLevel` | `1.5` | Damage each Power level adds to a frost golem's snowball. |
+| `knockPerLevel` | `1` | Blocks each Knockback level throws what a golem punches. |
+| `punchPerLevel` | `1` | Blocks each Punch level throws what a frost golem hits. |
+| `thornsPerLevel` | `1` | Damage each Thorns level deals to whatever hits the golem. |
+| `fireSecondsPerLevel` | `4` | Seconds each Fire Aspect level burns what a golem punches. |
+| `flameSeconds` | `5` | Seconds a Flame inscription burns what a frost golem hits. |
+| `velocityPerBlock` | `0.4` | Velocity that moves a target one block, used by Knockback and Punch. |
+| `lift` | `0.25` | Upward velocity added to every shove. |
 
-### Curse Sink
+### Rune Link
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Curse Sink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/3-curse-sink.4ca6b3e097d3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rune Link" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/3-rune-link.97f7f0d2da41-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rune Link" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/3-rune-link.043eaa458f56-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Right-click a golem you built with Golemancy while holding a cursed item to move its curses onto the golem, leaving the item clean. Each curse the golem carries adds to its attack damage but makes it take more damage.
+While an inscribed Guardian golem defends you, part of every mob hit you take moves to it, and its runes strike back at the attacker. Player damage is never moved.
+
+How to use: Keep an inscribed Guardian golem set to defend you.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `cursesByLevel` | `1, 2, 3` | Curses one golem can carry at levels 1, 2 and 3. |
-| `attackPerCurse` | `2` | Attack damage each carried curse adds. |
-| `damageTakenPerCurse` | `0.1` | Extra share of damage a golem takes for each carried curse. |
+| `shareByLevel` | `0.25, 0.35, 0.45` | Share of each mob hit you take that moves to the golem at levels 1, 2 and 3. |
+| `floor` | `0.2` | Share of its own health the golem is never taken below by this. |
+| `range` | `8` | Blocks around you the golem must be within. |
+| `returnPerLevel` | `1` | Damage the attacker takes for each Sharpness or Thorns level on the golem. |
+| `protectionShare` | `0.5` | Share of the golem's Protection cut you also gain against mob damage. |
 
 ## Herbalism {#herbalism .pt-4 .pt-md-0}
 
@@ -715,7 +747,7 @@ Passive: flowers, azaleas and spore blossoms close to an enchanting table you us
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `plantsPerShelf` | `2` | Plants that make up one bookshelf. |
-| `maximumShelvesByLevel` | `8, 12, 15` | Most bookshelves the garden counts as at levels 1, 2 and 3. |
+| `maximumShelvesByLevel` | `10, 13, 15` | Most bookshelves the garden counts as at levels 1, 2 and 3. |
 | `radius` | `3` | Blocks around the table searched for plants. |
 
 ### Fortune Seeds
@@ -732,7 +764,7 @@ Pick up a book with Fortune and click it onto a stack of seeds, carrots, potatoe
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `fortuneByLevel` | `1, 2, 3` | Highest Fortune the seeds carry at levels 1, 2 and 3. |
-| `seedsPerBookByLevel` | `16, 32, 64` | Most seeds one book covers at levels 1, 2 and 3. |
+| `seedsPerBookByLevel` | `32, 48, 64` | Most seeds one book covers at levels 1, 2 and 3. |
 
 ### Rooted Runes
 
@@ -771,7 +803,7 @@ Enchant a melee weapon at an enchanting table while holding a zombie, skeleton, 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bonusByLevel` | `0.1, 0.2, 0.3` | Extra damage the bane deals to its kind of mob, by the level it was made at. |
+| `bonusByLevel` | `0.2, 0.35, 0.5` | Extra damage the bane deals to its kind of mob, by the level it was made at. |
 
 ### Trophy Reroll
 
@@ -779,15 +811,17 @@ Enchant a melee weapon at an enchanting table while holding a zombie, skeleton, 
 <video aria-label="First-person demonstration of Trophy Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/2-trophy-reroll.6868a9c57229-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot.
 
-Sneak and right-click an enchanting table to roll it new offers, paid with mob drops from your inventory: gunpowder, bones, rotten flesh, string, blaze powder, ender pearls, redstone, porkchops or leather. It steps in only when you cannot pay for the lapis reroll, and the table then waits a few seconds.
+Sneak and use an enchanting table to reroll for ordinary trophy materials. The table is ready again in two seconds. Named and special items are spared.
+
+How to use: Sneak + right-click an enchanting table.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `costByLevel` | `3, 2, 1` | Items one reroll takes at levels 1, 2 and 3. |
-| `tableCooldownTicks` | `100` | Ticks the enchanting table waits after a reroll, shared with Offer Reroll. |
+| `tableCooldownTicks` | `40` | Ticks the enchanting table waits after a reroll, shared with Offer Reroll. |
 
 ### Siphon Focus
 
@@ -803,8 +837,8 @@ Passive: each hit you land on the same mob wearing or holding enchanted gear add
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chancePerStackByLevel` | `0.05, 0.08, 0.12` | Book chance each focused hit adds at levels 1, 2 and 3. |
-| `maximumChance` | `0.4` | Highest book chance focus can reach. |
+| `chancePerStackByLevel` | `0.12, 0.2, 0.25` | Book chance each focused hit adds at levels 1, 2 and 3. |
+| `maximumChance` | `1` | Highest book chance focus can reach. |
 | `decayMillis` | `4000` | Milliseconds between hits before the focus is lost. |
 
 ## Kinetics {#kinetics .pt-4 .pt-md-0}
@@ -812,20 +846,6 @@ Passive: each hit you land on the same mob wearing or holding enchanted gear add
 Enchanting leading Kinetics makes the **Kinetic Runesmith**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#enchanting)
 
 [← Previous](/adapt/mutation-abilities/enchanting#hunter "Feral Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#nether "Infernal Runesmith")
-
-**Gravity Well**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Gravity Well" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/2-gravity-well.290bfc1b7222-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Gravity Well" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/2-gravity-well.810a7374ac09-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Joust**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Joust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/3-joust.ec8b32efa62c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Joust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/3-joust.499fa1891a00-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Weighted Books
 
@@ -836,46 +856,70 @@ Enchanting leading Kinetics makes the **Kinetic Runesmith**. [Swap lead to Kinet
 
 First slot. No cooldown.
 
-Pick up a book with Feather Falling or Knockback and click it onto a mace to put Density or Wind Burst on the mace at the same level, using up the book. At higher levels these can go past their usual maximum level.
+Click books onto a mace: Feather Falling becomes Density, Knockback becomes Wind Burst and Protection becomes Breach, past their maximums at higher levels. Your mace can hold Density and Breach together; against players only the stronger one acts.
+
+How to use: Click a Feather Falling, Knockback or Protection book onto a mace.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `pastCapByLevel` | `0, 1, 2` | Levels past the usual cap a converted enchantment may reach at levels 1, 2 and 3. |
+| `densityBonusByLevel` | `0, 1, 2` | Levels added to a converted Feather Falling book's Density at levels 1, 2 and 3. |
+| `windBurstBonusByLevel` | `0, 1, 2` | Levels added to a converted Knockback book's Wind Burst at levels 1, 2 and 3. |
+| `breachBonusByLevel` | `0, 0, 1` | Levels added to a converted Protection book's Breach at levels 1, 2 and 3. |
+| `pastVanillaMax` | `1` | Most levels past the vanilla maximum a converted enchantment may reach. |
 
-### Heavy Lessons
+### Gravity Well
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heavy Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/2-heavy-lessons.022f65548efe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gravity Well" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/2-gravity-well.290bfc1b7222-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gravity Well" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/2-gravity-well.810a7374ac09-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: when a mob you hit with a mace smash attack (a hit while falling) dies soon after, its experience also charges the enchanted book in your off hand. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
+Your mace smash pulls nearby mobs into the crater and holds them there; Density sets the pull range. At the top level held mobs also take part of the smash.
+
+How to use: Smash with a Density mace.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chargePerExperience` | `2` | Charge each point of the kill's experience gives before the level multiplier; 120 charge raises one enchantment a level. |
-| `multiplierByLevel` | `2, 3, 4` | Multiplier on smash kill charge at levels 1, 2 and 3. |
-| `windowMillis` | `2000` | Milliseconds between a smash and the kill for the kill to count. |
+| `radiusPerDensity` | `2` | Blocks of pull radius for each Density level on the mace. |
+| `holdMillisByLevel` | `1000, 1500, 2000` | Milliseconds a pulled mob is held at levels 1, 2 and 3. |
+| `perMobGapMillis` | `4000` | Milliseconds before the same mob can be pulled again. |
+| `shareAtLevel` | `3` | Lowest level at which held mobs also take a share of the smash's Density bonus. |
+| `densityShareAtTopLevel` | `0.2` | Share of the smash's Density bonus each held mob takes at that level. |
+| `pullTicks` | `4` | Ticks the pull drags a mob to the crater before the hold begins. |
+| `maxLift` | `0.4` | Most upward speed the pull gives a mob, in blocks per tick. |
+| `fallbackRingMax` | `8` | Largest ring radius the plain particle fallback draws. |
+| `maxTracked` | `1024` | Most mobs and players tracked before the oldest records are dropped. |
 
-### Featherbound Boots
+### Joust
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Featherbound Boots" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/3-featherbound-boots.41e264f5fe20-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Joust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/3-joust.ec8b32efa62c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Joust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/3-joust.499fa1891a00-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: while you hold a mace, the Feather Falling on your boots cuts more of your fall damage than it normally would.
+After a charging spear hit you keep your speed for a moment, and every creature you run through takes the spear's hit with its enchantments.
+
+How to use: Hit with a spear at Lancer's speed and keep running.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `weightByLevel` | `1.5, 2, 2.5` | How many times over Feather Falling counts at levels 1, 2 and 3. |
-| `cutPerLevel` | `0.12` | Share of fall damage one Feather Falling level takes, as vanilla counts it. |
-| `maximumCut` | `0.8` | Largest extra share of the fall this can take. |
+| `windowMillisByLevel` | `1000, 1500, 2000` | Milliseconds the joust lasts at levels 1, 2 and 3. |
+| `targetsByLevel` | `4, 6, 8` | Most creatures one joust strikes at levels 1, 2 and 3. |
+| `shareByLevel` | `0.6, 0.8, 1` | Share of the spear hit, Lancer bonus included, each creature takes at levels 1, 2 and 3. |
+| `radius` | `1.5` | Blocks around the rider or mount a creature may be and still be struck. |
+| `playerShare` | `0.5` | Share of the strike a player takes. |
+| `maxPlayers` | `3` | Most players one joust strikes. |
+| `minSpeed` | `0.12` | Horizontal speed in blocks per tick below which the joust ends; match Lancer's minimum speed. |
+| `maxTicks` | `40` | Longest the path sweep runs, in ticks. |
+| `pushSpeed` | `0.3` | Speed each struck creature is pushed along the path, in blocks per tick. |
+| `pushLift` | `0.1` | Upward speed each struck creature is given. |
 
 ## Nether {#nether .pt-4 .pt-md-0}
 
@@ -898,7 +942,7 @@ Passive: nether bricks and blackstone close to an enchanting table you use count
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `blocksPerShelf` | `1` | Nether stone blocks that make up one bookshelf. |
 | `maximumShelves` | `15` | Most bookshelves nether stone counts as. |
-| `leanByLevel` | `0.25, 0.4, 0.5` | Chance each offer turns into a fire enchantment at levels 1, 2 and 3. |
+| `leanByLevel` | `0.4, 0.65, 0.85` | Chance each offer turns into a fire enchantment at levels 1, 2 and 3. |
 | `pastCapByLevel` | `0, 0, 1` | Levels past the usual maximum a fire offer may reach at levels 1, 2 and 3. |
 | `radius` | `3` | Blocks around the table searched for nether stone. |
 
@@ -911,13 +955,12 @@ Passive: nether bricks and blackstone close to an enchanting table you use count
 
 Second slot. No cooldown.
 
-Passive: when an item linked by Soulforged or Soul Link (sneak and right-click an anvil holding it) drops near you, it cannot be destroyed, so lava, fire and explosions leave it alone.
+When you die in the Nether or to fire, your most enchanted drops never burn and float on lava until you come back for them.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `itemsByLevel` | `1, 2, 3` | Linked items protected each minute at levels 1, 2 and 3. |
-| `ownerRadius` | `16` | Blocks from a dropped linked item that its owner may stand. |
+| `itemsByLevel` | `2, 4, 6` | Drops protected per qualifying death at levels 1, 2 and 3. |
 
 ### Hellfire Study
 
@@ -934,7 +977,7 @@ Passive: experience you collect also charges the enchanted book in your main han
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chargePerExperience` | `2` | Charge each point of experience gives before the level multiplier; 120 charge raises one enchantment a level. |
-| `multiplierByLevel` | `1.25, 1.5, 2` | Multiplier on experience charge at levels 1, 2 and 3. |
+| `multiplierByLevel` | `2, 3, 4` | Multiplier on experience charge at levels 1, 2 and 3. |
 
 ## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
@@ -957,7 +1000,7 @@ Passive: when you mine ore that drops experience while holding an enchanted book
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chargePerExperience` | `2` | Charge each point of ore experience gives before the level multiplier; 120 charge raises one enchantment a level. |
-| `oreMultiplierByLevel` | `1.5, 2, 3` | Multiplier on ore experience charge at levels 1, 2 and 3. |
+| `oreMultiplierByLevel` | `2, 3, 4` | Multiplier on ore experience charge at levels 1, 2 and 3. |
 
 ### Salvaged Enchant
 
@@ -973,7 +1016,7 @@ Passive: when one of your enchanted pickaxes breaks from wear, it may leave one 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.333, 0.5, 1` | Chance a breaking pickaxe leaves a book, at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.75, 0.9, 1` | Chance a breaking pickaxe leaves a book, at levels 1, 2 and 3. |
 
 ### Lapis Seam
 
@@ -983,12 +1026,13 @@ Passive: when one of your enchanted pickaxes breaks from wear, it may leave one 
 
 Third slot. No cooldown.
 
-Passive: lapis lazuli you mine from ore is counted. Each enchant you make at an enchanting table hands back some of the lapis it used, drawn from that count, until the mined lapis is spent.
+Mined lapis pays twice. Enchanting returns the stones you spend and some experience until your mined supply runs out.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `savedByLevel` | `1, 2, 3` | Most mined lapis one enchant hands back, at levels 1, 2 and 3. |
+| `experienceByLevel` | `2, 4, 6` | Experience points returned for each mined lapis used at the table. |
 | `maximumStored` | `256` | Most mined lapis remembered at once. |
 
 ## Ranged {#ranged .pt-4 .pt-md-0}
@@ -1011,11 +1055,13 @@ Passive: while an enchanted book is in your off hand, your bow and crossbow shot
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `lentByLevel` | `1, 2, 3` | Enchantments the book lends at levels 1, 2 and 3. |
-| `levelCapByLevel` | `1, 2, 10` | Highest level a lent enchantment works at, at levels 1, 2 and 3. |
+| `levelCapByLevel` | `2, 4, 10` | Highest level a lent enchantment works at, at levels 1, 2 and 3. |
 | `powerPerLevel` | `0.25` | Damage share each lent Power level adds, as vanilla Power counts it. |
 | `flameTicks` | `100` | Ticks a lent Flame sets the target burning. |
 | `punchPerLevel` | `0.5` | Knockback speed each lent Punch level adds. |
 | `lootingChance` | `0.5` | Chance each lent Looting level adds one more drop. |
+| `launchers` | `"*"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"*"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 
 ### Distant Mending
 
@@ -1031,8 +1077,8 @@ Passive: when your shot kills a mob far from you while you hold a damaged bow or
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `repairPerExperience` | `2` | Durability one point of experience repairs before the level multiplier, as vanilla Mending does. |
-| `repairMultiplierByLevel` | `1.5, 1.75, 2` | Repair multiplier at levels 1, 2 and 3. |
-| `rangeByLevel` | `20, 16, 12` | Blocks a kill must be from you at levels 1, 2 and 3. |
+| `repairMultiplierByLevel` | `2, 3, 4` | Repair multiplier at levels 1, 2 and 3. |
+| `rangeByLevel` | `16, 12, 8` | Blocks a kill must be from you at levels 1, 2 and 3. |
 
 ### Orb Charged Draw
 
@@ -1049,7 +1095,9 @@ Passive: when your shot kills a mob, its experience comes straight to you instea
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `experiencePerOrb` | `3` | Experience counted as one orb. |
 | `damagePerOrb` | `1` | Damage each stored orb adds to the next shot. |
-| `maximumOrbsByLevel` | `3, 4, 5` | Most orbs stored for the next shot at levels 1, 2 and 3. |
+| `maximumOrbsByLevel` | `4, 6, 8` | Most orbs stored for the next shot at levels 1, 2 and 3. |
+| `launchers` | `"*"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"*"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 
 ## Rift {#rift .pt-4 .pt-md-0}
 
@@ -1057,35 +1105,36 @@ Enchanting leading Rift makes the **Rifted Runesmith**. [Swap lead to Rift](/ada
 
 [← Previous](/adapt/mutation-abilities/enchanting#ranged "Far-Sighted Runesmith") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/enchanting#seaborne "Tidal Runesmith")
 
-**Rift Rend**
+### Rift Rend
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Rend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/1-rift-rend.6ee5117dbcc6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rift Rend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/1-rift-rend.b3af31816ccb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Pearl Strike**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Pearl Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/3-pearl-strike.e193b44a5098-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pearl Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/3-pearl-strike.8d6abbc58e29-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-### Ender Shelf
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Ender Shelf" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/1-ender-shelf.1f315026da48-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 First slot. No cooldown.
 
-Passive: enchanted books stored in your ender chest count as bookshelves around any enchanting table you use, every couple of books as one, up to a cap. Its offers come out higher in level and in cost.
+Knockback and Punch hits blink mobs high into the air to fall; higher levels drop them onto other mobs and crush what they land beside. Never bosses or other players' animals.
+
+How to use: Hit a mob with a Knockback weapon or a Punch arrow.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `booksPerShelf` | `2` | Books that make up one bookshelf. |
-| `maximumShelvesByLevel` | `6, 10, 15` | Most bookshelves the ender chest counts as at levels 1, 2 and 3. |
+| `liftByLevel` | `4, 6, 8` | Blocks straight up a hit mob is blinked at levels 1, 2 and 3, before the enchantment bonus. |
+| `perEnchantLevel` | `2` | Blocks added to the lift for each Knockback or Punch level. |
+| `nearestAtLevel` | `2` | Lowest level at which the mob reappears above the nearest other hostile mob. |
+| `nearestRadius` | `6` | Blocks around the hit mob searched for another hostile mob to land on. |
+| `landOnRadius` | `2.5` | Blocks from the other mob the lifted mob may land and still crush it. |
+| `crushAtLevel` | `3` | Lowest level at which the landing also knocks down and hurts mobs beside it. |
+| `crushRadius` | `2` | Blocks around the landing spot that the crush reaches. |
+| `crushShare` | `0.5` | Share of the landing damage mobs beside the landing take. |
+| `crushPush` | `0.8` | Downward speed the crush gives mobs beside the landing, in blocks per tick. |
+| `gapMillis` | `3000` | Milliseconds before the same mob can be lifted again. |
+| `landingWindowMillis` | `15000` | Milliseconds a lifted mob's fall still counts as the landing. |
+| `bosses` | `"minecraft:ender_dragon", "minecraft:wither", "minecraft:warden", "minecraft:elder_guardian"` | Creature types never lifted. |
+| `fallImmune` | `"minecraft:blaze", "minecraft:ghast", "minecraft:phantom", "minecraft:bat", "minecraft:vex", "minecraft:allay", "minecraft:bee", "minecraft:parrot", "minecraft:chicken"` | Creature types that take no fall damage and so are not lifted. |
+| `maxTracked` | `1024` | Most lifted mobs and recent lifts remembered before the oldest are dropped. |
 
 ### Soulbound Rift
 
@@ -1094,32 +1143,47 @@ Passive: enchanted books stored in your ender chest count as bookshelves around 
 <video aria-label="Third-person demonstration of Soulbound Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/2-soulbound-rift.9585ba1e3c93-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 30 min, 20 min, 15 min at levels 1, 2 and 3.
+Second slot. Cooldown: 15 min, 10 min, 5 min at levels 1, 2 and 3.
 
-Sneak and right-click an anvil with an item to mark it through Soul Link or Soulforged. When you die and lose your inventory, Soulbound Rift moves linked drops into free ender chest slots, including items you marked earlier. It acts before the usual return on respawn and costs no experience levels. If you keep your inventory, the items stay with you.
+When you die, up to 4, 8 or all of your enchanted items go into your ender chest instead of falling, for a level each, once every 15, 10 or 5 minutes. When a player kills you, only half are saved.
+
+This ability is passive.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `1800000, 1200000, 900000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `itemsByLevel` | `1, 2, 3` | Linked items saved per death at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `900000, 600000, 300000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `maxItemsByLevel` | `4, 8, 41` | Most enchanted items saved per death at levels 1, 2 and 3. |
+| `allItemsFrom` | `41` | Item count from which the stat line reads as everything. |
+| `costPerItem` | `1` | Experience levels each saved item costs. |
+| `droppedExpPerLevel` | `7` | Experience points a level counts for in the experience a death drops. |
+| `pvpShare` | `0.5` | Share of the eligible items saved when a player caused the death. |
+| `pvpWindowMillis` | `10000` | Milliseconds after a player last hurt you in which the death counts as player caused. |
+| `glyphCap` | `6` | Most item glyph trails the death cue draws. |
 
-### Inked Pearls
+### Pearl Strike
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Inked Pearls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/3-inked-pearls.bd1a1e27e2c7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pearl Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/3-pearl-strike.e193b44a5098-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pearl Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/3-pearl-strike.8d6abbc58e29-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Pick up a book with Feather Falling or Punch and click it onto a stack of ender pearls to ink them, using up the book. Pearls inked with Feather Falling land you without the usual pearl damage, and pearls inked with Punch knock mobs away from where they land.
+An ender pearl that hits a creature lands you behind it, and your next hit within 2 seconds deals two to three times your weapon's enchantment bonus. Against players the pearl lands as normal.
+
+How to use: Throw an ender pearl at a creature.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `pearlsPerBookByLevel` | `4, 8, 16` | Pearls one book covers at levels 1, 2 and 3. |
-| `landingWindowMillis` | `1000` | Milliseconds after an inked pearl lands in which its landing damage is taken away. |
-| `knockRadius` | `3` | Blocks around a Punch pearl's landing that mobs are knocked back from. |
-| `knockSpeed` | `1` | Speed mobs are knocked back at. |
+| `multiplierByLevel` | `2, 2.5, 3` | Times the weapon's damage enchantment bonus the opening hit deals at levels 1, 2 and 3. |
+| `playerMultiplier` | `1.5` | Most the opener multiplies the bonus against a player. |
+| `windowMillis` | `2000` | Milliseconds after the pearl in which the opening hit counts. |
+| `perTargetMillis` | `4000` | Milliseconds before the same creature can be struck this way again. |
+| `behindBlocks` | `1.5` | Blocks behind the creature you land. |
+| `critAtLevel` | `3` | Lowest level at which the opening hit is also a critical. |
+| `critMultiplier` | `1.5` | Damage multiplier of the critical. |
+| `maxTracked` | `1024` | Most creatures remembered as recently struck before the oldest are dropped. |
 
 ## Seaborne {#seaborne .pt-4 .pt-md-0}
 
@@ -1140,8 +1204,8 @@ Passive: an enchanting table with water right above it counts nearby prismarine,
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shelvesPerBlockByLevel` | `0.5, 0.75, 1` | Bookshelves each sea block counts as at levels 1, 2 and 3. |
-| `weightByLevel` | `1.5, 2, 3` | How strongly offers lean to water enchantments at levels 1, 2 and 3; 2 means half the offers turn. |
+| `shelvesPerBlockByLevel` | `1, 1.5, 2` | Bookshelves each sea block counts as at levels 1, 2 and 3. |
+| `weightByLevel` | `2, 3, 5` | How strongly offers lean to water enchantments at levels 1, 2 and 3; 2 means half the offers turn. |
 | `maximumShelves` | `15` | Most bookshelves sea blocks count as. |
 | `radius` | `3` | Blocks around the table searched for sea blocks. |
 
@@ -1160,7 +1224,7 @@ Passive: when you reel in a catch while holding an enchanted book in your other 
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chargePerExperience` | `2` | Charge each point of fishing experience gives before the level multiplier; 120 charge raises one enchantment a level. |
-| `multiplierByLevel` | `1.5, 2, 2.5` | Multiplier on fishing experience charge at levels 1, 2 and 3. |
+| `multiplierByLevel` | `2, 3, 4` | Multiplier on fishing experience charge at levels 1, 2 and 3. |
 
 ### Tide Binding
 
@@ -1209,13 +1273,14 @@ Enchant leggings at an enchanting table while sneaking, and the top offer become
 
 Second slot. No cooldown.
 
-Passive: experience you collect while Umbral Form or Shadowmeld hides you (sneaking out of sight) also charges the enchanted book in your off hand. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
+Mobs you kill soon after a sneaking strike they never saw pour their experience into an enchanted book in your hand or hotbar.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chargePerExperience` | `1` | Charge each point of experience gives before the level multiplier; 120 charge raises one enchantment a level. |
-| `multiplierByLevel` | `2, 3, 4` | Multiplier on hidden experience charge at levels 1, 2 and 3. |
+| `multiplierByLevel` | `2, 3, 4` | Multiplier on the experience of a hidden kill at levels 1, 2 and 3. |
+| `openerWindowMillis` | `4000` | Milliseconds after an unseen strike in which the kill still counts. |
 
 ### Thorned Shadow
 
@@ -1224,15 +1289,15 @@ Passive: experience you collect while Umbral Form or Shadowmeld hides you (sneak
 <video aria-label="Third-person demonstration of Thorned Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/3-thorned-shadow.da6e21fc71ed-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-Passive: when a mob hits you in melee while Umbral Form or Shadowmeld hides you, it takes extra thorns damage for each Thorns level on your armor and goes blind for a moment.
+A mob that hits you while you sneak pays for it: your Thorns bite at extra strength, it goes blind and loses track of you.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `damagePerThorns` | `1` | Damage one Thorns level deals before the multiplier. |
-| `thornsMultiplierByLevel` | `2, 3, 4` | Thorns multiplier while hidden at levels 1, 2 and 3. |
+| `thornsMultiplierByLevel` | `2, 3, 4` | Thorns multiplier while sneaking at levels 1, 2 and 3. |
 | `blindTicks` | `40` | Ticks the finder stays blind. |
 
 ## Swords {#swords .pt-4 .pt-md-0}
@@ -1254,7 +1319,7 @@ Passive: when you kill a mob with a sword while holding an enchanted book in you
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.25, 0.5, 0.75` | Share of the victim's maximum health added as charge at levels 1, 2 and 3; 120 charge raises one enchantment a level. |
+| `shareByLevel` | `0.5, 0.75, 1` | Share of the victim's maximum health added as charge at levels 1, 2 and 3; 120 charge raises one enchantment a level. |
 
 ### Heirloom Ink
 
@@ -1269,7 +1334,7 @@ Passive: anvil work on a sword that has banked damage from Heirloom Edge (a name
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `discountByLevel` | `0.25, 0.4, 0.5` | Share of the anvil cost taken away at levels 1, 2 and 3. |
+| `discountByLevel` | `0.4, 0.6, 0.8` | Share of the anvil cost taken away at levels 1, 2 and 3. |
 
 ### Rune Reader
 
@@ -1328,7 +1393,7 @@ Passive: while a cat you tamed sits near an enchanting table you use, the table'
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `powerByLevel` | `1, 2, 3` | Bookshelf power the cat adds at levels 1, 2 and 3. |
+| `powerByLevel` | `3, 5, 8` | Bookshelf power the cat adds at levels 1, 2 and 3. |
 | `radius` | `3` | Blocks from the table the cat may sit. |
 
 ### Bred Knowledge
@@ -1362,13 +1427,13 @@ Enchanting leading TragOul makes the **Sanguine Runesmith**. [Swap lead to TragO
 
 First slot. No cooldown.
 
-Passive: when you enchant at an enchanting table, the experience levels it takes are given back and paid with your health instead, a set amount per level. It stops before your health runs low, and any levels your health cannot cover are paid as usual.
+Refund the levels spent at the enchanting table. Your Crimson Tide reserve pays first, then spare health down to one heart.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healthPerLevelByLevel` | `3, 2.5, 2` | Health paid for each level at levels 1, 2 and 3; 2 health is one heart. |
-| `levelsByLevel` | `3, 6, 10` | Most levels one enchant pays in health at levels 1, 2 and 3. |
+| `healthPerLevelByLevel` | `3, 2.5, 2` | Stored blood or health paid for each level at levels 1, 2 and 3; 2 health is one heart. |
+| `levelsByLevel` | `3, 3, 3` | Most levels one enchant can refund at levels 1, 2 and 3. |
 | `healthKept` | `2` | Health always left after paying. |
 
 ### Pained Echo
@@ -1380,7 +1445,7 @@ Passive: when you enchant at an enchanting table, the experience levels it takes
 
 Second slot. No cooldown.
 
-Passive: health that Crimson Tide or Will of Pain drains from a mob or player that hurt you, and Crimson Tide's thorns damage, charges the enchanted book in your main hand. When the charge fills, one of the book's enchantments rises a level, up to the vanilla maximum.
+The health Will of Pain drains charges an enchanted book in your hand or hotbar.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1402,7 +1467,7 @@ Passive: when a mob or player hits you while you wear armor with Thorns, it take
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damagePerThornsByLevel` | `0.5, 1, 1.5` | Extra damage for each Thorns level you wear, at levels 1, 2 and 3. |
+| `damagePerThornsByLevel` | `0.75, 1.25, 1.75` | Extra damage for each Thorns level you wear, at levels 1, 2 and 3. |
 | `wearWindowMillis` | `100` | Milliseconds after a hit in which Thorns wear on armor is cut back to one point. |
 
 ## Unarmed {#unarmed .pt-4 .pt-md-0}
@@ -1454,13 +1519,13 @@ Passive: your bare-hand punches deal extra damage for each Thorns level on the a
 
 Third slot. No cooldown.
 
-Sneak while taking a grindstone result from an item with Curse of Binding or Vanishing to load that curse onto your fist for a few punches. Each bare-hand hit spends one: Binding roots the target (stops it in place), and Vanishing turns it invisible and makes it drop its target, for a few seconds.
+Magic you grind off at a grindstone stays on your fist. Your next punches root what they hit; a lifted Curse of Vanishing hides the target and makes it forget you instead.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `punchesByLevel` | `3, 4, 5` | Hexed punches one lifted curse gives at levels 1, 2 and 3. |
-| `ticksByLevel` | `40, 60, 80` | Ticks each hex lasts at levels 1, 2 and 3. |
+| `punchesByLevel` | `5, 8, 12` | Hexed punches one grind gives at levels 1, 2 and 3. |
+| `ticksByLevel` | `60, 80, 120` | Ticks each hex lasts at levels 1, 2 and 3. |
 | `rootAmplifier` | `6` | Slowness amplifier Binding roots a target with. |
 
 ## Fuel

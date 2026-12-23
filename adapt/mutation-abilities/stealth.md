@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Stealth"
 description: "The abilities of every mutation Stealth leads"
 published: true
-date: 2026-12-23T15:34:09.501Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,55 +19,58 @@ Stealth leading Agility makes the **Fleet Shade**. [Swap lead to Agility](/adapt
 
 [← Previous](/adapt/mutation-abilities/seaborne#unarmed "Iron-Fisted Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#architect "Stonewrought Shade")
 
-**Gargoyle**
+### Gargoyle
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Gargoyle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/1-gargoyle.4e1e759b85fe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Gargoyle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/1-gargoyle.32294d8cbfba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Rooftop Chain**
+First slot. No cooldown. Requires [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
+
+Needs Skyrunner. Latched to a wall, mobs cannot see you for a few seconds, and a creature your Pounce Strike would kill is marked for you. Wall jump at a creature to dive onto it: the landing is a Pounce Strike, or a Death Mark opening while Pounce Strike cools down. A dive takes no fall damage, and a dive kill gives back a mid-air charge.
+
+How to use: Latch onto a wall, look at a creature and wall jump.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `veilMillisByLevel` | `6000, 9000, 12000` | How long mobs cannot see you for one latch at levels 1, 2 and 3, in milliseconds. |
+| `diveRangeByLevel` | `8, 12, 16` | Farthest creature a dive reaches and the sigil marks at levels 1, 2 and 3, in blocks. |
+| `fallTokenMillis` | `3000` | How long fall damage is cancelled for the dive's landing, in milliseconds. |
+| `playerCueTicks` | `10` | Ticks of warning before a dive at a player launches. |
+| `releaseGraceMillis` | `600` | How long after letting go of the wall a jump still counts as a dive, in milliseconds. |
+| `openingMillis` | `3000` | How long a Death Mark opening from a dive lasts, in milliseconds. |
+| `blocksPerTick` | `1.6` | Blocks the dive covers each tick. |
+| `minTicks` | `4` | Fewest ticks a dive takes. |
+| `maxTicks` | `12` | Most ticks a dive takes. |
+| `arcRise` | `0.12` | How high the arc rises at its middle, as a share of the distance. |
+| `maxStep` | `3` | Most blocks the dive moves in one tick. |
+| `landReach` | `2` | Distance from the creature at which the dive lands, in blocks. |
+| `probeMargin` | `0.4` | Extra distance checked ahead for blocks each tick, in blocks. |
+| `aimRadius` | `0.3` | Width of the look ray that finds the creature, in blocks. |
+
+### Rooftop Chain
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rooftop Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/2-rooftop-chain.9b09bbca39f5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rooftop Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/2-rooftop-chain.8d106aa3db8e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Clinging Shadow
+Second slot. No cooldown. Requires [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner) and [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream).
 
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Clinging Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/1-clinging-shadow.559126b338c9-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Needs Skyrunner and Slipstream. A kill from hiding refills your Skyrunner charges in the air, or banks extra charges for your next takeoff on the ground, and puts Slipstream at full speed with a fresh slide. From level 2 it also gives Speed.
 
-First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
-
-Passive: while you sneak in midair beside a wall, as when clinging with Skyrunner, you turn invisible and mobs cannot target you unless one watches you from close range. Letting go leaves a decoy (a copy of you that nearby mobs attack instead) on the wall for a few seconds.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hiddenBeyondByLevel` | `6, 4, 2` | Only a mob watching from within this many blocks sees you while you cling, at levels 1, 2 and 3. |
-| `decoyTicks` | `80` | How long the clinging decoy stands, in ticks. |
-| `decoyAggroRadius` | `12` | Reach in blocks the clinging decoy pulls mobs from. |
-| `checkMillis` | `250` | Time between two checks for close watchers while you cling, in milliseconds. |
-
-### Running Snatch
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Running Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/2-running-snatch.799709e5e7f8-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: once you have sprinted for a few seconds without stopping, drops near you fly into your inventory as you run, the way Item Snatch pulls them while you sneak.
+How to use: Kill an unaware creature.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `2, 3, 4` | Reach in blocks drops are pulled from at levels 1, 2 and 3. |
-| `itemsByLevel` | `8, 16, 32` | Most drops pulled on each pulse at levels 1, 2 and 3. |
-| `windUpMillis` | `2000` | How long a sprint must last before Wind Up is full, in milliseconds. |
-| `pulseMillis` | `250` | Time between two pulls while you sprint, in milliseconds. |
+| `bankByLevel` | `1, 1, 2` | Extra mid-air charges banked by a kill on the ground at levels 1, 2 and 3. |
+| `bankMillis` | `8000` | How long a banked charge waits for the next takeoff, in milliseconds. |
+| `speedAmpByLevel` | `-1, 0, 1` | Speed effect level at levels 1, 2 and 3, from 0 for Speed I; -1 for none. |
+| `speedTicksByLevel` | `0, 60, 80` | How long the Speed effect lasts at levels 1, 2 and 3, in ticks. |
+| `rampHoldMillis` | `2000` | How long Slipstream holds its top speed after a kill while you run, in milliseconds. |
 
 ### Pounce Strike
 
@@ -76,16 +79,20 @@ Passive: once you have sprinted for a few seconds without stopping, drops near y
 <video aria-label="Third-person demonstration of Pounce Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/3-pounce-strike.04724ce7f74c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
+Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3. Requires [Death Mark](/adapt/upgrades/stealth#death-mark-upgraded-stealth-death-mark) and [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
 
-Passive: with Death Mark, a melee hit on a mob that cannot see you, landed right after an air dash or a wall release, kills it outright. This works even if its max health is above Death Mark's cap (the most health a mob can have for Death Mark to kill it), up to a raised cap. Players and bosses never die this way.
+Needs Skyrunner. A hit within 1.5 s of a Skyrunner dash or wall release kills a creature that could not see you when you moved, up to a multiple of Death Mark's health limit, even while Death Mark is cooling down. Tamed animals, mounts, golems and villagers only fall to plain Death Mark.
+
+How to use: Dash or drop onto an unaware creature and strike.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `15000, 12000, 9000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `capScaleByLevel` | `1.25, 1.5, 1.75` | How far past Death Mark's health cap a pounce can kill, at levels 1, 2 and 3, as a multiple of the cap. |
-| `windowMillis` | `1000` | How long after a dash or wall release the hit must land, in milliseconds. |
-| `dashStep` | `0.55` | Horizontal blocks per move, while airborne, that count as an air dash. |
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `capMultByLevel` | `1.5, 2, 2.5` | How far past Death Mark's health cap a pounce kills, at levels 1, 2 and 3, as a multiple of the cap. |
+| `windowMillis` | `1500` | How long after a dash or wall release the hit must land, in milliseconds. |
+| `snapshotRadius` | `24` | How far around you creatures are checked for having seen you when a dash or release begins, in blocks. |
+| `snapshotLimit` | `32` | Most creatures checked when a dash or release begins. |
+| `excludeMillis` | `1000` | How long Death Mark ignores a creature this ability executed, in milliseconds. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
@@ -93,94 +100,83 @@ Stealth leading Architect makes the **Stonewrought Shade**. [Swap lead to Archit
 
 [← Previous](/adapt/mutation-abilities/stealth#agility "Fleet Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#axes "Cleaving Shade")
 
-**Smoke Cage**
+### Smoke Cage
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Smoke Cage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/1-smoke-cage.d84d6882b698-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Smoke Cage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/1-smoke-cage.1b71bfc1d4d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Knockout Brick**
+First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+
+Your Smoke Pellet raises a ring of tinted glass around its cloud, trapping the blinded creatures inside. The glass drops nothing.
+
+How to use: Throw a Smoke Pellet.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `heightByLevel` | `2, 2, 3` | Ring height in blocks at levels 1, 2 and 3. |
+| `ticksByLevel` | `80, 120, 160` | How long the ring stands at levels 1, 2 and 3, in ticks. |
+| `maxBlocks` | `128` | Most glass blocks one cage places. |
+| `buildBlocksPerTick` | `16` | Most ring blocks placed in one tick. |
+| `snapUp` | `1` | Blocks above the cloud a ring column may stand. |
+| `snapDown` | `4` | Blocks below the cloud a ring column may stand. |
+
+### Knockout Brick
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Knockout Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/2-knockout-brick.703beb8610fe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Knockout Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/2-knockout-brick.ec02076561b3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Vanishing Wall**
+Second slot. Cooldown: 4 s. Requires [Brickbat](/adapt/12-skill-architect#brickbat-architect-brickbat).
+
+A Brickbat block that hits a creature unaware of you dazes it, and your next hit on it is a Death Mark opening. A creature cannot be dazed again for 12 seconds after. The block drops where it lands.
+
+How to use: Throw a block at an unaware creature.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `4000, 4000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `dazeTicksByLevel` | `40, 60, 80` | How long a creature stays dazed at levels 1, 2 and 3, in ticks. |
+| `rangeByLevel` | `12, 16, 20` | Brickbat throw range at levels 1, 2 and 3, in blocks; Brickbat's own range wins when longer. |
+| `immunityMillis` | `12000` | Milliseconds after a daze ends before the same creature can be dazed again. |
+| `recentHitMillis` | `10000` | A creature you hit within this many milliseconds is not unaware of you. |
+| `quietTicks` | `20` | Ticks a judged throw's own damage provokes nothing. |
+| `landingWindowMillis` | `3000` | Milliseconds between a throw landing and its damage in which the daze still applies. |
+| `playerSlowTicks` | `20` | Ticks of Slowness a player hit this way gets instead of a daze. |
+| `playerSlowAmplifier` | `1` | Amplifier of that Slowness; 1 is Slowness II. |
+
+### Vanishing Wall
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Vanishing Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/3-vanishing-wall.65f296b5e22e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Vanishing Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/3-vanishing-wall.e617f65afa7d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Smoke Blind
+Third slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Smoke Blind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/1-smoke-blind.53f2def2ee1f-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Raise a tinted glass wall in front of you. Creatures that were watching you through it lose you, and if you are sneaking Umbral Form veils you at once. Not while a decoy stands.
 
-First slot. No cooldown.
-
-Sneak with gunpowder in either hand to throw a Smoke Pellet. The throw spends one gunpowder. The smoke blinds creatures and hides players from mobs. A temporary screen of tinted glass folds around the cloud, with taller panels on the far side. The top edge fades just before the lower wall clears. The glass drops nothing and leaves grass and mycelium intact.
+How to use: Sneak and press swap hands.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `heightByLevel` | `2, 2, 3` | Peak height of the glass screen in blocks at levels 1, 2 and 3. |
-| `lastMillisByLevel` | `3000, 5000, 8000` | How long the lower wall stands at each level, in milliseconds. |
-| `maxBlocks` | `96` | Maximum glass blocks per throw. The lower wall takes priority. |
-
-### Lifted Traps
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Lifted Traps" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/2-lifted-traps.7f20fd5f0869-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: while you sneak, breaking a tripwire, pressure plate or empty trapped chest takes it as an item without triggering it, and a sculk sensor or sculk shrieker too when your tool has Silk Touch. Only a few traps count until you stand up and sneak again.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `trapsPerSneakByLevel` | `2, 4, 6` | Traps you can lift per sneak at levels 1, 2 and 3. |
-
-### Safe House
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Safe House" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/3-safe-house.1938cf3f9717-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: while Umbral Form keeps you invisible (it turns you invisible while you sneak unseen) under a roof a player built, a second layer of bonus armor builds beside Umbral Form's, at a share of its rate and size. The next hit you take breaks both layers.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `refillByLevel` | `1.5, 2, 2.5` | Ghost's Armor refill under your roof at levels 1, 2 and 3, as a multiple of its usual rate. |
-| `roofReach` | `6` | Blocks over your head searched for the roof. |
+| `cooldownMillisByLevel` | `20000, 16000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `width` | `5` | Wall width in blocks. |
+| `height` | `3` | Wall height in blocks. |
+| `distance` | `2` | Blocks between you and the wall, the way you face. |
+| `ticksByLevel` | `120, 160, 200` | How long the wall stands at levels 1, 2 and 3, in ticks. |
+| `rowDelayTicks` | `1` | Ticks between one row of glass and the next as the wall rises. |
+| `loseRange` | `24` | Mobs after you within this many blocks are checked for a sight line through the wall. |
+| `veilTicks` | `40` | Ticks Umbral Form veils you at once when you raise the wall while sneaking. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
 Stealth leading Axes makes the **Cleaving Shade**. [Swap lead to Axes](/adapt/mutation-abilities/axes#stealth)
 
 [← Previous](/adapt/mutation-abilities/stealth#architect "Stonewrought Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#blocking "Shielded Shade")
-
-**Headsman's Hew**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Headsman&#x27;s Hew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-headsmans-hew.5e18c239591c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Headsman&#x27;s Hew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-headsmans-hew.3cf90884d44d-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Woodsman's Switch**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Woodsman&#x27;s Switch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-woodsmans-switch.850478650434-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Woodsman&#x27;s Switch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-woodsmans-switch.f74ae6d488c4-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Ambush Cleave
 
@@ -201,40 +197,48 @@ Passive: a melee hit with an axe on a target that cannot see you (you sneak whil
 | `reach` | `3.5` | Reach of the cleave in blocks. |
 | `coneDot` | `0.3` | How wide the cone is, as the lowest facing dot a creature may sit at; 0 is a half circle. |
 
-### Armed Decoy
+### Woodsman's Switch
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Armed Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-armed-decoy.c6ce141ac331-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Woodsman&#x27;s Switch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-woodsmans-switch.850478650434-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Woodsman&#x27;s Switch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-woodsmans-switch.f74ae6d488c4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 2 s, 1.5 s, 1 s at levels 1, 2 and 3.
+Second slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3. Requires [Phantom Decoy](/adapt/upgrades/stealth#phantom-decoy-upgraded-stealth-phantom-decoy).
 
-While you hold an axe, your Phantom Decoy turns and swings back at mobs that hit it. Its counter deals a share of your attack damage and applies shred stacks, lowering the attacker’s armor and armor toughness for a few seconds.
+After a Decoy Swap with an axe in your main hand, your first swing is a full turn that hits every creature that was attacking your decoy as an unseen hit, and splits their armor.
+
+How to use: Swap with your decoy while holding an axe, then swing.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `2000, 1500, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `sunderStacksByLevel` | `1, 2, 3` | Sunder stacks put on the hunter at levels 1, 2 and 3. |
-| `cleaveShare` | `0.5` | Share of your attack damage the Cleave hit back deals. |
-| `shredPerStack` | `2` | Armor points removed per Sunder stack. |
-| `toughnessShredRatio` | `0.5` | Share of each stack's armor shred also taken from armor toughness. |
-| `sunderTicks` | `120` | How long the Sunder stacks last, in ticks. |
+| `cooldownMillisByLevel` | `8000, 6000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `arcDamageByLevel` | `1, 1.2, 1.5` | Share of the swing's damage each decoy attacker takes at levels 1, 2 and 3. |
+| `radius` | `4` | Reach of the turn around you in blocks. |
+| `recordRadius` | `16` | How far around the decoy creatures on it are noted when you swap, in blocks. |
+| `windowMillis` | `1500` | How long after arriving the swing counts, in milliseconds. |
 
-### Quiet Woodcutter
+### Headsman's Hew
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Quiet Woodcutter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-quiet-woodcutter.7193421304b8-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Headsman&#x27;s Hew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-headsmans-hew.5e18c239591c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Headsman&#x27;s Hew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-headsmans-hew.3cf90884d44d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Death Mark](/adapt/upgrades/stealth#death-mark-upgraded-stealth-death-mark).
 
-Passive: while Umbral Form keeps you invisible (it turns you invisible while you sneak unseen), chopping logs with an axe does not reveal you, and mobs near you that were hunting you lose track of you. Only a few logs count until you stand up and sneak again.
+An axe hit on a creature that is not after you, which Death Mark does not kill, takes a share of its max health ignoring armor and full Sunder stacks.
+
+How to use: Hit a creature busy with something else.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `logsByLevel` | `4, 8, 16` | Logs you can chop per meld at levels 1, 2 and 3. |
-| `hushRadius` | `16` | Reach in blocks of the mobs the falling wood does not alert. |
+| `shareByLevel` | `0.35, 0.45, 0.6` | Share of the creature's max health dealt as extra damage at levels 1, 2 and 3. |
+| `maxExtra` | `60` | Most extra damage one hit deals to an ordinary creature. |
+| `bossShareByLevel` | `0.05, 0.075, 0.1` | Share of a boss's max health dealt as extra damage at levels 1, 2 and 3. |
+| `bossMaxExtra` | `30` | Most extra damage one hit deals to a boss. |
+| `perMobMillis` | `20000` | How long before the same creature can be hewn again, in milliseconds. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
@@ -242,99 +246,92 @@ Stealth leading Blocking makes the **Shielded Shade**. [Swap lead to Blocking](/
 
 [← Previous](/adapt/mutation-abilities/stealth#axes "Cleaving Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#brewing "Distilled Shade")
 
-**Bulwark Double**
+### Bulwark Double
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bulwark Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/1-bulwark-double.e42cfb10ca04-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bulwark Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/1-bulwark-double.57797404a22e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Blindside Bash**
+First slot. No cooldown. Requires [Phantom Decoy](/adapt/upgrades/stealth#phantom-decoy-upgraded-stealth-phantom-decoy).
+
+With a shield in your inventory your Phantom Decoy carries it: arrows and tridents that hit it fly back at their shooters, melee hits are thrown back at their owners, and each blocked hit keeps it standing longer.
+
+How to use: Make a decoy with a shield in your inventory.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reflectByLevel` | `1, 1.25, 1.5` | Share of a returned projectile's damage it deals at levels 1, 2 and 3. |
+| `counterByLevel` | `0.5, 0.75, 1` | Share of a melee hit's damage thrown back at its owner at levels 1, 2 and 3. |
+| `bonusTicksPerBlock` | `20` | Life the decoy gains from each blocked hit, in ticks. |
+| `maxBonusTicksByLevel` | `120, 160, 200` | Most life one decoy can gain at levels 1, 2 and 3, in ticks. |
+| `knockback` | `0.5` | Horizontal knockback a countered attacker takes. |
+| `knockbackLift` | `0.25` | Upward knockback a countered attacker takes. |
+| `minReturnSpeed` | `1.6` | Slowest a returned projectile flies, in blocks per tick. |
+| `quietTicks` | `10` | Ticks a countered hit's damage provokes nothing from the attacker's group. |
+| `flightMillis` | `30000` | How long a returned projectile keeps its damage share, in milliseconds. |
+| `maxRemembered` | `1024` | Returned projectiles and decoys remembered before old records are dropped. |
+
+### Blindside Bash
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blindside Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash.372fd007cb37-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blindside Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash.2e9915706c80-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Shadow Guard**
+Second slot. No cooldown. Requires [Bulwark Bash](/adapt/14-skill-blocking#bulwark-bash-blocking-bulwark-bash).
+
+A shield bash on a creature that cannot see you staggers it and blinds the creatures around it, and you stay hidden. Small creatures die to Death Mark as usual. A creature cannot be staggered again for a while after.
+
+How to use: Shield-bash an unaware creature.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `staggerTicksByLevel` | `40, 60, 60` | How long the bashed creature is held at levels 1, 2 and 3, in ticks. |
+| `splashRadius` | `3` | Radius around the target in which creatures are shoved and blinded, in blocks. |
+| `blindTicks` | `40` | Ticks of Blindness for creatures around the target. |
+| `splashKnockback` | `0.6` | Horizontal shove for creatures around the target. |
+| `splashLift` | `0.25` | Upward shove for creatures around the target. |
+| `immunityMillis` | `15000` | Milliseconds after a stagger ends before the same creature can be staggered again. |
+| `playerSlowTicks` | `20` | Ticks of Slowness a player hit this way gets instead of a stagger. |
+| `playerSlowAmplifier` | `1` | Amplifier of that Slowness; 1 is Slowness II. |
+| `playerShieldDisableTicks` | `60` | Ticks a player's shield stays disabled instead of a stagger. |
+| `quietTicks` | `4` | Ticks the bash hit itself provokes nothing and ends no veil. |
+| `followQuietTicks` | `40` | Ticks after a stagger in which your hits on it and the creatures around it stay quiet. |
+| `judgeMillis` | `1500` | Milliseconds between an unseen strike being judged and its bash confirming. |
+
+### Shadow Guard
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shadow Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/3-shadow-guard.d10c4d61a0a9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shadow Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/3-shadow-guard.3802e66fd6af-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Shielded Decoy
+Third slot. No cooldown. Requires [Mirror Guard](/adapt/upgrades/blocking#mirror-guard-upgraded-blocking-mirror-guard) and [Umbral Form](/adapt/upgrades/stealth#umbral-form-upgraded-stealth-umbral-form).
 
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Shielded Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/1-shielded-decoy.876ed6b47404-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Needs Mirror Guard. Each perfect guard refills your ghost armor and charges it. When a blow breaks charged ghost armor, the blow is negated and mirrored back as if you had guarded it. Higher levels also slow the attacker and hide you again.
 
-First slot. No cooldown.
-
-Your Phantom Decoy raises a shield against attacks from the front. A hit from behind makes it turn toward the attacker. Each blocked melee hit counts toward a counter stack. Land a melee hit before the stacks expire to spend them all for extra damage.
-
-The shield can send a mob’s normal or spectral arrows back toward the shooter. The returning arrow travels through the world, so a moving shooter can dodge it. Each decoy can return a limited number of arrows.
+How to use: Land a Mirror Guard, then take a hit.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reflectsByLevel` | `1, 2, 3` | Arrows each decoy sends back at levels 1, 2 and 3. |
-| `hitsPerStackByLevel` | `2, 1, 1` | Melee hits on the decoy per counter stack at levels 1, 2 and 3. |
-| `maxStacksByLevel` | `3, 4, 5` | Most counter stacks held at levels 1, 2 and 3. |
-| `damagePerStack` | `1.5` | Extra damage per stack on your next melee hit. |
-| `stackMillis` | `10000` | How long stacks wait for your next hit, in milliseconds. |
-| `maxRememberedDecoys` | `1024` | Decoys remembered for their reflect count before the record is cleared. |
-
-### Smoke Wall
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Smoke Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-smoke-wall.938c6e30014e-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Press sneak with gunpowder in either hand to throw a smoke cloud where you look, using one gunpowder: it blinds everything inside and hides players in it from mobs. While the cloud lasts, any projectile that passes through it deals much less damage to what it hits, your own included.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `cutByLevel` | `0.5, 0.7, 0.9` | Share of projectile damage the smoke takes away at levels 1, 2 and 3. |
-| `maxWalls` | `64` | Most smoke walls standing at once across the server. |
-
-### Vanish Guard
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Vanish Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/3-vanish-guard.6abf3f30e477-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
-
-Passive: while Umbral Form keeps you invisible (it turns you invisible while you sneak unseen), the next hit a mob or player lands on you is blocked completely, with or without a shield. The block ends your invisibility.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `parryShare` | `1` | Share of the hit the parry turns aside. |
+| `reflectByLevel` | `0.6, 0.8, 1` | Share of a melee hit dealt back to its attacker at levels 1, 2 and 3. |
+| `autoGuardMinMillis` | `4000` | Least time between two automatic guards, in milliseconds. |
+| `playerReflectCap` | `8` | Most damage one automatic guard deals back to a player. |
+| `slowFromLevel` | `2` | First level at which the attacker is slowed. |
+| `slowTicks` | `20` | Ticks the attacker is slowed. |
+| `slowAmplifier` | `1` | Amplifier of that Slowness; 1 is Slowness II. |
+| `veilFromLevel` | `3` | First level at which you drop back into the veil and the attacker loses you. |
+| `veilTicks` | `30` | Ticks of veil after the guard. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
 Stealth leading Brewing makes the **Distilled Shade**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#stealth)
 
 [← Previous](/adapt/mutation-abilities/stealth#blocking "Shielded Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#chronos "Timeless Shade")
-
-**Cataract**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Cataract" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-cataract.cedfa3cb635f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cataract" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-cataract.ee766dcb9330-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Bottled Shadow**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-bottled-shadow.c0b56cfd8802-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bottled Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-bottled-shadow.57f44ab9994d-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Coated Ambush
 
@@ -343,45 +340,64 @@ Stealth leading Brewing makes the **Distilled Shade**. [Swap lead to Brewing](/a
 <video aria-label="Third-person demonstration of Coated Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/1-coated-ambush.a44924d76c50-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-Passive: with a potion that has a harmful effect in your off hand, a melee hit on a target that cannot see you (you sneak while it looks away, or you are invisible) uses up the potion. The target gets its harmful effects for longer than the potion would.
+An unseen hit spends one harmful potion from your off hand or hotbar and doses the target and the creatures around it one level stronger and twice as long. The others do not turn on you. Players get the potion's plain effects.
+
+How to use: Strike unseen with a harmful potion in your hotbar.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `durationScaleByLevel` | `1.5, 2, 3` | How many times the potion's duration the target gets at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `3, 4, 5` | Blocks around the target that the dose reaches at levels 1, 2 and 3. |
+| `durationScale` | `2` | How many times as long each harmful effect lasts. |
+| `maxAmplifier` | `3` | Highest effect level the dose can reach, counted from 0, never below the potion's own. |
+| `maxDurationTicks` | `12000` | Longest a boosted effect runs, in ticks, never below the potion's own. |
+| `maxTargets` | `16` | Most mobs besides the target one dose reaches. |
+| `calmTicks` | `60` | How long the dosed mobs stay calm toward you, in ticks. |
 
-### Laced Smoke
+### Bottled Shadow
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Laced Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-laced-smoke.9d490ec7835b-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bottled Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-bottled-shadow.c0b56cfd8802-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bottled Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-bottled-shadow.57f44ab9994d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 3 min.
 
-Press sneak with gunpowder in one hand and a lingering potion in the other to throw a smoke cloud where you look: it blinds everything inside and hides players in it from mobs. The potion is used up, and every mob in the cloud gets its effects for a share of their time. Players never do.
+Drinking Invisibility gives you Deep Veil for the potion's length: creatures count you hidden at any speed and notice you only from close by. An attack shows you for a second. Players still see the potion's particles, your footsteps and your armor. A hit on you ends it, and it recharges after it ends.
+
+How to use: Drink a potion of Invisibility.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `durationShareByLevel` | `0.4, 0.6, 0.8` | Share of the potion's duration the mobs in the cloud get at levels 1, 2 and 3. |
-| `maxTargets` | `32` | Most creatures dosed on each pulse. |
+| `maxMillisByLevel` | `60000, 120000, 180000` | Longest Deep Veil lasts at levels 1, 2 and 3, in milliseconds. |
+| `noticeRadius` | `2` | Blocks within which a mob still notices you in Deep Veil. |
+| `shakeOffRadius` | `24` | Blocks around you within which creatures after you lose you as Deep Veil starts. |
+| `revealMillis` | `1000` | How long an attack shows you, in milliseconds. |
+| `cooldownMillis` | `180000` | Time after Deep Veil ends before it can start again, in milliseconds. |
 
-### Umbral Refill
+### Cataract
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Umbral Refill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-umbral-refill.90e324329dc6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cataract" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-cataract.cedfa3cb635f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cataract" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-cataract.ee766dcb9330-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: each kill you make while sneaking adds a few seconds to each beneficial effect a potion gave you, whether you drank it, were splashed or stood in its cloud. An effect never runs longer than the potion first gave it.
+A creature blinded, darkened or nauseated by your own splash, cloud, Coated Ambush or bandolier dose cannot see you for a few seconds. It drops you, every hit on it counts as unseen whichever way it faces, and hitting it does not give you away. Each Decay or Fatigue brew of yours on it adds a second. After the window it cannot be blinded this way again for a while. Creatures only.
+
+How to use: Hit creatures with your Blindness, Darkness or Nausea brews.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `refillMillisByLevel` | `5000, 8000, 12000` | Time added to each good potion effect per crouched kill at levels 1, 2 and 3, in milliseconds. |
+| `windowTicksByLevel` | `100, 140, 180` | Longest a creature stays unable to see you from one brew at levels 1, 2 and 3, in ticks. |
+| `extraTicksPerDebuff` | `20` | Ticks each Decay or Fatigue brew of yours on the creature adds to its window. |
+| `maxExtraTicks` | `100` | Most ticks Decay and Fatigue can add to one window. |
+| `lockoutMillis` | `20000` | How long a creature cannot get another window after one ends, in milliseconds. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
@@ -396,7 +412,7 @@ Stealth leading Chronos makes the **Timeless Shade**. [Swap lead to Chronos](/ad
 <video aria-label="Third-person demonstration of Still Shadows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/1-still-shadows.33303bae7cd8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Shadowmeld](/adapt/29-skill-stealth#shadowmeld-stealth-shadowmeld).
 
 Passive: while Umbral Form keeps you invisible (it turns you invisible while you sneak unseen), mobs near you get Slowness. At level 3, projectiles that come near you also stop and hang in the air until you stand up or are revealed.
 
@@ -404,12 +420,13 @@ Passive: while Umbral Form keeps you invisible (it turns you invisible while you
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `radiusByLevel` | `4, 6, 8` | Reach in blocks of the slowing aura at levels 1, 2 and 3. |
-| `slownessAmplifierByLevel` | `0, 1, 2` | Slowness amplifier at levels 1, 2 and 3; each step slows by 15%. |
+| `slownessAmplifierByLevel` | `0, 1, 2` | Slowness amplifier at levels 1, 2 and 3; mobs run at 1/(2 + amplifier) speed where time can be scaled, else each step slows by 15%. |
 | `projectilesFromLevel` | `3` | Level from which projectiles near you hang in the air. |
 | `slownessTicks` | `30` | How long each slowness pulse lasts, in ticks. |
 | `pulseMillis` | `1000` | Time between two aura pulses, in milliseconds. |
 | `maxEntities` | `32` | Most entities checked on each pulse. |
 | `maxProjectiles` | `16` | Most projectiles held at once. |
+| `maxHoldMillis` | `10000` | Longest a projectile hangs before it falls, in milliseconds. |
 
 ### Retracing Decoy
 
@@ -425,7 +442,7 @@ Passive: each decoy you leave with Phantom Decoy (a copy of you that nearby mobs
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `replayMillisByLevel` | `2000, 3000, 4000` | How much of your recent path the decoy replays at levels 1, 2 and 3, in milliseconds. |
+| `replayMillisByLevel` | `3000, 4500, 6000` | How much of your recent path the decoy replays at levels 1, 2 and 3, in milliseconds. |
 | `sampleMillis` | `250` | Time between two recorded points of your path, in milliseconds. |
 | `stepTicks` | `5` | Ticks the decoy spends on each recorded point. |
 
@@ -443,7 +460,7 @@ Passive: when a hit breaks Umbral Form's armor layer (bonus armor it builds whil
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hitsByLevel` | `2, 3, 4` | Hits of the same kind reduced after the break at levels 1, 2 and 3. |
+| `hitsByLevel` | `3, 4, 6` | Hits of the same kind reduced after the break at levels 1, 2 and 3. |
 | `reduction` | `0.3` | Share of each felt hit taken away, as Deja Vu reduces. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
@@ -465,7 +482,7 @@ Passive: a melee hit on a mob that cannot see you (you sneak while it looks away
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.3, 0.5, 0.7` | Chance an unseen hit takes the weapon apart at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.5, 0.75, 1` | Chance an unseen hit takes the weapon apart at levels 1, 2 and 3. |
 | `yieldByLevel` | `0.25, 0.4, 0.5` | Share of the weapon's materials you get at levels 1, 2 and 3. |
 
 ### Snatch and Pack
@@ -495,13 +512,13 @@ Passive: while you sneak, whenever your count of an ingot or gem rises to nine o
 
 Third slot. No cooldown.
 
-Passive: a melee hit on a pillager, vindicator or piglin that cannot see you (you sneak while it looks away, or you are invisible) may copy the pattern of the sword, axe or crossbow it holds. The next time you craft that weapon, part of its materials come back to you. Patterns are lost when you log out.
+An unseen hit on a mob wearing armor can lift the cut of its armor. Your next tool, weapon or armor craft from that material gives back part of it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.2, 0.3, 0.4` | Chance an unseen hit lifts the pattern at levels 1, 2 and 3. |
-| `savedByLevel` | `0.25, 0.35, 0.5` | Share of the weapon's ingredients given back on the next craft at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.5, 0.75, 1` | Chance an unseen hit lifts the pattern at levels 1, 2 and 3. |
+| `savedByLevel` | `0.25, 0.35, 0.5` | Share of the patterned material given back on the next tool, weapon or armor craft at levels 1, 2 and 3, at least one. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
 
@@ -515,7 +532,7 @@ Stealth leading Discovery makes the **Wayfaring Shade**. [Swap lead to Discovery
 <video aria-label="First-person demonstration of Shadow Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-discovery/1-shadow-survey.b352366e4a88-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Shadowmeld](/adapt/29-skill-stealth#shadowmeld-stealth-shadowmeld).
 
 Passive: while Umbral Form keeps you invisible (it turns you invisible while you sneak unseen), chests, barrels and spawners around you get an outline only you can see, through walls. From level 2, mobs around you glow for you too.
 
@@ -541,7 +558,7 @@ Passive: your first melee hit on each mob that cannot see you (you sneak while i
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.05, 0.1, 0.15` | Chance an unseen hit lifts a relic at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.15, 0.25, 0.4` | Chance an unseen hit lifts a relic at levels 1, 2 and 3. |
 
 ### Stone Ghost
 
@@ -557,7 +574,7 @@ Passive: while Umbral Form keeps you invisible (it turns you invisible while you
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fasterByLevel` | `0.2, 0.35, 0.5` | How much faster Ghost's Armor refills underground at levels 1, 2 and 3. |
+| `fasterByLevel` | `0.35, 0.5, 0.75` | How much faster Ghost's Armor refills underground at levels 1, 2 and 3. |
 | `stoneHardness` | `1.5` | Least hardness of the block underfoot that counts as stone. |
 | `ceilingReach` | `4` | Blocks over your head searched for a stone ceiling. |
 
@@ -573,13 +590,13 @@ Stealth leading Enchanting makes the **Runic Shade**. [Swap lead to Enchanting](
 <video aria-label="First-person demonstration of Lifted Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/1-lifted-enchant.d3e73086d896-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+First slot. Cooldown: 16 s, 11 s, 7 s at levels 1, 2 and 3.
 
 Passive: a melee hit on a mob that cannot see you (you sneak while it looks away, or you are invisible) takes the highest enchantment off its gear and gives it to you on an enchanted book. Each mob loses one enchantment at most, and at level 1 the book is one level lower. Gear the mob picked up off the ground, such as a dropped player item, is left alone.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `16000, 11000, 7000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `levelsLostByLevel` | `1, 0, 0` | Enchantment levels lost on the way to the book at levels 1, 2 and 3. |
 
 ### Thorny Double
@@ -616,7 +633,7 @@ Passive: while you sneak, enchanted gear and enchanted books near you fly into y
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraReachByLevel` | `2, 3, 4` | Blocks added to Item Snatch's reach for enchanted items at levels 1, 2 and 3. |
+| `extraReachByLevel` | `4, 6, 8` | Blocks added to Item Snatch's reach for enchanted items at levels 1, 2 and 3. |
 | `snatchReach` | `3` | Item Snatch's own reach the bonus adds to, in blocks. |
 | `maxItems` | `16` | Most enchanted drops pulled on each pulse. |
 | `pulseMillis` | `200` | Time between two pulls while you sneak, in milliseconds. |
@@ -679,14 +696,16 @@ Press sneak holding dirt, sand, gravel or another soft ground block, and no gunp
 </div>
 </details>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Phantom Decoy](/adapt/upgrades/stealth#phantom-decoy-upgraded-stealth-phantom-decoy).
 
-Passive: when you leave a decoy with Phantom Decoy (a copy of you that nearby mobs attack instead of you) while holding dirt, sand, gravel or another soft ground block in your main hand, one block is used up and the decoy stands longer.
+A shadow decoy uses one loose block of dirt, sand or other soft ground from your pack to stand up to four times longer. Hold the block to choose its disguise.
+
+How to use: Leave a decoy with a soft block in hand or in your pack.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lifetimeByLevel` | `1.5, 2, 2.5` | How many times Phantom Decoy's lifetime a packed decoy stands, at levels 1, 2 and 3. |
+| `lifetimeByLevel` | `2, 3, 4` | How many times Phantom Decoy's lifetime a packed decoy stands, at levels 1, 2 and 3. |
 
 ### Sounding Steps
 
@@ -701,7 +720,7 @@ Passive: while you sneak, ore blocks around you get an outline only you can see,
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `4, 6, 8` | Reach in blocks of the ore outlines at levels 1, 2 and 3. |
+| `reachByLevel` | `6, 10, 14` | Reach in blocks of the ore outlines at levels 1, 2 and 3. |
 | `maxMarkers` | `24` | Most ore blocks outlined per scan. |
 | `markerTicks` | `50` | How long an ore outline lasts, in ticks. |
 | `pulseMillis` | `2000` | Time between two scans while you sneak, in milliseconds. |
@@ -712,55 +731,52 @@ Stealth leading Golemancy makes the **Clockwork Shade**. [Swap lead to Golemancy
 
 [← Previous](/adapt/mutation-abilities/stealth#excavation "Earthen Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#herbalism "Verdant Shade")
 
-**Golem Cover**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/2-golem-cover.1a0228449edf-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Golem Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/2-golem-cover.3cef2395414d-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Hollow Golem**
+### Hollow Golem
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hollow Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/1-hollow-golem.5ef2bdd537a3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hollow Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/1-hollow-golem.4baa64909230-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Golem Double
+First slot. Cooldown: 30 s.
 
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Golem Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/1-golem-double.9636c206b4f4-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Ride inside one of your own golems, hidden from every creature, while it keeps to its orders and you take half of the damage it takes. Step out behind what it faces, veiled, with a Death Mark opening on that creature, as the golem pulls every creature near it onto itself.
 
-First slot. No cooldown.
-
-Passive: when you leave a decoy with Phantom Decoy while one of your golems is nearby, the golem takes the decoy's place: mobs hunting you turn on it, and it takes less damage for a few seconds. While it stands in for you, press swap hands to trade places with it.
+How to use: Sneak and right-click your golem with an empty hand. Sneak again to step out.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reductionByLevel` | `0.25, 0.4, 0.5` | Share of damage the wrapped golem is spared at levels 1, 2 and 3. |
-| `wrapMillisByLevel` | `3000, 4000, 5000` | How long the golem stays wrapped at levels 1, 2 and 3, in milliseconds. |
-| `golemRadius` | `16` | Reach in blocks searched for your golem. |
-| `aggroRadius` | `12` | Reach in blocks of the hunters sent at the golem. |
+| `cooldownMillisByLevel` | `30000, 30000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rideMillisByLevel` | `8000, 10000, 12000` | How long you can ride inside the golem at levels 1, 2 and 3, in milliseconds. |
+| `damageShare` | `0.5` | Share of the damage the golem takes that you take too while inside. |
+| `tauntRadius` | `8` | Reach in blocks round the golem whose creatures it pulls onto itself when you step out. |
+| `tauntTicks` | `60` | How long pulled creatures keep the golem as their target, in ticks. |
+| `tauntLimit` | `32` | Most creatures pulled onto the golem at once. |
+| `exitCueTicks` | `10` | Time the golem creaks before you step out, in ticks. |
+| `exitVeilTicks` | `40` | How long you stay veiled after stepping out, in ticks. |
+| `openingMillis` | `2000` | How long the Death Mark opening on the creature you step out behind stays, in milliseconds. |
+| `behindBlocks` | `1.5` | Blocks behind the creature you step out at. |
+| `sideBlocks` | `1.5` | Blocks behind the golem you step out at when no creature is in front of it. |
+| `aheadDot` | `0.3` | How squarely in front of the golem a creature must stand to count as what it faces, from 0 to 1. |
 
-### Overflow Snatch
+### Golem Cover
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overflow Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/2-overflow-snatch.4531fd880d42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/2-golem-cover.1a0228449edf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/2-golem-cover.3cef2395414d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: while you sneak with your inventory and hotbar full, drops near you are sent to your nearest Gatherer golem (a golem with a Gatherer Core, which collects items and carries them home) instead of staying on the ground.
+A creature that spots you while one of your awake golems stands near takes the golem as its target instead, and you stay hidden. Each creature is turned once in a while.
+
+This ability is passive near your golems.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `golemRadiusByLevel` | `8, 16, 32` | Reach in blocks of the Gatherer golem the drops go to at levels 1, 2 and 3. |
-| `snatchReach` | `3` | Item Snatch's reach for the drops, in blocks. |
-| `maxItems` | `16` | Most drops sent on each pulse. |
-| `pulseMillis` | `250` | Time between two sends while you sneak, in milliseconds. |
+| `radiusByLevel` | `12, 16, 24` | How near one of your awake golems must be to take a creature's attention at levels 1, 2 and 3, in blocks. |
+| `perMobMillis` | `10000` | How long a creature turned onto a golem cannot be turned again, in milliseconds. |
 
 ### Flanking Assassin
 
@@ -769,15 +785,17 @@ Passive: while you sneak with your inventory and hotbar full, drops near you are
 <video aria-label="Third-person demonstration of Flanking Assassin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-golemancy/3-flanking-assassin.ea346cb169ba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3. Requires [Death Mark](/adapt/upgrades/stealth#death-mark-upgraded-stealth-death-mark).
 
-Passive: with Death Mark, once a mob has been fighting one of your golems for a moment, your melee hits on it count as unseen for Death Mark (an unseen hit kills a mob under a health cap outright, or robs it), even while it faces you.
+A creature that has been fighting one of your golems counts as unseen when you strike it, so Death Mark executes it within its cap on a flank cooldown of its own.
+
+How to use: Strike a creature fighting your golem.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `unawareMillisByLevel` | `1500, 1000, 500` | How long a creature must fight your golem before it counts as unaware, at levels 1, 2 and 3, in milliseconds. |
-| `openingMillis` | `500` | How long the opening stays for the hit that set it, in milliseconds. |
+| `cooldownMillisByLevel` | `4000, 3000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `targetMillis` | `500` | How long a creature must have been fighting your golem before it counts as unseen, in milliseconds. |
+| `excludeMillis` | `1000` | How long Death Mark ignores a creature this ability executed, in milliseconds. |
 | `maxTracked` | `4096` | Creatures tracked at once before the record is cleared. |
 
 ## Herbalism {#herbalism .pt-4 .pt-md-0}
@@ -786,100 +804,78 @@ Stealth leading Herbalism makes the **Verdant Shade**. [Swap lead to Herbalism](
 
 [← Previous](/adapt/mutation-abilities/stealth#golemancy "Clockwork Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#hunter "Feral Shade")
 
-**Greenstep**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Greenstep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-greenstep.6aafcef43fe2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Greenstep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-greenstep.9c0dc0096207-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Reaping**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Reaping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-reaping.f54c6c1a0450-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Reaping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-reaping.29b98a818956-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Tall Grass**
+### Tall Grass
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tall Grass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/1-tall-grass.d312f74e6450-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tall Grass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/1-tall-grass.36f157f62146-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Hedge Hide
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Hedge Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/1-hedge-hide.abb0989f3cab-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 First slot. No cooldown.
 
-Passive: while you sneak in tall grass, crops or flowers, you turn invisible and mobs cannot target you unless one watches you from close range. From level 2, crop drops near you fly into your inventory, and seeds, carrots and potatoes among them are planted on empty farmland beside you.
+While you walk or sneak with your feet in grass, ferns, crops, flowers, leaves or bushes, only a mob right beside you can see you. From level 2 each step onto a bare grass block sprouts grass, and at level 3 also ferns and tall grass.
+
+How to use: Walk through plant cover.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `concealedBeyondByLevel` | `6, 4, 2` | Only a mob watching from within this many blocks sees you while you sneak in plants, at levels 1, 2 and 3. |
-| `snatchFromLevel` | `2` | Level from which the cover pulls crop drops and sows their seeds. |
-| `snatchRange` | `4` | Reach in blocks crop drops are pulled from. |
-| `maxItemsPerPulse` | `8` | Most drops pulled each pulse. |
-| `sowReach` | `2` | Reach in blocks searched for empty farmland to sow on. |
-| `pulseMillis` | `500` | Time between two cover pulses while you sneak in plants, in milliseconds. |
+| `watcherRange` | `2` | Only a mob within this many blocks can see you while you walk or sneak in plants. |
+| `sproutFromLevel` | `2` | Level from which each step onto a bare grass block sprouts short grass. |
+| `tallFromLevel` | `3` | Level from which a sprout may also be a fern or tall grass. |
+| `tallChance` | `0.25` | Chance a sprout at the top level is tall grass. |
+| `fernChance` | `0.25` | Chance a sprout at the top level is a fern, after tall grass. |
 
-### Scarecrow Decoy
+### Greenstep
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Scarecrow Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-scarecrow-decoy.4fa8847a0f1a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Scarecrow Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-scarecrow-decoy.591a3551ecd2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Greenstep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-greenstep.6aafcef43fe2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Greenstep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-greenstep.9c0dc0096207-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3. Requires [Phantom Decoy](/adapt/upgrades/stealth#phantom-decoy-upgraded-stealth-phantom-decoy).
 
-Passive: a decoy you leave with Phantom Decoy while standing on farmland stands longer, and while it stands, crops on farmland around it grow a stage now and then.
+With no decoy standing, press the swap key while looking at grass, crops, flowers or leaves you can see to step into them, hidden. Every mob around the spot you left loses you, and your first hit within 2 seconds on a creature that cannot see you is a Death Mark opening.
+
+How to use: Look at plant cover, sneak and swap hands.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lifetimeByLevel` | `1.5, 1.75, 2` | How many times Phantom Decoy's lifetime the decoy stands on farmland, at levels 1, 2 and 3. |
-| `radiusByLevel` | `2, 3, 4` | Radius in blocks of the growth pulses at levels 1, 2 and 3. |
-| `pulseTicks` | `20` | Ticks between two growth pulses. |
-| `growChance` | `0.2` | Chance that each crop in range grows one stage on a pulse. |
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `16, 24, 32` | How far away the plant cover may be at levels 1, 2 and 3, in blocks. |
+| `veilTicks` | `60` | How long you stay veiled after arriving, in ticks. |
+| `loseRange` | `16` | Radius around where you left within which mobs lose you as a target, in blocks. |
+| `openingWindowMillis` | `2000` | How long after arriving the first hit on an unaware creature is a Death Mark opening, in milliseconds. |
+| `sampleStep` | `0.25` | Spacing of the samples along your view when looking for cover, in blocks. |
+| `minDistance` | `0.75` | How far in front of your eyes the search for cover starts, in blocks. |
 
-### Hidden Forage
+### Reaping
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Hidden Forage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-hidden-forage.dc9b4b394ced-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Reaping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-reaping.f54c6c1a0450-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-reaping.29b98a818956-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Death Mark](/adapt/upgrades/stealth#death-mark-upgraded-stealth-death-mark).
 
-Passive: each kill you make while sneaking in tall grass, crops or flowers fills your food bar by a few hunger points and some saturation.
+An unseen hit with a hoe strikes like the sword of the same material, plus the hoe's Sharpness. When it is a Death Mark execution, unaware creatures beside the victim that Death Mark could kill die with it.
+
+How to use: Strike an unaware creature with a hoe.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `foodByLevel` | `2, 3, 4` | Extra hunger and saturation per crouched kill among plants at levels 1, 2 and 3. |
+| `reapCountByLevel` | `1, 2, 3` | Most other creatures one execution reaps at levels 1, 2 and 3. |
+| `reapRadius` | `3` | How far from the struck creature a creature can be and still be reaped, in blocks. |
+| `swordDamageByTier` | `copper = 5, diamond = 7, golden = 4, iron = 6, netherite = 8, stone = 5, wooden = 4` | The attack damage of the sword of each hoe material an unseen hoe hit is raised to, keyed by material name. |
+| `sharpnessBase` | `0.5` | Damage of a Sharpness enchantment before its per level part. |
+| `sharpnessPerLevel` | `0.5` | Extra damage per level of Sharpness on the hoe. |
 
 ## Hunter {#hunter .pt-4 .pt-md-0}
 
 Stealth leading Hunter makes the **Feral Shade**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#stealth)
 
 [← Previous](/adapt/mutation-abilities/stealth#herbalism "Verdant Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/stealth#kinetics "Kinetic Shade")
-
-**Wounded Prey**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Wounded Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/3-wounded-prey.45d866788c38-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wounded Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/3-wounded-prey.f0c1a8d1642b-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Borrowed Bruises**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Borrowed Bruises" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises.f03ff29a8e71-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Borrowed Bruises" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises.64ceb2516d13-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Stalker's Ramp
 
@@ -889,47 +885,56 @@ Stealth leading Hunter makes the **Feral Shade**. [Swap lead to Hunter](/adapt/m
 
 First slot. No cooldown.
 
-Passive: a melee hit on a target that cannot see you (you sneak while it looks away, or you are invisible) starts the ramp of Apex Predator, which stands in for Predator Focus, on it already part way up and makes it glow for a few seconds. Further hits climb that same ramp as Apex Predator does. Without Apex Predator there is no ramp to start.
+An unseen hit starts Apex Predator's focus at or near full and outlines the target for you for 10 s. The focus carries to your next target if you reach it in time.
+
+How to use: Open with an unseen hit, then keep killing.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `startShareByLevel` | `0.5, 0.75, 1` | Share of Apex Predator's full ramp an ambush starts at, at levels 1, 2 and 3. |
-| `trailTicks` | `200` | How long the blood trail marks the target, in ticks. |
+| `seedByLevel` | `0.75, 1, 1` | Share of Apex Predator's cap an unseen hit starts the ramp at, at levels 1, 2 and 3. |
+| `carryMillisByLevel` | `7000, 11000, 15000` | How long after a target dies or you switch the ramp still carries to the next target, in milliseconds, at levels 1, 2 and 3. |
+| `outlineTicks` | `200` | How long an unseen hit outlines the target for you, in ticks. |
 
-### Decoy Instinct
+### Borrowed Bruises
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Decoy Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-decoy-instinct.fc484a9f07aa-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Borrowed Bruises" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises.f03ff29a8e71-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Bruises" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises.64ceb2516d13-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Phantom Decoy](/adapt/upgrades/stealth#phantom-decoy-upgraded-stealth-phantom-decoy).
 
-Passive: each decoy you leave with Phantom Decoy is a copy of you that mobs attack instead of you. With Blood Frenzy, the first time a mob strikes each one, you get a share of Blood Frenzy's attack damage bonus for a moment, as if the hit had landed on you.
+Each mob hit on your Shadow Decoy counts as a hit on you. It starts Blood Frenzy at a share of its strength and half its hunger cost when it is not running, and fires your kept Struck boons.
+
+How to use: Let mobs strike your decoy.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `strengthShareByLevel` | `0.5, 0.75, 1` | Share of Hunter's Strength damage bonus given at levels 1, 2 and 3. |
-| `ticksPerHunterLevel` | `25` | Strength time per Hunter's Strength level, in ticks, as Hunter's Strength gives. |
-| `maxRememberedDecoys` | `1024` | Decoys remembered as already struck before the record is cleared. |
+| `strengthByLevel` | `0.6, 0.8, 1` | Share of Blood Frenzy's strength a decoy hit starts it at, at levels 1, 2 and 3. |
+| `boonCadenceMillis` | `2000` | Least time between two firings of the kept Struck boons, in milliseconds. |
 
-### Snare Ambush
+### Wounded Prey
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Snare Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/3-snare-ambush.040a7041fb08-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wounded Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/3-wounded-prey.45d866788c38-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wounded Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/3-wounded-prey.f0c1a8d1642b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: your first melee hit on a mob rooted by a Stalker's Trail snare (a trap that stops a mob in place) deals bonus damage.
+A mob you wound below a share of its health panics, drops every target and flees for 3 s. Your next hit on it counts as unseen, so Death Mark can finish it. Once per mob.
+
+How to use: Wound a creature.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `multiplierShareByLevel` | `0.75, 0.9, 1` | Share of Assassinate's multiplier the first hit gets at levels 1, 2 and 3. |
-| `assassinateMultiplier` | `2` | Assassinate's damage multiplier the opener borrows. |
-| `maxRemembered` | `4096` | Attacker and mob pairs remembered as opened before the record is cleared. |
+| `thresholdByLevel` | `0.4, 0.5, 0.6` | Share of its maximum health a hit must leave a mob at or below to make it panic, at levels 1, 2 and 3. |
+| `panicMillis` | `3000` | How long the mob panics and counts as unseen for you, in milliseconds. |
+| `fleeRadius` | `12` | How far from you a panicking mob runs, in blocks. |
+| `maxRemembered` | `4096` | Mobs remembered as already panicked before the record is cleared. |
 
 ## Kinetics {#kinetics .pt-4 .pt-md-0}
 
@@ -951,7 +956,7 @@ Sneak right out of a sprint to keep sliding at a share of your sprint speed, ins
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `keptSpeedByLevel` | `0.5, 0.75, 1` | Share of the skate speed kept when you drop into a crouch at levels 1, 2 and 3. |
+| `keptSpeedByLevel` | `0.75, 0.9, 1` | Share of the skate speed kept when you drop into a crouch at levels 1, 2 and 3. |
 | `hiddenFromLevel` | `2` | Level from which the crouched slide veils you. |
 | `slideMillis` | `1500` | How long a crouched slide lasts for hiding, in milliseconds. |
 | `sprintMemoryMillis` | `250` | How recent the last sprint step must be when you crouch, in milliseconds. |
@@ -989,7 +994,7 @@ Passive: while Umbral Form's armor layer (bonus armor it builds while you sneak 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `resistanceByLevel` | `0.3, 0.5, 0.7` | Knockback resistance while the layer is full at levels 1, 2 and 3; 1 stops all knockback. |
+| `resistanceByLevel` | `0.4, 0.65, 0.85` | Knockback resistance while the layer is full at levels 1, 2 and 3; 1 stops all knockback. |
 | `checkMillis` | `250` | Time between two checks of the layer, in milliseconds. |
 
 ## Nether {#nether .pt-4 .pt-md-0}
@@ -1013,7 +1018,7 @@ Press sneak with gunpowder in either hand to throw a smoke cloud where you look,
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `fireMillisByLevel` | `1000, 2000, 3000` | Burn time put on mobs in the cloud at levels 1, 2 and 3, in milliseconds. |
-| `fireResistanceMillisByLevel` | `3000, 4000, 5000` | Fire Resistance you get in the cloud at levels 1, 2 and 3, in milliseconds. |
+| `fireResistanceMillisByLevel` | `8000, 12000, 16000` | Fire Resistance you get in the cloud at levels 1, 2 and 3, in milliseconds. |
 | `fireReach` | `2` | Reach in blocks around the cloud searched for fire or lava outside the Nether. |
 | `maxTargets` | `32` | Most creatures affected on each pulse. |
 
@@ -1024,16 +1029,14 @@ Press sneak with gunpowder in either hand to throw a smoke cloud where you look,
 <video aria-label="Third-person demonstration of Lava Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-nether/2-lava-snatch.4027292038e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Item Snatch](/adapt/29-skill-stealth#item-snatch-stealth-snatch).
 
-Passive: while you sneak, drops near you that sit in lava or fire, or are already burning, fly into your inventory before they burn up.
+Item Snatch reaches into lava and fire: drops that fall in near you are snatched out before they burn. Items anyone threw are left to burn.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `2, 3, 4` | Reach in blocks over lava and fire at levels 1, 2 and 3. |
-| `maxItems` | `16` | Most drops saved on each pulse. |
-| `pulseMillis` | `150` | Time between two pulls while you sneak, in milliseconds. |
+| `reachByLevel` | `6, 9, 12` | Reach in blocks over lava and fire at levels 1, 2 and 3. |
 
 ### Crouched Ember
 
@@ -1049,7 +1052,7 @@ Passive: each mob or player you kill while sneaking gives you Fire Resistance fo
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fireResistanceMillisByLevel` | `5000, 10000, 15000` | Fire Resistance given per crouched kill at levels 1, 2 and 3, in milliseconds. |
+| `fireResistanceMillisByLevel` | `12000, 24000, 40000` | Fire Resistance given per crouched kill at levels 1, 2 and 3, in milliseconds. |
 
 ## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
@@ -1065,7 +1068,9 @@ Stealth leading Pickaxes makes the **Deep Shade**. [Swap lead to Pickaxes](/adap
 
 First slot. No cooldown.
 
-Sneak and break a tripwire, tripwire hook or pressure plate with a pickaxe to take it as an item without triggering it. From level 2 empty trapped chests work too, and at level 3 sculk sensors and sculk shriekers when the pickaxe has Silk Touch.
+Lift wires and pressure plates without triggering them. Higher ranks also lift empty trapped chests and, with Silk Touch, sculk sensors and shriekers.
+
+How to use: Sneak with a pickaxe and right-click or mine the trap.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1086,7 +1091,7 @@ Passive: each ore block you break while sneaking gives you back part of a hunger
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `foodPerOreByLevel` | `0.5, 1, 1.5` | Hunger points given back per ore mined crouched at levels 1, 2 and 3; halves add up. |
+| `foodPerOreByLevel` | `1, 1.5, 2.5` | Hunger points given back per ore mined crouched at levels 1, 2 and 3; halves add up. |
 
 ### Hidey Hole
 
@@ -1095,14 +1100,14 @@ Passive: each ore block you break while sneaking gives you back part of a hunger
 <video aria-label="Third-person demonstration of Hidey Hole" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-pickaxe/3-hidey-hole.172da999c9e4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 40 s, 30 s, 20 s at levels 1, 2 and 3.
+Third slot. Cooldown: 30 s, 21 s, 14 s at levels 1, 2 and 3.
 
 Sneak inside a one by two hole you mined yourself a short time ago, walled in on at least three sides, to turn invisible at once, so mobs cannot target you, for as long as you stay crouched in it.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `40000, 30000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holeMillisByLevel` | `15000, 30000, 45000` | How recently the hole must have been mined at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `30000, 21000, 14000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `holeMillisByLevel` | `20000, 40000, 60000` | How recently the hole must have been mined at levels 1, 2 and 3, in milliseconds. |
 | `wallsNeeded` | `3` | Solid sides each of the two hole blocks needs, out of 4. |
 | `maxRemembered` | `64` | Blocks you mined remembered per player. |
 | `checkMillis` | `250` | Time between two hole checks while you crouch, in milliseconds. |
@@ -1139,16 +1144,18 @@ Carry regular arrows to let your Phantom Decoy draw a bow and track a mob drawn 
 <video aria-label="Third-person demonstration of Smoke Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/2-smoke-arrow.88204edeba3a-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+Second slot. Cooldown: 9 s, 7 s, 5 s at levels 1, 2 and 3.
 
 Shoot a fully drawn bow with gunpowder in your off hand, and the arrow bursts into a smoke cloud where it lands, using one gunpowder. The cloud blinds everything inside and hides players in it from mobs.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `9000, 7000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `sizeByLevel` | `0.5, 0.75, 1` | Size of the arrow's cloud against a thrown pellet at levels 1, 2 and 3. |
 | `fullDraw` | `0.95` | Draw force that counts as a full draw, from 0 to 1. |
 | `maxTrackedArrows` | `512` | Arrows in flight tracked at once before the record is cleared. |
+| `launchers` | `"*"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"*"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 
 ### Hunter's Sight Line
 
@@ -1163,7 +1170,7 @@ Passive: while you sneak and draw a bow or crossbow, mobs in the direction you a
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `16, 24, 32` | Reach in blocks of the outlines at levels 1, 2 and 3. |
+| `rangeByLevel` | `24, 36, 48` | Reach in blocks of the outlines at levels 1, 2 and 3. |
 | `coneDot` | `0.8` | How wide the aim cone is, as the lowest dot to a mob; 1 is a straight line. |
 | `maxMarks` | `16` | Most mobs outlined at once. |
 | `pulseMillis` | `500` | Time between two outline refreshes, in milliseconds. |
@@ -1205,7 +1212,7 @@ Throw an ender pearl while your decoy (the copy of you Phantom Decoy leaves) sta
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `16, 24, 32` | Farthest the decoy can be sent at levels 1, 2 and 3, in blocks. |
+| `rangeByLevel` | `24, 36, 48` | Farthest the decoy can be sent at levels 1, 2 and 3, in blocks. |
 | `keepMillis` | `1000` | How long after the landing your own pearl teleport is held back, in milliseconds. |
 | `maxRememberedDecoys` | `1024` | Decoys remembered as already sent before the record is cleared. |
 
@@ -1223,7 +1230,7 @@ Land a melee hit on a mob that cannot see you. If it dies from the hit or shortl
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `dropsByLevel` | `1, 2, 3` | Drops sent to your ender chest per unseen kill at levels 1, 2 and 3. |
+| `dropsByLevel` | `2, 3, 5` | Drops sent to your ender chest per unseen kill at levels 1, 2 and 3. |
 | `strikeMillis` | `1000` | How recent the unseen hit must be when the mob dies, in milliseconds. |
 | `maxTracked` | `4096` | Struck mobs tracked at once before the record is cleared. |
 
@@ -1247,7 +1254,7 @@ Passive: while you sneak in water, you turn invisible and mobs near you cannot s
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hiddenWithinByLevel` | `8, 16, 24` | Mobs within this many blocks do not see you while you sneak in water, at levels 1, 2 and 3. |
+| `hiddenWithinByLevel` | `12, 20, 28` | Mobs within this many blocks do not see you while you sneak in water, at levels 1, 2 and 3. |
 | `watchRadius` | `24` | Farthest a watching mob can be and still see you, in blocks. |
 | `aquaticFromLevel` | `3` | Level from which guardians and drowned cannot target you while you stay down. |
 | `checkMillis` | `250` | Time between two checks for watchers while you stay down, in milliseconds. |
@@ -1260,12 +1267,13 @@ Passive: while you sneak in water, you turn invisible and mobs near you cannot s
 
 Second slot. No cooldown.
 
-Passive: each kill you make while sneaking in water gives you back some air bubbles, so you can stay under longer.
+Kill a wild creature in water to refill your air. Finish it while crouched to vanish even with full lungs.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bubblesByLevel` | `3, 5, 8` | Air bubbles given back per crouched kill underwater at levels 1, 2 and 3; a full bar is 10. |
+| `veilTicksByLevel` | `40, 70, 100` | How many ticks a crouched kill conceals the diver at each rank. |
+| `bubblesByLevel` | `3, 5, 8` | Air bubbles given back per wild kill underwater at levels 1, 2 and 3; a full bar is 10. |
 
 ### Bait Decoy
 
@@ -1281,7 +1289,7 @@ Passive: a decoy you leave with Phantom Decoy in water draws every guardian and 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdMillisByLevel` | `3000, 5000, 8000` | How long the decoy holds the aquatic mobs at levels 1, 2 and 3, in milliseconds. |
+| `holdMillisByLevel` | `5000, 8000, 12000` | How long the decoy holds the aquatic mobs at levels 1, 2 and 3, in milliseconds. |
 | `drawRadius` | `24` | Reach in blocks the decoy draws guardians and drowned from. |
 | `drawTicks` | `10` | Ticks between two draws. |
 
@@ -1298,7 +1306,7 @@ Stealth leading Swords makes the **Bladed Shade**. [Swap lead to Swords](/adapt/
 <video aria-label="Third-person demonstration of Shadow Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/1-shadow-riposte.465727f380b5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. Cooldown: 15 s.
 
 Passive: when a mob or player hits you in melee while you sneak and no other mob hunts you, part of the hit is blocked and you Shadow Step behind the attacker (Phantom Decoy's teleport) with no Smoke Pellet used. With Death Mark, your next hit on it counts as unseen. It needs Shadow Step ready and has its own cooldown.
 
@@ -1341,7 +1349,7 @@ Passive: a sword hit while sprinting, soon after you stop sneaking, pushes you a
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraReachByLevel` | `1, 1.5, 2` | Blocks of reach added to the lunge at levels 1, 2 and 3. |
+| `extraReachByLevel` | `1.5, 2.5, 3.5` | Blocks of reach added to the lunge at levels 1, 2 and 3. |
 | `surgePerBlock` | `0.25` | Forward push per block of extra reach. |
 | `fromSneakMillis` | `1500` | How soon after leaving a sneak the lunge must start, in milliseconds. |
 | `coverTicks` | `20` | How long the reach and veil last, in ticks. |
@@ -1366,7 +1374,7 @@ Passive: while you are invisible, or sneaking with no mob seeing you, mobs canno
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `petRadiusByLevel` | `4, 6, 8` | Reach in blocks of the pets that share your cover at levels 1, 2 and 3. |
+| `petRadiusByLevel` | `8, 12, 16` | Reach in blocks of the pets that share your cover at levels 1, 2 and 3. |
 | `biteShareByLevel` | `0.5, 0.75, 1` | Share of Assassinate's multiplier a pet's first bite gets at levels 1, 2 and 3. |
 | `assassinateMultiplier` | `2` | Assassinate's damage multiplier the bites borrow. |
 | `maxRememberedBites` | `4096` | Pet and mob pairs remembered as already bitten before the record is cleared. |
@@ -1401,8 +1409,8 @@ Passive: each kill you make while sneaking heals every hurt pet near you by a li
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `8, 12, 16` | Reach in blocks for the pets healed at levels 1, 2 and 3. |
-| `healByLevel` | `2, 3, 4` | Health given to each pet at levels 1, 2 and 3; 2 is one heart. |
+| `radiusByLevel` | `12, 18, 24` | Reach in blocks for the pets healed at levels 1, 2 and 3. |
+| `healByLevel` | `4, 6, 8` | Health given to each pet at levels 1, 2 and 3; 2 is one heart. |
 | `maxPets` | `8` | Most pets healed per kill. |
 
 ## TragOul {#tragoul .pt-4 .pt-md-0}
@@ -1453,14 +1461,14 @@ Passive: with Crimson Tide, each kill you make while sneaking stores some blood 
 <video aria-label="Third-person demonstration of Plague Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/3-plague-smoke.d3488e5c4c74-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-Press sneak with gunpowder in either hand to throw a smoke cloud where you look, using one gunpowder: it blinds everything inside and hides players in it from mobs. The first time a mob inside has Poison or Wither, every other mob in the cloud gets the same effect for a few seconds.
+Your Smoke Pellet cloud carries a plague: every mob inside catches Wither, or the Poison a mob in it already carries, once per pellet.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `spreadMillisByLevel` | `3000, 5000, 7000` | How long the spread effect lasts at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `spreadMillisByLevel` | `4000, 6000, 8000` | How long the plague lasts at levels 1, 2 and 3, in milliseconds. |
 | `maxTargets` | `32` | Most creatures checked on each pulse. |
 
 ## Unarmed {#unarmed .pt-4 .pt-md-0}
@@ -1516,7 +1524,7 @@ Passive: each melee kill you make while sneaking with an empty main hand restore
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `invisibilityMillisByLevel` | `2000, 3000, 4000` | Invisibility added per crouched bare hand kill at levels 1, 2 and 3, in milliseconds. |
+| `invisibilityMillisByLevel` | `3500, 5000, 8000` | Invisibility added per crouched bare hand kill at levels 1, 2 and 3, in milliseconds. |
 | `maxInvisibilityTicks` | `1200` | Longest Invisibility the stretch can reach, in ticks. |
 | `secondWindFood` | `2` | Hunger points the Second Wind gives back. |
 | `secondWindSaturation` | `1.5` | Saturation the Second Wind gives back. |

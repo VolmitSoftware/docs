@@ -2,7 +2,7 @@
 title: "Mutations"
 description: "Merge two skills into a mutated skill with upgrades and pair abilities"
 published: true
-date: 2026-12-21T01:45:06.300Z
+date: 2026-12-23T18:49:13.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-24T00:00:00.000Z
@@ -87,18 +87,19 @@ Raised levels count as spent knowledge on the mutated skill. A power budget trim
 Each mutation lists three abilities after its six upgrades. [Browse the mutation abilities](/adapt/mutation-abilities) to watch the videos, compare levels, or see what changes when you swap the lead and partner.
 
 <div class="adapt-demo">
-<video aria-label="Mutation highlights featuring Echo Strike, Seeding Smash, Silent Pack and Crater Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/highlights.d3baa315d310-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Echo Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike.9fb44f6fe9d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Echo Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike.22f25930959e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-See the settings for [Echo Strike](/adapt/mutation-abilities/chronos#echo-strike), [Seeding Smash](/adapt/mutation-abilities/kinetics#seeding-smash), [Silent Pack](/adapt/mutation-abilities/stealth#silent-pack) and [Crater Smash](/adapt/mutation-abilities/kinetics#crater-smash).
+[Echo Strike](/adapt/mutation-abilities/chronos#echo-strike), from Chronos leading Swords.
 
 - Each ability has 3 levels for 13, 13 and 16 knowledge and uses one power slot.
-- Most abilities build on an upgrade or adaptation of a parent, which their description names.
-- Each ability has its own cooldown, from none up to 30 minutes, listed with the ability.
+- Many abilities need an upgrade or adaptation of a parent, listed after Requires in their entry. When an upgrade you hold replaces that adaptation, the upgrade counts.
+- Each ability has its own cooldown, from none up to 15 minutes, listed with the ability.
 - An ability that gives items, XP, healing, repairs or growth does nothing on farmed targets: spawner, trial spawner, bred and egg mobs, placed blocks, and crops grown by bone meal or by Adapt.
 - All 552 mutations have three abilities, 1,656 in all. An ability that needs something this Minecraft version lacks is not offered.
 
-40 mutations have a signature in the first slot: [Mutation signatures](/adapt/56-mutation-signatures) lists them.
+31 mutations have a signature in the first slot: [Mutation signatures](/adapt/56-mutation-signatures) lists them.
 
 ### Overcharge
 

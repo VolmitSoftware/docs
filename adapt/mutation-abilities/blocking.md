@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Blocking"
 description: "The abilities of every mutation Blocking leads"
 published: true
-date: 2026-12-23T15:58:13.075Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,39 +19,32 @@ Blocking leading Agility makes the **Fleet Bulwark**. [Swap lead to Agility](/ad
 
 [← Previous](/adapt/mutation-abilities/axes#unarmed "Iron-Fisted Reaver") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#architect "Stonewrought Bulwark")
 
-**Overvault**
+### Overvault
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Overvault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/1-overvault.f14ce0a6ccfb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Overvault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/1-overvault.67919f3b0907-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Linebreaker**
+First slot. Cooldown: 7 s, 6 s, 5 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Linebreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/3-linebreaker.e214ae4ae0b7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Linebreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/3-linebreaker.e89b81af68a5-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Parry a melee hit and jump within a moment to vault over the attacker and land behind it. Your next hit on it within a few seconds is a critical hit with bonus damage, and the vault returns a Skyrunner charge.
 
-### Shield Hop
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Shield Hop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/1-shield-hop.334e014cae15-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
-
-Passive: a hit your raised shield blocks springs you a few blocks back, away from the attacker. Start sprinting within a few seconds after and you get Speed for a short while.
+How to use: Parry, then jump.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hopBlocksByLevel` | `3, 4, 5` | Blocks the hop carries you at levels 1, 2 and 3. |
-| `speedPerBlock` | `0.18` | Hop speed per block. |
-| `lift` | `0.42` | Upward speed of the hop. |
-| `sprintWindowMillis` | `3000` | Time after the hop that sprinting starts at full speed, in milliseconds. |
-| `windUpTicks` | `60` | Ticks of the full-speed sprint, as Wind Up at its peak. |
-| `windUpAmplifier` | `1` | Speed amplifier of the full-speed sprint. |
+| `cooldownMillisByLevel` | `7000, 6000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `jumpWindowMillis` | `600` | Time after a parry that a jump still vaults, in milliseconds. |
+| `maxVaultHeight` | `3` | Tallest attacker you can vault over, in blocks. |
+| `landBehind` | `1.5` | How far past the attacker's centre you land, in blocks. |
+| `clearance` | `0.4` | How far your feet clear the attacker's head at the top of the arc, in blocks. |
+| `landingDropBlocks` | `2` | Deepest drop to the landing ground behind the attacker, in blocks. |
+| `unsafeGround` | `"minecraft:cactus", "minecraft:magma_block", "minecraft:campfire", "minecraft:soul_campfire", "minecraft:sweet_berry_bush", "minecraft:powder_snow"` | Ground blocks you never land on. |
+| `critBonusByLevel` | `0.4, 0.6, 0.8` | Bonus damage of the crit after a vault at levels 1, 2 and 3, as a share of the hit. |
+| `critWindowMillis` | `2500` | Time after the vault that your next hit on the attacker crits, in milliseconds. |
+| `loseTargetTicks` | `20` | Ticks a vaulted mob loses track of you. |
+| `skyrunnerDelayTicks` | `2` | Ticks into the arc that the Skyrunner charge comes back, once you are off the ground. |
 
 ### Guarded Stride
 
@@ -70,25 +63,41 @@ Passive: while your shield is raised you walk at a steady pace instead of a craw
 | `paceByLevel` | `0.4, 0.55, 0.7` | Share of your walking speed kept while blocking at levels 1, 2 and 3; vanilla keeps a fifth. |
 | `extraStep` | `0.45` | Extra step height while blocking, in blocks. |
 
-### Rush to Cover
+### Linebreaker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rush to Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/3-rush-to-cover.1ecfdbb03c61-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Linebreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/3-linebreaker.e214ae4ae0b7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Linebreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/3-linebreaker.e89b81af68a5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 20 s, 15 s, 12 s at levels 1, 2 and 3.
+Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-Raise your shield, face another player within reach and start sneaking to dash to their side, stopping just short of them. The dash carries farther if you were sprinting.
+Jump right after your shield blocks a hit to charge at the creatures in front of you. Everything in your path is hit, shoved aside and slowed, and shots from the front are blocked while you charge. The charge stops at walls, ledges and fluids.
+
+How to use: Block a hit, then jump.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `6, 9, 12` | Blocks to the farthest ally you can rush to at levels 1, 2 and 3. |
-| `speedPerBlock` | `0.3` | Dash speed per block of distance to cover. |
-| `maxSpeed` | `2.2` | Fastest dash before a running start. |
-| `runningStart` | `1.3` | Dash speed multiplier when you were sprinting, as Wind Up builds speed. |
-| `lift` | `0.25` | Upward push that keeps the dash off the ground. |
-| `stopShort` | `1.5` | Blocks short of the ally the dash aims to stop. |
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `jumpWindowMillis` | `600` | Time after a blocked hit that a jump still charges, in milliseconds. |
+| `chargeBlocksByLevel` | `5, 7, 9` | Length of the charge at levels 1, 2 and 3, in blocks. |
+| `chargeTicks` | `10` | Ticks the full charge takes. |
+| `minChargeBlocks` | `1` | Shortest clear run that still charges, in blocks. |
+| `damageByLevel` | `4, 6, 8` | Damage to each creature in the path at levels 1, 2 and 3. |
+| `maxTargets` | `6` | Most creatures one charge strikes. |
+| `durabilityPerTarget` | `2` | Shield durability spent on each creature struck. |
+| `maxDropBlocks` | `2` | Deepest drop ahead the charge carries on over, in blocks. |
+| `sweepWidth` | `1.2` | Width of the swept path, in blocks. |
+| `sweepHeight` | `2` | Height of the swept path, in blocks. |
+| `chargeDrop` | `-0.08` | Downward speed held through the charge, so it stays low to the ground. |
+| `shoveBlocks` | `2` | How far each struck creature is shoved aside, in blocks. |
+| `shoveSpeedPerBlock` | `0.45` | Shove speed per block of shove, as Bulwark Bash pushes. |
+| `shoveLift` | `0.2` | Upward push of the shove. |
+| `slowTicks` | `30` | Ticks of Slowness on a struck creature. |
+| `slowAmplifier` | `1` | Slowness amplifier on a struck creature; 1 is Slowness II. |
+| `playerSlowTicks` | `20` | Ticks of Slowness on a struck player. |
+| `playerSlowAmplifier` | `0` | Slowness amplifier on a struck player; 0 is Slowness I. |
+| `stopBlocks` | `"minecraft:fire", "minecraft:soul_fire", "minecraft:powder_snow", "minecraft:cactus", "minecraft:magma_block", "minecraft:sweet_berry_bush"` | Blocks the charge stops before, besides any fluid. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
@@ -96,97 +105,78 @@ Blocking leading Architect makes the **Stonewrought Bulwark**. [Swap lead to Arc
 
 [← Previous](/adapt/mutation-abilities/blocking#agility "Fleet Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#axes "Cleaving Bulwark")
 
-**Redoubt**
+### Redoubt
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Redoubt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/1-redoubt.72d0201ebc64-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Redoubt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/1-redoubt.7e1b2b638244-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Warden of Works**
+First slot. Cooldown: 15 s, 12 s, 8 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Warden of Works" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/3-warden-of-works.d2c81c2ed0f3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Warden of Works" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/3-warden-of-works.3f75ddcaa3f2-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Press swap-hands with your shield raised to build a curved parapet with an arrow slit in front of you from blocks you carry. One stands at a time. Press it again, walk away or wait two minutes and the blocks fold back into your inventory. Blocks other players break are lost.
 
-**Mortar Bash**
+How to use: Raise the shield and press swap-hands.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `15000, 12000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `widthByLevel` | `5, 7, 9` | Parapet width in blocks at levels 1, 2 and 3. |
+| `height` | `2` | Parapet height in blocks. |
+| `ahead` | `2` | Blocks in front of you the middle of the parapet rises. |
+| `buildTicks` | `5` | Ticks the parapet takes to rise from one end to the other. |
+| `durationMillis` | `120000` | Milliseconds the parapet stands before it folds. |
+| `returnDistance` | `20` | Blocks you may walk from the parapet before it folds. |
+| `refoldDistance` | `6` | Blocks within which swapping again folds the parapet; farther, it folds and raises a new one. |
+| `watchTicks` | `5` | Ticks between checks that the owner is still near and alive. |
+| `leaseMarginTicks` | `100` | Extra ticks the placed blocks are kept past the duration if the fold check fails. |
+
+### Mortar Bash
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mortar Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/2-mortar-bash.07c5450137f6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mortar Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/2-mortar-bash.ffb47104f96a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Field Parapet
+Second slot. No cooldown. Requires [Bulwark Bash](/adapt/14-skill-blocking#bulwark-bash-blocking-bulwark-bash).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Parapet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/1-field-parapet.61fee17f0b15-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Sneak while blocking with a shield and a stack of blocks in your main hand, and a wall of those blocks rises just in front of you, using blocks from the stack. It cannot be broken. When you stop, it folds back into your inventory and needs a rest before it rises again.
+Your shield bashes slam the target into a wall, laying one from your blocks if none is there, for bonus damage. A mob is bricked in for a few seconds. Players are only slowed. Bulwark Bash bashes about every 10 seconds; Tempered Aegis bashes more often.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `widthByLevel` | `2, 3, 3` | Wall width at levels 1, 2 and 3. |
-| `heightByLevel` | `2, 2, 3` | Wall height at levels 1, 2 and 3. |
-| `foldCooldownMillisByLevel` | `20000, 16000, 12000` | Time after the wall folds before it can rise again at levels 1, 2 and 3, in milliseconds. |
-| `longestMillis` | `60000` | Longest a wall stands before it folds on its own, in milliseconds. |
+| `slamDamageByLevel` | `4, 6, 8` | Extra damage of the slam at levels 1, 2 and 3. |
+| `cellTicksByLevel` | `40, 60, 80` | Ticks the bricks around a mob stand at levels 1, 2 and 3. |
+| `maxBricks` | `6` | Most bricks closing the cell around one mob, the backstop not counted. |
+| `wallReach` | `2` | Blocks behind the target searched for a wall before one is laid. |
+| `roofHeight` | `2` | Height above the mob's feet of the roof block that stops it jumping out. |
+| `playerSlowTicks` | `20` | Ticks a bashed player is slowed. |
+| `playerSlowAmplifier` | `1` | Slowness amplifier of a bashed player, 0 for Slowness I. |
+| `leaseMarginTicks` | `20` | Extra ticks the bricks are kept past their time if the fold fails. |
 
-### Wall Slam
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Wall Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/2-wall-slam.91d91fe8397c-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) on a target with a block you placed right behind it. The bash deals extra damage and pins the target to the wall, stunned (stopped in place and weakened) for a moment.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stunTicksByLevel` | `20, 30, 40` | Ticks the slammed mob is stunned at levels 1, 2 and 3. |
-| `damageByLevel` | `2, 3, 4` | Extra bash damage against the wall at levels 1, 2 and 3. |
-
-### Rampart Counter
+### Warden of Works
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rampart Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/3-rampart-counter.48b211b461f0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Warden of Works" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/3-warden-of-works.d2c81c2ed0f3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Warden of Works" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/3-warden-of-works.3f75ddcaa3f2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Each hit your shield blocks stores a counter stack, and a parry (raising your shield just before a hit lands, facing the attacker) spends them all to strike the attacker back. While you stand next to a few blocks you placed, you can hold extra stacks, and each blocked shot stores two.
+While you carry a shield, creeper blasts, ghast fireballs and wither skulls near you leave every placed block standing, and endermen cannot lift placed blocks. Your shield wears a little for each blast it takes for your builds.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraStacksByLevel` | `1, 2, 3` | Extra counter stacks you can hold beside a wall at levels 1, 2 and 3. |
-| `wallReach` | `2` | Blocks from you a placed block counts toward the wall. |
-| `wallBlocks` | `3` | Placed blocks within reach that make a wall. |
+| `radiusByLevel` | `24, 32, 40` | Blocks from you within which blasts and endermen are held back, at levels 1, 2 and 3. |
+| `blocksPerDurability` | `8` | Saved blocks that cost the shield one durability. |
+| `blastSources` | `"minecraft:creeper", "minecraft:fireball", "minecraft:wither_skull", "minecraft:wither"` | Entity types whose explosions spare placed blocks. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
 Blocking leading Axes makes the **Cleaving Bulwark**. [Swap lead to Axes](/adapt/mutation-abilities/axes#blocking)
 
 [← Previous](/adapt/mutation-abilities/blocking#architect "Stonewrought Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#brewing "Distilled Bulwark")
-
-**Felling Bash**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Felling Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/2-felling-bash.5be01386fdb5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Felling Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/2-felling-bash.021fde6c9e21-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Heartwood**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Heartwood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/3-heartwood.e198c71fac56-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Heartwood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/3-heartwood.e45b9c4b7013-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Splitting Guard
 
@@ -197,50 +187,66 @@ Blocking leading Axes makes the **Cleaving Bulwark**. [Swap lead to Axes](/adapt
 
 First slot. No cooldown.
 
-Hold an axe in your main hand and block hits with your shield: each blocked hit strips some of the attacker's armor for a few seconds, stacking up to a cap. A parry (raising your shield just before the hit lands, facing the attacker) also disables a player attacker's shield for a few seconds.
+With an axe in hand, each hit your shield blocks adds a Sundering Cleave shred stack to the attacker, and a parry splits its armor fully. Your next axe hit on fully split armor within 3 seconds lands for bonus damage, once. A parry also disables a shield-holding attacker's shield.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `armorPerBlockByLevel` | `1, 1.5, 2` | Armor each sunder stack strips at levels 1, 2 and 3. |
-| `maxStacks` | `5` | Most sunder stacks on one attacker. |
-| `toughnessRatio` | `0.5` | Share of the armor strip also taken from armor toughness. |
-| `sunderTicks` | `100` | Ticks a sunder stack lasts. |
-| `shieldOutTicksByLevel` | `60, 80, 120` | Ticks a parried player's shield is knocked out at levels 1, 2 and 3. |
+| `bonusByLevel` | `0.3, 0.45, 0.6` | Bonus damage of the axe hit on fully split armor at levels 1, 2 and 3. |
+| `bonusWindowMillis` | `3000` | Milliseconds after a blocked hit that the bonus hit is still open. |
+| `disableTicksByLevel` | `60, 80, 100` | Ticks a parried player's shield is disabled at levels 1, 2 and 3. |
+| `stacksPerBlock` | `1` | Shred stacks one blocked hit adds. |
+| `fallbackArmorPerStack` | `2` | Armor each stack strips when you do not hold Sundering Cleave. |
+| `fallbackMaxStacks` | `5` | Most stacks one attacker carries when you do not hold Sundering Cleave. |
+| `toughnessRatio` | `0.5` | Share of the armor strip also taken from armor toughness without Sundering Cleave. |
+| `fallbackStackTicks` | `100` | Ticks a stack lasts when you do not hold Sundering Cleave. |
 
-### Splitting Bash
+### Felling Bash
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Splitting Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/2-splitting-bash.69a8e30e4b80-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Felling Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/2-felling-bash.5be01386fdb5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Felling Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/2-felling-bash.021fde6c9e21-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Bulwark Bash](/adapt/14-skill-blocking#bulwark-bash-blocking-bulwark-bash).
 
-Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) with an axe in your main hand. A few other targets beside it, in a cone in front of you, take a share of the bash damage too.
+A shield bash with an axe in your main hand fells the line behind your target. Each creature in the corridor takes a share of your axe's full hit and gains Sundering Cleave shred, and mobs are knocked back and held flat for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.4, 0.6, 0.8` | Share of the bash dealt to each other creature at levels 1, 2 and 3. |
-| `extraTargetsByLevel` | `2, 3, 4` | Most other creatures struck at levels 1, 2 and 3. |
-| `radius` | `3` | Blocks around the target the cone reaches. |
-| `halfArcDegrees` | `60` | Half the cone's width in degrees, from your look. |
+| `lineLengthByLevel` | `5, 6, 7` | Length of the felled line behind the target at levels 1, 2 and 3, in blocks. |
+| `damageShareByLevel` | `0.7, 0.85, 1` | Share of the axe's own melee damage each creature takes at levels 1, 2 and 3. |
+| `maxTargets` | `6` | Most creatures one bash fells, the target included. |
+| `lineWidth` | `2` | Width of the line, in blocks. |
+| `lineHeight` | `2` | Height the line reaches above and below the target's feet, in blocks. |
+| `shredStacks` | `2` | Sundering Cleave shred stacks each felled creature gains. |
+| `knockbackBlocks` | `2` | How far a felled creature is knocked back, in blocks. |
+| `knockbackSpeedPerBlock` | `0.45` | Knockback speed per block of knockback, as Bulwark Bash pushes. |
+| `knockbackLift` | `0.2` | Upward push of the knockback. |
+| `knockdownTicks` | `30` | Ticks a felled mob is held down. |
+| `slownessAmplifier` | `3` | Slowness amplifier of a felled mob; 3 is Slowness IV. |
+| `noJumpAmplifier` | `128` | Jump Boost amplifier that stops a felled mob jumping. |
 
-### Heartwood Stance
+### Heartwood
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heartwood Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/3-heartwood-stance.8df916cbece4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Heartwood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/3-heartwood.e198c71fac56-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Heartwood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/3-heartwood.e45b9c4b7013-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Sneak while blocking with a shield and an axe in your main hand: every few hits you take add a bark stack, up to a cap. When you stop sneaking, each stack turns into two hearts of absorption (extra hearts that soak damage).
+With an axe in hand, hits your shield blocks grow bark. When you lower the shield, the bark turns into absorption hearts for 10 seconds. Unspent bark fades 8 seconds after your last block.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hitsPerStackByLevel` | `3, 2, 2` | Hits taken in the stance per Bark Hide stack at levels 1, 2 and 3. |
-| `maxStacksByLevel` | `2, 3, 4` | Most Bark Hide stacks held this way at levels 1, 2 and 3; each is two hearts of absorption. |
+| `hitsPerStackByLevel` | `2, 2, 1` | Blocked hits per bark stack at levels 1, 2 and 3. |
+| `maxStacksByLevel` | `4, 6, 8` | Most bark stacks held at levels 1, 2 and 3. |
+| `absorptionPerStack` | `2` | Absorption points each stack turns into; 2 is one heart. |
+| `durationTicks` | `200` | Ticks the absorption lasts. |
+| `fadeMillis` | `8000` | Milliseconds after your last block that unspent bark fades. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
@@ -248,93 +254,83 @@ Blocking leading Brewing makes the **Distilled Bulwark**. [Swap lead to Brewing]
 
 [← Previous](/adapt/mutation-abilities/blocking#axes "Cleaving Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#chronos "Timeless Bulwark")
 
-**Tincture Bash**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Tincture Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-tincture-bash.10e8f1a73699-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tincture Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-tincture-bash.45b147b7d2b8-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Antidote Rim**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Antidote Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/3-antidote-rim.799a5ec79805-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Antidote Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/3-antidote-rim.26d6eeb7c808-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Guarded Sip**
+### Guarded Sip
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Guarded Sip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/1-guarded-sip.27833c580a7d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Guarded Sip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/1-guarded-sip.bc0f60dad24c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Splash Catch
+First slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Splash Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/1-splash-catch.4ffefe394fab-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+While you drink a potion with a shield in your off hand, the shield blocks hits from the front and you drink much faster. Harmful potions thrown at your raised shield go back to whoever threw them, and helpful ones are taken in whole.
 
-First slot. Cooldown: 12 s, 9 s, 6 s at levels 1, 2 and 3.
-
-Passive: a splash or lingering potion that hits your raised shield while you face it is caught. A helpful one gives you its effects for part of their length, and at higher levels a harmful one flies back the way it came.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `12000, 9000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `takenShareByLevel` | `0.5, 0.75, 1` | Share of a caught helpful potion's length you take in at levels 1, 2 and 3. |
-| `sendBackLevel` | `2` | Level from which harmful potions fly back at their thrower. |
-
-### Parry Tonic
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Parry Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-parry-tonic.0640b0ed3b4c-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
-
-Parry a hit (raise your shield just before it lands, facing the attacker) to get the effect of the last helpful potion you drank again, at the same strength, for a few seconds.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `doseTicksByLevel` | `80, 120, 160` | Ticks of the dose at levels 1, 2 and 3. |
-
-### Shared Draught
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/3-shared-draught.71bd024102d7-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Sneak while blocking with a shield near another player at low health and your shield takes part of each hit meant for them. When it does, that player also gets copies of your helpful potion effects for a few seconds, with a wait before the same player can get them again.
+How to use: Drink a potion with a shield in your off hand.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareTicksByLevel` | `100, 160, 200` | Ticks the shared effects last at levels 1, 2 and 3, never longer than you have left. |
-| `perAllyMillis` | `20000` | Time before the same ally can be shared with again, in milliseconds. |
+| `vanillaDrinkTicks` | `32` | Ticks vanilla takes to drink a potion. |
+| `drinkShareByLevel` | `0.5, 0.35, 0.2` | Share of the vanilla drink time a drink takes at levels 1, 2 and 3. |
+| `graceMillis` | `500` | Milliseconds past the vanilla drink time a drink still counts as guarded, for lag. |
+| `axeDisableTicks` | `100` | Ticks an axe hit takes the shield and the drink guard out, as vanilla disables a shield. |
+| `returnSpeed` | `0.6` | Least speed of a potion sent back, in blocks per tick. |
+| `gravity` | `0.05` | Gravity of a thrown potion, in blocks per tick squared, used to arc a returned potion onto its thrower. |
+| `catchCueTicks` | `8` | Ticks the catch shows on the shield rim. |
+
+### Tincture Bash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tincture Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-tincture-bash.10e8f1a73699-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tincture Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-tincture-bash.45b147b7d2b8-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown.
+
+When you bash, a harmful splash or lingering potion from your hotbar bursts on the target as a long lingering cloud. Against creatures its effects go one level past their brewed maximum. Harming is never boosted, and players get the normal strength.
+
+How to use: Land a shield bash with a harmful splash or lingering potion in your hotbar.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `durationMultiplierByLevel` | `2, 2.5, 3` | How many times vanilla's cloud life the cloud lasts while creatures stand in it, at levels 1, 2 and 3. |
+| `playerDurationMultiplier` | `1.5` | How many times vanilla's cloud life the cloud lasts when only players stand in it. |
+| `radius` | `3` | Radius of the cloud in blocks. |
+| `vanillaCloudTicks` | `600` | Life of a vanilla lingering cloud in ticks; Harming and Healing clouds keep it. |
+| `pulseTicks` | `5` | Ticks between cloud pulses. |
+| `reapplyTicks` | `20` | Ticks before the cloud doses the same creature again, as vanilla's reapply delay. |
+| `lingerDivisor` | `4` | A lingering cloud gives this fraction of the potion's length per dose: the length is divided by it. |
+| `instantCloudShare` | `0.5` | Share of a drink's Harming or Healing a cloud dose gives, as vanilla's clouds do. |
+
+### Antidote Rim
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Antidote Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/3-antidote-rim.799a5ec79805-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Antidote Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/3-antidote-rim.26d6eeb7c808-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Third slot. No cooldown.
+
+Harmful effects that hit your raised shield from the front are caught in its rim. Your next bash or parry pours them onto the target, stronger and longer. Harmful effects on you wear off faster while you block.
+
+How to use: Block brews and poison, then bash or parry.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `capacityByLevel` | `2, 3, 4` | Caught effects the rim holds at levels 1, 2 and 3; the strongest are kept. |
+| `pourDurationMultiplier` | `1.5` | Length of a poured effect on a creature, as a multiple of its caught length. |
+| `playerPourDurationMultiplier` | `1` | Length of a poured effect on a player, as a multiple of its caught length. |
+| `decayRateByLevel` | `2, 3, 4` | How many times faster harmful effects on you run out while you block, at levels 1, 2 and 3. |
+| `decayPeriodTicks` | `10` | Ticks between decay steps while you block. |
+| `pourTagTicks` | `20` | Ticks a poured effect stays tagged so no other rim can catch it back. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
 Blocking leading Chronos makes the **Timeless Bulwark**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#blocking)
 
 [← Previous](/adapt/mutation-abilities/blocking#brewing "Distilled Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#crafting "Forged Bulwark")
-
-**Stopped Clock**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Stopped Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-stopped-clock.9eb317b16966-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stopped Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-stopped-clock.77ce9507dc82-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Hindsight**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Hindsight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-hindsight.46d73b82481b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hindsight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-hindsight.fd80aff24c75-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Held Volley
 
@@ -354,45 +350,54 @@ Passive: shots your raised shield blocks stop and hang in the air in front of yo
 | `returnSpeedByLevel` | `0.6, 0.8, 1` | Speed the held projectiles return at, as a share of how fast they came, at levels 1, 2 and 3. |
 | `holdMillis` | `10000` | Longest a volley is held before it returns on its own, in milliseconds. |
 
-### Slowed Parry
+### Stopped Clock
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Slowed Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-slowed-parry.ce072f29b604-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stopped Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-stopped-clock.9eb317b16966-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stopped Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-stopped-clock.77ce9507dc82-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot.
 
-Parry a melee hit (raise your shield just before it lands, facing the attacker) to slow the attacker, more with each parry. Each parry also adds stacks to it, and when enough build up before they fade, it is rooted (stopped in place) for a moment.
+A parried melee attacker freezes in time. Your hits on a frozen mob are held and land together, stronger, when it thaws. Players are slowed and lose their swing instead, bosses only slow, and the same mob can be stopped once every 6 seconds.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stacksPerParryByLevel` | `2, 3, 4` | Aberrant Touch stacks one parry lays at levels 1, 2 and 3. |
-| `rootAtStacks` | `5` | Stacks at which the attacker is rooted, as Aberrant Touch roots. |
-| `stackResetMillis` | `4000` | Time after a parry before the attacker's stacks fade, in milliseconds. |
-| `slowTicks` | `80` | Ticks the slowness lasts. |
-| `maxAmplifier` | `3` | Highest slowness amplifier the parries reach. |
-| `rootTicks` | `20` | Ticks a rooted attacker is held. |
-| `rootAmplifier` | `10` | Root strength as a slowness amplifier. |
-| `maxTracked` | `256` | Most attackers tracked before old ones are forgotten. |
+| `freezeTicksByLevel` | `30, 40, 50` | Ticks a parried mob is stopped at levels 1, 2 and 3. |
+| `heldBonusByLevel` | `0.25, 0.35, 0.5` | Extra damage on the held hits when they land, at levels 1, 2 and 3. |
+| `perTargetCooldownMillis` | `6000` | Time before the same mob can be stopped again, in milliseconds. |
+| `rootAmplifier` | `10` | Slowness amplifier that holds a mob where this platform cannot stop its time. |
+| `playerSlowTicks` | `20` | Ticks a parried player is slowed. |
+| `playerSlowAmplifier` | `2` | Slowness amplifier on a parried player; 2 is Slowness III. |
+| `bossSlowTicks` | `40` | Ticks a parried boss is slowed instead of stopped. |
+| `bossSlowAmplifier` | `2` | Slowness amplifier on a parried boss. |
+| `maxTracked` | `256` | Most mobs remembered for the per-target limit before old ones are forgotten. |
 
-### Familiar Blows
+### Hindsight
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Familiar Blows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-familiar-blows.b1bc062932d2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hindsight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-hindsight.46d73b82481b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hindsight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-hindsight.fd80aff24c75-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-Sneak while blocking with a shield, and every hit from an attacker, blocked or not, is remembered. Each of its hits that gets past your shield deals less damage for every hit remembered from it, up to a cap. An attacker is forgotten a while after its last hit.
+A hit that lands within 1.5 seconds of lowering your shield is rewound. The damage comes back over a second and the attacker is put back where it stood a second ago. Players and creatures that cannot be moved are pushed 3 blocks instead.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `cutPerHitByLevel` | `0.05, 0.1, 0.15` | Damage cut per remembered hit at levels 1, 2 and 3. |
-| `mostCut` | `0.6` | Largest cut, however often the attacker was seen. |
-| `memoryMillis` | `15000` | How long an attacker is remembered after its last hit, in milliseconds. |
-| `mostRemembered` | `10` | Most hits remembered for one attacker. |
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillis` | `1500` | How long after lowering the shield a hit is rewound, in milliseconds. |
+| `historyMillis` | `1000` | How far back an attacker is put, in milliseconds. |
+| `sampleToleranceMillis` | `500` | Longest gap between the wanted time and the nearest remembered position, in milliseconds. |
+| `pushBlocks` | `3` | Blocks a player, or a creature that cannot be moved back, is pushed away. |
+| `pushLift` | `0.2` | Upward speed added to the push. |
+| `minRelocateBlocks` | `1` | Smallest move back, in blocks, that counts as a rewind; closer attackers are pushed instead. |
+| `healTicks` | `20` | Ticks the damage takes to come back. |
+| `healSteps` | `5` | Equal heals the refund is split into. |
+| `sampleRadius` | `16` | Blocks around you whose creatures are remembered. |
+| `maxTracked` | `24` | Most creatures remembered at once. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
@@ -400,72 +405,72 @@ Blocking leading Crafting makes the **Forged Bulwark**. [Swap lead to Crafting](
 
 [← Previous](/adapt/mutation-abilities/blocking#chronos "Timeless Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#discovery "Wayfaring Bulwark")
 
-**Field Pavise**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Pavise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/3-field-pavise.8aed9ab00a3a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Field Pavise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/3-field-pavise.a413fda46031-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Shieldwright**
+### Shieldwright
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shieldwright" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/1-shieldwright.7a13c1500a19-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shieldwright" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/1-shieldwright.2784d0b8a9dc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Field Salvage**
+First slot. No cooldown.
+
+Unlocks two shield recipes. A Tower Shield guards from almost every side against creatures but slows you while raised. A Buckler gives you a much longer parry window and parries cost it nothing, but untimed blocks let part of the hit through. Both keep the enchantments of the shield you craft them from.
+
+How to use: Craft a shield with 4 iron ingots or 1 iron ingot.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `towerArcByLevel` | `270, 300, 330` | Arc a raised tower shield guards against creatures at levels 1, 2 and 3, in degrees. |
+| `towerPlayerArc` | `210` | Arc a raised tower shield guards against players, in degrees. |
+| `towerSpeedPenalty` | `0.5` | Share of walking speed lost while a tower shield is raised. |
+| `towerDurabilityScale` | `2` | How many times a plain shield's durability a tower shield holds, and how much faster it wears. |
+| `towerBashScale` | `2` | How much farther a bash with a tower shield throws the target. |
+| `bucklerWindowByLevel` | `600, 750, 900` | Parry window with a buckler at levels 1, 2 and 3, in milliseconds. |
+| `bucklerLeak` | `0.4` | Share of a hit an untimed buckler block lets through. |
+| `bucklerBashScale` | `0.7` | Bulwark Bash cooldown multiplier with a buckler. |
+| `parryWearGraceMillis` | `100` | How soon after a buckler parry shield wear counts as that parry's, in milliseconds. |
+
+### Field Salvage
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Field Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/2-field-salvage.5d566a081b31-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Field Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/2-field-salvage.f23ca5adb658-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Riveted Guard
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Riveted Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/1-riveted-guard.952df5263354-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: when a hit you block would wear your shield, an iron nugget, a plank or an iron ingot from your inventory may be used up instead, and the shield loses no durability. Nuggets are used first and ingots last. A Masterwork shield (only Tuned Shield crafts one) also mends some durability for each material used.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.25, 0.4, 0.55` | Chance a material takes the wear at levels 1, 2 and 3. |
-| `masterworkRestoreByLevel` | `5, 10, 20` | Durability a Masterwork shield regains per spent material at levels 1, 2 and 3. |
-
-### Arrow Catcher
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Arrow Catcher" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/2-arrow-catcher.99954edd169b-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Second slot. No cooldown.
 
-Passive: an arrow or spectral arrow your raised shield blocks may go into your inventory instead of breaking. Tipped arrows keep their effects.
+A parry against an armed mob tears off its weapon, or its best armor piece, and breaks it down into materials for you. The mob keeps fighting without it. Gear it picked up from the ground drops at its feet instead, unharmed.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `keepChanceByLevel` | `0.333, 0.5, 1` | Chance a blocked arrow is kept at levels 1, 2 and 3. |
+| `salvageShareByLevel` | `0.5, 0.75, 1` | Share of a stripped piece's materials you get at levels 1, 2 and 3. |
+| `pickedUpDropChance` | `1` | Drop chance at or above which a mob's gear counts as picked up and drops intact. |
 
-### Chain Fitter
+### Field Pavise
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chain Fitter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/3-chain-fitter.9a9cd6510cbe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Pavise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/3-field-pavise.8aed9ab00a3a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Field Pavise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/3-field-pavise.a413fda46031-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: each chainmail armor piece you wear cuts the durability your shield loses when it blocks hits. The cut grows with every piece, up to all four.
+Craft Field Pavises from a shield, planks and iron. Plant one with right-click: it stands as cover and sends arrows and other shots back at whoever fired them. Right-click it to pick it up.
+
+How to use: Right-click the ground with a Field Pavise to plant it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `cutPerPieceByLevel` | `0.05, 0.08, 0.1` | Shield wear cut per chain piece worn at levels 1, 2 and 3. |
+| `maxPlacedByLevel` | `2, 3, 4` | Pavises you may have planted at once at levels 1, 2 and 3. |
+| `reflectShareByLevel` | `0.5, 0.75, 1` | Share of a shot's damage it keeps when a pavise sends it back, at levels 1, 2 and 3. |
+| `activeRange` | `48` | Farthest the owner may be from a pavise for it to send shots back, in blocks. |
+| `idleMillis` | `120000` | How long since the owner last moved before pavises stop sending shots back, in milliseconds. |
+| `axeDurabilityPerHit` | `5` | Pavise durability an axe hit takes. |
+| `minReflectSpeed` | `1.2` | Least speed a returned shot flies at, in blocks per tick. |
+| `reflectClearance` | `0.3` | How far off the face a returned shot starts, in blocks. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
 
@@ -473,76 +478,76 @@ Blocking leading Discovery makes the **Wayfaring Bulwark**. [Swap lead to Discov
 
 [← Previous](/adapt/mutation-abilities/blocking#crafting "Forged Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#enchanting "Runic Bulwark")
 
-**Spent Lore**
+### Weak Point
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spent Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/3-spent-lore.187a742d665e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spent Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/3-spent-lore.ef6604c9d0c4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Weak Point" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/1-weak-point.6db1d34e6c61-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Foresight**
+First slot. No cooldown.
+
+Parry a species you have studied and, for a few seconds, your hits on it ignore much of its armor and deal bonus damage. Better study means a bigger opening: below the Field Notes cap you get half. Bosses keep their armor; a parried player takes only a small bonus.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillis` | `4000` | How long the opening lasts after a parry, in milliseconds. |
+| `armorIgnoreByLevel` | `0.5, 0.75, 1` | Share of each hit that ignores the creature's armor at Field Notes cap, at levels 1, 2 and 3; bosses never lose armor. |
+| `bonusByLevel` | `0.2, 0.3, 0.4` | Damage bonus on the creature at Field Notes cap, at levels 1, 2 and 3. |
+| `playerBonusByLevel` | `0.1, 0.15, 0.2` | Damage bonus on a parried player at levels 1, 2 and 3; players never lose armor. |
+| `belowCapShare` | `0.5` | Share of the payoff a species gives while its Field Notes are below the cap. |
+
+### Foresight
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Foresight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/2-foresight.4fa8afb8c234-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Foresight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/2-foresight.1f173e58f685-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Weak Point**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Weak Point" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/1-weak-point.6db1d34e6c61-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-### Known Foe
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Known Foe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/1-known-foe.bbab14a137f8-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Each hit your shield blocks stores a counter stack, and a parry (raising your shield just before a hit lands, facing the attacker) spends them all to strike back. Blocked hits from a kind of mob Explorer's Luck has noted many kills of store two stacks, and kinds with even more noted kills are easier to parry.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `killsForDoubleByLevel` | `10, 7, 4` | Field Notes kills of a species before its blocked hits give two stacks, at levels 1, 2 and 3; the bank holds about twelve kills at its middle level. |
-| `longerWindowByLevel` | `0.2, 0.35, 0.5` | How much longer the parry window is against a species at its Field Notes cap, at levels 1, 2 and 3. |
-| `bankPerKill` | `0.15` | Field Notes bank per kill, Field Notes' own rate. |
-| `fieldNotesCap` | `1.75` | Field Notes bank at which a species counts as capped, its cap at the middle level. |
-
-### Studied Parry
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Studied Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/2-studied-parry.6572fb698a87-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Second slot. No cooldown.
 
-Parry a hit or shot from a mob (raise your shield just before it lands, facing the attacker) to count as a few kills of its kind for Explorer's Luck's kill notes, which add bonus damage against that kind. Each kind gains only so much from parries per day, up to a cap.
+Against creatures whose Field Notes you have banked, your parry window is much longer and you can parry their shots, which fly back at the shooter. Your other parry effects fire on these parries too.
+
+How to use: Raise your shield as a studied creature attacks.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `killsPerParryByLevel` | `1, 2, 3` | Kills counted per parry at levels 1, 2 and 3. |
-| `dailyCap` | `20` | Most kills a day parries count per species. |
-| `bankPerKill` | `0.15` | Field Notes bank per kill, Field Notes' own rate. |
-| `fieldNotesCap` | `1.75` | Most a species bank grows from parries, Field Notes' cap at its middle level. |
+| `windowMultiplierByLevel` | `2, 2.5, 3` | Parry window against a species at Field Notes cap, as a multiple of the plain 300 ms window, at levels 1, 2 and 3. |
+| `belowCapShare` | `0.5` | Share of the extra window a species gives while its Field Notes are below the cap. |
+| `outlineRadius` | `12` | Blocks around you in which studied creatures that are after you are outlined as you raise the shield. |
+| `maxOutlined` | `8` | Most creatures outlined on one raise. |
+| `minReturnSpeed` | `0.3` | Slowest speed a returned shot keeps, in blocks a tick; a slower one is sent along your aim. |
+| `fallbackSpeed` | `1.6` | Speed of a returned shot sent along your aim, in blocks a tick. |
+| `trailTicks` | `20` | Ticks the returned shot's trail lasts. |
 
-### Bedrock Stance
+### Spent Lore
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bedrock Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/3-bedrock-stance.f9fff222fbb4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spent Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/3-spent-lore.187a742d665e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spent Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/3-spent-lore.ef6604c9d0c4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 40 s, 35 s, 30 s at levels 1, 2 and 3.
 
-Sneak while blocking with a shield to raise World Armor's bonus (armor from how hard the blocks around you are) by a share while you hold that pose.
+Raise your shield and press swap-hands to spend experience levels on a ring of cover: shots from outside stop at its edge for several seconds. Shots from inside leave freely, and the ring stays where it rose.
+
+How to use: Raise the shield, press swap-hands. Costs levels.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `raiseByLevel` | `0.5, 0.75, 1` | Share of World Armor's bonus added on top in the stance at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `40000, 35000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `levelCostByLevel` | `3, 3, 2` | Experience levels spent on each ring at levels 1, 2 and 3. |
+| `radiusByLevel` | `4, 5, 6` | Ring radius at levels 1, 2 and 3, in blocks. |
+| `durationTicksByLevel` | `120, 160, 200` | How long the ring stands at levels 1, 2 and 3, in ticks. |
+| `ringHeight` | `8` | Blocks above the ground the ring reaches. |
+| `ringDepth` | `2` | Blocks below the ground the ring reaches. |
+| `scanMargin` | `3` | Blocks beyond the ring searched for incoming shots. |
+| `maxScanned` | `64` | Most shots looked at around one ring each tick. |
+| `dropSpeed` | `0.1` | Downward speed a stopped arrow or trident drops with, in blocks a tick. |
+| `passingTypes` | `"minecraft:ender_pearl", "minecraft:eye_of_ender", "minecraft:fishing_bobber"` | Projectile types the ring lets through, such as thrown pearls. |
+| `pointsPerBlock` | `6` | Glyph points drawn per block of ring radius in the plain look. |
+| `motes` | `8` | Motes that rise from the ring each second in the plain look. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
 
@@ -550,76 +555,69 @@ Blocking leading Enchanting makes the **Runic Bulwark**. [Swap lead to Enchantin
 
 [← Previous](/adapt/mutation-abilities/blocking#discovery "Wayfaring Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#excavation "Earthen Bulwark")
 
-**Runic Riposte**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Runic Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-runic-riposte.4caf69317401-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Runic Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-runic-riposte.f637a1dfb97e-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Arcane Aegis**
+### Arcane Aegis
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Arcane Aegis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/1-arcane-aegis.58139ce98727-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Arcane Aegis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/1-arcane-aegis.40a60034caf9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Unweaving Bash**
+First slot. No cooldown.
+
+While your shield faces it, harming magic, evoker fangs, guardian beams, dragon breath and the Warden's sonic boom are blocked by spending experience points for each point of damage stopped.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `pointsPerDamageByLevel` | `4, 3, 2` | Experience points spent per point of damage stopped at levels 1, 2 and 3. |
+| `damageTypes` | `"minecraft:magic", "minecraft:indirect_magic", "minecraft:dragon_breath", "minecraft:sonic_boom"` | Damage types a raised shield stops for experience. |
+| `packTicks` | `8` | Ticks the glyph ring stays on the shield for resource pack viewers. |
+
+### Runic Riposte
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Runic Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-runic-riposte.4caf69317401-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Runic Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-runic-riposte.f637a1dfb97e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown.
+
+Each melee hit your shield blocks triggers your weapon's enchantments on the attacker: damage enchantments deal their bonus, Fire Aspect sets it alight and Knockback throws it back.
+
+How to use: Block with an enchanted weapon in hand.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `damageMultiplierByLevel` | `1, 1.5, 2` | Multiplier on the weapon's enchantment damage bonus at levels 1, 2 and 3. |
+| `fireTicksPerLevel` | `80` | Ticks of fire per Fire Aspect level on a creature. |
+| `playerFireTicksPerLevel` | `40` | Ticks of fire per Fire Aspect level on a player. |
+| `knockbackBlocksPerLevel` | `3` | Blocks of shove per Knockback level. |
+| `speedPerBlock` | `0.2` | Shove speed per block of push. |
+| `knockbackLift` | `0.25` | Upward push of the shove. |
+| `armoredBonusPerLevel` | `1` | Flat damage per Density or Breach level against creatures wearing armor. |
+| `playerShare` | `0.5` | Share of the enchantment damage dealt to players. |
+| `packLegTicks` | `3` | Ticks per leg of the glyph's flight for resource pack viewers. |
+
+### Unweaving Bash
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unweaving Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/3-unweaving-bash.52b1aaa8177a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unweaving Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/3-unweaving-bash.54e3acf9e17a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Turned Enchant
+Third slot. No cooldown. Requires [Bulwark Bash](/adapt/14-skill-blocking#bulwark-bash-blocking-bulwark-bash).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Turned Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/1-turned-enchant.340bbf6d487a-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Each hit your shield blocks stores a counter stack, and a parry (raising your shield just before a hit lands, facing the attacker) spends them all to strike the attacker back. If its weapon has Fire Aspect, Knockback, Sharpness or Power, the strike turns them on it: it burns, is thrown back or takes extra damage.
+Your bashes switch off the enchantments on the target's armor for a few seconds and interrupt a spell or potion being cast. A bashed vex is unmade.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `enchantmentsByLevel` | `1, 2, 3` | Enchantments of the attacker's weapon used at levels 1, 2 and 3. |
-| `sharpnessShareByLevel` | `0.5, 0.75, 1` | Share of Sharpness or Power damage added to the counter at levels 1, 2 and 3. |
-| `burnTicksPerLevel` | `80` | Burn ticks per Fire Aspect level. |
-| `knockbackPerLevel` | `0.5` | Push per Knockback level. |
-
-### Unbreaking Temper
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Unbreaking Temper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-unbreaking-temper.d8b95ac160e7-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: each hit you block that wears a shield enchanted with Unbreaking has a chance to repair some of its durability. Each Unbreaking level on the shield raises the chance.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chancePerUnbreakingByLevel` | `0.1, 0.15, 0.2` | Repair chance per Unbreaking level at levels 1, 2 and 3. |
-| `repair` | `5` | Durability each repair mends, Tempered Guard's middle-level amount. |
-
-### Rune Bash
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Rune Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/3-rune-bash.e42a1e0f8952-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) on a mob holding an enchanted weapon to weaken it: its strongest enchantments each drop one level for a while, then come back. Players' gear is never touched.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `ticksByLevel` | `200, 300, 400` | Ticks the weapon stays weakened at levels 1, 2 and 3. |
-| `enchantmentsByLevel` | `1, 1, 2` | Enchantments knocked down, strongest first, at levels 1, 2 and 3. |
+| `suppressTicksByLevel` | `80, 100, 120` | Ticks a creature's armor enchantments stay dark at levels 1, 2 and 3. |
+| `playerSuppressTicksByLevel` | `30, 40, 50` | Ticks a player's armor enchantments stay dark at levels 1, 2 and 3. |
+| `castBlockTicks` | `60` | Ticks an evoker, illusioner or witch cannot cast or drink after a bash. |
+| `unmadeTicks` | `16` | Ticks a bashed vex takes to come apart. |
+| `packTicks` | `12` | Ticks the dark rune ring shows for resource pack viewers. |
 
 ## Excavation {#excavation .pt-4 .pt-md-0}
 
@@ -627,94 +625,99 @@ Blocking leading Excavation makes the **Earthen Bulwark**. [Swap lead to Excavat
 
 [← Previous](/adapt/mutation-abilities/blocking#enchanting "Runic Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#golemancy "Clockwork Bulwark")
 
-**Ground Swell**
+### Ground Swell
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ground Swell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/1-ground-swell.285a83a0e887-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ground Swell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/1-ground-swell.c2ab2222b315-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Turf Ram**
+First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+
+Press swap-hands with your shield raised to send a wave through the ground ahead. Creatures on it are thrown up and back and hurt, players for half damage, and shots in its path are stopped. The ground only seems to lift; no block changes.
+
+How to use: Raise the shield and press swap-hands.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `coneLengthByLevel` | `7, 9, 11` | How far the wave rolls at levels 1, 2 and 3, in blocks. |
+| `damageByLevel` | `4, 6, 8` | Damage to each creature on the wave at levels 1, 2 and 3. |
+| `playerDamageShare` | `0.5` | Share of the damage a player takes. |
+| `waveTicks` | `20` | Ticks the wave takes to roll its full length. |
+| `spread` | `0.45` | Sideways growth of the cone per block of length. |
+| `knockbackBlocks` | `3` | Blocks a creature is knocked back. |
+| `knockSpeedPerBlock` | `0.3` | Shove speed per block of knockback. |
+| `launchSpeed` | `0.55` | Upward speed given to a creature on the wave. |
+| `verticalReach` | `2.5` | Blocks above and below the wave a creature is still caught. |
+| `rowMargin` | `0.6` | Blocks each row of the wave reaches beyond its edge, so thin creatures are not skipped. |
+| `maxTargets` | `24` | Most creatures one wave strikes. |
+
+### Turf Ram
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Turf Ram" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/2-turf-ram.edcc24bdc4ca-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Turf Ram" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/2-turf-ram.b89d71b02b5e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Mudslide**
+Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+
+Sneak behind a raised shield facing dirt, grass, clay or other soft ground with a shovel on your hotbar and press swap-hands. After a short crack you ram a tunnel through the ground, digging it with your best hotbar shovel into your inventory. Creatures in the line are hurt, knocked aside and slowed, and shots from the front are blocked. It stops at stone, sand, gravel, fluids and gaps of open air wider than two blocks.
+
+How to use: Sneak, raise the shield, face soft ground, press swap-hands.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `distanceByLevel` | `4, 6, 8` | Blocks the ram drives forward at levels 1, 2 and 3. |
+| `widthByLevel` | `1, 1, 2` | Width of the tunnel at levels 1, 2 and 3, in blocks. |
+| `height` | `2` | Height of the tunnel, in blocks. |
+| `damageByLevel` | `4, 6, 8` | Damage to each creature in the line at levels 1, 2 and 3. |
+| `windupTicks` | `4` | Ticks the face cracks before the ram starts. |
+| `driveTicks` | `12` | Ticks the ram takes to drive its full length. |
+| `breakLead` | `1` | Columns the ram breaks ahead of where it has reached. |
+| `maxAirGap` | `2` | Longest stretch of open air the ram crosses, in blocks. |
+| `maxBlocks` | `32` | Most blocks one ram breaks. |
+| `sweepHalfWidth` | `0.9` | Half width of the box swept for creatures along the line, in blocks. |
+| `sweepHeight` | `2` | Height of the box swept for creatures, in blocks. |
+| `exitRadius` | `1` | Blocks around the exit where creatures are also struck. |
+| `knockbackBlocks` | `3` | Blocks a struck creature is knocked aside. |
+| `knockSpeedPerBlock` | `0.3` | Shove speed per block of knockback. |
+| `knockLift` | `0.2` | Upward push of the knockback. |
+| `slowTicks` | `40` | Ticks of Slowness on a struck creature; players are only pushed. |
+| `slowAmplifier` | `1` | Slowness amplifier on a struck creature; 1 is Slowness II. |
+| `maxTargets` | `16` | Most creatures one ram strikes. |
+| `softBlocks` | `"minecraft:dirt", "minecraft:grass_block", "minecraft:podzol", "minecraft:mycelium", "minecraft:coarse_dirt", "minecraft:rooted_dirt", "minecraft:clay", "minecraft:mud", "minecraft:moss_block", "minecraft:soul_soil", "minecraft:snow_block"` | Soft blocks the ram breaks; stone, sand and gravel are never on this list. |
+| `fallingBlocks` | `"minecraft:sand", "minecraft:red_sand", "minecraft:gravel", "minecraft:anvil", "minecraft:chipped_anvil", "minecraft:damaged_anvil", "minecraft:pointed_dripstone"` | Blocks that fall when what holds them is broken, besides any concrete powder; the ram stops before a column under one. |
+| `stopBlocks` | `"minecraft:fire", "minecraft:soul_fire", "minecraft:powder_snow", "minecraft:cactus", "minecraft:magma_block", "minecraft:sweet_berry_bush"` | Blocks the ram stops before besides fluids. |
+
+### Mudslide
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mudslide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/3-mudslide.2d91b48ce78d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Earthen Rampart
+Third slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Earthen Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/1-earthen-rampart.9b5ca6017408-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
-
-Raise your shield while standing on dirt, grass, sand, gravel, clay, mud, snow or similar soft ground, and a wall of that ground rises in front of you. It cannot be broken and crumbles away after a few seconds.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `widthByLevel` | `2, 3, 3` | Wall width at levels 1, 2 and 3. |
-| `heightByLevel` | `1, 2, 2` | Wall height at levels 1, 2 and 3. |
-| `standTicksByLevel` | `60, 80, 100` | Ticks the wall stands at levels 1, 2 and 3. |
-
-### Sand Bash
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Sand Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/2-sand-bash.80267da6828c-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) on a target standing on sand or gravel to throw up a cloud of it. The target and the mobs and players around it get Blindness for a moment.
+Every parry while you stand on natural ground flings a clod of it into the attacker's face: damage, blindness, a slog and a shove back. Players are blinded only briefly and not slowed.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blindTicksByLevel` | `20, 40, 60` | Ticks of blindness at levels 1, 2 and 3. |
-| `cloudRadius` | `3` | Blocks around the target the cloud reaches; the bash shockwave strikes about this far. |
-| `maxBlinded` | `12` | Most creatures besides the target one cloud blinds. |
-
-### Kicked Clod
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Kicked Clod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/3-kicked-clod.513258c74eb6-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 4 s.
-
-Parry a hit (raise your shield just before it lands, facing the attacker) while standing on dirt, sand, gravel or other soft ground to kick a clod of it at the attacker for damage.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `4000, 4000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damageByLevel` | `2, 3, 4` | Clod damage at levels 1, 2 and 3. |
+| `damageByLevel` | `4, 6, 8` | Clod damage at levels 1, 2 and 3. |
+| `blindTicks` | `20` | Ticks of Blindness on a creature. |
+| `playerBlindTicks` | `10` | Ticks of Blindness on a player. |
+| `slowTicks` | `40` | Ticks of Slowness on a creature; players are not slowed. |
+| `slowAmplifier` | `1` | Slowness amplifier on a creature; 1 is Slowness II. |
+| `pushBlocks` | `2` | Blocks the attacker is pushed back. |
+| `pushSpeedPerBlock` | `0.3` | Shove speed per block of push. |
+| `pushLift` | `0.15` | Upward push of the shove. |
 
 ## Golemancy {#golemancy .pt-4 .pt-md-0}
 
 Blocking leading Golemancy makes the **Clockwork Bulwark**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#blocking)
 
 [← Previous](/adapt/mutation-abilities/blocking#excavation "Earthen Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#herbalism "Verdant Bulwark")
-
-**Anvil Throw**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Anvil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-anvil-throw.26112372748e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Anvil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-anvil-throw.894cf2fd327d-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Bulwark Golem**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bulwark Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/2-bulwark-golem.9c351ca34307-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bulwark Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/2-bulwark-golem.4d88d770d139-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Iron Counter
 
@@ -723,69 +726,88 @@ Blocking leading Golemancy makes the **Clockwork Bulwark**. [Swap lead to Golema
 <video aria-label="Third-person demonstration of Iron Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/1-iron-counter.39bfec924026-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot.
 
-Each hit your shield blocks stores a counter stack, and a parry (raising your shield just before a hit lands, facing the attacker) spends them all to strike the attacker back. Your nearest Golemancy golem also punches the attacker from where it stands, harder for each stack spent.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `8, 10, 12` | Blocks from you the golem may stand at levels 1, 2 and 3. |
-| `damagePerStackByLevel` | `1, 1.5, 2` | Extra punch damage per counter stack spent at levels 1, 2 and 3. |
-| `fallbackPunch` | `7` | Punch damage when the golem's attack damage cannot be read. |
-
-### Shielded Golems
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Shielded Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/2-shielded-golems.98b54454d6b5-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: while your shield is raised, part of the damage your Golemancy golems near you take lands on your shield as lost durability instead.
+Every parry sends the combat golems you own nearby, and your Bulwark Golem wherever it stands, leaping at the attacker to strike it. Each Counter Guard stack the parry spent adds to every blow. Each golem answers once every four seconds.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.2, 0.3, 0.4` | Share of a golem hit your shield takes at levels 1, 2 and 3. |
-| `rangeByLevel` | `6, 8, 10` | Blocks from you a golem is covered at levels 1, 2 and 3. |
+| `leapRange` | `16` | Blocks from you a bound golem may stand and still answer. |
+| `bulwarkRange` | `32` | Blocks from you your Bulwark Golem may stand and still answer. |
+| `maxGolemsByLevel` | `3, 4, 5` | Most golems that answer one parry at levels 1, 2 and 3. |
+| `damagePerStackByLevel` | `1, 1.5, 2` | Extra damage per Counter Guard stack the parry spent, at levels 1, 2 and 3. |
+| `perGolemCooldownMillis` | `4000` | Time one golem waits before it answers again, in milliseconds. |
+| `fallbackPunch` | `15` | Strike damage when the golem's attack damage cannot be read. |
+| `leapApex` | `1.5` | How high the leap arc peaks above its higher end, in blocks. |
+| `arcStep` | `0.5` | Distance between arc checks, in blocks. |
+| `arcLow` | `0.5` | Height above the golem's feet of the low arc check, in blocks. |
+| `arcHigh` | `2.2` | Height above the golem's feet of the high arc check, in blocks. |
+| `landShort` | `1.6` | How far short of the attacker the golem lands, in blocks. |
+| `strikeReach` | `3` | Blocks from the attacker within which the golem strikes. |
+| `stepStrikeTicks` | `2` | Ticks after a far Bulwark Golem steps in before it strikes. |
+| `pathTicks` | `60` | Ticks a golem walks toward the attacker before it gives up. |
+| `pathSpeed` | `1.2` | Walking speed of a golem that goes on foot. |
 
-### Hammer and Anvil
+### Bulwark Golem
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Hammer and Anvil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-hammer-and-anvil.2ac563719e8b-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bulwark Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/2-bulwark-golem.9c351ca34307-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bulwark Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/2-bulwark-golem.4d88d770d139-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
+Second slot. Cooldown: 90 s, 80 s, 70 s at levels 1, 2 and 3.
 
-Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) that knocks a target toward one of your Golemancy golems, and the golem punches it into the air for extra damage.
+Call an iron golem bound to you. It fights beside you, and mobs whose hits your shield blocks turn on it instead. It drops nothing and counts as your golem for every Golemancy effect while it stands.
+
+How to use: Raise the shield and press swap-hands.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `15000, 12000, 9000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `6, 8, 10` | Blocks from the bashed mob the golem may stand at levels 1, 2 and 3. |
-| `damageByLevel` | `2, 3, 4` | Extra damage of the golem's punch at levels 1, 2 and 3. |
-| `launch` | `0.9` | Upward speed of the punch. |
+| `cooldownMillisByLevel` | `90000, 80000, 70000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lifetimeTicksByLevel` | `600, 700, 800` | How long the golem stands at levels 1, 2 and 3, in ticks. |
+| `spawnAhead` | `2` | Blocks in front of you the golem stands up. |
+| `golemHeight` | `2.7` | Height of the room the golem needs, in blocks. |
+| `golemWidth` | `1.4` | Width of the room the golem needs, in blocks. |
+| `findRange` | `32` | Blocks from you to look for your standing golem when a mob hands off. |
+| `playerDamageShare` | `0.5` | Share of its damage the golem does to players, where harming them is allowed. |
+| `assembleChips` | `12` | Metal chips thrown by plain clients when the golem forms. |
+| `crumbleChips` | `14` | Metal chips thrown by plain clients when the golem crumbles. |
+| `tetherPoints` | `6` | Points of the tether line plain clients see when a mob hands off. |
+
+### Anvil Throw
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Anvil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-anvil-throw.26112372748e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Anvil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-anvil-throw.894cf2fd327d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3. Requires [Bulwark Bash](/adapt/14-skill-blocking#bulwark-bash-blocking-bulwark-bash).
+
+A landed bash throws the mob toward your nearest combat golem instead of away from you. The golem catches it and slams it into the ground. Bosses and players are not thrown.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `golemRange` | `24` | Blocks from the bashed mob the golem may stand, at any level. |
+| `throwBlocksByLevel` | `6, 8, 10` | How far the mob is thrown at levels 1, 2 and 3, in blocks. |
+| `slamMultiplierByLevel` | `1.5, 2, 2.5` | The golem's attack damage times this is the slam, at levels 1, 2 and 3. |
+| `fallbackAttack` | `15` | Slam damage when the golem's attack damage cannot be read. |
+| `catchReach` | `2.5` | Blocks from the golem within which it catches the mob. |
+| `trackTicks` | `40` | Ticks the thrown mob is watched for a catch. |
+| `wallMargin` | `0.6` | Blocks of clear room kept short of a wall in the mob's path. |
+| `minThrowBlocks` | `1` | Shortest throw worth making, in blocks. |
+| `blocksPerSpeed` | `2.2` | Blocks of throw per point of launch speed on level ground. |
+| `throwLift` | `0.3` | Upward speed of the throw. |
+| `slamLaunch` | `0.9` | Upward speed the slam launches the mob at. |
+| `leapApex` | `1.5` | How high a far golem's leap peaks above its higher end, in blocks. |
+| `pathSpeed` | `1.2` | Walking speed of a far golem whose leap is refused. |
 
 ## Herbalism {#herbalism .pt-4 .pt-md-0}
 
 Blocking leading Herbalism makes the **Verdant Bulwark**. [Swap lead to Herbalism](/adapt/mutation-abilities/herbalism#blocking)
 
 [← Previous](/adapt/mutation-abilities/blocking#golemancy "Clockwork Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#hunter "Feral Bulwark")
-
-**Bramble Bash**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bramble Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/2-bramble-bash.73367fa8d6a0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bramble Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/2-bramble-bash.356f72db6936-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Spider's Parlour**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Spider&#x27;s Parlour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/3-spiders-parlour.9a112384d636-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spider&#x27;s Parlour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/3-spiders-parlour.69785ebc3a75-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Hive Guard
 
@@ -794,54 +816,68 @@ Blocking leading Herbalism makes the **Verdant Bulwark**. [Swap lead to Herbalis
 <video aria-label="Third-person demonstration of Hive Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/1-hive-guard.4ead1c6f8480-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 6 s, 4 s, 3 s at levels 1, 2 and 3.
+First slot. No cooldown.
 
-Block a melee hit with your shield, and bees near you fly at the attacker, sting it and give it Poison, then fly back home. The bees survive the sting.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `6000, 4000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `beesByLevel` | `1, 2, 3` | Bees sent per blocked hit at levels 1, 2 and 3. |
-| `beeRadius` | `16` | Blocks around you bees answer from. |
-| `stingDelayTicks` | `20` | Ticks a bee flies before it stings. |
-| `stingReach` | `3` | Blocks from the attacker a bee must reach to sting. |
-| `stingDamage` | `2` | Damage of one sting. |
-| `poisonTicks` | `60` | Ticks of poison one sting gives. |
-| `flightSpeed` | `1.4` | Speed the bees fly at. |
-
-### Sap Mending
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Sap Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/2-sap-mending.bf6720e556f8-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: when a hit you block wears your shield, there is a chance one bone meal from your inventory is used up to repair the shield. Without bone meal, a seed is used instead and repairs less.
+Each melee hit your shield blocks releases a bee that swarms your attacker, stinging and poisoning it a few times before it flies off.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rollChance` | `0.35` | Chance the repair roll happens when a blocked hit wears the shield; Tempered Guard's middle-level odds. |
-| `boneMealRepairByLevel` | `10, 15, 20` | Durability one bone meal mends at levels 1, 2 and 3. |
-| `seedRepairByLevel` | `2, 3, 4` | Durability one seed mends at levels 1, 2 and 3. |
+| `maxAliveByLevel` | `3, 4, 6` | Most of your bees alive at once at levels 1, 2 and 3. |
+| `stings` | `3` | Times one bee stings before it flies off. |
+| `lifeTicks` | `300` | Ticks a bee lives before it vanishes. |
+| `wildBeesByLevel` | `1, 2, 3` | Wild bees that join each release at levels 1, 2 and 3. |
+| `beeRadius` | `16` | Blocks around you wild bees answer from. |
+| `burstTicks` | `10` | Ticks the shield's burst takes to reach the attacker on screen. |
 
-### Shared Larder
+### Bramble Bash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Larder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/3-shared-larder.8385322983b4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bramble Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/2-bramble-bash.73367fa8d6a0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bramble Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/2-bramble-bash.356f72db6936-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown. Requires [Bulwark Bash](/adapt/14-skill-blocking#bulwark-bash-blocking-bulwark-bash).
+
+Your shield bash raises a patch of berry brambles around the target for several seconds. Everything caught in it is slowed and cut while it moves. You walk through your own brambles.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `sizeByLevel` | `3, 3, 5` | Width of the square patch at levels 1, 2 and 3, in blocks. |
+| `durationTicksByLevel` | `120, 160, 200` | Ticks the patch stands at levels 1, 2 and 3. |
+| `damageByLevel` | `1, 1.5, 2` | Damage of one cut at levels 1, 2 and 3. |
+| `playerShare` | `0.5` | Share of the cut that hurts a player. |
+| `cutIntervalTicks` | `10` | Ticks between cuts on one creature. |
+| `moveThreshold` | `0.003` | Blocks a creature must move between cuts. |
+| `slowTicks` | `10` | Ticks of slowness each tick in the patch refreshes. |
+| `slowAmplifier` | `0` | Slowness amplifier of the patch, 0 for Slowness I. |
+| `maxTracked` | `256` | Most creatures remembered for the cut timer. |
+
+### Spider's Parlour
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spider&#x27;s Parlour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/3-spiders-parlour.9a112384d636-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spider&#x27;s Parlour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/3-spiders-parlour.69785ebc3a75-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Sneak while blocking with a shield near another player at low health and your shield takes part of each hit meant for them. Part of that damage is paid from your food bar instead, which spares your shield as much wear. It stops while your food is low.
+A perfect guard spins a web: whatever struck your shield is caught in cobweb at its feet, and blocked archers are webbed where they stand.
+
+How to use: Perfect guard a melee hit, or block a shot.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.2, 0.35, 0.5` | Share of the pulled damage paid from food at levels 1, 2 and 3. |
-| `foodPerDamage` | `1` | Food points paid per point of damage. |
-| `minFood` | `6` | Food left that the larder never spends. |
+| `meleeHoldTicksByLevel` | `40, 60, 80` | Ticks a melee attacker is held at levels 1, 2 and 3. |
+| `archerHoldTicksByLevel` | `30, 40, 50` | Ticks an archer is held at levels 1, 2 and 3. |
+| `archerRangeByLevel` | `24, 32, 40` | Farthest an archer can be webbed from you at levels 1, 2 and 3, in blocks. |
+| `spacingTicks` | `80` | Ticks before the same attacker can be webbed again. |
+| `playerSlowTicks` | `20` | Ticks of slowness a player gets instead of a web. |
+| `playerSlowAmplifier` | `2` | Slowness amplifier a player gets, 2 for Slowness III. |
+| `strandTicks` | `6` | Ticks the strands take to reach the attacker on screen. |
+| `maxTracked` | `256` | Most attackers remembered for the spacing timer. |
 
 ## Hunter {#hunter .pt-4 .pt-md-0}
 
@@ -849,29 +885,21 @@ Blocking leading Hunter makes the **Feral Bulwark**. [Swap lead to Hunter](/adap
 
 [← Previous](/adapt/mutation-abilities/blocking#herbalism "Verdant Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#kinetics "Kinetic Bulwark")
 
-**Quarry Mark**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Quarry Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-quarry-mark.fd9596b0ed3d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Quarry Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-quarry-mark.07924549ecbe-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 ### Guarded Instinct
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Guarded Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/1-guarded-instinct.e7ee5e91260a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
+First slot. Cooldown: 2 s.
 
-Passive: a hit your raised shield blocks gives you Regeneration, Speed, Strength and Resistance for a short time, and the attacker glows (visible through walls) for a few seconds.
+Each hit your shield blocks triggers your Hunter struck boons as if it had landed, and makes the attacker glow for you.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `instinctTicks` | `100` | Ticks a Hunter's instinct lasts after a hit taken, the base of the shorter burst. |
-| `durationShareByLevel` | `0.25, 0.4, 0.5` | Share of that length a blocked hit gives at levels 1, 2 and 3. |
-| `trailTicks` | `200` | Ticks the attacker glows on your Blood Trail. |
+| `cooldownMillisByLevel` | `2000, 2000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shareByLevel` | `0.6, 0.8, 1` | Share of the blocked hit's damage the boons count as taken, at levels 1, 2 and 3. |
+| `glowTicks` | `200` | Ticks the attacker glows for you. |
 
 ### Snare Bash
 
@@ -880,33 +908,45 @@ Passive: a hit your raised shield blocks gives you Regeneration, Speed, Strength
 <video aria-label="Third-person demonstration of Snare Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/2-snare-bash.d56d8b7ab465-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Bulwark Bash](/adapt/14-skill-blocking#bulwark-bash-blocking-bulwark-bash).
 
-Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) to root the target (stop it in place) for a moment. The bash still knocks back everything else around it.
+A landed bash roots the mob in place and starts your Apex Predator stacks on it already high. Players are slowed instead and start with fewer stacks, and bosses take the stacks without being rooted. Without Apex Predator, your next three hits on the target hit harder.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdTicksByLevel` | `20, 30, 40` | Ticks the bashed mob is held at levels 1, 2 and 3. |
+| `rootTicksByLevel` | `30, 40, 50` | Ticks a mob is rooted at levels 1, 2 and 3; bosses are never rooted. |
 | `rootAmplifier` | `6` | Root strength as Snare Line's amplifier; 6 or more stops it entirely. |
+| `stacksByLevel` | `4, 6, 8` | Apex Predator stacks put on a mob at levels 1, 2 and 3, up to Apex's own cap. |
+| `playerStacksByLevel` | `2, 3, 4` | Apex Predator stacks put on a player at levels 1, 2 and 3. |
+| `playerSlowTicks` | `20` | Ticks a player is slowed instead of rooted. |
+| `playerSlowAmplifier` | `1` | Slowness amplifier on a player; 1 is Slowness II. |
+| `flatBonusByLevel` | `0.3, 0.45, 0.6` | Bonus on your next hits at levels 1, 2 and 3 when you hold no Apex Predator. |
+| `flatHits` | `3` | Hits that flat bonus lasts for. |
+| `flatMillis` | `10000` | Milliseconds the flat bonus waits for its hits before it lapses. |
+| `playerShare` | `0.5` | Share of the flat bonus a player target takes. |
 
-### Hide Stance
+### Quarry Mark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hide Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-hide-stance.05d421d7936f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quarry Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-quarry-mark.fd9596b0ed3d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quarry Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-quarry-mark.07924549ecbe-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
+Third slot. No cooldown.
 
-Sneak while blocking with a shield for a moment, and mobs chasing you that are not close lose track of you. Mobs nearer than a set distance keep after you, and the others can find you again later.
+A shot your shield blocks marks its shooter. You see it through walls, move faster toward it, and your first melee hit on it deals bonus damage. A marked player holds the mark for a shorter time and takes half the bonus.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 16000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `closeByLevel` | `8, 6, 4` | Mobs closer than this many blocks keep after you, at levels 1, 2 and 3. |
-| `holdMillis` | `2000` | Time in the stance before mobs lose track, in milliseconds. |
-| `searchRadius` | `32` | Blocks around you mobs are checked in. |
-| `maxMobs` | `32` | Most mobs that lose track at once. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `markMillis` | `15000` | Milliseconds a creature shooter stays marked. |
+| `playerMarkMillis` | `5000` | Milliseconds a player shooter stays marked. |
+| `speedByLevel` | `0.2, 0.4, 0.4` | Speed gained while closing on the quarry at levels 1, 2 and 3, as a share of walking speed. |
+| `bonusByLevel` | `0.5, 0.75, 1` | Extra damage of the first melee hit on the quarry at levels 1, 2 and 3. |
+| `playerBonusShare` | `0.5` | Share of that bonus a marked player takes. |
+| `approachBlocks` | `0.15` | Blocks the distance must shrink between two checks to count as moving toward the quarry. |
+| `speedTicks` | `7` | Ticks each speed boost lasts before the next check renews it. |
 
 ## Kinetics {#kinetics .pt-4 .pt-md-0}
 
@@ -914,97 +954,93 @@ Blocking leading Kinetics makes the **Kinetic Bulwark**. [Swap lead to Kinetics]
 
 [← Previous](/adapt/mutation-abilities/blocking#hunter "Feral Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#nether "Infernal Bulwark")
 
-**Primed Smash**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Primed Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-primed-smash.aa2cca9f939c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Primed Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-primed-smash.e1257d3b62b9-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Momentum Bash**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Momentum Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/3-momentum-bash.4d4e9e135ca5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Momentum Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/3-momentum-bash.8dfc8e489284-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Recoil**
+### Recoil
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Recoil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/1-recoil.c8ee2eb25e80-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Recoil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/1-recoil.84094928ba17-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Spring Shield
+First slot.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Spring Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/1-spring-shield.bd2c78feb1f4-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: a melee attacker whose hit your raised shield blocks is bounced back a few blocks. An arrow your shield blocks flies back the way it came, faster, with a short wait between arrows.
+Hits your shield blocks store their force. Your next mace or spear hit within 4 seconds of the last block releases it as extra damage and knockback. Players take half, from at most 12 stored. Blocked arrows still fly back faster, once every 2 seconds.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `pushBlocksByLevel` | `2, 3, 4` | Blocks a blocked attacker is pushed at levels 1, 2 and 3. |
-| `speedPerBlock` | `0.35` | Push speed per block of distance. |
+| `capByLevel` | `20, 30, 40` | Most force stored at levels 1, 2 and 3, in points of blocked damage. |
+| `releaseShareByLevel` | `0.6, 0.8, 1` | Share of the stored force a release adds as damage at levels 1, 2 and 3. |
+| `playerCap` | `12` | Most stored force a release on a player spends. |
+| `playerShare` | `0.5` | Share of the release a player takes. |
+| `windowMillis` | `4000` | Time after the last block in which a hit still releases the force, in milliseconds. |
+| `knockbackPerDamage` | `0.06` | Knockback speed per point of released damage. |
+| `maxKnockback` | `1.6` | Most knockback speed of one release. |
+| `ringRadiusBase` | `0.6` | Radius of the release ring before any force, in blocks. |
+| `ringRadiusPerDamage` | `0.05` | Ring radius added per point of released damage, in blocks. |
+| `maxRingRadius` | `2.5` | Widest release ring, in blocks. |
 | `arrowSpeedByLevel` | `1.3, 1.6, 2` | Speed of a blocked arrow sent back, as a multiple of how fast it came, at levels 1, 2 and 3. |
 | `arrowCooldownMillis` | `2000` | Time between arrows sent back, in milliseconds. |
 
-### Falling Bash
+### Primed Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Falling Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-falling-bash.efdd56a00a0f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Primed Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-primed-smash.aa2cca9f939c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Primed Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-primed-smash.e1257d3b62b9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 4 s, 3.5 s, 3 s at levels 1, 2 and 3.
 
-Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) after a longer drop, and it deals extra damage for every block you fell beyond a normal jump, up to a cap.
+After a parry with a mace in hand, your next mace hit within 1.5 seconds lands as a smash from several blocks up, with its area knockback and the mace's enchantments, without falling. Against players it counts as a 2 block smash.
+
+How to use: Parry with a mace in hand, then swing.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `4000, 3500, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `heightByLevel` | `4, 6, 8` | Smash height at levels 1, 2 and 3, in blocks. |
+| `playerHeight` | `2` | Smash height against another player, in blocks. |
+| `windowMillis` | `1500` | Time after a parry in which a mace hit still smashes, in milliseconds. |
+| `smashRadius` | `3.5` | Radius of the smash's area knockback and ring, in blocks. |
+| `smashKnockback` | `0.9` | Knockback speed of the area knockback where the platform plays no smash. |
+| `maxThrown` | `8` | Most creatures the area knockback throws where the platform plays no smash. |
+| `windBurstLiftByLevel` | `1.15, 1.45, 1.7` | Upward launch of Wind Burst levels 1, 2 and 3 where the platform plays no smash. |
+
+### Momentum Bash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Momentum Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/3-momentum-bash.4d4e9e135ca5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Momentum Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/3-momentum-bash.8dfc8e489284-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Third slot. No cooldown. Requires [Bulwark Bash](/adapt/14-skill-blocking#bulwark-bash-blocking-bulwark-bash).
+
+Your shield bashes deal more damage and knockback the faster you are moving. The creature flies off for up to a second, hurting itself on the first wall it meets and knocking down every creature it runs into. Players take at most 4 extra and are only thrown; bosses take the damage but stay put.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damagePerBlockByLevel` | `1, 1.5, 2` | Extra damage per block fallen at levels 1, 2 and 3. |
-| `maxExtraDamage` | `8` | Most extra damage one bash gains from a fall. |
-| `freeFallBlocks` | `1` | Blocks of fall that add nothing, as a normal jump crit falls this far. |
-
-### Catch the Fall
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Catch the Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/3-catch-the-fall.e42e93c4afa7-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: while your shield is raised, part of the fall damage another player near you takes lands on your shield as lost durability instead.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.3, 0.5, 0.7` | Share of an ally's fall your shield takes at levels 1, 2 and 3. |
-| `rangeByLevel` | `4, 6, 8` | Blocks from you an ally is covered at levels 1, 2 and 3. |
+| `damagePerSpeedByLevel` | `1.5, 2, 2.5` | Bonus damage per block per second of your speed at levels 1, 2 and 3. |
+| `maxBonus` | `12` | Most bonus damage one bash gains. |
+| `playerMaxBonus` | `4` | Most bonus damage one bash gains against a player. |
+| `minSpeed` | `1` | Slowest speed that adds anything, in blocks per second. |
+| `throwPerSpeed` | `0.06` | Throw speed per block per second of your speed, in blocks per tick. |
+| `maxThrowSpeed` | `1` | Fastest throw, in blocks per tick. |
+| `throwLift` | `0.25` | Upward speed of the throw. |
+| `flightTicks` | `20` | Longest the thrown creature flies as a missile, in ticks. |
+| `minFlightSpeed` | `0.08` | Slowest level speed that still counts as flight, in blocks per tick. |
+| `impactPerSpeed` | `1` | Impact damage per block per second of the missile's speed, to itself on a wall and to each creature it hits. |
+| `maxImpactDamage` | `12` | Most damage one impact deals. |
+| `contactReach` | `0.2` | Extra reach round the missile in which it hits creatures, in blocks. |
+| `knockdownTicks` | `30` | Ticks of Slowness on a creature the missile bowls over. |
+| `knockdownAmplifier` | `3` | Slowness amplifier on a creature the missile bowls over; 3 is Slowness IV. |
+| `bowlKnockback` | `0.5` | Push on a creature the missile bowls over, in blocks per tick. |
+| `bowlLift` | `0.2` | Upward push on a creature the missile bowls over. |
 
 ## Nether {#nether .pt-4 .pt-md-0}
 
 Blocking leading Nether makes the **Infernal Bulwark**. [Swap lead to Nether](/adapt/mutation-abilities/nether#blocking)
 
 [← Previous](/adapt/mutation-abilities/blocking#kinetics "Kinetic Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#pickaxes "Deep Bulwark")
-
-**Infernal Bash**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Infernal Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/2-infernal-bash.78e851de8ba8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Infernal Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/2-infernal-bash.03fd4b8fa03d-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Withering Parry**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Withering Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/3-withering-parry.d7bbadea9f03-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Withering Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/3-withering-parry.4bf0b7369234-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Ember Guard
 
@@ -1015,45 +1051,58 @@ Blocking leading Nether makes the **Infernal Bulwark**. [Swap lead to Nether](/a
 
 First slot. No cooldown.
 
-Passive: a blaze or ghast fireball, wither skull or dragon fireball that your raised shield blocks may fly back the way it came. While you are on fire, each melee hit your shield blocks sets the attacker on fire too.
+Ghast fireballs, blaze charges and wither skulls your shield blocks fly back as soul fire, which hurts even fire-immune creatures. Creatures that hit your shield burn with soul fire for a few seconds, players for half as much.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reflectChanceByLevel` | `0.4, 0.7, 1` | Chance a blocked fireball, blaze shot or wither skull flies back, at levels 1, 2 and 3. |
-| `burnTicksByLevel` | `40, 60, 80` | Ticks a melee attacker burns when you block it while on fire, at levels 1, 2 and 3. |
+| `returnDamageByLevel` | `1, 1.25, 1.5` | Share of a returned shot's impact damage at levels 1, 2 and 3. |
+| `fireballDamage` | `6` | Impact damage of a ghast fireball against a fire-immune creature, before the level share. |
+| `blazeChargeDamage` | `5` | Impact damage of a blaze charge against a fire-immune creature, before the level share. |
+| `witherSkullDamage` | `8` | Impact damage of a wither skull against a fire-immune creature, before the level share. |
+| `soulBurnSecondsByLevel` | `3, 4, 5` | Seconds a creature that hits your shield burns with soul fire at levels 1, 2 and 3. |
+| `soulBurnDamageByLevel` | `1, 1.5, 2` | Soul burn damage per second at levels 1, 2 and 3; it ignores fire immunity. |
+| `playerSoulBurnShare` | `0.5` | Share of the soul burn a player attacker takes. |
 
-### Ash Stance
+### Infernal Bash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ash Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/2-ash-stance.66e305d2db38-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Infernal Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/2-infernal-bash.78e851de8ba8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Infernal Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/2-infernal-bash.03fd4b8fa03d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Bulwark Bash](/adapt/14-skill-blocking#bulwark-bash-blocking-bulwark-bash).
 
-Sneak while blocking with a shield to take less damage from fire, burning, lava, magma blocks and campfires. At higher levels you also stop burning about twice as fast while you hold that pose.
+Your shield bash bursts into hellfire, burning and hurting every creature close to the target and throwing the target back further. Fire-immune creatures only feel the shove; players take half the damage and burn for 2 seconds.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reductionByLevel` | `0.3, 0.45, 0.6` | Share of fire and lava damage taken away in the stance at levels 1, 2 and 3. |
-| `quickBurnLevel` | `2` | Level from which burning ends twice as fast in the stance. |
-| `extraBurnTicksSpent` | `20` | Extra burn ticks spent each time burning hurts you in the stance; vanilla burns once a second. |
+| `radius` | `4` | Radius of the burst around the bashed target, in blocks. |
+| `damageByLevel` | `4, 6, 8` | Fire damage to each creature in the burst at levels 1, 2 and 3. |
+| `burnTicksByLevel` | `100, 140, 180` | Ticks each creature burns at levels 1, 2 and 3. |
+| `knockbackBlocks` | `2` | Extra blocks the bashed target is thrown back. |
+| `playerShare` | `0.5` | Share of the damage a player in the burst takes. |
+| `playerBurnTicks` | `40` | Ticks a player in the burst burns. |
 
-### Withering Bash
+### Withering Parry
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Withering Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/3-withering-bash.29ae7c2e5c2d-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Withering Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/3-withering-parry.d7bbadea9f03-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Withering Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-nether/3-withering-parry.4bf0b7369234-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Land a Bulwark Bash (sprint, jump and hit a target while falling, with a shield in your off hand) while wearing netherite armor to give the target Wither. Each netherite piece you wear makes it last longer.
+Each parry withers the attacker and stops it healing for the same time. Players get Wither I and half the time.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `ticksPerPieceByLevel` | `20, 30, 40` | Ticks of Wither I per netherite piece worn at levels 1, 2 and 3. |
+| `witherTicksByLevel` | `60, 80, 100` | Ticks of Wither, and of no healing, at levels 1, 2 and 3. |
+| `amplifier` | `1` | Wither amplifier on a creature; 1 is Wither II. |
+| `playerAmplifier` | `0` | Wither amplifier on a player; 0 is Wither I. |
+| `playerTimeShare` | `0.5` | Share of the time a player attacker is withered and kept from healing. |
 
 ## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
@@ -1061,75 +1110,70 @@ Blocking leading Pickaxes makes the **Deep Bulwark**. [Swap lead to Pickaxes](/a
 
 [← Previous](/adapt/mutation-abilities/blocking#nether "Infernal Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#ranged "Far-Sighted Bulwark")
 
-**Ceiling Debt**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Ceiling Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/2-ceiling-debt.781d5d06d045-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ceiling Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/2-ceiling-debt.2e2ffa903b09-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Rubble Guard**
+### Rubble Guard
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rubble Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/1-rubble-guard.54385dfb7d5a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rubble Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/1-rubble-guard.701c15eb46ad-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Working Guard**
+First slot. No cooldown.
+
+Mining natural stone and ore with a pickaxe fills your shield with rubble. While it holds rubble, your raised shield also blocks creatures from the sides and behind, and blocked hits use rubble instead of durability.
+
+How to use: Mine, then block.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `capByLevel` | `32, 48, 64` | Most rubble the shield holds at levels 1, 2 and 3. |
+| `damagePerRubble` | `2` | Damage one rubble stops from the sides or behind. |
+| `playerSideShare` | `0.5` | Share of a player's side or rear hit the rubble stops. |
+
+### Ceiling Debt
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Ceiling Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/2-ceiling-debt.781d5d06d045-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ceiling Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/2-ceiling-debt.2e2ffa903b09-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
+
+A parry underground brings part of the ceiling down on the attacker, hurting it and burying a mob for a moment. The stone goes back up after.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `sizeByLevel` | `2, 2, 3` | Width of the dropped slab at levels 1, 2 and 3, in blocks. |
+| `damageByLevel` | `4, 6, 8` | Damage the slab deals at levels 1, 2 and 3. |
+| `buryTicksByLevel` | `40, 50, 60` | Ticks a mob stays buried, and the slab stays down, at levels 1, 2 and 3. |
+| `buryDepth` | `1.4` | Blocks a buried mob sinks into the floor. |
+| `reach` | `4` | Blocks above the attacker's head the ceiling may be. |
+| `columnScan` | `8` | Blocks checked above the slab for loose or wet rock, and below it for a floor when lowering. |
+| `restoreGraceTicks` | `20` | Extra ticks the stone may stay down if the restore is late. |
+
+### Working Guard
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Working Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/3-working-guard.eb695a3b50b3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Working Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/3-working-guard.d356ee38dce5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Cobble Patch
+Third slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Cobble Patch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/1-cobble-patch.da08fec56f62-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+For a moment after each swing at stone or ore, your off-hand shield blocks hits from any side as if raised, at a cost in durability.
 
-First slot. No cooldown.
-
-Passive: when a hit you block would wear your shield, one cobblestone or cobbled deepslate from your inventory may be used up instead. The shield loses no durability and gets some repaired as well.
+How to use: Carry a shield in the off hand and keep mining.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.33, 0.66, 1` | Chance a stone pays the wear at levels 1, 2 and 3. |
-| `repairPerStoneByLevel` | `4, 7, 10` | Durability each spent stone mends at levels 1, 2 and 3. |
-
-### Breach Bash
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Breach Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/2-breach-bash.1ac4faae24ad-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Sprint, jump and, while falling, punch a natural stone block with a shield in your off hand to break a patch of stone around it. With a pickaxe in your main hand the broken stone goes into your inventory. Each breach puts your shield on cooldown.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `faceWidthByLevel` | `1, 2, 3` | Width of the face broken at levels 1, 2 and 3. |
-| `faceHeightByLevel` | `2, 2, 3` | Height of the face broken at levels 1, 2 and 3. |
-| `shieldCooldownTicks` | `160` | Ticks the shield waits after a breach, as after a Bulwark Bash. |
-| `recentSprintMillis` | `900` | How long after sprinting a breach still counts as a sprinting one, in milliseconds. |
-
-### Splinter Guard
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Splinter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-pickaxe/3-splinter-guard.b0d00641c240-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 5 s.
-
-Block a melee hit with your shield while standing on stone, cobblestone, deepslate or another natural stone, and shards from the floor hit the attacker for damage.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `5000, 5000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damageByLevel` | `2, 3, 4` | Shard damage at levels 1, 2 and 3. |
+| `windowMillis` | `1500` | How long the guard holds after each swing or break, in milliseconds. |
+| `shareByLevel` | `0.5, 0.75, 1` | Share of a stopped hit's damage the shield takes at levels 1, 2 and 3. |
+| `intervalMillisByLevel` | `1500, 1000, 750` | Least time between two stopped hits at levels 1, 2 and 3, in milliseconds. |
+| `durabilityPerHit` | `2` | Shield durability each stopped hit costs when no rubble pays it. |
+| `knockbackShare` | `0.5` | Share of the knockback a stopped hit still gives. |
+| `axeDisableTicks` | `100` | Ticks an axe hit disables the shield for, as vanilla does. |
 
 ## Ranged {#ranged .pt-4 .pt-md-0}
 
@@ -1137,35 +1181,32 @@ Blocking leading Ranged makes the **Far-Sighted Bulwark**. [Swap lead to Ranged]
 
 [← Previous](/adapt/mutation-abilities/blocking#pickaxes "Deep Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#rift "Rifted Bulwark")
 
-**Pavise Draw**
+### Pavise Draw
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pavise Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/1-pavise-draw.72561e8db41e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pavise Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/1-pavise-draw.fa78be39844b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Borrowed Quiver**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Borrowed Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/3-borrowed-quiver.4f501d9848b2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Borrowed Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/3-borrowed-quiver.cd0a1983f2bf-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-### Caught Volley
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Caught Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/1-caught-volley.06c478ad893f-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 First slot. No cooldown.
 
-Passive: an arrow your raised shield blocks may go into your inventory, tipped effects kept. The next arrow you shoot within a few seconds of blocking one flies as a critical hit.
+While you draw a bow or charge a crossbow with a shield in your off hand, the shield blocks hits from the front. A shot that strikes it early in the draw goes back at its shooter. Each hit blocked during a draw makes your next arrow a full-power critical shot. An axe hit still disables the shield.
+
+How to use: Draw a bow or charge a crossbow with a shield in your off hand.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `keepChanceByLevel` | `0.333, 0.5, 1` | Chance a blocked arrow is kept at levels 1, 2 and 3. |
-| `critWindowMillisByLevel` | `2000, 3000, 4000` | Time after a blocked arrow your next shot is a critical hit, at levels 1, 2 and 3, in milliseconds. |
+| `returnWindowMillis` | `300` | Milliseconds from the start of a draw in which a shot that hits the guard is sent back at its shooter. |
+| `bonusByLevel` | `0.2, 0.35, 0.5` | Extra damage of the arrow loosed after a blocked hit, at levels 1, 2 and 3. |
+| `primedMillis` | `20000` | Milliseconds a blocked hit keeps the next arrow primed. |
+| `axeDisableTicks` | `100` | Ticks an axe hit takes the shield out, as vanilla disables a shield. |
+| `fullBowSpeed` | `3` | Launch speed of a full bow draw, in blocks per tick. |
+| `fullCrossbowSpeed` | `3.15` | Launch speed of a crossbow shot, in blocks per tick. |
+| `minReturnSpeedSquared` | `0.08` | Squared speed under which a returned shot is aimed along the shield instead. |
+| `fallbackSpeed` | `1.2` | Speed of a returned shot that has to be aimed along the shield, in blocks per tick. |
+| `launchers` | `"minecraft:bow", "minecraft:crossbow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 
 ### Ricochet Mirror
 
@@ -1176,51 +1217,46 @@ Passive: an arrow your raised shield blocks may go into your inventory, tipped e
 
 Second slot. No cooldown.
 
-Parry a shot (raise your shield just before it lands, facing it) to send it back the way it came. Whatever it hits is pinned (stopped in place) for a moment, and the shot bounces on to a few hostile mobs nearby, dealing part of its damage and pinning each.
+Shots your shield sends back fly as Stormshot arrows: faster, harder, piercing, and bouncing on through nearby enemies, rooting every mob they hit. A player who shot you is hit once by the plain return.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bouncesByLevel` | `1, 2, 3` | Enemies the sent-back shot bounces on to at levels 1, 2 and 3. |
-| `bounceShare` | `0.5` | Share of the shot's damage each bounce deals. |
-| `bounceRadius` | `6` | Blocks a bounce reaches to the next enemy. |
-| `pinTicks` | `30` | Ticks a struck enemy is pinned in place. |
+| `speedBonusByLevel` | `0.65, 0.9, 1.15` | Extra launch speed of a sent-back shot at levels 1, 2 and 3. |
+| `pierceByLevel` | `1, 2, 3` | Targets a sent-back shot pierces at levels 1, 2 and 3. |
+| `bouncesByLevel` | `2, 3, 4` | Further enemies the sent-back shot bounces on to at levels 1, 2 and 3. |
+| `bounceRadius` | `8` | Blocks a bounce reaches to the next enemy. |
+| `rootTicks` | `30` | Ticks a mob the shot strikes is rooted in place. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 
-### Read the Arc
+### Borrowed Quiver
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Read the Arc" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/3-read-the-arc.2def1cece2c5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Borrowed Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/3-borrowed-quiver.4f501d9848b2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/3-borrowed-quiver.cd0a1983f2bf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: while your shield is raised, shots that mobs fire at you show their path as a line of light. Your other abilities of this mutation that need a parry (raising your shield just before a hit lands, facing it) give you a wider timing window against shots.
+Arrows your shield blocks stay caught in it, tipped effects kept. Your next full bow draw looses your arrow and every held arrow together in a fan. Held arrows cannot be picked up and vanish if unused.
+
+How to use: Block arrows, then draw a bow fully.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowFactorByLevel` | `1.25, 1.5, 2` | Parry window against shots, as a multiple of the usual one, at levels 1, 2 and 3. |
-| `previewRange` | `24` | Blocks from a fired shot within which its path is shown to you. |
+| `capByLevel` | `6, 9, 12` | Blocked arrows the shield holds at levels 1, 2 and 3. |
+| `fanDegrees` | `20` | Width of the fan the held arrows and your own leave in, in degrees. |
+| `expireMillis` | `30000` | Milliseconds a held arrow stays in the shield unused. |
+| `fullDrawForce` | `0.95` | Bow force from which a draw counts as full. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 
 ## Rift {#rift .pt-4 .pt-md-0}
 
 Blocking leading Rift makes the **Rifted Bulwark**. [Swap lead to Rift](/adapt/mutation-abilities/rift#blocking)
 
 [← Previous](/adapt/mutation-abilities/blocking#ranged "Far-Sighted Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#seaborne "Tidal Bulwark")
-
-**Displacer Bash**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Displacer Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/2-displacer-bash.9a794a4f1e3d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Displacer Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/2-displacer-bash.51f24fb3147f-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Interdiction**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Interdiction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-interdiction.a164ed52e309-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Interdiction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-interdiction.0b5851b574d3-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Rift Parry
 
@@ -1237,55 +1273,49 @@ Parry a shot (raise your shield just before it lands, facing it) from a shooter 
 | `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `rangeByLevel` | `12, 18, 24` | Blocks to the farthest shooter you can blink to at levels 1, 2 and 3. |
 
-### Far Interpose
+### Displacer Bash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Far Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/2-far-interpose.4a31f628421e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Displacer Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/2-displacer-bash.9a794a4f1e3d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Displacer Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/2-displacer-bash.51f24fb3147f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Sneak while blocking with a shield near another player at low health and your shield takes part of each hit meant for them. While you can see them, you can cover them from much farther away.
+Your shield bash knocks a hostile mob through a rift, landing it several blocks away and confused. Players, bosses, pets, named, leashed or ridden mobs, villagers and golems are only knocked back.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraRangeByLevel` | `4, 8, 12` | Extra blocks of Interpose reach at levels 1, 2 and 3. |
+| `distanceByLevel` | `8, 12, 16` | Farthest blocks a bashed mob is knocked through the rift at levels 1, 2 and 3. |
+| `minimumBlocks` | `2` | Nearest blocks a rift may land the mob; closer than this it is only knocked back. |
+| `confusedTicks` | `60` | Ticks a displaced mob cannot pick a target. |
 
-### Pearl Bulwark
+### Interdiction
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pearl Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-pearl-bulwark.2203872101ee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Interdiction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-interdiction.a164ed52e309-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Interdiction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-interdiction.0b5851b574d3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 2 min.
+Third slot. No cooldown.
 
-Passive: when damage would kill you while your shield is raised, the shield takes it instead and loses a share of its full durability. It cannot save you when the shield has too little durability left.
+While your shield is raised, endermen and shulkers near you cannot teleport, and ender pearls and chorus fruit landing near you fail.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `120000, 120000, 120000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `durabilityShareByLevel` | `0.3, 0.2, 0.1` | Share of the shield's full durability spent to stop the killing hit at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `12, 16, 20` | Blocks around you where teleports fail at levels 1, 2 and 3. |
+| `ringPeriodTicks` | `10` | Ticks between redraws of the plain ring while you block. |
+| `ringPointsPerBlock` | `4` | Ring particles per block of radius for viewers without cues. |
+| `ringLift` | `0.1` | Blocks above your feet the plain ring is drawn. |
+| `fallbackHeight` | `1.8` | Height of the failed-teleport rift when the teleporter has no body height. |
 
 ## Seaborne {#seaborne .pt-4 .pt-md-0}
 
 Blocking leading Seaborne makes the **Tidal Bulwark**. [Swap lead to Seaborne](/adapt/mutation-abilities/seaborne#blocking)
 
 [← Previous](/adapt/mutation-abilities/blocking#rift "Rifted Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/blocking#stealth "Silent Bulwark")
-
-**Tidal Bash**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Tidal Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/3-tidal-bash.7c11bc36a333-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tidal Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/3-tidal-bash.beb4f4056e41-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Spindrift Parry**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Spindrift Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/2-spindrift-parry.390fa59bb68b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spindrift Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/2-spindrift-parry.c9cf4c1712e8-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Breakwater
 
@@ -1296,46 +1326,72 @@ Blocking leading Seaborne makes the **Tidal Bulwark**. [Swap lead to Seaborne](/
 
 First slot. No cooldown.
 
-Passive: while you are in water or rain, tridents your raised shield blocks fly back the way they came. Each hit your shield blocks while wet also adds a little absorption (extra health that soaks damage), up to a cap that resets once it is used up.
+While you are wet, each hit your raised shield blocks adds 1 absorption up to a cap, and it refills as long as you stay wet. Every few blocked hits call Storm Strike lightning on the attacker; players are struck every 3rd blocked hit at most. Tridents your shield blocks fly back, Drowned throws included.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `wardPerBlock` | `1` | Absorption each blocked hit adds while wet. |
-| `mostWardByLevel` | `4, 6, 8` | Most absorption gathered this way at levels 1, 2 and 3; it resets once your absorption is gone. |
+| `capByLevel` | `6, 10, 14` | Most absorption the ward builds to at levels 1, 2 and 3; it refills while you are wet. |
+| `strikeEveryByLevel` | `3, 2, 1` | Blocked hits between lightning strikes on the attacker at levels 1, 2 and 3. |
+| `playerStrikeEvery` | `3` | Fewest blocked hits between strikes when the attacker is a player. |
 
-### Ink Parry
+### Spindrift Parry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ink Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/2-ink-parry.dadf91db565d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spindrift Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/2-spindrift-parry.390fa59bb68b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spindrift Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/2-spindrift-parry.c9cf4c1712e8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-Raise your shield just before a hit lands, facing the attacker, while you are in water or rain. Ink bursts in the attacker's face and gives it and the hostile mobs around it Blindness.
+Parry a hit while a trident sits on your hotbar and you spin through the attacker in a Riptide surge, on land or in water. Everything you pass takes the trident's attack damage and is shoved 2 blocks aside. Impaling adds its bonus on water creatures only. With Channeling, the first creature hit in a thunderstorm is struck by lightning. The trident stays on your hotbar. You stop at walls, ledges and lava.
+
+How to use: Carry a trident on your hotbar and parry.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blindTicksByLevel` | `40, 60, 80` | Ticks of blindness at levels 1, 2 and 3. |
-| `cloudRadius` | `3` | Blocks around the attacker the ink reaches. |
-| `maxInked` | `12` | Most monsters besides the attacker one burst can blind. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `distanceByLevel` | `6, 8, 10` | Length of the spin at levels 1, 2 and 3, in blocks. |
+| `spinTicks` | `8` | Ticks the full spin takes. |
+| `minSpinBlocks` | `1` | Shortest clear run that still spins, in blocks. |
+| `tridentDamage` | `9` | Damage to each creature passed: the trident's own attack damage. |
+| `impalingPerLevel` | `2.5` | Extra damage per Impaling level on water creatures. |
+| `channelingDamage` | `5` | Damage of the Channeling bolt on the first creature hit in a thunderstorm. |
+| `maxTargets` | `8` | Most creatures one spin hits. |
+| `maxDropBlocks` | `2` | Deepest drop ahead the spin carries on over, in blocks. |
+| `sweepWidth` | `1.4` | Width of the swept path, in blocks. |
+| `sweepHeight` | `2` | Height of the swept path, in blocks. |
+| `spinDrop` | `-0.08` | Downward speed held through the spin, so it stays low to the ground. |
+| `knockbackBlocks` | `2` | How far each creature hit is shoved aside, in blocks. |
+| `knockbackSpeedPerBlock` | `0.45` | Shove speed per block of shove, as Bulwark Bash pushes. |
+| `knockbackLift` | `0.2` | Upward push of the shove. |
+| `aquaticTypes` | `"minecraft:drowned", "minecraft:guardian", "minecraft:elder_guardian", "minecraft:squid", "minecraft:glow_squid", "minecraft:dolphin", "minecraft:turtle", "minecraft:axolotl", "minecraft:tadpole"` | Creature types that count as water creatures for Impaling besides the water and fish kinds. |
+| `stopBlocks` | `"minecraft:lava", "minecraft:fire", "minecraft:soul_fire", "minecraft:powder_snow", "minecraft:cactus", "minecraft:magma_block", "minecraft:sweet_berry_bush"` | Blocks the spin stops before. |
 
-### Drenched Shield
+### Tidal Bash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Drenched Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/3-drenched-shield.cb81bc803400-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tidal Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/3-tidal-bash.7c11bc36a333-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tidal Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/3-tidal-bash.beb4f4056e41-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Bulwark Bash](/adapt/14-skill-blocking#bulwark-bash-blocking-bulwark-bash).
 
-Passive: while you are in water or rain, each hit you block that wears your shield has a chance to repair some of its durability.
+Every landed bash breaks like a wave: creatures in a cone in front of you are shoved back and soaked, players half as far and for half as long. Your melee and trident hits on a soaked creature call Storm Strike as if you were wet, and Impaling counts it as wet. The wave puts out fire on you.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareOfChanceByLevel` | `0.5, 0.75, 1` | Share of Tempered Guard's middle-level repair chance the wet roll gets at levels 1, 2 and 3. |
-| `repair` | `5` | Durability the wet roll mends, Tempered Guard's middle-level amount. |
+| `pushByLevel` | `4, 6, 8` | Blocks the wave shoves each creature at levels 1, 2 and 3. |
+| `soakTicks` | `120` | Ticks a creature stays soaked. |
+| `playerSoakTicks` | `60` | Ticks a player stays soaked. |
+| `playerShare` | `0.5` | Share of the shove a player takes. |
+| `coneBlocks` | `6` | Length of the wave cone, in blocks. |
+| `coneHalfDegrees` | `45` | Half angle of the wave cone, in degrees. |
+| `coneHeight` | `2` | Height the wave reaches above and below the bash, in blocks. |
+| `maxTargets` | `16` | Most creatures one wave sweeps. |
+| `impalingPerLevel` | `2.5` | Extra damage per Impaling level on a soaked creature that vanilla Impaling would skip. |
 
 ## Stealth {#stealth .pt-4 .pt-md-0}
 
@@ -1352,7 +1408,7 @@ Blocking leading Stealth makes the **Silent Bulwark**. [Swap lead to Stealth](/a
 
 First slot. No cooldown.
 
-Sneak while blocking with a shield for a moment, and mobs that have not hit you in the last few seconds lose track of you and cannot target you again until you stop. While you hold that pose, projectiles from behind may miss you.
+Crouch behind a shield to lose pursuers and evade arrows from behind. Leave cover to knock nearby enemies that lost your trail off their feet.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1362,6 +1418,7 @@ Sneak while blocking with a shield for a moment, and mobs that have not hit you 
 | `loseTrackRadius` | `24` | Blocks around you in which mobs lose track of you. |
 | `maxMobs` | `24` | Most mobs that lose track of you at once. |
 | `hittingMillis` | `3000` | How recently a mob must have hit you to keep tracking you, in milliseconds. |
+| `knockback` | `0.6, 0.9, 1.2` | Speed of the push when leaving cover in blocks per tick. |
 
 ### Parry Fade
 
@@ -1372,13 +1429,14 @@ Sneak while blocking with a shield for a moment, and mobs that have not hit you 
 
 Second slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
-Face a mob and raise your shield just before its hit or shot lands. You slip sideways into open space while a double takes your place. The attacker turns on the double and cannot target you for a few seconds. Your standing Phantom Decoy remains available for a swap.
+Parry to slip aside and leave a double in your place. Your first melee strike against the distracted attacker deals extra damage and knocks it away.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `20000, 16000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `stepBlocksByLevel` | `1, 2, 2` | Blocks you slip aside at levels 1, 2 and 3. |
 | `decoyTicksByLevel` | `40, 60, 80` | Ticks the shadow holds the attacker at levels 1, 2 and 3. |
+| `ambushShare` | `0.5, 0.75, 1` | Bonus on your first hit against a distracted attacker. |
 
 ### Ghost Board
 
@@ -1389,7 +1447,7 @@ Face a mob and raise your shield just before its hit or shot lands. You slip sid
 
 Third slot. No cooldown.
 
-Passive: while your shield is raised, you gain absorption (extra hearts that soak damage) every second, up to a cap. Damage your shield does not block pauses the refill for a few seconds.
+Blocking refills a ghost shield. While it holds, distant enemies lose sight of you. Close enemies can still attack and an unblocked hit pauses the refill.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1397,6 +1455,7 @@ Passive: while your shield is raised, you gain absorption (extra hearts that soa
 | `refillPerSecondByLevel` | `0.5, 0.75, 1` | Absorption refilled each second while blocking at levels 1, 2 and 3. |
 | `maxBuffer` | `6` | Most absorption the buffer holds. |
 | `pauseMillis` | `4000` | Time an unblocked hit pauses the refill, in milliseconds. |
+| `visibleRange` | `9, 6, 4` | Distance in blocks from which nearby enemies can see past the board. |
 
 ## Swords {#swords .pt-4 .pt-md-0}
 
@@ -1413,12 +1472,12 @@ Blocking leading Swords makes the **Bladed Bulwark**. [Swap lead to Swords](/ada
 
 First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-Hold a sword in your main hand and parry a hit with your shield (raise it just before the hit lands, facing the attacker). The attacker takes a share of your sword damage at once and bleeds (takes damage over time) briefly. At higher levels the cut also slows its movement for a moment.
+Parry with a sword to cut back immediately. The riposte makes the attacker bleed, reaches critical damage and hamstrings at the top rank.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hitShareByLevel` | `0.6, 0.8, 1` | Share of your sword hit the cut deals at levels 1, 2 and 3. |
+| `hitShareByLevel` | `1, 1.25, 1.5` | Share of your sword hit the cut deals at levels 1, 2 and 3. |
 | `fallbackSwordDamage` | `6` | Sword hit used when the attack damage attribute cannot be read. |
 | `bleedPerPulse` | `0.5` | Bleed damage per pulse, as Bloody Blade deals. |
 | `bleedMillis` | `1000` | How long the bleed lasts, in milliseconds. |
@@ -1433,13 +1492,13 @@ Hold a sword in your main hand and parry a hit with your shield (raise it just b
 <video aria-label="Third-person demonstration of Interposed Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/2-interposed-mark.64f9b1c8f559-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 9 s, 7 s, 5 s at levels 1, 2 and 3.
 
-Sneak while blocking with a shield near another player at low health and your shield takes part of each hit meant for them. The attacker is marked for a few seconds, and your sword hits on it deal extra damage.
+When something hits an ally, pet or villager beside you while your shield is up, it is marked. Your sword hits on it deal more for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `9000, 7000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `bonusByLevel` | `0.15, 0.25, 0.35` | Extra sword damage on the marked attacker at levels 1, 2 and 3. |
 | `markMillis` | `5000` | How long a mark lasts, in milliseconds. |
 
@@ -1452,7 +1511,7 @@ Sneak while blocking with a shield near another player at low health and your sh
 
 Third slot. No cooldown.
 
-Passive: each sword hit you land adds a flow stack, which raises your attack speed, up to a cap. Hits your shield blocks while you hold a sword add stacks too, one for every few blocked hits. Stacks fade a few seconds after the last one is added, and any damage your shield does not block clears them.
+Sword strikes and blocks build Blade Flow. Each stack speeds up your swings and strengthens your next cuts while the rhythm lasts.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1460,6 +1519,7 @@ Passive: each sword hit you land adds a flow stack, which raises your attack spe
 | `blocksPerStackByLevel` | `3, 2, 1` | Blocked hits with a sword in hand that build one flow stack at levels 1, 2 and 3. |
 | `stackCap` | `5` | Most flow stacks, each giving ten percent attack speed. |
 | `windowMillis` | `4000` | How long the flow lasts after the last hit that built it, in milliseconds. |
+| `cutPerStack` | `0.05, 0.075, 0.1` | Extra sword damage per active flow stack. |
 
 ## Taming {#taming .pt-4 .pt-md-0}
 
@@ -1502,8 +1562,8 @@ Sneak while blocking with a shield, and part of the damage your pets near you ta
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.3, 0.4, 0.5` | Share of a pet's hit your shield takes at levels 1, 2 and 3. |
-| `rangeByLevel` | `8, 8, 8` | Blocks from you a pet is covered at levels 1, 2 and 3. |
+| `shareByLevel` | `0.4, 0.55, 0.7` | Share of a pet's hit your shield takes at levels 1, 2 and 3. |
+| `rangeByLevel` | `8, 12, 16` | Blocks from you a pet is covered at levels 1, 2 and 3. |
 
 ### Pack Counter
 
@@ -1519,7 +1579,7 @@ Each hit your shield blocks stores a counter stack, and a parry (raising your sh
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `6, 8, 10` | Blocks from you a pet is guarded at levels 1, 2 and 3. |
+| `rangeByLevel` | `8, 12, 16` | Blocks from you a pet is guarded at levels 1, 2 and 3. |
 
 ## TragOul {#tragoul .pt-4 .pt-md-0}
 
@@ -1536,7 +1596,7 @@ Blocking leading TragOul makes the **Sanguine Bulwark**. [Swap lead to TragOul](
 
 First slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
 
-Each hit your shield blocks drains a little health from the attacker into you and stores a counter stack. A parry (raising your shield just before a hit lands, facing the attacker) spends all stacks to strike the attacker back and heals you for a share of that damage.
+Blocked blows drain health from attackers. Hard hits return more health, and a counter heals you for a share of its damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1544,6 +1604,8 @@ Each hit your shield blocks drains a little health from the attacker into you an
 | `willOfPainDrain` | `1.25` | Will of Pain's drain at its middle level, the base of the blocked-hit drain. |
 | `drainShareByLevel` | `0.5, 0.75, 1` | Share of that drain each blocked hit takes at levels 1, 2 and 3. |
 | `counterHealByLevel` | `0.15, 0.25, 0.35` | Share of a counter strike's damage healed at levels 1, 2 and 3. |
+| `extraShare` | `0.5` | Extra drain per blocked damage point above four. |
+| `extraCap` | `5` | Maximum extra drain before level scaling. |
 
 ### Marrow Rim
 
@@ -1554,12 +1616,14 @@ Each hit your shield blocks drains a little health from the attacker into you an
 
 Second slot. No cooldown.
 
-Passive: when a hit you block would wear your shield, a bone from your inventory may be used up instead, and the shield loses no durability.
+When a bone takes the wear of a blocked hit, fragments form a ward that absorbs damage from the next attack.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chanceByLevel` | `0.333, 0.5, 1` | Chance a bone takes the wear at levels 1, 2 and 3. |
+| `wardByLevel` | `2, 3, 4` | Absorption gained from each spent bone. |
+| `wardCap` | `12` | Most absorption this ward can grant. |
 
 ### Final Parry
 
@@ -1568,13 +1632,13 @@ Passive: when a hit you block would wear your shield, a bone from your inventory
 <video aria-label="Third-person demonstration of Final Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/3-final-parry.89d2763e37a1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
+Third slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
 
 Parry a hit or shot from a mob at low health (raise your shield just before it lands, facing the attacker) to kill the mob outright. Its body then bursts, damaging the hostile mobs around it. Bosses and players are never killed this way.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `20000, 16000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `healthShareByLevel` | `0.2, 0.25, 0.3` | Share of its health at or below which a parried mob dies, at levels 1, 2 and 3. |
 | `overkill` | `1000` | Damage dealt beyond the mob's health and absorption, to get past its armor. |
 | `novaRadius` | `4` | Blocks around the finished mob the blood nova reaches. |
@@ -1603,13 +1667,14 @@ Parry a melee hit from a mob (raise your shield just before it lands, facing the
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdTicksByLevel` | `20, 30, 40` | Ticks you can hold the grabbed attacker at levels 1, 2 and 3. |
+| `holdTicksByLevel` | `30, 50, 70` | Ticks you can hold the grabbed attacker at levels 1, 2 and 3. |
 | `stacksSpentByLevel` | `2, 3, 4` | Most counter stacks a wall hit spends at levels 1, 2 and 3. |
 | `holdDistance` | `1.8` | Blocks in front of your eyes the attacker is held. |
 | `throwSpeed` | `1.6` | Speed of the throw. |
 | `throwLift` | `0.3` | Upward speed added to the throw. |
 | `flightTicks` | `20` | Ticks a thrown mob is watched for a wall hit. |
 | `wallStop` | `0.3` | Share of its throw speed below which a thrown mob counts as stopped by a wall. |
+| `maxMassByLevel` | `40, 80, 160` | Heaviest creature a real hold can lift at levels 1, 2 and 3, where real holds exist. |
 
 ### Bash Combo
 

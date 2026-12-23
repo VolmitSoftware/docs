@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Seaborne"
 description: "The abilities of every mutation Seaborne leads"
 published: true
-date: 2026-12-23T13:53:09.110Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,83 +19,84 @@ Seaborne leading Agility makes the **Fleet Tidecaller**. [Swap lead to Agility](
 
 [← Previous](/adapt/mutation-abilities/rift#unarmed "Iron-Fisted Voidwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#architect "Stonewrought Tidecaller")
 
-**Storm Dash**
+### Storm Dash
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Storm Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/1-storm-dash.14e795d5682c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Storm Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/1-storm-dash.eeefdf736689-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Javelin Run**
+First slot. No cooldown. Requires [Storm Strike](/adapt/28-skill-seaborne#storm-strike-seaborne-storm-strike).
+
+Air Dashes and slides call lightning on the creatures you pass, wet or dry.
+
+How to use: Air Dash or slide past creatures.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shareByLevel` | `0.75, 1, 1.25` | Share of Storm Strike's damage each bolt deals at levels 1, 2 and 3. |
+| `targetsByLevel` | `2, 3, 4` | Most creatures one dash or slide strikes at levels 1, 2 and 3. |
+| `reach` | `1.5` | How close the move must pass a creature, in blocks. |
+| `targetGapMillis` | `2000` | Shortest time between two bolts of this ability on one creature, in milliseconds. |
+| `playerShare` | `0.75` | Share of the bolt a player takes, where Storm Strike may strike players. |
+| `playerGapMillis` | `4000` | Shortest time between two bolts of this ability on one player, in milliseconds. |
+| `dashTicks` | `8` | Ticks of a dash's path that are watched. |
+| `slideTicks` | `12` | Ticks of a slide's path that are watched. |
+| `knockAside` | `0.6` | Sideways push on the first creature struck each move, in blocks per tick; about 1.5 blocks. |
+| `knockLift` | `0.2` | Upward push with the sideways one, in blocks per tick. |
+
+### Javelin Run
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Javelin Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/2-javelin-run.5ea8d64bdcab-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Javelin Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/2-javelin-run.332371a491f3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Sky Current**
+Second slot. No cooldown.
+
+A trident thrown at full sprint or right after an Agility move flies faster, hits harder and, at the top level, pierces. A kill with it gives back an Air Dash.
+
+How to use: Throw a trident at full sprint or within moments of an Agility move.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `damageByLevel` | `0.3, 0.5, 0.75` | Extra damage of a moving throw at levels 1, 2 and 3, as a share of its own damage. |
+| `piercesByLevel` | `0, 0, 1` | Creatures a moving throw passes through before it stops, at levels 1, 2 and 3. |
+| `speedMultiplier` | `1.5` | How much faster a moving throw leaves the hand. |
+| `gravityScale` | `0.5` | Gravity on a moving throw, as a share of a trident's own. |
+| `windowMillis` | `1500` | How long after an Agility move a throw still counts as moving, in milliseconds. |
+| `tridentDamage` | `8` | Damage of a thrown trident before the bonus, dealt to a creature the throw passes through. |
+| `knockback` | `0.5` | Extra knockback of a moving throw, in blocks per tick. |
+| `knockLift` | `0.2` | Least upward push with the extra knockback, in blocks per tick. |
+| `flightMillis` | `4000` | How long a moving throw stays boosted in flight, in milliseconds. |
+| `killWindowMillis` | `1000` | How long after a moving throw's hit a death counts as its kill, in milliseconds. |
+
+### Sky Current
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sky Current" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/3-sky-current.65799ca8378f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sky Current" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/3-sky-current.3315a2d1e12a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Surface Breach
+Third slot. No cooldown. Requires [Hydro Jet](/adapt/28-skill-seaborne#hydro-jet-seaborne-hydro-jet).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Surface Breach" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/1-surface-breach.15fcc4a8fcdb-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Sneak in mid-air after an Agility move to jet along your look, a few times per jump. A jet out of the water throws you up into the same chain.
 
-First slot. No cooldown.
-
-Passive: when Maelstrom's jet (sneak while swimming) carries you up out of the water, it throws you higher and gives you a few mid-air dashes: left-click the air to dash where you look. For a few seconds after, a fall up to a set height deals you no fall damage.
+How to use: Sneak in mid-air, away from walls, after an Agility move.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `dashesByLevel` | `1, 1, 2` | Air Dash charges a breach gives at levels 1, 2 and 3; left click in the air to dash. |
-| `rollFallByLevel` | `10, 15, 20` | Longest fall in blocks the landing rolls off at levels 1, 2 and 3. |
-| `windowMillis` | `6000` | How long after the breach the dashes and the roll stay ready, in milliseconds. |
-| `lift` | `0.4` | Upward push added as you leave the water. |
-| `dashSpeed` | `1.1` | Speed of each Air Dash in blocks per tick. |
-| `watchTicks` | `20` | Ticks after the jet within which leaving the water counts as a breach. |
-
-### Current Wind
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Current Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/2-current-wind.89f2a95779e6-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: sprint-swimming slowly stores up a speed boost, up to a cap. Start sprinting on land within a few seconds of leaving the water to spend it as a few seconds of extra running speed.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `storedShareByLevel` | `0.4, 0.6, 0.8` | Share of Wind Up's top speed sprint swimming can store at levels 1, 2 and 3. |
-| `holdMillisByLevel` | `3000, 4000, 5000` | How long the stored speed waits for you to start running, in milliseconds, at levels 1, 2 and 3. |
-| `topSpeedBonus` | `0.4` | Movement speed of Wind Up's top speed, as a share of base speed. |
-| `buildPerSecond` | `0.2` | Share of top speed built per second of sprint swimming. |
-| `carryTicks` | `60` | Ticks the carried speed lasts once you run. |
-
-### Thunder Dash
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Thunder Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/3-thunder-dash.556f25ca0df3-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 20 s, 15 s, 12 s at levels 1, 2 and 3.
-
-Passive: while rain falls on you, a Skyrunner air dash (left-click the air while airborne) calls lightning on the first mob you pass close to. The bolt deals a share of Maelstrom's lightning damage and never hits players or your pets.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damageShareByLevel` | `0.5, 0.75, 1` | Share of Storm Strike's damage the bolt deals at levels 1, 2 and 3. |
-| `reach` | `2` | Distance in blocks from the dash's end at which a mob is struck. |
-| `watchTicks` | `10` | Ticks after the dash that a mob can still be reached. |
-| `dashSpeed` | `0.6` | Speed in blocks per tick that marks the click as a dash. |
+| `airJetsByLevel` | `2, 3, 4` | Air jets per airtime at levels 1, 2 and 3; landing or entering water refills them. |
+| `forceShare` | `0.7` | Share of the water jet's force an air jet pushes with. |
+| `jetForce` | `1.3` | Water jet force the share is taken from, Maelstrom's at level 1. |
+| `windowMillis` | `2000` | How long after an Agility move or a sprint-jump an air jet can start, in milliseconds. |
+| `liftByLevel` | `4, 6, 8` | Height in blocks a water jet that breaks the surface throws you, at levels 1, 2 and 3. |
+| `breachTicks` | `20` | Ticks after a water jet within which leaving the water counts as a breach. |
+| `hungerCost` | `1.5` | Hunger exhaustion each air jet costs. |
+| `trailTicks` | `6` | Ticks the water trail follows an air jet. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
@@ -103,96 +104,73 @@ Seaborne leading Architect makes the **Stonewrought Tidecaller**. [Swap lead to 
 
 [← Previous](/adapt/mutation-abilities/seaborne#agility "Fleet Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#axes "Cleaving Tidecaller")
 
-**Floodgate**
+### Floodgate
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Floodgate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/1-floodgate.b3660be0ad25-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Floodgate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/1-floodgate.6d515baa4e75-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Mason's Trident**
+First slot. Requires [Chalk Line](/adapt/12-skill-architect#chalk-line-architect-chalk-line).
+
+Sneak and use an empty bucket inside a Chalk Line rectangle to pump the water out of it, walling the open edges with the block in your off hand. Use a water bucket to flood it instead.
+
+How to use: Mark a rectangle with Chalk Line, then sneak and use a bucket inside it.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `footprintByLevel` | `16, 24, 32` | Widest footprint side in blocks at levels 1, 2 and 3. |
+| `depthByLevel` | `12, 20, 32` | Deepest water drained or flooded, in blocks, at levels 1, 2 and 3. |
+| `cooldownAfterJobMillis` | `30000` | Cooldown after a job finishes, in milliseconds. |
+| `blocksPerTick` | `64` | Cells drained, flooded or walled per tick, before the server-wide buildBlocksPerTick cap. |
+| `leastCueTicks` | `20` | Fewest ticks the draining look runs. |
+| `mostCueTicks` | `200` | Most ticks the draining look runs. |
+
+### Mason's Trident
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mason&#x27;s Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/2-masons-trident.6e48e3998fbd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mason&#x27;s Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/2-masons-trident.b155b50b3ca8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Pier Driver**
+Second slot. Cooldown: 2 s, 1.5 s, 1 s at levels 1, 2 and 3. Requires [Builder's Wand](/adapt/12-skill-architect#builders-wand-architect-placement).
+
+Throw your trident with a building block in your off hand: where it hits, a square of that block is placed on the face.
+
+How to use: Hold blocks in the off hand and throw the trident at a wall or floor.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `2000, 1500, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `sideByLevel` | `3, 4, 5` | Side of the square laid on the face, in blocks, at levels 1, 2 and 3. |
+| `blocksPerTick` | `8` | Blocks laid per tick, before the server-wide buildBlocksPerTick cap. |
+
+### Pier Driver
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pier Driver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/3-pier-driver.5d8b93ba474d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pier Driver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/3-pier-driver.78b8c364a8cd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Wet Masonry
+Third slot. No cooldown. Requires [Builder's Wand](/adapt/12-skill-architect#builders-wand-architect-placement).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Wet Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/1-wet-masonry.9b91f94adc70-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Builder's Wand placements aimed at water drive a column of your block from the seabed up to the surface at every point of the preview.
 
-First slot. No cooldown.
-
-Passive: while you are wet (in water, or with rain falling on you), and for a short time after you dry off, the slabs, stairs, fences, walls, panes, trapdoors, lanterns, chains, signs and iron bars you place come out waterlogged.
+How to use: Aim the Builder's Wand at water and place as usual.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lingerMillisByLevel` | `10000, 20000, 30000` | How long after you dry off placements still come waterlogged at levels 1, 2 and 3, in milliseconds. |
-
-### Reef Breaker
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Reef Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/2-reef-breaker.ffda79400a3f-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: in water you mine prismarine, sea lanterns, sponges and the other ocean monument blocks faster, while Turtle Miner (kept at level 1) is active. From level 2, those blocks drop as themselves when you break them in water, so a sea lantern drops a sea lantern.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedByLevel` | `1.5, 2, 3` | Times the mining speed on monument blocks at levels 1, 2 and 3. |
-| `wholeDropLevel` | `2` | Level from which monument blocks drop as themselves. |
-| `boostTicks` | `40` | Ticks each boost lasts after a swing. |
-
-### Built Pond
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Built Pond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/3-built-pond.2e851cc91acb-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: when you fish in a pond you built, water closed in on every side and below by blocks you placed, each catch has a chance to bring a bonus catch: an extra fishing item, mostly fish, with experience orbs. The pond needs a minimum amount of water, and large open water never counts.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `baseChance` | `0.1` | Bonus catch chance per catch outside the boost. |
-| `bonusByLevel` | `0.05, 0.1, 0.15` | Points of bonus catch chance a built pond adds at levels 1, 2 and 3. |
-| `minimumWaterByLevel` | `25, 16, 9` | Fewest water blocks a pond needs at levels 1, 2 and 3. |
-| `maximumWater` | `128` | Most water blocks checked; a bigger body of water is open water, not a pond. |
-| `vanillaXp` | `2` | Vanilla XP dropped with each bonus catch. |
+| `pilesByLevel` | `4, 9, 16` | Most piles one wand placement drives at levels 1, 2 and 3. |
+| `depthByLevel` | `24, 40, 64` | Tallest pile in blocks, surface spot included, at levels 1, 2 and 3. |
+| `bubbleColumnCap` | `12` | Most bubbles drawn up a pile in the plain look. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
 Seaborne leading Axes makes the **Cleaving Tidecaller**. [Swap lead to Axes](/adapt/mutation-abilities/axes#seaborne)
 
 [← Previous](/adapt/mutation-abilities/seaborne#architect "Stonewrought Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#blocking "Shielded Tidecaller")
-
-**Storm Hatchet**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Storm Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/3-storm-hatchet.6e7f39af4033-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Storm Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/3-storm-hatchet.7d06550a89b8-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Timber Tide**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Timber Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/2-timber-tide.2d10e3cc873f-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Breaching Trident
 
@@ -203,49 +181,60 @@ Seaborne leading Axes makes the **Cleaving Tidecaller**. [Swap lead to Axes](/ad
 
 First slot. No cooldown.
 
-Passive: each hit of a trident you throw adds a shred stack to the target (each stack strips some of its armor), up to a cap, and the stacks fade a few seconds after your last hit. A player you hit while they raise a shield cannot use it for a moment.
+Throw a trident to strip armor and disable a raised shield. Your next axe hit spends the cracks for extra damage and launches the target with a Heavy Blow.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stacksByLevel` | `1, 2, 3` | Most Sunder stacks thrown tridents build on one target at levels 1, 2 and 3. |
+| `stacksPerHit` | `2` | Sunder stacks one thrown trident hit lays. |
+| `launchStacks` | `2` | Sunder stacks an axe must spend to launch the target with a Heavy Blow. |
+| `stacksByLevel` | `2, 3, 4` | Most Sunder stacks thrown tridents build on one target at levels 1, 2 and 3. |
 | `armorPerStack` | `2` | Armor points each stack takes away. |
 | `toughnessRatio` | `0.5` | Armor toughness taken per stack, as a share of the armor taken. |
-| `durationTicks` | `120` | Ticks the stripped armor stays off after the last hit. |
-| `shieldTicksByLevel` | `20, 40, 60` | Ticks a struck player's raised shield stays disabled at levels 1, 2 and 3. |
+| `durationTicks` | `160` | Ticks the stripped armor stays off after the last hit. |
+| `shieldTicksByLevel` | `40, 60, 80` | Ticks a struck player's raised shield stays disabled at levels 1, 2 and 3. |
+| `consumeDamageByLevel` | `2, 2.5, 3` | Extra damage each stack adds to your next axe hit on the target, at levels 1, 2 and 3. |
+| `maxTracked` | `256` | Targets tracked before stale stack records are pruned. |
 
-### Storm Slam
+### Timber Tide
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Storm Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/2-storm-slam.8906b93bc690-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Timber Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/2-timber-tide.2d10e3cc873f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
+Second slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
-Jump, sneak in midair with an axe in your main hand and land still sneaking while you are wet (in water, or with rain falling on you) to call lightning on the mobs nearest you. Each bolt deals the damage of Maelstrom's lightning. It needs Worldsplitter and never strikes players or your pets.
+A thrown trident that strikes a natural tree trunk fells the tree as your axe would, and the logs come back to you.
+
+How to use: Keep an axe on your hotbar and throw the trident at a trunk.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 16000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `mobsByLevel` | `1, 2, 3` | Mobs struck by lightning per smash at levels 1, 2 and 3. |
-| `radius` | `4` | Radius around you the smash throws mobs in, in blocks. |
+| `cooldownMillisByLevel` | `4000, 3000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `logsByLevel` | `48, 96, 160` | Most logs one felling breaks at levels 1, 2 and 3. |
+| `radius` | `24` | Farthest a log may lie from the struck one and still fall, in blocks. |
+| `logsPerTick` | `32` | Logs broken each tick while a tree comes down. |
+| `wearPerLog` | `1` | Axe durability spent for each log felled. |
 
-### Mangrove Diver
+### Storm Hatchet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mangrove Diver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/3-mangrove-diver.48e858fa8c46-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Storm Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/3-storm-hatchet.6e7f39af4033-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Storm Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-axes/3-storm-hatchet.7d06550a89b8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Worldsplitter](/adapt/upgrades/axes#worldsplitter-upgraded-axes-worldsplitter).
 
-Passive: in water, your axe ignores part of the underwater mining slowdown on logs, mangrove roots and other mangrove blocks, while Turtle Miner is active (kept at level 1). Wood you chop in water goes straight into your inventory.
+Thrown axes hit like your trident: Maelstrom's damage bonus, Storm Strike lightning on mobs wet or dry, and a burst of the Sunder stacks your trident left. At level 3 a burst of three stacks forks a bolt to nearby hostiles.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.5, 0.75, 1` | Share of Turtle Miner's underwater bonus axes get on wood at levels 1, 2 and 3. |
-| `fullBonus` | `0.8` | Submerged mining speed of the full bonus; 0.8 cancels the underwater penalty. |
-| `boostTicks` | `40` | Ticks each boost lasts after a swing. |
+| `perStackByLevel` | `2, 2.5, 3` | Extra damage each Sunder stack adds to a thrown axe hit at levels 1, 2 and 3. |
+| `arcLevel` | `3` | Level from which a hit that spends enough stacks forks a bolt to nearby hostiles. |
+| `arcStacks` | `3` | Sunder stacks a hit must spend to fork a bolt. |
+| `arcTargets` | `2` | Most extra hostile creatures a fork strikes. |
+| `arcRadius` | `4` | Radius around the struck creature a fork reaches, in blocks. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
@@ -253,93 +242,84 @@ Seaborne leading Blocking makes the **Shielded Tidecaller**. [Swap lead to Block
 
 [← Previous](/adapt/mutation-abilities/seaborne#axes "Cleaving Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#brewing "Distilled Tidecaller")
 
-**Spray Shield**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Spray Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield.5ee4457b2377-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spray Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield.7b43d5c4bb91-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Lightning Rod**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Lightning Rod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod.19f31e64b0be-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lightning Rod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod.a9dc5ffe45e3-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Trident Guard**
+### Trident Guard
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trident Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/1-trident-guard.90934ebd8ef4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trident Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/1-trident-guard.c9cf02d4f720-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Ram Jet
+First slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Ram Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/1-ram-jet.9431c7b955eb-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+With a shield in your off hand, drawing your trident blocks like a raised shield. Each hit you block loads the throw with more damage and a lightning strike.
 
-First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
-
-Passive: with a shield in your off hand, Maelstrom's jet (sneak while swimming) rams the first mob or player you reach. It takes damage, is shoved the way you are heading and gets Slowness for a few seconds, and your shield cannot be raised for a moment after.
+How to use: Shield in the off hand, hold right-click with the trident to guard, release to throw.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damageByLevel` | `3, 4, 5` | Bash damage of the ram at levels 1, 2 and 3. |
-| `reach` | `1.8` | Distance in blocks at which the jet reaches a mob. |
-| `watchTicks` | `12` | Ticks after the jet that a mob can still be rammed. |
-| `shove` | `1.4` | Shove strength in blocks per tick. |
-| `slowTicks` | `60` | Ticks the rammed mob is slowed. |
-| `slowAmplifier` | `1` | Slowness amplifier of the ram; 0 is Slowness I. |
-| `shieldCooldownTicks` | `20` | Ticks the shield cools down after a ram, as after a bash. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `chargesByLevel` | `2, 3, 3` | Most charges one draw holds at levels 1, 2 and 3. |
+| `damagePerChargeByLevel` | `0.4, 0.5, 0.6` | Extra throw damage per charge at levels 1, 2 and 3, as a share of the throw. |
+| `chargeExpireMillis` | `4000` | How long charges last after the draw ends without a throw, in milliseconds. |
+| `axeDisableTicks` | `100` | Ticks an axe hit on the guard puts the shield on cooldown, as on a raised shield. |
+| `knockdownLevel` | `3` | Level from which a full throw knocks down what it hits. |
+| `knockdownCharges` | `3` | Charges a throw needs to knock down. |
+| `knockdownTicks` | `20` | Ticks the knockdown slows its target. |
+| `mobSlowAmplifier` | `2` | Slowness amplifier a knocked down mob takes; 2 is Slowness III. |
+| `playerSlowAmplifier` | `0` | Slowness amplifier a knocked down player takes; 0 is Slowness I. |
+| `playerSlowGapMillis` | `8000` | Shortest time between two knockdowns on one player, in milliseconds. |
+| `flightMillis` | `10000` | How long a loaded throw is remembered in flight, in milliseconds. |
+| `trailTicks` | `40` | Ticks the spark trail follows a loaded throw. |
 
-### Ward Shell
+### Spray Shield
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ward Shell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-ward-shell.2f939c0c8f0b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spray Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield.5ee4457b2377-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spray Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield.7b43d5c4bb91-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: while you hold a shield in your off hand and rain falls on you, you slowly build extra absorption hearts on top of Leviathan's Tidal Ward (absorption that builds while you are wet). In water they hold, and without the shield or once you dry off they drain away.
+Each hit you block soaks you for a few seconds: your ward builds, you heal and your hits call lightning as if you stood in rain.
+
+How to use: Block a hit from a mob or a player.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `capByLevel` | `2, 4, 6` | Extra ward absorption room at levels 1, 2 and 3; 2 points are a heart. |
-| `gainPerSecond` | `0.5` | Extra points gained per second in the rain. |
-| `drainPerSecond` | `2` | Extra points lost per second without the shield or once dry. |
+| `soakMillisByLevel` | `5000, 7000, 10000` | How long one blocked hit soaks you at levels 1, 2 and 3, in milliseconds. |
+| `regenStep` | `-1` | Regeneration levels added to Leviathan's wet regeneration while soaked; -1 is one level lower. |
+| `plainSpray` | `10` | Splash particles players without the Adapt client see on each block. |
+| `plainReach` | `24` | How far away players without the Adapt client see the drips, in blocks. |
 
-### Prow Guard
+### Lightning Rod
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Prow Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-prow-guard.d75ace54292b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lightning Rod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod.19f31e64b0be-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lightning Rod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod.a9dc5ffe45e3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Storm Strike](/adapt/28-skill-seaborne#storm-strike-seaborne-storm-strike).
 
-Passive: while you swim with a shield in your off hand, projectiles shot by mobs, drowned tridents included, and guardian beams that come at you from in front are blocked, for a little shield durability each. Hits from the side or behind get through, and players' projectiles are never blocked.
+Hits you block call lightning on the attacker, and arrows you block call it on the archer.
+
+How to use: Block a hit or a shot.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `arcByLevel` | `60, 90, 120` | Width of the front arc that is guarded at levels 1, 2 and 3, in degrees. |
-| `durabilityPerBlock` | `2` | Shield durability each block costs. |
+| `everyByLevel` | `3, 2, 2` | Blocked melee hits between strikes on one attacker after the first, at levels 1, 2 and 3. |
+| `rangeByLevel` | `16, 24, 32` | Farthest a shooter can stand and still be struck at levels 1, 2 and 3, in blocks. |
+| `shooterGapMillis` | `2000` | Shortest time between two strikes on one shooter, in milliseconds. |
+| `playerGapMillis` | `3000` | Shortest time between two strikes on one player, in milliseconds. |
+| `perfectLevel` | `3` | Level from which a Perfect Guard always strikes. |
+| `tallyResetMillis` | `10000` | How long a melee attacker's block count lasts without a new block, in milliseconds. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
 Seaborne leading Brewing makes the **Distilled Tidecaller**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#seaborne)
 
 [← Previous](/adapt/mutation-abilities/seaborne#blocking "Shielded Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#chronos "Timeless Tidecaller")
-
-**Cloudburst**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Cloudburst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/3-cloudburst.8a53672c4ce3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cloudburst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/3-cloudburst.48dd6a298761-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Rain Dilution
 
@@ -350,14 +330,21 @@ Seaborne leading Brewing makes the **Distilled Tidecaller**. [Swap lead to Brewi
 
 First slot. No cooldown.
 
-Passive: every second you are wet (in water, or with rain falling on you), harmful effects on you wear off faster, and the helpful effects of potions you brewed and drank yourself gain a little time, up to a cap.
+While you are wet, harmful effects on you run down faster, and at the top level effects from mobs and the world wash off at once. Effects from potions you brewed and drank gain time, stop running down from level 2, and at the top level rise one level after a long soak.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `wearByLevel` | `1.5, 2, 3` | How many times as fast harmful effects wear off while wet at levels 1, 2 and 3. |
-| `gainTicksByLevel` | `5, 10, 20` | Ticks helpful effects gain per wet second at levels 1, 2 and 3. |
-| `maxTicks` | `9600` | Longest a helpful effect can be stretched to, in ticks. |
+| `drainByLevel` | `1.5, 2, 3` | How many times as fast harmful effects wear off while wet at levels 1, 2 and 3. |
+| `gainByLevel` | `0.25, 0.5, 1` | Seconds your own brewed effects gain for each second you stay wet, at levels 1, 2 and 3. |
+| `holdFromLevel` | `2` | First level at which your own brewed effects stop running down while you are wet. |
+| `cleanseFromLevel` | `3` | First level at which harmful effects from mobs and the world are removed while wet; effects from players still run down. |
+| `riseFromLevel` | `3` | First level at which your own brewed buffs rise one level after a long soak. |
+| `riseAfterMillis` | `10000` | Milliseconds you must stay wet before your brewed buffs rise a level. |
+| `resistanceMaxAmplifier` | `1` | Highest amplifier Resistance can rise to; 1 is Resistance II. |
+| `maxTicks` | `9600` | Longest an effect can be stretched to, in ticks. |
+| `untouchedEffects` | `"minecraft:bad_omen", "minecraft:raid_omen", "minecraft:trial_omen", "minecraft:hero_of_the_village"` | Effects this ability never changes, such as Bad Omen. |
+| `unraisedEffects` | `"minecraft:invisibility"` | Brewed buffs that never rise a level. |
 
 ### Tipped Trident
 
@@ -368,45 +355,44 @@ Passive: every second you are wet (in water, or with rain falling on you), harmf
 
 Second slot. No cooldown.
 
-Throw a trident while holding a potion you brewed in your off hand to use up the potion and coat the trident. Its next few hits give the target that potion's effects for a few seconds each.
+Throw your trident with a potion you brewed in your off hand to coat it. Its next hits, across many throws, splash that potion around what they strike.
+
+How to use: Hold a brewed potion in your off hand and throw.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hitsByLevel` | `2, 3, 4` | Hits the dipped trident doses at levels 1, 2 and 3. |
-| `doseTicksByLevel` | `80, 100, 120` | Ticks of the potion's effect each hit gives at levels 1, 2 and 3. |
+| `hitsByLevel` | `6, 9, 12` | Hits one coat lasts at levels 1, 2 and 3. |
+| `radiusByLevel` | `2, 2.5, 3` | Blocks round the struck creature the splash reaches at levels 1, 2 and 3. |
+| `maxEffects` | `4` | Most effects one coat carries. |
+| `playerInstantGapMillis` | `4000` | Milliseconds a player must wait between coat splashes of instant effects such as Harming or Healing; they apply at the first level only. |
 
-### Jet Wake
+### Cloudburst
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Jet Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/3-jet-wake.35cbcf073c31-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cloudburst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/3-cloudburst.8a53672c4ce3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cloudburst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/3-cloudburst.48dd6a298761-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-Passive: when you jet with Maelstrom (sneak while swimming), each player you pass close to gets a short copy of your longest-running helpful effects from potions you brewed and drank. One jet shares with a few players at most.
+A splash potion you brewed bursts into a raincloud. You and your allies in it count as standing in rain, and the potion falls again on what stands inside.
+
+How to use: Throw a splash potion you brewed.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `ticksByLevel` | `100, 160, 240` | Ticks the copies last at levels 1, 2 and 3. |
-| `effectsByLevel` | `1, 2, 3` | Effects shared at levels 1, 2 and 3, longest first. |
-| `reach` | `2.5` | Distance in blocks at which you pass a player. |
-| `watchTicks` | `12` | Ticks after the jet that players can still be passed. |
-| `maxAllies` | `4` | Most players one jet shares with. |
+| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `5, 6, 8` | Radius of the cloud in blocks at levels 1, 2 and 3. |
+| `durationMillisByLevel` | `20000, 30000, 45000` | Milliseconds the cloud stays at levels 1, 2 and 3. |
+| `pulseTicks` | `60` | Ticks between rounds of the potion falling again. |
+| `reapplyShare` | `0.5` | Share of each effect's duration a round gives; instant effects are never re-applied. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
 Seaborne leading Chronos makes the **Timeless Tidecaller**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#seaborne)
 
 [← Previous](/adapt/mutation-abilities/seaborne#brewing "Distilled Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#crafting "Forged Tidecaller")
-
-**Undertow Hour**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Undertow Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/3-undertow-hour.4a0c5dd5387f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Undertow Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/3-undertow-hour.21d72041355a-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Echo Trident
 
@@ -434,30 +420,44 @@ Passive: a moment after a trident you throw hits a target, the hit repeats for a
 <video aria-label="Third-person demonstration of Frozen Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/2-frozen-bolt.d81dbbe8077d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-Passive: when Maelstrom's lightning (in water or rain, your hits call it on the first hit on each target and every few hits after) strikes a mob, the mob hangs where it is for a moment, unable to move or fall. Players are never held.
+A thrown trident hit freezes the creature in a Stasis Field. While you are wet, hostile mobs around it freeze too. Players are slowed instead.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `holdTicksByLevel` | `40, 60, 80` | Ticks the struck mob is held at levels 1, 2 and 3. |
+| `wetRadius` | `3` | Radius in blocks round the struck mob in which hostile mobs are held too while you are wet. |
+| `bossShare` | `0.5` | Share of the hold a boss gets. |
+| `playerSlowTicks` | `30` | Ticks a struck player is slowed. |
+| `playerSlowAmplifier` | `1` | Slowness amplifier on a struck player; 1 is Slowness II. |
 
-### Breath Bank
+### Undertow Hour
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Breath Bank" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/3-breath-bank.ace5fc0503aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Undertow Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/3-undertow-hour.4a0c5dd5387f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Undertow Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/3-undertow-hour.21d72041355a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3. Requires [Hydro Jet](/adapt/28-skill-seaborne#hydro-jet-seaborne-hydro-jet).
 
-Passive: while you swim with a full air bar, every few seconds one second of stored time goes into the first Time Lord chrono bottle in your inventory (a bottle that stores time to spend on furnaces, crops and more), up to a cap. It needs Leviathan.
+Double-tap sneak on land, or jet in water, to dash away and leave a field where creatures crawl and arrows hang in the air.
+
+How to use: Double-tap sneak on land; jet as usual in water.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bubblesPerSecondByLevel` | `4, 3, 2` | Spare bubbles, one a second, banked per stored second at levels 1, 2 and 3. |
-| `maxStoredSeconds` | `600` | Most seconds a bottle can hold from banked breath. |
+| `cooldownMillisByLevel` | `15000, 12000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `landDistanceByLevel` | `8, 10, 12` | Blocks the land dash carries you at levels 1, 2 and 3. |
+| `radiusByLevel` | `6, 8, 10` | Radius of the field in blocks at levels 1, 2 and 3. |
+| `durationTicksByLevel` | `60, 80, 100` | How long the field lasts at levels 1, 2 and 3, in ticks. |
+| `landChargeCost` | `2` | Jet charges the land dash costs. |
+| `doubleTapMillis` | `350` | Most time between the two sneak presses of the land double tap, in milliseconds. |
+| `slownessAmplifier` | `4` | Slowness amplifier on creatures in the field; 4 leaves them a quarter of their speed. |
+| `playerSlowAmplifier` | `2` | Slowness amplifier on enemy players in the field; 2 leaves them about half their speed. |
+| `effectRefreshTicks` | `40` | Ticks each slowness refresh lasts. |
+| `pulseMillis` | `500` | Time between scans of the field for creatures and projectiles, in milliseconds, held between 200 and 500 by the Stasis Field. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
@@ -479,7 +479,7 @@ Passive: each fish you catch has a chance to come with a second one. Boots, bowl
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `portionChanceByLevel` | `0.25, 0.5, 0.75` | Chance a caught fish brings an extra portion at levels 1, 2 and 3. |
+| `portionChanceByLevel` | `0.5, 0.75, 1` | Chance a caught fish brings an extra portion at levels 1, 2 and 3. |
 
 ### Tide Mending
 
@@ -490,12 +490,12 @@ Passive: each fish you catch has a chance to come with a second one. Boots, bowl
 
 Second slot. No cooldown.
 
-Passive: when a damaged trident you throw hits a mob or player, it uses one prismarine shard from your inventory to restore some of its durability.
+Every damaging throw can use a prismarine shard to repair your trident. Shards wait for a full repair's worth of wear unless you crouch at impact.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `durabilityByLevel` | `3, 6, 10` | Durability restored per prismarine shard at levels 1, 2 and 3. |
+| `durabilityByLevel` | `8, 12, 20` | Durability restored per prismarine shard at levels 1, 2 and 3. |
 
 ### Salvager's Kit
 
@@ -505,12 +505,12 @@ Passive: when a damaged trident you throw hits a mob or player, it uses one pris
 
 Third slot. No cooldown.
 
-Passive: the first time you open a sunken chest, barrel or other container (waterlogged or touching water), the damaged tools and armor inside get back a share of their lost durability. Each container is repaired once, and ones placed by players never count.
+Restore every worn tool and piece of armor in a sunken chest the first time you open it. Rank III brings the entire haul back to full durability.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `repairByLevel` | `0.25, 0.5, 0.75` | Share of the lost durability restored at levels 1, 2 and 3. |
+| `repairByLevel` | `0.5, 0.75, 1` | Share of the lost durability restored at levels 1, 2 and 3. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
 
@@ -518,72 +518,69 @@ Seaborne leading Discovery makes the **Wayfaring Tidecaller**. [Swap lead to Dis
 
 [← Previous](/adapt/mutation-abilities/seaborne#crafting "Forged Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#enchanting "Runic Tidecaller")
 
-**Taught Tines**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Taught Tines" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/3-taught-tines.bc08131956b2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Taught Tines" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/3-taught-tines.2c0e4e7a331c-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Sonar Trident**
+### Sonar Trident
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sonar Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/1-sonar-trident.d92737eb0a01-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sonar Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/1-sonar-trident.6a1cf378cef4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Tide of Knowledge**
+First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+
+Where your thrown trident lands, every creature nearby glows for you through walls, and chests and spawners show Keen Eye's outline. Other players show only when hit or close and in plain view.
+
+How to use: Throw the trident into the area to scout.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `16, 24, 32` | Radius around the impact that is revealed, in blocks, at levels 1, 2 and 3. |
+| `glowTicksByLevel` | `120, 160, 200` | How long a revealed creature or container stays outlined, in ticks, at levels 1, 2 and 3. |
+| `playerRevealRadius` | `6` | How close to the impact another player must stand, in plain view of it, to be revealed. A player the trident hit is always revealed. |
+| `containerLimit` | `8` | Most chests and spawners outlined per throw, nearest the impact first. |
+
+### Tide of Knowledge
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tide of Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/2-tide-of-knowledge.61f34a099bf0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tide of Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/2-tide-of-knowledge.cfab7af20df5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Charted Catch
+Second slot. No cooldown. Requires [Tidal Ward](/adapt/28-skill-seaborne#tidal-ward-seaborne-pressure-diver).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Charted Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/1-charted-catch.4c90b3880ab0-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Experience you collect fills your Tidal Ward, wet or dry, even mid-fight. With enough levels your ward holds more, and it does not drain while you keep collecting.
 
-First slot. Cooldown: 1 min.
-
-Passive: a catch you reel in may also bring up a sea chart, a paper with the coordinates of the nearest structure of a kind you have not visited yet. Charts can lead to villages and other jigsaw structures, mineshafts, ocean monuments, strongholds, Nether fortresses and end cities.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `60000, 60000, 60000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.1, 0.14, 0.2` | Chance a catch brings up a chart at levels 1, 2 and 3. |
-| `searchChunks` | `32` | How far a chart searches for each structure type Cartographer Pulse finds, in chunks. |
-
-### Sunken Relics
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Sunken Relics" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/2-sunken-relics.af601eeac444-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: the first time you open a sunken chest, barrel or other container (waterlogged or touching water), it has a chance to gain a pottery sherd or an armor trim template, such as the Tide or Coast trim. Containers placed by players never count.
+How to use: Collect experience orbs.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.083, 0.125, 0.2` | Chance a sunken container holds a relic at levels 1, 2 and 3. |
+| `shareByLevel` | `0.5, 0.75, 1` | Ward points added per experience point collected, at levels 1, 2 and 3. |
+| `capBonusByLevel` | `4, 6, 8` | Points added to the ward cap while you hold the level threshold, at levels 1, 2 and 3. |
+| `levelThreshold` | `30` | Experience levels you must hold for the ward cap bonus. |
+| `maxPointsPerSecond` | `4` | Most ward points experience can add per second. |
+| `holdMillis` | `10000` | How long after the last orb the ward stops draining, in milliseconds. |
+| `cueGapMillis` | `400` | Least time between two shimmers on the absorption hearts, in milliseconds. |
 
-### Studied Waters
+### Taught Tines
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Studied Waters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/3-studied-waters.1849bf6a93cc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Taught Tines" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/3-taught-tines.bc08131956b2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Taught Tines" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/3-taught-tines.2c0e4e7a331c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Field Notes](/adapt/18-skill-discovery#field-notes-discovery-field-notes).
 
-Passive: Explorer's Luck gives you bonus damage against each kind of mob you have killed. A trident you throw multiplies that bonus against drowned, guardians, squid, fish and other water mobs.
+Thrown tridents deal your Field Notes bonus several times over against every species you have studied, and your first throw at one each fight is a critical hit.
+
+How to use: Throw the trident at a creature you have Field Notes for.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `multiplierByLevel` | `1.5, 2, 2.5` | Times your banked Field Notes bonus a thrown trident deals to water mobs at levels 1, 2 and 3. |
+| `multiplierByLevel` | `2, 2.5, 3` | Times your banked Field Notes bonus a thrown trident deals in all against a studied species, Field Notes' own share included, at levels 1, 2 and 3. |
+| `criticalMultiplier` | `1.5` | Damage multiplier of the first thrown hit on a studied creature in a fight. |
+| `criticalMemoryMillis` | `30000` | Time without a thrown hit on a creature after which its next thrown hit is critical again, in milliseconds. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
 
@@ -605,7 +602,7 @@ Passive: when you catch something while holding an enchanted fishing rod or trid
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.05, 0.1, 0.15` | Chance a catch brings up a book at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.1, 0.16, 0.25` | Chance a catch brings up a book at levels 1, 2 and 3. |
 | `extraLevelsByLevel` | `0, 0, 1` | Levels the book holds above your rod's enchantment at levels 1, 2 and 3. |
 
 ### Drowned Siphon
@@ -621,7 +618,7 @@ Passive: when you kill a drowned that holds a trident, using a trident thrown or
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.15, 0.25, 0.35` | Chance the drowned drops its trident at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.25, 0.4, 0.6` | Chance the drowned drops its trident at levels 1, 2 and 3. |
 
 ### Brine Mend
 
@@ -630,14 +627,15 @@ Passive: when you kill a drowned that holds a trident, using a trident thrown or
 <video aria-label="Third-person demonstration of Brine Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/3-brine-mend.5ebd4ee6282e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Brine Skin](/adapt/28-skill-seaborne#brine-skin-seaborne-brine-skin).
 
-Passive: each heart you regenerate while in water, such as from Leviathan's Regeneration, mends a little durability on one damaged item with Mending that you hold or wear. It needs Leviathan.
+With Brine Skin, each heart you regenerate in water repairs Mending gear in both hands and, at higher ranks, your armor too.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `durabilityPerHeartByLevel` | `1, 2, 3` | Durability mended per heart healed at levels 1, 2 and 3. |
+| `slotsByLevel` | `2, 4, 6` | Maximum pieces of worn Mending gear restored together. |
+| `durabilityPerHeartByLevel` | `1, 3, 5` | Durability mended per heart healed at levels 1, 2 and 3. |
 
 ## Excavation {#excavation .pt-4 .pt-md-0}
 
@@ -652,14 +650,14 @@ Seaborne leading Excavation makes the **Earthen Tidecaller**. [Swap lead to Exca
 <video aria-label="Third-person demonstration of Seabed Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-excavation/1-seabed-bore.98fadbe207b5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Hydro Jet](/adapt/28-skill-seaborne#hydro-jet-seaborne-hydro-jet).
 
 Passive: when Maelstrom's jet (sneak while swimming) runs you into sand, gravel, clay or mud, it bores a short tunnel straight through those blocks, and what they drop goes into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `2, 4, 6` | Blocks one jet bores at levels 1, 2 and 3. |
+| `blocksByLevel` | `4, 6, 9` | Blocks one jet bores at levels 1, 2 and 3. |
 | `reach` | `1.2` | Distance ahead of you checked for soft ground, in blocks. |
 | `watchTicks` | `10` | Ticks after the jet that soft ground can still be reached. |
 
@@ -677,7 +675,7 @@ Passive: when you fish over a bottom of sand, gravel, clay or mud, a catch may b
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.05, 0.08, 0.12` | Chance a catch over a soft bottom is treasure at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.1, 0.16, 0.25` | Chance a catch over a soft bottom is treasure at levels 1, 2 and 3. |
 
 ### Trident Spade
 
@@ -685,13 +683,13 @@ Passive: when you fish over a bottom of sand, gravel, clay or mud, a catch may b
 <video aria-label="First-person demonstration of Trident Spade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-excavation/3-trident-spade.17e5f32f5dec-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 8 s.
+Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-Passive: when a trident you throw hits sand, gravel, clay or mud, it digs that block and the soft blocks right under it, a short way down, and their drops land in your inventory a moment later.
+Throw a trident into sand, gravel, clay or mud to bring the drops back. Crouch at impact for a cross at rank II or a three-by-three pit at rank III.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `8000, 8000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `depthByLevel` | `1, 2, 3` | Blocks dug straight down from the hit at levels 1, 2 and 3. |
 | `returnTicks` | `10` | Ticks after the hit before the drops reach your inventory. |
 
@@ -701,20 +699,6 @@ Seaborne leading Golemancy makes the **Clockwork Tidecaller**. [Swap lead to Gol
 
 [← Previous](/adapt/mutation-abilities/seaborne#excavation "Earthen Tidecaller") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/seaborne#herbalism "Verdant Tidecaller")
 
-**Riptide Muster**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Riptide Muster" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/2-riptide-muster.4a49fa5e124f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Riptide Muster" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/2-riptide-muster.6bfa825de7d2-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Bosun's Heave**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bosun&#x27;s Heave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/3-bosuns-heave.1d4a3ee69097-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bosun&#x27;s Heave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/3-bosuns-heave.36b8510dce2b-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 ### Storm Charge
 
 <div class="adapt-demo">
@@ -722,49 +706,76 @@ Seaborne leading Golemancy makes the **Clockwork Tidecaller**. [Swap lead to Gol
 <video aria-label="Third-person demonstration of Storm Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/1-storm-charge.7d2960c7af04-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Storm Strike](/adapt/28-skill-seaborne#storm-strike-seaborne-storm-strike).
 
-Passive: when Maelstrom's lightning (in water or rain, your hits call it on the first hit on each target and every few hits after) strikes, a few copper golems you have bound near you are charged by a harmless bolt and get Speed for a while.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `golemsByLevel` | `1, 2, 3` | Copper golems charged per strike at levels 1, 2 and 3. |
-| `radiusByLevel` | `6, 9, 12` | Reach of the arc around you in blocks at levels 1, 2 and 3. |
-| `overdriveTicksByLevel` | `100, 200, 300` | Ticks of overdrive speed at levels 1, 2 and 3. |
-| `speedAmplifier` | `1` | Speed amplifier of the overdrive; 1 is Speed II as Static Overdrive gives. |
-
-### Diving Bell
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Diving Bell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/2-diving-bell.1ad2f2a3f0a7-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: while you are in water within a few blocks of an iron golem you have bound, your air bar refills a few bubbles every second.
+Hits your bound golems land on hostile mobs call your Storm Strike bolt on them, wet or dry, and each bolt charges the golem. Copper golems strike on every hit.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bubblesByLevel` | `1, 2, 3` | Air bubbles refilled each second at levels 1, 2 and 3; a full bar holds 10. |
-| `reach` | `3` | Distance to your golem in blocks. |
+| `everyByLevel` | `3, 2, 2` | Hits a golem lands on hostile mobs for each bolt at levels 1, 2 and 3; copper golems strike on every hit. |
+| `shareByLevel` | `0.5, 0.75, 1` | Share of your Storm Strike damage each golem bolt deals at levels 1, 2 and 3. |
+| `buffTicksByLevel` | `160, 240, 360` | Ticks a golem stays charged after calling a bolt at levels 1, 2 and 3. |
+| `maxBoltsPerSecond` | `4` | Most golem bolts per second across all golems of one owner. |
+| `attackBonus` | `0.5` | Extra attack damage a charged golem deals, as a share. |
+| `speedAmplifier` | `1` | Speed amplifier of a charged golem; 1 is Speed II. |
 
-### Ward Wall
+### Riptide Muster
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ward Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/3-ward-wall.62187b34c044-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Riptide Muster" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/2-riptide-muster.4a49fa5e124f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Riptide Muster" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/2-riptide-muster.6bfa825de7d2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 6 s.
+Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-Passive: Leviathan's Tidal Ward is absorption hearts that build while you are wet (in water, or with rain falling on you). When a mob hits a golem you have bound within a few blocks of you while you are wet, the ward gains some absorption at once, even while a recent hit has paused it.
+When your thrown trident hits a creature, your golems nearby surge to it in a rush of water, land beside it with a shove and attack it.
+
+How to use: Throw your trident at a creature.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `6000, 6000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `wardByLevel` | `2, 3, 4` | Absorption points added per intercepted hit at levels 1, 2 and 3; 2 points are a heart. |
-| `reach` | `4` | Distance in blocks between you and the golem for the hit to count. |
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `24, 32, 40` | How far from you golems answer the throw at levels 1, 2 and 3, in blocks. |
+| `surgeTicks` | `20` | Ticks a golem's surge takes from launch to landing. |
+| `shoveRadius` | `3` | Radius of the shove ring where a golem lands, in blocks. |
+| `shoveSpeed` | `0.5` | Horizontal speed the shove gives mobs, in blocks per tick; 0.5 is about 3 blocks. |
+| `shoveLift` | `0.25` | Upward speed the shove gives mobs, in blocks per tick. |
+| `landBlocks` | `2` | How far from the target a golem lands, in blocks. |
+| `holdMillis` | `6000` | How long golems keep to the target after the call, in milliseconds. |
+
+### Bosun's Heave
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Bosun&#x27;s Heave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/3-bosuns-heave.1d4a3ee69097-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bosun&#x27;s Heave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/3-bosuns-heave.36b8510dce2b-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Third slot. Cooldown: 12 s, 9 s, 6 s at levels 1, 2 and 3.
+
+Your iron golem hurls you along your look in a Riptide spin, wet or dry, and the landing hits what is around you with your trident's damage. You take no fall damage from the throw.
+
+How to use: Sneak and right click your iron golem with a trident in your main hand.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `12000, 9000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `distanceByLevel` | `12, 18, 24` | Distance in blocks the throw carries you along your look at levels 1, 2 and 3. |
+| `wetFactor` | `1.25` | Multiplier on the throw's distance while you are wet or in rain. |
+| `damageShareByLevel` | `1, 1.25, 1.5` | Share of your trident's melee damage the landing ring deals at levels 1, 2 and 3. |
+| `ringRadius` | `2.5` | Radius of the landing ring in blocks. |
+| `playerShare` | `0.5` | Share of the ring's damage a player takes. |
+| `knockback` | `0.4` | Horizontal speed the ring gives mobs, in blocks per tick; 0.4 is about 2 blocks. |
+| `playerKnockback` | `0.2` | Horizontal speed the ring gives players, in blocks per tick; 0.2 is about 1 block. |
+| `knockbackLift` | `0.25` | Upward speed the ring gives everything it hits, in blocks per tick. |
+| `windupTicks` | `8` | Ticks between the golem's swing and the throw. |
+| `airDrag` | `0.91` | Horizontal drag per tick the throw's speed is sized against; 0.91 is the air's. |
+| `groundLift` | `0.4` | Upward speed in blocks per tick a throw from the ground gets at least, as Riptide pops you off the floor. |
+| `spinTicks` | `20` | Ticks the Riptide spin pose lasts where the platform draws it. |
+| `minFlightTicks` | `3` | Ticks after the throw before touching ground or a creature counts as the landing. |
+| `maxFlightTicks` | `80` | Most ticks a throw lasts before it lands wherever you are. |
+| `contactReach` | `1.2` | How close in blocks the flight must pass a creature for it to count as a landing. |
+| `guardMillis` | `4000` | How long the fall guard lasts at most, in milliseconds. |
 
 ## Herbalism {#herbalism .pt-4 .pt-md-0}
 
@@ -822,12 +833,13 @@ Passive: with seeds, wheat, bread, a carrot, a potato or a beetroot in your off 
 
 Third slot. No cooldown.
 
-Passive: breaking seagrass or kelp while you are in water and short of air gives you back a few bubbles of air.
+Cut wild kelp or seagrass underwater to recover air and gain Water Breathing. Rank III refills ten bubbles and gives you fifteen seconds to explore.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bubblesByLevel` | `1, 2, 3` | Air bubbles given back per sea plant at levels 1, 2 and 3; a full bar holds 10. |
+| `breathTicksByLevel` | `100, 200, 300` | Ticks of Water Breathing after recovering air from a plant. |
+| `bubblesByLevel` | `3, 6, 10` | Air bubbles given back per sea plant at levels 1, 2 and 3; a full bar holds 10. |
 
 ## Hunter {#hunter .pt-4 .pt-md-0}
 
@@ -843,17 +855,17 @@ Seaborne leading Hunter makes the **Feral Tidecaller**. [Swap lead to Hunter](/a
 
 First slot. No cooldown.
 
-Passive: a mob hit by a trident you throw is pulled a few blocks toward you a moment later. A mob hit while it is in water also glows for several seconds so you can track it.
+Your thrown trident hooks what it hits: as it recalls, the creature is dragged toward you. In water it also leaves a blood trail only you can see.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `2, 4, 6` | Blocks the hooked creature is dragged at levels 1, 2 and 3. |
+| `blocksByLevel` | `4, 6, 9` | Blocks the hooked creature is dragged at levels 1, 2 and 3. |
 | `recallTicks` | `8` | Ticks after the hit before the drag, as the trident recalls. |
 | `speedPerBlock` | `0.22` | Pull speed per block of drag, in blocks per tick. |
 | `maxSpeed` | `1.4` | Fastest pull in blocks per tick. |
 | `lift` | `0.3` | Upward lift of the pull. |
-| `trailTicks` | `200` | Ticks a creature hooked in water glows as a blood trail. |
+| `trailTicks` | `200` | Ticks a creature hooked in water leaves a blood trail only you see. |
 
 ### Ink Escape
 
@@ -869,7 +881,7 @@ Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `ticksByLevel` | `40, 60, 80` | Ticks the blinded monsters cannot target you at levels 1, 2 and 3. |
+| `ticksByLevel` | `60, 100, 140` | Ticks the blinded monsters cannot target you at levels 1, 2 and 3. |
 | `maxTracked` | `256` | Most monsters kept off you at once. |
 
 ### Bitten Luck
@@ -881,12 +893,12 @@ Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its
 
 Third slot. No cooldown.
 
-Passive: for several seconds after a mob or player hits you, your Luck (better fishing catches and chest loot) is doubled, Deep Fortune's Luck included. It does nothing while you have no Luck.
+Hunt a wild monster or survive a hit to double your Luck for the next catch. You get a point to double even if you started at zero.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `ticksByLevel` | `200, 300, 400` | Ticks the doubled Luck lasts after a hit at levels 1, 2 and 3. |
+| `ticksByLevel` | `600, 1000, 1500` | Ticks the doubled Luck lasts after a hit at levels 1, 2 and 3. |
 
 ## Kinetics {#kinetics .pt-4 .pt-md-0}
 
@@ -901,7 +913,7 @@ Seaborne leading Kinetics makes the **Kinetic Tidecaller**. [Swap lead to Kineti
 <video aria-label="Third-person demonstration of Jet Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/1-jet-lance.4b18ed12b7bc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Hydro Jet](/adapt/28-skill-seaborne#hydro-jet-seaborne-hydro-jet).
 
 Passive: with a trident or spear in your main hand, Maelstrom's jet (sneak while swimming) drives it into the first mob or player you reach, dealing damage and knocking it back the way you are heading.
 
@@ -909,7 +921,7 @@ Passive: with a trident or spear in your main hand, Maelstrom's jet (sneak while
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chargeDamage` | `8` | Damage of a Charge Lance hit at full running speed. |
-| `speedShareByLevel` | `0.6, 0.8, 1` | Share of full running speed a jet counts as at levels 1, 2 and 3. |
+| `speedShareByLevel` | `0.75, 1, 1.25` | Share of full running speed a jet counts as at levels 1, 2 and 3. |
 | `reach` | `1.8` | Distance in blocks at which the jet reaches a mob. |
 | `watchTicks` | `12` | Ticks after the jet that a creature can still be reached. |
 | `knockback` | `1.2` | Knockback of the lance in blocks per tick. |
@@ -931,6 +943,7 @@ Passive: when you sprint-swim up and out of the water, you leap a few blocks hig
 | `heightByLevel` | `2, 3, 4` | Extra height of the leap in blocks at levels 1, 2 and 3. |
 | `riseSpeed` | `0.1` | Upward speed in blocks per tick that marks you as rising out of the water. |
 | `gravity` | `0.08` | Gravity used to turn height into speed, in blocks per tick squared. |
+| `leapGravity` | `0.4` | Share of gravity during a predicted leap, where the client predicts movement. |
 
 ### Gust Trident
 
@@ -946,8 +959,8 @@ Passive: when a trident you throw hits a target, a gust pushes the mobs around t
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `2, 3, 4` | Push radius around the target in blocks at levels 1, 2 and 3. |
-| `mobsByLevel` | `3, 4, 6` | Most mobs pushed at levels 1, 2 and 3. |
+| `radiusByLevel` | `3, 5, 6` | Push radius around the target in blocks at levels 1, 2 and 3. |
+| `mobsByLevel` | `4, 6, 8` | Most mobs pushed at levels 1, 2 and 3. |
 | `strength` | `1.2` | Sideways push strength in blocks per tick. |
 | `lift` | `0.4` | Upward push in blocks per tick. |
 
@@ -970,7 +983,7 @@ Passive: when a trident you throw hits a target that is on fire, it puts the fir
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damageByLevel` | `2, 3, 4` | Extra damage of the quenching hit at levels 1, 2 and 3. |
+| `damageByLevel` | `3, 5, 7` | Extra damage of the quenching hit at levels 1, 2 and 3. |
 | `radiusByLevel` | `2, 3, 4` | Radius in blocks the steam blinds monsters in at levels 1, 2 and 3. |
 | `blindTicks` | `60` | Ticks of blindness the steam gives. |
 | `perTargetMillis` | `10000` | Shortest time between two quenches of the same target, in milliseconds. |
@@ -982,7 +995,7 @@ Passive: when a trident you throw hits a target that is on fire, it puts the fir
 <video aria-label="Third-person demonstration of Lava Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-nether/2-lava-jet.97c685ad6345-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 1 s.
+Second slot. Cooldown: 1 s. Requires [Hydro Jet](/adapt/28-skill-seaborne#hydro-jet-seaborne-hydro-jet).
 
 Passive: while you have Fire Resistance, sneak in lava to jet forward where you look, as Maelstrom's jet does in water, at part of its strength. Each lava jet costs hunger.
 
@@ -1000,16 +1013,16 @@ Passive: while you have Fire Resistance, sneak in lava to jet forward where you 
 <video aria-label="Third-person demonstration of Lava Fishing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-nether/3-lava-fishing.97543bc75efd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3, started by a catch; a miss starts none.
+Third slot. Cooldown: 16 s, 12 s, 8 s at levels 1, 2 and 3.
 
-Passive: while you have Fire Resistance, cast your fishing rod into lava, wait a few seconds and reel in for a chance at Nether loot. It can be quartz, magma cream, gold nuggets, nether wart, glowstone dust, a blaze rod or a ghast tear, with experience orbs.
+Fish lava in the Nether, or use Fire Resistance elsewhere. Let the bobber settle for two seconds before reeling in quartz, magma cream, blaze rods or other Nether loot.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `16000, 12000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `baseChance` | `0.5` | Chance a lava cast catches something, before the level multiplier. |
-| `multiplierByLevel` | `1, 1.25, 1.5` | Times the catch chance at levels 1, 2 and 3. |
-| `waitTicks` | `100` | Ticks the bobber must sit in lava before a reel can catch. |
+| `multiplierByLevel` | `1.25, 1.6, 2` | Times the catch chance at levels 1, 2 and 3. |
+| `waitTicks` | `40` | Ticks the bobber must sit in lava before a reel can catch. |
 | `vanillaXp` | `2` | Vanilla XP dropped with each lava catch. |
 
 ## Pickaxes {#pickaxes .pt-4 .pt-md-0}
@@ -1027,14 +1040,14 @@ Seaborne leading Pickaxes makes the **Deep Tidecaller**. [Swap lead to Pickaxes]
 
 First slot. No cooldown.
 
-Passive: when you catch something with your bobber deep underground, in the deepslate layer, you may also get raw iron, copper or gold, lapis lazuli or, rarely, a diamond. With Motherlode the raw metals come up as ingots.
+Fish in natural water below Y 48 to haul up metal, lapis or an occasional diamond. Every catch brings ore at rank III. Autosmelt refines it on the line.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bonusChance` | `0.5` | Chance of a bonus roll on each deep catch, as Fisher's Fantasy rolls it. |
-| `oreShareByLevel` | `0.3, 0.45, 0.6` | Share of bonus rolls that come up as ore at levels 1, 2 and 3. |
-| `belowY` | `0` | Height the bobber must be below for ore to bite. |
+| `bonusChance` | `1` | Chance of a bonus roll on each deep catch. |
+| `oreShareByLevel` | `0.5, 0.75, 1` | Share of bonus rolls that come up as ore at levels 1, 2 and 3. |
+| `belowY` | `48` | Height the bobber must be below for ore to bite; sea level is 63. |
 
 ### Deep Water Core
 
@@ -1042,7 +1055,7 @@ Passive: when you catch something with your bobber deep underground, in the deep
 <video aria-label="First-person demonstration of Deep Water Core" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/2-deep-water-core.4691f75978ce-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Deep Core](/adapt/25-skill-pickaxes#deep-core-pickaxe-deep-core).
 
 Passive: in water, mining deepslate and deepslate ores with a pickaxe gets an extra speed boost on top of Turtle Miner (kept at level 1). It needs Earthshaker.
 
@@ -1059,13 +1072,13 @@ Passive: in water, mining deepslate and deepslate ores with a pickaxe gets an ex
 <video aria-label="First-person demonstration of Prospector's Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/3-prospectors-trident.9fcc93b67874-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 15 s, 10 s, 6 s at levels 1, 2 and 3.
+Third slot. Cooldown: 8 s, 5 s, 3 s at levels 1, 2 and 3.
 
 Passive: when a trident you throw hits an ore block, the ore breaks as if mined by a fitting pickaxe from your inventory, and the drops land in your inventory a moment later. You need such a pickaxe with you, and with Motherlode raw metals come as ingots.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `15000, 10000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 5000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `returnTicks` | `10` | Ticks after the hit before the drop reaches your inventory. |
 
 ## Ranged {#ranged .pt-4 .pt-md-0}
@@ -1110,10 +1123,12 @@ Passive: a mob or player you hook with your fishing rod gets Slowness while your
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `afterTicksByLevel` | `40, 60, 80` | Ticks the slow lasts after the hook lets go at levels 1, 2 and 3. |
+| `afterTicksByLevel` | `60, 90, 120` | Ticks the slow lasts after the hook lets go at levels 1, 2 and 3. |
 | `amplifier` | `2` | Slowness amplifier; 0 is Slowness I. |
 | `checkTicks` | `10` | Ticks between checks that the line still holds. |
 | `maxHoldTicks` | `600` | Most ticks one hook keeps a mob slowed. |
+| `minimumLine` | `3` | Shortest line a hooked mob is tethered on, in blocks. |
+| `maxPull` | `0.6` | Strongest pull back toward you per tick when a hooked mob strains past the line. |
 
 ### Rain Quiver
 
@@ -1145,14 +1160,15 @@ Seaborne leading Rift makes the **Rifted Tidecaller**. [Swap lead to Rift](/adap
 <video aria-label="Third-person demonstration of Rift Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/1-rift-hook.d75c2ab0b23e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 Passive: when you reel in a mob hooked on your fishing rod, it teleports right in front of you instead of being dragged. Mobs with too much max health are dragged as usual, and players are never teleported.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `maxHealthByLevel` | `20, 40, 60` | Most max health a hooked mob can have at levels 1, 2 and 3. |
+| `doorwayTicks` | `20` | Ticks the rift stays open for the hooked mob to be pulled through, where rifts can stand. |
 
 ### Pearl Trident
 
@@ -1161,14 +1177,15 @@ Passive: when you reel in a mob hooked on your fishing rod, it teleports right i
 <video aria-label="Third-person demonstration of Pearl Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/2-pearl-trident.a992f53b9737-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+Second slot. Cooldown: 12 s, 8 s, 5 s at levels 1, 2 and 3.
 
 Throw a trident with an ender pearl in your off hand to spend the pearl and teleport to wherever the trident lands, on a block or a target. At level 1 you must throw from water, and from level 2 it works anywhere.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `12000, 8000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `dryLevel` | `2` | Level from which the throw works out of water. |
+| `maxRideTicks` | `100` | Longest ride on a thrown trident in ticks, where the owner can ride it. |
 
 ### Ender Creel
 
@@ -1198,15 +1215,16 @@ Seaborne leading Stealth makes the **Silent Tidecaller**. [Swap lead to Stealth]
 <video aria-label="Third-person demonstration of Ink Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/1-ink-shroud.7fb9bdb8c13c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
+First slot. Cooldown: 22 s, 16 s, 10 s at levels 1, 2 and 3.
 
 Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its blinding ink cloud, you turn invisible for a few seconds, and every mob near you that was targeting you drops you as its target.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `ticksByLevel` | `40, 60, 80` | Ticks you stay invisible at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `22000, 16000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `ticksByLevel` | `60, 90, 120` | Ticks you stay invisible at levels 1, 2 and 3. |
 | `radius` | `6` | Radius of the cloud in which mobs lose you, in blocks. |
+| `shroudRadius` | `2.5` | Radius of the ink that hides you, in blocks, where the cloud blocks sight. |
 
 ### Jet Decoy
 
@@ -1215,14 +1233,14 @@ Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its
 <video aria-label="Third-person demonstration of Jet Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/2-jet-decoy.032b570e8855-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 25 s, 20 s, 15 s at levels 1, 2 and 3.
+Second slot. Cooldown: 18 s, 13 s, 9 s at levels 1, 2 and 3. Requires [Hydro Jet](/adapt/28-skill-seaborne#hydro-jet-seaborne-hydro-jet).
 
 Sneak while swimming to use Maelstrom’s jet. A double stays behind and draws nearby mobs while you swim away.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `25000, 20000, 15000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `decoyTicksByLevel` | `40, 60, 80` | Ticks the decoy lasts at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `18000, 13000, 9000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `decoyTicksByLevel` | `70, 100, 140` | Ticks the decoy lasts at levels 1, 2 and 3. |
 | `radius` | `12` | Radius in blocks in which the decoy pulls mobs off you. |
 
 ### Silent Trident
@@ -1232,13 +1250,13 @@ Sneak while swimming to use Maelstrom’s jet. A double stays behind and draws n
 <video aria-label="Third-person demonstration of Silent Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/3-silent-trident.8f927e1d5e95-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
+Third slot. Cooldown: 12 s, 8.5 s, 6 s at levels 1, 2 and 3.
 
 Sneak, or be invisible, and throw a trident while no mob near you is targeting you: its first hit deals bonus damage, unless the target was already targeting you.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `15000, 12000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `12000, 8500, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `assassinateBonus` | `1` | Extra damage of a full Assassinate hit, as a share of the hit. |
 | `shareByLevel` | `0.5, 0.75, 1` | Share of the Assassinate bonus a silent throw deals at levels 1, 2 and 3. |
 | `watchRadius` | `16` | Radius in blocks checked for mobs hunting you when you throw. |
@@ -1256,7 +1274,7 @@ Seaborne leading Swords makes the **Bladed Tidecaller**. [Swap lead to Swords](/
 <video aria-label="Third-person demonstration of Riptide Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-swords/1-riptide-cut.dec91c973fa9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Hydro Jet](/adapt/28-skill-seaborne#hydro-jet-seaborne-hydro-jet).
 
 Passive: with a sword in your main hand, Maelstrom's jet (sneak while swimming) cuts the first few targets you pass close to, each for a share of your sword's damage. It also starts a bleed on them: a little damage several times a second for a moment. The jet keeps going.
 
@@ -1264,7 +1282,7 @@ Passive: with a sword in your main hand, Maelstrom's jet (sneak while swimming) 
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `shareByLevel` | `0.5, 0.75, 1` | Share of your sword's hit each cut deals at levels 1, 2 and 3. |
-| `mobsByLevel` | `1, 2, 3` | Most mobs one jet cuts at levels 1, 2 and 3. |
+| `mobsByLevel` | `2, 4, 6` | Most mobs one jet cuts at levels 1, 2 and 3. |
 | `reach` | `2.5` | Distance in blocks at which the jet cuts a mob, Lunge Strike's reach. |
 | `watchTicks` | `12` | Ticks after the jet that mobs can still be cut. |
 | `bleedPerPulse` | `0.5` | Damage of each bleed pulse a cut starts; pulses land every 5 ticks. |
@@ -1283,7 +1301,7 @@ Passive: while you are wet (in water, or with rain falling on you), each kill yo
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `wardByLevel` | `2, 3, 4` | Absorption points added per kill at levels 1, 2 and 3; 2 points are a heart. |
+| `wardByLevel` | `3, 5, 7` | Absorption points added per kill at levels 1, 2 and 3; 2 points are a heart. |
 
 ### Bleeding Trident
 
@@ -1322,7 +1340,7 @@ Right-click a dolphin with raw cod or salmon to feed it one and make it follow y
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `minutesByLevel` | `3, 6, 10` | Minutes the dolphin stays with you at levels 1, 2 and 3. |
+| `minutesByLevel` | `6, 12, 20` | Minutes the dolphin stays with you at levels 1, 2 and 3. |
 | `healthPerLevel` | `4` | Max health the dolphin gains per Tame Health level. |
 | `damagePerLevel` | `1` | Attack damage the dolphin gains per Tame Damage level. |
 | `followDistance` | `6` | Distance in blocks past which the dolphin swims back to you. |
@@ -1335,9 +1353,9 @@ Right-click a dolphin with raw cod or salmon to feed it one and make it follow y
 <video aria-label="Third-person demonstration of Storm Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/2-storm-pack.088e4461c020-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Storm Strike](/adapt/28-skill-seaborne#storm-strike-seaborne-storm-strike).
 
-Passive: while rain falls where your pet is, each pet you tamed calls lightning on what it bites every few bites, dealing the damage of Maelstrom's lightning (the lightning your own hits call in water or rain).
+Your pets call lightning on the creatures they bite, even on dry ground. In rain they need one fewer bite for each bolt.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1352,14 +1370,21 @@ Passive: while rain falls where your pet is, each pet you tamed calls lightning 
 <video aria-label="Third-person demonstration of Ship&#x27;s Cat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/3-ships-cat.1b0a786946c6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 10 min, 7 min, 5 min at levels 1, 2 and 3.
+Third slot. No cooldown.
 
-Passive: when you catch something with a cat you tamed near you, the cat brings you a raw cod or salmon of its own.
+A pet about to drop below 40% health escapes the hit in a burst of ink. Your pack strikes blinded monsters harder. A cat near your fishing spot also brings a catch of its own.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `600000, 420000, 300000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `radius` | `8` | How near your cat must be while you fish, in blocks. |
+| `giftMillisByLevel` | `60000, 45000, 30000` | Minimum time between gifts from a fishing cat at each level. |
+| `threshold` | `0.4` | Health fraction after an incoming hit that triggers a rescue. |
+| `leash` | `24` | Farthest distance from the owner for an ink rescue. |
+| `radiusByLevel` | `3, 4, 5` | Radius of an ink burst at each level, plus one block in water. |
+| `blindTicksByLevel` | `40, 60, 80` | Ticks the ink protects the pack. |
+| `packBonusByLevel` | `0.2, 0.3, 0.4` | Extra pet damage against enemies caught in the ink. |
+| `rescueMillisByLevel` | `30000, 24000, 18000` | Minimum milliseconds between rescues of the same pet. |
 
 ## TragOul {#tragoul .pt-4 .pt-md-0}
 
@@ -1381,7 +1406,7 @@ Passive: when a trident you throw damages a target while you are hurt, you heal 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.1, 0.15, 0.25` | Share of a thrown hit's damage healed at levels 1, 2 and 3. |
+| `shareByLevel` | `0.15, 0.2, 0.3` | Share of a thrown hit's damage healed at levels 1, 2 and 3. |
 | `rainMultiplier` | `2` | Healing multiplier while rain falls on you. |
 | `maxHealPerHit` | `6` | Most health one hit can heal. |
 
@@ -1399,7 +1424,7 @@ Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `ticksByLevel` | `60, 80, 100` | Ticks the curse lasts at levels 1, 2 and 3. |
+| `ticksByLevel` | `80, 110, 140` | Ticks the curse lasts at levels 1, 2 and 3. |
 
 ### Thunder Pyre
 
@@ -1407,7 +1432,7 @@ Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its
 <video aria-label="First-person demonstration of Thunder Pyre" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/3-thunder-pyre.c73e63fda95f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Storm Strike](/adapt/28-skill-seaborne#storm-strike-seaborne-storm-strike).
 
 Passive: when a mob dies within a moment of Maelstrom's lightning (the lightning your hits call in water or rain) striking it, its corpse explodes, damaging the mobs around it for a share of its max health. Players are never hit.
 
@@ -1415,7 +1440,7 @@ Passive: when a mob dies within a moment of Maelstrom's lightning (the lightning
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `radius` | `3` | Blast radius before the multiplier, in blocks, as Corpse Explosion's. |
-| `radiusMultiplierByLevel` | `1.25, 1.5, 2` | Times the blast radius at levels 1, 2 and 3. |
+| `radiusMultiplierByLevel` | `1.5, 1.75, 2` | Times the blast radius at levels 1, 2 and 3. |
 | `damageShareOfMaxHealth` | `0.25` | Blast damage as a share of the dead mob's max health. |
 | `minimumDamage` | `3` | Least blast damage. |
 | `maxTargets` | `8` | Most mobs one blast hits. |
@@ -1433,7 +1458,7 @@ Seaborne leading Unarmed makes the **Iron-Fisted Tidecaller**. [Swap lead to Una
 <video aria-label="Third-person demonstration of Jet Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/1-jet-punch.56a15dfb461e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Hydro Jet](/adapt/28-skill-seaborne#hydro-jet-seaborne-hydro-jet).
 
 Passive: with nothing in your main hand, Maelstrom's jet (sneak while swimming) lands a punch on the first mob or player you reach, dealing damage and knocking it back the way you are heading.
 
@@ -1441,7 +1466,7 @@ Passive: with nothing in your main hand, Maelstrom's jet (sneak while swimming) 
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `punchDamage` | `4` | Damage of the punch before the jet bonus. |
-| `bonusByLevel` | `0.2, 0.35, 0.5` | Extra punch damage at jet speed at levels 1, 2 and 3. |
+| `bonusByLevel` | `0.35, 0.5, 0.75` | Extra punch damage at jet speed at levels 1, 2 and 3. |
 | `reach` | `1.8` | Distance in blocks at which the jet reaches a creature. |
 | `watchTicks` | `12` | Ticks after the jet that a creature can still be reached. |
 | `knockback` | `1.2` | Knockback of the punch in blocks per tick. |
@@ -1453,15 +1478,16 @@ Passive: with nothing in your main hand, Maelstrom's jet (sneak while swimming) 
 <video aria-label="Third-person demonstration of Thunder Knuckle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/2-thunder-knuckle.1d0c74c4017b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+Second slot. Cooldown: 2 s, 1.5 s, 1 s at levels 1, 2 and 3. Requires [Storm Strike](/adapt/28-skill-seaborne#storm-strike-seaborne-storm-strike).
 
-Passive: while you are wet (in water, or with rain falling on you), the last punch of a quick run of bare-handed punches calls lightning on its target for the damage of Maelstrom's lightning. This bolt comes on top of the ones Maelstrom calls itself.
+Finish a chain of punches to call Storm Strike even on dry ground. In rain or water the bolt hits harder.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `2000, 1500, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `comboHits` | `4` | Punches in a row that make a full Combo Chain. |
 | `comboGapMillis` | `1500` | Longest gap between two punches of one chain, in milliseconds. |
+| `wetBonus` | `0.25, 0.5, 1` | Extra lightning damage when wet. |
 
 ### Tide Meditation
 
@@ -1470,16 +1496,17 @@ Passive: while you are wet (in water, or with rain falling on you), the last pun
 <video aria-label="Third-person demonstration of Tide Meditation" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/3-tide-meditation.942b180e7a5e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Meditation](/adapt/33-skill-unarmed#meditation-unarmed-meditation) and [Tidal Ward](/adapt/28-skill-seaborne#tidal-ward-seaborne-pressure-diver).
 
-Passive: sneak and stand still with nothing in your main hand (Meditation, kept at level 1) while you are wet, in water or rain, to fill the absorption hearts of Leviathan's Tidal Ward faster and let it hold a few extra. The extra hearts drain once you dry off.
+Meditate in water or rain to fill your Tidal Ward and store up to four extra hearts. Carry them onto dry land for up to thirty seconds.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `capByLevel` | `1, 2, 3` | Extra ward absorption room at levels 1, 2 and 3, in hearts doubled: 2 points are a heart. |
+| `carryMillisByLevel` | `10000, 20000, 30000` | Time in milliseconds the extra ward holds after wet meditation. |
+| `capByLevel` | `4, 6, 8` | Extra ward absorption room at levels 1, 2 and 3, in hearts doubled: 2 points are a heart. |
 | `wardPerSecond` | `1` | Ward points meditation adds per second while you are wet. |
-| `gainPerSecond` | `0.5` | Extra points gained per second while you meditate wet. |
+| `gainPerSecond` | `2` | Extra points gained per second while you meditate wet. |
 | `stillDistance` | `0.15` | Farthest you may drift in half a second and still meditate, in blocks. |
 | `drainPerSecond` | `2` | Extra points lost per second once dry. |
 

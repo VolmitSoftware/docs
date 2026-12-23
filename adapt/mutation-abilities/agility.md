@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Agility"
 description: "The abilities of every mutation Agility leads"
 published: true
-date: 2026-12-23T16:07:04.863Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,20 +19,6 @@ Agility leading Architect makes the **Stonewrought Runner**. [Swap lead to Archi
 
 [← Previous](/adapt/mutation-abilities/unarmed#tragoul "Sanguine Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#axes "Cleaving Runner")
 
-**Surveyor's Run**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Surveyor&#x27;s Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/2-surveyors-run.dc9ca12944a1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Surveyor&#x27;s Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/2-surveyors-run.c77c30619e22-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Crow's Nest**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Crow&#x27;s Nest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/3-crows-nest.775c87ccce34-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Crow&#x27;s Nest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/3-crows-nest.dfe1bf727341-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 ### Running Bridge
 
 <div class="adapt-demo">
@@ -40,65 +26,77 @@ Agility leading Architect makes the **Stonewrought Runner**. [Swap lead to Archi
 <video aria-label="Third-person demonstration of Running Bridge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/1-running-bridge.a8429c942c45-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
+First slot. Requires [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream).
 
-Passive: run off an edge, without jumping, while sprinting at the top speed of Slipstream's run (your sprint speed builds in steps up to a top speed), and tinted glass forms under each step so you keep running across the gap. Each pane breaks a few seconds later, and one bridge holds a limited number of panes.
+Sprint off an edge and a path builds ahead of each step from the block in your off hand, or as short-lived glass when your off hand is empty. Look up or down to build a stair.
+
+How to use: Sprint off an edge without jumping.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `30000, 24000, 18000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `panesByLevel` | `6, 9, 12` | Glass panes one bridge can lay at levels 1, 2 and 3. |
-| `paneTicks` | `60` | Ticks each pane stays before it cracks away. |
-| `maxBridgeTicks` | `100` | Ticks a bridge keeps laying glass at most. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lengthByLevel` | `16, 32, 64` | Blocks a permanent path lays at most at levels 1, 2 and 3. |
+| `glassLengthByLevel` | `12, 16, 24` | Blocks a glass path lays at most at levels 1, 2 and 3. |
+| `glassCooldownMillisByLevel` | `20000, 15000, 10000` | Milliseconds before another glass path at levels 1, 2 and 3, counted from when one ends. |
+| `glassGroundDepth` | `24` | Blocks below a glass cell that must hold something solid. |
+| `glassLifeTicks` | `120` | Ticks each glass cell stands before it cracks. |
+| `rampPitch` | `20` | Degrees of look up or down that build a stair instead of a flat path. |
+| `stepsPerRise` | `2` | Cells laid per block of rise or fall on a stair. |
+| `stepHeightBonus` | `0.5` | Step height added while a path runs, in blocks. |
+| `maxLeadBlocks` | `3` | Most blocks a path is laid ahead of the runner's feet. |
+| `fallBlocks` | `2` | Blocks the runner may drop below the path before it ends. |
 | `maxLeaveVelocity` | `0.05` | Most upward speed leaving the edge may have and still count, in blocks per tick. |
 
-### Pocket Handhold
+### Surveyor's Run
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Pocket Handhold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/2-pocket-handhold.53089b44de19-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Surveyor&#x27;s Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/2-surveyors-run.dc9ca12944a1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Surveyor&#x27;s Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/2-surveyors-run.c77c30619e22-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Sneak in the air with no wall beside you to set the first solid block from your hotbar in front of you, and Skyrunner clings to it as to a wall (release sneak to jump off). The block returns to your inventory a few seconds later. After you land, there is a wait before you can place another.
+Sprint with a chalk wand to draw a chalk guide along your path, then fill it as a path, road or wall.
+
+How to use: Sneak-right-click with a chalk wand to start and finish.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `handholdsByLevel` | `1, 2, 3` | Handholds per airtime at levels 1, 2 and 3. |
-| `handholdTicks` | `100` | Ticks a handhold stays before it returns to your inventory. |
-| `restTicksByLevel` | `400, 300, 200` | Ticks after landing from a climb that used handholds before new ones can be set, at levels 1, 2 and 3. |
+| `lengthByLevel` | `64, 128, 256` | Cells one survey records at most at levels 1, 2 and 3. |
+| `roadWidthByLevel` | `3, 3, 5` | Width of a solid road along a survey at levels 1, 2 and 3, in blocks. |
+| `groundSearch` | `4` | Blocks below the feet searched for the ground a step rests on. |
+| `fillBlocksByBuilderLevel` | `64, 160, 320` | Most blocks one road fill lays at Master Builder levels 1, 2 and 3, as Master Builder's own fills. |
+| `fillsPerWindow` | `3` | Road fills one player may start within the fill window. |
+| `fillWindowMillis` | `10000` | Length of the road fill window in milliseconds. |
+| `blocksPerTick` | `4` | Road blocks laid per tick, before the server-wide cap. |
 
-### Scaffold Climber
+### Crow's Nest
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Scaffold Climber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/3-scaffold-climber.5f5e08cbb3cf-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Crow&#x27;s Nest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/3-crows-nest.775c87ccce34-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Crow&#x27;s Nest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-architect/3-crows-nest.dfe1bf727341-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3. Requires [Air Dash](/adapt/11-skill-agility#air-dash-agility-air-dash).
 
-Passive: inside scaffolding, look up to climb fast and look down to slide down, as Ladder Slide does on ladders. When you climb to the top of a column, scaffolding from your inventory is set above you so you keep climbing.
+Dash straight up and a block sets under your feet at the top: a perch anywhere, and your air moves come back.
+
+How to use: Air Dash looking up with a block in your off hand.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `climbSpeedByLevel` | `1.5, 2, 2.5` | Scaffold climb and slide speed against vanilla climbing at levels 1, 2 and 3. |
-| `blocksAddedByLevel` | `1, 2, 3` | Scaffolding set above you when you top out, at levels 1, 2 and 3. |
-| `lookDegrees` | `30` | Pitch in degrees past which looking up climbs and looking down slides. |
-| `topOutTicks` | `10` | Least ticks between two top-outs. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `sizeByLevel` | `1, 1, 3` | Width of the perch at levels 1, 2 and 3; odd numbers center it under you. |
+| `lifetimeSeconds` | `30` | Seconds a perch stands unless you sneak on it to keep it. |
+| `upwardPitch` | `45` | Degrees above level the look must be when the dash starts. |
+| `apexTicks` | `40` | Ticks after the dash within which the top of the rise sets the perch. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
 Agility leading Axes makes the **Cleaving Runner**. [Swap lead to Axes](/adapt/mutation-abilities/axes#agility)
 
 [← Previous](/adapt/mutation-abilities/agility#architect "Stonewrought Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#blocking "Shielded Runner")
-
-**Felling Blow**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Felling Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/3-felling-blow.ece4263e5bc3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Felling Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/3-felling-blow.16f8d6c65e3b-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Splitting Dash
 
@@ -109,7 +107,9 @@ Agility leading Axes makes the **Cleaving Runner**. [Swap lead to Axes](/adapt/m
 
 First slot. No cooldown.
 
-Passive: a Skyrunner air dash (left-click the air while airborne, for one mid-air charge) made with an axe in your main hand cuts each mob you pass close to, up to a limit. Each one takes a share of your attack damage and loses some armor for a few seconds.
+An air dash with an axe in your main hand carries you through the crowd. Each creature in the path takes a cleave hit and loses 2 armor for 5 seconds.
+
+How to use: Left-click in the air with an axe and a Skyrunner charge.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -128,33 +128,44 @@ Passive: a Skyrunner air dash (left-click the air while airborne, for one mid-ai
 <video aria-label="Third-person demonstration of Bark Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/2-bark-sprint.c96d0c8871b5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+Second slot. No cooldown.
 
-Passive: when you stop sprinting with an axe in your main hand, the armor Armor-Up built (armor that builds while you sprint and drains after you stop) also gives you absorption hearts for a few seconds, more for more armor, up to a cap.
+Sprinting on the ground with an axe in your main hand wraps you in bark, 1 absorption point each second. Every axe kill restores 2 bark, and any bark halves the knockback you take. Putting the axe away sheds it.
+
+How to use: Sprint with an axe in your main hand.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `armorPerPointByLevel` | `3, 2, 1` | Armor-Up armor that makes one absorption point at levels 1, 2 and 3. |
-| `maxAbsorptionByLevel` | `4, 6, 8` | Most absorption one sprint hardens into at levels 1, 2 and 3. |
-| `barkTicks` | `200` | Ticks the hide lasts. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `barkPerSecond` | `1` | Bark absorption points gained for each second of sprinting. |
+| `capByLevel` | `4, 6, 8` | Most bark at levels 1, 2 and 3, in absorption points. |
+| `killRefill` | `2` | Bark an axe kill restores, in absorption points. |
+| `knockbackResist` | `0.5` | Share of knockback resisted while any bark holds. |
+| `resistTicks` | `30` | Ticks a knockback resistance grant lasts before the next check renews it. |
+| `layerTicks` | `40` | Ticks the bark layer on the body lasts before the next check renews it. |
 
-### Rising Hew
+### Felling Blow
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Rising Hew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/3-rising-hew.8726a67aa521-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Felling Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/3-felling-blow.ece4263e5bc3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Felling Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-axes/3-felling-blow.16f8d6c65e3b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
+Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-Passive: make Untouchable's recovery jump (jump right after a mob or player hits you to be pushed onward) with an axe in your main hand, and your next axe hit soon after deals bonus damage. If it hits a player raising a shield, that shield is disabled for a few seconds.
+An axe hit that lands while you fall, within 2 seconds of a Skyrunner jump, dash or wall jump, hits harder, fills the target's armor shred at once and knocks a raised shield out for 5 seconds, wearing it twice as fast. Without Sundering Cleave it strips armor for 6 seconds instead.
+
+How to use: Land an axe hit while falling after a Skyrunner move.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `15000, 12000, 9000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bonusDamageByLevel` | `2, 3, 4` | Bonus damage of the armed hit at levels 1, 2 and 3. |
-| `shieldTicksByLevel` | `60, 80, 100` | Ticks a struck shield stays down at levels 1, 2 and 3. |
-| `windowTicks` | `40` | Ticks after the jump the next axe hit is armed. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `damageBonusByLevel` | `0.3, 0.45, 0.6` | Extra damage share of the felling hit at levels 1, 2 and 3. |
+| `fallbackArmorByLevel` | `4, 6, 8` | Armor taken off at levels 1, 2 and 3 when you do not hold Sundering Cleave. |
+| `shredTicks` | `120` | Ticks the shred lasts. |
+| `windowTicks` | `40` | Ticks after a Skyrunner move the blow is armed. |
+| `shieldTicks` | `100` | Ticks a struck shield stays down. |
+| `shieldWearFactor` | `2` | Multiple of the normal shield wear a struck shield takes. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
@@ -162,53 +173,47 @@ Agility leading Blocking makes the **Shielded Runner**. [Swap lead to Blocking](
 
 [← Previous](/adapt/mutation-abilities/agility#axes "Cleaving Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#brewing "Distilled Runner")
 
-**Kite Shield**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Kite Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/2-kite-shield.52a284a3dbe6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Kite Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/2-kite-shield.7401b034bc80-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Running Guard**
+### Running Guard
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Running Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/1-running-guard.d484b107144e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Running Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/1-running-guard.97791f2bbb44-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Kite Shield
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Kite Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/1-kite-shield.11e085dc5d74-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 First slot. No cooldown.
 
-Passive: while you sprint with a shield in your off hand, projectiles from behind you hit the shield instead of you, without raising it. Each one costs shield durability as a block would, and some make you fire an arrow back at the shooter.
+Raise a shield while you sprint, or within half a second of sprinting, and you keep running at most of your speed with your guard up, sprint and all. Slipstream's run keeps its pace while the guard is up, and blocked hits do not stop you. On servers older than 26.x without the Adapt client, only the run's pace is kept.
+
+How to use: Raise a shield while sprinting.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `arcDegreesByLevel` | `90, 120, 150` | Width of the rear arc the shield covers at levels 1, 2 and 3, in degrees. |
-| `reflectByLevel` | `0.2, 0.35, 0.5` | Chance a caught shot is sent back at levels 1, 2 and 3. |
-| `reflectSpeed` | `1.6` | Speed of a sent back arrow, in blocks per tick. |
+| `speedShareByLevel` | `0.65, 0.8, 1` | Share of your run speed kept with the shield raised at levels 1, 2 and 3. |
+| `sprintGraceMillis` | `500` | How long after a sprint ends a raise still counts as at a run, in milliseconds. |
+| `guardHoldMillis` | `750` | How long each check of a raised guard keeps Slipstream's ramp, in milliseconds. |
+| `plainPuffTicks` | `10` | Ticks between the cloud puffs players without the Adapt client see while the guard runs. |
 
-### Shield Roll
+### Kite Shield
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Shield Roll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/2-shield-roll.80d76cbc238a-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kite Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/2-kite-shield.52a284a3dbe6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kite Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/2-kite-shield.7401b034bc80-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: when Untouchable's roll (a fall up to a set height ends in a roll that cancels its damage) saves you with a shield in your off hand, you come up braced. For a few seconds you resist most knockback and projectiles deal less damage to you.
+Fight archers from the air: a shot that hits your raised shield while you are off the ground flies back at its shooter harder than it came, and hands you back a Skyrunner charge. Raising the shield in the air keeps your Slipstream run.
+
+How to use: Raise a shield in the air and take a shot on it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stanceTicksByLevel` | `40, 60, 80` | Ticks the stance holds at levels 1, 2 and 3. |
-| `knockbackResistance` | `0.8` | Knockback resistance in the stance, from 0 to 1. |
-| `projectileCut` | `0.4` | Share of projectile damage the stance takes off. |
+| `returnByLevel` | `1, 1.25, 1.5` | Damage of a returned shot as a share of what it would have dealt, at levels 1, 2 and 3. |
+| `refundSpacingMillisByLevel` | `2000, 1500, 1000` | Least time between Skyrunner charges handed back at levels 1, 2 and 3, in milliseconds. |
+| `airHoldMillis` | `1500` | How long a shield raised in the air, or a returned shot, keeps Slipstream's run, in milliseconds. |
+| `wearMinimumDamage` | `3` | Shot damage from which the shield wears, as a vanilla block wears it. |
 
 ### Slide Tackle
 
@@ -217,39 +222,33 @@ Passive: when Untouchable's roll (a fall up to a set height ends in a roll that 
 <video aria-label="Third-person demonstration of Slide Tackle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-blocking/3-slide-tackle.d99511bdf6fe-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+Third slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3.
 
-Start Slipstream's slide (sneak while sprinting to slide low along the ground) with a shield in your off hand. The first mob you slide into takes bash damage, and it and the mobs around it are knocked back and get Slowness for a moment. Players and your pets are never hit.
+A slide into a creature with a shield in your off hand bashes it, harder the faster you ran, and throws everything in front of you back. Mobs are briefly slowed; players are only pushed.
+
+How to use: Slide into a creature with a shield in your off hand.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bashDamageByLevel` | `3, 4, 5` | Bash damage at levels 1, 2 and 3. |
-| `pushRadius` | `3` | Radius around the target pushed back, in blocks. |
-| `pushSpeed` | `0.7` | Speed the crowd is pushed back at, in blocks per tick. |
-| `slowTicks` | `40` | Ticks the pushed mobs stay slowed. |
+| `cooldownMillisByLevel` | `8000, 6000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `baseDamage` | `4` | Bash damage of a slide from a standing start. |
+| `speedDamage` | `6` | Bash damage added at the top of Slipstream's run, in proportion to how far it had built. |
+| `maxDamage` | `10` | Most bash damage one slide deals. |
+| `pushBlocksByLevel` | `3, 4, 5` | Blocks the bashed creature and the ones in the cone are thrown back at levels 1, 2 and 3. |
+| `blocksPerSpeed` | `2.2` | Blocks a push of one block per tick carries along the ground. |
+| `lift` | `0.3` | Upward speed of the throw, in blocks per tick. |
+| `coneReach` | `3` | How far ahead the cone reaches, in blocks. |
+| `coneDegrees` | `90` | Width of the cone ahead, in degrees. |
+| `slowTicks` | `30` | Ticks thrown mobs stay slowed. |
+| `slowAmplifier` | `3` | Slowness amplifier on thrown mobs; 3 is Slowness IV. |
 | `sweepTicks` | `30` | Ticks of the slide that can tackle. |
-| `reach` | `1.4` | How close a mob must come to be tackled, in blocks. |
+| `reach` | `1.4` | How close a creature must come to be tackled, in blocks. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
 Agility leading Brewing makes the **Distilled Runner**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#agility)
 
 [← Previous](/adapt/mutation-abilities/agility#blocking "Shielded Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#chronos "Timeless Runner")
-
-**Carried Venom**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Carried Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/2-carried-venom.139d9ec87bbf-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Carried Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/2-carried-venom.8e35560fbf76-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Apex Volley**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Apex Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/3-apex-volley.31c14a083bbb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Apex Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/3-apex-volley.1009c9a3a73e-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Running Dose
 
@@ -260,46 +259,58 @@ Agility leading Brewing makes the **Distilled Runner**. [Swap lead to Brewing](/
 
 First slot. No cooldown.
 
-Drink a potion while sprinting to keep sprinting once the drink ends. If Slipstream's run (your sprint speed builds in steps up to a top speed) is at top speed when you start drinking, the potion lasts longer. From level 2, a drink while you have Jump Boost gives your next jump one extra mid-air charge (shown on your HUD).
+While you sprint or slide on the ground, effects you got from potions run down much more slowly, and drinking does not stop your sprint.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `longerByLevel` | `0.2, 0.35, 0.5` | How much longer a potion drunk at top speed lasts at levels 1, 2 and 3, as a share. |
-| `bankTicksByLevel` | `0, 600, 400` | Ticks between banked air charges at levels 1, 2 and 3; 0 turns the bank off. |
+| `rateByLevel` | `0.5, 0.35, 0.2` | Share of the normal rate potion effects run down at while you run, at levels 1, 2 and 3. |
 
-### Cloud Skimmer
+### Carried Venom
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Cloud Skimmer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/2-cloud-skimmer.6c3d0c42fd75-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Carried Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/2-carried-venom.139d9ec87bbf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Carried Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/2-carried-venom.8e35560fbf76-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Use Slipstream's slide (sneak while sprinting to slide low along the ground) to pass through a lingering potion cloud you threw. The effects it gives you last a few seconds longer after you leave it, once per cloud.
+For a few seconds after you throw a harmful potion, creatures you dash or slide past catch its effects too.
+
+How to use: Throw a harmful potion, then air dash or slide.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `keepTicksByLevel` | `120, 160, 200` | Ticks the soaked effects last past the cloud at levels 1, 2 and 3. |
-| `freshTicks` | `400` | Longest an effect can be and still count as fresh from the cloud, in ticks. |
+| `windowMillis` | `8000` | Milliseconds after a harmful throw that dashes and slides still carry it. |
+| `durationShareByLevel` | `0.5, 0.75, 1` | Share of the potion's duration a carried copy lasts, at levels 1, 2 and 3. |
+| `targetsByLevel` | `3, 5, 7` | Creatures one thrown bottle can reach by carrying, at levels 1, 2 and 3. |
+| `reach` | `1.5` | How close a creature must be to your dash or slide path, in blocks. |
+| `dashSweepTicks` | `12` | Ticks after an air dash that creatures along the path are checked. |
+| `slideSweepTicks` | `30` | Ticks of a slide that creatures along the path are checked. |
+| `mostBottles` | `4` | Most thrown bottles carried at once. |
 
-### Bottle Dodge
+### Apex Volley
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Bottle Dodge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/3-bottle-dodge.8eeba8e57c56-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Apex Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/3-apex-volley.31c14a083bbb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Apex Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-brewing/3-apex-volley.1009c9a3a73e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-Passive: while you sprint, a splash potion someone else throws can miss you, at a share of Untouchable's dodge chance (the chance a projectile misses you while you sprint). If you have Witch's Shelf, splash potions with harmful effects miss you more often.
+A high jump throws potions from your bandolier at the top of the jump, each at a different target. Harmful ones go at hostiles, beneficial ones at your pets and golems, and each bursts wider than a normal throw.
+
+How to use: High jump with potions in your bandolier.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.5, 0.75, 1` | Share of Untouchable's dodge chance that works on potions at levels 1, 2 and 3. |
-| `knownBonusByLevel` | `0.1, 0.15, 0.2` | Extra chance against harmful brews once you hold Witch's Shelf, at levels 1, 2 and 3. |
-| `burstBehind` | `3` | How far behind you the dodged bottle bursts, in blocks. |
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `bottlesByLevel` | `1, 2, 3` | Bottles thrown per jump at levels 1, 2 and 3. |
+| `rangeByLevel` | `12, 14, 16` | How far a bottle can look for a target at levels 1, 2 and 3, in blocks. |
+| `radiusScale` | `1.25` | Burst radius of a volley bottle compared with a normal throw. |
+| `dropHeight` | `2.5` | Blocks above its target a bottle starts its fall. |
+| `apexTicks` | `40` | Ticks after the jump the top of the arc is still waited for. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
@@ -307,97 +318,78 @@ Agility leading Chronos makes the **Timeless Runner**. [Swap lead to Chronos](/a
 
 [← Previous](/adapt/mutation-abilities/agility#brewing "Distilled Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#crafting "Forged Runner")
 
-**Time Wake**
+### Time Wake
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Time Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/1-time-wake.c64b941325e8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Time Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/1-time-wake.1c1e629f8b1f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Snapback**
+First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
+
+Your air dashes leave a frozen wake: mobs in it are slowed, stop jumping and take more damage, and projectiles hang still.
+
+How to use: Air dash.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `widthByLevel` | `2, 2.5, 3` | Width of the wake at levels 1, 2 and 3, in blocks. |
+| `ticksByLevel` | `80, 100, 120` | How long a wake stands at levels 1, 2 and 3, in ticks. |
+| `maxWakes` | `2` | Most wakes one player has standing; the oldest closes for a new one. |
+| `maxPathBlocks` | `12` | Longest dash path a wake follows, in blocks. |
+| `sampleTicks` | `10` | Ticks the dash path is followed before the wake is laid. |
+| `groundReach` | `3` | Blocks below the dash path searched for ground to sit the wake on. |
+| `bodyLift` | `0.9` | Height above the ground of the wake's centre line, in blocks. |
+| `rootTicks` | `40` | Root from a melee hit in the wake, in ticks, when you do not hold Frozen Moment. |
+| `rootAmplifier` | `6` | Slowness amplifier of that root. |
+| `rootCooldownMillis` | `3000` | Time before the same target can be rooted again, in milliseconds. |
+
+### Snapback
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Snapback" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/2-snapback.8a40bb5ccc99-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Snapback" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/2-snapback.0f473d5def77-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Banked Stride**
+Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+
+Within a few seconds of an air dash, press swap-hands to snap back to where it began. Every hit you landed since strikes again.
+
+How to use: Press swap-hands after an air dash.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillisByLevel` | `3000, 4000, 5000` | Time after an air dash a swap still snaps back, at levels 1, 2 and 3, in milliseconds. |
+| `echoShareByLevel` | `0.5, 0.75, 1` | Share of the damage dealt since the dash that echoes on each creature, at levels 1, 2 and 3. |
+| `echoCap` | `20` | Most echo damage one creature takes. |
+| `playerEchoShare` | `0.5` | Share of the damage dealt that echoes on a player, at every level. |
+| `playerEchoCap` | `6` | Most echo damage one player takes. |
+
+### Banked Stride
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Banked Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/3-banked-stride.28365df08bac-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Banked Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/3-banked-stride.674c33c55400-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Wall Stasis
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Wall Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/1-wall-stasis.4518246fe22b-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. Cooldown: 16 s, 13 s, 10 s at levels 1, 2 and 3.
-
-Passive: when you cling to a wall (sneak beside it in the air, with Skyrunner), projectiles flying near you stop and hang in the air. They fly on at their old speed when you let go of the wall or after a few seconds, whichever comes first.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `16000, 13000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `6, 8, 10` | Radius of the stasis at levels 1, 2 and 3, in blocks. |
-| `holdTicksByLevel` | `80, 120, 160` | Longest the stasis holds at levels 1, 2 and 3, in ticks. |
-| `maxProjectiles` | `16` | Most projectiles one stasis holds. |
-
-### Echo Dash
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Echo Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/2-echo-dash.9ed5faf27df9-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: your first Skyrunner air dash each airtime (left-click the air while airborne, for one mid-air charge) repeats itself a moment later as a weaker push toward wherever you look by then. The echo needs you to still be in the air.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `echoShareByLevel` | `0.4, 0.55, 0.7` | Echo push as a share of the dash at levels 1, 2 and 3. |
-| `delayTicksByLevel` | `12, 10, 8` | Ticks between the dash and its echo at levels 1, 2 and 3. |
-| `echoLift` | `0.08` | Upward push the echo adds, in blocks per tick. |
-
-### Familiar Volley
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Familiar Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-chronos/3-familiar-volley.7232a5f9010e-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Third slot. No cooldown.
 
-Passive: when Untouchable makes a projectile miss you while you sprint, you remember its shooter for a few seconds. While you keep sprinting, that shooter's next shots get an extra chance to miss you, and every miss renews the memory.
+When your run stops, its speed is kept for a while and your next sprint starts there. At top speed your attacks recover faster.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.15, 0.25, 0.35` | Extra miss chance against a remembered shooter at levels 1, 2 and 3. |
-| `memoryTicksByLevel` | `80, 100, 120` | Ticks a shooter is remembered at levels 1, 2 and 3. |
-| `maxRemembered` | `16` | Shooters remembered before old ones are forgotten. |
+| `bankMillisByLevel` | `30000, 60000, 120000` | How long a run's speed stays banked at levels 1, 2 and 3, in milliseconds. |
+| `attackSpeedByLevel` | `0.2, 0.3, 0.4` | Attack speed added at top speed at levels 1, 2 and 3, as a share of the base. |
+| `graceMillis` | `3000` | How long the attack speed lasts after top speed is lost, in milliseconds. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
 Agility leading Crafting makes the **Forged Runner**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#agility)
 
 [← Previous](/adapt/mutation-abilities/agility#chronos "Timeless Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#discovery "Wayfaring Runner")
-
-**Forged Line**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Forged Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/2-forged-line.70f711edb979-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Forged Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/2-forged-line.597db03d8897-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Spare Plates**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Spare Plates" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/3-spare-plates.5af7d7e6de2e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spare Plates" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/3-spare-plates.0ea5456706ab-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Tailored Stride
 
@@ -408,46 +400,66 @@ Agility leading Crafting makes the **Forged Runner**. [Swap lead to Crafting](/a
 
 First slot. No cooldown.
 
-Passive: while you sprint with Armor-Up's plating on you (armor that builds while you sprint and drains after you stop), each Masterwork armor piece you wear (crafted gear that rolled a masterwork bonus) adds extra armor on top. The extra armor stays a little longer per piece once you stop.
+Armor you made a Masterwork, by crafting it or reforging it with Grand Artisan, raises Slipstream's ceiling and Armor-Up's plating cap, and the plating holds after you stop sprinting. All four pieces build Slipstream's ramp faster and give one extra Skyrunner charge every airtime.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fasterPerPieceByLevel` | `0.15, 0.25, 0.35` | Extra plating per Masterwork piece at levels 1, 2 and 3, as a share of Armor-Up's. |
-| `lingerTicksPerPieceByLevel` | `20, 30, 40` | Ticks the extra plating lingers per Masterwork piece at levels 1, 2 and 3. |
-| `sampleTicks` | `10` | Ticks between checks while you sprint. |
+| `speedPerPieceByLevel` | `0.05, 0.075, 0.1` | Share of base walking speed each piece adds to Slipstream's ceiling at levels 1, 2 and 3. |
+| `platingPerPieceByLevel` | `1, 1.5, 2` | Armor points each piece adds to Armor-Up's plating cap at levels 1, 2 and 3. |
+| `holdMillis` | `3000` | Milliseconds the plating holds after you stop sprinting. |
+| `fullSetRampByLevel` | `1.5, 1.75, 2` | How many times faster Slipstream's ramp builds with all four pieces at levels 1, 2 and 3. |
+| `extraCharges` | `1` | Skyrunner charges a full set adds every airtime. |
+| `bankMillis` | `5000` | Milliseconds a banked charge waits for the next take-off. |
+| `sampleTicks` | `10` | Ticks between reads of the worn armor. |
+| `cueEveryTicks` | `20` | Ticks between stitch cues while you sprint. |
 
-### Runner's Ration
+### Forged Line
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Runner's Ration" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/2-runners-ration.cf79e2c6510c-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Forged Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/2-forged-line.70f711edb979-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Forged Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/2-forged-line.597db03d8897-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Requires [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
 
-Passive: when you finish eating crafted food (bread, cookies, pumpkin pie, stews, beetroot soup, golden carrots or golden apples) that you started eating while sprinting, you go straight back into a sprint with a short burst of Speed.
+A Grappling Line takes its reach and free hooks from the metal you craft it with: iron, gold, diamond, or netherite from a smithing table. A line that rolled Masterwork never wears out. From level 2 the line hooks creatures, and at level 3 you can hook again while reeling.
+
+How to use: Right-click with a Grappling Line.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedTicksByLevel` | `25, 40, 50` | Ticks of Speed after a meal on the run at levels 1, 2 and 3. |
+| `reachByTier` | `4, 6, 10, 16` | Extra reach in blocks by line tier: iron, gold, diamond, netherite. |
+| `freeHooksByTier` | `0, 0, 1, 2` | Free hooks per airtime by line tier: iron, gold, diamond, netherite. |
+| `goldReelBoost` | `0.3` | Extra speed per tick a gold line adds while reeling, about half again the base reel. |
+| `boostTicks` | `60` | Most ticks a gold line's extra reel speed runs. |
+| `extraHookAtLevel` | `2` | Ability level from which one more free hook is added. |
+| `maxFreeHooks` | `3` | Most free hooks one airtime can hold. |
+| `creatureHookLevel` | `2` | Ability level from which the line hooks creatures. |
+| `rehookLevel` | `3` | Ability level from which a reel can be hooked again. |
+| `creatureHookCooldownMillis` | `6000` | Milliseconds before the line can hook another creature. |
+| `maxPulledWidth` | `0.8` | Widest creature in blocks that is reeled to your feet instead of reeling you to it. |
+| `anchorRadius` | `0.6` | Blocks from the anchor point within which a creature counts as the one hooked. |
 
-### Shed Plating
+### Spare Plates
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Shed Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/3-shed-plating.707850303b8c-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spare Plates" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/3-spare-plates.5af7d7e6de2e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spare Plates" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-crafting/3-spare-plates.0ea5456706ab-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
+Third slot. No cooldown.
 
-Passive: Untouchable's recovery jump is a jump right after a mob or player hits you to be pushed onward. When you make it, one Masterwork armor piece you wear (crafted gear that rolled a masterwork bonus) loses some durability and you gain extra armor for a few seconds.
+While you sprint, slide, or within 2 seconds of an air dash or wall jump, part of each hit is paid from the Reserve on your Masterwork armor instead of your health. Mending and anvils never refill it; a Grand Artisan reforge or a new craft does.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 16000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `armorByLevel` | `4, 6, 8` | Armor of the burst at levels 1, 2 and 3. |
-| `armorTicks` | `100` | Ticks the burst lasts. |
-| `durabilityCost` | `50` | Durability burned from the Masterwork piece. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shareByLevel` | `0.3, 0.45, 0.6` | Share of a hit paid from the Reserve at levels 1, 2 and 3. |
+| `playerShareByLevel` | `0.2, 0.3, 0.4` | Share of a hit from a player paid from the Reserve at levels 1, 2 and 3. |
+| `reservePerDamage` | `10` | Reserve points one point of damage costs. |
+| `windowMillis` | `2000` | Milliseconds after an air dash or wall jump that still count as moving. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
 
@@ -455,56 +467,66 @@ Agility leading Discovery makes the **Wayfaring Runner**. [Swap lead to Discover
 
 [← Previous](/adapt/mutation-abilities/agility#crafting "Forged Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#enchanting "Runic Runner")
 
-**Waymark Run**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Waymark Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/2-waymark-run.0ec508f3c2c6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Waymark Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/2-waymark-run.34e635de07cf-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Lookout Leap**
+### Lookout Leap
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lookout Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/1-lookout-leap.9bebe8d9d35d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lookout Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/1-lookout-leap.04da06ed2090-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Bearing Dash
+First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3. Requires [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
+
+A high jump while sprinting marks nearby structures, unopened loot chests and cave mouths for you to see for a while.
+
+How to use: Skyrunner high jump while sprinting.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `structureRangeByLevel` | `96, 128, 160` | How far structures are marked from the top of the jump at levels 1, 2 and 3, in blocks. |
+| `containerRangeByLevel` | `48, 64, 80` | How far unopened loot chests and barrels are marked at levels 1, 2 and 3, in blocks. |
+| `caveRange` | `48` | How far cave mouths are marked, in blocks. |
+| `markerTicks` | `600` | Ticks every marker stays up. |
+| `containerBlocks` | `"minecraft:chest", "minecraft:trapped_chest", "minecraft:barrel"` | Block types that count as loot containers when their loot has not rolled. |
+| `maxStructures` | `12` | Most structures marked by one jump. |
+| `maxContainers` | `24` | Most loot containers marked by one jump. |
+| `maxCaves` | `8` | Most cave mouths marked by one jump. |
+| `caveStep` | `2` | Blocks between the ground columns checked for cave mouths. |
+| `caveSpacing` | `8` | Least distance between two marked cave mouths, in blocks. |
+| `caveCover` | `3` | Least ground above a cave opening, in blocks, so overhangs and tree shade do not count. |
+| `roofHardness` | `0.5` | Least hardness of the roof above a cave opening; stone is 1.5 and leaves 0.2. |
+| `beaconHeight` | `48` | Height of a structure beacon, in blocks. |
+| `beaconThickness` | `0.3` | Width of a beacon or cave marker, in blocks. |
+| `caveMarkerHeight` | `6` | Height of a cave mouth marker, in blocks. |
+| `structureBlock` | `minecraft:yellow_stained_glass` | Block a structure beacon is drawn with where the client cannot draw marks. |
+| `caveBlock` | `minecraft:light_blue_stained_glass` | Block a cave marker is drawn with where the client cannot draw marks. |
+| `apexTicks` | `40` | Ticks after the jump the top of the arc is still waited for. |
+| `sprintGraceTicks` | `10` | Ticks after the last sprinting step a high jump still counts as a sprinting one. |
+| `ringRadius` | `1.2` | Radius of the ring drawn at the top of the jump on plain clients, in blocks. |
+
+### Waymark Run
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bearing Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/1-bearing-dash.e2a3deb5a19b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Waymark Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/2-waymark-run.0ec508f3c2c6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Waymark Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/2-waymark-run.34e635de07cf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+Second slot. No cooldown. Requires [Omniscience](/adapt/upgrades/discovery#omniscience-upgraded-discovery-omniscience).
 
-Passive: a Skyrunner air dash (left-click the air while airborne, for one mid-air charge) aimed roughly at the nearest structure turns to point straight at it and carries farther. It needs Omniscience and only finds structures a few chunks away.
+Sprinting toward a pinned Atlas place, waypoint or search find starts you at top speed, raises your speed, makes dashes free and lets you roll taller falls.
+
+How to use: Sprint toward a pinned Atlas place.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `degreesByLevel` | `15, 20, 30` | Widest angle off the structure's bearing a dash still bends, in degrees, at levels 1, 2 and 3. |
-| `extraByLevel` | `0.2, 0.35, 0.5` | Extra dash speed along the bearing at levels 1, 2 and 3, as a share. |
-| `scanChunks` | `3` | Chunks around you searched for structures, in each direction. |
-| `cacheTicks` | `100` | Ticks a structure search is reused while you stay in the same chunk. |
-
-### Stone Stride
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/2-stone-stride.507cc6003701-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: while you sprint with Armor-Up's plating on you (armor that builds while you sprint and drains after you stop), stone and harder blocks around you add extra armor, more the more of them there are. The extra armor stays a few seconds after you stop sprinting.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `maxArmorByLevel` | `2, 3, 4` | Armor added when every sampled block around you is hard, at levels 1, 2 and 3. |
-| `slowerDrainByLevel` | `0.2, 0.35, 0.5` | How much longer the added armor lingers after the sprint at levels 1, 2 and 3, as a share. |
-| `holdTicks` | `100` | Ticks the added armor lingers after the last sample at no bonus. |
-| `sampleTicks` | `10` | Ticks between ground samples while you sprint. |
-| `hardness` | `1.5` | Least block hardness that counts as hard; stone is 1.5. |
+| `headingDegrees` | `30` | Widest angle between your facing and the destination that still counts as heading there, in degrees. |
+| `minDistance` | `64` | Least level distance to the destination for the run to start or hold, in blocks. |
+| `ceilingByLevel` | `0.15, 0.25, 0.35` | Slipstream's top speed raised by this share of walking speed during the run, at levels 1, 2 and 3. |
+| `rollBonusByLevel` | `0.25, 0.4, 0.6` | Untouchable's tallest rolled fall raised by this share during the run, at levels 1, 2 and 3. |
+| `turnAwayMillis` | `3000` | Milliseconds you may face away from the destination before the run ends. |
+| `pulseTicks` | `20` | Ticks between heading checks. |
+| `inkLength` | `2.5` | Length of the ink line toward the destination drawn on plain clients, in blocks. |
 
 ### Studied Dodge
 
@@ -513,18 +535,17 @@ Passive: while you sprint with Armor-Up's plating on you (armor that builds whil
 <video aria-label="Third-person demonstration of Studied Dodge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-discovery/3-studied-dodge.8be82a874adc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Untouchable](/adapt/upgrades/agility#untouchable-upgraded-agility-untouchable) and [Explorer's Luck](/adapt/upgrades/discovery#explorers-luck-upgraded-discovery-explorers-luck).
 
-Passive: look at a mob or player to study it for a while. Its projectiles can then miss you even while you walk, as often as with Untouchable's sidestep (while you sprint, a projectile can miss you), and while you sprint they miss more often than usual.
+Projectiles from species you have hunted miss you more the more of them you have killed, even standing still. Bosses and players only while you sprint.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `memoryTicksByLevel` | `400, 600, 800` | Ticks a studied creature is remembered at levels 1, 2 and 3. |
-| `chanceFactorByLevel` | `1.25, 1.5, 2` | Untouchable's dodge chance against a studied shooter while sprinting, as a multiple, at levels 1, 2 and 3. |
-| `lookTicks` | `5` | Ticks between checks of what you look at. |
-| `lookRange` | `24` | Farthest a creature can be and still be studied, in blocks. |
-| `maxRemembered` | `32` | Studied creatures remembered before old ones are forgotten. |
+| `baseChanceByLevel` | `0.5, 0.7, 0.9` | Dodge chance against a species whose Explorer's Luck bank is full, while walking or standing, at levels 1, 2 and 3. |
+| `sprintMultiplierByLevel` | `1.25, 1.5, 2` | How much the chance rises while you sprint, as a multiple, at levels 1, 2 and 3. |
+| `maxChance` | `0.95` | Highest dodge chance this ability gives, so a volley can still land. |
+| `fallbackDust` | `6` | Dust specks in the sidestep cloud on plain clients. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
 
@@ -532,53 +553,63 @@ Agility leading Enchanting makes the **Runic Runner**. [Swap lead to Enchanting]
 
 [← Previous](/adapt/mutation-abilities/agility#discovery "Wayfaring Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#excavation "Earthen Runner")
 
-**Rune Glide**
+### Rune Glide
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rune Glide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/1-rune-glide.04bb2efe688c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rune Glide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/1-rune-glide.8b3fd034d735-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Gathered Runes**
+First slot. No cooldown. Requires [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
+
+With no air charges left, hold sneak in the air to glide on runes, spending experience as you go. The glide never climbs, takes no fall damage, and ends when you land, get hit, let go or run out of experience.
+
+How to use: Hold sneak in the air with no charges left.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `fallSpeed` | `0.08` | Fastest fall while gliding, in blocks per tick. |
+| `forwardByLevel` | `0.4, 0.5, 0.6` | Top forward speed along your look at levels 1, 2 and 3, in blocks per tick. |
+| `push` | `0.04` | Forward speed added each push toward your look, in blocks per tick. |
+| `ticksPerPointByLevel` | `6, 8, 10` | Ticks of gliding each experience payment buys at levels 1, 2 and 3. |
+| `pointsPerPayment` | `1` | Experience points one payment costs. |
+| `serverGravityShare` | `0.1` | Share of normal gravity on the server glide, for clients without the kernel. |
+| `serverPushTicks` | `2` | Ticks between server velocity top-ups for clients without the kernel. |
+| `plainTrailTicks` | `3` | Ticks between glyph puffs on plain clients. |
+| `plainTrailGlyphs` | `4` | Enchant glyphs in each plain puff. |
+| `plainTrailBack` | `0.6` | Blocks behind the back the plain tail sits. |
+
+### Gathered Runes
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Gathered Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/2-gathered-runes.395127476a44-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Gathered Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/2-gathered-runes.e75447a46357-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Roadworn Runes
+Second slot. No cooldown. Requires [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Roadworn Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/1-roadworn-runes.f9635344d3f2-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Holding top speed charges your weapon; the next hit adds damage for every enchantment level on it, and its Fire Aspect, Knockback, Sweeping Edge and Smite or Bane count two levels higher. Players take half the extra damage and no raised levels. The charge fades a second after you stop sprinting.
 
-First slot. No cooldown.
-
-Passive: sprinting in enchanted boots, with Slipstream active, charges them by the distance you cover. Each full charge raises their Feather Falling, Depth Strider, Soul Speed or Swift Sneak by one level, and that enchantment can go past its normal maximum.
+How to use: Run at top speed, then hit.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksPerLevelByLevel` | `4000, 3000, 2000` | Blocks of sprinting a full charge takes at levels 1, 2 and 3. |
-| `levelsPastCapByLevel` | `1, 1, 2` | Levels a boot enchantment can rise past its cap at levels 1, 2 and 3. |
-| `flushBlocks` | `32` | Blocks gathered before they are written onto the boots. |
-| `maxStepBlocks` | `2` | Most blocks one move counts, so a teleport does not charge the boots. |
-
-### Studied Roll
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Studied Roll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-enchanting/2-studied-roll.01245b8255e1-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: when Untouchable's roll saves you from a long fall (a fall up to a set height ends in a roll that cancels its damage) while you wear enchanted boots, the boots regain some durability. Short falls do not count.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `mendByLevel` | `10, 20, 30` | Durability mended by one roll at levels 1, 2 and 3. |
-| `longFallBlocks` | `12` | Least fall, in blocks, that mends the boots. |
+| `chargeTicksByLevel` | `60, 50, 40` | Ticks at Slipstream's top speed that gather the runes at levels 1, 2 and 3. |
+| `perLevelByLevel` | `0.5, 0.75, 1` | Extra damage per enchantment level on the weapon at levels 1, 2 and 3. |
+| `capByLevel` | `8, 12, 16` | Most extra damage one released hit adds at levels 1, 2 and 3. |
+| `virtualBoost` | `2` | Levels Fire Aspect, Knockback, Sweeping Edge, Smite and Bane of Arthropods count higher for the released hit. |
+| `virtualCap` | `10` | Highest level a raised enchantment may count at. |
+| `pvpShare` | `0.5` | Share of the extra damage that holds against players. |
+| `fadeTicks` | `20` | Ticks the gathered runes hold after you stop sprinting. |
+| `fireTicksPerLevel` | `80` | Burn ticks per raised Fire Aspect level. |
+| `knockbackPerLevel` | `0.5` | Knockback speed per raised Knockback level, in blocks per tick. |
+| `sweepReach` | `1` | Blocks around the target the raised sweep reaches, sideways. |
+| `sweepHeight` | `0.25` | Blocks around the target the raised sweep reaches, up and down. |
+| `sweepFlat` | `1` | Flat damage every swept creature takes before the Sweeping Edge share. |
+| `fallbackRingRadius` | `0.6` | Radius of the glyph ring on plain clients, in blocks. |
+| `fallbackRingPoints` | `10` | Glyphs in the plain release ring and charge flash. |
 
 ### Warded Reflexes
 
@@ -589,13 +620,16 @@ Passive: when Untouchable's roll saves you from a long fall (a fall up to a set 
 
 Third slot. No cooldown.
 
-Passive: each level of Projectile Protection on your leggings and boots adds to the chance that Untouchable's sidestep (while you sprint, a projectile can miss you) makes a shot miss. Every shot you sidestep in that gear drops a few experience orbs.
+While you move fast, each Protection enchantment level on your armor gives a chance to sidestep a melee hit entirely. Sprinting, sliding, or a recent air dash or wall jump counts as moving fast.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chancePerLevelByLevel` | `0.03, 0.05, 0.07` | Extra sidestep chance per Projectile Protection level at levels 1, 2 and 3. |
-| `xpByLevel` | `1, 2, 3` | Experience dropped per sidestep at levels 1, 2 and 3. |
+| `chancePerLevelByLevel` | `0.02, 0.03, 0.04` | Sidestep chance per Protection-family enchantment level on worn armor at levels 1, 2 and 3. |
+| `capByLevel` | `0.3, 0.4, 0.5` | Highest sidestep chance against mobs at levels 1, 2 and 3. |
+| `playerCapShare` | `0.5` | Share of the cap that holds against player attackers. |
+| `windowMillis` | `2000` | Milliseconds after an air dash or wall jump that still count as moving fast. |
+| `fallbackGlyphs` | `6` | Enchant glyph particles in the rune flash on plain clients. |
 
 ## Excavation {#excavation .pt-4 .pt-md-0}
 
@@ -603,52 +637,65 @@ Agility leading Excavation makes the **Earthen Runner**. [Swap lead to Excavatio
 
 [← Previous](/adapt/mutation-abilities/agility#enchanting "Runic Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#golemancy "Clockwork Runner")
 
-**Earthswim**
+### Earthswim
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Earthswim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/1-earthswim.fa0afed5aba7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Earthswim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/1-earthswim.964030246a72-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Rolling Loam**
+First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3. Requires [Landshaper](/adapt/upgrades/excavation#landshaper-upgraded-excavation-landshaper).
+
+Slide on natural soft ground with a shovel in your hotbar to dive into it and surface ahead along your look, hidden and untargetable for 15 ticks. Where you surface, Landshaper's slam erupts: creatures within 2.5 blocks are thrown up, hurt and slowed for 3 seconds. The path stops at any other block, a placed block, a claim or fluid, and each eruption wears your shovel by 4.
+
+How to use: Slide into dirt, sand or gravel.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `distanceByLevel` | `6, 9, 12` | Farthest the dive surfaces, in blocks, at levels 1, 2 and 3. |
+| `minDistance` | `2` | Shortest dive that still surfaces, in blocks. |
+| `hiddenTicks` | `15` | Ticks you stay invisible and untargetable after diving. |
+| `vetoRadius` | `24` | Range in which mobs lose their target while you are hidden, in blocks. |
+| `damageByLevel` | `3, 5, 7` | Damage the eruption deals at levels 1, 2 and 3. |
+| `slowTicks` | `60` | Ticks of Slowness II the eruption gives. |
+| `radius` | `2.5` | Radius of the eruption, in blocks. |
+| `lift` | `0.7` | Upward speed the eruption throws creatures with. |
+| `maxTargets` | `12` | Most creatures one eruption can hit. |
+| `shovelCost` | `4` | Shovel durability one eruption costs. |
+
+### Rolling Loam
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rolling Loam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/2-rolling-loam.8fc03be60b1e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rolling Loam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/2-rolling-loam.3e7a91cb0a6d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Sand Swimmer
+Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Sand Swimmer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/1-sand-swimmer.2be1c9cc142f-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Slide on natural soft ground with a shovel in your hotbar to roll a ridge of topsoil 3 blocks wide ahead of you for the length of the slide plus extra blocks. Creatures it meets are carried and set down at its end, taking damage that grows with the distance carried and Slowness II. Players are only pushed 1.5 blocks for half damage, and bosses are hurt, not carried. Each slide wears your shovel by 2.
 
-First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
-
-Start Slipstream's slide (sneak while sprinting to slide low along the ground) with a shovel anywhere in your hotbar to dig through soft ground such as dirt, sand, gravel, clay or snow. You clear a gap two blocks high as you slide, the drops go to your inventory, and each block costs the shovel one durability.
+How to use: Slide on dirt, sand or gravel with a shovel in your hotbar.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `4, 5, 6` | Blocks one slide digs at levels 1, 2 and 3. |
-| `aheadBlocks` | `0.8` | How far ahead of your feet the dig reaches, in blocks. |
-
-### Dune Runner
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Dune Runner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/2-dune-runner.1a589701abe2-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: while you sprint on soft ground such as sand, gravel, dirt, grass or mud, Slipstream's run (your sprint speed builds in steps up to a top speed) gets an extra boost, never past its top speed. Landing on soft ground while you sprint takes part of the fall damage off.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fasterByLevel` | `0.2, 0.35, 0.5` | How much faster the run builds on soft ground at levels 1, 2 and 3, as a share. |
-| `cushion` | `0.5` | Share of fall damage taken off a sprinting landing on soft ground. |
-| `sampleTicks` | `5` | Ticks between ground checks while you sprint. |
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `extraLengthByLevel` | `4, 6, 8` | Blocks the ridge runs on past the end of the slide at levels 1, 2 and 3. |
+| `baseDamageByLevel` | `3, 5, 7` | Damage a carried creature takes at levels 1, 2 and 3 before the carry bonus. |
+| `carryBonusPerBlock` | `0.5` | Damage added for each block a creature was carried. |
+| `carryBonusMax` | `4` | Most damage the carry can add. |
+| `slowTicksByLevel` | `40, 60, 80` | Ticks of Slowness II a set-down creature gets at levels 1, 2 and 3. |
+| `targetsByLevel` | `4, 6, 8` | Most creatures one slide can take at levels 1, 2 and 3. |
+| `playerShare` | `0.5` | Share of the base damage a player takes. |
+| `playerPush` | `0.45` | Horizontal speed a player is pushed with, about 1.5 blocks. |
+| `playerLift` | `0.1` | Upward speed a pushed player gets. |
+| `minSpeed` | `0.3` | Slowest speed the ridge rolls at, in blocks per tick. |
+| `maxSpeed` | `0.9` | Fastest speed the ridge rolls at, in blocks per tick. |
+| `pullSpeed` | `0.8` | Speed carried creatures are pulled to the crest with, in blocks per tick. |
+| `crestLift` | `0.6` | Height of the crest above the ground carried creatures ride at, in blocks. |
+| `maxTicks` | `160` | Ticks a ridge can roll at most. |
+| `cueEvery` | `2` | Ticks between the ridge's drawn steps. |
+| `shovelCost` | `2` | Shovel durability one slide costs. |
 
 ### Kicked Dirt
 
@@ -657,15 +704,16 @@ Passive: while you sprint on soft ground such as sand, gravel, dirt, grass or mu
 <video aria-label="Third-person demonstration of Kicked Dirt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-excavation/3-kicked-dirt.b5fd4c76090b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3. Requires [Clod Hurler](/adapt/20-skill-excavation#clod-hurler-excavation-clod-hurler).
 
-Jump right after a mob or player hits you in melee, standing on soft ground such as dirt, sand or gravel, and Untouchable's recovery jump (the push onward a jump after a hit gives) kicks a clod at the attacker. The clod deals a little damage and blinds it for a moment.
+A recovery jump off soft ground after a hit throws a clod at each creature that hit you in the last 3 seconds and stands within 10 blocks. Each clod deals Clod Hurler's damage for your best shovel and blinds mobs. Players take the damage but are not blinded.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blindTicksByLevel` | `20, 30, 40` | Ticks the attacker stays blind at levels 1, 2 and 3. |
-| `clodDamage` | `1` | Damage the clod deals. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `targetsByLevel` | `1, 2, 3` | Most recent attackers one jump answers at levels 1, 2 and 3. |
+| `blindTicksByLevel` | `40, 50, 60` | Ticks mobs stay blind at levels 1, 2 and 3. |
+| `attackWindowTicks` | `60` | Ticks an attack stays recent enough to be answered. |
 | `range` | `10` | Farthest the attacker can be for the clod to reach, in blocks. |
 
 ## Golemancy {#golemancy .pt-4 .pt-md-0}
@@ -674,79 +722,80 @@ Agility leading Golemancy makes the **Clockwork Runner**. [Swap lead to Golemanc
 
 [← Previous](/adapt/mutation-abilities/agility#excavation "Earthen Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#herbalism "Verdant Runner")
 
-**Iron Exchange**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Exchange" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/2-iron-exchange.d43479220487-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Iron Exchange" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/2-iron-exchange.d8b0f62bf939-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Rally Charge**
+### Rally Charge
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rally Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/1-rally-charge.c59e3c711cde-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rally Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/1-rally-charge.b92c32500c0f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Iron Stampede**
+First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+
+An air dash aimed at a creature marks it for 6 seconds. Every combat golem you own in range leaps onto it over gaps and walls and lands with a slam that throws nearby creatures up and stuns mobs for a second. Your golems hit the mark harder until it ends.
+
+How to use: Air dash at a creature within 10 degrees of your aim.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `24, 32, 48` | How far the dash can aim at a creature, and how far golems answer, at levels 1, 2 and 3, in blocks. |
+| `aimDegrees` | `10` | Widest angle between the dash and the creature that still marks it, in degrees. |
+| `markTicks` | `120` | How long the mark lasts, in ticks. |
+| `damageBonus` | `0.25` | Extra damage your golems deal to the mark, as a share. |
+| `slamRadius` | `2` | Radius of the landing slam, in blocks. |
+| `slamLift` | `0.6` | Upward speed the slam gives creatures, in blocks per tick. |
+| `stunTicks` | `20` | How long the slam stuns mobs, in ticks. |
+| `apexBlocks` | `3` | Height of a golem's leap above the higher end, in blocks. |
+| `landBlocks` | `2` | How far from the mark a golem lands, in blocks. |
+| `holdMillis` | `6000` | How long golems chase the mark when Grand Overseer refuses the call, in milliseconds. |
+
+### Iron Exchange
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Iron Exchange" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/2-iron-exchange.d43479220487-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Exchange" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/2-iron-exchange.d8b0f62bf939-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+
+A recovery jump after a hit swaps you with your nearest combat golem. The mobs that were after you turn on it, and it takes half damage for 4 seconds.
+
+How to use: Take a hit, then jump.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `16, 24, 32` | How far your combat golem can be at levels 1, 2 and 3, in blocks. |
+| `tauntRadius` | `8` | How far from your old spot mobs are turned on the golem, in blocks. |
+| `resist` | `0.5` | Share of damage the golem avoids after the swap. |
+| `resistTicks` | `80` | How long the golem takes less damage, in ticks. |
+
+### Iron Stampede
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Iron Stampede" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/3-iron-stampede.5c75828a1800-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Iron Stampede" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/3-iron-stampede.a8e4d97f43a4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Iron Springboard
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Springboard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/1-iron-springboard.5f110dfb12b6-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
-
-Sprint into one of your golems to vault off it, up and forward the way you look. A Skyrunner wall jump (release sneak while clinging to a wall in the air) made within a few blocks of one of your golems also launches you higher.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `upBlocksByLevel` | `2, 3, 3` | Height of the vault at levels 1, 2 and 3, in blocks. |
-| `forwardBlocksByLevel` | `4, 5, 6` | Reach of the vault at levels 1, 2 and 3, in blocks. |
-| `releaseByLevel` | `1.3, 1.6, 2` | Wall jump launch beside a golem against a plain one at levels 1, 2 and 3. |
-| `forwardSpeedPerBlock` | `0.1` | Forward speed per block of reach, in blocks per tick. |
-| `touchBlocks` | `1.6` | How close the golem must be to vault off, in blocks. |
-| `braceBlocks` | `2.5` | How close a golem must be to brace a wall jump, in blocks. |
-
-### Fall Back
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Fall Back" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/2-fall-back.06b4d666f4d3-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
-
-Jump right after a mob or player hits you, and Untouchable's recovery jump (the push onward that jump gives) carries you toward your nearest golem with the Guardian role core instead. That golem then attacks whoever last hit you in melee.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `golemBlocksByLevel` | `12, 16, 20` | Farthest a Guardian golem can be at levels 1, 2 and 3, in blocks. |
-| `minSpeed` | `0.6` | Least speed of the jump toward the golem, in blocks per tick. |
-
-### Golem Catch
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-golemancy/3-golem-catch.666b17b53855-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Third slot. No cooldown.
 
-Passive: land on top of one of your golems, or right where it stands, and you take no fall damage. The golem takes a small share of that damage instead, and falls from higher than a set height are not caught.
+While you sprint, the combat golems following you run at your speed beside you and strike every hostile creature they pass, knocking it aside. Each golem strikes a creature once every 3 seconds, and the charge ends 2 seconds after you stop.
+
+How to use: Sprint with combat golems set to follow you.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `maxFallByLevel` | `10, 20, 30` | Longest fall a golem catches at levels 1, 2 and 3, in blocks. |
-| `golemShareByLevel` | `0.3, 0.2, 0.1` | Share of the fall damage the golem takes at levels 1, 2 and 3. |
-| `catchBlocks` | `3` | How far above the golem's head you can be and still be caught, in blocks. |
+| `golemsByLevel` | `4, 6, 8` | Most golems that run with you at levels 1, 2 and 3. |
+| `damageBonusByLevel` | `0.2, 0.35, 0.5` | Extra damage of each strike over the golem's own attack at levels 1, 2 and 3, as a share. |
+| `rangeBlocks` | `24` | How far from you a following golem can be and still run with you, in blocks. |
+| `strikeBlocks` | `3` | How close a creature must come to an escorting golem to be struck, in blocks. |
+| `strikeTicks` | `60` | Ticks before the same golem strikes the same creature again. |
+| `graceTicks` | `40` | Ticks the escort keeps running after you stop sprinting. |
+| `knockback` | `0.8` | Sideways speed of the knock aside, in blocks per tick. |
+| `knockLift` | `0.3` | Upward speed of the knock aside, in blocks per tick. |
+| `runnerBlocksPerSpeed` | `43.17` | Blocks per second a player covers for each point of movement speed. |
+| `mobBlocksPerSpeed` | `20` | Blocks per second a mob covers for each point of movement speed. |
 
 ## Herbalism {#herbalism .pt-4 .pt-md-0}
 
@@ -754,88 +803,90 @@ Agility leading Herbalism makes the **Verdant Runner**. [Swap lead to Herbalism]
 
 [← Previous](/adapt/mutation-abilities/agility#golemancy "Clockwork Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#hunter "Feral Runner")
 
-**Swarm Wake**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Swarm Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/3-swarm-wake.e74675d4f381-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Swarm Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/3-swarm-wake.0c6c5f56ae42-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Bramble Dash**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bramble Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/2-bramble-dash.84bd846b2e8f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bramble Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/2-bramble-dash.63f6aeed28ca-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Grazing Stride**
+### Grazing Stride
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grazing Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/1-grazing-stride.2e03489c011f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Grazing Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/1-grazing-stride.d312d558d932-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Running Harvest
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Running Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/1-running-harvest.668653720702-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 First slot. No cooldown.
 
-Sprint through ripe crops with a hoe in either hand. Running Harvest sets aside one seed or piece of produce from each plant to replant it if possible. You keep the rest. If a plant drops four carrots, one goes back into the ground and three go into your inventory. Stop sprinting to reset the harvest limit.
+Sprinting through wild grass, flowers and leaves feeds you a little with each plant you brush.
+
+How to use: Sprint through wild plants.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `widthByLevel` | `1, 1, 3` | Width of the harvested path at levels 1, 2 and 3, in blocks. |
-| `cropsByLevel` | `8, 16, 24` | Crops one sprint reaps at levels 1, 2 and 3. |
+| `foodPerPlant` | `0.5` | Hunger points one brushed plant restores. |
+| `saturationPerPlant` | `0.5` | Saturation one brushed plant restores. |
+| `capPerSecondByLevel` | `1, 1.5, 2` | Most hunger points restored in one second at levels 1, 2 and 3. |
+| `rememberMillis` | `60000` | Milliseconds before the same plant can feed you again. |
+| `rememberedPlants` | `512` | Most plants remembered per player. |
+| `blocksPerMove` | `6` | Most blocks checked on one move. |
+| `brushReach` | `0.2` | How far past your body a plant still counts as brushed, in blocks. |
+| `plantsPerChew` | `3` | Plants eaten between chewing sounds. |
+| `shinHeight` | `0.35` | Height above your feet the pollen shows, in blocks. |
 
-### Haystack Roll
+### Bramble Dash
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Haystack Roll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/2-haystack-roll.31e049589eee-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bramble Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/2-bramble-dash.84bd846b2e8f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bramble Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/2-bramble-dash.63f6aeed28ca-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-Passive: when you land on grass, farmland, hay bales, moss or crops, Untouchable's roll (a fall up to a set height ends in a roll that cancels its damage) also covers falls from higher up. Farmland you land on from a fall is not trampled.
+Dash or slide through a pack and the brambles follow you: everything you pass is caught in thorns.
+
+How to use: Air dash or slide past creatures.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `longerByLevel` | `0.25, 0.4, 0.6` | How much longer a fall Untouchable rolls on soft plant ground at levels 1, 2 and 3, as a share. |
-| `trampleGuardTicks` | `10` | Ticks after a landing that farmland is kept from trampling. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `targetsByLevel` | `4, 6, 8` | Most creatures one dash or slide roots at levels 1, 2 and 3. |
+| `rootTicksByLevel` | `20, 30, 40` | Ticks a creature stays rooted at levels 1, 2 and 3. |
+| `thornDamage` | `1` | Thorn damage a rooted creature takes each prick. |
+| `thornPeriodTicks` | `10` | Ticks between thorn pricks. |
+| `reach` | `1.5` | How close to your path a creature must be, in blocks. |
+| `dashSweepTicks` | `12` | Ticks after an air dash that creatures along the path are caught. |
+| `slideSweepTicks` | `30` | Most ticks of a slide that creatures along the path are caught. |
+| `playerSlowTicks` | `20` | Ticks of slowness a player beside your path gets. |
+| `playerSlowAmplifier` | `1` | Amplifier of that slowness; 1 is Slowness II. |
+| `vineRiseTicks` | `3` | Ticks the plain-view brambles take to grow and to sink. |
+| `vineHeight` | `0.8` | Height the plain-view brambles grow to, in blocks. |
 
-### Well Fed Stride
+### Swarm Wake
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Well Fed Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/3-well-fed-stride.3773a493173e-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Swarm Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/3-swarm-wake.e74675d4f381-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Swarm Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-herbalism/3-swarm-wake.0c6c5f56ae42-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream).
 
-Passive: while your food bar is full and you sprint, each step of Slipstream's run (your sprint speed builds in steps up to a top speed) gives you extra speed on top. It never takes you past top speed, so it helps most early in a run.
+While running, creatures you hit or that hit you are chased by a few bees.
+
+How to use: Hit or get hit while running near top speed.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fasterByLevel` | `0.2, 0.3, 0.4` | How much faster the run builds while fed at levels 1, 2 and 3, as a share. |
-| `fullFood` | `20` | Food level that counts as full. |
-| `sampleTicks` | `5` | Ticks between checks while you sprint. |
+| `beesByLevel` | `2, 3, 4` | Bees that answer at levels 1, 2 and 3. |
+| `swarmTicks` | `160` | Ticks the bees chase the target before they fly off. |
+| `stingsPerBee` | `2` | Stings each bee lands before it calms down. |
+| `perTargetMillis` | `10000` | Milliseconds before the same creature can call another swarm. |
+| `runShare` | `0.6` | Share of Slipstream's top speed you must be running at, from 0 to 1. |
+| `plantReach` | `4` | How far from you a plant can raise bees, in blocks. |
+| `wildReach` | `12` | How far from you wild bees answer, in blocks. |
+| `plainMotes` | `6` | Pollen motes in the plain-view stream. |
 
 ## Hunter {#hunter .pt-4 .pt-md-0}
 
 Agility leading Hunter makes the **Feral Runner**. [Swap lead to Hunter](/adapt/mutation-abilities/hunter#agility)
 
 [← Previous](/adapt/mutation-abilities/agility#herbalism "Verdant Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#kinetics "Kinetic Runner")
-
-**Next Quarry**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Next Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/3-next-quarry.7cdb8cbff578-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Next Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/3-next-quarry.aec19c755a2a-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Run It Down
 
@@ -846,16 +897,28 @@ Agility leading Hunter makes the **Feral Runner**. [Swap lead to Hunter](/adapt/
 
 First slot. No cooldown.
 
-Passive: after you hit a mob in melee, sprint toward it while it is still hurt and Slipstream's run (your sprint speed builds in steps up to a top speed) jumps to top speed for a while. Air dashes aimed at that mob (left-click the air while airborne) give their mid-air charge back.
+The last creature you hit is your quarry for 15 seconds. Sprinting at it holds your run at top speed, air dashes aimed near it bend onto it, and a dash that ends in a hit gives its charge back. Your Apex Predator stacks on it do not decay while you are within 24 blocks.
+
+How to use: Hit a creature, then sprint or air dash at it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdTicksByLevel` | `60, 100, 160` | Ticks top speed is held on a trail at levels 1, 2 and 3. |
-| `rearmsByLevel` | `1, 1, 2` | Dashes at the quarry given back per trail at levels 1, 2 and 3. |
-| `trailTicks` | `200` | Ticks after your hit a trail stays fresh. |
-| `trailBlocks` | `24` | Farthest the quarry can be, in blocks. |
-| `aimCos` | `0.7` | Cosine of the widest angle between your look and the quarry. |
+| `markMillis` | `15000` | Milliseconds a creature stays your quarry after you last hit it. |
+| `bendDegrees` | `30` | Widest angle in degrees between your look and a creature quarry for an air dash to bend onto it. |
+| `playerBendDegrees` | `8` | Most a dash bends toward a player quarry, in degrees, and the widest aim that bends at all. |
+| `refundsPerAirtimeByLevel` | `1, 2, 2` | Dashes that end in a hit and give their charge back per airtime at levels 1, 2 and 3. |
+| `rampHoldMillisByLevel` | `6000, 9000, 12000` | Milliseconds your damage ramp on the quarry holds without a hit while you are near, at levels 1, 2 and 3. |
+| `playerHoldShare` | `0.5` | Share of the ramp hold you get against a player quarry. |
+| `followBlocks` | `24` | Distance in blocks within which the chase, the dash bend and the ramp hold work. |
+| `dropBlocks` | `64` | Distance in blocks past which the mark is dropped. |
+| `chaseDegrees` | `45` | Widest angle in degrees between your sprint and the quarry that counts as chasing it. |
+| `chaseHoldMillis` | `400` | Milliseconds each follow step holds top speed. |
+| `holdPulseMillis` | `400` | Milliseconds each follow step holds the damage ramp. |
+| `homingTicks` | `10` | Ticks a bent dash keeps turning. |
+| `turnRadiansPerTick` | `0.35` | Most a dash turns toward a creature quarry each tick, in radians. |
+| `meleeReach` | `2.5` | Distance in blocks from a creature quarry at which the bend ends, within melee reach. |
+| `refundWindowTicks` | `30` | Ticks after a dash in which a hit on the quarry gives the charge back. |
 
 ### Sliding Tackle
 
@@ -866,55 +929,47 @@ Passive: after you hit a mob in melee, sprint toward it while it is still hurt a
 
 Second slot. Cooldown: 8 s.
 
-Passive: the first mob you slide into during Slipstream's slide (sneak while sprinting to slide low along the ground) is rooted (stopped in place) for a moment. Your next melee hit on that mob deals bonus damage. Players and your pets are never swept.
+A slide into a creature pins it. A mob is rooted and takes Apex Predator stacks from you at once. A player is only slowed and takes one stack.
+
+How to use: Slide into a creature.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `8000, 8000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdTicksByLevel` | `20, 30, 40` | Ticks the mob is held at levels 1, 2 and 3. |
-| `holdAmplifier` | `6` | Slowness amplifier that holds the mob. |
-| `focusStacks` | `2` | Predator Focus stacks the first hit starts with. |
-| `damagePerStack` | `1` | Bonus damage per stack on that hit. |
-| `sweepTicks` | `30` | Ticks of the slide that can sweep. |
-| `reach` | `1.4` | How close a mob must come to be swept, in blocks. |
+| `rootTicksByLevel` | `30, 40, 50` | Ticks a mob is rooted at levels 1, 2 and 3. |
+| `rootAmplifier` | `6` | Slowness amplifier that roots a mob; 6 is Slowness VII. |
+| `stacksByLevel` | `2, 3, 4` | Apex Predator stacks a mob starts with at levels 1, 2 and 3, up to the ramp's cap. |
+| `playerSlowTicks` | `20` | Ticks a player is slowed. |
+| `playerSlowAmplifier` | `1` | Slowness amplifier on a player; 1 is Slowness II. |
+| `playerStacks` | `1` | Apex Predator stacks a player starts with. |
+| `sweepTicks` | `30` | Ticks of the slide that can pin. |
+| `reach` | `1.4` | How close a creature must come to be pinned, in blocks. |
 
-### Quarry Pounce
+### Next Quarry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quarry Pounce" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/3-quarry-pounce.15597db4c549-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Next Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/3-next-quarry.7cdb8cbff578-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Next Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-hunter/3-next-quarry.aec19c755a2a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 6 s.
+Third slot. No cooldown.
 
-Passive: after you hit a mob in melee, land a sprint jump right beside it within a few seconds to pounce. Your next melee hit on that mob deals bonus damage.
+Each natural kill refills your air charges and your slide, puts your run at top speed for a few seconds and marks the nearest hostile creature within 16 blocks as your quarry.
+
+How to use: Kill a creature.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `6000, 6000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stacksByLevel` | `2, 3, 4` | Predator Focus stacks the pounce gives at levels 1, 2 and 3. |
-| `damagePerStack` | `1` | Bonus damage per stack. |
-| `memoryTicks` | `100` | Ticks a hit mob stays your quarry. |
-| `landingBlocks` | `2` | Farthest from the quarry you can land, in blocks. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `topSpeedMillisByLevel` | `3000, 4000, 5000` | Milliseconds top speed is held after a kill at levels 1, 2 and 3. |
+| `markRange` | `16` | Farthest hostile creature a kill marks as the next quarry, in blocks. |
+| `cueTicks` | `16` | Ticks the horn cue stays on the hunter. |
 
 ## Kinetics {#kinetics .pt-4 .pt-md-0}
 
 Agility leading Kinetics makes the **Kinetic Runner**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#agility)
 
 [← Previous](/adapt/mutation-abilities/agility#hunter "Feral Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#nether "Infernal Runner")
-
-**Hopscotch**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Hopscotch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/2-hopscotch.3c7d42be4e96-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hopscotch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/2-hopscotch.d420da656f2d-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Homing Comet**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Homing Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/3-homing-comet.d32f9b31bc5a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Homing Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/3-homing-comet.bfcb323006c5-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Sideways Smash
 
@@ -925,7 +980,9 @@ Agility leading Kinetics makes the **Kinetic Runner**. [Swap lead to Kinetics](/
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-Hold a mace and left-click the air while airborne to make a Skyrunner air dash (one mid-air charge): the first mob you dash into takes a mace smash as if you had fallen a set height. Its armor drops for a few seconds, and the mobs around it are thrown back. Players are never hit.
+An air dash that ends in a creature while you hold a mace lands as a mace smash from a set height. It throws the crowd around the target and cracks its armor.
+
+How to use: Air dash into a creature with a mace.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -939,39 +996,58 @@ Hold a mace and left-click the air while airborne to make a Skyrunner air dash (
 | `armorCracked` | `4` | Armor taken off the target for a while. |
 | `crackTicks` | `100` | Ticks the target's armor stays cracked. |
 
-### Slick Slide
+### Hopscotch
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Slick Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/2-slick-slide.b873810d2881-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hopscotch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/2-hopscotch.3c7d42be4e96-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hopscotch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/2-hopscotch.d420da656f2d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: Slipstream's slide (sneak while sprinting to slide low along the ground) keeps most of its starting speed the whole way instead of slowing down, and it carries on past its normal end.
+Air dash into a mob and bounce off it like a wall: it is blasted back and you spring up with a dash refilled, ready for the next one.
+
+How to use: Air dash into a creature.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lengthByLevel` | `1.5, 2, 2.5` | Slide length against a plain slide at levels 1, 2 and 3. |
-| `keepPerTick` | `0.8` | Share of the slide's starting speed kept under you while it runs. |
-| `maxTicks` | `120` | Ticks a slide is followed at most. |
+| `damageByLevel` | `4, 6, 8` | Damage the creature takes at levels 1, 2 and 3. |
+| `knockBlocksByLevel` | `4, 6, 8` | Blocks the creature is thrown at levels 1, 2 and 3. |
+| `bouncesByLevel` | `3, 4, 5` | Bounces one airtime allows at levels 1, 2 and 3. |
+| `playerShare` | `0.5` | Share of the damage another player takes. |
+| `playerKnockBlocks` | `2` | Blocks another player is thrown. |
+| `reboundBlocks` | `3` | Blocks you spring back from the creature. |
+| `reboundLift` | `0.5` | Upward speed of your rebound, in blocks per tick. |
+| `targetLift` | `0.3` | Upward speed given to the creature, in blocks per tick. |
+| `speedPerBlock` | `0.12` | Horizontal speed per block of throw, in blocks per tick. |
+| `sweepTicks` | `10` | Ticks after the dash a creature can still be hit. |
+| `reach` | `1.4` | How close a creature must come to be bounced off, in blocks. |
 
-### Dive Roll
+### Homing Comet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dive Roll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/3-dive-roll.0f5fde560244-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Homing Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/3-homing-comet.d32f9b31bc5a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Homing Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-kinetics/3-homing-comet.bfcb323006c5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+Third slot. No cooldown. Requires [Comet](/adapt/upgrades/kinetics#comet-upgraded-kinetics-comet).
 
-Passive: when Untouchable's roll saves you from a fall (a fall up to a set height ends in a roll that cancels its damage) while you hold a mace, you get Resistance and resist knockback for a few seconds. Short falls of a few blocks do not count.
+A Comet dive locks onto the nearest creature below and steers your fall onto it.
+
+How to use: Sneak while falling with a mace.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `braceTicksByLevel` | `40, 60, 80` | Ticks the brace lasts at levels 1, 2 and 3. |
-| `diveBlocks` | `4` | Least fall, in blocks, that counts as a dive. |
-| `knockbackResistance` | `0.6` | Knockback resistance while braced, from 0 to 1. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `coneByLevel` | `3, 5, 7` | Blocks sideways the cone reaches per 10 blocks of drop at levels 1, 2 and 3. |
+| `playerCone` | `2` | Blocks sideways the cone reaches around a player target, whatever the drop. |
+| `maxSteerPerTick` | `0.25` | Most horizontal speed the steering adds each tick, in blocks per tick. |
+| `playerWarnTicks` | `10` | Ticks before impact that a locked player is warned. |
+| `dropUnit` | `10` | Blocks of drop the cone is measured per, the drop that gives the full cone width. |
+| `searchDrop` | `40` | Deepest drop below you a creature is looked for, in blocks. |
+| `minDrop` | `1` | Least drop below you for a creature to be locked, in blocks. |
+| `settleBlocks` | `0.05` | Sideways distance under which the steering stops, in blocks. |
 
 ## Nether {#nether .pt-4 .pt-md-0}
 
@@ -979,85 +1055,77 @@ Agility leading Nether makes the **Infernal Runner**. [Swap lead to Nether](/ada
 
 [← Previous](/adapt/mutation-abilities/agility#kinetics "Kinetic Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#pickaxes "Deep Runner")
 
-**Blast Off**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Blast Off" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/3-blast-off.16e39db85b4d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blast Off" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/3-blast-off.69738fec03b8-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Hellbounce**
+### Hellbounce
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hellbounce" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/1-hellbounce.d559d4f29ba4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hellbounce" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/1-hellbounce.530cb097ba32-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Ember Wake**
+First slot. No cooldown. Requires [Untouchable](/adapt/upgrades/agility#untouchable-upgraded-agility-untouchable).
+
+Fireballs, wither skulls and burning arrows you sidestep fly back at their shooter, hotter, and set it burning. In the Nether you sidestep them even while walking. Bosses are sidestepped but never answered, and a player's shot comes back at its own damage only while you sprint.
+
+How to use: Sidestep a fire shot with Untouchable.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `damageMultiplierByLevel` | `1.5, 2, 2.5` | Damage a returned shot deals to a mob, as a multiple of its own, at levels 1, 2 and 3. |
+| `playerMultiplier` | `1` | Damage a returned shot deals to a player, as a multiple of its own. |
+| `returnTicks` | `200` | Ticks a returned shot can still set its target burning. |
+| `plainFlames` | `6` | Flame specks in the sidestep burst on plain clients. |
+
+### Ember Wake
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ember Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/2-ember-wake.5c7c73b28f50-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ember Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/2-ember-wake.1ad8ab6ab44c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Ember Skim
+Second slot. No cooldown. Requires [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Ember Skim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/1-ember-skim.71fc3ddd7223-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Sprinting fast leaves a short burning wake that sets creatures stepping in it on fire. Each creature is caught once every 2 seconds, fire-immune creatures ignore it, and no fire blocks are placed.
 
-First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
-
-Passive: Slipstream's slide (sneak while sprinting to slide low along the ground) skims across lava for a short stretch without burning you. If you fall toward lava soon after a Skyrunner air dash (left-click the air while airborne), you are thrown to the nearest solid edge.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `skimBlocksByLevel` | `4, 6, 8` | Blocks of lava one slide can skim at levels 1, 2 and 3. |
-| `edgeBlocksByLevel` | `3, 4, 5` | Farthest edge a dash looks for at levels 1, 2 and 3, in blocks. |
-| `skimLift` | `0.06` | Upward push each tick while skimming, in blocks per tick. |
-| `maxSkimTicks` | `60` | Ticks a skim lasts at most. |
-| `dashWatchTicks` | `30` | Ticks after a dash a fall into lava is watched for. |
-| `lavaDepth` | `3` | Blocks below you checked for lava. |
-| `maxCarrySpeed` | `0.9` | Fastest carry toward the edge, in blocks per tick. |
-| `carryLift` | `0.35` | Upward push of the carry, in blocks per tick. |
-
-### Gap Vault
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Gap Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/2-gap-vault.1a983360f72c-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: sprint straight at a strip of lava or fire with solid ground just past it, and you leap over it on your own, the way Vault carries you over fences. Strips wider than the limit are not jumped.
+How to use: Sprint at 60 percent or more of Slipstream's top speed.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `gapBlocksByLevel` | `2, 3, 4` | Widest gap of lava or fire cleared at levels 1, 2 and 3, in blocks. |
-| `forwardBase` | `0.35` | Forward speed of the vault before the gap is added, in blocks per tick. |
-| `forwardPerBlock` | `0.12` | Forward speed added per block of gap, in blocks per tick. |
-| `liftBase` | `0.42` | Upward speed of the vault before the gap is added, in blocks per tick. |
-| `liftPerBlock` | `0.04` | Upward speed added per block of gap, in blocks per tick. |
-| `debounceTicks` | `10` | Least ticks between two vaults. |
+| `lifeTicksByLevel` | `40, 60, 80` | Ticks each stretch of the wake burns at levels 1, 2 and 3. |
+| `damageByLevel` | `2, 3, 4` | Fire damage a creature takes stepping into the wake at levels 1, 2 and 3. |
+| `runShare` | `0.6` | Share of Slipstream's top speed you must be running at, from 0 to 1. |
+| `maxPoints` | `40` | Most live points in one runner's wake. |
+| `spacing` | `0.6` | Blocks between two points of the wake. |
+| `touchRadius` | `0.8` | How close to a point a creature must stand to be caught, in blocks. |
+| `touchHeight` | `1` | How far above or below a point a creature is still caught, in blocks. |
+| `pulseTicks` | `5` | Ticks between checks of the wake. |
+| `perTargetTicks` | `40` | Ticks before the same creature can be caught again. |
+| `cueEvery` | `2` | Points laid between two drawn patches of the wake. |
+| `plainFlames` | `2` | Flame specks per patch on plain clients. |
 
-### Blast Rider
+### Blast Off
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Blast Rider" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/3-blast-rider.b2319d60b430-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blast Off" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/3-blast-off.16e39db85b4d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blast Off" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-nether/3-blast-off.69738fec03b8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3. Requires [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
 
-Passive: when an explosion hurts you, leaving the ground right after, by jumping or by being thrown, speeds you up so you ride the blast farther. You take no fall damage from that landing.
+A high jump from the ground blasts creatures around you away and sets them on fire as you rocket upward. No blocks break and your own blast does not hurt you.
+
+How to use: Hold sneak on the ground and jump.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `throwByLevel` | `1.4, 1.7, 2` | How much the jump multiplies the throw at levels 1, 2 and 3. |
-| `windowTicks` | `15` | Ticks after the blast a jump still rides it. |
-| `jumpVelocity` | `0.2` | Least upward speed leaving the ground that counts as a jump, in blocks per tick. |
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `3, 4, 5` | Blocks from the take-off the blast reaches at levels 1, 2 and 3. |
+| `damageByLevel` | `4, 6, 8` | Damage each creature in the blast takes at levels 1, 2 and 3. |
+| `heightScale` | `1.5` | How much higher the blasting jump goes, as a multiple of the high jump. |
+| `knockback` | `1.1` | Sideways throw given to each creature, in blocks per tick. |
+| `knockbackLift` | `0.45` | Upward throw given to each creature, in blocks per tick. |
+| `plainRingFlames` | `12` | Flames in the take-off ring on plain clients. |
 
 ## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
@@ -1065,76 +1133,67 @@ Agility leading Pickaxes makes the **Deep Runner**. [Swap lead to Pickaxes](/ada
 
 [← Previous](/adapt/mutation-abilities/agility#nether "Infernal Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#ranged "Far-Sighted Runner")
 
-**Tunnel Runner**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Tunnel Runner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/3-tunnel-runner.d65f8302c1cb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tunnel Runner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/3-tunnel-runner.e344408a2ee9-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Bore Dash**
+### Bore Dash
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bore Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/1-bore-dash.2618d1454ae8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Ice Axe**
+First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
+
+An air dash with a pickaxe in your main hand into stone, deepslate or ore bores a tunnel along the dash, 1x2, 2x2 or 3x3 and 4, 6 or 8 blocks long at levels 1, 2 and 3. Each block breaks as your pickaxe would break it, with Fortune, Silk Touch and smelting, and wears it by 1. Drops go to your inventory and what does not fit lands at the tunnel's end. Bored blocks pay no Pickaxe XP and roll no Eternal Pick repairs. Placed blocks stay standing, obsidian needs a diamond or netherite pickaxe, and once per airtime.
+
+How to use: Air dash into rock with a pickaxe.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `faceByLevel` | `1, 2, 3` | Tunnel width at levels 1, 2 and 3: 1 is 1x2, 2 is 2x2, 3 is 3x3. |
+| `depthByLevel` | `4, 6, 8` | Tunnel length in blocks at levels 1, 2 and 3. |
+| `maxHardness` | `4.5` | Hardest block a bore breaks; deepslate is 3, deepslate ores 4.5, obsidian needs diamond or netherite. |
+| `reachBlocks` | `3` | How far ahead of the dasher rock must start for the dash to bore, in blocks. |
+| `layersPerTick` | `2` | Tunnel layers broken each tick. |
+| `durabilityPerBlock` | `1` | Pickaxe durability each bored block costs. |
+
+### Ice Axe
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ice Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/2-ice-axe.9bf3e8c33f78-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ice Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/2-ice-axe.23b29ca23a66-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Breaching Dash
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Breaching Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/1-breaching-dash.614fae30c6be-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Air dash (left-click the air while airborne, for one mid-air charge) with a pickaxe in your main hand to smash through the rock in your path without losing speed. Each block drops as if mined with that pickaxe and costs it one durability, and the hardest blocks, such as obsidian, stop the dash.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `1, 2, 3` | Blocks one dash breaks at levels 1, 2 and 3. |
-| `maxHardness` | `3` | Hardest block a dash breaks; stone is 1.5, obsidian 50. |
-| `aheadBlocks` | `0.9` | How far ahead of you the dash breaks, in blocks. |
-| `sweepTicks` | `10` | Ticks after the dash it still breaks blocks. |
-
-### Pick Brake
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Pick Brake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/2-pick-brake.413384724669-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Second slot. No cooldown.
 
-Sneak while falling next to stone or other rock a pickaxe can mine, with a pickaxe in your main hand, to drag it down the wall. Your fall slows to a slide and its fall damage shrinks, and each block you scrape down costs the pickaxe one durability.
+Latched on a natural stone, deepslate or ore wall with a pickaxe in hand, the latch never slips and spends no air charge. Look up to climb, look down to slide, look level to hang. Placed blocks and claimed walls never hold you, and every 4 blocks wear the pickaxe by 1.
+
+How to use: Hold sneak on a natural stone wall with a pickaxe.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fallShareByLevel` | `0.6, 0.5, 0.4` | Share of the fall speed kept while braking at levels 1, 2 and 3. |
-| `minFallSpeed` | `0.2` | Least downward speed that starts the brake, in blocks per tick. |
+| `climbSpeedByLevel` | `0.25, 0.3, 0.35` | Climb speed in blocks per tick at levels 1, 2 and 3. |
+| `slideSpeed` | `0.25` | Slide speed in blocks per tick when looking down. |
+| `lookBand` | `20` | Degrees of pitch around level inside which you hold still. |
+| `blocksPerDurability` | `4` | Blocks climbed or slid for one point of pickaxe durability. |
 
-### Quarry Legs
+### Tunnel Runner
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Quarry Legs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/3-quarry-legs.d40026ec7cdc-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tunnel Runner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/3-tunnel-runner.d65f8302c1cb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tunnel Runner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-pickaxe/3-tunnel-runner.e344408a2ee9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Start sprinting within a few seconds of breaking stone or a harder block with a pickaxe to gain Resistance for a while. Each mined block sets up one sprint, so mine again before your next getaway.
+Each natural block you break with a pickaxe holds Slipstream's run for 3 seconds as if you still sprinted, so stopping to mine no longer resets it. While held, your block break speed rises by 50, 75 or 100 percent of your current run bonus at levels 1, 2 and 3. Placed blocks, veins and Earthshaker's extra blocks do not refresh it.
+
+How to use: Mine natural stone, deepslate or ore with a pickaxe.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdTicksByLevel` | `80, 120, 160` | Ticks of Resistance the sprint keeps at levels 1, 2 and 3. |
-| `graceTicks` | `60` | Ticks after the last break a sprint still counts. |
-| `stoneHardness` | `1.5` | Least block hardness that counts as stone. |
+| `breakShareByLevel` | `0.5, 0.75, 1` | Share of your run bonus added to block break speed at levels 1, 2 and 3. |
+| `holdMillis` | `3000` | How long each natural block holds the run and the dig speed, in milliseconds. |
 
 ## Ranged {#ranged .pt-4 .pt-md-0}
 
@@ -1142,55 +1201,51 @@ Agility leading Ranged makes the **Far-Sighted Runner**. [Swap lead to Ranged](/
 
 [← Previous](/adapt/mutation-abilities/agility#pickaxes "Deep Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#rift "Rifted Runner")
 
-**Hang Shot**
+### Hang Shot
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hang Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/1-hang-shot.8a1c713114be-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hang Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/1-hang-shot.c19129ab1664-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Run and Gun**
+First slot. No cooldown.
+
+Drawing a bow or crossbow in midair holds you in place while you aim, and shots from the hang fly true with no spread. Latching a wall or wall jumping refills the hang. A hit, letting go or the hang running out drops you with no fall damage built up.
+
+How to use: Draw a bow in midair.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `hangMillisByLevel` | `1500, 2500, 3500` | Hang time per airtime at levels 1, 2 and 3, in milliseconds. |
+| `maxFall` | `0.01` | Fastest fall while hanging, in blocks per tick. |
+| `serverGravityShare` | `0` | Share of normal gravity on the server hang, for clients without the kernel. |
+| `serverPushTicks` | `2` | Ticks between server velocity updates for clients without the kernel. |
+| `drawGraceTicks` | `3` | Ticks after the draw starts before the server checks that the bow is still drawn. |
+| `plainPuffTicks` | `6` | Ticks between feather puffs players without the Adapt client see while hanging. |
+| `launchers` | `"minecraft:bow", "minecraft:crossbow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+
+### Run and Gun
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Run and Gun" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/2-run-and-gun.ab5c0651eb41-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Run and Gun" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/2-run-and-gun.52db131b5b76-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Arrow Pitons
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Arrow Pitons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/1-arrow-pitons.50602de6b2eb-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Hold sneak in midair near one of your arrows stuck in a block to hang from it. Release sneak to jump. Each hold lasts a few seconds, and you can only grab so many pitons before you land. From level 2 you recover the arrow if you could pick it up.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `pitonsByLevel` | `1, 2, 3` | Piton latches per airtime at levels 1, 2 and 3. |
-| `returnFromLevel` | `2` | Level from which a latch pulls the arrow back to you. |
-| `reach` | `2` | How close a stuck arrow must be to latch, in blocks. |
-| `holdTicks` | `40` | Ticks you can hang from one piton. |
-| `jumpVelocity` | `0.75` | Upward speed of the jump off a piton, in blocks per tick. |
-
-### Sliding Draw
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Sliding Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/2-sliding-draw.9736409115fc-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Second slot. No cooldown.
 
-Draw a bow during Slipstream's slide (sneak while sprinting to slide low along the ground) and the slide keeps most of its starting speed while you hold the draw, carrying on a moment past its normal end. Shooting the arrow ends it, and crossbows do not count.
+Drawing a bow or crossbow while sprinting, or within half a second of sprinting, keeps most of your run speed and your sprint, and Slipstream's run keeps its pace through the draw. On servers older than 26.x without the Adapt client, only the run's pace is kept.
+
+How to use: Draw a bow while sprinting.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraTicksByLevel` | `10, 15, 20` | Ticks the slide carries on past its end while drawing, at levels 1, 2 and 3. |
-| `keepShare` | `0.8` | Share of the slide's starting speed kept while drawing. |
-| `maxTicks` | `120` | Ticks a slide is followed at most. |
+| `speedShareByLevel` | `0.6, 0.8, 1` | Share of your run speed kept while drawing at levels 1, 2 and 3. |
+| `sprintGraceMillis` | `500` | How long after a sprint ends a draw still counts as at a run, in milliseconds. |
+| `drawHoldMillis` | `750` | How long each check of a draw at speed keeps Slipstream's ramp, in milliseconds. |
+| `plainPuffTicks` | `10` | Ticks between the wind puffs players without the Adapt client see while drawing at speed. |
+| `launchers` | `"minecraft:bow", "minecraft:crossbow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
 
 ### Return Fire
 
@@ -1199,37 +1254,28 @@ Draw a bow during Slipstream's slide (sneak while sprinting to slide low along t
 <video aria-label="Third-person demonstration of Return Fire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-ranged/3-return-fire.82e18427bd46-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Untouchable](/adapt/upgrades/agility#untouchable-upgraded-agility-untouchable).
 
-Passive: when Untouchable makes a projectile miss you while you sprint, its shooter is marked for a few seconds. The next arrow you fire from a bow or crossbow in that time curves after the marked shooter on its own, wherever you aim.
+When you sidestep a shot, its shooter is outlined and your next shot locks onto it with no aim needed, hits harder and pierces one more creature. Player shooters are not outlined through walls.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `markTicksByLevel` | `80, 120, 160` | Ticks the mark lasts at levels 1, 2 and 3. |
-| `seekTicks` | `60` | Ticks a seeking arrow steers. |
-| `turnPerTick` | `0.35` | How much of the turn toward the target an arrow makes each tick, from 0 to 1. |
+| `windowMillisByLevel` | `4000, 6000, 8000` | How long the outline and the answer last after a dodge at levels 1, 2 and 3, in milliseconds. |
+| `damageBonus` | `0.5` | Damage added to the answering shot, as a share of its own. |
+| `extraPierce` | `1` | Extra creatures the answering arrow passes through. |
+| `seekTicks` | `60` | Ticks a seeking arrow steers and keeps its tracer. |
+| `turnPerTick` | `0.35` | How much of the turn toward the target an arrow makes each tick, from 0 to 1, when Trueflight does not steer it. |
 | `minSpeed` | `1.5` | Least speed a seeking arrow keeps, in blocks per tick. |
+| `plainTracerTicks` | `2` | Ticks between tracer puffs players without the Adapt client see. |
+| `launchers` | `"*"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"*"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 
 ## Rift {#rift .pt-4 .pt-md-0}
 
 Agility leading Rift makes the **Rifted Runner**. [Swap lead to Rift](/adapt/mutation-abilities/rift#agility)
 
 [← Previous](/adapt/mutation-abilities/agility#ranged "Far-Sighted Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#seaborne "Tidal Runner")
-
-**Return Rift**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Return Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/3-return-rift.9665c386d0d8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Return Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/3-return-rift.4e126f9515ae-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Rift Line**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/2-rift-line.33d8c98c205d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rift Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/2-rift-line.e946a26e8f35-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Phase Dash
 
@@ -1248,37 +1294,51 @@ Passive: when you air dash (left-click the air while airborne, for one Skyrunner
 | `thicknessByLevel` | `1, 2, 3` | Thickest wall a dash passes at levels 1, 2 and 3, in blocks. |
 | `searchAhead` | `2` | How far ahead a wall may start and still be phased, in blocks. |
 
-### Slipstream Pocket
+### Rift Line
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Slipstream Pocket" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/2-slipstream-pocket.85b8b89f2046-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/2-rift-line.33d8c98c205d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/2-rift-line.e946a26e8f35-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3. Requires [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
 
-Passive: during Slipstream's slide (sneak while sprinting to slide low along the ground), item drops near you go straight into your ender chest. Anything that does not fit in the ender chest stays on the ground.
+Your Grappling Line becomes a rift. Hook a far point while sneaking and you blink there at once, keeping your momentum, with your Skyrunner charges refilled once per airtime and your next air dash within 2 seconds 50% farther. A small mob you hook is pulled to your feet; a larger one blinks you beside it. Costs 1 ender pearl.
+
+How to use: Sneak and use the Grappling Line.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachBonusByLevel` | `32, 48, 64` | Hook reach added to the Grappling Line while sneaking at levels 1, 2 and 3, in blocks. |
+| `dashBonus` | `0.5` | Extra air dash force for the dash that follows a blink, as a share. |
+| `dashBonusMillis` | `2000` | How long the stronger air dash lasts after a blink, in milliseconds. |
+| `maxPulledWidth` | `1` | Widest mob in blocks that is pulled to you instead of blinking you to it. |
+| `maxPulledHeight` | `2.1` | Tallest mob in blocks that is pulled to you instead of blinking you to it. |
+| `anchorRadius` | `0.6` | Blocks from the hook point within which a mob counts as the one hooked. |
+| `meleeReach` | `1.6` | Blocks from a large mob you arrive at, beside it. |
+| `standOff` | `0.7` | Blocks the arrival is drawn back from the hook point along the line of sight. |
+| `standDrops` | `1, 0.5, 0, 1.5, -0.5` | Blocks below the drawn back point the feet are tried at, in order, to find room to stand. |
+
+### Return Rift
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Return Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/3-return-rift.9665c386d0d8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Return Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/3-return-rift.4e126f9515ae-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Third slot. No cooldown. Requires [Untouchable](/adapt/upgrades/agility#untouchable-upgraded-agility-untouchable).
+
+A shot Untouchable makes miss while you sprint goes through a rift and comes out 1.5 blocks behind its shooter, flying at its back for more damage. Boss shots are never returned, and a player's shot comes back at normal damage within 24 blocks.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `3, 4, 5` | Pickup radius during a slide at levels 1, 2 and 3, in blocks. |
-| `pulseTicks` | `2` | Ticks between pickup sweeps during a slide. |
-| `maxTicks` | `60` | Ticks of a slide that are swept at most. |
-
-### Blink Reflex
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Blink Reflex" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-rift/3-blink-reflex.dc563eefc274-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
-
-Passive: when Untouchable makes a projectile miss you (it can while you sprint), you also blink a few blocks to your left or right, onto a safe spot. It uses no ender pearl.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blinkBlocksByLevel` | `2, 3, 4` | Farthest blink to the side at levels 1, 2 and 3, in blocks. |
+| `damageMultiplierByLevel` | `1.25, 1.5, 2` | Damage of a returned shot as a multiple of what it would have dealt, at levels 1, 2 and 3. |
+| `maxShooterDistance` | `32` | Farthest a mob shooter can be from the sidestepped shot and still be hit, in blocks. |
+| `playerMaxDistance` | `24` | Farthest a player shooter can be from the sidestepped shot and still be hit, in blocks. |
+| `playerMultiplier` | `1` | Damage multiple of a shot returned to the player who fired it. |
+| `behindBlocks` | `1.5` | Blocks behind the shooter the shot comes out. |
 
 ## Seaborne {#seaborne .pt-4 .pt-md-0}
 
@@ -1286,54 +1346,54 @@ Agility leading Seaborne makes the **Tidal Runner**. [Swap lead to Seaborne](/ad
 
 [← Previous](/adapt/mutation-abilities/agility#rift "Rifted Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/agility#stealth "Silent Runner")
 
-**Harpoon Leap**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Harpoon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/2-harpoon-leap.52837a36dd91-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Harpoon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/2-harpoon-leap.073a6ada726a-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Water Runner**
+### Water Runner
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Water Runner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/1-water-runner.0c176d43bad7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Water Runner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/1-water-runner.f1f0fe4c1633-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Skipping Stone
+First slot. No cooldown. Requires [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream).
 
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Skipping Stone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/1-skipping-stone.3b3810fe4336-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Sprint onto water fast enough and you keep running on its surface until you stop.
 
-First slot. No cooldown.
-
-Start Slipstream's slide (sneak while sprinting to slide low along the ground) and slide off land onto water to skim across the surface for a few blocks. When the skim runs out you drop in with Dolphin's Grace for a few seconds, so your speed carries into the swim.
+How to use: Sprint onto water.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `skipBlocksByLevel` | `4, 6, 8` | Blocks of water one slide skips at levels 1, 2 and 3. |
-| `graceTicksByLevel` | `40, 60, 80` | Ticks of Dolphin's Grace when you sink at levels 1, 2 and 3. |
-| `skipLift` | `0.06` | Upward push each tick while skipping, in blocks per tick. |
-| `maxTicks` | `60` | Ticks a skip lasts at most. |
+| `minProgress` | `0.4` | Share of Slipstream's top run speed needed to step onto the water. |
+| `leadBlocks` | `3` | Most blocks ahead of the runner the surface is held, for fast runs and high ping. |
+| `minLeadBlocks` | `2` | Fewest blocks ahead of the runner the surface is held. |
+| `slideSkim` | `true` | Whether a Slipstream slide skims across the water as well. |
+| `wetMillisByLevel` | `1500, 2500, 3500` | Milliseconds each second of running keeps you wet at levels 1, 2 and 3. |
+| `breakDamage` | `4` | Damage from one hit that breaks the run and drops you in. |
+| `footfallBlocks` | `1.2` | Blocks run between two splash footfalls. |
 
-### Waterfall Latch
+### Harpoon Leap
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Waterfall Latch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/2-waterfall-latch.1113e70ccfe7-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Harpoon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/2-harpoon-leap.52837a36dd91-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Harpoon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-seaborne/2-harpoon-leap.073a6ada726a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3. Requires [Air Dash](/adapt/11-skill-agility#air-dash-agility-air-dash).
 
-Sneak in the air beside water or a bubble column, with no solid wall in reach, to hang there while you hold sneak, for a few seconds at most. Let go of sneak to jump up. It costs none of Skyrunner's mid-air charges (shown on your HUD), and each airtime allows a set number of water holds.
+Air dash right after your trident hits to ride its line to the strike point and hit everything there again.
+
+How to use: Throw a trident, then air dash.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `latchesByLevel` | `1, 2, 3` | Water latches per airtime at levels 1, 2 and 3. |
-| `holdTicks` | `40` | Ticks you can hang on one water latch. |
-| `jumpVelocity` | `0.75` | Upward speed of the jump off the water, in blocks per tick. |
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowTicks` | `30` | Ticks after the trident strikes in which an air dash rides its line. |
+| `rangeByLevel` | `24, 32, 40` | Farthest strike point the leap reaches at levels 1, 2 and 3, in blocks. |
+| `radiusByLevel` | `2, 2.5, 3` | Radius around the landing that takes the trident's damage again at levels 1, 2 and 3, in blocks. |
+| `tridentDamage` | `8` | Damage of the landing when the throw's own damage was not seen, as a thrown trident deals. |
+| `leapSpeed` | `1.6` | Speed of the leap along the line, in blocks per tick. |
+| `arriveRadius` | `1` | Distance from the strike point that counts as arrived, in blocks. |
+| `wallGap` | `0.6` | Gap kept before the first solid block on the line, in blocks. |
+| `maxLeapTicks` | `40` | Ticks a leap may fly before an interrupted attempt ends without a hit. |
 
 ### Ink Kick
 
@@ -1344,14 +1404,15 @@ Sneak in the air beside water or a bubble column, with no solid wall in reach, t
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-Jump right after a mob or player hits you while you stand in water, and Untouchable's recovery jump (the push onward that jump gives) launches you harder. An ink cloud bursts around you and gives every mob nearby, your pets too, Blindness for a moment. Players are not blinded.
+Sliding or dashing while wet leaves an ink cloud that blinds creatures and stops their shots.
+
+How to use: Slide or air dash while wet.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `launchByLevel` | `0.25, 0.5, 0.75` | Extra launch of the kick at levels 1, 2 and 3, as a share. |
-| `inkRadius` | `4` | Radius of the ink cloud, in blocks. |
-| `blindTicks` | `40` | Ticks the ink blinds. |
+| `radiusByLevel` | `3, 4, 5` | Radius of the ink cloud at levels 1, 2 and 3, in blocks. |
+| `cloudTicks` | `60` | Ticks the cloud hangs and blinds creatures inside it. |
 
 ## Stealth {#stealth .pt-4 .pt-md-0}
 
@@ -1368,12 +1429,16 @@ Agility leading Stealth makes the **Silent Runner**. [Swap lead to Stealth](/ada
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-Passive: while you sprint at the top speed of Slipstream's run (your sprint speed builds in steps up to a top speed), mobs farther away than a set distance cannot start targeting you. When Untouchable makes a mob's projectile miss you, that mob also loses track of you.
+Sprint with half the usual mob detection range. Umbral Form keeps you invisible while unseen. At top speed distant mobs lose sight of you, and dodging a shot can shake its shooter.
+
+How to use: Start sprinting out of sight. Attacking or taking a hit breaks Umbral Form.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `watchByLevel` | `8, 12, 16` | Watcher radius for Umbral Form while running, in blocks. |
 | `blurBlocksByLevel` | `20, 16, 12` | Distance past which mobs cannot start targeting you at top speed, at levels 1, 2 and 3, in blocks. |
+| `searchTicks` | `60` | Ticks a shooter that lost you looks around for you. |
 
 ### Shadow Dash
 
@@ -1384,11 +1449,19 @@ Passive: while you sprint at the top speed of Slipstream's run (your sprint spee
 
 Second slot. No cooldown.
 
-While invisible, left-click in midair to use Skyrunner’s air dash. If nearby mobs are hunting you, they lose your trail and a brief double appears where you dashed. Each stretch of invisibility gives you a limited number of escapes.
+Air dash behind a creature to blind it to you and empower one melee hit. A killing backstab resets the dash up to twice in ten seconds.
+
+How to use: Aim at a creature as you dash. Dash away while invisible to shake pursuers instead.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `12, 14, 16` | Maximum target range for a dash in blocks. |
+| `backstabByLevel` | `0.5, 0.75, 1` | Fraction of extra melee damage from behind. |
+| `flankMillisByLevel` | `10000, 8000, 6000` | Time between aimed dashes in milliseconds. |
+| `behindBlocks` | `1.5` | Distance behind the target to land in blocks. |
+| `unseenTicks` | `30` | Backstab window in ticks. |
+| `chainResetsPer10s` | `2` | Maximum kill resets in any ten seconds. |
 | `dashesByLevel` | `1, 2, 3` | Hidden dashes per stretch of invisibility at levels 1, 2 and 3. |
 | `radiusByLevel` | `6, 8, 10` | Radius in which hunters lose you at levels 1, 2 and 3, in blocks. |
 
@@ -1399,13 +1472,18 @@ While invisible, left-click in midair to use Skyrunner’s air dash. If nearby m
 <video aria-label="Third-person demonstration of Tuck and Vanish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-stealth/3-tuck-and-vanish.cbf45991eaa9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
+Third slot. Cooldown: 16 s, 12 s, 8 s at levels 1, 2 and 3.
 
-When Untouchable saves you from a fall, a moving double takes your place at the end of the roll. It draws nearby mobs that were chasing you. You and your gear vanish briefly, giving you time to get away.
+Slide to turn invisible and shake nearby pursuers. Roll out of a fall to leave a decoy in your place instead.
+
+How to use: Sneak during a sprint with Slipstream or roll with Untouchable.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `30000, 24000, 18000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `16000, 12000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `slideTicksByLevel` | `30, 40, 60` | Invisibility after a slide at each level, in ticks. |
+| `slideRadius` | `12` | Radius of the slide in blocks. |
+| `searchTicks` | `20` | How long nearby mobs cannot pick the player back up, in ticks. |
 | `unseenTicksByLevel` | `20, 30, 40` | Ticks you stay unseen and the decoy stands, at levels 1, 2 and 3. |
 | `hunterRadius` | `16` | Radius in which hunters are drawn to the decoy, in blocks. |
 
@@ -1424,7 +1502,9 @@ Agility leading Swords makes the **Bladed Runner**. [Swap lead to Swords](/adapt
 
 First slot. No cooldown.
 
-Wall jump toward a mob (release sneak while clinging to a wall in the air) with a sword in your main hand to gain extra reach for a second. Your next sword hit in that second also cuts the mobs around the target for a share of its damage, and from level 2 it gives back a mid-air charge if you are still airborne.
+Agility moves build Tempest Flow and protect your stacks from incoming hits. At full flow every sword swing that lands sweeps nearby creatures.
+
+How to use: Jump off a wall toward a creature to sweep with extra reach even before you fill the meter.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1432,8 +1512,10 @@ Wall jump toward a mob (release sneak while clinging to a wall in the air) with 
 | `reachByLevel` | `0.5, 1, 1.5` | Extra reach of the armed swing at levels 1, 2 and 3, in blocks. |
 | `refillsByLevel` | `0, 1, 1` | Mid-air charges a cut gives back at levels 1, 2 and 3. |
 | `windowTicks` | `20` | Ticks after the launch the swing stays armed. |
-| `cycloneShare` | `0.5` | Share of the hit the cyclone deals to each creature around the target. |
-| `cycloneRadius` | `2.5` | Radius of the cyclone around the target, in blocks. |
+| `shareByLevel` | `0.5, 0.75, 1` | Share of sword damage dealt to nearby creatures. |
+| `radiusByLevel` | `2.5, 3, 3.5` | Radius of a sweeping cut in blocks. |
+| `protectMillis` | `1000` | Time each move keeps a hit from breaking flow in milliseconds. |
+| `victimCap` | `8` | Maximum additional creatures per cut. |
 | `aimRange` | `8` | Farthest a creature can be for the launch to count as toward it, in blocks. |
 | `aimCos` | `0.7` | Cosine of the widest angle between your look and the creature. |
 
@@ -1446,11 +1528,16 @@ Wall jump toward a mob (release sneak while clinging to a wall in the air) with 
 
 Second slot. No cooldown.
 
-Start Slipstream's slide (sneak while sprinting to slide low along the ground) with a sword in your main hand. Each mob you slide past gets Slowness for a few seconds, up to a set number per slide. The slide deals no damage and never slows players or your pets.
+Slide with a sword to slow nearby creatures. A midair cut strikes critically and holds you aloft. Each new creature you hit in the air can refund an air charge.
+
+How to use: Jump into a swing. Against players you must give up sprint knockback to gain the critical hit.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `criticalFactor` | `1.5` | Damage multiplier on an airborne sword hit that was not already critical. |
+| `hangsPerAirtime` | `3` | Midair pauses before landing. |
+| `hangTicks` | `10` | Length of each pause in ticks. |
 | `creaturesByLevel` | `1, 2, 3` | Creatures one slide cuts at levels 1, 2 and 3. |
 | `slowTicksByLevel` | `40, 60, 80` | Ticks a cut creature stays slowed at levels 1, 2 and 3. |
 | `slowAmplifier` | `1` | Slowness amplifier of the cut, 0 for Slowness I. |
@@ -1466,11 +1553,16 @@ Start Slipstream's slide (sneak while sprinting to slide low along the ground) w
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-After a mob hits you in melee, jump toward it at once for Untouchable's recovery jump (a jump right after a hit that pushes you onward). Your first sword hit on that mob before you land deals bonus damage. Hits from players do not set it up.
+After a creature strikes you, spring back at it. Your first airborne sword hit adds damage and opens Riposte Window for that same cut.
+
+How to use: Jump toward the attacker with Untouchable. The lunge protects Tempest Flow for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lungeSpeed` | `0.6` | Speed of the rising lunge toward the attacker, in blocks per tick. |
+| `protectMillis` | `1000` | Flow protection after the jump, in milliseconds. |
+| `lungeLift` | `0.42` | Least upward speed of the rising lunge, in blocks per tick. |
 | `bonusShareByLevel` | `0.5, 0.75, 1` | Share of the riposte bonus dealt at levels 1, 2 and 3. |
 | `riposteDamage` | `6` | Full riposte bonus damage. |
 | `maxRange` | `8` | Farthest the attacker can be for the jump to count as toward it, in blocks. |
@@ -1491,7 +1583,9 @@ Agility leading Taming makes the **Wild Runner**. [Swap lead to Taming](/adapt/m
 
 First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Drop from a few blocks up onto a horse, donkey, mule or llama you tamed, or onto any pig or strider, and you land straight in its seat with no fall damage. The mount gets a short burst of Speed, and it must have no rider already.
+Land on a saddled mount to ride away with Speed. Dash on your own tamed mount using a separate set of charges. Untouchable also cushions your mount’s falls up to your roll limit.
+
+How to use: Swap hands while riding to dash forward.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1500,6 +1594,13 @@ Drop from a few blocks up onto a horse, donkey, mule or llama you tamed, or onto
 | `speedTicksByLevel` | `60, 80, 100` | Ticks of Speed given to the mount at levels 1, 2 and 3. |
 | `minFallBlocks` | `2` | Least fall, in blocks, that drops you into the saddle. |
 | `catchBlocks` | `1.5` | Highest above the mount's back you can be and still be caught, in blocks. |
+| `reachBlocks` | `1.5` | Farthest a sprint jump reaches to a mount ahead, in blocks. |
+| `minRunSpeed` | `0.15` | Least horizontal speed, in blocks per tick, that counts as a sprint jump. |
+| `facingDot` | `0.5` | How squarely the run must point at the mount, from 0 for anywhere ahead to 1 for straight at it. |
+| `dashCharges` | `2, 3, 3` | Mounted charges at each level. |
+| `refillTicks` | `80` | Ticks to refill one mounted charge. |
+| `dashSpeed` | `1.1, 1.3, 1.5` | Mounted dash speed in blocks per tick at each level. |
+| `dashLift` | `0.32` | Small vertical lift on a mounted dash. |
 
 ### Running Pack
 
@@ -1508,9 +1609,9 @@ Drop from a few blocks up onto a horse, donkey, mule or llama you tamed, or onto
 <video aria-label="Third-person demonstration of Running Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-taming/2-running-pack.f77b256ae3cc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream).
 
-Passive: once Slipstream's run (your sprint speed builds in steps up to a top speed) passes a set share of its top speed, your pets nearby get Speed for as long as you keep sprinting. Wolves, cats and other pets keep up through a long run instead of falling behind.
+Slipstream lets pets keep pace. If a mob hits you while you sprint, slide or jump, nearby combat pets rush it. Each pet’s first bite hits harder and knocks the attacker back.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1519,6 +1620,9 @@ Passive: once Slipstream's run (your sprint speed builds in steps up to a top sp
 | `startShareByLevel` | `0.7, 0.5, 0.3` | Share of Slipstream's top run speed reached before pets keep pace, at levels 1, 2 and 3. |
 | `radius` | `16` | Radius in which pets keep pace, in blocks. |
 | `paceTicks` | `20` | Ticks between pace refreshes. |
+| `bonusByLevel` | `0.5, 0.75, 1` | Bonus to each pet's first bite at each level. |
+| `retortRadius` | `14, 18, 22` | Distance to call pets without Alpha at each level. |
+| `retortTicks` | `120, 100, 80` | Ticks between pack counters at each level. |
 
 ### Leap Frog
 
@@ -1527,15 +1631,20 @@ Passive: once Slipstream's run (your sprint speed builds in steps up to a top sp
 <video aria-label="Third-person demonstration of Leap Frog" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-taming/3-leap-frog.2a7c1bcb8285-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
+Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3. Requires [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
 
-Press jump while riding a mount that stands on the ground, such as a horse, llama or pig, to make it leap far higher than it can jump on its own. It works on any mount you ride, not only ones you tamed.
+Use Skyrunner to leap on your mount. On foot, air dash toward a mob to send nearby combat pets leaping after it. Each pet’s first bite deals double damage.
+
+How to use: Jump while riding or aim an air dash at a mob within 24 blocks.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `extraBlocksByLevel` | `1, 2, 3` | Blocks added to the mount's leap at levels 1, 2 and 3. |
 | `baseBlocks` | `1.5` | Height of the leap before the level's extra blocks, in blocks. |
+| `commandRange` | `24` | Maximum distance to the creature in your sights. |
+| `packRadius` | `12, 16, 20` | Distance to call combat pets at each level. |
+| `biteBonus` | `1` | Extra damage share on the first bite. |
 
 ## TragOul {#tragoul .pt-4 .pt-md-0}
 
@@ -1557,12 +1666,13 @@ Passive: when you air dash (left-click the air while airborne, for one Skyrunner
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `drainByLevel` | `1, 1.5, 2` | Health drained from each creature at levels 1, 2 and 3. |
+| `drainByLevel` | `3, 4.5, 6` | Health drained from each creature at levels 1, 2 and 3. |
 | `creaturesByLevel` | `3, 4, 5` | Creatures one dash drains at levels 1, 2 and 3. |
-| `refillAfterByLevel` | `4, 3, 3` | Creatures drained in one dash that give the charge back at levels 1, 2 and 3. |
-| `refillTicksByLevel` | `200, 160, 120` | Least ticks between two refills at levels 1, 2 and 3. |
+| `refillAfterByLevel` | `3, 3, 3` | Creatures drained in one dash that give the charge back at levels 1, 2 and 3. |
+| `refillTicksByLevel` | `80, 80, 80` | Least ticks between two refills at levels 1, 2 and 3. |
 | `sweepTicks` | `10` | Ticks after the dash it still drains creatures. |
 | `reach` | `1.4` | How close a creature must come to be drained, in blocks. |
+| `threadTicks` | `12` | Ticks a blood thread from a drained creature stays drawn. |
 
 ### Hamstring Slide
 
@@ -1573,11 +1683,18 @@ Passive: when you air dash (left-click the air while airborne, for one Skyrunner
 
 Second slot. No cooldown.
 
-Passive: each mob you pass through during Slipstream's slide (sneak while sprinting to slide low along the ground) gets Weakness and Slowness for a few seconds. A slide affects only a few mobs, and players and your pets are never affected.
+Slide through a group to weaken and slow it. A recovery jump bleeds the creature that just struck you, returning part of the hit over three seconds.
+
+How to use: Jump after taking a hit with Untouchable or slide with Slipstream.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shareByLevel` | `0.25, 0.35, 0.5` | Share of the incoming hit to reclaim on a recovery jump. |
+| `recoveryTicks` | `100` | Ticks after a hit in which the recovery jump can reclaim health. |
+| `pulses` | `12` | Damage pulses over which the health returns. |
+| `spacingTicks` | `5` | Ticks between bleed pulses. |
+| `leash` | `16` | Maximum distance to the attacker in blocks. |
 | `curseTicksByLevel` | `40, 60, 80` | Ticks the curse lasts at levels 1, 2 and 3. |
 | `mobsByLevel` | `2, 3, 4` | Mobs one slide curses at levels 1, 2 and 3. |
 | `sweepTicks` | `30` | Ticks of the slide that curse. |
@@ -1592,12 +1709,17 @@ Passive: each mob you pass through during Slipstream's slide (sneak while sprint
 
 Third slot. No cooldown.
 
-Passive: if you are sneaking when you land from a fall too high for Untouchable's roll (a fall up to a set height ends in a roll that cancels its damage), one bone from your inventory is used up to take a share of the fall damage off.
+Buy an extra air charge with health when Skyrunner runs out. A bone in your inventory also softens falls too long for a normal roll.
+
+How to use: Swap hands in midair with no charges left. The payment leaves at least two hearts.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `absorbedByLevel` | `0.1, 0.2, 0.3` | Share of the fall a bone takes off at levels 1, 2 and 3. |
+| `absorbedByLevel` | `0.25, 0.35, 0.5` | Share of the fall a bone takes off at levels 1, 2 and 3. |
+| `healthCostByLevel` | `2, 1.5, 1` | Health points paid for a fresh midair charge. |
+| `extrasByLevel` | `2, 3, 4` | Extra charges per airtime. |
+| `floor` | `4` | Health points left after spending blood. |
 
 ## Unarmed {#unarmed .pt-4 .pt-md-0}
 
@@ -1614,14 +1736,19 @@ Agility leading Unarmed makes the **Iron-Fisted Runner**. [Swap lead to Unarmed]
 
 First slot. No cooldown.
 
-Passive: punch a mob or player with an empty main hand right after a wall jump or air dash (Skyrunner moves that cost a mid-air charge), and the punch deals bonus damage and knocks the target back the way you are moving. The faster you move, the farther it flies, up to a cap.
+Punch right after a slide, air dash or wall jump to launch your target. Speed adds up to 15 damage. Slam them into a wall for another hit.
+
+How to use: Strike barehanded while moving.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `windowTicksByLevel` | `12, 16, 20` | Ticks after the launch a punch still counts at levels 1, 2 and 3. |
 | `knockbackCapByLevel` | `1.5, 2, 2.5` | Most the knockback grows with speed at levels 1, 2 and 3, as a multiple. |
-| `punchDamage` | `2` | Bonus damage of the flying punch. |
+| `damagePerSpeed` | `6, 8, 10` | Punch damage per block per tick at each level. |
+| `damageCap` | `15` | Maximum bonus damage from motion. |
+| `wallDamage` | `4` | Extra damage on a wall impact. |
+| `impactTicks` | `20` | Ticks to watch for a wall impact. |
 | `knockback` | `0.6` | Knockback before speed scales it, in blocks per tick. |
 | `knockLift` | `0.35` | Upward knockback, in blocks per tick. |
 
@@ -1634,7 +1761,9 @@ Passive: punch a mob or player with an empty main hand right after a wall jump o
 
 Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-While you cling to a wall (sneak beside it in the air, with Skyrunner), punch a mob or player with an empty main hand to kick off. You launch up and away from the target without spending a mid-air charge, and the target gets Slowness for a few seconds.
+Punch a mob while latched to kick away and slow it. Carry a Seismic Throw grab through an air move to slam the creature on landing and send a stronger shockwave through the pack.
+
+How to use: Keep holding the grab until you land.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1644,6 +1773,11 @@ While you cling to a wall (sneak beside it in the air, with Skyrunner), punch a 
 | `awaySpeed` | `0.6` | Speed away from the mob of a full launch, in blocks per tick. |
 | `slowTicks` | `40` | Ticks the kicked mob stays slowed. |
 | `slowAmplifier` | `1` | Slowness amplifier on the kicked mob, 0 for Slowness I. |
+| `damagePerBlock` | `2, 2.5, 3` | Slam damage per block fallen at each level. |
+| `minimumDrop` | `4` | Minimum blocks of drop counted on a slam. |
+| `damageCap` | `24` | Most damage dealt to a grabbed creature. |
+| `waveScale` | `1.2, 1.35, 1.5` | Seismic Throw wave scale at each level. |
+| `carryTicks` | `100` | Ticks to wait for the landing. |
 
 ### Light Plating
 
@@ -1651,9 +1785,11 @@ While you cling to a wall (sneak beside it in the air, with Skyrunner), punch a 
 <video aria-label="First-person demonstration of Light Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/agility-unarmed/3-light-plating.8b2ad279fb2c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Titan Fists](/adapt/upgrades/unarmed#titan-fists-upgraded-unarmed-titan-fists).
 
-Passive: while Armor-Up's plating is on you (armor that builds while you sprint and drains after you stop), Titan Fists treats part of your worn armor as missing. Your punches with no tool in either hand then hit closer to how they hit with no armor on.
+While Armor-Up is active, Titan Fists ignores 40%, 70% or 100% of your worn armor penalty when you punch.
+
+How to use: Sprint in armor and punch with both hands empty.
 
 | Key | Default | What it does |
 |---|---|---|

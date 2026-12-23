@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Brewing"
 description: "The abilities of every mutation Brewing leads"
 published: true
-date: 2026-12-23T15:37:27.255Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,76 +19,73 @@ Brewing leading Agility makes the **Fleet Alchemist**. [Swap lead to Agility](/a
 
 [← Previous](/adapt/mutation-abilities/blocking#unarmed "Iron-Fisted Bulwark") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#architect "Stonewrought Alchemist")
 
-**Quicksilver**
+### Quicksilver
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quicksilver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/1-quicksilver.25656f524b63-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quicksilver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/1-quicksilver.ac6cd2da1873-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Hit and Run**
+First slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Hit and Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/3-hit-and-run.67a40061a24f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hit and Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/3-hit-and-run.04054734a5f3-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+While a Speed potion you brewed runs on you, your Agility moves recharge faster and Air Dash holds more charges.
 
-**Blast Vault**
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rechargeBonusByLevel` | `0.3, 0.45, 0.6` | Share taken off every Agility move's recharge at levels 1, 2 and 3. |
+| `extraDashChargesByLevel` | `1, 1, 2` | Air Dash charges added on top of the maximum at levels 1, 2 and 3. |
+| `chimeDelayTicks` | `3` | Ticks after a Skyrunner move before its recharge chime plays. |
+| `chimeVolume` | `0.3` | Volume of the chime when a move has recharged. |
+| `chimePitch` | `1.6` | Pitch of the chime when a move has recharged. |
+
+### Blast Vault
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blast Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/2-blast-vault.db0a2bc4b9c1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blast Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/2-blast-vault.af06771cbbc4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Fleetfoot Draught
+Second slot.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Fleetfoot Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/1-fleetfoot-draught.f23cca6b16ac-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Sprint and throw a splash potion you brewed at your feet: the burst throws you forward and lands its potion where you took off. Harmful brews skip you.
 
-First slot. No cooldown.
-
-Passive: Swiftness and Leaping potions brewed in a stand you placed help whoever drinks one. While the potion lasts, sprinting costs them less hunger and tramples no farmland. From level 2, a Leaping potion also cuts fall damage on landings made while sneaking.
+How to use: Sprint, look down and throw a splash potion you brewed at your feet.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hungerSavedByLevel` | `0.2, 0.35, 0.5` | Share of sprint hunger saved at levels 1, 2 and 3. |
-| `rollLandingLevel` | `2` | Level from which a Leaping brew also gives Roll Landing. |
-| `rollLandingShare` | `0.5` | Share of fall damage a crouched landing takes off. |
+| `distanceByLevel` | `8, 12, 16` | How far the vault carries you at levels 1, 2 and 3, in blocks. |
+| `lift` | `1.2` | Upward speed of every vault. |
+| `minPitch` | `60` | How far down you must look when you throw, in degrees. |
+| `maxBreakDistance` | `2` | Most distance between you and the splash when it breaks, in blocks. |
+| `windowTicks` | `10` | Most ticks between the throw and the splash breaking. |
+| `burstRadius` | `4` | Radius around the takeoff that the harmful effects reach, in blocks. |
+| `allyRadius` | `4` | Radius around the takeoff within which allies get the helpful effects, in blocks. |
+| `landingGuardMillis` | `6000` | Longest a vault's landing is kept free of fall damage, in milliseconds. |
+| `vaultCooldownMillisByLevel` | `6000, 5000, 4000` | Time before you can vault again at levels 1, 2 and 3, in milliseconds. |
 
-### Updraft Cloud
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Updraft Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/2-updraft-cloud.69802ea41f22-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Throw a lingering Leaping potion you brewed to turn its cloud into a launch pad for a while. Any player who jumps inside it is launched high, no sneak needed, and nothing takes fall damage landing in it.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `liftShareByLevel` | `0.5, 0.75, 1` | Share of your Super Jump lift a jump in the pad gets, at levels 1, 2 and 3. |
-| `padMillisByLevel` | `10000, 15000, 20000` | How long the pad works at levels 1, 2 and 3, in milliseconds. |
-| `fallbackApex` | `1.5` | Super Jump apex used when Super Jump is disabled, in blocks. |
-
-### Hobbling Splash
+### Hit and Run
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hobbling Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/3-hobbling-splash.50dbbafec546-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hit and Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/3-hit-and-run.67a40061a24f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hit and Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/3-hit-and-run.04054734a5f3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Throw a splash potion you brewed that carries Slowness or Mining Fatigue: every mob or player it hits cannot jump for a few seconds. A player hit also loses the speed Wind Up and the armor Armor-Up had built up.
+Creatures your harmful splash hits reset Blast Vault, recharge your Agility moves and add Air Dash charges.
+
+How to use: Hit creatures with a harmful splash or lingering potion you brewed.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `noJumpMillisByLevel` | `2000, 3000, 4000` | How long targets cannot jump at levels 1, 2 and 3, in milliseconds. |
-| `perTargetMillisByLevel` | `20000, 16000, 12000` | Time before the same target can be hobbled again, at levels 1, 2 and 3, in milliseconds. |
+| `bonusChargesByLevel` | `1, 2, 3` | Most Air Dash charges held above the maximum at levels 1, 2 and 3; each creature hit adds one. |
+| `bonusChargeMillis` | `8000` | How long the extra Air Dash charges last, in milliseconds. |
+| `mobSlowByLevel` | `0.3, 0.4, 0.5` | Share of speed mobs hit lose at levels 1, 2 and 3. |
+| `mobSlowMillis` | `3000` | How long mobs hit stay slowed, in milliseconds. |
+| `cloudMemoryTicks` | `1200` | How long a lingering cloud remembers the creatures it already paid for, in ticks. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
@@ -96,96 +93,80 @@ Brewing leading Architect makes the **Stonewrought Alchemist**. [Swap lead to Ar
 
 [← Previous](/adapt/mutation-abilities/brewing#agility "Fleet Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#axes "Cleaving Alchemist")
 
-**Glasswork Flask**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Glasswork Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/2-glasswork-flask.4c96ca98e839-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Glasswork Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/2-glasswork-flask.d3d4b8a83772-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Mortar Flask**
+### Mortar Flask
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mortar Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/1-mortar-flask.65999e146869-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mortar Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/1-mortar-flask.60be4a65bbea-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Tonic Spire**
+First slot. Cooldown: 2 s.
+
+Throw a splash potion you brewed with a block in your off hand and that block pours into the hole where it breaks.
+
+How to use: Hold a full block in your off hand and throw a splash potion you brewed without sneaking.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `2000, 2000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `4, 6, 8` | How far from the impact the pour spreads at levels 1, 2 and 3, in blocks. |
+| `maxBlocksByLevel` | `64, 160, 320` | Most blocks one pour lays at levels 1, 2 and 3. |
+| `searchPerBlock` | `2` | Open cells the pour may look through for each block it can lay. |
+| `blocksPerTick` | `64` | Blocks laid per tick, before the server-wide cap. |
+| `fallbackDust` | `24` | Most block dust particles a plain client sees for one pour. |
+
+### Glasswork Flask
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Glasswork Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/2-glasswork-flask.4c96ca98e839-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Glasswork Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/2-glasswork-flask.d3d4b8a83772-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. Cooldown: 20 s, 15 s, 12 s at levels 1, 2 and 3.
+
+Sneak and throw a splash potion you brewed: a short-lived wall of stained glass rises where it breaks.
+
+How to use: Sneak and throw a splash potion you brewed.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `20000, 15000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `widthByLevel` | `5, 7, 9` | Wall width in blocks at levels 1, 2 and 3. |
+| `heightByLevel` | `3, 4, 5` | Wall height in blocks at levels 1, 2 and 3. |
+| `lifeMillisByLevel` | `8000, 12000, 16000` | How long the wall stands at levels 1, 2 and 3, in milliseconds. |
+| `fallbackDust` | `24` | Most coloured dust particles a plain client sees as the wall rises or shatters. |
+
+### Tonic Spire
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tonic Spire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/3-tonic-spire.90c7c15032a3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tonic Spire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/3-tonic-spire.6b6081174429-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Seeping Splash
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Seeping Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/1-seeping-splash.883420c823b6-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Throw a splash potion you brewed at a block you placed: it seeps through the connected blocks you placed, up to a cap. Every mob or player other than you next to one of those blocks, beyond the normal splash, gets the effects for part of the potion's length.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `8, 16, 24` | Most connected placed blocks one splash seeps through, at levels 1, 2 and 3. |
-| `durationByLevel` | `0.5, 0.75, 1` | Share of the potion's length each seeped block gives, at levels 1, 2 and 3. |
-
-### Steady Draught
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Steady Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/2-steady-draught.e8e0e966dc84-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Drink a potion you brewed within a few seconds of placing a block. For part of the potion's length you take no knockback, even from explosions, and can fall a few extra blocks without damage.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.25, 0.5, 1` | Share of the potion's longest effect the grace lasts, at levels 1, 2 and 3. |
-| `longestMillisByLevel` | `60000, 120000, 180000` | Longest the grace lasts at levels 1, 2 and 3, in milliseconds. |
-| `buildingWindowMillis` | `10000` | How recently you must have placed a block to count as building, in milliseconds. |
-| `safeFallBlocks` | `6` | Extra safe fall distance the grace gives, in blocks. |
-
-### Hasted Wand
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Hasted Wand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/3-hasted-wand.fd7ec2a0c316-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Third slot. No cooldown.
 
-Sneak and place a block while you have Haste from a potion you brewed and drank. Extra blocks are laid on the same surface just outside the 3 by 3 around that spot, wherever the surface is the same block. They come from your inventory, and each fill uses up some of your Haste.
+A brewing stand you own on a frame you built gives its potions to you, your allies and your pets nearby.
+
+How to use: Set a brewing stand on a 3x3 layer of full blocks (add 5x5 and 7x7 layers below for more reach), fill its bottle slots and leave the ingredient slot empty.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraBlocksByLevel` | `4, 8, 12` | Extra blocks each fill places at levels 1, 2 and 3. |
-| `hasteSpentTicksByLevel` | `60, 40, 20` | Ticks of Haste each fill burns at levels 1, 2 and 3. |
+| `radiusByTier` | `12, 20, 28` | Reach of a spire on a frame of one, two and three tiers, in blocks. |
+| `maxTierByLevel` | `1, 2, 3` | Highest frame tier a spire can use at levels 1, 2 and 3. |
+| `feedMinutesByLevel` | `10, 15, 20` | Minutes one bottle feeds a spire at levels 1, 2 and 3. |
+| `spiresByLevel` | `1, 2, 3` | Spires one player can run at once at levels 1, 2 and 3. |
+| `pulseTicks` | `80` | Ticks between pulses; read when the ability loads. |
+| `effectTicks` | `120` | Length of each effect a pulse gives, in ticks; keep it above the pulse so effects do not blink off. |
+| `frameCheckMillis` | `60000` | How long a spire trusts its last frame check before checking again, in milliseconds. |
+| `fallbackParticles` | `8` | Particles in the column a plain client sees each pulse. |
+| `columnHeight` | `2.5` | Height of the plain column above the stand, in blocks. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
 Brewing leading Axes makes the **Cleaving Alchemist**. [Swap lead to Axes](/adapt/mutation-abilities/axes#brewing)
 
 [← Previous](/adapt/mutation-abilities/brewing#architect "Stonewrought Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#blocking "Shielded Alchemist")
-
-**Rending Mist**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Rending Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/3-rending-mist.17080a3ed9f5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rending Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/3-rending-mist.f8ca7d6747ac-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Grove Tonic**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Grove Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/2-grove-tonic.971de9cafda1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grove Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/2-grove-tonic.f44ccdd2b2c7-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Splitting Draught
 
@@ -196,48 +177,62 @@ Brewing leading Axes makes the **Cleaving Alchemist**. [Swap lead to Axes](/adap
 
 First slot. No cooldown.
 
-Drink a Strength or Haste potion you brewed. While that effect lasts, each axe hit adds an extra shred stack (lowers armor and toughness) to the target, and Sundering Cleave's arc reaches wider, so more targets around you take part of the hit.
+While Strength or Haste you brewed is on you, Cleave hits everything in its wider arc for most or all of your hit and adds Sunder.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `widerByLevel` | `0.2, 0.35, 0.5` | How much wider Cleave's cone gets at levels 1, 2 and 3. |
-| `toughnessRatio` | `0.5` | Share of each extra stack's armor shred also taken from toughness. |
-| `stackTicks` | `120` | How long each extra Sunder stack lasts, in ticks. |
+| `fullShareByLevel` | `0.6, 0.8, 1` | Share of your hit each Cleave target takes at levels 1, 2 and 3, when that is more than Cleave's own share. |
+| `widerByLevel` | `0.25, 0.4, 0.5` | How much wider Cleave's arc gets at levels 1, 2 and 3. |
+| `playerShareCap` | `0.6` | Most of your hit a player takes from a Cleave target share. |
+| `sunderStacks` | `2` | Sunder stacks each creature the arc hits gains; Sundering Cleave gives one on its own. |
+| `durabilityCost` | `1` | Axe durability one widened swing wears. |
 
-### Woodfire Stand
+### Grove Tonic
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Woodfire Stand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/2-woodfire-stand.01ef1174db1f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grove Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/2-grove-tonic.971de9cafda1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grove Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/2-grove-tonic.f44ccdd2b2c7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: a lit campfire under a brewing stand you placed speeds up its brewing as fire would. Right-click the stand with a log while it brews to feed it, and each log fed makes the current brew go faster, up to a cap.
+With your brewed Haste running, felling a tree fells the trees around it and refills your Haste.
+
+How to use: Fell a tree with an axe.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `perLogByLevel` | `0.04, 0.06, 0.08` | How much faster each log makes the current brew, at levels 1, 2 and 3. |
-| `maxLogs` | `8` | Most logs one brew takes. |
-| `fallbackCampfireBoost` | `0.2` | Campfire speed-up when Super Heated Brew is disabled. |
+| `extraTreesByLevel` | `3, 6, 10` | Most extra trees one felling brings down at levels 1, 2 and 3. |
+| `radiusByLevel` | `4, 6, 8` | How far from the felled tree, in blocks, another trunk may stand at levels 1, 2 and 3. |
+| `verticalReach` | `6` | How many blocks above and below the felled tree a trunk base is looked for. |
+| `trunkGap` | `2` | How many blocks from the felled trunk another log must stand to count as a different tree. |
+| `maxTreeLogs` | `256` | Most logs one extra tree is scanned for. |
+| `shudderTicks` | `4` | Ticks an extra tree shudders before it comes down. |
+| `gapTicks` | `3` | Ticks between one extra tree falling and the next one shuddering. |
 
-### Corroding Mist
+### Rending Mist
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Corroding Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/3-corroding-mist.adbbbb77ff0b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rending Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/3-rending-mist.17080a3ed9f5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rending Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/3-rending-mist.f8ca7d6747ac-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: every mob or player standing in a lingering potion cloud you threw, except you, slowly gains shred stacks (each lowers armor and toughness) while it stays inside, up to a cap.
+Creatures your harmful splash or cloud touches are linked for a while; your axe hits on one of them carry to all the others and Sunder them.
+
+How to use: Swing an axe at a linked creature.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `everyMillisByLevel` | `2000, 1500, 1000` | Time between stacks at levels 1, 2 and 3, in milliseconds. |
-| `capShareByLevel` | `0.5, 0.75, 1` | Share of Sunder's stack cap the cloud can reach at levels 1, 2 and 3. |
-| `toughnessRatio` | `0.5` | Share of each stack's armor shred also taken from toughness. |
+| `linkMillisByLevel` | `6000, 8000, 10000` | How long a splash or cloud keeps a creature linked at levels 1, 2 and 3, in milliseconds. |
+| `shareByLevel` | `0.4, 0.6, 0.8` | Share of your axe blow every other linked creature takes at levels 1, 2 and 3. |
+| `playerShareByLevel` | `0.3, 0.4, 0.5` | Share of your axe blow a linked player takes at levels 1, 2 and 3. |
+| `maxLinked` | `8` | Most creatures one thrower keeps linked, and most one blow splits to. |
+| `reach` | `12` | How far from the struck creature a linked creature still takes the split, in blocks. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
@@ -245,71 +240,69 @@ Brewing leading Blocking makes the **Shielded Alchemist**. [Swap lead to Blockin
 
 [← Previous](/adapt/mutation-abilities/brewing#axes "Cleaving Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#chronos "Timeless Alchemist")
 
-**Bash Flask**
+### Bash Flask
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bash Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/1-bash-flask.4f2ac3095c7a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bash Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/1-bash-flask.5e6db239aed4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Guard Draught**
+First slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Guard Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/3-guard-draught.c7b0976dbe1a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Guard Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/3-guard-draught.e3fa113c20d4-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Your shield bash breaks a quarter of your active harmful brew over the creature you hit, a level stronger on that creature, and splashes everything near it.
 
-**Bulwark Cloud**
+How to use: Land a shield bash with a harmful splash or lingering potion you brewed in your Bandolier or hotbar.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `4000, 3000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `2, 3, 4` | Radius of the burst around the bashed creature at levels 1, 2 and 3, in blocks. |
+
+### Bulwark Cloud
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bulwark Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/2-bulwark-cloud.8faf5f3b668f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bulwark Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/2-bulwark-cloud.78942fae0d97-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Coated Rim
+Second slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Coated Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/1-coated-rim.6e4e53f964b8-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Raise your shield inside a lingering cloud you brewed: it becomes a dome that stops projectiles from outside and gives your allies inside its helpful effects.
 
-First slot. No cooldown.
-
-Drink a potion you brewed that has a harmful effect while holding a shield. Its effects skip you and coat the shield instead: the next few hits you block give its harmful effects to the attacker for a few seconds.
+How to use: Throw a lingering potion you brewed, stand in its cloud and raise your shield.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `2, 3, 4` | Blocked hits one coating lasts at levels 1, 2 and 3. |
-| `effectMillisByLevel` | `3000, 4000, 5000` | How long the coated effect lasts on an attacker at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `3, 4, 5` | Radius of the dome at levels 1, 2 and 3, in blocks. |
+| `lifeMillisByLevel` | `6000, 8000, 10000` | How long the dome stands at levels 1, 2 and 3, in milliseconds. |
+| `sweepTicks` | `2` | Ticks between projectile sweeps of the dome. |
+| `sweepMargin` | `2` | Blocks beyond the dome's edge a sweep looks for projectiles. |
+| `pulseTicks` | `20` | Ticks between doses of the cloud's helpful effects to allies inside. |
+| `lingeringShare` | `0.25` | Share of a helpful effect's brewed length each dose gives, as a lingering cloud does. |
+| `vanillaRadius` | `3` | Radius a planted cloud is read at where the platform cannot report it, in blocks. |
+| `standHeight` | `2` | Highest a player may stand above a cloud's centre and still count as inside it, in blocks. |
+| `shrinkPerTick` | `0.005` | Radius a cloud loses per tick once its dome ends, as vanilla's lingering clouds shrink. |
+| `cloudMemoryTicks` | `600` | Ticks a thrown cloud is remembered for a raise, as long as a vanilla lingering cloud lives. |
+| `stopTicks` | `8` | Ticks the spark of a stopped projectile shows. |
 
-### Planted Cloud
+### Guard Draught
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Planted Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/2-planted-cloud.559389ef7536-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Guard Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/3-guard-draught.c7b0976dbe1a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Guard Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/3-guard-draught.e3fa113c20d4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-Throw a lingering potion you brewed at your feet, then raise your shield and sneak inside the cloud. While you hold that stance, up to a time limit, the cloud keeps giving its effects at full size to every other mob or player in it.
+Press swap with your shield raised to drink your active helpful brew in an instant without lowering it. From level 3 a shield-disabling axe hit makes you drink it.
+
+How to use: Raise your shield and press swap hands.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdMillisByLevel` | `10000, 15000, 20000` | Longest the cloud is held at full size at levels 1, 2 and 3, in milliseconds. |
-
-### Emergency Draught
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Emergency Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/3-emergency-draught.f4f2e5724eee-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
-
-Passive: when an axe hit knocks down your raised shield or your shield breaks, the first potion you brewed with only helpful effects in your hotbar is drunk at once.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `drinkTicksByLevel` | `10, 7, 4` | Ticks the drink takes at levels 1, 2 and 3. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
@@ -317,36 +310,25 @@ Brewing leading Chronos makes the **Timeless Alchemist**. [Swap lead to Chronos]
 
 [← Previous](/adapt/mutation-abilities/brewing#blocking "Shielded Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#crafting "Forged Alchemist")
 
-**Stopwatch Flask**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Stopwatch Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/3-stopwatch-flask.f8fcf38be92b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stopwatch Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/3-stopwatch-flask.cc168a6c84d8-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Mended Hour**
+### Mended Hour
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mended Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/1-mended-hour.5e69501dfd13-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mended Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/1-mended-hour.6f1e2eb1144b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Cellar Aging
+First slot. Cooldown: 20 s, 15 s, 12 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Cellar Aging" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/1-cellar-aging.08629c0e1548-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: finished potions left in a brewing stand you placed keep aging, gaining a tenth more length every few minutes, up to a cap. Aging runs only while you are online.
+A Healing or Regeneration potion you brewed, drunk or splashed, also returns you, your allies and your pets to the best health held in the last few seconds and strips the harmful effects caught in that time. Pets get all the lost health back, players half of it up to 8.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stepMillisByLevel` | `600000, 420000, 300000` | Time per aging step at levels 1, 2 and 3, in milliseconds. |
-| `capPercentByLevel` | `25, 50, 75` | Most extra length aging gives at levels 1, 2 and 3, in percent. |
-| `maxStandsPerPlayer` | `16` | Most stands one player has aging at once. |
+| `cooldownMillisByLevel` | `20000, 15000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillisByLevel` | `3000, 4000, 5000` | How far back the best health is read at levels 1, 2 and 3, in milliseconds. |
+| `playerShare` | `0.5` | Share of the lost health a player gets back; pets and golems get all of it. |
+| `playerCapHealth` | `8` | Most health a player gets back from one potion. |
+| `retainMillis` | `6000` | How long a health sample is kept, in milliseconds; keep it at least as long as the longest window. |
+| `maxSamples` | `48` | Most health samples kept per target. |
 
 ### Echo Splash
 
@@ -357,28 +339,36 @@ Passive: finished potions left in a brewing stand you placed keep aging, gaining
 
 Second slot. No cooldown.
 
-Throw a splash potion you brewed and it splashes again at the same spot a moment later. The echo gives its lasting effects again, for part of their length, to every mob or player near the spot except you. Healing and Harming do not echo.
+Every splash potion you brewed breaks again two seconds later at the same spot, instant effects too. A ring marks the spot for the last second.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `echoByLevel` | `0.33, 0.5, 0.66` | Share of the potion's length the echo gives at levels 1, 2 and 3. |
+| `echoByLevel` | `0.66, 0.85, 1` | Share of a lasting effect's length the echo gives at levels 1, 2 and 3. |
+| `instantByLevel` | `0.5, 0.75, 1` | Share of Healing's and Harming's strength the echo gives at levels 1, 2 and 3. |
+| `radius` | `4` | Radius of the echo in blocks. |
 | `delayTicks` | `40` | Ticks between the splash and its echo. |
+| `telegraphTicks` | `20` | Ticks before the echo that its ring is shown. |
 
-### Last Draught
+### Stopwatch Flask
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Last Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/3-last-draught.c099c6ea5b7f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stopwatch Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/3-stopwatch-flask.f8fcf38be92b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stopwatch Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/3-stopwatch-flask.cc168a6c84d8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-Passive: when Second Chance saves you from a killing hit, the first potion you brewed in your hotbar that carries Healing or Regeneration is drunk at once, and its lasting effects can run longer than normal.
+Mobs hit by a harmful splash or cloud you brewed freeze in time for a moment and keep the full length of its effects for when they wake. Bosses freeze for half as long. Players are slowed and cannot jump instead.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lingeringByLevel` | `1, 1.5, 2` | How many times as long the potion's effects run, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `freezeMillisByLevel` | `1000, 1500, 2000` | How long mobs freeze at levels 1, 2 and 3, in milliseconds. |
+| `bossShare` | `0.5` | Share of the freeze a boss gets. |
+| `playerSlowMillisByLevel` | `750, 1000, 1250` | How long a player is slowed and kept from jumping at levels 1, 2 and 3, in milliseconds. |
+| `playerSlowAmplifier` | `2` | Slowness level a player gets, counted from 0. |
+| `playerLockoutMillis` | `15000` | Time a player cannot be slowed again after a slow, in milliseconds. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
@@ -386,88 +376,80 @@ Brewing leading Crafting makes the **Forged Alchemist**. [Swap lead to Crafting]
 
 [← Previous](/adapt/mutation-abilities/brewing#chronos "Timeless Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#discovery "Wayfaring Alchemist")
 
-**Infused Gear**
+### Infused Gear
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Infused Gear" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/1-infused-gear.3985416c7037-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Infused Gear" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/1-infused-gear.4f36e25bf126-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Mosaic Flask**
+First slot. No cooldown.
+
+Craft a potion you brewed into armor, tools or weapons: the piece gives its effect while worn or held until its charge runs out.
+
+How to use: Craft one armor piece, tool or weapon with one or two helpful drinkable potions you brewed, at any crafting grid.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `minutesPerBottleByLevel` | `10, 20, 30` | Minutes of charge one bottle adds at levels 1, 2 and 3, whatever its brewed length. |
+| `maxBottles` | `2` | Most bottles' worth of charge one effect on a piece holds. |
+| `toolsFromLevel` | `2` | Level from which tools and weapons take an infusion; armor always can. |
+| `dualEffectFromLevel` | `3` | Level from which one piece carries two different effects. |
+| `refreshTicks` | `40` | Ticks each refresh gives the effect; the refresh runs every second. |
+| `packRingSize` | `0.8` | Size of the pack ring drawn when a piece is infused, in blocks. |
+| `packRingTicks` | `8` | Ticks the pack ring stays. |
+
+### Compact Vials
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Compact Vials" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/2-compact-vials.e48ee7830ada-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown.
+
+Potions you brewed stack with identical ones.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `stackByLevel` | `4, 8, 16` | Bottles of a lasting brew one slot holds at levels 1, 2 and 3. |
+| `instantStackByLevel` | `2, 3, 4` | Bottles of a brew with an instant effect, such as Healing or Harming, one slot holds at levels 1, 2 and 3. |
+
+### Mosaic Flask
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mosaic Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/3-mosaic-flask.1ae7b3f3cbca-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mosaic Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/3-mosaic-flask.4cde8f1df29c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Compact Vials**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Compact Vials" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/2-compact-vials.e48ee7830ada-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-### Batch Brewing
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Batch Brewing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/1-batch-brewing.56a1d656e411-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Shift-click an item from your inventory into a brewing stand's top slot to brew extra rounds in a row. After each round the finished potions go to your inventory, and fresh bottles like the ones you started with, plus another of that item, are taken from it.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `roundsByLevel` | `1, 2, 3` | Extra rounds one shift-click brews at levels 1, 2 and 3. |
-
-### Thrifty Steep
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Thrifty Steep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/2-thrifty-steep.46c1bda8718f-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: a brew that finishes in a brewing stand you placed may leave its top-slot item unused, ready for the next round. It works only while you are online.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.15, 0.25, 0.35` | Chance a brew keeps its ingredient at levels 1, 2 and 3. |
-
-### Pocket Stand
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Pocket Stand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/3-pocket-stand.615985f6074e-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Third slot. No cooldown.
 
-Right-click the air with a brewing stand item in your main hand to open the last brewing stand you placed and used, from a distance. It must be in the same world and within reach, and it is forgotten when you log out.
+Craft splash potions you brewed into one flask. Each grid cell bursts where it sits in the grid, scaled up.
+
+How to use: Lay 2 or more splash or lingering potions you brewed in a crafting grid, take the flask and throw it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `32, 64, 128` | Farthest your stand can be at levels 1, 2 and 3, in blocks. |
+| `cellsByLevel` | `3, 5, 9` | Most potions one flask holds at levels 1, 2 and 3. |
+| `spacingByLevel` | `3, 4, 5` | Blocks between the centres of two neighbouring cells at levels 1, 2 and 3. |
+| `splashRadius` | `4` | Reach of each cell's splash in blocks; a vanilla splash reaches 4. |
+| `playerAmplifierCap` | `1` | Highest effect level index a cell gives a player; 1 is level II, the vanilla potion maximum. |
+| `pulseCloudTicks` | `600` | Ticks a lingering cell keeps pulsing where the platform has no clouds. |
+| `pulseEveryTicks` | `20` | Ticks between two pulses of a lingering cell where the platform has no clouds. |
+| `pulseShare` | `0.25` | Share of each lasting effect's length one pulse gives. |
+| `cueStepTicks` | `1` | Ticks between two rings landing, from the centre outward. |
+| `loudCells` | `3` | Cells whose breaking sound plays at full volume; the rest play softly. |
+| `fallbackDust` | `10` | Coloured dust particles a plain client sees per cell. |
+| `packRingSize` | `3` | Size of each cell's pack ring, in blocks. |
+| `packRingTicks` | `10` | Ticks each pack ring stays. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
 
 Brewing leading Discovery makes the **Wayfaring Alchemist**. [Swap lead to Discovery](/adapt/mutation-abilities/discovery#brewing)
 
 [← Previous](/adapt/mutation-abilities/brewing#crafting "Forged Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#enchanting "Runic Alchemist")
-
-**Laid Bare**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Laid Bare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-discovery/2-laid-bare.bed74e1e6621-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Specimen Jar**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Specimen Jar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-discovery/3-specimen-jar.ba8086f14e5d-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Seer's Draught
 
@@ -477,63 +459,71 @@ Brewing leading Discovery makes the **Wayfaring Alchemist**. [Swap lead to Disco
 
 First slot. No cooldown.
 
-Drink a Night Vision potion you brewed. While it lasts, up to a cap, chests, barrels and spawners around you, and ores close by, get an outline you can see through blocks.
+Drinking a Night Vision potion you brewed outlines every unlooted chest, barrel and decorated pot, every spawner, trial spawner and vault, and every suspicious block with a relic left in it through walls for as long as the Night Vision lasts, and names the nearest structure with its distance and direction.
+
+How to use: Drink a Night Vision potion you brewed.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `keenRangeByLevel` | `12, 16, 24` | How far chests and spawners show at levels 1, 2 and 3, in blocks. |
-| `oreRangeByLevel` | `4, 6, 8` | How far ores show at levels 1, 2 and 3, in blocks. |
-| `longestTicks` | `3600` | Longest the sight keeps scanning after one drink, in ticks. |
+| `lootRangeByLevel` | `24, 32, 48` | How far unlooted containers, spawners, vaults and relics are outlined at levels 1, 2 and 3, in blocks. |
+| `structureRangeByLevel` | `64, 96, 128` | How far the nearest generated structure is found at levels 1, 2 and 3, in blocks. |
+| `refreshTicks` | `60` | How often the outlines refresh while the Night Vision runs, in ticks. |
+| `outlineOverlapTicks` | `10` | Extra ticks each outline stays past the next refresh, so outlines never blink. |
+| `maxMarkers` | `64` | Most outlines shown at once. |
+| `lookupMillis` | `60000` | Shortest time between two structure searches from the same spot, in milliseconds. |
+| `lookupMoveBlocks` | `64` | How far you must move before a new structure search runs early, in blocks. |
 
-### Revealing Splash
+### Laid Bare
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Revealing Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-discovery/2-revealing-splash.202097d31bc5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Laid Bare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-discovery/2-laid-bare.bed74e1e6621-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Throw a splash potion you brewed: every mob or player it hits, except you, glows through walls for a while, and your action bar shows the health of the toughest one hit. Everyone can see the glow.
+Creatures your harmful splash or lingering potion reaches glow for you and your teammates, and the biggest shows its health. For 8 seconds every attacker hits a species in your Field Notes harder by your banked bonus for it, scaled up, plus a share of every blow. Players you hit only glow for you.
+
+How to use: Throw a harmful splash or lingering potion you brewed at creatures you have studied.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `glowMillisByLevel` | `5000, 8000, 12000` | How long splashed creatures glow at levels 1, 2 and 3, in milliseconds. |
+| `scaleByLevel` | `1.5, 2, 2.5` | Multiplier on your Field Notes banked bonus for the species at levels 1, 2 and 3, added as flat damage. |
+| `flatByLevel` | `0.1, 0.15, 0.2` | Share of every blow added on a species in your Field Notes at levels 1, 2 and 3. |
+| `markMillis` | `8000` | How long a mark keeps the bonus on a creature, in milliseconds. |
+| `glowMillis` | `10000` | How long a marked creature glows for you and your teammates, in milliseconds. |
+| `playerGlowMillis` | `5000` | How long a player you splash glows for you alone, in milliseconds. |
+| `allyRange` | `64` | How far a teammate may be from you to see the glow, in blocks. |
 
-### Climate Still
+### Specimen Jar
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Climate Still" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-discovery/3-climate-still.07a55374aa7b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Specimen Jar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-discovery/3-specimen-jar.ba8086f14e5d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: brewing stands you placed in the Nether, deserts or badlands brew faster. It works only while you are online.
+Use an awkward potion on a living creature of a species in your Field Notes to bottle its essence: an 8 minute potion no stand brews, such as Dolphin's Grace from a dolphin or Resistance from an iron golem. Each creature gives one bottle every 10 minutes, and an essence takes redstone or glowstone at a stand.
+
+How to use: Hold an awkward potion and use it on a creature you have studied; sneak at level 3 for a splash essence.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fasterByLevel` | `0.1, 0.2, 0.3` | How much faster stands brew in hot biomes at levels 1, 2 and 3. |
+| `essences` | `"minecraft:iron_golem=minecraft:resistance:0", "minecraft:dolphin=minecraft:dolphins_grace:0", "minecraft:allay=minecraft:haste:0", "minecraft:horse=minecraft:speed:1", "minecraft:axolotl=minecraft:regeneration:1", "minecraft:turtle=minecraft:water_breathing:0,minecraft:resistance:0", "minecraft:sniffer=minecraft:luck:0", "minecraft:breeze=minecraft:jump_boost:2", "minecraft:strider=minecraft:fire_resistance:0", "minecraft:glow_squid=minecraft:night_vision:0", "minecraft:bee=minecraft:regeneration:0", "minecraft:phantom=minecraft:slow_falling:0", "minecraft:wandering_trader=minecraft:invisibility:0"` | Essence table in unlock order, one species per row as species=effect:amplifier, more effects after commas. |
+| `speciesByLevel` | `5, 9, 13` | How many rows of the essence table are unlocked at levels 1, 2 and 3. |
+| `lengthTicks` | `9600` | Length of every essence effect, in ticks. |
+| `perCreatureMillis` | `600000` | How long one creature waits before it can be bottled again, in milliseconds. |
+| `splashFromLevel` | `3` | Level from which sneaking while bottling makes a splash essence. |
+| `redstoneLength` | `2` | How much longer redstone at a stand makes an essence. |
+| `glowstoneLength` | `0.5` | Share of its length an essence keeps when glowstone at a stand raises its level. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
 
 Brewing leading Enchanting makes the **Runic Alchemist**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#brewing)
 
 [← Previous](/adapt/mutation-abilities/brewing#discovery "Wayfaring Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#excavation "Earthen Alchemist")
-
-**Brimming Runes**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Brimming Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/2-brimming-runes.60f2dd951c7d-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Charmed Flask**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Charmed Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/3-charmed-flask.ecc8d6764875-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Charmed Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/3-charmed-flask.e26f42bda84c-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Enchanted Vials
 
@@ -544,44 +534,73 @@ Brewing leading Enchanting makes the **Runic Alchemist**. [Swap lead to Enchanti
 
 First slot. No cooldown.
 
-Add an enchanted book as the last ingredient in a stand holding regular potions. The strongest matching enchantment gives the potions a second effect. Sharpness gives Strength, Protection gives Resistance, Fire Protection gives Fire Resistance and Feather Falling gives Slow Falling. Respiration gives Water Breathing, Efficiency gives Haste and Depth Strider gives Dolphin's Grace. A successful brew uses the whole book. If none of its enchantments match, the stand refuses the book or returns it when the brew finishes.
+Brew an enchanted book into a potion to add its matching effect for the potion's whole length. At the top level a book with two matching enchantments adds both effects, and a book at its highest level adds its effect at II, except Resistance.
+
+How to use: Put an enchanted book with Protection, Efficiency, Sharpness, Fire Protection, Respiration, Feather Falling or Depth Strider in your brewing stand over finished potions.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.25, 0.5, 0.75` | Share of the potion's length the second effect lasts at levels 1, 2 and 3. |
-| `shortestTicks` | `600` | Shortest the second effect lasts, in ticks, for instant potions. |
+| `instantPotionTicks` | `1800` | Ticks an added effect lasts on a potion with no lasting effect of its own, such as Healing. |
+| `secondBookFromLevel` | `3` | Mutation level from which a book with two matching enchantments adds both effects. |
+| `mostAddedEffects` | `2` | Most effects one brew adds to a bottle. |
+| `topBookAmplifierFromLevel` | `3` | Mutation level from which a book at its enchantment's maximum adds the effect at level II. |
+| `heldAtLevelOne` | `"minecraft:resistance"` | Effects that are always added at level I, whatever the book. |
+| `fallbackGlyphs` | `24` | Enchant glyph particles a plain client sees drift into the stand. |
 
-### Distilled Levels
+### Brimming Runes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Distilled Levels" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/2-distilled-levels.8ec6483cabe8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brimming Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/2-brimming-runes.60f2dd951c7d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Brew Bottles o' Enchanting that store your own experience points: each bottle takes experience from you when the brew finishes and gives back less when thrown. A bottle you cannot pay for comes out as an empty glass bottle.
+While a potion you brewed runs on you, enchantments that match its effect on your gear work as if higher than their limit.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lossByLevel` | `0.3, 0.2, 0.1` | Share of the experience lost on the way at levels 1, 2 and 3. |
-| `experiencePerBottle` | `7` | Experience a bottle o' enchanting gives back on average. |
+| `bonusByLevel` | `1, 1, 2` | Extra levels for weapon and tool enchantments at levels 1, 2 and 3. |
+| `armorBonus` | `1` | Most extra levels an armor enchantment gains. |
+| `familiesAllFromLevel` | `2` | Mutation level from which every matching family is raised at once; below it only the first in the family order. |
+| `familyOrder` | `"weapon", "tool", "protection", "fire", "falling"` | Which family is raised when only one is: the first in this list with a running brew. Names: weapon, tool, protection, fire, falling. |
+| `highestLevel` | `10` | Highest level a raised enchantment acts at. |
+| `protectionPointCap` | `20` | Most protection points the raise may add; the vanilla total of 20 still caps every blow. |
+| `fallbackGlyphs` | `8` | Enchant glyph particles a plain client sees when a raised brew is drunk. |
 
-### Cleansing Splash
+### Charmed Flask
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cleansing Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/3-cleansing-splash.9e001f4fb236-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Charmed Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/3-charmed-flask.ecc8d6764875-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Charmed Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/3-charmed-flask.e26f42bda84c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Throw a splash potion you brewed that carries Healing or Regeneration onto items lying on the ground. Each Curse of Vanishing or Curse of Binding on them may wash off.
+Combine an enchanted book with a splash potion you brewed in an anvil to charm the potion.
+
+How to use: Put a splash or lingering potion you brewed in the anvil's left slot and an enchanted book with Punch, Flame, Power, Infinity or Multishot in the right slot.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.4, 0.7, 1` | Chance to wash each curse at levels 1, 2 and 3. |
+| `anvilCostLevels` | `5, 10, 15` | Anvil levels one charm costs at levels 1, 2 and 3. |
+| `charmsPerBottleByLevel` | `1, 1, 2` | Charms one bottle holds at levels 1, 2 and 3. |
+| `punchAndFlameFromLevel` | `1` | Mutation level that unlocks Punch and Flame. |
+| `powerAndInfinityFromLevel` | `2` | Mutation level that unlocks Power and Infinity. |
+| `multishotFromLevel` | `3` | Mutation level that unlocks Multishot. |
+| `multishotShare` | `0.7` | Share of strength and length each Multishot burst gives at its centre. |
+| `multishotSpacing` | `3` | Blocks from the impact to each side burst of Multishot. |
+| `burstRadius` | `4` | Reach of each Multishot burst in blocks; a vanilla splash reaches 4. |
+| `infinityLengthMultiplier` | `2` | Life multiplier an Infinity cloud gets; it also stops shrinking. |
+| `powerCap` | `2` | Highest effect level index Power raises to; 2 is level III. |
+| `punchStrength` | `1.2` | Horizontal push Punch gives each creature. |
+| `punchLift` | `0.35` | Upward push Punch gives each creature. |
+| `flameTicks` | `80` | Ticks Flame sets each creature alight. |
+| `cloudRadius` | `3` | Radius of a cloud the platform reports no size for. |
+| `cloudTicks` | `600` | Life in ticks of a cloud the platform reports no life for. |
+| `fallbackGlyphs` | `18` | Enchant glyph particles a plain client sees at each burst. |
 
 ## Excavation {#excavation .pt-4 .pt-md-0}
 
@@ -589,76 +608,75 @@ Brewing leading Excavation makes the **Earthen Alchemist**. [Swap lead to Excava
 
 [← Previous](/adapt/mutation-abilities/brewing#enchanting "Runic Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#golemancy "Clockwork Alchemist")
 
-**Sapper's Flask**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Sapper&#x27;s Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/2-sappers-flask.c851dd2d7ef5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sapper&#x27;s Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/2-sappers-flask.7a4b9b28d933-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Quickmud**
+### Quickmud
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quickmud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/1-quickmud.0017544b69db-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quickmud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/1-quickmud.944d448a3d20-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Mudslinger**
+First slot. No cooldown.
+
+A harmful potion you brewed that breaks on soft ground turns it to quickmud: mobs stick fast and keep getting the potion. Players are slowed.
+
+How to use: Throw a harmful splash or lingering potion you brewed at dirt, sand, gravel, clay, mud, snow or soul soil without sneaking.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `sizeByLevel` | `3, 5, 7` | Side of the square patch at levels 1, 2 and 3, in blocks. |
+| `lifeMillisByLevel` | `6000, 8000, 10000` | How long the patch lasts at levels 1, 2 and 3, in milliseconds. |
+| `doseMillisByLevel` | `3000, 4000, 5000` | How long each dose of the brew lasts at levels 1, 2 and 3, in milliseconds. |
+| `playerJumpGapMillis` | `1500` | How long a player on the patch is kept from jumping before a jump window opens, in milliseconds. |
+| `playerJumpWindowMillis` | `500` | How long the jump window stays open, in milliseconds. |
+| `playerSlownessAmplifier` | `2` | Slowness amplifier given to players on the patch; 2 is Slowness III. |
+| `passTicks` | `5` | Ticks between checks of the creatures on the patch. |
+| `doseTicks` | `20` | Ticks between doses of the brew. |
+| `feetBelow` | `0.5` | How far below the patch top a creature's feet may be and still count as on it, in blocks. |
+| `feetAbove` | `1` | How far above the patch top a creature's feet may be and still count as on it, in blocks. |
+| `fallbackDust` | `24` | Most ground dust particles a plain client sees at once. |
+
+### Sapper's Flask
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Sapper&#x27;s Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/2-sappers-flask.c851dd2d7ef5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sapper&#x27;s Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/2-sappers-flask.7a4b9b28d933-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
+
+Sneak and throw a splash potion you brewed at soft ground: it dissolves a crater and the soil comes to your pack.
+
+How to use: Sneak and throw a splash potion you brewed at soft ground with a shovel on your hotbar.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `2, 2.5, 3` | Radius of the crater at levels 1, 2 and 3, in blocks. |
+| `blocksPerTick` | `64` | Blocks dissolved per tick, before the server-wide cap. |
+| `fallbackDust` | `24` | Most block dust particles a plain client sees for one crater. |
+
+### Mudslinger
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mudslinger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/3-mudslinger.9edf9ce6ba3e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mudslinger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/3-mudslinger.62cdd4a6c451-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Soaked Ground
+Third slot. No cooldown. Requires [Clod Hurler](/adapt/20-skill-excavation#clod-hurler-excavation-clod-hurler).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Soaked Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/1-soaked-ground.522af48a114b-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+With a harmful brew as your active dose, Clod Hurler's clods carry it, burst where they land and fly at more targets.
 
-First slot. No cooldown.
-
-Throw a splash potion you brewed onto soft ground such as dirt, sand, gravel, clay or mud to soak a 3 by 3 patch. Every mob or player other than you standing on it keeps getting a short dose of the potion's lasting effects until the patch dries. Master Distiller makes the patch last longer.
+How to use: Carry a harmful potion you brewed in your Alchemist's Bandolier, off hand or hotbar and dig soft ground with a shovel while a hostile is in sight.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `patchMillisByLevel` | `6000, 10000, 14000` | How long the patch lasts at levels 1, 2 and 3, in milliseconds. |
-| `effectMillisByLevel` | `3000, 4000, 5000` | How long each dose from the patch lasts at levels 1, 2 and 3, in milliseconds. |
-| `lingeringBonus` | `0.5` | Extra patch time with Lingering Brew learned, as a share. |
-
-### Mud Cellar
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Mud Cellar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/2-mud-cellar.d6e428b5a761-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: brewing stands you placed on mud, packed mud, clay or soul soil brew faster, and the potions they brew last longer. It works only while you are online.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fasterByLevel` | `0.1, 0.2, 0.3` | How much faster the stand brews at levels 1, 2 and 3. |
-| `longerByLevel` | `0.1, 0.15, 0.2` | How much longer its potions last at levels 1, 2 and 3. |
-
-### Digger's Draught
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Digger's Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/3-diggers-draught.ea935dda02e8-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Drink a Haste potion you brewed with a shovel in your main hand. While its Haste lasts, up to a cap, each block you dig with a shovel without sneaking also breaks extra blocks around it in the plane you face, each costing shovel durability.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `longestMillisByLevel` | `30000, 45000, 60000` | Longest the carving lasts at levels 1, 2 and 3, in milliseconds. |
-| `durabilityPerBlock` | `1` | Shovel durability each extra block costs. |
-| `fallbackBonusBlocks` | `4` | Extra blocks per dig when Tunneler is disabled. |
+| `targetsByLevel` | `1, 2, 3` | Hostiles each dig throws a clod at, at levels 1, 2 and 3. |
+| `burstByLevel` | `2, 2.5, 3` | Radius of each clod's burst at levels 1, 2 and 3, in blocks. |
+| `lengthByLevel` | `0.6, 0.8, 1` | Share of the brew's length each burst gives at levels 1, 2 and 3. |
+| `dosePerClod` | `0.125` | Share of a bottle each clod draws, rounded to whole quarters of a bottle over several clods. |
+| `fallbackRingPoints` | `12` | Dust points in the plain burst ring. |
 
 ## Golemancy {#golemancy .pt-4 .pt-md-0}
 
@@ -666,72 +684,72 @@ Brewing leading Golemancy makes the **Clockwork Alchemist**. [Swap lead to Golem
 
 [← Previous](/adapt/mutation-abilities/brewing#excavation "Earthen Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#herbalism "Verdant Alchemist")
 
-**Quickened Frames**
+### Quickened Frames
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quickened Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/1-quickened-frames.f5c2dd3078dd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quickened Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/1-quickened-frames.4650f881ed88-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Siege Flask**
+First slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Siege Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/3-siege-flask.7a717f36d265-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Siege Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/3-siege-flask.37248a8422c6-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Haste or Speed you splash on your golems makes them work faster, Strength makes them hit harder, Resistance makes them tougher, for longer than on you.
 
-**Flask Bearer**
+How to use: Throw a helpful splash or lingering potion you brewed so it reaches your golems, and stay within 48 blocks of them.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `workByLevel` | `2, 2.5, 3` | How many times as fast a golem works under Haste or Speed, at levels 1, 2 and 3. |
+| `strengthByLevel` | `0.5, 0.75, 1` | Share of extra damage a golem deals to creatures under Strength, at levels 1, 2 and 3. Players take no extra. |
+| `resistByLevel` | `0.3, 0.45, 0.6` | Share of damage a golem under Resistance does not take, at levels 1, 2 and 3. |
+| `lengthMultiplierByLevel` | `2, 3, 4` | How many times as long the potion lasts on a golem, at levels 1, 2 and 3. |
+| `ownerReach` | `48` | How close you must be to a golem for its boost to count and its time to run, in blocks. |
+| `maxBoostedByLevel` | `8, 12, 16` | How many golems can carry a boost at once, at levels 1, 2 and 3. |
+
+### Flask Bearer
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Flask Bearer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/2-flask-bearer.9a9190fbf0e0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Flask Bearer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/2-flask-bearer.576507376a9a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Tonic Golem
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Tonic Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/1-tonic-golem.b1aadf729efc-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Throw a splash potion you brewed with only helpful effects at your golems. Each of your golems it hits keeps the effects several times as long, and passes them at normal length to you and your other golems close to it.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lengthMultiplierByLevel` | `2, 3, 4` | How many times as long the brew lasts on your golem, at levels 1, 2 and 3. |
-| `shareRadiusByLevel` | `4, 5, 6` | How close you or another golem must be to share the effect, in blocks, at levels 1, 2 and 3. |
-
-### Golem Salve
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Salve" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/2-golem-salve.08c8463c7cac-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Second slot. No cooldown.
 
-Throw a splash potion you brewed that carries Healing or Regeneration at your golems. On them Healing heals several times as much, and Regeneration lasts several times as long.
+Load a potion you brewed into your golem: it heals you and allies when low and splashes harmful brews on its target.
+
+How to use: Right-click one of your golems with a potion you brewed.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `strengthByLevel` | `2, 3, 4` | How many times as strong the healing is on your golems, at levels 1, 2 and 3. |
+| `slotsByLevel` | `1, 2, 3` | Potions one golem can hold at levels 1, 2 and 3. |
+| `reachByLevel` | `8, 10, 12` | How far from the golem a helpful throw reaches, in blocks, at levels 1, 2 and 3. |
+| `healSpacingMillisByLevel` | `6000, 5000, 4000` | Least time between helpful throws from one golem, in milliseconds, at levels 1, 2 and 3. |
+| `throwSpacingMillisByLevel` | `8000, 6000, 5000` | Least time between harmful throws from one golem, in milliseconds, at levels 1, 2 and 3. |
+| `healthThreshold` | `0.5` | Share of maximum health below which a helpful throw goes out. |
+| `splashRadius` | `2.5` | Radius of a harmful splash, in blocks. |
+| `throwRange` | `16` | How far from the golem its target may stand for a harmful throw, in blocks. |
 
-### Patina Brew
+### Siege Flask
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Patina Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/3-patina-brew.63cf2c91be24-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Siege Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/3-siege-flask.7a717f36d265-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Siege Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/3-siege-flask.37248a8422c6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Throw a splash potion you brewed that carries Wither or Haste at your copper golems. Wither ages each one a patina stage (more armor under Copper Frame), and Haste scrapes one back a stage (faster). The new stage is waxed in place for a while, then weathering goes on.
+Creatures your harmful splash hits are marked; your fighting golems nearby attack them and hit harder.
+
+How to use: Throw a harmful splash or lingering potion you brewed at creatures.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdMillisByLevel` | `600000, 1200000, 1800000` | How long the new stage holds before weathering resumes, at levels 1, 2 and 3, in milliseconds. |
+| `markMillisByLevel` | `10000, 12000, 15000` | How long a creature stays marked, in milliseconds, at levels 1, 2 and 3. |
+| `reachByLevel` | `24, 32, 48` | How far from a marked creature a golem still answers, in blocks, at levels 1, 2 and 3. |
+| `bonusByLevel` | `0.25, 0.4, 0.5` | Share of extra damage golems deal to a marked creature, at levels 1, 2 and 3. Players take no extra. |
 
 ## Herbalism {#herbalism .pt-4 .pt-md-0}
 
@@ -739,35 +757,34 @@ Brewing leading Herbalism makes the **Verdant Alchemist**. [Swap lead to Herbali
 
 [← Previous](/adapt/mutation-abilities/brewing#golemancy "Clockwork Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#hunter "Feral Alchemist")
 
-**Reaping Splash**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Reaping Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/3-reaping-splash.8e5d743bc3e9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Reaping Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/3-reaping-splash.110a6c6bff8d-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Strangling Ivy**
+### Strangling Ivy
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Strangling Ivy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/1-strangling-ivy.7e8c430a8908-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Strangling Ivy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/1-strangling-ivy.420a06b5d9fc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Wild Ingredients
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Wild Ingredients" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/1-wild-ingredients.6390470d45cf-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 First slot. No cooldown.
 
-Brew flower potions that bottle the effect each small flower gives in suspicious stew, such as Night Vision, Jump Boost or Poison. Higher levels unlock more flowers, and a flower you have not unlocked yet brews a potion with no effect.
+A harmful splash or lingering potion you brewed that bursts near a flying creature grows ivy from the ground below it. The ivy drags phantoms, blazes, ghasts, vexes, breezes, hostile bees and anything climbing a wall or hanging in the air down to the ground and holds it there, with the potion's lasting effects running 1.5 times as long. Bosses are never dragged. A player in the air is only slowed.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `flowersByLevel` | `2, 4, 8` | Flowers unlocked at levels 1, 2 and 3, out of 8. |
-| `baseTicksByLevel` | `600, 900, 1200` | Length of a flower brew at levels 1, 2 and 3, in ticks. |
+| `reachByLevel` | `6, 9, 12` | How far below a flying creature the ivy searches for ground at levels 1, 2 and 3, in blocks. |
+| `holdMillisByLevel` | `3000, 4000, 5000` | How long a dragged creature is held at levels 1, 2 and 3, in milliseconds. |
+| `maxPerThrowByLevel` | `3, 4, 6` | Most creatures one throw grounds at levels 1, 2 and 3. |
+| `fliers` | `"minecraft:phantom", "minecraft:blaze", "minecraft:ghast", "minecraft:vex", "minecraft:breeze", "minecraft:bee"` | Creature types that always count as fliers. |
+| `ghastHover` | `2` | How high above the ground block a ghast is left, in blocks. |
+| `lastingStretch` | `1.5` | Multiplier on the length of the brew's lasting effects on a held creature. |
+| `climbTicks` | `6` | Ticks the ivy takes to climb to the creature before the pull starts. |
+| `dragTicks` | `10` | Ticks the pull down to the ground takes. |
+| `dragStepTicks` | `2` | Ticks between moves while a creature is dragged. |
+| `releaseTicks` | `6` | Ticks the ivy takes to wither when the hold ends. |
+| `leash` | `3` | How far a held creature may be knocked from its spot before the hold ends, in blocks. |
+| `groundGap` | `2` | Blocks below a creature that must be open for it to count as airborne. |
+| `playerSpeedShare` | `0.5` | Share of speed an airborne player keeps after the splash. |
+| `playerSlownessTicks` | `40` | Length of the Slowness I an airborne player gets, in ticks. |
 
 ### Tonic Rain
 
@@ -776,30 +793,40 @@ Brew flower potions that bottle the effect each small flower gives in suspicious
 <video aria-label="Third-person demonstration of Tonic Rain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/2-tonic-rain.88efd0091a9e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-Throw a splash potion you brewed that carries Healing or Regeneration: every crop around the spot where it lands grows a few stages at once.
+A Healing or Regeneration splash or lingering potion you brewed ripens the crops it bursts over, including nether wart, cocoa and sweet berries, and a lingering cloud grows the crops under it one stage every 4 seconds for its life. Each crop spot grows once per 10 minutes. Crops grown this way pay no harvest XP.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stagesByLevel` | `1, 2, 3` | Growth stages each crop gains at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `4, 5, 6` | Radius crops are grown within at levels 1, 2 and 3, in blocks. |
+| `stagesByLevel` | `2, 3, 4` | Growth stages each crop gains at levels 1, 2 and 3. |
+| `layers` | `3` | Layers grown, centred on the burst. |
+| `cropsPerTick` | `64` | Most crops grown in one tick. |
+| `spotLockTicks` | `12000` | How long a spot waits before another throw may grow it, in ticks. |
+| `pulseTicks` | `80` | Ticks between the growth pulses of a lingering cloud. |
+| `pulseStages` | `1` | Stages a lingering cloud grows each pulse. |
+| `cloudRadius` | `3` | Radius assumed for a cloud that reports none, in blocks. |
+| `cloudLifeTicks` | `600` | Life assumed for a cloud that reports none, in ticks. |
 
-### Compost Fuel
+### Reaping Splash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Compost Fuel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/3-compost-fuel.df63db080620-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Reaping Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/3-reaping-splash.8e5d743bc3e9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaping Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/3-reaping-splash.110a6c6bff8d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Right-click a brewing stand you placed with bone meal to fuel it in place of blaze powder. Each bone meal adds a few brews of fuel, up to a full stand's worth.
+A Harming splash or lingering potion you brewed that bursts over crops reaps every ripe one in reach, replants each from its own seeds and sends the harvest to your inventory. Creatures in the burst still take the Harming.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `brewsByLevel` | `2, 3, 4` | Brews of fuel one bone meal gives at levels 1, 2 and 3. |
-| `fullFuel` | `20` | Most fuel a stand holds, in brews, as a full blaze powder load. |
+| `radiusByLevel` | `4, 6, 8` | Radius ripe crops are reaped within at levels 1, 2 and 3, in blocks. |
+| `layers` | `5` | Layers reaped, centred on the burst. |
+| `cropsPerTick` | `64` | Most crops reaped in one tick. |
 
 ## Hunter {#hunter .pt-4 .pt-md-0}
 
@@ -807,76 +834,73 @@ Brewing leading Hunter makes the **Feral Alchemist**. [Swap lead to Hunter](/ada
 
 [← Previous](/adapt/mutation-abilities/brewing#herbalism "Verdant Alchemist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/brewing#kinetics "Kinetic Alchemist")
 
-**Adrenal Brew**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Adrenal Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-adrenal-brew.34d804972d20-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Adrenal Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-adrenal-brew.4ee1c6b087f1-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Homing Draught**
+### Homing Draught
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Homing Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/1-homing-draught.b0f7288b58be-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Homing Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/1-homing-draught.d3ec9b49a95a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Lure Cloud**
+First slot. No cooldown.
+
+Splash potions you brewed curve toward prey you have recently wounded or trail, and break on it. They turn gently onto players.
+
+How to use: Throw a splash potion you brewed near a creature you hurt in the last 10 seconds.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `coneDegreesByLevel` | `20, 25, 30` | Half-angle of the cone ahead of the bottle that prey must lie in at levels 1, 2 and 3, in degrees. |
+| `rangeByLevel` | `8, 12, 16` | How far from the bottle prey can be at levels 1, 2 and 3, in blocks. |
+| `playerTurnRate` | `0.3` | How much of the turn rate applies against players. |
+| `turnDegreesPerTick` | `10` | Most the bottle turns toward a creature in one tick, in degrees. |
+| `woundTicks` | `200` | How long a creature you hurt stays prey, in ticks. |
+| `maxFlightTicks` | `100` | Longest a bottle is steered, in ticks. |
+| `refreshTicks` | `4` | Ticks between reads of the Blood Trail while a bottle flies. |
+
+### Lure Cloud
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lure Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/2-lure-cloud.a64d080df61f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lure Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/2-lure-cloud.a606c1ed6cc8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Scent Brew
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Scent Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/1-scent-brew.126342465801-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: every mob your splash or lingering potion reaches leaves a blood trail only you can see for a while, so you can track it. At level 3, killing one of those mobs while its trail lasts may drop a trophy (extra leather, bones and similar) as Stalker's Trail does.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `trailTicksByLevel` | `200, 400, 600` | How long the trail lasts at levels 1, 2 and 3, in ticks. |
-| `cleanKillLevel` | `3` | Level from which a kill on the trail counts as clean for Trophy Skinner. |
-| `unlearnedDropChance` | `0.25` | Trophy chance on a clean kill when Trophy Skinner is not learned. |
-| `trailThickness` | `0.06` | Thickness of the trail line. |
-| `displayTicks` | `30` | How long each trail segment shows, in ticks. |
-
-### Snare Bait
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Snare Bait" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/2-snare-bait.432197f423d0-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Second slot. No cooldown.
 
-Throw a lingering potion you brewed onto a snare you set with Stalker's Trail: the cloud soaks into it instead of spreading. When a hostile mob steps next to that snare, the potion bursts out around it, giving its effects to every mob or player close by except you.
+Monsters around a lingering potion you brewed are drawn into its cloud while it lasts, and walk back in when pushed out. Players, pets, villagers and bosses are never pulled.
+
+How to use: Throw a lingering potion you brewed near monsters.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `widthByLevel` | `2, 3, 4` | Width of the burst at levels 1, 2 and 3, in blocks. |
+| `reachByLevel` | `12, 16, 20` | How far from the cloud monsters are drawn at levels 1, 2 and 3, in blocks. |
+| `capByLevel` | `12, 16, 24` | Most monsters drawn at once at levels 1, 2 and 3. |
+| `reachHeight` | `8` | How far above and below the cloud monsters are drawn from, in blocks. |
+| `pathSpeed` | `1.1` | Speed monsters walk toward the cloud, as a share of their normal pace. |
+| `stayShare` | `0.5` | Share of the cloud's radius a monster stands inside before it is left alone. |
+| `stayRadius` | `1.5` | Least distance from the middle that counts as inside, in blocks. |
+| `cloudTicks` | `600` | Cloud life used when the platform cannot read it, in ticks. |
+| `cloudRadius` | `3` | Cloud radius used when the platform cannot read it, in blocks. |
+| `pullTicks` | `10` | How long the thread to a newly drawn monster shows, in ticks. |
 
-### Brewed Instinct
+### Adrenal Brew
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brewed Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-brewed-instinct.8b3e63ef7cd7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Adrenal Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-adrenal-brew.34d804972d20-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Adrenal Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-adrenal-brew.4ee1c6b087f1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: Regeneration and Resistance that your abilities give you the moment you are hit, such as Blood Frenzy's Regeneration and Hunter's Resistance, last longer.
+When a creature strikes you while Hunter's struck reflex is live, every potion effect you brewed and drank rises one level for a few seconds, then returns to what it was. Resistance stops at level II.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `longerByLevel` | `0.25, 0.4, 0.6` | How much longer the buffs last at levels 1, 2 and 3. |
-| `windowMillis` | `150` | How soon after a hit a buff counts as Hunter's, in milliseconds. |
+| `windowMillisByLevel` | `4000, 5000, 6000` | How long the surge lasts after a hit at levels 1, 2 and 3, in milliseconds. |
+| `maxAmplifier` | `2` | Highest effect level a surge can reach, counted from 0 so 2 is level III. |
+| `resistanceMaxAmplifier` | `1` | Highest Resistance level a surge can reach, counted from 0 so 1 is level II. |
 
 ## Kinetics {#kinetics .pt-4 .pt-md-0}
 
@@ -897,7 +921,7 @@ Passive: any splash potion you throw also bursts where it lands, throwing every 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `2, 3, 4` | Burst radius at levels 1, 2 and 3, in blocks. |
+| `radiusByLevel` | `3, 4, 5` | Burst radius at levels 1, 2 and 3, in blocks. |
 | `forceShareByLevel` | `0.5, 0.75, 1` | Share of Windburst's throw the burst uses at levels 1, 2 and 3. |
 | `fallbackForce` | `1` | Throw force when Windburst is disabled. |
 
@@ -910,13 +934,15 @@ Passive: any splash potion you throw also bursts where it lands, throwing every 
 
 Second slot. No cooldown.
 
-Passive: you and your teammates take no fall damage landing inside a lingering potion cloud you threw, and bounce back up instead, higher after longer falls.
+You and your allies landing a drop inside a splash or lingering cloud you brewed bounce back up as with Rubber Soul and take no fall damage there. A splash's mist also clings to the creatures it hit for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `bounceShareByLevel` | `0.5, 0.75, 1` | Share of Rubber Soul's bounce at levels 1, 2 and 3. |
 | `fallbackBounciness` | `0.5` | Least bounce used, and the bounce when Rubber Soul is disabled. |
+| `splashMistMillisByLevel` | `10000, 18000, 26000` | How long a splash's mist lasts at levels 1, 2 and 3, in milliseconds. |
+| `minDropBlocks` | `3` | Least drop, from the top of the jump to the landing, that bounces, in blocks. |
 
 ### Weighted Draught
 
@@ -926,12 +952,12 @@ Passive: you and your teammates take no fall damage landing inside a lingering p
 
 Third slot. No cooldown.
 
-Drink a potion you brewed with a mace or spear in your main hand to resist knockback, explosions included, for a while, as Heavy Frame does but without its slowdown.
+Drinking a potion you brewed while a mace or spear is in your hotbar gives you Heavy Frame's knockback resistance for a while, without the slowdown.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `braceMillisByLevel` | `10000, 15000, 20000` | How long the brace lasts at levels 1, 2 and 3, in milliseconds. |
+| `braceMillisByLevel` | `20000, 40000, 60000` | How long the brace lasts at levels 1, 2 and 3, in milliseconds. |
 | `fallbackResistance` | `0.6` | Knockback resistance when Heavy Frame is disabled. |
 
 ## Nether {#nether .pt-4 .pt-md-0}
@@ -970,7 +996,7 @@ Brew a fungal awkward potion that carries Fire Resistance or Slow Falling for a 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraTicksByLevel` | `200, 400, 600` | Length of the extra effect at levels 1, 2 and 3, in ticks. |
+| `extraTicksByLevel` | `600, 1200, 1800` | Length of the extra effect at levels 1, 2 and 3, in ticks. |
 | `brewingTicks` | `400` | Brewing time of a fungus base, in ticks. |
 
 ### Quenching Draught
@@ -982,11 +1008,12 @@ Brew a fungal awkward potion that carries Fire Resistance or Slow Falling for a 
 
 Third slot. No cooldown.
 
-Drink a potion you brewed while you are on fire to put the fire out at once. The burn time you had left turns into Regeneration, up to a cap.
+Every potion you brew and drink guards you against fire. If you are already burning, it also puts out the flames and turns the burn time into Regeneration.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `wardTicksByLevel` | `200, 400, 600` | Fire Resistance granted by drinking your own brew at each rank, in ticks. |
 | `burnSecondsPerRegenSecondByLevel` | `2, 1.5, 1` | Seconds of burn that make one second of Regeneration, at levels 1, 2 and 3. |
 | `maxRegenerationTicks` | `400` | Longest Regeneration one drink gives, in ticks. |
 
@@ -1019,14 +1046,14 @@ Drink a potion you brewed to start scanning for ores around you, repeated every 
 <video aria-label="First-person demonstration of Acid Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/2-acid-flask.212da896d23b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+Second slot. Cooldown: 12 s, 8 s, 5 s at levels 1, 2 and 3.
 
 Throw a harmful splash potion you brewed at stone, deepslate or ore while a pickaxe is in your hotbar. It eats through a few connected rock blocks, which drop what that pickaxe would mine from them. Blocks the pickaxe cannot mine are left alone.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `2, 4, 8` | Most blocks one splash eats at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `12000, 8000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `blocksByLevel` | `4, 8, 16` | Most blocks one splash eats at levels 1, 2 and 3. |
 
 ### Mineral Brew
 
@@ -1042,7 +1069,7 @@ Passive: redstone dust from redstone ore you mine is marked as yours. When you u
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `addedMultiplierByLevel` | `1.15, 1.3, 1.5` | How many times the usual added length your own redstone gives, at levels 1, 2 and 3. |
+| `addedMultiplierByLevel` | `1.25, 1.5, 2` | How many times the usual added length your own redstone gives, at levels 1, 2 and 3. |
 
 ## Ranged {#ranged .pt-4 .pt-md-0}
 
@@ -1080,9 +1107,10 @@ Brew an Eagle Draught and drink it. While it lasts, a ring marks where each arro
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `draughtMillisByLevel` | `180000, 300000, 480000` | How long an Eagle Draught lasts when brewed at levels 1, 2 and 3, in milliseconds. |
+| `draughtMillisByLevel` | `240000, 480000, 720000` | How long an Eagle Draught lasts when brewed at levels 1, 2 and 3, in milliseconds. |
 | `spotTicks` | `60` | How long a spotted target glows, in ticks. |
 | `fallbackLockRange` | `32` | Lock range doubled for spotting when Heartseeker is disabled, in blocks. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
 
 ### Tipped Recovery
 
@@ -1093,12 +1121,13 @@ Brew an Eagle Draught and drink it. While it lasts, a ring marks where each arro
 
 Third slot. No cooldown.
 
-Passive: when Arrow Recovery gives you back an arrow from a mob or player that your splash or lingering potion reached recently, the arrow may come back tipped with that potion's effects.
+Your arrows that hit a monster under one of your potions can tip one of your plain arrows with that potion, up to a few arrows for each potion you threw.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.25, 0.4, 0.6` | Chance a recovered arrow comes back tipped, at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.5, 0.75, 1` | Chance a hit tips a plain arrow, at levels 1, 2 and 3. |
+| `tipsPerBottleByLevel` | `3, 5, 8` | Most arrows one thrown potion or cloud can tip, at levels 1, 2 and 3. |
 
 ## Rift {#rift .pt-4 .pt-md-0}
 
@@ -1120,7 +1149,7 @@ Brew a Rift Potion. Drink it to blink forward where you look to a safe spot near
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `distanceByLevel` | `4, 6, 8` | Farthest the drink blinks you at levels 1, 2 and 3, in blocks. |
+| `distanceByLevel` | `8, 12, 16` | Farthest the drink blinks you at levels 1, 2 and 3, in blocks. |
 | `flingStrength` | `1.2` | Sideways speed a splash flings mobs with. |
 | `flingLift` | `0.5` | Upward speed a splash flings mobs with. |
 
@@ -1137,7 +1166,7 @@ Passive: when a brew finishes in a brewing stand you placed while you are online
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bottlesByLevel` | `1, 2, 3` | Bottles each brew sends at levels 1, 2 and 3. |
+| `bottlesByLevel` | `2, 4, 6` | Bottles each brew sends at levels 1, 2 and 3. |
 
 ### Steady Rift
 
@@ -1153,7 +1182,7 @@ Passive: Rift Resistance, the hidden Resistance you get after a Phase Step blink
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `multiplierByLevel` | `2, 3, 4` | How many times as long Rift Resistance lasts at levels 1, 2 and 3. |
+| `multiplierByLevel` | `3, 4, 6` | How many times as long Rift Resistance lasts at levels 1, 2 and 3. |
 | `longestTicks` | `600` | Longest Rift Resistance can be stretched to, in ticks. |
 
 ## Seaborne {#seaborne .pt-4 .pt-md-0}
@@ -1175,7 +1204,7 @@ Passive: brewing stands you placed that touch water brew faster. Their potions l
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedByLevel` | `1.25, 1.5, 2` | Brew speed of a stand touching water at levels 1, 2 and 3, as a multiple. |
+| `speedByLevel` | `1.5, 2, 3` | Brew speed of a stand touching water at levels 1, 2 and 3, as a multiple. |
 | `wetLongerByLevel` | `0.15, 0.3, 0.5` | How much longer its potions last when drunk in water, at levels 1, 2 and 3. |
 
 ### Kelp Tincture
@@ -1192,7 +1221,7 @@ Brew a Brine Draught or a Tide Draught. A Brine Draught makes you regenerate hea
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `draughtTicksByLevel` | `1200, 2400, 3600` | How long a draught lasts when brewed at levels 1, 2 and 3, in ticks. |
+| `draughtTicksByLevel` | `2400, 4800, 7200` | How long a draught lasts when brewed at levels 1, 2 and 3, in ticks. |
 | `strengthByLevel` | `1, 2, 2` | Strength of Brine Skin's regeneration and Dolphin's Grace at levels 1, 2 and 3. |
 
 ### Ink Bottle
@@ -1204,7 +1233,7 @@ Brew a Brine Draught or a Tide Draught. A Brine Draught makes you regenerate hea
 
 Third slot. No cooldown.
 
-Throw a splash potion you brewed that carries Blindness or Darkness into water. The ink spreads wider than the splash and blinds every hostile mob in it for a few seconds.
+A harmful splash you brewed that breaks in or beside water spreads like Ink Veil's cloud, wider than the splash and blinding every monster in it.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1233,7 +1262,7 @@ Throw a lingering potion and, for a while after it lands, you and your teammates
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hiddenShareByLevel` | `0.4, 0.7, 1` | Share of the cloud's life it hides you at levels 1, 2 and 3. |
+| `hiddenShareByLevel` | `0.7, 0.9, 1` | Share of the cloud's life it hides you at levels 1, 2 and 3. |
 | `targetDropLevel` | `2` | Level from which mobs inside lose their targets. |
 
 ### Vanishing Draught
@@ -1243,14 +1272,14 @@ Throw a lingering potion and, for a while after it lands, you and your teammates
 <video aria-label="Third-person demonstration of Vanishing Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-stealth/2-vanishing-draught.b7f4334f6068-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 40 s, 30 s, 20 s at levels 1, 2 and 3.
+Second slot. Cooldown: 24 s, 18 s, 14 s at levels 1, 2 and 3.
 
 Drink an Invisibility potion you brewed while sneaking to leave a decoy where you stand: a copy of you that nearby mobs attack instead of you for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `40000, 30000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `decoyMillisByLevel` | `3000, 4000, 5000` | How long the decoy lasts at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `24000, 18000, 14000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `decoyMillisByLevel` | `5000, 7000, 10000` | How long the decoy lasts at levels 1, 2 and 3, in milliseconds. |
 
 ### Shaded Brew
 
@@ -1260,13 +1289,13 @@ Drink an Invisibility potion you brewed while sneaking to leave a decoy where yo
 
 Third slot. No cooldown.
 
-Passive: when a brew finishes in a brewing stand you placed in the dark, the extra length Master Distiller adds to its potions grows further. It works only while you are online.
+Brewing stands you own where no sky light reaches, in a cellar or a cave, get a larger Lingering Brew bonus. Torches do not spoil it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bonusByLevel` | `0.2, 0.35, 0.5` | Extra share of Lingering Brew's added length at levels 1, 2 and 3. |
-| `darkLight` | `4` | Highest light level that counts as darkness. |
+| `bonusByLevel` | `0.5, 0.75, 1` | Extra share of Lingering Brew's added length at levels 1, 2 and 3. |
+| `darkSkyLight` | `0` | Highest sky light at the stand that counts as shaded; torches and lanterns are ignored. |
 
 ## Swords {#swords .pt-4 .pt-md-0}
 
@@ -1287,8 +1316,8 @@ Throw a harmful splash potion you brewed: every target it hits bleeds (takes dam
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bleedMillisByLevel` | `2000, 3000, 4000` | How long a splashed target bleeds at levels 1, 2 and 3, in milliseconds. |
-| `executeHitsByLevel` | `1, 1, 2` | Sword hits on a bleeding target that get the execute bonus, at levels 1, 2 and 3. |
+| `bleedMillisByLevel` | `3000, 5000, 7000` | How long a splashed target bleeds at levels 1, 2 and 3, in milliseconds. |
+| `executeHitsByLevel` | `1, 2, 3` | Sword hits on a bleeding target that get the execute bonus, at levels 1, 2 and 3. |
 | `damagePerPulse` | `0.5` | Damage each bleed pulse deals. |
 | `markGraceMillis` | `2000` | How long the execute mark outlives the bleed, in milliseconds. |
 | `fallbackBonus` | `0.3` | Execute bonus used when Executioner's Edge is disabled, as a share of the hit. |
@@ -1306,7 +1335,7 @@ Brew Whetstone Oil and drink it with a sword in your main hand. For a few minute
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `sharpMillisByLevel` | `120000, 180000, 240000` | How long the sharpening lasts at levels 1, 2 and 3, in milliseconds. |
+| `sharpMillisByLevel` | `240000, 360000, 480000` | How long the sharpening lasts at levels 1, 2 and 3, in milliseconds. |
 | `attackDamage` | `3` | Attack damage the sharpening adds, as one tier of Whetstone Ritual. |
 
 ### Kill Draught
@@ -1323,7 +1352,7 @@ Kill a mob or player with a sword in your main hand to add time to every effect 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraTicksByLevel` | `60, 100, 160` | Ticks added to each of your brewed effects per sword kill, at levels 1, 2 and 3. |
+| `extraTicksByLevel` | `100, 180, 300` | Ticks added to each of your brewed effects per sword kill, at levels 1, 2 and 3. |
 | `longestTicks` | `12000` | Longest an effect can be stretched to, in ticks. |
 
 ## Taming {#taming .pt-4 .pt-md-0}
@@ -1380,7 +1409,7 @@ Passive: when Blood Bond saves one of your pets from a killing hit, a Healing or
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `healByLevel` | `4, 8, 12` | Health the potion gives the saved pet at levels 1, 2 and 3. |
-| `perPetMillisByLevel` | `180000, 120000, 60000` | Time before the same pet can be dosed again, at levels 1, 2 and 3, in milliseconds. |
+| `perPetMillisByLevel` | `120000, 75000, 45000` | Time before the same pet can be dosed again, at levels 1, 2 and 3, in milliseconds. |
 
 ## TragOul {#tragoul .pt-4 .pt-md-0}
 
@@ -1413,14 +1442,14 @@ Passive: picking up a blood globe (dropped by Bone Harvest kills) stores a blood
 <video aria-label="Third-person demonstration of Life Tincture" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/2-life-tincture.7585ab31eaf4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 10 min.
+Second slot. Cooldown: 6 min, 5 min, 4 min at levels 1, 2 and 3. Requires [Last Rites](/adapt/32-skill-tragoul#last-rites-tragoul-last-rites).
 
-Drink a Health Boost potion you brewed while Deathless's death save (the one that leaves you at half a heart instead of dying) is recharging, to cut a share of the time it has left.
+Drinking a Healing, Regeneration, Health Boost or Absorption potion you brewed while Last Rites recovers winds it back, cutting what is left of its cooldown.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `600000, 600000, 600000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `cutByLevel` | `0.15, 0.25, 0.35` | Share of Last Rites' remaining cooldown cut at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `360000, 300000, 240000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cutByLevel` | `0.25, 0.4, 0.55` | Share of Last Rites' remaining cooldown cut at levels 1, 2 and 3. |
 
 ### Pact Vintage
 
@@ -1436,7 +1465,7 @@ Passive: the Regeneration, Resistance, Fire Resistance, Absorption and Night Vis
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `longerByLevel` | `0.25, 0.5, 0.75` | How much longer Blood Pact's effects last at levels 1, 2 and 3. |
+| `longerByLevel` | `0.5, 0.75, 1` | How much longer Blood Pact's effects last at levels 1, 2 and 3. |
 
 ## Unarmed {#unarmed .pt-4 .pt-md-0}
 
@@ -1458,8 +1487,8 @@ Drink a potion you brewed to coat your fists. Your next few hits with an empty m
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hitsByLevel` | `3, 4, 6` | Bare-hand hits one drink coats at levels 1, 2 and 3. |
-| `effectMillisByLevel` | `3000, 4000, 5000` | How long each hit's effect lasts at levels 1, 2 and 3, in milliseconds. |
+| `hitsByLevel` | `5, 8, 12` | Bare-hand hits one drink coats at levels 1, 2 and 3. |
+| `effectMillisByLevel` | `4000, 6000, 8000` | How long each hit's effect lasts at levels 1, 2 and 3, in milliseconds. |
 
 ### Brawler's Draught
 
@@ -1476,7 +1505,7 @@ Brew a Brawler's Draught and drink it. For a few minutes your hits with an empty
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `strengthLevelByLevel` | `2, 2, 3` | Strength level the draught gives bare hands at levels 1, 2 and 3. |
-| `baseTicksByLevel` | `1200, 1800, 2400` | How long a draught lasts when brewed at levels 1, 2 and 3, in ticks. |
+| `baseTicksByLevel` | `1800, 2700, 3600` | How long a draught lasts when brewed at levels 1, 2 and 3, in ticks. |
 
 ### Bare Tonic
 
@@ -1486,12 +1515,13 @@ Brew a Brawler's Draught and drink it. For a few minutes your hits with an empty
 
 Third slot. No cooldown.
 
-Drink a potion you brewed while wearing no armor at all, and its effects last longer on you. Instant effects such as Healing are unchanged.
+Potions you brewed and drink within a few seconds of a bare-hand hit last longer on you, the way a brawler drinks between punches.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `longerByLevel` | `0.2, 0.35, 0.5` | How much longer your brews last with no armor, at levels 1, 2 and 3. |
+| `longerByLevel` | `0.35, 0.65, 1` | How much longer your brews last after a bare-hand hit, at levels 1, 2 and 3. |
+| `recentHitMillis` | `8000` | How long after a bare-hand hit a drink still counts, in milliseconds. |
 
 ## Fuel
 

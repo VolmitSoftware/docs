@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Discovery"
 description: "The abilities of every mutation Discovery leads"
 published: true
-date: 2026-12-23T15:47:45.634Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,81 +19,78 @@ Discovery leading Agility makes the **Fleet Seeker**. [Swap lead to Agility](/ad
 
 [← Previous](/adapt/mutation-abilities/crafting#unarmed "Iron-Fisted Artisan") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#architect "Stonewrought Seeker")
 
-**Handhold**
+### Handhold
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Handhold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold.cc87f337528c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Handhold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold.f2285af61ef9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Uncharted Ground**
+First slot.
+
+Look at a wall to see the way up, then jump at a ledge and pull yourself onto it.
+
+How to use: Jump, Air Dash or Wall Jump with your crosshair on the top edge of a ledge. Look at a wall from the ground for half a second to trace the climb.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `ledgeHeightByLevel` | `3, 4, 5` | Highest ledge top above your feet you can pull yourself onto, at levels 1, 2 and 3, in blocks. |
+| `minimumRise` | `1.6` | Lowest ledge top above your feet that counts as a ledge, in blocks. |
+| `horizontalReach` | `4` | Farthest a ledge can be from your feet, measured flat, in blocks. |
+| `lookReach` | `5` | How far your crosshair is traced for a ledge, in blocks. |
+| `mantleCooldownMillis` | `600` | Time between two mantles, in milliseconds. |
+| `landingGuardMillis` | `3000` | Time the landing after a mantle is kept from fall damage, at most, in milliseconds. |
+| `dashRefundLevel` | `2` | The ability level from which each mantle gives back one Air Dash charge. |
+| `freshChunkMemory` | `32` | Chunks entered for the first time that are remembered for a first climb. |
+| `routeLookMillis` | `500` | Time a grounded look must rest on a wall to read the climb, in milliseconds. |
+| `routeLookReach` | `6` | How far a grounded look reaches for a wall to read, in blocks. |
+| `routeHeight` | `24` | Highest the traced route climbs above your feet, in blocks. |
+| `routeWidth` | `8` | Columns along your look the route trace reads, starting at the wall. |
+| `routeTicks` | `80` | How long the traced route shows, in ticks. |
+| `routeCooldownMillis` | `4000` | Time between two route traces, in milliseconds. |
+| `routeThickness` | `0.06` | Thickness of the traced route line, in blocks. |
+| `borderMargin` | `1` | Distance a ledge must keep from the world border, in blocks. |
+
+### Uncharted Ground
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Uncharted Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground.a8a2ad2646bb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Uncharted Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground.c01ac5aade5c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Clean Getaway**
+Second slot. No cooldown.
+
+Setting foot in a chunk you have never entered resets your Agility moves, refills your air charges and gives you speed.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `speedTicksByLevel` | `60, 100, 160` | How long the speed lasts at levels 1, 2 and 3, in ticks. |
+| `speedAmplifierByLevel` | `0, 0, 1` | Speed amplifier at levels 1, 2 and 3; 0 is Speed I. |
+| `ringRadius` | `0.8` | Radius of the ring at your feet when it fires, in blocks. |
+
+### Clean Getaway
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Clean Getaway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway.8320cc01639f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Clean Getaway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway.f555f3b400de-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Lookout Pulse
+Third slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Lookout Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-lookout-pulse.645252d0f846-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. Cooldown: 20 s.
-
-Sneak and right-click with a compass while you are in the air high above the ground (gliding, falling or clinging to a wall) to send a long-range Cartographer Pulse. It marks up to several structures of different kinds with direction lines only you see and points your compass at the nearest.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `20000, 20000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `minimumHeight` | `10` | Blocks of air below you a pulse needs to count as sent from high up. |
-| `rangeMultiplierByLevel` | `1.5, 1.75, 2` | Pulse range multiplier at levels 1, 2 and 3. |
-| `marksByLevel` | `1, 2, 3` | Structures marked at levels 1, 2 and 3, each of a different kind. |
-| `structureTypes` | `"minecraft:jigsaw", "minecraft:ruined_portal", "minecraft:mineshaft", "minecraft:desert_pyramid", "minecraft:jungle_temple", "minecraft:shipwreck"` | Structure kinds searched, in order, until enough are marked. |
-| `extraSearches` | `1` | Searches allowed past the number of marks, for kinds that are not in range. |
-| `lineTicks` | `80` | How long each direction line shows, in ticks. |
-
-### Perched Eye
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Perched Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-perched-eye.9ec066c80dfd-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: while you cling to a wall with Skyrunner (sneak beside a wall in mid-air), chests and spawners all around you glow for you through blocks. The outlines refresh every second while you cling.
+When Experimental Resistance saves you, your air moves refill and you get a burst of speed. Get clear of your attackers and you get the levels back.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `12, 16, 20` | Reach of the outline at levels 1, 2 and 3, in blocks. |
-| `maxOutlines` | `12` | Most containers outlined per pulse. |
-| `outlineTicks` | `30` | How long each outline shows, in ticks. |
-
-### Calculated Fall
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Calculated Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-calculated-fall.d6e2d3897923-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
-
-Passive: when a fall would leave you at low health or kill you, you land in a roll that spends a few experience levels and takes away part of the fall damage. Without enough levels you take the full fall.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healthThreshold` | `10` | Health a fall must leave you at or below to set the roll off, as Experimental Resistance's threshold. |
-| `levelCostByLevel` | `3, 2, 1` | Levels a roll costs at levels 1, 2 and 3. |
-| `reduction` | `0.5` | Share of the fall the roll takes away. |
-| `proneTicks` | `10` | Ticks you stay low after the roll. |
+| `burstTicksByLevel` | `40, 60, 80` | How long Speed and Jump Boost last after a save at levels 1, 2 and 3, in ticks. |
+| `speedAmplifier` | `2` | Speed amplifier of the burst; 2 is Speed III. |
+| `jumpAmplifier` | `1` | Jump Boost amplifier of the burst; 1 is Jump Boost II. |
+| `refundShareByLevel` | `0.5, 0.75, 1` | Share of the save's levels given back after a clean escape, at levels 1, 2 and 3. |
+| `clearRadius` | `12` | Radius around you that must be free of pursuers for the refund, in blocks. |
+| `checkDelayTicks` | `80` | Ticks after the save before the escape is checked. |
+| `attackerWindowMillis` | `10000` | How recently a player must have hit you to count as a pursuer, in milliseconds. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
@@ -101,74 +98,78 @@ Discovery leading Architect makes the **Stonewrought Seeker**. [Swap lead to Arc
 
 [← Previous](/adapt/mutation-abilities/discovery#agility "Fleet Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#axes "Cleaving Seeker")
 
-**Borrowed Plans**
+### Borrowed Plans
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Borrowed Plans" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/1-borrowed-plans.dda2d576d5e0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Panic Room**
+First slot. Cooldown: 10 s. Requires [Skyhook](/adapt/upgrades/architect#skyhook-upgraded-architect-skyhook).
+
+Right-click your Mason's Template inside a generated building to copy that building piece, then stamp it anywhere from your own blocks.
+
+How to use: Right-click with the Mason's Template inside a generated structure, into the air or with an empty template.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `10000, 10000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `captureSideByLevel` | `16, 24, 32` | Longest side of a copy at levels 1, 2 and 3, in blocks; a larger piece is cut down around you. |
+| `planSlotsByLevel` | `0, 3, 8` | Plans kept in the Atlas at levels 1, 2 and 3. |
+| `planBytes` | `49152` | Largest stored plan, in bytes after compression. |
+| `planBytesOverhead` | `256` | Bytes allowed per plan for its name and list entry on top of the plan itself. |
+| `outlineTicks` | `40` | Ticks the chalk outline of a copy stays up. |
+
+### Panic Room
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Panic Room" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-panic-room.f4ddc5c80e1a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Panic Room" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-panic-room.d37d79438025-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**False Door**
+Second slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
+
+When Experimental Resistance saves you, mobs beside you are shoved away and a glass cell with a roof closes around you.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shellTicksByLevel` | `60, 80, 100` | How long the shell stands at levels 1, 2 and 3, in ticks. |
+| `healAtLevel3` | `4` | Health regained when the shell closes at the heal level. |
+| `healLevel` | `3` | Level from which closing the shell heals. |
+| `pushStrength` | `0.6` | Horizontal speed a mob beside you is pushed out with. |
+| `pushLift` | `0.1` | Upward speed added to the push. |
+| `pushDelayTicks` | `2` | Ticks between the push and the first layer of glass. |
+| `crackTicks` | `10` | Ticks the shards of a cracking shell take to fall and settle. |
+
+### False Door
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of False Door" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/3-false-door.66ea27dd4e25-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of False Door" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/3-false-door.de4aa4b4846e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Pulse Chalk Line
+Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3. Requires [Mason's Eraser](/adapt/12-skill-architect#masons-eraser-architect-demolition).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Pulse Chalk Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/1-pulse-chalk-line.5f8493d8c1e3-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Your Mason's Eraser opens a doorway through any structure wall, and the wall closes behind you.
 
-First slot. No cooldown.
-
-Sneak and right-click with a compass to send a Cartographer Pulse: when it finds a structure, a line only you see is drawn along the ground toward it for a while. From level 2, placing a block on that line paves the next stretch of ground along it with the same block, taken from your inventory.
+How to use: Use the Mason's Eraser on the wall of a structure you have found.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `guideBlocksByLevel` | `24, 40, 64` | Guide length at levels 1, 2 and 3, in blocks. |
-| `roadFromLevel` | `2` | The level from which a block placed on the guide lays a road. |
-| `roadBlocks` | `8` | Most road blocks laid per placed block. |
-| `segmentBlocks` | `4` | Blocks per drawn guide segment. |
-| `guideMillis` | `60000` | How long the guide stays, in milliseconds. |
-
-### Rubble Payment
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Rubble Payment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-rubble-payment.4dfa2a56a427-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: when Experimental Resistance saves you (it spends experience levels to soften a hit that would leave you at low health), it takes building blocks from your inventory instead of the levels, a set number per level. It pays this way only when you carry enough full solid blocks to cover the whole price.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksPerLevelByLevel` | `16, 12, 8` | Building blocks taken for each level the save costs, at levels 1, 2 and 3. |
-
-### Overlook Platform
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Overlook Platform" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/3-overlook-platform.c4305d2974eb-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 2 min, 90 s, 1 min at levels 1, 2 and 3.
-
-Passive: the first time you enter a biome or structure type, Skyhook's floor (the temporary blocks that form under you while you sneak) gets its block budget refilled and its cooldown cleared.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `120000, 90000, 60000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `refillByLevel` | `0.5, 0.75, 1` | Share of the block budget refilled at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `widthByLevel` | `1, 2, 2` | Doorway width in blocks at levels 1, 2 and 3. |
+| `heightByLevel` | `2, 3, 3` | Doorway height in blocks at levels 1, 2 and 3. |
+| `depthByLevel` | `3, 5, 8` | Most blocks of wall a doorway goes through at levels 1, 2 and 3. |
+| `openMillisByLevel` | `8000, 12000, 16000` | How long a doorway stays open at levels 1, 2 and 3, in milliseconds. |
+| `closeAfterExitMillis` | `1000` | How soon the doorway closes after you step out of its far end, in milliseconds. |
+| `checkTicks` | `5` | Ticks between checks of an open doorway. |
+| `leaseGraceTicks` | `40` | Ticks the blocks stay held past the planned close, so the close always runs first. |
+| `exitMargin` | `0.3` | How far past the far face you must stand to count as through, in blocks. |
+| `pushClearance` | `0.6` | How far outside the doorway a mob caught in it is put, in blocks. |
+| `closeCueTicks` | `8` | Ticks the closing look plays. |
+| `structures` | `"stronghold", "ancient_city", "monument", "end_city", "bastion_remnant", "fortress", "mansion", "trial_chambers", "desert_pyramid", "jungle_pyramid", "pillager_outpost"` | Structures whose walls open, by structure id path. |
+| `masonry` | `"brick", "tile", "cobble", "prismarine", "purpur", "polished", "sandstone", "planks", "_log", "_wood", "chiseled", "cut_", "blackstone", "copper", "glass", "wool", "terracotta", "quartz", "smooth_stone", "sea_lantern", "gilded"` | Words in a block id that mark it as structure masonry a doorway may lift. |
+| `neverLifted` | `"spawner", "trial_spawner", "vault", "end_portal_frame", "bedrock", "reinforced_deepslate", "chest", "trapped_chest", "barrel"` | Blocks a doorway never lifts, by id path; the doorway stops in front of them. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
@@ -176,78 +177,75 @@ Discovery leading Axes makes the **Cleaving Seeker**. [Swap lead to Axes](/adapt
 
 [← Previous](/adapt/mutation-abilities/discovery#architect "Stonewrought Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#blocking "Shielded Seeker")
 
-**Read the Grain**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Read the Grain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/2-read-the-grain.ec1def8d3b2b-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Pack Cleave**
+### Pack Cleave
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave.e7be5e71d278-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave.4f8220928fa0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Seeking Throw**
+First slot. No cooldown. Requires [Cleave](/adapt/13-skill-axes#cleave-axe-cleave).
+
+Your axe hits strike every creature of a studied species around your target at full damage, and a killing blow carries its overkill into the next one.
+
+How to use: Hit a creature of a species you have studied with an axe.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `3, 4, 5` | How far around the struck creature its kin are hit, in blocks, at levels 1, 2 and 3. |
+| `cappedRadiusBonus` | `1` | Blocks added to the reach when your bank on the species is at its cap. |
+| `maxTargetsByLevel` | `4, 6, 8` | Most creatures one swing spreads to at levels 1, 2 and 3. |
+| `overkillShareByLevel` | `0.5, 0.75, 1` | Share of a killing hit's overkill carried into the next creature at levels 1, 2 and 3. |
+| `overkillReach` | `4` | How far from the kill the overkill finds its next creature, in blocks. |
+
+### Read the Grain
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Read the Grain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/2-read-the-grain.ec1def8d3b2b-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. Requires [Sunder](/adapt/13-skill-axes#sunder-axe-sunder).
+
+Read a creature, and your next axe hit on it lands every Sundering Cleave stack at once.
+
+How to use: Look at a creature for half a second, then hit it with an axe or a thrown axe within 8 seconds.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillis` | `8000` | How long after an Insight read the next axe hit opens the target, in milliseconds. |
+| `shredTicksByLevel` | `160, 200, 240` | How long the read hit's shred lasts at levels 1, 2 and 3, in ticks. |
+| `arcLevel` | `2` | Level from which the read hit's arc targets take extra shred. |
+| `arcStacks` | `2` | Shred stacks each arc target of the read hit ends the swing with. |
+| `bonusLevel` | `3` | Level from which your axe deals more damage to a read target at full shred. |
+| `cappedDamageBonus` | `0.2` | Extra axe damage on a read target while it holds the full shred, as a fraction. |
+| `playerMaxStacks` | `2` | Most shred stacks a read hit lands on a player. |
+| `targetCooldownMillis` | `12000` | How long before one creature can be read open again by the same player, in milliseconds. |
+| `playerCooldownMillis` | `15000` | How long before one player can be read open again by the same player, in milliseconds. |
+
+### Seeking Throw
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Seeking Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/3-seeking-throw.509cd1671201-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Timber Survey
+Third slot. No cooldown. Requires [Worldsplitter](/adapt/upgrades/axes#worldsplitter-upgraded-axes-worldsplitter).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Timber Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-timber-survey.e84322fdded6-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Your thrown axe flies to the creature you are reading, and a killing throw on a studied species is ready again at once.
 
-First slot. No cooldown.
-
-Passive: your action bar names the nearest kind of tree around you whose logs you have never broken, with its direction and distance, and a short line points to it. The first log of each new kind you break with an axe gives you experience and refills Bark Hide's absorption hearts.
+How to use: Look at a mob for half a second, then throw your axe with Worldsplitter within 3 seconds.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bountyExperience` | `30` | Experience points of a full bounty, before the level's share. |
-| `bountyShareByLevel` | `0.5, 0.75, 1` | Share of the bounty paid at levels 1, 2 and 3. |
-| `refillStacksByLevel` | `2, 4, 8` | Bark Hide stacks refilled at levels 1, 2 and 3, never past Bark Hide's ceiling. |
-| `reach` | `32` | How far around you new wood is looked for, in blocks. |
-| `gridStep` | `4` | Blocks between the sampled columns. |
-| `canopyDepth` | `10` | Blocks below the top of a column searched for a log. |
-| `scanMillis` | `4000` | Milliseconds between wood searches for one player. |
-
-### Keen Felling
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Keen Felling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/2-keen-felling.5cac1bb677e4-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
-
-Hold an axe and look at a log: the bottom log of its trunk glows for you. Break that glowing log with an axe to bring down the rest of the tree's logs at once, up to a cap.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `maxLogsByLevel` | `12, 20, 32` | Most logs felled at levels 1, 2 and 3. |
-| `radius` | `6` | How far from the heart log the tree's logs are gathered, in blocks. |
-| `trunkSearch` | `12` | How far up and down the trunk is followed, in blocks. |
-| `lookReach` | `8` | How far you can look at a log to mark its heart, in blocks. |
-
-### Heartwood Ward
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Heartwood Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/3-heartwood-ward.b4e0f5ebe201-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: when Experimental Resistance saves you (it spends experience levels to soften a hit that would leave you at low health), it spends your Bark Hide stacks first (the absorption hearts chopping logs gives you). Each stack covers a few levels of the price, and any rest is paid in levels.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `levelsPerStackByLevel` | `2, 3, 4` | Levels of the save's price one Bark Hide stack covers at levels 1, 2 and 3. |
+| `readWindowMillis` | `3000` | How recently you must have read a creature for the throw to seek it, in milliseconds. |
+| `rangeByLevel` | `24, 32, 40` | Farthest a read creature may be from you for the throw to seek it, in blocks, at levels 1, 2 and 3. |
+| `turnDegreesByLevel` | `30, 45, 60` | Most degrees the axe turns over its flight at levels 1, 2 and 3. |
+| `turnDegreesPerTick` | `3` | Most degrees the axe turns in one tick. |
+| `returnExtraLevel` | `3` | Level from which the returning axe strikes studied creatures beside its path. |
+| `returnExtra` | `2` | Most extra studied creatures the returning axe strikes. |
+| `returnReach` | `3` | How far from the return line a studied creature may stand to be struck, in blocks. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
@@ -255,20 +253,13 @@ Discovery leading Blocking makes the **Shielded Seeker**. [Swap lead to Blocking
 
 [← Previous](/adapt/mutation-abilities/discovery#axes "Cleaving Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#brewing "Distilled Seeker")
 
-**Known Habits**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Known Habits" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/2-known-habits.3d8846c0868f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Known Habits" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/2-known-habits.2303f4c910ec-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 ### Read the Strike
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Read the Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/1-read-the-strike.d7a954f0599c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot.
 
 Passive: while you hold a shield in either hand, the next attack from the mob or player you look at, or just looked at, is parried: the hit is cancelled, the attacker is pushed back and you get a little experience. Each attacker can be parried only once in a while.
 
@@ -281,23 +272,23 @@ Passive: while you hold a shield in either hand, the next attack from the mob or
 | `knockback` | `0.6` | Speed the parried creature is pushed back with. |
 | `gazeRange` | `16` | Farthest a creature can be read from, in blocks. |
 
-### Aimed Warning
+### Known Habits
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Aimed Warning" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/2-aimed-warning.4fcdbcefe7a8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Known Habits" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/2-known-habits.3d8846c0868f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Known Habits" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/2-known-habits.2303f4c910ec-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: skeletons, pillagers and other shooting mobs that target you glow red for you, even through walls. Raise a shield right after one starts glowing and keep it up, and its first shot at you flies back the way it came.
+While your shield is raised it blocks melee hits and shots from every side by species you have studied.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `16, 24, 32` | Reach of the warning at levels 1, 2 and 3, in blocks. |
-| `raiseMillisByLevel` | `500, 750, 1000` | Time after the glow to raise the shield at levels 1, 2 and 3, in milliseconds. |
-| `returnSpeed` | `1` | Speed of the returned arrow as a share of its incoming speed. |
-| `maxShooters` | `8` | Most new shooters marked per scan. |
+| `readWindowMillis` | `10000` | How long a read mob stays covered, in milliseconds. |
+| `readLevel` | `2` | Level from which a mob read with Insight is covered whatever its species. |
+| `upgradeLevel` | `3` | Level from which a flank block also feeds Mirror Guard and Tempered Aegis. |
 
 ### Lesson Learned
 
@@ -305,14 +296,15 @@ Passive: skeletons, pillagers and other shooting mobs that target you glow red f
 <video aria-label="First-person demonstration of Lesson Learned" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/3-lesson-learned.5907a5119409-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-Passive: when Experimental Resistance saves you (it spends experience levels to soften a hit that would leave you at low health), it takes durability from a shield in either hand instead of the levels. The shield needs enough durability left to pay, and an unbreakable shield never pays.
+With a shield in hand, Experimental Resistance blocks the killing hit outright and wears the shield instead of taking your levels. Your next block within 3 seconds is a Perfect Guard.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `durabilityByLevel` | `50, 40, 30` | Shield durability one save costs at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `durabilityByLevel` | `40, 30, 20` | Shield durability one save costs at levels 1, 2 and 3. |
+| `guardWindowMillis` | `3000` | How long your next block counts as a Perfect Guard after a save, in milliseconds. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
@@ -320,35 +312,30 @@ Discovery leading Brewing makes the **Distilled Seeker**. [Swap lead to Brewing]
 
 [← Previous](/adapt/mutation-abilities/discovery#blocking "Shielded Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#chronos "Timeless Seeker")
 
-**Ready Remedy**
+### Ready Remedy
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ready Remedy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-ready-remedy.d493b75533ea-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ready Remedy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-ready-remedy.f6fd3dd7b01c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Tailored Brew**
+First slot.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Tailored Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew.40cbce5f7f22-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tailored Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew.fa5330097014-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-### Local Remedy
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Local Remedy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-local-remedy.5c41bf9e3a8e-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: the first time you enter a biome while carrying an empty glass bottle, one bottle becomes a potion suited to it. It is Fire Resistance in hot biomes and the Nether, Water Breathing by water, Night Vision underground, Speed in grasslands and Regeneration elsewhere. With Master Distiller it lasts longer.
+Discovery spots lava, long falls, drowning water and poisoning creatures ahead of you, and the right potion you carry is drunk before they reach you.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `minutesByLevel` | `1, 2, 3` | Potion length at levels 1, 2 and 3, in minutes. |
-| `lingeringBonusByLevel` | `0, 0.5, 1` | Extra length with Master Distiller, which stands in for Lingering Brew, at levels 1, 2 and 3. |
+| `durationBonusByLevel` | `0.5, 0.75, 1` | Extra potion length at levels 1, 2 and 3, as a share of the brewed length. |
+| `hazardCooldownMillis` | `30000` | Milliseconds before the same hazard kind may draw another potion. |
+| `fallDamageTrigger` | `6` | Fall damage after Feather Falling that counts as a long fall. |
+| `lookAheadBlocks` | `3` | Blocks of movement ahead scanned for lava and fire. |
+| `minWalkSpeed` | `0.03` | Horizontal speed in blocks per tick under which you count as standing still for the path scan. |
+| `airFraction` | `0.5` | Share of your air under which drowning counts. |
+| `airPocketReach` | `4` | Blocks above your eyes searched for an air pocket. |
+| `threatRadius` | `4` | Blocks within which a read poisoner draws Regeneration. |
+| `readWindowMillis` | `120000` | How long a read of a poisoner counts, in milliseconds. |
+| `pvpGateMillis` | `10000` | Milliseconds after a player fight in which nothing is drunk. |
 
 ### Potion Pawn
 
@@ -359,27 +346,37 @@ Passive: the first time you enter a biome while carrying an empty glass bottle, 
 
 Second slot. No cooldown.
 
-Passive: when Experimental Resistance saves you (it spends experience levels to soften a hit that would leave you at low health), it also drinks a healing or regeneration potion from your inventory and takes fewer levels. The potion heals you or gives you Regeneration and leaves an empty bottle.
+When Experimental Resistance saves you, it drinks your strongest healing potion one level stronger and takes no levels.
+
+How to use: Carry a Healing, Regeneration or Absorption potion.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fewerLevelsByLevel` | `1, 2, 3` | Levels taken off the save's price for the potion, at levels 1, 2 and 3. |
+| `amplifierBonus` | `1` | Levels added to the potion's strength when it is drunk for a save. |
+| `maxAmplifier` | `2` | Highest strength a drunk potion reaches; 2 is level III. |
+| `splashLevel` | `3` | The ability level from which allies beside you get the healing too. |
+| `allyRadius` | `4` | Blocks around you in which allies share the healing. |
 
-### Specimen Jar
+### Tailored Brew
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Specimen Jar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-specimen-jar.0a13a887bde2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tailored Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew.40cbce5f7f22-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tailored Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew.fa5330097014-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: your first kill of a kind of mob, while you have Explorer's Luck, has a chance to drop a brewing material from it, such as a spider eye, slime ball, magma cream, blaze powder, phantom membrane or ghast tear.
+Potions you throw hit species you have studied one level harder and longer, and always work the right way on them.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.3, 0.5, 0.7` | Chance of the ingredient at levels 1, 2 and 3. |
+| `durationMultiplierByLevel` | `1.5, 1.75, 2` | How much longer harmful effects last on studied creatures at levels 1, 2 and 3. |
+| `amplifierBonus` | `1` | Levels added to a harmful effect on a studied creature. |
+| `maxAmplifier` | `2` | Highest strength a tailored effect reaches; 2 is level III. |
+| `poisonSwapLevel` | `3` | The ability level from which Poison turns to Wither on poison-immune studied creatures. |
+| `ringRadius` | `2.5` | Radius of the chalk ring at the impact, in blocks. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
@@ -387,70 +384,76 @@ Discovery leading Chronos makes the **Timeless Seeker**. [Swap lead to Chronos](
 
 [← Previous](/adapt/mutation-abilities/discovery#brewing "Distilled Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#crafting "Forged Seeker")
 
-**Spent Years**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Spent Years" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years.466fb06927a5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spent Years" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years.a39f61abd74d-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Seen It Coming**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Seen It Coming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming.66b6a1e4a5e4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Seen It Coming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming.921798e8b51f-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 ### First Sight Mark
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of First Sight Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/1-first-sight-mark.b1229cefed6e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
 
-Right-click with a clock to return to the spot where you first stood in your newest biome or structure type, while that mark lasts and you are within reach of it. Each new first visit moves the mark, and each mark takes you back once.
+Walking into a structure marks its door. Right-click a clock and stand still for a second to go back to the mark, and again within a minute to return. Sneak to pick an older mark.
+
+How to use: Right-click a clock and stand still for a second. Sneak and right-click a clock to pick an older mark.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `markMillisByLevel` | `30000, 60000, 120000` | How long the mark lasts at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `128, 256, 512` | Farthest you can be from the mark and return, at levels 1, 2 and 3, in blocks. |
+| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `markMillisByLevel` | `600000, 1200000, 1800000` | How long a mark lasts at levels 1, 2 and 3, in milliseconds. |
+| `revisitMillis` | `300000` | How long you must stay out of a structure before walking in marks it again, in milliseconds. |
+| `reachByLevel` | `256, 512, 1024` | Farthest you can be from the mark and return, at levels 1, 2 and 3, in blocks. |
+| `marksByLevel` | `1, 2, 3` | How many marks are kept at levels 1, 2 and 3, newest first. |
+| `returnWindowMillis` | `60000` | How long after a recall the same click returns you to where you recalled from, in milliseconds. |
+| `channelTicks` | `20` | Ticks you must stand still after the click before the recall happens. |
+| `scanMillis` | `500` | How often players are checked for walking into a structure, in milliseconds. |
 
-### Timeworn Relics
+### Seen It Coming
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Timeworn Relics" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-timeworn-relics.1ba7847f60fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seen It Coming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming.66b6a1e4a5e4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Seen It Coming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming.921798e8b51f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: when you appraise a relic (sneak and right-click with a music disc, mob head, armor trim template or pottery sherd), the first chrono bottle in your inventory also stores time, more for rarer relics.
+Mobs you look at move through slower time for a while: their attacks on you come late and their shots fly slowly.
+
+How to use: Look at a creature for half a second.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `secondsByLevel` | `30, 60, 90` | Seconds stored for a music disc, the rarest relic, at levels 1, 2 and 3. |
-| `headShare` | `0.75` | Share of the time a mob head stores. |
-| `trimShare` | `0.5` | Share of the time an armor trim template stores. |
-| `sherdShare` | `0.25` | Share of the time a pottery sherd stores. |
-| `maxStoredSeconds` | `600` | Most seconds a bottle can hold through this ability. |
+| `lingerMillisByLevel` | `5000, 7000, 10000` | How long a read keeps its creature slowed after the look, at levels 1, 2 and 3, in milliseconds. |
+| `intervalFactorByLevel` | `1.5, 1.75, 2` | How many times a read creature's normal attack interval must pass between its landed hits, at levels 1, 2 and 3. |
+| `projectileSpeedByLevel` | `0.7, 0.6, 0.5` | The share of its speed a read creature's shot keeps, at levels 1, 2 and 3. |
+| `maxMobsByLevel` | `3, 4, 6` | Most creatures slowed at once, at levels 1, 2 and 3. |
+| `bossShare` | `0.5` | Share of the slowing that bosses get. |
+| `attackIntervalMillis` | `1000` | A creature's normal time between melee hits on you, in milliseconds. |
+| `roarDamage` | `6` | Damage a ravager's roar deals; a ravager hit this small or smaller is taken for the roar and never delayed. |
+| `aimDegrees` | `25` | How far from the line to you a shot may be aimed, in degrees, to count as aimed at you. |
+| `aimRange` | `64` | Farthest a shot's target can be for it to count as aimed at you, in blocks. |
+| `forgetMillis` | `10000` | How long a landed hit is remembered, in milliseconds. |
 
-### Stalled Spawner
+### Spent Years
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stalled Spawner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-stalled-spawner.9584e98429c7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spent Years" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years.466fb06927a5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spent Years" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years.a39f61abd74d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 2 min, 90 s, 1 min at levels 1, 2 and 3.
+Third slot. No cooldown.
 
-Right-click with a clock while looking at a spawner or trial spawner to stop it from spawning mobs for a while.
+Your experience levels stand in for time. They pay off a Second Chance that is still recharging, and the extra seconds of a Time Bomb when your bottles run dry.
+
+How to use: Sneak and swap hands while Second Chance recharges, or throw a Time Bomb with a time extension set and too little bottle time.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `120000, 90000, 60000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stallMillisByLevel` | `30000, 60000, 90000` | How long the spawner stops at levels 1, 2 and 3, in milliseconds. |
-| `spawnRadius` | `6` | Distance from the spawner within which its spawns are stopped, in blocks. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `secondsPerLevelByLevel` | `15, 20, 30` | Bottle seconds one experience level covers at levels 1, 2 and 3. |
+| `recallCooldownCut` | `0.25` | Share of the next Second Chance recharge that is cut when levels paid at least half of this one. |
+| `cutLevel` | `3` | The ability level from which the cooldown cut applies. |
+| `cutWindowMillis` | `10000` | How long after the levels paid the cut still applies to the rewind, in milliseconds. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
@@ -458,93 +461,78 @@ Discovery leading Crafting makes the **Forged Seeker**. [Swap lead to Crafting](
 
 [← Previous](/adapt/mutation-abilities/discovery#chronos "Timeless Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#enchanting "Runic Seeker")
 
-**Trim Lore**
+### Remembered Stores
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Remembered Stores" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/1-remembered-stores.8ee3fe5a90a0-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+First slot. No cooldown.
+
+Recipe book clicks pull missing ingredients from containers you have opened before, within reach.
+
+How to use: Click a recipe in the recipe book at any crafting grid.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `32, 64, 128` | How far a remembered container may be at levels 1, 2 and 3, in blocks. |
+| `rememberedByLevel` | `64, 128, 256` | Containers remembered at levels 1, 2 and 3; the oldest opened is forgotten first. |
+| `maxContainersPerCraft` | `16` | Most containers read for one recipe click, nearest first. |
+| `bulkRefillMillis` | `1000` | Time between two shift-click refills, in milliseconds. |
+| `lineTicks` | `20` | Ticks the line to a source container stays up. |
+
+### Pattern Book
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pattern Book" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/2-pattern-book.83c7fef4ed7e-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown.
+
+Take the pattern off gear you found, and that kind of gear comes off your table enchanted the same way.
+
+How to use: Sneak + right-click the air holding found gear; then craft that kind of gear.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `usesByLevel` | `4, 6, 8` | Crafts each pattern enchants at levels 1, 2 and 3. |
+| `slotsByLevel` | `2, 4, 6` | Patterns kept at once at levels 1, 2 and 3. |
+| `raiseLevel` | `3` | Level from which one enchantment of a crafted piece is one level higher, never past its max. |
+| `excluded` | `"minecraft:mending", "minecraft:frost_walker", "minecraft:soul_speed", "minecraft:swift_sneak", "minecraft:wind_burst", "minecraft:binding_curse", "minecraft:vanishing_curse"` | Enchantments a pattern never takes: treasure enchantments and curses, for versions without the enchantment tags. |
+| `patternBytes` | `4096` | Largest stored pattern list, in bytes. |
+
+### Trim Lore
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trim Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/3-trim-lore.15113aa04a54-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trim Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/3-trim-lore.37b508ba42e4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Remembered Stores**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Remembered Stores" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/1-remembered-stores.8ee3fe5a90a0-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Pattern Book**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Pattern Book" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/2-pattern-book.83c7fef4ed7e-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-### Novel Craft
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Novel Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/1-novel-craft.734c68f13b91-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-The first time you finish crafting an item type, you earn experience for each different material in the recipe. From level 2 you also get a second result. If you dye a filled shulker box, the original keeps its contents and the extra box is empty. Adapt backpacks give experience only.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `experiencePerMaterialByLevel` | `2, 3, 5` | Experience points per different material at levels 1, 2 and 3. |
-| `doubleFromLevel` | `2` | The level from which a first craft gives a second result. |
-
-### Fine Brushwork
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Fine Brushwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/2-fine-brushwork.d76875767f82-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: brushes you craft are marked as yours. Each suspicious sand or gravel you finish brushing with one of them gets extra rolls for Archaeologist rewards, each with a chance of a common or a rare find.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rollsByLevel` | `1, 1, 2` | Extra reward rolls at levels 1, 2 and 3. |
-| `chanceShareByLevel` | `0.5, 1, 1` | Share of Archaeologist's reward chance each extra roll gets at levels 1, 2 and 3. |
-| `rollChanceWithoutArchaeologist` | `0.12` | Reward chance used when you have not learned Archaeologist. |
-| `rareChanceWithoutArchaeologist` | `0.04` | Rare reward chance used when you have not learned Archaeologist. |
-
-### Appraised Salvage
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Appraised Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/3-appraised-salvage.21363a0ddfd7-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Third slot. No cooldown.
 
-Sneak and right-click while holding gear you found in a structure's loot chest to appraise it: it breaks into part of the materials it was crafted from and gives you experience. Only gear from chests whose loot rolled as you opened them counts, and damaged armor must be repaired first.
+Each armor trim guards you against the creatures of the structure its template came from.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `experienceByLevel` | `5, 8, 12` | Experience points per appraised piece at levels 1, 2 and 3. |
-| `materialShareByLevel` | `0.5, 0.75, 1` | Share of the materials given back at levels 1, 2 and 3. |
+| `perPieceByLevel` | `0.06, 0.09, 0.12` | Damage taken off per trimmed piece of the attacker's home at levels 1, 2 and 3. |
+| `trailRuinShare` | `0.25` | Share of a piece a trail ruin trim counts toward every home. |
+| `trailRuinPatterns` | `"wayfinder", "raiser", "shaper", "host"` | Trail ruin trim patterns, which count toward every home. |
+| `bossShare` | `0.5` | Share of the cut that applies to bosses. |
+| `bosses` | `"minecraft:wither", "minecraft:ender_dragon", "minecraft:warden"` | Bosses, which take only the boss share of the cut. |
+| `cap` | `0.48` | Largest share of a hit this ability takes off. |
+| `perkLevel` | `3` | Level from which four pieces of one home add its set perk. |
+| `setPieces` | `4` | Pieces of one home a set perk needs. |
+| `fangShare` | `0.5` | Share of evoker fang damage left with a full raid set. |
+| `homes` | `"raid;sentry,vex;minecraft:pillager,minecraft:vindicator,minecraft:evoker,minecraft:illusioner,minecraft:vex,minecraft:ravager,minecraft:evoker_fangs", "fortress;rib;minecraft:wither_skeleton,minecraft:blaze,minecraft:wither", "bastion;snout;minecraft:piglin,minecraft:piglin_brute,minecraft:hoglin,minecraft:zoglin", "deep_dark;ward,silence;minecraft:warden,biome:minecraft:deep_dark", "ocean;tide,coast;minecraft:guardian,minecraft:elder_guardian,minecraft:drowned", "desert;dune;minecraft:husk", "jungle;wild;minecraft:spider,minecraft:cave_spider", "end;eye;minecraft:enderman,minecraft:endermite,minecraft:ender_dragon", "end_city;spire;minecraft:shulker", "trial;flow,bolt;minecraft:breeze,minecraft:bogged"` | Homes as name;trim patterns;creatures, where a creature may be biome:&lt;id&gt; for everything in that biome. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
 
 Discovery leading Enchanting makes the **Runic Seeker**. [Swap lead to Enchanting](/adapt/mutation-abilities/enchanting#discovery)
 
 [← Previous](/adapt/mutation-abilities/discovery#crafting "Forged Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#excavation "Earthen Seeker")
-
-**Studied Runes**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Studied Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes.249dd6a866fb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Studied Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes.5c8b9866c99e-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Far-Travelled**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Far-Travelled" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/2-far-travelled.33faea698703-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Lorekeeper
 
@@ -555,44 +543,57 @@ Discovery leading Enchanting makes the **Runic Seeker**. [Swap lead to Enchantin
 
 First slot. No cooldown.
 
-Passive: when you open a structure chest whose loot is rolled as you open it, one enchanted book from that roll has some of its enchantments raised one level each, never past their normal maximum. More of them rise at higher levels.
+Structure loot you open first has its enchanted books at full strength, and from level 2 its enchanted gear too. At level 3 each chest also adds that structure's signature book.
 
 | Key | Default | What it does |
 |---|---|---|
-| `raisesBase` | `1` | Enchantments on the book raised at level 1; each level doubles it. |
-| `cooldownMillis` | `0` | Cooldown after a book rises, in milliseconds. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `gearLevel` | `2` | Level from which enchanted gear in the roll is raised to maximum too. |
+| `signatureLevel` | `3` | Level from which each chest adds one book of its structure's signature enchantment. |
+| `signatureMap` | `"minecraft:ancient_city=minecraft:swift_sneak", "minecraft:bastion_remnant=minecraft:soul_speed", "minecraft:end_city=minecraft:mending", "minecraft:stronghold=minecraft:mending", "minecraft:mansion=minecraft:mending"` | Structure and the enchantment its chests add, as structure=enchantment. |
+| `tablePool` | `"minecraft:protection", "minecraft:fire_protection", "minecraft:feather_falling", "minecraft:blast_protection", "minecraft:projectile_protection", "minecraft:respiration", "minecraft:aqua_affinity", "minecraft:thorns", "minecraft:depth_strider", "minecraft:sharpness", "minecraft:smite", "minecraft:bane_of_arthropods", "minecraft:knockback", "minecraft:fire_aspect", "minecraft:looting", "minecraft:sweeping_edge", "minecraft:efficiency", "minecraft:silk_touch", "minecraft:unbreaking", "minecraft:fortune", "minecraft:power", "minecraft:punch", "minecraft:flame", "minecraft:infinity", "minecraft:luck_of_the_sea", "minecraft:lure", "minecraft:loyalty", "minecraft:impaling", "minecraft:riptide", "minecraft:channeling", "minecraft:multishot", "minecraft:quick_charge", "minecraft:piercing", "minecraft:mending"` | Enchantments the random signature book draws from where the game gives no enchanting table tag. |
 
-### Brushed Tome
+### Far-Travelled
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brushed Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/2-brushed-tome.bb4815e334de-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Far-Travelled" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/2-far-travelled.33faea698703-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: each suspicious sand or gravel you finish brushing has a chance to also give you an enchanted book.
+New biomes, structures and creatures build renown, and renown ascends an enchantment on the gear you wear past its maximum.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.02, 0.04, 0.06` | Chance of a book per finished block at levels 1, 2 and 3. |
-| `minEnchantLevels` | `5` | Fewest enchanting levels the book is made with. |
-| `maxEnchantLevels` | `20` | Most enchanting levels the book is made with. |
+| `renownPerAscensionByLevel` | `12, 10, 8` | Renown that buys one ascension at levels 1, 2 and 3. |
+| `discoveryRenown` | `1` | Renown for a new biome, structure type, dimension, species killed or advancement. |
+| `containerRenown` | `0.25` | Renown for the first opening of a natural loot container. |
+| `reserveCap` | `3` | Ascensions that wait when no piece is eligible. |
+| `reverseOrder` | `false` | Whether the off hand and boots are tried before the main hand and chestplate. |
 
-### Rune Insight
+### Studied Runes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rune Insight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-rune-insight.cbbb0c3bafd5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Studied Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes.249dd6a866fb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Studied Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes.5c8b9866c99e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: look at a mob or player and your action bar lists the enchantments on its armor. From level 2 it also lists those on its held items, and at level 3 it shows their levels.
+Against species you have studied, your weapon's damage enchantment counts as whichever suits them: Smite, Bane of Arthropods, Impaling or Sharpness. An Insight look also lists the enchantments on a creature's gear.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `levelOffsetByLevel` | `-2, -1, 0` | Levels added to your highest damage enchantment at levels 1, 2 and 3; zero or below. |
+| `sharpnessFirst` | `1` | Sharpness damage at level 1, the vanilla value. |
+| `sharpnessPerLevel` | `0.5` | Sharpness damage for each level after the first, the vanilla value. |
+| `typedPerLevel` | `2.5` | Damage per level of Smite, Bane of Arthropods and Impaling, the vanilla value. |
+| `glyphHeight` | `0.6` | Where the glyph sits on the creature, as a share of its height. |
+| `glyphParticles` | `8` | Enchant particles in the plain fallback when the client draws no glyph. |
 | `gazeRange` | `24` | Farthest a creature's gear can be read from, in blocks. |
+| `rowTicks` | `60` | Ticks the gear rows stay over the creature, where clients draw marks. |
 
 ## Excavation {#excavation .pt-4 .pt-md-0}
 
@@ -600,95 +601,93 @@ Discovery leading Excavation makes the **Earthen Seeker**. [Swap lead to Excavat
 
 [← Previous](/adapt/mutation-abilities/discovery#enchanting "Runic Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#golemancy "Clockwork Seeker")
 
-**Unearth**
+### Unearth
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unearth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth.39ca69e0450d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unearth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth.e7e31bb01df8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Dig In**
+First slot. Cooldown: 30 s, 20 s, 15 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Dig In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/3-dig-in.2d005fbb7c64-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Dig In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/3-dig-in.c50b77bccd5f-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Sneak and press swap-hands with a shovel to dig out the connected natural soft ground around you down to stone, leaving suspicious blocks in place.
 
-**Underway**
+How to use: Sneak and press swap-hands with a shovel, looking at natural soft ground.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `30000, 20000, 15000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `7, 11, 15` | How far from you the clear reaches at levels 1, 2 and 3, in blocks. |
+| `blocksByLevel` | `512, 1500, 3000` | Most blocks one use digs at levels 1, 2 and 3. |
+| `blocksPerDurability` | `4` | Blocks dug per point of shovel durability. |
+| `blocksPerTick` | `64` | Most blocks dug in one tick. |
+| `aimReach` | `5` | How far you can look at the ground to start a clear, in blocks. |
+| `findGlowTicks` | `600` | How long suspicious blocks met by a clear glow for you, in ticks. |
+| `outlineReachByLevel` | `32, 48, 64` | How far suspicious blocks and buried treasure are outlined at levels 1, 2 and 3, in blocks. |
+| `outlineMillis` | `4000` | Milliseconds between outline refreshes. |
+| `outlineOverlapTicks` | `10` | Ticks an outline overlaps the next refresh so it never blinks. |
+| `outlineLimit` | `32` | Most finds outlined per refresh. |
+
+### Underway
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Underway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/2-underway.d22826fb57b0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Underway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/2-underway.7fce721f496a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Buried Lead
+Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Buried Lead" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-buried-lead.0a3581cb1f5d-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Sprint and press swap-hands with a shovel to travel through sand, dirt and gravel; the ground closes behind you and you see what is buried nearby.
 
-First slot. No cooldown.
-
-Passive: your action bar names the nearest buried treasure or suspicious sand or gravel near you, with its direction and distance, and a short line points to it.
+How to use: Sprint and press swap-hands with a shovel, facing natural soft ground; press again to stop.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `16, 32, 48` | Tracking reach at levels 1, 2 and 3, in blocks. |
-| `pulseMillis` | `4000` | Milliseconds between tracking pulses. |
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `speedByLevel` | `5, 6, 7` | Travel speed at levels 1, 2 and 3, in blocks per second. |
+| `lengthByLevel` | `32, 48, 64` | Longest dive at levels 1, 2 and 3, in blocks. |
+| `blocksPerDurability` | `4` | Blocks travelled per point of shovel durability. |
+| `senseRadius` | `16` | Radius creatures, containers and finds are outlined in while you travel, in blocks. |
+| `senseLimit` | `32` | Most containers and finds outlined at once. |
+| `senseTicks` | `10` | Ticks between outline refreshes while you travel. |
+| `senseOverlapTicks` | `5` | Ticks an outline overlaps the next refresh so it never blinks. |
+| `maxPitch` | `45` | Steepest dive up or down, in degrees from level. |
+| `aimReach` | `2` | How far you can look at the ground to start a dive, in blocks. |
+| `closeBehind` | `2` | How far behind your body a cell closes, in blocks. |
+| `surfaceRadius` | `4` | How far from where a dive ends you may surface, in blocks. |
+| `cellLifeTicks` | `600` | Longest an open cell is held before it closes regardless, in ticks. |
+| `dustTicks` | `4` | Ticks between dust puffs on the surface over your path. |
 
-### Deep Brush
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Brush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/2-deep-brush.48c7b015425c-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: each suspicious sand or gravel you finish brushing also has a chance to give you treasure from Gravekeeper's finds, such as flint, pottery sherds or an emerald.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rollsByLevel` | `1, 1, 2` | Treasure rolls at levels 1, 2 and 3. |
-| `chanceShareByLevel` | `0.5, 1, 1` | Share of the treasure chance each roll gets at levels 1, 2 and 3. |
-| `treasureChance` | `0.2` | Treasure chance used when you have not learned Gravekeeper. |
-
-### Earthen Armor
+### Dig In
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Earthen Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/3-earthen-armor.7786a26c5e15-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dig In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/3-dig-in.2d005fbb7c64-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Dig In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/3-dig-in.c50b77bccd5f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: while you stand in a hole or shaft you dug yourself through dirt, sand, gravel or clay, those soft blocks around you count as stone for World Armor (bonus armor from hard blocks like stone around you).
+Digging soft ground with a shovel while something hunts you builds armor, which fades once you stop digging.
+
+How to use: Dig natural soft ground with a shovel near a hostile mob or a player who hit you.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `updateMillis` | `3000` | Milliseconds between armor refreshes for one player. |
-| `maxBonus` | `6` | Most armor this ability adds. |
+| `capByLevel` | `4, 6, 8` | Most armor the layer reaches at levels 1, 2 and 3. |
+| `holdMillis` | `6000` | How long the layer holds after your last dig, in milliseconds. |
+| `decayMillis` | `2000` | Milliseconds per point the layer loses once the hold runs out. |
+| `threatRadius` | `16` | How near a hostile mob or a recent attacker must be for a dig to count, in blocks. |
+| `attackerWindowMillis` | `10000` | How recently a player must have hit you to count as a threat, in milliseconds. |
+| `updateMillis` | `1000` | Milliseconds between armor refreshes for one player. |
+| `maxBonus` | `14` | Most armor this ability adds. |
 | `radius` | `3` | Radius of the block scan around you, in blocks. |
-| `stoneShareByLevel` | `0.5, 0.75, 1` | How much soft ground counts as stone at levels 1, 2 and 3. |
-| `shaftDigs` | `4` | Soft blocks you broke nearby that make a shaft yours. |
-| `shaftRadius` | `2` | Horizontal reach of the shaft around you, in blocks. |
-| `shaftDepth` | `8` | Vertical reach of the shaft around you, in blocks. |
-| `shaftMemoryMillis` | `600000` | How long a dig still counts, in milliseconds. |
-| `rememberedDigs` | `64` | Most digs remembered per player. |
 
 ## Golemancy {#golemancy .pt-4 .pt-md-0}
 
 Discovery leading Golemancy makes the **Clockwork Seeker**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#discovery)
 
 [← Previous](/adapt/mutation-abilities/discovery#excavation "Earthen Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#herbalism "Verdant Seeker")
-
-**Breach Team**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Breach Team" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team.a1b8ed278534-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Breach Team" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team.7cf02d1c29fb-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Shared Field Notes
 
@@ -697,34 +696,49 @@ Discovery leading Golemancy makes the **Clockwork Seeker**. [Swap lead to Golema
 <video aria-label="Third-person demonstration of Shared Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes.6e1540941685-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Field Notes](/adapt/18-skill-discovery#field-notes-discovery-field-notes).
 
-Passive: your golems' hits on a mob get a share of Explorer's Luck's banked damage against its kind (extra damage that grows with each kill of that kind). From level 2, a golem's kill of a kind you have never killed counts as your own kill for Explorer's Luck and pays you its first-kill skill XP.
+Your golems' hits gain several times your Field Notes bonus against each species you have studied. From level 2 they take that bonus less damage from those species, and their kills bank toward your notes and pay the first kill bounty.
+
+How to use: Let a bound golem hit a creature of a species you hold a Field Notes or Explorer's Luck bonus on.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.5, 0.75, 1` | Share of your Field Notes bonus your golems get at levels 1, 2 and 3. |
+| `shareByLevel` | `2, 3, 4` | How many times your banked bonus a golem's hit adds against that species, at levels 1, 2 and 3. |
+| `guardLevel` | `2` | The level from which golems take your banked bonus less damage from that species. |
+| `guardShare` | `1` | Share of your banked bonus a golem takes off a hit from that species. |
 | `bountyFromLevel` | `2` | The level from which a golem's first kill of a species pays you its bounty. |
+| `bankPerKill` | `0.25` | Bonus a golem kill banks below the bounty level when Explorer's Luck holds your notes. |
 
-### Explorer's Escort
+### Breach Team
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Explorer's Escort" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-explorers-escort.0d3d3c6b696a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Breach Team" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team.a1b8ed278534-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Breach Team" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team.7cf02d1c29fb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: the first time you enter a biome or structure type, your nearby golems that are following you are healed and get a burst of speed for a while.
+On entering a new structure, your following golems charge in stronger, draw the defenders onto themselves and drop their Shattered Cores at your feet.
+
+How to use: Walk into a generated structure you have not stood in for 5 minutes with combat golems following you.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healByLevel` | `4, 6, 8` | Health restored to each following golem at levels 1, 2 and 3. |
-| `speedTicksByLevel` | `200, 300, 400` | Speed length at levels 1, 2 and 3, in ticks. |
-| `speedBonus` | `0.4` | Movement speed added to each golem, as a share. |
-| `escortRange` | `32` | How far from you a following golem shares the reward, in blocks. |
-| `maxGolems` | `8` | Most golems that share the reward. |
+| `durationMillisByLevel` | `30000, 45000, 60000` | How long the breach lasts at levels 1, 2 and 3, in milliseconds. |
+| `damageBonusByLevel` | `0.4, 0.6, 0.8` | Attack damage golems gain at levels 1, 2 and 3, as a share. |
+| `resistanceByLevel` | `0, 0, 1` | Resistance level golems gain at levels 1, 2 and 3, from 0 (Resistance I). |
+| `knockbackResistance` | `1` | Knockback resistance golems gain, from 0 to 1. |
+| `tauntMillis` | `5000` | How long hostile mobs near a golem switch their target to it, in milliseconds. |
+| `tauntRadius` | `8` | How near a golem a hostile mob must be to switch its target to it, in blocks. |
+| `followRadius` | `32` | How far from you a following golem still joins the breach, in blocks. |
+| `maxGolems` | `8` | Most golems that join a breach. |
+| `chargeRadius` | `24` | How far a golem looks for a hostile to charge, in blocks. |
+| `reorderMillis` | `4000` | How long before a golem is sent again at the same hostile, in milliseconds. |
+| `revisitMillis` | `300000` | How long a structure stays visited after you leave it, in milliseconds. |
+| `trailTicks` | `60` | How long each golem's charge trail draws, in ticks. |
 
 ### Pointed Gaze
 
@@ -733,17 +747,27 @@ Passive: the first time you enter a biome or structure type, your nearby golems 
 <video aria-label="Third-person demonstration of Pointed Gaze" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze.ee9cb3a2d893-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-Look at a hostile mob for a moment and your golems near you go after it for a while.
+Look at a foe for a moment and your combat golems nearby attack it together, faster and harder.
+
+How to use: Hold your Insight look on a hostile creature for half a second.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `gazeMillisByLevel` | `1500, 1000, 500` | How long you hold the look at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `12, 16, 24` | Reach of the signal at levels 1, 2 and 3, in blocks. |
-| `holdMillis` | `10000` | How long golems keep after the creature, in milliseconds. |
-| `gazeRange` | `24` | Farthest a creature can be marked from, in blocks. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `gazeMillis` | `500` | How long you hold the look before golems go, in milliseconds. |
+| `gazeRange` | `32` | Farthest a creature can be looked at from, in blocks. |
+| `reachByLevel` | `16, 24, 32` | Reach around you in which combat golems answer, at levels 1, 2 and 3, in blocks. |
+| `damageBonusByLevel` | `0.3, 0.45, 0.6` | Extra damage golems deal to the focus, at levels 1, 2 and 3, as a share. |
+| `focusMillis` | `10000` | How long golems keep after the creature, in milliseconds. |
+| `chaseSpeedBonus` | `0.3` | Movement speed golems gain on the way to the focus, as a share. |
+| `maxGolems` | `12` | Most golems sent at once. |
+| `slowGolems` | `2` | Golems that must have hit the focus within contactMillis before it is slowed. |
+| `contactMillis` | `1000` | How recent a golem's hit must be to count as in contact, in milliseconds. |
+| `slowAmplifier` | `1` | Slowness level on the focus while golems are in contact, from 0 (Slowness I). |
+| `slowTicks` | `30` | How long each slow refresh lasts, in ticks. |
+| `maxEyeFlashes` | `6` | Most golem eyes flashed when the gaze lands. |
 
 ## Herbalism {#herbalism .pt-4 .pt-md-0}
 
@@ -751,76 +775,86 @@ Discovery leading Herbalism makes the **Verdant Seeker**. [Swap lead to Herbalis
 
 [← Previous](/adapt/mutation-abilities/discovery#golemancy "Clockwork Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#hunter "Feral Seeker")
 
-**Harvest Lessons**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Harvest Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons.0f3209b52904-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Harvest Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons.b3ec6e7cf713-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Native Thicket**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Native Thicket" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket.c2872b798342-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Native Thicket" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket.781779a432fc-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**While You Wander**
+### While You Wander
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of While You Wander" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander.fe2a9d3ce47b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of While You Wander" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander.262864e4b667-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Botanist's Atlas
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Botanist's Atlas" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-botanists-atlas.dad66f82de59-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 First slot. No cooldown.
 
-Passive: the first time you enter a biome you get one of its native plants, such as a sapling, cactus, kelp or seeds. Glow berries, cocoa, pitcher plants and spore blossoms near you also glow for you through blocks.
+Discovery XP you earn far from your fields banks growth for them. When you return, the crops grow by what you banked.
+
+How to use: Sweep a field with Harvest Moon to keep it, then explore more than 128 blocks away.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `8, 16, 24` | Reach of the rare plant outlines at levels 1, 2 and 3, in blocks. |
-| `maxOutlines` | `10` | Most plants outlined per pulse. |
-| `pulseMillis` | `5000` | Milliseconds between pulses. |
+| `xpPerStageByLevel` | `100, 75, 50` | Novelty Discovery XP per banked growth stage at levels 1, 2 and 3. |
+| `fieldsByLevel` | `2, 3, 4` | Fields kept at levels 1, 2 and 3; a new field past the cap replaces the oldest. |
+| `fieldRadius` | `24` | Radius of a field around the middle of the sweep that marked it, in blocks. |
+| `fieldHeight` | `4` | Blocks above and below the field middle whose crops grow. |
+| `awayDistance` | `128` | Distance from a field beyond which novelty XP banks growth for it, in blocks. |
+| `maxStages` | `7` | Most growth stages one field can bank. |
+| `returnDistance` | `48` | Distance from a field within which its bank is spent, in blocks. |
+| `cropsPerTick` | `64` | Most crops advanced in one tick while a field grows. |
+| `slicesPerTick` | `2` | Rows of the field scanned in one tick while it grows. |
 
-### Seed Vault
+### Harvest Lessons
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seed Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-seed-vault.18f10f44cd19-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Harvest Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons.0f3209b52904-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Harvest Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons.b3ec6e7cf713-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: each suspicious sand or gravel you finish brushing has a chance to give you torchflower seeds or a pitcher pod, and rarely a sniffer egg instead.
+Ripe crops you harvest drop experience. Crops grown by bone meal or Adapt growth pay nothing.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.05, 0.08, 0.12` | Chance of a seed per finished block at levels 1, 2 and 3. |
-| `eggShare` | `0.2` | Share of the seed chance that turns up a sniffer egg instead. |
+| `cropsPerPointByLevel` | `3, 2, 1` | Ripe natural crops per experience point at levels 1, 2 and 3; fractions carry over. |
+| `maxPointsPerMinute` | `600` | Most experience points paid in one minute. |
+| `maxOrbPoints` | `7` | Most points in one experience orb. |
+| `maxMotes` | `6` | Most green motes the plain effect shows for one payout. |
 
-### Native Ground
+### Native Thicket
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Native Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-ground.20c0bb2f7969-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Native Thicket" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket.c2872b798342-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Native Thicket" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket.781779a432fc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 20 s.
+Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-Sneak and right-click with a compass while holding a sapling, seeds or another wild plant in your off hand to point the compass at the nearest land where that plant grows wild, instead of a structure. A line only you see shows the way.
+Raise the plants of the biome you stand in around you: thorns, cactus, vine walls and more.
+
+How to use: Sneak and press swap-hands with a hoe, standing on natural ground in a biome you have visited.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 20000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `500, 1000, 1500` | Search reach at levels 1, 2 and 3, in blocks; only loaded land is read. |
-| `sampleStep` | `16` | Blocks between the read spots, at least 4. |
-| `lineTicks` | `80` | How long the direction line shows, in ticks. |
+| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `5, 7, 9` | Thicket radius at levels 1, 2 and 3, in blocks. |
+| `lifeMillisByLevel` | `6000, 8000, 10000` | How long the plants stand at levels 1, 2 and 3, in milliseconds. |
+| `damageByLevel` | `1, 1.5, 2` | Damage per second of thorns and roots at levels 1, 2 and 3. |
+| `cactusDamage` | `2` | Damage per second to a mob touching thicket cactus. |
+| `bossDamageShare` | `0.5` | Share of thicket damage a boss takes. |
+| `areaTicks` | `10` | Ticks between passes over what stands in the thicket. |
+| `slowMarginTicks` | `5` | Extra ticks each slow outlasts a pass. |
+| `thornSlowAmplifier` | `1` | Slowness amplifier of thorns, 0 for Slowness I. |
+| `rootSlowAmplifier` | `1` | Slowness amplifier of nether roots, 0 for Slowness I. |
+| `halfSpeedAmplifier` | `2` | Slowness amplifier of grass and kelp, about half speed at 2. |
+| `tipMillis` | `1000` | Milliseconds a mob stands on dripleaf before it tips. |
+| `tipTicks` | `20` | Ticks a tipped mob staggers. |
+| `tipSlowAmplifier` | `3` | Slowness amplifier of a tipped mob's stagger. |
+| `poisonTicks` | `60` | Ticks of Poison I a mob in mushrooms takes. |
+| `playerSlowMillis` | `2000` | Milliseconds a player walking into the thicket is slowed at most. |
+| `wallHeight` | `3` | Height of the vine walls, in blocks. |
+| `snap` | `2` | Blocks above or below your feet a plant may root. |
+| `plantsPerTick` | `64` | Most plants raised in one tick. |
+| `fadeTicks` | `10` | Ticks the plants take to wither back into the soil. |
 
 ## Hunter {#hunter .pt-4 .pt-md-0}
 
@@ -828,78 +862,71 @@ Discovery leading Hunter makes the **Feral Seeker**. [Swap lead to Hunter](/adap
 
 [← Previous](/adapt/mutation-abilities/discovery#herbalism "Verdant Seeker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/discovery#kinetics "Kinetic Seeker")
 
-**Known Prey**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Known Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey.3f847019a09e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Known Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey.d61ae735e170-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Sighted**
+### Sighted
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sighted" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted.0103c52fbabe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sighted" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted.6e498359c0dd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Tripwire Instinct**
+First slot. No cooldown.
+
+Look at a mob to mark it as your quarry. You see it through walls, and your hits on it fire your Struck boons as if you had been hit.
+
+How to use: Look at a mob for three quarters of a second, then hit it.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `markMillis` | `750` | How long you hold the look to mark a quarry, in milliseconds. |
+| `gazeRange` | `32` | Farthest a mob can be marked from, in blocks. |
+| `quarryMillis` | `60000` | How long a quarry stays marked, in milliseconds. |
+| `glanceWindowMillis` | `15000` | How long after a quarry dies a single glance marks the next one, in milliseconds. |
+| `glowRangeByLevel` | `48, 64, 96` | How far the quarry is seen through walls at levels 1, 2 and 3, in blocks. |
+| `paceMillisByLevel` | `1500, 1250, 1000` | Shortest gap between boon triggers at levels 1, 2 and 3, in milliseconds. |
+| `bossPaceMultiplier` | `2` | How many times longer the gap is when the quarry is a boss. |
+| `boonTicks` | `100` | How long each free boon lasts, in ticks. |
+| `glowRefreshTicks` | `10` | How long each outline refresh lasts, in ticks. |
+
+### Tripwire Instinct
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tripwire Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/2-tripwire-instinct.c7e078a03d4a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tripwire Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/2-tripwire-instinct.502bf0a1d77e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Studied Prey
+Second slot.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Studied Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-studied-prey.c23f155f5004-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Your placed snares leap onto creatures you have studied or read when they come close.
 
-First slot. No cooldown.
-
-Look at a mob, not a player, for a couple of seconds to mark it for a while. A marked mob leaves a red trail only you see, and Explorer's Luck's banked damage against its kind (extra damage that grows with each kill of that kind) counts for more on your hits.
+How to use: Place a Hunter's Snare near where studied or read creatures will pass.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `studyMillis` | `2000` | How long you must hold the look to mark a creature, in milliseconds. |
-| `gazeRange` | `24` | Farthest a creature can be studied from, in blocks. |
-| `markMillisByLevel` | `10000, 20000, 30000` | How long a mark lasts at levels 1, 2 and 3, in milliseconds. |
-| `bonusMultiplierByLevel` | `1.25, 1.5, 2` | Field Notes bonus multiplier on a marked creature at levels 1, 2 and 3. |
-| `trailRange` | `48` | How far the marked creature's trail can be followed, in blocks. |
-| `maxTracked` | `64` | Most trails kept at once on the server. |
+| `reachByLevel` | `3, 5, 7` | How far a snare leaps at levels 1, 2 and 3, in blocks. |
+| `rootTicksByLevel` | `30, 40, 50` | Shortest root a leap gives a hostile mob at levels 1, 2 and 3, in ticks. |
+| `rootSpeedShare` | `-1` | Movement speed share a leap root takes away, from 0 to -1. |
+| `leapCooldownMillis` | `3000` | Shortest gap between two leaps of one snare, in milliseconds. |
+| `readWindowMillis` | `20000` | How recent an Insight read must be for its creature to count as known, in milliseconds. |
 
-### Cornered in Stone
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Cornered in Stone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/2-cornered-in-stone.db32a380e85b-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: when you take a hit while World Armor is giving you armor (bonus armor from hard blocks like stone around you), you gain extra armor for a few seconds.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `armorByLevel` | `1, 2, 3` | Armor points added at levels 1, 2 and 3. |
-| `durationTicks` | `120` | How long the extra armor lasts, in ticks. |
-
-### Lucky Dig
+### Known Prey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lucky Dig" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-lucky-dig.40de873fc469-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Known Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey.3f847019a09e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Known Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey.d61ae735e170-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: with Hunter's Luck, taking damage raises your luck for a while, at a hunger cost. While it is on you, each suspicious sand or gravel you finish brushing has an extra chance at one of Archaeologist's rare rewards. These are a diamond, an emerald, gold ingots or amethyst shards.
+Your Apex Predator ramp starts higher on studied species and carries from one creature of that species to the next.
+
+How to use: Hit creatures of a species you have studied with Apex Predator or Predator Focus.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `multiplierByLevel` | `1.5, 2, 3` | Rare find chance multiplier at levels 1, 2 and 3. |
-| `rareChanceWithoutArchaeologist` | `0.04` | Rare find chance used when you have not learned Archaeologist. |
+| `startStacksByLevel` | `2, 3, 4` | Stacks the first hit on a studied species starts the ramp at, at levels 1, 2 and 3. |
 
 ## Kinetics {#kinetics .pt-4 .pt-md-0}
 
@@ -913,14 +940,14 @@ Discovery leading Kinetics makes the **Kinetic Seeker**. [Swap lead to Kinetics]
 <video aria-label="First-person demonstration of Pulse Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/1-pulse-leap.638bbb903045-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
+First slot. Cooldown: 35 s, 25 s, 15 s at levels 1, 2 and 3.
 
 Sneak and right-click with a compass to send a Cartographer Pulse: when it finds a structure, you are also launched toward it and drift down with lighter gravity until you land.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `launchBlocksByLevel` | `6, 9, 12` | Blocks of launch at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `35000, 25000, 15000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `launchBlocksByLevel` | `10, 14, 18` | Blocks of launch at levels 1, 2 and 3. |
 | `speedPerRootBlock` | `0.35` | Horizontal speed per square root of the launch blocks. |
 | `lift` | `0.6` | Upward speed of the launch. |
 | `gravityCut` | `0.6` | Share of gravity taken away while you hang. |
@@ -933,14 +960,14 @@ Sneak and right-click with a compass to send a Cartographer Pulse: when it finds
 <video aria-label="Third-person demonstration of Summit Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/2-summit-survey.fe5e3353603f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 10 s.
+Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3. Requires [Moon Jump](/adapt/23-skill-kinetics#moon-jump-kinetics-moon-jump).
 
 Passive: at the top of each jump while Featherweight is active (your higher, floating jumps), your action bar lists the nearest few structures around you with direction and distance for a few seconds, and a short line points to each.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 10000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `listedByLevel` | `2, 3, 4` | Structures listed at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `listedByLevel` | `3, 4, 6` | Structures listed at levels 1, 2 and 3. |
 | `baseRange` | `256` | Search range before the level's bonus, in blocks. |
 | `rangeBonusByLevel` | `0.25, 0.5, 1` | Search range bonus at levels 1, 2 and 3, as a share. |
 | `listTicks` | `100` | How long the list shows, in ticks. |
@@ -954,14 +981,15 @@ Passive: at the top of each jump while Featherweight is active (your higher, flo
 
 Third slot. No cooldown.
 
-Passive: when you land from a fall in a biome you have not discovered yet, part of the fall damage is taken away and you get a burst of speed for a few seconds.
+Your first hard landing after arriving in a biome you have not been in for a while costs less fall damage and gives you a burst of speed.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `biomeWindowMillis` | `600000` | How long you must stay out of a biome before arriving there counts again, in milliseconds. |
 | `fallCutByLevel` | `0.5, 0.75, 1` | Share of the fall damage taken away at levels 1, 2 and 3. |
 | `burstTicks` | `100` | Speed burst length before the level's multiplier, in ticks. |
-| `burstMultiplierByLevel` | `1.25, 1.5, 2` | Speed burst length multiplier at levels 1, 2 and 3. |
+| `burstMultiplierByLevel` | `1.5, 2, 3` | Speed burst length multiplier at levels 1, 2 and 3. |
 | `speedBonus` | `0.4` | Movement speed added during the burst, as a share. |
 
 ## Nether {#nether .pt-4 .pt-md-0}
@@ -1011,10 +1039,10 @@ Passive: basalt, blackstone and nether bricks around you count as extra hard roc
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `deepslateShareByLevel` | `0.5, 0.75, 1` | Extra weight of each nether rock block at levels 1, 2 and 3, as a share of deepslate's World Armor weight. |
 | `updateMillis` | `3000` | Milliseconds between armor refreshes for one player. |
 | `maxBonus` | `6` | Most armor this ability adds. |
 | `radius` | `3` | Radius of the block scan around you, in blocks. |
-| `deepslateShareByLevel` | `0.25, 0.5, 0.75` | Extra weight of each nether rock block at levels 1, 2 and 3, as a share of deepslate's World Armor weight. |
 
 ### Lava Reading
 
@@ -1038,7 +1066,7 @@ Look at lava for a moment and a line only you see marks the shortest straight cr
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `16, 32, 48` | Longest crossing read at levels 1, 2 and 3, in blocks each way. |
+| `reachByLevel` | `24, 48, 72` | Longest crossing read at levels 1, 2 and 3, in blocks each way. |
 | `lookMillis` | `1000` | How long you look at the lava before it is read, in milliseconds. |
 | `lookReach` | `32` | Farthest lava you can read from, in blocks. |
 | `foodPerBlock` | `0.25` | Food a Lava Walker crossing costs per block of lava, for the estimate shown. |
@@ -1065,7 +1093,7 @@ Passive: ore within a few blocks in front of you glows for you through stone, fo
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `reachByLevel` | `4, 6, 8` | Reach of the ore outlines at levels 1, 2 and 3, in blocks. |
-| `minedPerFamilyByLevel` | `128, 96, 64` | Ore of one kind you must have mined to see that kind, at levels 1, 2 and 3. |
+| `minedPerFamilyByLevel` | `48, 24, 12` | Ore of one kind you must have mined to see that kind, at levels 1, 2 and 3. |
 | `viewConeCos` | `0.5` | Narrowest view alignment (cosine) that still outlines an ore. |
 | `maxOutlines` | `10` | Most ores outlined per pulse. |
 | `pulseMillis` | `1500` | Milliseconds between scans. |
@@ -1076,13 +1104,14 @@ Passive: ore within a few blocks in front of you glows for you through stone, fo
 <video aria-label="First-person demonstration of Lode Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/2-lode-compass.3191ccfc10d4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
+Second slot. Cooldown: 30 s, 18 s, 10 s at levels 1, 2 and 3. Requires [Cartographer Pulse](/adapt/18-skill-discovery#cartographer-pulse-discovery-cartographer-pulse).
 
 Sneak and right-click with a compass while holding an ore, raw ore, ingot or gem in your off hand to point the compass at the nearest block of that ore instead of a structure. A line only you see shows the way, and your action bar shows the distance.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `30000, 18000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `outlineRange` | `24` | Distance within which a client with the mod outlines the vein itself, in blocks. |
 | `reachByLevel` | `24, 32, 48` | Vein search reach at levels 1, 2 and 3, in blocks. |
 | `sampleStep` | `2` | Blocks between the read positions; veins are wider than one block. |
 | `lineTicks` | `80` | How long the direction line shows, in ticks. |
@@ -1101,11 +1130,11 @@ Passive: each Eternal Pick stack you carry (gained by mining natural blocks, fad
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `perStackByLevel` | `0.15, 0.25, 0.35` | World Armor raised per Stone Skin stack at levels 1, 2 and 3, as a share. |
+| `maxStacks` | `5` | Most Stone Skin stacks counted. |
 | `updateMillis` | `1000` | Milliseconds between armor refreshes for one player. |
 | `maxBonus` | `6` | Most armor this ability adds. |
 | `radius` | `3` | Radius of the block scan around you, in blocks. |
-| `perStackByLevel` | `0.1, 0.15, 0.2` | World Armor raised per Stone Skin stack at levels 1, 2 and 3, as a share. |
-| `maxStacks` | `5` | Most Stone Skin stacks counted. |
 
 ## Ranged {#ranged .pt-4 .pt-md-0}
 
@@ -1126,11 +1155,14 @@ Look at a mob for a moment to lock onto it for a while, shown by a red ring. You
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `gazeMillisByLevel` | `1500, 1250, 1000` | How long you study a creature at levels 1, 2 and 3, in milliseconds. |
+| `homingDegreesPerTick` | `12` | How fast the seeking arrow turns toward the target where it flies as a bolt, in degrees per tick. |
+| `gazeMillisByLevel` | `1000, 750, 500` | How long you study a creature at levels 1, 2 and 3, in milliseconds. |
 | `reachByLevel` | `24, 36, 48` | Farthest a creature can be locked from at levels 1, 2 and 3, in blocks. |
-| `lockMillisByLevel` | `5000, 8000, 10000` | How long a lock waits for the shot at levels 1, 2 and 3, in milliseconds. |
+| `lockMillisByLevel` | `8000, 12000, 16000` | How long a lock waits for the shot at levels 1, 2 and 3, in milliseconds. |
 | `throughCoverLevel` | `3` | The level from which the arrow seeks a locked creature behind cover. |
 | `maxFlightMillis` | `6000` | Longest a seeking arrow steers, in milliseconds. |
+| `launchers` | `"*"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 
 ### Pulse Flare
 
@@ -1139,14 +1171,14 @@ Look at a mob for a moment to lock onto it for a while, shown by a red ring. You
 <video aria-label="Third-person demonstration of Pulse Flare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/2-pulse-flare.58acdbc6cc16-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Cartographer Pulse](/adapt/18-skill-discovery#cartographer-pulse-discovery-cartographer-pulse).
 
-Sneak and right-click with a compass while holding a bow or crossbow in your off hand: when the Cartographer Pulse finds a structure, it also fires a burning, glowing arrow toward it and leaves a red line only you see pointing there. Each flare uses one arrow.
+A Cartographer Pulse while you carry a bow or crossbow also fires a burning flare arrow toward the structure and leaves a marker line pointing at it. It uses one arrow.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `flareTicksByLevel` | `600, 1200, 1800` | How long the flare and its marker last at levels 1, 2 and 3, in ticks. |
+| `flareTicksByLevel` | `1200, 2400, 3600` | How long the flare and its marker last at levels 1, 2 and 3, in ticks. |
 | `flareSpeed` | `3` | Speed of the flare arrow. |
 | `lineBlocks` | `24` | Length of the marker line, in blocks. |
 
@@ -1157,14 +1189,17 @@ Sneak and right-click with a compass while holding a bow or crossbow in your off
 <video aria-label="Third-person demonstration of Distant Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons.3c35051ed3f3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Field Notes](/adapt/18-skill-discovery#field-notes-discovery-field-notes).
 
-Passive: a mob you kill with a shot from far away counts twice for Explorer's Luck, banking twice the extra damage against its kind.
+A distant bow kill doubles Field Notes credit. Nearby creatures of the same species light up for you and take Slowness II.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `distanceByLevel` | `30, 25, 20` | Distance a kill needs at levels 1, 2 and 3, in blocks. |
+| `radiusByLevel` | `8, 12, 16` | Search radius around the kill at levels 1, 2 and 3, in blocks. |
+| `durationTicksByLevel` | `80, 120, 160` | Duration of the outline and Slowness II at levels 1, 2 and 3, in ticks. |
+| `maxTargets` | `8` | Most creatures revealed by a single kill. |
 
 ## Rift {#rift .pt-4 .pt-md-0}
 
@@ -1186,6 +1221,8 @@ Sneak and left-click with an ender eye to choose a structure kind, then right-cl
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `eyeSpeed` | `0.8` | Speed of the thrown eye where it flies as a bolt, in blocks per tick. |
+| `eyeHangTicks` | `80` | Ticks the thrown eye lasts where it flies as a bolt. |
 | `reachByLevel` | `500, 1000, 2000` | Search reach at levels 1, 2 and 3, in blocks. |
 | `flightBlocks` | `12` | How far the eye's trail reaches, in blocks. |
 
@@ -1202,7 +1239,7 @@ Passive: when an ender pearl you throw lands, chests and spawners around the lan
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `8, 12, 16` | Reach around the landing at levels 1, 2 and 3, in blocks. |
+| `reachByLevel` | `10, 14, 18` | Reach around the landing at levels 1, 2 and 3, in blocks. |
 | `glowTicks` | `100` | How long the glow lasts, in ticks. |
 | `maxOutlines` | `12` | Most blocks outlined per landing. |
 
@@ -1215,13 +1252,18 @@ Passive: when an ender pearl you throw lands, chests and spawners around the lan
 
 Third slot. No cooldown.
 
-Passive: when Voidborn saves you from a killing blow (using an ender pearl) but finds no safe spot nearby and would send you to world spawn, you land on the nearest structure your Omniscience Atlas has recorded instead.
+Chart structures and take a compass bearing back. Away from home, Void Skin takes you to the nearest charted refuge when swarmed or stranded outside the Nether.
+
+How to use: Sneak and swing a book at the sky. Stand inside a structure to mark it, or outside to take a bearing.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `300, 600, 1000` | Farthest Atlas structure used at levels 1, 2 and 3, in blocks. |
-| `windowMillis` | `1000` | How soon after the lethal hit the spawn blink is caught, in milliseconds. |
+| `reachByLevel` | `300, 600, 1000` | Farthest charted spot used at levels 1, 2 and 3, in blocks. |
+| `windowMillis` | `1000` | How soon after the lethal hit the save blink is caught, in milliseconds. |
+| `swarmCount` | `3` | Monsters within Void Skin's hop reach that make a creature's killing blow count as a swarm. |
+| `homeRadius` | `96` | Distance from your bed inside which saves keep Void Skin's local hop, in blocks. |
+| `chartedCap` | `16` | How many charted spots are remembered; the oldest go first. |
 
 ## Seaborne {#seaborne .pt-4 .pt-md-0}
 
@@ -1265,7 +1307,7 @@ Passive: when you finish brushing suspicious sand or gravel while in water or ra
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedByLevel` | `1.5, 2, 2.5` | Brushing speed at levels 1, 2 and 3; each whole step above 1 is one extra find and the rest is the chance of another. |
+| `speedByLevel` | `2, 3, 4` | Brushing speed at levels 1, 2 and 3; each whole step above 1 is one extra find and the rest is the chance of another. |
 | `seaFindChance` | `0.25` | Chance a finished block also gives a sea find. |
 | `shellShare` | `0.3` | Share of sea finds that are a nautilus shell rather than prismarine crystals. |
 
@@ -1283,7 +1325,7 @@ Passive: while you are in water or rain, Better Mending (sneak and left-click wi
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `multiplierByLevel` | `1.25, 1.5, 2` | Repair per experience point multiplier at levels 1, 2 and 3. |
+| `multiplierByLevel` | `1.5, 2, 3` | Repair per experience point multiplier at levels 1, 2 and 3. |
 
 ## Stealth {#stealth .pt-4 .pt-md-0}
 
@@ -1298,15 +1340,15 @@ Discovery leading Stealth makes the **Silent Seeker**. [Swap lead to Stealth](/a
 <video aria-label="Third-person demonstration of Unseen Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study.36a132d205c0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot.
 
 Look at a mob and your action bar shows whether it can see you. If it can, keep looking at it while you sneak for a moment: it loses track of you and cannot target you again for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `studyMillisByLevel` | `1500, 1250, 1000` | How long you study a creature while sneaking at levels 1, 2 and 3, in milliseconds. |
-| `targetCooldownMillisByLevel` | `20000, 15000, 10000` | How long before the same creature can be studied again at levels 1, 2 and 3, in milliseconds. |
+| `studyMillisByLevel` | `1200, 900, 600` | How long you study a creature while sneaking at levels 1, 2 and 3, in milliseconds. |
+| `targetCooldownMillisByLevel` | `15000, 10000, 6000` | How long before the same creature can be studied again at levels 1, 2 and 3, in milliseconds. |
 | `lostMillis` | `5000` | How long a studied creature cannot take you as its target again, in milliseconds. |
 | `gazeRange` | `24` | Farthest a creature can be studied from, in blocks. |
 
@@ -1317,9 +1359,9 @@ Look at a mob and your action bar shows whether it can see you. If it can, keep 
 <video aria-label="Third-person demonstration of Blindside Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes.93ae880c2b1f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Field Notes](/adapt/18-skill-discovery#field-notes-discovery-field-notes).
 
-Passive: when you hit a mob that is not after you and has no line of sight to you, Explorer's Luck's banked damage against its kind (extra damage that grows with each kill of that kind) counts for more.
+Your Field Notes damage bonus for a species counts for more on hits that creature never saw coming, from behind or while Stealth hides you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1355,14 +1397,15 @@ Discovery leading Swords makes the **Bladed Seeker**. [Swap lead to Swords](/ada
 <video aria-label="First-person demonstration of Studied Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/1-studied-strike.6dea479e0fb4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+First slot. Cooldown: 18 s, 13 s, 8 s at levels 1, 2 and 3.
 
 Look at a mob or player for a few seconds until sparks burst over it. Your next sword hit on it deals extra damage, as Duelist's Verdict's bonus against low-health targets would, whatever its health.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `studyMillisByLevel` | `3000, 2500, 2000` | How long you study a creature at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `18000, 13000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `crosshairTicks` | `200` | Ticks the crosshair stays on a studied creature for a client with the mod. |
+| `studyMillisByLevel` | `2000, 1500, 1000` | How long you study a creature at levels 1, 2 and 3, in milliseconds. |
 | `finishingBonus` | `0.35` | Finishing bonus without Duelist's Verdict, as a share of the hit. |
 | `gazeRange` | `16` | Farthest a creature can be studied from, in blocks. |
 
@@ -1380,7 +1423,7 @@ Passive: after Experimental Resistance saves you (it spends experience levels to
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healByLevel` | `0.3, 0.4, 0.5` | Share of the hit's damage healed at levels 1, 2 and 3. |
+| `healByLevel` | `0.4, 0.55, 0.7` | Share of the hit's damage healed at levels 1, 2 and 3. |
 | `windowMillis` | `4000` | How long after the save the healing hit may land, in milliseconds. |
 
 ### Ground Truth
@@ -1397,11 +1440,11 @@ Passive: while exactly one hostile mob or player is near you, World Armor (bonus
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `multiplierByLevel` | `1.5, 1.75, 2` | World Armor multiplier in a duel at levels 1, 2 and 3. |
+| `engageRadius` | `8` | Radius in which foes count toward the duel, in blocks. |
 | `updateMillis` | `1000` | Milliseconds between armor refreshes for one player. |
 | `maxBonus` | `6` | Most armor this ability adds. |
 | `radius` | `3` | Radius of the block scan around you, in blocks. |
-| `multiplierByLevel` | `1.5, 1.75, 2` | World Armor multiplier in a duel at levels 1, 2 and 3. |
-| `engageRadius` | `8` | Radius in which foes count toward the duel, in blocks. |
 
 ## Taming {#taming .pt-4 .pt-md-0}
 
@@ -1423,7 +1466,7 @@ Passive: chests and spawners near your closest few pets glow for you through blo
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `6, 9, 12` | Outline reach around each pet at levels 1, 2 and 3, in blocks. |
+| `reachByLevel` | `8, 12, 16` | Outline reach around each pet at levels 1, 2 and 3, in blocks. |
 | `petsByLevel` | `2, 3, 4` | Pets that scout at levels 1, 2 and 3. |
 | `trailblazerFromLevel` | `2` | The level from which a pet's first visit earns a reward. |
 | `petRange` | `48` | How far from you a pet can be and still scout, in blocks. |
@@ -1447,8 +1490,8 @@ Look at an untamed animal for a moment, then feed it its taming food: Wild Empat
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `studyMillisByLevel` | `2000, 1500, 1000` | How long you study the animal at levels 1, 2 and 3, in milliseconds. |
-| `bonusByLevel` | `0.15, 0.25, 0.35` | Tame chance added at levels 1, 2 and 3, in points of chance. |
+| `studyMillisByLevel` | `1250, 900, 550` | How long you study the animal at levels 1, 2 and 3, in milliseconds. |
+| `bonusByLevel` | `0.3, 0.5, 0.8` | Tame chance added at levels 1, 2 and 3, in points of chance. |
 | `gazeRange` | `16` | Farthest an animal can be studied from, in blocks. |
 
 ### Pack Notes
@@ -1458,14 +1501,14 @@ Look at an untamed animal for a moment, then feed it its taming food: Wild Empat
 <video aria-label="Third-person demonstration of Pack Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/3-pack-notes.a88a88a27375-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Field Notes](/adapt/18-skill-discovery#field-notes-discovery-field-notes).
 
 Passive: when one of your pets kills a mob, it can count as your own kill for Explorer's Luck, banking extra damage against that kind of mob and paying its first-kill skill XP.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.5, 0.75, 1` | Chance a pet kill counts as yours at levels 1, 2 and 3, so on average its share of a kill. |
+| `shareByLevel` | `0.75, 0.9, 1` | Chance a pet kill counts as yours at levels 1, 2 and 3, so on average its share of a kill. |
 
 ## TragOul {#tragoul .pt-4 .pt-md-0}
 
@@ -1482,12 +1525,12 @@ Discovery leading TragOul makes the **Sanguine Seeker**. [Swap lead to TragOul](
 
 First slot. No cooldown.
 
-Passive: Experimental Resistance spends experience levels to soften a hit that would leave you at low health. When it saves you, it pays first from Crimson Tide's blood reservoir (healing past full health that your hits store), then from level 2 with bones from your inventory. Only what is left costs levels.
+Experimental Resistance can save you at zero experience. Each point of stored blood covers a level, then at rank two bones pay the balance before any experience is taken.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bloodPerLevel` | `2` | Crimson Tide blood, in health points, that pays one level of a save. |
+| `bloodPerLevel` | `1` | Crimson Tide blood, in health points, that pays one level of a save. |
 | `bonesFromLevel` | `2` | The ability level from which bones also pay. |
 | `bonesPerLevelByLevel` | `2, 2, 1` | Bones that pay one level of a save, at levels 1, 2 and 3. |
 
@@ -1515,14 +1558,15 @@ Passive: when you hit a mob whose kind you have banked damage against with Explo
 <video aria-label="Third-person demonstration of Pilgrim&#x27;s Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant.50e891465f4f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 90 s, 1 min, 45 s at levels 1, 2 and 3.
 
-Passive: the first time you enter each kind of structure, a skeleton servant that fights for you rises beside you for a while. It costs no bones.
+Walking into a structure you have not been in lately raises a free Skeletal Servant beside you to walk in with you. It needs no bones.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lifetimeTicksByLevel` | `600, 900, 1200` | How long the servant stays at levels 1, 2 and 3, in ticks. |
+| `cooldownMillisByLevel` | `90000, 60000, 45000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lifetimeTicksByLevel` | `1200, 1800, 2400` | How long the servant stays at levels 1, 2 and 3, in ticks. |
+| `revisitMillis` | `1200000` | How long you must stay out of a structure before walking in counts again, in milliseconds. |
 
 ## Unarmed {#unarmed .pt-4 .pt-md-0}
 
@@ -1554,13 +1598,13 @@ Passive: while World Armor gives you armor (bonus armor from hard blocks like st
 
 Second slot. No cooldown.
 
-Passive: your first punch with an empty main hand on a mob of a kind you have no banked kill damage against gives it Slowness II and Weakness II for a few seconds. Each mob can be struck this way only once.
+Punch an unfamiliar creature to inflict Slowness II and Weakness II. Sneak and punch to expose a familiar one. Once per creature.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `baseTicks` | `60` | Slowness and weakness length before the level's extra, in ticks. |
-| `extraTicksByLevel` | `40, 60, 80` | Extra length at levels 1, 2 and 3, in ticks. |
+| `extraTicksByLevel` | `40, 80, 120` | Extra length at levels 1, 2 and 3, in ticks. |
 | `rememberedCreatures` | `512` | Creatures remembered as already struck before the memory resets. |
 
 ### Bare Brushing
@@ -1577,8 +1621,8 @@ Right-click suspicious sand or gravel with an empty hand to brush it, faster tha
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedByLevel` | `1.5, 1.75, 2` | Brushing speed at levels 1, 2 and 3, against a brush's. |
-| `rareBonusByLevel` | `0.02, 0.04, 0.06` | Rare find chance added at levels 1, 2 and 3. |
+| `speedByLevel` | `1.75, 2.25, 3` | Brushing speed at levels 1, 2 and 3, against a brush's. |
+| `rareBonusByLevel` | `0.05, 0.12, 0.2` | Rare find chance added at levels 1, 2 and 3. |
 | `strokeMillis` | `600` | Milliseconds between strokes at brush speed; each stroke dusts one stage. |
 | `rareChanceWithoutArchaeologist` | `0.04` | Rare find chance used when you have not learned Archaeologist. |
 

@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Architect"
 description: "The abilities of every mutation Architect leads"
 published: true
-date: 2026-12-23T15:45:26.206Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,81 +19,82 @@ Architect leading Agility makes the **Fleet Mason**. [Swap lead to Agility](/ada
 
 [← Previous](/adapt/mutation-abilities/agility#unarmed "Iron-Fisted Runner") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#axes "Cleaving Mason")
 
-**Slide Wall**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Slide Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/3-slide-wall.5ee6bf4c8818-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Slide Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/3-slide-wall.4f7494d4efff-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Free Climb**
+### Free Climb
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Free Climb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-free-climb.5640d4e96549-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Free Climb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-free-climb.409e55fcd120-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Skirmisher's Brick**
+First slot. No cooldown.
+
+Blocks you placed are holds. Cling to them in mid-air, build from the wall while you hang, then kick off with your mid-air charges back.
+
+How to use: Sneak in the air beside a block you placed.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `hangMillisByLevel` | `3000, 5000, 8000` | Longest one latch holds you at levels 1, 2 and 3, in milliseconds. |
+| `budgetMillisByLevel` | `8000, 12000, 20000` | Hang time per airtime at levels 1, 2 and 3, in milliseconds; standing on the ground refills it. |
+| `holdMinAgeMillis` | `10000` | How old a block you placed must be before it holds you, in milliseconds. |
+| `launchBonusByLevel` | `0.2, 0.35, 0.5` | Share added to the kick off the wall at levels 1, 2 and 3. |
+| `reachBonusByLevel` | `1, 2, 3` | Extra block reach while hanging at levels 1, 2 and 3, in blocks. |
+| `launchSpeed` | `0.625` | Upward speed of a kick before the bonus, in blocks per tick. |
+| `faceReach` | `0.6` | Most gap between your body and the wall face that still latches, in blocks. |
+| `refreshTicks` | `20` | Ticks between refreshes of the hover where the server has no gravity attribute. |
+| `latchChips` | `6` | Block chips shown at your hands on a latch for players without the client mod. |
+| `launchRingPoints` | `10` | Dust points in the ring left on the wall by a kick, for players without the client mod. |
+
+### Skirmisher's Brick
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Skirmisher&#x27;s Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/2-skirmishers-brick.b4f8066166ea-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Skirmisher&#x27;s Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/2-skirmishers-brick.c3733df8cb2d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Handhold Masonry
+Second slot. No cooldown. Requires [Brickbat](/adapt/12-skill-architect#brickbat-architect-brickbat).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Handhold Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-handhold-masonry.a784cfeb9dde-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Release sneak in midair beside a block you placed recently to kick off it. A Skyrunner wall jump (cling to a wall while sneaking, then release) off your own block launches you higher, and when Skyrunner has no mid-air charge left, your own blocks still give a few extra kicks before you land.
+Running lets you throw blocks harder and more often. At full speed the wait is halved. An airborne hit restores a mid-air charge and Air Dash.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowMillisByLevel` | `30000, 60000, 120000` | How long a placed block counts as a handhold at levels 1, 2 and 3, in milliseconds. |
-| `refillsByLevel` | `1, 2, 3` | Extra kicks your own blocks give per airtime once Wall Jump has none left, at levels 1, 2 and 3. |
-| `launchBonusByLevel` | `0.15, 0.25, 0.35` | Share added to each kick off your own block at levels 1, 2 and 3. |
-| `launchSpeed` | `0.625` | Upward speed of an extra kick before the bonus, in blocks per tick. |
-| `kickedSpeed` | `0.3` | Upward speed above which the kick counts as Wall Jump's own and is only made stronger. |
-| `maxLaunchSpeed` | `1.2` | Most upward speed a kick can reach, in blocks per tick. |
+| `topMultiplierByLevel` | `1.5, 2, 2.5` | Damage multiplier at full Slipstream speed or in the air after an Air Dash, at levels 1, 2 and 3. |
+| `damageCap` | `24` | Most damage one multiplied throw deals. |
+| `refundsPerAirtime` | `3` | Charge refunds per airtime from mid-air hits. |
+| `playerMultiplierCap` | `1.5` | Highest multiplier against players, where Brickbat may hit players. |
+| `sprintSpeed` | `0.28` | Run speed in blocks per tick where the bonus starts without Slipstream. |
+| `topSpeed` | `0.42` | Run speed in blocks per tick that gives the full bonus without Slipstream. |
+| `waitShareAtTop` | `0.5` | Share of the normal Brickbat wait at top speed. |
+| `runHoldMillis` | `600` | How long a throw keeps Slipstream's build-up through the swing, in milliseconds. |
+| `refundSparks` | `6` | White sparks at your feet on a refund, for players without the client mod. |
 
-### Running Brickbat
+### Slide Wall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Running Brickbat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/2-running-brickbat.34b342cf1fe3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Slide Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/3-slide-wall.5ee6bf4c8818-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slide Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/3-slide-wall.4f7494d4efff-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Third slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3.
 
-Passive: while you sprint, a block you throw with Brickbat (punch a mob with a block in hand to throw the block at it) deals extra damage, more the closer you run to Slipstream's top speed (the sprint speed that builds as you keep running). At a plain sprint it adds nothing.
+Slide while holding blocks and a wall of them rises behind you, then folds back into your pack a few seconds later.
+
+How to use: Sprint, then tap sneak, with blocks in hand.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damageByLevel` | `1, 2, 3` | Damage added at full Wind Up speed at levels 1, 2 and 3. |
-| `sprintSpeed` | `0.28` | Sprint speed in blocks per tick where the bonus starts. |
-| `topSpeed` | `0.42` | Speed in blocks per tick that counts as Wind Up's top speed and gives the full bonus. |
-
-### Demolition Slide
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Demolition Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/3-demolition-slide.b367ea9781d3-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
-
-Passive: during a Slipstream slide (sneak while sprinting to slide low), blocks you placed in the last few minutes that stand in your path break and go straight into your inventory, so you slide through your own walls.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `3, 6, 10` | Most blocks one slide breaks at levels 1, 2 and 3. |
-| `windowMillis` | `300000` | How long a placed block can be slid through, in milliseconds. |
-| `reach` | `3` | Blocks ahead of you the slide looks for your blocks. |
-| `slideSpeed` | `0.35` | Least ground speed in blocks per tick that counts as a slide. |
+| `cooldownMillisByLevel` | `8000, 6000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `widthByLevel` | `3, 5, 5` | Wall width in blocks at levels 1, 2 and 3. |
+| `heightByLevel` | `2, 2, 3` | Wall height in blocks at levels 1, 2 and 3. |
+| `lastsMillisByLevel` | `6000, 9000, 12000` | How long the wall stands at levels 1, 2 and 3, in milliseconds. |
+| `behindBlocks` | `2` | Blocks behind you the wall rises. |
+| `riseDelayTicks` | `6` | Ticks after the slide input before the wall rises. |
+| `sprintGraceMillis` | `350` | How long after a sprint ends the sneak still counts as the slide input, in milliseconds. |
+| `playerGap` | `1` | Cells within this many blocks of another player stay open. |
+| `pushClearance` | `0.05` | Extra gap between a pushed mob and the wall's far face, in blocks. |
+| `leaseGraceTicks` | `20` | Ticks the blocks stay held past the fold, so the fold always runs first. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
@@ -101,73 +102,86 @@ Architect leading Axes makes the **Cleaving Mason**. [Swap lead to Axes](/adapt/
 
 [← Previous](/adapt/mutation-abilities/architect#agility "Fleet Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#blocking "Shielded Mason")
 
-**Stake Ring**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Stake Ring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/2-stake-ring.78868a650ee7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stake Ring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/2-stake-ring.cf47d010d90d-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Felling Line**
+### Felling Line
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Felling Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-felling-line.33dda2e55392-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Felling Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-felling-line.f85629ee50d7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Clearcut**
+First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3. Requires [Timberfall](/adapt/upgrades/axes#timberfall-upgraded-axes-timberfall).
+
+Fell a tree in the stance Timberfall leaves free and it falls along your aim, landing as a log beam that bridges gaps and crushes what it lands on.
+
+How to use: Break a natural log with an axe in the stance Timberfall does not use (standing, by default).
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `beamLengthByLevel` | `12, 20, 32` | Longest beam in logs at levels 1, 2 and 3; the rest of the tree goes to your inventory. |
+| `crushPerLogByLevel` | `2, 3, 4` | Damage per log that lands on a creature, from where it stands to the crown, at levels 1, 2 and 3. |
+| `crushCapByLevel` | `16, 24, 32` | Most crush damage one creature takes at levels 1, 2 and 3. |
+| `playerShare` | `0.5` | Share of the crush damage a player takes. |
+| `playerCap` | `8` | Most crush damage a player takes. |
+| `sunderStacks` | `1` | Sunder stacks a crushed creature gets. |
+| `flatTicks` | `20` | Ticks a crushed creature is knocked flat (Slowness). |
+| `flatAmplifier` | `3` | Slowness amplifier while knocked flat (3 is Slowness IV). |
+| `tipTicks` | `10` | Ticks the trunk takes to tip over before it lands. |
+| `maxTreeLogs` | `256` | Most logs one toppled tree is scanned for. |
+
+### Stake Ring
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Stake Ring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/2-stake-ring.78868a650ee7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stake Ring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/2-stake-ring.cf47d010d90d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+
+Where your thrown axe lands, a ring of log stakes bursts up and pens the mobs inside. Mobs knocked into a stake are hurt and sundered.
+
+How to use: Throw your axe with logs in your inventory.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `3, 4, 5` | Ring radius in blocks at levels 1, 2 and 3. |
+| `standMillisByLevel` | `6000, 8000, 10000` | How long the stakes stand at levels 1, 2 and 3, in milliseconds. |
+| `holdMillisByLevel` | `4000, 5000, 6000` | How long the ring pulls escaping mobs inside at levels 1, 2 and 3, in milliseconds. |
+| `stakeDamageByLevel` | `4, 5, 6` | Damage a mob knocked into a stake takes at levels 1, 2 and 3. |
+| `sunderStacks` | `1` | Sunder stacks a stake hit adds. |
+| `stakeHeight` | `2` | Stake height in blocks. |
+| `stakesPerLog` | `2` | Stake blocks one log pays for. |
+| `playerGap` | `2` | Cells within this many blocks of a player stay open, and the axe must land at least this far past the ring from you. |
+| `knockWindowTicks` | `15` | Ticks after your blow during which a mob hitting a stake counts as knocked into it. |
+| `stakeGateTicks` | `20` | Ticks between stake hits on the same mob. |
+| `checkTicks` | `5` | Ticks between stake contact checks. |
+| `touchReach` | `0.1` | How close a mob's body must come to a stake to touch it, in blocks. |
+| `leaseGraceTicks` | `20` | Ticks the stakes stay held past the fold, so the fold always runs first. |
+
+### Clearcut
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Clearcut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/3-clearcut.1d2cdbfe8fa2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Clearcut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/3-clearcut.98e9f8c2ebcc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Sawyer's Fill
+Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Sawyer's Fill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-sawyers-fill.a303aec162a4-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Fell one tree inside your chalk guide and every tree standing in it comes down, logs straight to your pack.
 
-First slot. No cooldown.
-
-Passive: when a Master Builder face fill (sneak with a block that matches the face you look at) of planks is short of blocks, matching logs you carry are cut into planks for it, four each. From level 2, a fill of stripped logs strips your plain logs the same way.
+How to use: Sneak-break a log inside a finished chalk guide.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `logsByLevel` | `16, 32, 64` | Most logs cut per fill at levels 1, 2 and 3. |
-
-### Log Toss
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Log Toss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/2-log-toss.78b376f8895d-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: a log you throw with Brickbat (punch a mob with a block in hand to throw it) deals extra damage when it hits, like an axe blow.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damageByLevel` | `1, 2, 3` | Damage a thrown log adds at levels 1, 2 and 3. |
-
-### Timber Brace
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Timber Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/3-timber-brace.c8163d19f6e4-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: every few logs you place while sneaking over open air give you a layer of absorption (extra hearts that soak up damage), up to a small cap.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `logsPerStackByLevel` | `4, 3, 2` | Logs placed per stack at levels 1, 2 and 3. |
-| `absorptionPerStack` | `2` | Absorption health each stack gives. |
-| `maxStacks` | `2` | Most stacks kept at once. |
+| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `treesByLevel` | `8, 16, 32` | Most trees one clearcut fells at levels 1, 2 and 3. |
+| `blocksPerTickByLevel` | `32, 48, 64` | Blocks broken per tick at levels 1, 2 and 3. |
+| `maxFootprint` | `64` | Widest guide footprint scanned for trunks, in blocks per side. |
+| `verticalReach` | `8` | Blocks above and below the chopped log searched for trunk bases. |
+| `maxLogsPerTree` | `256` | Most logs one tree is scanned for. |
+| `durabilityPerLog` | `1` | Axe durability spent per log. |
+| `leashBlocks` | `48` | The clearing stops when you move this many blocks from where it started. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
@@ -175,96 +189,94 @@ Architect leading Blocking makes the **Shielded Mason**. [Swap lead to Blocking]
 
 [← Previous](/adapt/mutation-abilities/architect#axes "Cleaving Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#brewing "Distilled Mason")
 
-**Counter Volley**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Counter Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/3-counter-volley.21e022761e6e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Counter Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/3-counter-volley.dab979f9e5d1-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Bastion Step**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bastion Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step.e273acd8b07c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bastion Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step.f0c24ff12c70-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Planted Rampart**
+### Planted Rampart
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Planted Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/1-planted-rampart.04cbbe52c6c7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Planted Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/1-planted-rampart.e5a5589e98dd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Mirrored Masonry
+First slot. No cooldown. Requires [Living Wall](/adapt/upgrades/blocking#living-wall-upgraded-blocking-living-wall).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Mirrored Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/1-mirrored-masonry.a6e6d1b606ec-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Living Wall plants a rampart of the block in your hotbar instead of glass: bigger, lasting longer, following your chalk guide, and sending shots back. Sneak-punch it to fold it back into your inventory.
 
-First slot. No cooldown.
-
-Passive: glass and glass panes you placed recently can send back projectiles that hit them. A shot from a mob or another player may turn around and fly straight back at whoever fired it, and the glass takes no harm.
+How to use: Plant Living Wall with blocks in your hotbar.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowMillisByLevel` | `120000, 300000, 600000` | How long placed glass mirrors shots at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.3, 0.45, 0.6` | Chance per shot to send it back at levels 1, 2 and 3. |
-| `minSpeed` | `1.2` | Least speed a sent back shot flies at, in blocks per tick. |
+| `widthByLevel` | `5, 7, 9` | Rampart width in blocks at levels 1, 2 and 3. |
+| `heightByLevel` | `3, 3, 4` | Rampart height in blocks at levels 1, 2 and 3. |
+| `lastsMillisByLevel` | `30000, 45000, 60000` | How long the rampart stands at levels 1, 2 and 3, in milliseconds. |
+| `guideRange` | `8` | Farthest a chalk guide may run from you for the rampart to follow it, in blocks. |
+| `playerReflectShare` | `0.5` | Share of its damage a player's shot keeps when the rampart sends it back. |
+| `playerReflectCap` | `6` | Most damage a sent back shot deals a player. |
+| `minReflectSpeed` | `1.2` | Least speed a sent back shot flies at, in blocks per tick. |
+| `reflectClearance` | `0.3` | How far off the face a sent back shot starts, in blocks. |
+| `reflectTrackMillis` | `10000` | How long a shot sent back at a player keeps its damage rule, in milliseconds. |
+| `playerGap` | `1` | Cells within this many blocks of another player stay open. |
+| `leaseGraceTicks` | `20` | Ticks the blocks stay held past the fold, so the fold always runs first. |
 
-### Gate Guard
+### Bastion Step
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gate Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-gate-guard.735e239cd253-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bastion Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step.e273acd8b07c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bastion Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step.f0c24ff12c70-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
+Second slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3, counted from when it ends.
 
-Start sneaking with a shield in either hand to fire a Redstone Remote you carry (a bound torch that pulses its block from afar) without taking it out, so you can shut a gate or light a signal mid-fight. Only a remote whose block is within reach fires. Needs Living Wall.
+Each perfect block raises a step of your blocks under you, up to three high, and shoves back the mobs beside it.
+
+How to use: Perfect Guard a melee hit.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `4000, 3000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `16, 32, 64` | Farthest the remote's bound block may be at levels 1, 2 and 3, in blocks. |
+| `cooldownMillisByLevel` | `20000, 16000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `maxHeightByLevel` | `2, 3, 3` | Tallest the step grows at levels 1, 2 and 3, in blocks. |
+| `standMillisByLevel` | `8000, 10000, 12000` | How long the step stands after its last rise at levels 1, 2 and 3, in milliseconds. |
+| `shoveBlocksByLevel` | `2, 2, 3` | How far mobs beside the column are shoved at levels 1, 2 and 3, in blocks. |
+| `rangedRisesByLevel` | `0, 0, 1` | Whether a blocked shot while on the step raises it too, at levels 1, 2 and 3 (1 on, 0 off). |
+| `sinkTicksPerBlock` | `5` | Ticks between each block the step sinks. |
+| `pvpHeight` | `1` | Tallest a step raised by a guard against a player grows, in blocks. |
+| `pvpStandMillis` | `3000` | How long a step raised against a player stands, in milliseconds. |
+| `liftVelocity` | `0.42` | Upward speed the rise gives you, in blocks per tick. |
+| `placeDelayTicks` | `5` | Ticks after the lift before the block sets under you. |
+| `shoveReach` | `1.2` | How far from the column's side mobs are shoved, in blocks. |
+| `playerGap` | `1` | The step stays open while another player stands within this many blocks. |
+| `watchTicks` | `2` | Ticks between checks of a standing step. |
+| `leaseGraceTicks` | `40` | Ticks the blocks stay held past their longest stand, so the sink always runs first. |
 
-### Return Brick
+### Counter Volley
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Return Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/3-return-brick.69b0c4c09a6f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Counter Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/3-counter-volley.21e022761e6e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Counter Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/3-counter-volley.dab979f9e5d1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: each hit your raised shield blocks adds a guard stack, up to a cap, and stacks clear a few seconds after your last block. The next Brickbat block (punch a mob with a block in hand to throw it) that hits within those seconds spends them all for extra damage and knocks its target back.
+Each hit your shield blocks loads a brick from your hotbar; a perfect guard, or a block at full load, fires them all back at the attacker. Stone volleys hit for about 7 to 17, obsidian up to 60.
+
+How to use: Block hits with your shield.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damagePerStackByLevel` | `1, 1.5, 2` | Damage each spent Counter Guard stack adds at levels 1, 2 and 3. |
-| `windowMillis` | `3000` | How long after a block the next throw spends the stacks, and how long stacks last between blocks, in milliseconds. |
-| `maxStacks` | `5` | Most guard stacks blocked hits build. |
-| `knockback` | `0.6` | Knockback speed the returned brick adds, in blocks per tick. |
+| `maxLoadByLevel` | `3, 4, 5` | Most bricks loaded at levels 1, 2 and 3. |
+| `heftMultiplierByLevel` | `1.2, 1.4, 1.6` | Brick damage per point of Brickbat heft at levels 1, 2 and 3. |
+| `maxDamagePerBrick` | `12` | Most damage one brick deals. |
+| `playerVolleyCap` | `8` | Most damage a whole volley deals a player. |
+| `range` | `24` | Farthest attacker a volley reaches, in blocks. |
+| `loadDecayMillis` | `6000` | How long a load lasts without another block, in milliseconds. |
+| `recentStackMillis` | `10000` | A hotbar stack built from within this many milliseconds is never thrown. |
+| `spacingTicks` | `2` | Ticks between the bricks of one volley. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
 Architect leading Brewing makes the **Distilled Mason**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#architect)
 
 [← Previous](/adapt/mutation-abilities/architect#blocking "Shielded Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#chronos "Timeless Mason")
-
-**Distillery Row**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Distillery Row" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/3-distillery-row.f3d192685fa1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Distillery Row" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/3-distillery-row.d5e0d4944359-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Bell Jar**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bell Jar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/2-bell-jar.807dfe76186c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bell Jar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/2-bell-jar.d90303a857a8-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Tinctured Mortar
 
@@ -275,7 +287,9 @@ Architect leading Brewing makes the **Distilled Mason**. [Swap lead to Brewing](
 
 First slot. No cooldown.
 
-Sneak and place blocks with a splash or lingering potion in your off hand to set its brew into them. Every mob or player standing on one, you included, keeps getting the potion's effects until the block runs dry. One potion covers several blocks, then turns into an empty bottle.
+Blocks you build with a splash or lingering potion in your off hand take in the brew. Helpful effects reach you, other players and pets standing on them; harmful ones reach hostile mobs. A creature the brew kills drops nothing.
+
+How to use: Sneak-place blocks with a splash or lingering potion in your off hand.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -284,60 +298,59 @@ Sneak and place blocks with a splash or lingering potion in your off hand to set
 | `lastsMillisByLevel` | `20000, 40000, 60000` | How long a block keeps the brew at levels 1, 2 and 3, in milliseconds. |
 | `refreshMillis` | `2000` | How often creatures on a block get its effect again, in milliseconds. |
 | `maxBlocks` | `256` | Most brewed blocks on the server at once. |
+| `instantSpacingMillis` | `6000` | Least time between two Healing or Harming doses on one creature, in milliseconds. |
 
-### Potion Supply Line
+### Bell Jar
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Potion Supply Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/2-potion-supply-line.77c1e1337f3a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bell Jar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/2-bell-jar.807dfe76186c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bell Jar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/2-bell-jar.d90303a857a8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-Passive: when you drink or throw the last potion in your hand, the same brew refills it from a bundle, backpack or shulker box you carry. The empty bottle goes to your inventory.
+A potion you throw lands under a glass ring that keeps mobs inside the splash and makes a lingering cloud last longer. A harmful splash lands once more on the mobs still inside.
+
+How to use: Throw a splash or lingering potion.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `refillsPerMinuteByLevel` | `4, 8, 12` | Most potion refills a minute at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `standMillisByLevel` | `6000, 8000, 10000` | How long the glass stands and holds the mobs at levels 1, 2 and 3, in milliseconds. |
+| `cloudMultiplierByLevel` | `1.5, 2, 2.5` | How many times as long a lingering cloud under the glass lasts at levels 1, 2 and 3. |
+| `reapplyShare` | `0.5` | Share of a harmful splash's duration it lands again with on hostiles still inside. |
+| `reapplyDelayMillis` | `3000` | Time after the splash the harmful brew lands again, in milliseconds. |
+| `splashRadius` | `4` | Splash radius in blocks before Witch's Shelf widens it. |
+| `cloudRadius` | `3` | Ring radius for a lingering cloud when the server cannot read the cloud's size. |
+| `height` | `3` | Glass height in blocks. |
+| `playerGap` | `2` | Glass cells within this many blocks of any player stay open, and the ring shrinks to keep this far from the thrower. |
+| `minRadius` | `2` | Smallest ring radius worth raising when the thrower stands close. |
 
-### Sealed Stillroom
+### Distillery Row
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sealed Stillroom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/3-sealed-stillroom.eacdecfc5573-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Distillery Row" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/3-distillery-row.f3d192685fa1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Distillery Row" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/3-distillery-row.d5e0d4944359-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: a brewing stand you place inside a room closed in on every side, floor and roof included, by blocks you placed brews faster, and its potions last longer. A gap, or a block you did not place, in the room's shell stops it.
+Brewing stands you placed in a row brew together: one ingredient in one stand brews every stand's bottles.
+
+How to use: Start a brew in one stand of a row you built.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `roomSizeByLevel` | `6, 8, 10` | Widest room that counts at levels 1, 2 and 3, in blocks. |
-| `fasterByLevel` | `0.15, 0.25, 0.35` | Share faster the stand brews at levels 1, 2 and 3. |
-| `durationMultiplier` | `1.25` | Times longer the potions from a sealed room last. |
-| `recheckMillis` | `10000` | How long a room found sealed is trusted before it is checked again, in milliseconds. |
-| `maxStands` | `256` | Most brewing stands tracked on the server. |
+| `rowSizeByLevel` | `4, 6, 8` | Most stands in a row at levels 1, 2 and 3, the source included. |
+| `linkGap` | `2` | Most blocks between one stand of a row and the next. |
+| `startWindowTicks` | `3` | Ticks a shared stand gets to start brewing before its share is taken back. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
 Architect leading Chronos makes the **Timeless Mason**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#architect)
 
 [← Previous](/adapt/mutation-abilities/architect#brewing "Distilled Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#crafting "Forged Mason")
-
-**Echo Mason**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Echo Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason.fe19277d6cc1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Echo Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason.3724418a5f6e-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Held Moment**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Held Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/3-held-moment.5d0cad3dd2e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Held Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/3-held-moment.f6cf0ed36b8b-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Build Memory
 
@@ -348,66 +361,80 @@ Architect leading Chronos makes the **Timeless Mason**. [Swap lead to Chronos](/
 
 First slot. No cooldown.
 
-While you are online, Build Memory can restore blocks you recently placed after a fire, an explosion or another player breaks them. A block that will return drops nothing. Leave the space clear until it comes back. Each blast has a restoration limit. Containers and blocks with stored data are left out.
+Blocks you placed that are blown up, burned or torn out by mobs grow back where they were a few seconds later.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rememberMillisByLevel` | `300000, 600000, 900000` | How long a placed block is remembered at levels 1, 2 and 3, in milliseconds. |
-| `delayMillisByLevel` | `30000, 20000, 15000` | Delay before a lost block comes back at levels 1, 2 and 3, in milliseconds. |
-| `blocksPerBlastByLevel` | `16, 32, 64` | Most blocks one blast restores at levels 1, 2 and 3. |
+| `delayMillisByLevel` | `20000, 12000, 6000` | Delay before a lost block comes back at levels 1, 2 and 3, in milliseconds. |
+| `blocksPerEventByLevel` | `128, 256, 512` | Most blocks one explosion or fire restores per owner at levels 1, 2 and 3. |
+| `blocksPerTick` | `64` | Blocks put back per tick. |
+| `restorePlayerTnt` | `false` | Whether TNT a player lit, TNT minecarts and End crystals are also undone. |
+| `maxRestoresPerPositionPerWindow` | `2` | How many times one position may be restored within the restore window before it is left alone. |
+| `restoreWindowMillis` | `60000` | The window the restore count per position covers, in milliseconds. |
+| `playerFireRadius` | `8` | How near a fire a player lit must be for a burn to count as theirs, in blocks. |
+| `playerFireMemoryMillis` | `60000` | How long a fire a player lit counts as theirs, in milliseconds. |
+| `fireRetryTicks` | `20` | Ticks between checks whether the fire beside a burned block is out. |
+| `fireWaitTicks` | `1200` | Longest a burned block waits for the fire beside it to go out, in ticks. |
+| `shownPerEvent` | `24` | Lost blocks per event that show their outline and return effect. |
+| `returnTicks` | `10` | How long the return effect plays, in ticks. |
+| `mobTypes` | `"minecraft:enderman", "minecraft:ravager", "minecraft:wither", "minecraft:wither_skull", "minecraft:silverfish", "minecraft:zombie", "minecraft:zombie_villager", "minecraft:husk", "minecraft:drowned", "minecraft:vindicator", "minecraft:ender_dragon"` | Mob types whose block changes are refused on your blocks. |
 
-### Delay Fuse
+### Echo Mason
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Delay Fuse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-delay-fuse.c4d018d1c27c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Echo Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason.fe19277d6cc1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Echo Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason.3724418a5f6e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 2 s.
+Second slot. No cooldown.
 
-Right-click with a bound Redstone Remote (a torch that pulses its bound block from afar) while holding a clock in your off hand to send the pulse after a delay instead of at once. At the top level the pulse then repeats a few more times.
+Record a build with your clock, then replay it anywhere: your echo places the same blocks in the same order, paid from your supplies. Stored time makes it instant.
+
+How to use: Sneak and swap hands with a clock.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `2000, 2000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `delayMillisByLevel` | `5000, 10000, 20000` | Delay before the pulse at levels 1, 2 and 3, in milliseconds. |
-| `repeatsByLevel` | `0, 0, 5` | Extra pulses after the first at levels 1, 2 and 3. |
-| `repeatEveryMillis` | `2000` | Time between repeated pulses, in milliseconds. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `placementsByLevel` | `128, 512, 2048` | Placements one recording keeps at levels 1, 2 and 3. |
+| `replayPaceMultiplier` | `4` | How many times faster than you built it a replay lays the blocks. |
+| `blocksPerStoredSecond` | `16` | Blocks one stored second of Time in a Bottle rushes. |
+| `fastBlocksPerTick` | `64` | Blocks a rushed replay lays per tick, and the most any replay lays per tick. |
+| `repeatAlongGuideLevel` | `3` | Level from which a replay aimed at a finished chalk guide repeats along it. |
+| `maxGuideCopies` | `16` | Most copies one replay lays along a chalk guide. |
+| `aimReach` | `8` | How far you can aim the replay, in blocks. |
+| `mirrorPitch` | `80` | Pitch above which you look down far enough to mirror the replay, in degrees. |
+| `shadeLingerTicks` | `20` | Ticks the echo shade stays after the last block. |
+| `markTicks` | `10` | Ticks the record start, stop and placement marks play. |
+| `erasableReplays` | `8` | How many of your latest replays Mason's Eraser can take back whole. |
 
-### Echo Fill
+### Held Moment
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Echo Fill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/3-echo-fill.bc6f55d9542f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Held Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/3-held-moment.5d0cad3dd2e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Held Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/3-held-moment.f6cf0ed36b8b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 4 s.
+Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
-Passive: each Master Builder face fill (sneak while placing a block onto the same block to fill that face) echoes: a moment later it runs again one layer further out, once for each echo layer. Echoes use blocks you carry and only fill empty spots.
+Place a block close to a monster and everything hostile beside it is frozen in time for a moment, arrows included.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `4000, 4000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `layersByLevel` | `1, 2, 3` | Echo layers after each fill at levels 1, 2 and 3. |
-| `layerDelayMillis` | `2000` | Time between echo layers, in milliseconds. |
+| `cooldownMillisByLevel` | `15000, 12000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `triggerRange` | `3` | How close to a hostile mob the placed block must be, in blocks. |
+| `radiusByLevel` | `2, 3, 3` | Radius around the placed block that freezes, at levels 1, 2 and 3, in blocks. |
+| `freezeMillisByLevel` | `2000, 2500, 3000` | How long a mob stays frozen at levels 1, 2 and 3, in milliseconds. |
+| `perEntityImmunityMillis` | `15000` | How long a frozen creature cannot be frozen again, in milliseconds. |
+| `slowTicks` | `20` | How long players and bosses in range are slowed instead, in ticks. |
+| `slowAmplifier` | `1` | Slowness amplifier for players and bosses in range; 1 is Slowness II. |
+| `shotScanTicks` | `2` | Ticks between checks for shots passing a frozen mob. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
 Architect leading Crafting makes the **Forged Mason**. [Swap lead to Crafting](/adapt/mutation-abilities/crafting#architect)
 
 [← Previous](/adapt/mutation-abilities/architect#chronos "Timeless Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#discovery "Wayfaring Mason")
-
-**Breakdown Charge**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Breakdown Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/2-breakdown-charge.14db0f687009-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Breakdown Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/2-breakdown-charge.e491200502d1-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Workshop Walls**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Workshop Walls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/3-workshop-walls.32550a9eb883-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Cutting on the Fly
 
@@ -417,48 +444,68 @@ Architect leading Crafting makes the **Forged Mason**. [Swap lead to Crafting](/
 
 First slot. No cooldown.
 
-Start a chalk fill (Master Builder's build along a Chalk Wand guide) or a Mason's Template build (Skyhook's copy tool). The stairs, slabs, planks and other crafted or stonecut blocks it lays are cut as needed from base blocks you carry. Higher levels also draw on carried bundles, backpacks and shulker boxes.
+Builds and placements that run short of stairs, slabs, walls and other cut or crafted blocks cut them from the base blocks you carry, then your bags, then your nearby chests.
 
 | Key | Default | What it does |
 |---|---|---|
-| `piecesAtFirstLevel` | `64` | Pieces one build may cut at level 1. |
-| `piecesAtTopLevel` | `512` | Pieces one build may cut at the top level. |
-| `containerLevel` | `3` | Level from which base blocks are also taken from carried bundles, backpacks and shulker boxes. |
-| `stockPerShape` | `16` | Pieces of each shape kept in the inventory while a build runs; keep it at or above the fastest build pace. |
-| `maxShapes` | `16` | Most different shapes one build cuts. |
-| `previewSeconds` | `30` | Seconds a template preview counts as waiting for its second right-click. |
-| `idleTicks` | `3` | Ticks without a running build before cutting stops. |
-| `cooldownMillis` | `0` | Cooldown after a build starts cutting, in milliseconds. |
+| `carriedLevel` | `2` | Level from which base blocks are also taken from carried bundles, backpacks and shulker boxes. |
+| `placedLevel` | `3` | Level from which base blocks are also taken from containers you placed near you. |
+| `placedRange` | `24` | Blocks around you within which containers you placed are read. |
+| `handPieces` | `16` | Pieces cut for an empty hand when a placement runs out of its stack. |
+| `scanMillis` | `1000` | Milliseconds a list of placed containers is reused before it is read again. |
+| `cueGapMillis` | `250` | Least milliseconds between two cutting cues for one player. |
 
-### Recut in Place
+### Breakdown Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Recut in Place" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/2-recut-in-place.ee57f56871e1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Breakdown Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/2-breakdown-charge.14db0f687009-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Breakdown Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/2-breakdown-charge.e491200502d1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-Sneak and punch a stair, slab or wall, holding any item, to recut it in place: stairs become slabs, slabs become stairs and walls become stairs. A slab grown into a stair takes a matching slab from you, and a stair cut down gives one back. Stone works at level 1, wood from level 2, every family at level 3.
+In a fight, break down a crafted block you placed and its parts burst across the nearby mobs.
+
+How to use: Sneak-punch a crafted block you placed.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `6, 8, 12` | Farthest block that can be punched at levels 1, 2 and 3, in blocks. |
+| `radiusByLevel` | `3, 4, 5` | Blocks around the unmade block the burst reaches at levels 1, 2 and 3. |
+| `baseDamageByLevel` | `4, 6, 8` | Damage the burst deals before the block's weight and shape are added, at levels 1, 2 and 3. |
+| `handReach` | `4.5` | Blocks from the eyes within which a punch counts as a click and not a swing at range. |
+| `combatWindowMillis` | `6000` | Milliseconds after a hit dealt or taken that still count as a fight. |
+| `playerShare` | `0.5` | Share of the damage a player in the burst takes; players are never knocked back. |
+| `knockbackSpeed` | `0.5` | Horizontal speed a struck mob is thrown away at. |
+| `knockbackLift` | `0.15` | Upward speed added to the knockback. |
+| `slabMultiplier` | `1` | Damage multiplier for a slab. |
+| `blockMultiplier` | `1.25` | Damage multiplier for a full block. |
+| `stairsMultiplier` | `1.5` | Damage multiplier for stairs. |
+| `thinMultiplier` | `1.75` | Damage multiplier for walls, lanterns, panes, fences, bars and chains. |
 
-### Offcut Refund
+### Workshop Walls
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Offcut Refund" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/3-offcut-refund.bf55297ceb4b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Workshop Walls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/3-workshop-walls.32550a9eb883-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: with Wrecking Hand's quick break, blocks you placed moments ago break almost at once and come back to you. A stair, slab or wall you placed too long ago for it still goes straight into your inventory as itself when you break it, instead of dropping, up to an age limit. It breaks at normal speed.
+A room you built with a crafting table becomes your workshop: recipe book crafts anywhere take what they are missing from its chests.
+
+How to use: Place a crafting table inside a room you built.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `ageMillisByLevel` | `3600000, 21600000, 86400000` | Oldest placement refunded at levels 1, 2 and 3, in milliseconds. |
-| `eraserWindowMillis` | `60000` | Age below which Mason's Eraser handles a placement itself, in milliseconds. |
+| `containersByLevel` | `16, 32, 64` | Most containers a workshop feeds from at levels 1, 2 and 3. |
+| `rangeByLevel` | `64, 256, -1` | Blocks from the table a workshop reaches at levels 1, 2 and 3; below zero means anywhere in the same world. |
+| `workshopsByLevel` | `1, 1, 2` | Workshops kept at levels 1, 2 and 3; a new one past the cap replaces the oldest. |
+| `maxRoomCells` | `4096` | Largest room, in open cells, that counts as a workshop. |
+| `cellsPerTick` | `128` | Open cells the room check explores per tick. |
+| `ownedShellShare` | `0.5` | Share of the room's closing blocks that must be your own placements. |
+| `scanMillis` | `1000` | Milliseconds a list of workshop containers is reused before it is read again. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
 
@@ -466,76 +513,79 @@ Architect leading Discovery makes the **Wayfaring Mason**. [Swap lead to Discove
 
 [← Previous](/adapt/mutation-abilities/architect#crafting "Forged Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#enchanting "Runic Mason")
 
-**Salvage Rights**
+### Salvage Rights
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Salvage Rights" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/1-salvage-rights.13989a9cadfe-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Village Founder**
+First slot. No cooldown.
+
+When you enter a structure for the first time, for a while its blocks come away instantly as themselves, a whole run at a time.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillisByLevel` | `600000, 1200000, 1800000` | How long a structure stays open to salvage after your first visit at levels 1, 2 and 3, in milliseconds. |
+| `runByLevel` | `16, 32, 64` | Most touching blocks of one type one break takes at levels 1, 2 and 3, the struck block included. |
+| `blocksPerTick` | `8` | Blocks a run takes per tick. |
+| `scanMillis` | `1000` | Milliseconds between looks for structures around a moving player. |
+| `rememberedStructures` | `256` | Structures remembered per player, at most 256; the oldest is forgotten past this. |
+| `excluded` | `"minecraft:spawner", "minecraft:trial_spawner", "minecraft:vault", "minecraft:chest", "minecraft:trapped_chest", "minecraft:barrel", "minecraft:dispenser", "minecraft:dropper", "minecraft:hopper", "minecraft:decorated_pot", "minecraft:suspicious_sand", "minecraft:suspicious_gravel", "minecraft:bedrock", "minecraft:end_portal_frame", "minecraft:end_portal", "minecraft:end_gateway", "minecraft:reinforced_deepslate", "minecraft:budding_amethyst", "minecraft:barrier", "minecraft:light", "minecraft:structure_block", "minecraft:structure_void", "minecraft:jigsaw", "minecraft:command_block", "minecraft:nether_portal", "minecraft:petrified_oak_slab"` | Blocks never salvaged: spawners, vaults, loot containers, suspicious blocks and blocks no tool can obtain. |
+
+### Field Sketches
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Field Sketches" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/2-field-sketches.95774caa4b35-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown.
+
+Structures you discover add their pieces to your sketchbook. Load one into your Mason's Template and stamp it, paid from your supplies.
+
+How to use: Sneak and swap hands with a Mason's Template.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `structuresLevel1` | `"minecraft:village_plains", "minecraft:village_desert", "minecraft:village_savanna", "minecraft:village_snowy", "minecraft:village_taiga", "minecraft:igloo", "minecraft:ruined_portal", "minecraft:ruined_portal_desert", "minecraft:ruined_portal_jungle", "minecraft:ruined_portal_swamp", "minecraft:ruined_portal_mountain", "minecraft:ruined_portal_ocean", "minecraft:ruined_portal_nether", "minecraft:shipwreck", "minecraft:shipwreck_beached", "minecraft:trail_ruins"` | Structure types sketched from level 1. |
+| `structuresLevel2` | `"minecraft:pillager_outpost", "minecraft:desert_pyramid", "minecraft:jungle_pyramid", "minecraft:swamp_hut", "minecraft:ocean_ruin_cold", "minecraft:ocean_ruin_warm", "minecraft:monument"` | Structure types added at level 2. |
+| `structuresLevel3` | `"minecraft:bastion_remnant", "minecraft:fortress", "minecraft:end_city", "minecraft:ancient_city", "minecraft:mansion", "minecraft:trial_chambers"` | Structure types added at level 3. |
+| `sectionsPerStructure` | `4` | Sections kept per structure type. |
+| `sectionSide` | `16` | Blocks per side of one sketched section. |
+| `minimumBlocks` | `24` | Fewest blocks a section must hold to be kept. |
+| `scanMillis` | `1000` | Milliseconds between looks for structures around a moving player. |
+| `sketchbookBytes` | `131072` | Largest stored sketchbook, in bytes. |
+| `terrain` | `"minecraft:grass_block", "minecraft:dirt", "minecraft:coarse_dirt", "minecraft:podzol", "minecraft:mycelium", "minecraft:rooted_dirt", "minecraft:mud", "minecraft:stone", "minecraft:deepslate", "minecraft:tuff", "minecraft:granite", "minecraft:diorite", "minecraft:andesite", "minecraft:calcite", "minecraft:sand", "minecraft:red_sand", "minecraft:gravel", "minecraft:clay", "minecraft:snow", "minecraft:snow_block", "minecraft:powder_snow", "minecraft:ice", "minecraft:packed_ice", "minecraft:netherrack", "minecraft:soul_sand", "minecraft:soul_soil", "minecraft:end_stone", "minecraft:short_grass", "minecraft:grass", "minecraft:tall_grass", "minecraft:fern", "minecraft:large_fern", "minecraft:dead_bush", "minecraft:seagrass", "minecraft:tall_seagrass", "minecraft:kelp", "minecraft:kelp_plant", "minecraft:sculk", "minecraft:sculk_vein"` | Natural terrain left out of sketches. |
+| `excluded` | `"minecraft:spawner", "minecraft:trial_spawner", "minecraft:vault", "minecraft:reinforced_deepslate", "minecraft:end_portal_frame", "minecraft:budding_amethyst", "minecraft:bedrock", "minecraft:structure_void", "minecraft:jigsaw", "minecraft:infested_stone", "minecraft:infested_stone_bricks", "minecraft:infested_cracked_stone_bricks", "minecraft:infested_mossy_stone_bricks", "minecraft:infested_chiseled_stone_bricks", "minecraft:infested_cobblestone", "minecraft:infested_deepslate"` | Blocks never sketched: blocks with no item and blocks a stamp could never pay for. |
+
+### Village Founder
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Village Founder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/3-village-founder.856b2fdb1963-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Village Founder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/3-village-founder.6b3610b5597d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Field Sketches**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Sketches" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/2-field-sketches.95774caa4b35-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-### Built Bulwark
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Built Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/1-built-bulwark.5e7b4a082f19-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: blocks you placed near you give you bonus armor, more for harder blocks such as stone or obsidian, up to a cap. At level 3, standing in a room you built, with your own blocks above you and on all four sides, gives the full cap.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hardnessByLevel` | `1.25, 1.5, 2` | How much harder your blocks count at levels 1, 2 and 3. |
-| `radiusByLevel` | `6, 7, 8` | Reach in blocks for counting your blocks at levels 1, 2 and 3. |
-| `armorPerHardness` | `0.05` | Armor each point of block hardness gives before the level factor. |
-| `maxArmor` | `6` | Most armor this gives, also the room bonus. |
-| `roomReach` | `6` | How far a wall or roof may be from you to make a room, in blocks. |
-
-### Lookout Tower
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Lookout Tower" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/2-lookout-tower.5aefca9f55f3-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: with Omniscience, standing on top of a tall column of scaffolding makes every hostile mob in a wide area around you glow, so you can see it through walls, renewed every couple of seconds.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `heightByLevel` | `12, 10, 8` | Scaffolds tall the column must be at levels 1, 2 and 3. |
-| `rangeByLevel` | `36, 48, 60` | How far you see from the tower at levels 1, 2 and 3, in blocks. |
-| `glowTicks` | `60` | Ticks a seen hostile stays lit. |
-| `maxMarked` | `24` | Most hostiles lit each look. |
-
-### Studied Brickbat
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Studied Brickbat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/3-studied-brickbat.0c88b5969357-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Third slot. No cooldown.
 
-Passive: when a Brickbat (punch a mob with a block in hand to throw it) throw kills a kind of mob for the first time, the kill Explorer's Luck pays a bonus for, the mob's loot is rolled again for extra drops.
+Villagers whose bed and workstation you placed give you hero prices every time you trade, and restock more often.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraRollsByLevel` | `0.5, 1, 1.5` | Extra loot rolls at levels 1, 2 and 3; a fraction is the chance of one more. |
+| `heroAmplifierByLevel` | `2, 3, 4` | Hero of the Village amplifier your prices match at levels 1, 2 and 3; 2 is Hero III. |
+| `restocksByLevel` | `3, 3, 4` | Restocks a work day your villagers get at levels 1, 2 and 3, vanilla's included. |
+| `vanillaRestocks` | `2` | Restocks a work day vanilla already gives. |
+| `restockCheckMillis` | `10000` | Milliseconds between checks for an extra restock. |
+| `restockGapMillis` | `60000` | Least milliseconds between two extra restocks of one villager. |
+| `workStartTick` | `2000` | Time of day in ticks villagers start work. |
+| `workEndTick` | `9000` | Time of day in ticks villagers stop work. |
+| `openMillis` | `2000` | Milliseconds a trade window you open keeps your prices for the price hook. |
+| `jobSiteReach` | `2` | Blocks from a villager its workstation may stand. |
+| `bedReach` | `8` | Blocks across from a villager the nearest bed is looked for. |
+| `bedReachY` | `3` | Blocks up and down from a villager the nearest bed is looked for. |
+| `cueHeight` | `2.1` | Blocks above the villager's feet the greeting shows. |
+| `workstations` | `"minecraft:composter", "minecraft:lectern", "minecraft:barrel", "minecraft:smoker", "minecraft:blast_furnace", "minecraft:brewing_stand", "minecraft:cartography_table", "minecraft:fletching_table", "minecraft:grindstone", "minecraft:loom", "minecraft:smithing_table", "minecraft:stonecutter", "minecraft:cauldron", "minecraft:water_cauldron", "minecraft:lava_cauldron", "minecraft:powder_snow_cauldron"` | Job-site blocks a villager can work at. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
 
@@ -543,73 +593,76 @@ Architect leading Enchanting makes the **Runic Mason**. [Swap lead to Enchanting
 
 [← Previous](/adapt/mutation-abilities/architect#discovery "Wayfaring Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#excavation "Earthen Mason")
 
-**Grand Library**
+### Grand Library
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grand Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/1-grand-library.3ad2c4ee6f4e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Inscribed Halls**
+First slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Inscribed Halls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/3-inscribed-halls.7c563ac1bf36-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Inscribed Halls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/3-inscribed-halls.9ee57249945b-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+An enchanting table in a library you built enchants at full power and adds extra enchantments that fit the item.
 
-**Enchanted Paving**
+How to use: Enchant at a table inside your library.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shelvesByLevel` | `24, 32, 48` | Bookshelves you placed that the table's room must hold at levels 1, 2 and 3; a chiseled bookshelf counts while it holds a book. |
+| `extraByLevel` | `1, 1, 2` | Extra enchantments added to every enchant at levels 1, 2 and 3. |
+| `minExtraLevelByLevel` | `1, 1, 2` | Lowest level of an extra enchantment that has more than one level, at levels 1, 2 and 3. |
+| `maxRoomCells` | `32768` | Largest room, in open cells, the library check accepts. |
+| `fillCellsPerTick` | `4096` | Open cells the room check explores per tick. |
+| `retryMillis` | `5000` | Milliseconds before a table that is not in a closed room is checked again. |
+
+### Enchanted Paving
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Enchanted Paving" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/2-enchanted-paving.05bbe3be3931-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Enchanted Paving" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/2-enchanted-paving.b05d9f6a6f48-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Library Wing
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Library Wing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/1-library-wing.bf40d7167551-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: bookshelves you placed anywhere near an enchanting table count toward its offers when you use it, not only those in the ring two blocks around it, up to the usual maximum of shelves.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `8, 12, 16` | How far your shelves may be from the table at levels 1, 2 and 3, in blocks. |
-
-### Lapis Footing
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Lapis Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/2-lapis-footing.d4cc8753ec16-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Second slot. No cooldown.
 
-Passive: when Skyhook's temporary floor (glass that forms under you while you sneak) runs out and leaves you over air, it keeps going by burning lapis lazuli from your inventory, one piece for several more blocks.
+Bind a boots book to a stack of blocks at an anvil. Paths you lay from it give its effect to anyone walking or riding on them.
+
+How to use: Combine blocks with a boots book in an anvil.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksPerLapisByLevel` | `8, 12, 16` | Extra glass blocks per lapis at levels 1, 2 and 3. |
-| `lastsMillis` | `10000` | How long each extra glass block stands, in milliseconds. |
+| `blocksPerBookByLevel` | `64, 128, 256` | Blocks one book binds at levels 1, 2 and 3. |
+| `soulSpeedBonusByBookLevel` | `0.2, 0.35, 0.5` | Movement speed Soul Speed paving adds at book levels I, II and III, as a share of base speed. |
+| `frostRadiusByBookLevel` | `1, 2` | Blocks around Frost Walker paving that freeze, at book levels I and II. |
+| `dolphinsGraceTicks` | `60` | Ticks of Dolphin's Grace Depth Strider paving gives where the water speed attribute does not exist. |
+| `anvilLevelCost` | `1` | Experience levels the anvil charges to bind a book. |
 
-### Efficient Eraser
+### Inscribed Halls
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Efficient Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/3-efficient-eraser.9aecd094c441-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Inscribed Halls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/3-inscribed-halls.7c563ac1bf36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Inscribed Halls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/3-inscribed-halls.9ee57249945b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: with Wrecking Hand, breaking a block you placed recently with an Efficiency tool also takes back the matching blocks you placed that touch it, straight into your inventory, up to a cap.
+Bind an enchanted book into a lectern in a room you built and the whole room carries its enchantment for you, your pets and players who may build there.
+
+How to use: Sneak-right-click your lectern with an enchanted book.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `3, 5, 9` | Blocks one hit takes, the one you hit included, at levels 1, 2 and 3. |
-| `efficiencyByLevel` | `1, 2, 3` | Efficiency level the tool needs at levels 1, 2 and 3. |
-| `windowMillis` | `60000` | How long a placement can be erased this way, in milliseconds. |
+| `hallWidthByLevel` | `24, 32, 48` | Widest hall, inside, in blocks across, at levels 1, 2 and 3. |
+| `hallHeightByLevel` | `16, 24, 32` | Tallest hall, inside, in blocks, at levels 1, 2 and 3. |
+| `booksPerHallByLevel` | `1, 2, 3` | Books one hall holds at levels 1, 2 and 3. |
+| `hallsByLevel` | `1, 2, 3` | Halls you may keep at levels 1, 2 and 3. |
+| `refreshMillis` | `2000` | Milliseconds between the hall's effect pulses. |
+| `effectSlackTicks` | `40` | Ticks each pulse's effects outlast the next pulse. |
+| `fillCellsPerTick` | `4096` | Open cells the room check explores per tick. |
+| `ownedShellShare` | `0.5` | Share of the room's closing blocks that must be your own placements. |
+| `projectileDamageShare` | `0.5` | Share of projectile damage Projectile Protection lets through inside. |
+| `thornsDamageCap` | `3` | Most damage a Thorns wall deals a hostile per pulse. |
 
 ## Excavation {#excavation .pt-4 .pt-md-0}
 
@@ -617,75 +670,77 @@ Architect leading Excavation makes the **Earthen Mason**. [Swap lead to Excavati
 
 [← Previous](/adapt/mutation-abilities/architect#enchanting "Runic Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#golemancy "Clockwork Mason")
 
-**Cut and Fill**
+### Spoil Line
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Spoil Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/1-spoil-line.c03362d390f2-pov.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+First slot. No cooldown.
+
+With a chalk guide on your wand, soil you dig with a shovel flies to the guide and builds it, instead of dropping.
+
+How to use: Dig soft ground with a chalk guide on your wand.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `64, 96, 128` | Farthest a guide cell may be from the dug block at levels 1, 2 and 3, in blocks. |
+| `wallHeightByLevel` | `2, 4, 6` | Layers a wall guide fills at Master Builder levels 1, 2 and 3. |
+| `flightTicks` | `8` | Ticks a dug block flies before it is laid. |
+| `blocksPerTick` | `16` | Most dug blocks laid per tick. |
+
+### Cut and Fill
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cut and Fill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/2-cut-and-fill.704e946a1f7c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cut and Fill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/2-cut-and-fill.997eb1c4ac1d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Spoil Line**
+Second slot. Cooldown: 10 s.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Spoil Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/1-spoil-line.c03362d390f2-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Grade the ground inside your chalk guide to its level: high ground is dug away and the low ground filled with it.
 
-**Berm Wave**
+How to use: Sneak-right-click the ground in a chalk guide with a shovel.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `10000, 10000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `blocksByLevel` | `256, 640, 1280` | Most blocks one grade cuts and fills together at levels 1, 2 and 3. |
+| `blocksPerTickByLevel` | `32, 48, 64` | Blocks cut or filled per tick at levels 1, 2 and 3. |
+| `maxAcross` | `96` | Widest guide, in blocks across, that can be graded. |
+| `cutHeight` | `24` | Blocks above the level searched for ground to cut. |
+| `fillDepth` | `16` | Blocks at and below the level searched for hollows to fill. |
+| `durabilityPerBlock` | `1` | Shovel durability charged per cut block. |
+| `leashBlocks` | `48` | Blocks you may walk from where you started before the grade stops. |
+| `fillSoils` | `"minecraft:dirt", "minecraft:coarse_dirt", "minecraft:rooted_dirt", "minecraft:gravel", "minecraft:sand", "minecraft:red_sand", "minecraft:mud", "minecraft:soul_soil", "minecraft:soul_sand"` | Soil items the fill is paid with, after what the cut dug up. |
+
+### Berm Wave
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Berm Wave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/3-berm-wave.8ec2222076d8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Berm Wave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/3-berm-wave.68d29e044686-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Ground Sourced
+Third slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Ground Sourced" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/1-ground-sourced.6e67e4721d2c-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Your Earth Mover wave raises a berm of earth where it ends. Mobs it throws hit the berm, get hurt and slowed, and stay behind it.
 
-First slot. No cooldown.
-
-Passive: when you place the last dirt, coarse dirt, sand, red sand, gravel, clay or mud block in your hand, the nearest matching block in the ground around you is dug out and one lands back in your hand. Each dig needs a shovel on your hotbar and costs it durability.
+How to use: Send an Earth Mover wave.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `4, 6, 8` | How far from you the ground is searched at levels 1, 2 and 3, in blocks. |
-| `blocksPerMinuteByLevel` | `16, 32, 64` | Most blocks dug a minute at levels 1, 2 and 3. |
-
-### Wide Eraser
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Wide Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/2-wide-eraser.1cb0027ee5e0-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: with Wrecking Hand's quick break, blocks you placed moments ago break almost at once and come back to you. Breaking one of your recent blocks also takes the touching blocks of the same type you placed, and those touching them, back into your inventory.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraBlocksByLevel` | `2, 4, 8` | Extra touching blocks taken per erase at levels 1, 2 and 3. |
-| `windowMillis` | `60000` | How long a placement can be erased this way, in milliseconds. |
-
-### Survey Chalk
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Survey Chalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/3-survey-chalk.68ddd8bc135a-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 2 s.
-
-Passive: when you finish a Chalk Wand guide (Master Builder's guide only you see), the ore within a few blocks of its path glows through the rock for a while, so you can plan a road or tunnel around it. Each new or changed guide is surveyed once.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `2000, 2000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `widthByLevel` | `1, 2, 3` | Blocks either side of the guide searched for ore at levels 1, 2 and 3. |
-| `shownMillisByLevel` | `10000, 20000, 30000` | How long ore stays lit at levels 1, 2 and 3, in milliseconds. |
-| `maxMarkers` | `48` | Most ore blocks lit by one survey. |
-| `maxGuideCells` | `96` | Most guide cells searched; longer guides are sampled evenly. |
+| `widthByLevel` | `5, 7, 9` | Berm width across the wave at levels 1, 2 and 3, in blocks. |
+| `heightByLevel` | `2, 2, 3` | Berm height at levels 1, 2 and 3, in blocks. |
+| `standMillisByLevel` | `8000, 10000, 12000` | How long a berm stands at levels 1, 2 and 3, in milliseconds. |
+| `impactDamageByLevel` | `3, 4, 5` | Damage a thrown mob takes slamming into the berm at levels 1, 2 and 3. |
+| `impactWindowTicks` | `10` | Ticks after the wave in which a thrown mob can slam into the berm. |
+| `impactReach` | `0.6` | How near a thrown mob's body must come to a berm block to slam into it, in blocks. |
+| `slowTicks` | `40` | Ticks of Slowness a slammed mob gets. |
+| `slowAmplifier` | `2` | Slowness amplifier a slammed mob gets; 2 is Slowness III. |
+| `playerGap` | `2` | Berm cells within this many blocks of a player stay open. |
+| `groundReach` | `3` | Blocks up or down from the wave's end searched for ground to raise each column on. |
 
 ## Golemancy {#golemancy .pt-4 .pt-md-0}
 
@@ -693,75 +748,84 @@ Architect leading Golemancy makes the **Clockwork Mason**. [Swap lead to Goleman
 
 [← Previous](/adapt/mutation-abilities/architect#excavation "Earthen Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#herbalism "Verdant Mason")
 
-**Stonebound**
+### Stonebound
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stonebound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/1-stonebound.395062b7f128-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Masonry Plating**
+First slot. Cooldown: 5 s.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Masonry Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/3-masonry-plating.f180e62ac05b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Masonry Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/3-masonry-plating.d5f136857919-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Build a golem from any four solid blocks of one type and a carved pumpkin. It binds to you with no core, as tough as the stone it is made of, heals from its body block and drops only those blocks when it dies.
 
-**Journeyman Golem**
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `5000, 5000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `damageReductionByLevel` | `0.1, 0.15, 0.25` | Share of damage a golem built this way ignores at levels 1, 2 and 3. |
+| `healByLevel` | `0.15, 0.25, 0.35` | Share of its health one body block heals at levels 1, 2 and 3. |
+| `buildWindowMillis` | `10000` | How soon after you place the four blocks the pumpkin must go on, in milliseconds. |
+| `healthBase` | `88` | Health of a golem built from a block with no heft. |
+| `healthPerHeft` | `5.1` | Health added per point of block heft. |
+| `healthCap` | `140` | Most health a built golem has. |
+| `armorFreeHeft` | `2` | Heft a block must pass before it gives armor. |
+| `armorPerHeft` | `1.5` | Armor added per point of heft above the free heft. |
+| `armorCap` | `12` | Most armor a built golem has. |
+| `attackBase` | `12` | Attack damage of a golem built from a block with no heft. |
+| `attackPerHeft` | `0.6` | Attack damage added per point of block heft. |
+| `referenceHealth` | `100` | Base health of a golem before this ability changes it. |
+| `referenceAttack` | `15` | Base attack of a golem before this ability changes it. |
+| `bodyBlocks` | `4` | Body blocks a dead golem drops. |
+
+### Journeyman Golem
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Journeyman Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/2-journeyman-golem.2c0aba4d9a9c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Journeyman Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/2-journeyman-golem.b1aa2c0193c0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Mason's Golem
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Mason's Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/1-masons-golem.e54188e6ae76-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Build an iron, snow or copper golem and place its pumpkin head yourself, and it wakes bound to you as Forgemaster's Animus Binding would bind it. Golems you built take less damage, and right-clicking one with its body block (iron, snow or copper block) heals it, using the block.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damageReductionByLevel` | `0.1, 0.15, 0.25` | Share of damage a golem you built ignores at levels 1, 2 and 3. |
-| `repairByLevel` | `0.15, 0.25, 0.35` | Share of its health one body block repairs at levels 1, 2 and 3. |
-| `buildWindowMillis` | `5000` | How soon after you place the head the golem must form to count as yours, in milliseconds. |
-
-### Golem Stairwell
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Stairwell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/2-golem-stairwell.9532ba33d43e-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Second slot. No cooldown.
 
-Passive: your golems standing on an Elevator block you placed (the crafted block you jump or sneak on to ride between floors) are carried up or down its column to the Elevator you placed nearest their home height. This lets them reach their home floor of a tower.
+Give a golem a chalk guide or a Mason's Template and it builds it from its linked chest while you stay within 64 blocks.
+
+How to use: Right-click a bound golem with a Chalk Wand or Mason's Template.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `distanceByLevel` | `8, 16, 24` | Farthest apart two of your elevators can be for a golem ride at levels 1, 2 and 3, in blocks. |
-| `golemsByLevel` | `1, 2, 3` | Golems carried per round at levels 1, 2 and 3. |
+| `blocksPerSecondByLevel` | `2, 4, 8` | Blocks one golem lays per second at levels 1, 2 and 3. |
+| `maxJobByLevel` | `512, 2048, 8192` | Most blocks one job lays at levels 1, 2 and 3. |
+| `buildersByLevel` | `1, 2, 3` | Golems that can build at once at levels 1, 2 and 3. |
+| `ownerRange` | `64` | Blocks from its golem you may be before the job waits for you. |
+| `cellReach` | `5` | Blocks a cell may be from the golem when it is laid. |
+| `buildBlocksPerTick` | `4` | Most blocks one golem lays in one tick. |
+| `repathTicks` | `10` | Ticks between a walking golem's path requests. |
+| `saveEvery` | `32` | Blocks laid between saves of a job's progress. |
+| `chalkHeight` | `3` | Layers a chalk wall guide stacks when a golem fills it. |
+| `previewSeconds` | `60` | Seconds after a template click during which a golem can be given that stamp. |
 
-### Catch Scaffold
+### Masonry Plating
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Catch Scaffold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/3-catch-scaffold.ae3aeb75b08f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Masonry Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/3-masonry-plating.f180e62ac05b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Masonry Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/3-masonry-plating.d5f136857919-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: when one of your golems has fallen a few blocks, or is dropping toward lava or the void, a temporary block of tinted glass appears under it and holds it for a while. Each golem can be caught only once in a while.
+Bolt building blocks onto your golems as armor plates. Harder blocks protect more, four plates stop knockback, obsidian or blackstone stops fire, and a heavy hit knocks a plate off.
+
+How to use: Right-click your golem with blocks.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `catchEveryMillisByLevel` | `60000, 40000, 20000` | Time between catches for one golem at levels 1, 2 and 3, in milliseconds. |
-| `holdMillisByLevel` | `10000, 15000, 20000` | How long the scaffold holds at levels 1, 2 and 3, in milliseconds. |
-| `fallBlocks` | `4` | Fall height in blocks that counts as a fall worth catching. |
+| `platesByLevel` | `4, 6, 8` | Plates one golem wears at levels 1, 2 and 3. |
+| `armorCapByLevel` | `10, 15, 20` | Most armor the plates give at levels 1, 2 and 3. |
+| `armorPerRootHardness` | `1.6` | Armor per square root of a block's hardness. |
+| `plateArmorCap` | `6` | Most armor one plate gives. |
+| `knockbackPlates` | `4` | Plates a golem wears before knockback no longer moves it. |
+| `plateBreakDamage` | `5` | Damage of one hit that knocks a plate off. |
+| `fireproofMarkers` | `"obsidian", "blackstone"` | Block path fragments that make a plate fireproof. |
 
 ## Herbalism {#herbalism .pt-4 .pt-md-0}
 
@@ -769,34 +833,28 @@ Architect leading Herbalism makes the **Verdant Mason**. [Swap lead to Herbalism
 
 [← Previous](/adapt/mutation-abilities/architect#golemancy "Clockwork Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#hunter "Feral Mason")
 
-**Field Plan**
+### Field Plan
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Field Plan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/1-field-plan.f424080d122b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Field Plan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/1-field-plan.849db70361ac-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Greenhouse**
+First slot. No cooldown. Requires [Harvest Moon](/adapt/upgrades/herbalism#harvest-moon-upgraded-herbalism-harvest-moon).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Greenhouse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/3-greenhouse.a950ee3b8598-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Greenhouse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/3-greenhouse.5214cc778070-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Chalk a field and one hoe stroke tills, waters and sows it. After that, a Harvest Moon swing anywhere in it reaps and replants the whole field.
 
-### Garden Wand
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Garden Wand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/1-garden-wand.c6dea773d0af-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Sneak and right-click the top of farmland holding seeds, a carrot or a potato, or grass or dirt holding a sapling or flower, to plant the whole square of matching ground around it, one item per spot. It needs Master Builder and uses only the stack in your hand.
+How to use: Sneak-right-click with a hoe inside a chalk guide.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `spotsByLevel` | `9, 25, 49` | Most spots one fill plants at levels 1, 2 and 3. |
+| `fieldsByLevel` | `2, 3, 4` | Fields kept at levels 1, 2 and 3; a new one past the count replaces the oldest. |
+| `plotsByLevel` | `441, 1024, 2304` | Most plots in one field at levels 1, 2 and 3. |
+| `waterSpacing` | `9` | Blocks between the water sources set in a field. |
+| `waterReach` | `4` | Blocks around a spot within which existing water counts as in reach. |
+| `plotsPerTick` | `64` | Plots worked per tick. |
+| `seeds` | `"wheat_seeds=wheat", "carrot=carrots", "potato=potatoes", "beetroot_seeds=beetroots", "torchflower_seeds=torchflower_crop"` | Seed item and the crop block it sows, as item=block. |
 
 ### Bramble Throw
 
@@ -805,29 +863,55 @@ Sneak and right-click the top of farmland holding seeds, a carrot or a potato, o
 <video aria-label="Third-person demonstration of Bramble Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/2-bramble-throw.d67b1adca192-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3.
+Second slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3. Requires [Brickbat](/adapt/12-skill-architect#brickbat-architect-brickbat).
 
-Left-click the air holding sweet berries or a cobweb to throw one, as Brickbat (punch a mob with a block in hand to throw the block at it) throws blocks. A mob it hits is stopped, and a berry bush or cobweb appears at its feet and traps it for a moment before vanishing. The bush cannot be picked or broken while it holds. Each throw uses one item.
+Throw a sweet berry and a bramble snare springs up around the target and the mobs beside it. Players are only slowed.
+
+How to use: Left-click the air with sweet berries.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `3000, 2500, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdMillisByLevel` | `2000, 3000, 4000` | How long the planted bush or web holds at levels 1, 2 and 3, in milliseconds. |
+| `holdMillisByLevel` | `2000, 3000, 4000` | How long the bramble holds at levels 1, 2 and 3, in milliseconds. |
+| `areaByLevel` | `0, 1, 2` | Blocks around the creature hit within which hostiles are also held, at levels 1, 2 and 3. |
+| `perEntityImmunityMillis` | `8000` | Milliseconds a creature, once held, cannot be held again. |
+| `playerSlowTicks` | `30` | Ticks a player or boss hit is slowed instead of held. |
+| `playerSlowAmplifier` | `1` | Slowness amplifier for a player or boss hit; 1 is Slowness II. |
 | `throwSpeed` | `1.4` | Throw speed in blocks per tick. |
 
-### Hand Pick
+### Greenhouse
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hand Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/3-hand-pick.0d5f17cc99d8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Greenhouse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/3-greenhouse.a950ee3b8598-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Greenhouse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/3-greenhouse.5214cc778070-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: plants you break drop themselves, as if cut with shears: leaves and grass at level 1, ferns and vines from level 2, and moss carpets, azaleas and dripleaf at level 3. It works with any item in hand.
+A room you built with a glass roof becomes a greenhouse: its plants keep growing while you are nearby, and one hoe harvest reaps the whole greenhouse.
+
+How to use: Build a room with a glass roof and plant inside.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `sizeXzByLevel` | `24, 32, 48` | Longest side of the greenhouse, in blocks, at levels 1, 2 and 3. |
+| `sizeYByLevel` | `12, 16, 24` | Tallest the greenhouse may be, in blocks, at levels 1, 2 and 3. |
+| `pulseSpotsByLevel` | `16, 32, 48` | Random growable spots given a growth step every two seconds, at levels 1, 2 and 3. |
+| `harvestCapByLevel` | `256, 512, 1024` | Most ripe crops one hoe harvest takes, at levels 1, 2 and 3. |
+| `greenhousesByLevel` | `1, 2, 3` | Greenhouses kept at levels 1, 2 and 3; a new one past the count replaces the oldest. |
+| `ownerRange` | `48` | Blocks from the greenhouse's middle you must be within for it to grow. |
+| `activeMillis` | `60000` | Milliseconds after your last move, build, break or harvest that you still count as active. |
+| `roofGlassShare` | `0.5` | Share of the roof's blocks that must be glass you placed. |
+| `ownedShellShare` | `0.5` | Share of the room's closing blocks that must be your own placements. |
+| `seedSearchDepth` | `12` | Blocks below a placed glass block searched for a crop to start the room check from. |
+| `cellsPerTick` | `512` | Open cells the room check explores per tick. |
+| `recheckMillis` | `60000` | Milliseconds between full checks that the room still holds. |
+| `indexCellsPerPulse` | `8192` | Cells read per pulse while the greenhouse's crops are listed. |
+| `harvestCellsPerTick` | `4096` | Cells read per tick while a harvest sweeps the greenhouse. |
+| `maxStages` | `3` | Most growth stages a spot gets from one pulse when Wildgrowth runs. |
+| `shownPerPulse` | `4` | Grown spots drawn per pulse. |
+| `pulseAllowList` | `"wheat", "carrots", "potatoes", "beetroots", "nether_wart", "torchflower_crop", "pitcher_crop", "sweet_berry_bush"` | Plants that get the growth pulse; row crops and berry bushes only. |
 
 ## Hunter {#hunter .pt-4 .pt-md-0}
 
@@ -835,74 +919,77 @@ Architect leading Hunter makes the **Feral Mason**. [Swap lead to Hunter](/adapt
 
 [← Previous](/adapt/mutation-abilities/architect#herbalism "Verdant Mason") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/architect#kinetics "Kinetic Mason")
 
-**Trophy Hall**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Hall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-hunter/2-trophy-hall.f7795013be9d-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Marking Stone**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Marking Stone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-hunter/3-marking-stone.aaa950f8efcd-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Headwall**
+### Headwall
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Headwall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-hunter/1-headwall.aa9d7f1ef4f1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Pitfall Scaffolds
+First slot.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Pitfall Scaffolds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-hunter/1-pitfall-scaffolds.cce8e425452a-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: scaffolding you place while sneaking is armed, up to a few at once. When a hostile mob stands on an armed scaffold, the scaffold vanishes and returns to you, and the mob gets strong Slowness that roots it (stops it in place) for a moment.
+A mob you hit that runs or backs away meets a wall of the ground raised across its path. It is slowed and stopped there, and your next melee hit keeps your hunt going.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdMillisByLevel` | `1500, 2000, 3000` | How long a fallen mob is held at levels 1, 2 and 3, in milliseconds. |
-| `armedByLevel` | `3, 4, 5` | Most armed scaffolds you keep at once at levels 1, 2 and 3. |
-| `holdAmplifier` | `6` | Slowness amplifier that holds the fallen mob, as a snare root. |
+| `chainWindowMillis` | `4000` | How long a hit keeps a mob tracked, in milliseconds. |
+| `minDistance` | `5` | Least distance from you before a fleeing mob is walled, in blocks. |
+| `widthByLevel` | `3, 4, 5` | Wall width in blocks at levels 1, 2 and 3. |
+| `heightBlocks` | `2` | Wall height in blocks. |
+| `standMillisByLevel` | `3000, 4000, 5000` | How long the wall stands at levels 1, 2 and 3, in milliseconds. |
+| `plainBonusByLevel` | `0.25, 0.35, 0.5` | Damage bonus of your next melee hit when you hold no Apex Predator or Predator Focus, at levels 1, 2 and 3. |
+| `perMobCooldownMillis` | `10000` | Time one mob must wait before it can be walled again, in milliseconds. |
+| `aheadBlocks` | `1.5` | How far ahead of the mob the wall rises, in blocks. |
+| `nextHitMillis` | `3000` | Time you have for the follow-up hit after the wall rises, in milliseconds. |
+| `rampStacks` | `1` | Ramp stacks the follow-up hit adds. |
+| `slownessTicks` | `30` | Ticks of Slowness on the walled mob. |
+| `slownessAmplifier` | `1` | Slowness amplifier on the walled mob; 1 is Slowness II. |
+| `awayStepBlocks` | `0.25` | Least distance a mob must cover between looks to count as running, in blocks. |
+| `awayAlignment` | `0.5` | How directly away from you the mob must move, from 0 to 1. |
+| `playerGap` | `1` | Cells within this many blocks of another player stay open. |
+| `maxTracked` | `8` | Most mobs tracked per player. |
+| `stepDown` | `2` | How far below the mob's feet a wall column may find ground, in blocks. |
+| `leaseGraceTicks` | `20` | Ticks the blocks stay held past the fold, so the fold always runs first. |
 
-### Snare Fence
+### Trophy Hall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Snare Fence" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-hunter/2-snare-fence.15643fa7cb6f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trophy Hall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-hunter/2-trophy-hall.f7795013be9d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Sneak and right-click a block with a snare from Stalker's Trail (a crafted trap that roots hostile mobs and catches animals) to set it and lay more in a spaced line ahead of you, each armed as if you set it by hand. The extra snares come from the stack in your hand.
+A head or signature drop of a mob in an item frame you placed, inside a room you built, makes you hit that species harder and take less from it, wherever you are. A head counts double.
+
+How to use: Put a head or a drop of that mob in an item frame in your hall.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `snaresByLevel` | `3, 5, 8` | Most snares one line lays, the one you set included, at levels 1, 2 and 3. |
-| `spacing` | `2` | Blocks between snares in a line. |
+| `bonusByLevel` | `0.1, 0.15, 0.2` | Extra damage you deal each mounted species, and damage it deals you less, at levels 1, 2 and 3. |
+| `speciesByLevel` | `6, 10, 16` | Most species that count at levels 1, 2 and 3. |
+| `headMultiplier` | `2` | Multiplier on the bonus when the trophy is the mob's head. |
+| `maxReduction` | `0.6` | Most share of an incoming hit a trophy species may cut. |
+| `ownedShellShare` | `0.5` | Share of the room's walls, floor and roof that must be blocks you placed. |
+| `roomMaxCells` | `4096` | Largest room that counts as a hall, in cells. |
+| `cellsPerTick` | `512` | Room cells checked per tick. |
 
-### Stoning the Quarry
+### Marking Stone
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stoning the Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-hunter/3-stoning-the-quarry.6f24136b4ae0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Marking Stone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-hunter/3-marking-stone.aaa950f8efcd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: with Apex Predator, each Brickbat throw (punch a mob with a block in hand to throw it) that hits the same target within a few seconds adds a focus stack, up to a cap, and each stack makes the next throw hit harder. With Stalker's Trail, a target you hit this way also gets Glowing for a few seconds.
+A Brickbat hit marks the mob: it glows for you alone and a blood trail starts on it. Your hunting ramp on it starts several stacks up, or your hits on it deal more when you hold no ramp.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stacksByLevel` | `2, 3, 4` | Most focus stacks bricks build on one target at levels 1, 2 and 3. |
-| `perStackBonus` | `0.1` | Damage share each focus stack adds to the next brick. |
-| `decayMillis` | `6000` | How long focus lasts between hits, in milliseconds. |
-| `markTicks` | `100` | Ticks a brick-wounded mob stays marked with Blood Trail. |
+| `startStacksByLevel` | `3, 4, 5` | Stacks your Apex Predator or Predator Focus ramp on the mob starts at, at levels 1, 2 and 3. |
+| `fallbackBonusByLevel` | `0.15, 0.2, 0.25` | Extra damage your hits on the marked mob deal when you hold no ramp, at levels 1, 2 and 3. |
+| `markMillis` | `20000` | How long the mark, its glow and its ramp head start last, in milliseconds. |
 
 ## Kinetics {#kinetics .pt-4 .pt-md-0}
 
@@ -919,11 +1006,15 @@ Architect leading Kinetics makes the **Kinetic Mason**. [Swap lead to Kinetics](
 
 First slot. No cooldown.
 
-Passive: a fall onto tinted glass, such as Skyhook's temporary floor (glass that forms under you while you sneak), deals you no damage and bounces you back up part of the height. From level 2, mobs that land on tinted glass near you bounce too.
+Mace and spear hits bounce creatures into the air. Strike one against a wall to crush and daze it. Tinted foundation glass also catches your fall.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `knockback` | `0.9` | Horizontal force of a mace or spear launch. |
+| `lift` | `0.8` | Upward speed of a full strength rebound. |
+| `wallDamageByLevel` | `5, 8, 12` | Damage added by crushing a creature against a wall. |
+| `dazeTicks` | `30` | Ticks a crushed monster is dazed. |
 | `bounceByLevel` | `0.6, 0.8, 1` | Share of the fall height bounced back at levels 1, 2 and 3. |
 | `mobReach` | `16` | How near you a mob must land on glass to bounce, in blocks. |
 | `maxSpeed` | `2.5` | Most upward speed a bounce gives, in blocks per tick. |
@@ -937,11 +1028,14 @@ Passive: a fall onto tinted glass, such as Skyhook's temporary floor (glass that
 
 Second slot. No cooldown.
 
-Passive: a Brickbat (punch a mob with a block in hand to throw it) throw deals extra damage the faster you are moving when it hits, up to a cap. Standing still adds nothing.
+Running throws drive creatures backward. Hit one against a wall to double the speed bonus and daze it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `wallMultiplier` | `2` | Multiplier to the speed bonus when the target is against a wall. |
+| `pushPerDamage` | `0.28` | Horizontal force for each bonus damage point. |
+| `dazeTicks` | `40` | Ticks creatures stay dazed after a wall impact. |
 | `speedPerDamageByLevel` | `2, 1.5, 1` | Blocks a second of your speed per point of damage at levels 1, 2 and 3. |
 | `maxDamageByLevel` | `3, 4, 5` | Most damage speed adds at levels 1, 2 and 3. |
 
@@ -954,14 +1048,18 @@ Passive: a Brickbat (punch a mob with a block in hand to throw it) throw deals e
 
 Third slot. No cooldown.
 
-Passive: for a few seconds after you land a mace smash (a mace hit while falling), the next few blocks you place are braced: explosions cannot destroy them and pistons cannot move them for a while.
+Mace smashes throw nearby monsters into the air and reinforce your walls against explosions. Built floors launch monsters higher.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `2, 3, 4` | Blocks braced after a smash at levels 1, 2 and 3. |
+| `maxLiftedByLevel` | `3, 5, 8` | Most monsters lifted by a landed smash. |
+| `launchByLevel` | `0.6, 0.75, 0.9` | Upward force of a smash under nearby monsters. |
+| `builtMultiplier` | `1.5` | Launch multiplier on built floors. |
+| `shove` | `0.3` | Horizontal force of a floor impact. |
+| `blocksByLevel` | `4, 6, 8` | Blocks braced by a smash at levels 1, 2 and 3, nearest first. |
+| `radiusByLevel` | `3, 4, 5` | How far from the smash placed blocks are braced at levels 1, 2 and 3, in blocks. |
 | `bracedMillisByLevel` | `20000, 30000, 40000` | How long a braced block holds at levels 1, 2 and 3, in milliseconds. |
-| `windowMillis` | `3000` | How long after a smash placed blocks are braced, in milliseconds. |
 
 ## Nether {#nether .pt-4 .pt-md-0}
 
@@ -976,14 +1074,14 @@ Architect leading Nether makes the **Infernal Mason**. [Swap lead to Nether](/ad
 <video aria-label="Third-person demonstration of Lava Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-nether/1-lava-footing.fed6c9919b32-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Magic Foundation](/adapt/12-skill-architect#magic-foundation-architect-foundation).
 
 Passive: while you sneak with Skyhook's temporary floor (glass that forms under you while you sneak), lava under your feet turns to smooth basalt instead, which costs none of the glass. Standing on the basalt keeps you from burning, and it melts back to lava a while after you step off.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `8, 16, 24` | Most basalt blocks laid per foundation use at levels 1, 2 and 3. |
+| `blocksByLevel` | `12, 24, 36` | Most basalt blocks laid per foundation use at levels 1, 2 and 3. |
 | `meltMillis` | `20000` | How long after you step off the basalt melts back, in milliseconds. |
 
 ### Magma Brick
@@ -999,7 +1097,7 @@ Passive: a magma block you throw with Brickbat (punch a mob with a block in hand
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `burnMillisByLevel` | `2000, 3000, 4000` | How long a magma hit burns at levels 1, 2 and 3, in milliseconds. |
+| `burnMillisByLevel` | `3500, 5000, 7000` | How long a magma hit burns at levels 1, 2 and 3, in milliseconds. |
 
 ### Ghast Bulwark
 
@@ -1008,16 +1106,17 @@ Passive: a magma block you throw with Brickbat (punch a mob with a block in hand
 <video aria-label="Third-person demonstration of Ghast Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-nether/3-ghast-bulwark.3c3696e3fb65-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Ghast Ward](/adapt/24-skill-nether#ghast-ward-nether-ghast-ward).
 
-Passive: with Brimstone, when a ghast fireball hits you, the next few blocks you place within a couple of seconds become blast proof for a while, so you can wall off the ghast.
+With Ghast Ward, the blocks you place while a ghast is hunting you are blast proof for a while, so you can wall it off.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `4, 6, 9` | Most blocks set blast proof per fireball at levels 1, 2 and 3. |
-| `proofMillisByLevel` | `10000, 15000, 20000` | How long the blocks stay blast proof at levels 1, 2 and 3, in milliseconds. |
-| `windowMillis` | `2000` | How long after the fireball your placements count, in milliseconds. |
+| `blocksByLevel` | `8, 16, 24` | Most blocks set blast proof per window at levels 1, 2 and 3. |
+| `proofMillisByLevel` | `20000, 40000, 60000` | How long the blocks stay blast proof at levels 1, 2 and 3, in milliseconds. |
+| `windowMillis` | `10000` | How long one window of blast-proof placements lasts, in milliseconds. |
+| `huntMillis` | `10000` | How long after a ghast locks onto or fires at you you count as hunted, in milliseconds. |
 
 ## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
@@ -1031,14 +1130,14 @@ Architect leading Pickaxes makes the **Deep Mason**. [Swap lead to Pickaxes](/ad
 <video aria-label="First-person demonstration of Face Carver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-pickaxe/1-face-carver.a5c42d7831f8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Builder's Wand](/adapt/12-skill-architect#builders-wand-architect-placement).
 
 Sneak and left-click a block while holding the same block in your main hand and a pickaxe in your off hand to mine it and the matching blocks around it on that face, one layer deep. Drops go straight to your inventory, ore as ingots when you have Motherlode, and each block costs pickaxe durability.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `4, 9, 16` | Most blocks one carve mines at levels 1, 2 and 3. |
+| `blocksByLevel` | `9, 16, 25` | Most blocks one carve mines at levels 1, 2 and 3. |
 | `durabilityByLevel` | `2, 2, 1` | Pickaxe durability spent per block at levels 1, 2 and 3. |
 
 ### Cobble Foundation
@@ -1048,14 +1147,14 @@ Sneak and left-click a block while holding the same block in your main hand and 
 <video aria-label="Third-person demonstration of Cobble Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-pickaxe/2-cobble-foundation.027d2bc098a7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Magic Foundation](/adapt/12-skill-architect#magic-foundation-architect-foundation).
 
 Passive: when you sneak with air under your feet, cobblestone or cobbled deepslate from your inventory is laid there as a real block before Skyhook's temporary floor (glass that forms under you while you sneak) would form. Each sneak lays a limited number, then the glass takes over.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `8, 16, 32` | Most stone blocks laid per foundation use at levels 1, 2 and 3. |
+| `blocksByLevel` | `16, 32, 64` | Most stone blocks laid per foundation use at levels 1, 2 and 3. |
 
 ### Kiln Eraser
 
@@ -1063,14 +1162,14 @@ Passive: when you sneak with air under your feet, cobblestone or cobbled deepsla
 <video aria-label="First-person demonstration of Kiln Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-pickaxe/3-kiln-eraser.c8cec350aeff-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Mason's Eraser](/adapt/12-skill-architect#masons-eraser-architect-demolition).
 
 Passive: with Wrecking Hand's quick break, blocks you placed moments ago break almost at once and come back to you. While you hold a pickaxe, a block it takes back comes back fired as in a furnace: sand as glass, cobblestone as stone, clay as terracotta, and a few others.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksPerMinuteByLevel` | `16, 32, 64` | Most blocks fired a minute at levels 1, 2 and 3. |
+| `blocksPerMinuteByLevel` | `32, 64, 128` | Most blocks fired a minute at levels 1, 2 and 3. |
 | `windowMillis` | `60000` | How long a placement counts for the kiln, in milliseconds; keep it near Mason's Eraser's window. |
 
 ## Ranged {#ranged .pt-4 .pt-md-0}
@@ -1092,8 +1191,9 @@ Draw a bow fully with a placeable block in your off hand to fire one block inste
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `3000, 2000, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `20, 30, 40` | Farthest a fired block can be placed at levels 1, 2 and 3, in blocks. |
+| `rangeByLevel` | `32, 48, 64` | Farthest a fired block can be placed at levels 1, 2 and 3, in blocks. |
 | `fullDraw` | `0.95` | Least bow draw, 0 to 1, that fires a block. |
+| `launchers` | `"*"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
 
 ### Arrow Slit
 
@@ -1108,9 +1208,11 @@ Passive: an arrow you shoot through a one block gap between two blocks you place
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damageBonusByLevel` | `0.15, 0.25, 0.35` | Damage added to a shot through a slit at levels 1, 2 and 3. |
+| `damageBonusByLevel` | `0.2, 0.3, 0.45` | Damage added to a shot through a slit at levels 1, 2 and 3. |
 | `reach` | `2` | How far from the bow the slit may be, in blocks. |
 | `pathLength` | `16` | Length of the shown shot path, in blocks. |
+| `launchers` | `"*"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"*"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 
 ### Signal Arrow
 
@@ -1121,13 +1223,12 @@ Passive: an arrow you shoot through a one block gap between two blocks you place
 
 Third slot. Cooldown: 1 s.
 
-Passive: when an arrow you shoot hits a Target block you placed, the Redstone Remotes you carry (torches bound to a block, which pulse it from afar) fire as if you used them, so one shot can open a far gate or start a machine. Only remotes whose bound block is within reach of you fire, up to a count per hit.
+Shoot a lever or stone button you placed and it fires a Wireless Redstone pulse, as your Redstone Remote would.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `1000, 1000, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `32, 64, 96` | Farthest a remote's bound block may be from you at levels 1, 2 and 3, in blocks. |
-| `remotesByLevel` | `1, 2, 3` | Most remotes one hit fires at levels 1, 2 and 3. |
+| `reachByLevel` | `40, 64, 96` | Farthest lever or button a shot can fire at levels 1, 2 and 3, in blocks. |
 
 ## Rift {#rift .pt-4 .pt-md-0}
 
@@ -1142,13 +1243,13 @@ Architect leading Rift makes the **Rifted Mason**. [Swap lead to Rift](/adapt/mu
 <video aria-label="Third-person demonstration of Far Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/1-far-elevator.7adb986ebb19-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 2 s.
+First slot. Cooldown: 2 s, 1.5 s, 1 s at levels 1, 2 and 3.
 
 Passive: your two newest Elevators (crafted blocks you jump on to go up and sneak on to go down) link as a pair when they stand in different columns. Sneak on one to teleport onto the other, keeping the way you face, as long as they are close enough and the other has room above it.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `2000, 2000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `2000, 1500, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `distanceByLevel` | `32, 64, 128` | Farthest apart a linked pair can be at levels 1, 2 and 3, in blocks. |
 
 ### Pocket Wand
@@ -1157,14 +1258,14 @@ Passive: your two newest Elevators (crafted blocks you jump on to go up and snea
 <video aria-label="First-person demonstration of Pocket Wand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/2-pocket-wand.3d47f6ac815c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Builder's Wand](/adapt/12-skill-architect#builders-wand-architect-placement).
 
 Passive: when you start a Master Builder face fill (sneak while placing a block onto the same block) without enough of that block in your hand, the shortfall is pulled into your hand from your ender chest, up to a cap per fill. You do not need the chest with you.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `16, 32, 64` | Most blocks pulled from the ender chest per fill at levels 1, 2 and 3. |
+| `blocksByLevel` | `32, 48, 64` | Most blocks pulled from the ender chest per fill at levels 1, 2 and 3. |
 
 ### Rift Placement
 
@@ -1195,14 +1296,14 @@ Architect leading Seaborne makes the **Tidal Mason**. [Swap lead to Seaborne](/a
 <video aria-label="First-person demonstration of Dry Caisson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/1-dry-caisson.8e6707e84ce8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 30 s, 20 s, 10 s at levels 1, 2 and 3.
+First slot. Cooldown: 15 s, 10 s, 5 s at levels 1, 2 and 3. Requires [Builder's Wand](/adapt/12-skill-architect#builders-wand-architect-placement).
 
 Sneak and place a block in water to close in the water around you, and a moment later that water is pumped out, leaving a dry room, if the enclosed water is small enough. From level 2 you also get Haste for a while to dig inside.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `30000, 20000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `waterByLevel` | `24, 48, 64` | Most water blocks pumped out at levels 1, 2 and 3; a bigger body of water is left alone. |
+| `cooldownMillisByLevel` | `15000, 10000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `waterByLevel` | `32, 48, 64` | Most water blocks pumped out at levels 1, 2 and 3; a bigger body of water is left alone. |
 | `settleTicks` | `20` | Ticks after the fill before the room is pumped, so the wand can finish. |
 | `hasteTicks` | `400` | Ticks of Turtle Miner's haste given inside the dried room from level 2. |
 
@@ -1215,13 +1316,15 @@ Sneak and place a block in water to close in the water around you, and a moment 
 
 Second slot. No cooldown.
 
-Sneak and place scaffolding in water and it holds a pocket of air for a while. When you swim near one, your air refills a little every second. You can keep only a few pockets at once, and a new one replaces your oldest.
+Sneak and place scaffolding underwater to make an air pocket. Keep up to eight pockets and refill your entire air bar in one pulse at top rank.
+
+How to use: Sneak-place scaffolding underwater.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bubblesByLevel` | `1, 2, 3` | Air bubbles refilled each second at levels 1, 2 and 3. |
-| `pocketsByLevel` | `2, 3, 4` | Most air pockets at once at levels 1, 2 and 3. |
+| `bubblesByLevel` | `3, 5, 10` | Air bubbles refilled each second at levels 1, 2 and 3. |
+| `pocketsByLevel` | `2, 4, 8` | Most air pockets at once at levels 1, 2 and 3. |
 | `lastsMillis` | `120000` | How long a pocket holds air, in milliseconds. |
 | `reach` | `2` | How near a pocket you must swim, in blocks. |
 
@@ -1273,7 +1376,7 @@ Sneak and place a block right between you and a mob that is after you, blocking 
 <video aria-label="Third-person demonstration of Mortar Dust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust.3832c56c03b8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3. Requires [Mason's Eraser](/adapt/12-skill-architect#masons-eraser-architect-demolition).
 
 Passive: when Wrecking Hand's quick break (your recent blocks break at once and come back to you) takes back a block you placed, it throws up a puff of mortar dust. Mobs in the dust that are after you lose you and cannot target you again for a few seconds.
 
@@ -1283,7 +1386,7 @@ Passive: when Wrecking Hand's quick break (your recent blocks break at once and 
 | `lostMillisByLevel` | `2000, 3000, 4000` | How long a mob in the dust cannot target you again at levels 1, 2 and 3, in milliseconds. |
 | `radiusByLevel` | `2.5, 3.5, 4.5` | Blocks around the erased block the dust reaches at levels 1, 2 and 3. |
 | `mostMobs` | `8` | Most mobs one puff of dust can catch. |
-| `windowMillis` | `60000` | How long a placement counts as yours to erase, in milliseconds. Keep it near Mason's Eraser's window. |
+| `windowMillis` | `60000` | How long a placement counts as yours to erase, in milliseconds; keep it near Mason's Eraser's window. |
 
 ### Thrown Distraction
 
@@ -1292,15 +1395,16 @@ Passive: when Wrecking Hand's quick break (your recent blocks break at once and 
 <video aria-label="Third-person demonstration of Thrown Distraction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/3-thrown-distraction.3e97dfc65e02-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+Third slot. Cooldown: 8 s, 5 s, 3 s at levels 1, 2 and 3.
 
 Passive: when a Brickbat (punch a mob with a block in hand to throw it) throw misses and lands without hitting a mob, it makes a noise, and hostile mobs near the spot that are not after you walk over to look.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lureByLevel` | `6, 8, 10` | How far the noise lures hostiles at levels 1, 2 and 3, in blocks. |
+| `cooldownMillisByLevel` | `8000, 5000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lureByLevel` | `8, 12, 16` | How far the noise lures hostiles at levels 1, 2 and 3, in blocks. |
 | `maxLured` | `8` | Most hostiles one throw lures. |
+| `investigateTicks` | `160` | Ticks a lured hostile spends walking to the noise and looking around it, where mobs take custom goals. |
 
 ## Swords {#swords .pt-4 .pt-md-0}
 
@@ -1321,8 +1425,8 @@ Passive: a block you throw with Brickbat (punch a mob with a block in hand to th
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bleedMillisByLevel` | `1000, 2000, 3000` | How long the bleed lasts at levels 1, 2 and 3, in milliseconds. |
-| `shatterRadiusByLevel` | `1, 1.5, 2` | How far glass shatters at levels 1, 2 and 3, in blocks. |
+| `bleedMillisByLevel` | `2000, 3500, 5000` | How long the bleed lasts at levels 1, 2 and 3, in milliseconds. |
+| `shatterRadiusByLevel` | `1.5, 2, 2.5` | How far glass shatters at levels 1, 2 and 3, in blocks. |
 | `damagePerProc` | `0.5` | Damage each half second of bleeding. |
 
 ### High Ground
@@ -1358,7 +1462,7 @@ Passive: iron bars you place hurt any hostile mob touching them and make it blee
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damageByLevel` | `2, 3, 4` | Damage a cut deals at levels 1, 2 and 3. |
+| `damageByLevel` | `3, 5, 7` | Damage a cut deals at levels 1, 2 and 3. |
 | `bleedMillis` | `2000` | How long the bleed after a cut lasts, in milliseconds. |
 | `bleedPerProc` | `0.5` | Damage each half second of bleeding. |
 | `perMobMillis` | `3000` | Time before the same mob can be cut again, in milliseconds. |
@@ -1379,15 +1483,14 @@ Architect leading Taming makes the **Wild Mason**. [Swap lead to Taming](/adapt/
 
 First slot. Cooldown: 10 s.
 
-Passive: when you place the last block in your hand and Master Builder's hand refill (an emptied stack refills from containers you carry) finds nothing, your nearest tamed donkey, mule or llama walks over to you, one with a chest first. Open its chest to restock.
+When your last block runs out, your chested donkey, mule or llama nearby restocks your hand from its packs, sending the same block over to you.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `10000, 10000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `8, 16, 24` | Blocks to the farthest pack animal that answers at levels 1, 2 and 3. |
-| `besideDistance` | `3` | Blocks within which an animal already counts as beside you, so none is called. |
-| `walkSpeed` | `1.3` | Walking speed of the called animal, as a pathfinding multiplier. |
-| `waitTicks` | `3` | Ticks to wait after the placement, so Supply Line refills first. Keep it above Supply Line's 1 tick. |
+| `reachByLevel` | `8, 16, 24` | Blocks to the farthest pack animal that restocks you at levels 1, 2 and 3. |
+| `blocksByLevel` | `16, 32, 64` | Most blocks one restock brings at levels 1, 2 and 3. |
+| `waitTicks` | `3` | Ticks to wait after the placement, so Supply Line refills first. |
 
 ### Kennel Yard
 
@@ -1403,8 +1506,8 @@ Passive: your pets sitting near a bed you placed heal a little every few seconds
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healByLevel` | `1, 2, 3` | Health each resting pet regains per round at levels 1, 2 and 3. |
-| `speedMillisByLevel` | `10000, 20000, 30000` | Speed a pet gets on standing up at levels 1, 2 and 3, in milliseconds. |
+| `healByLevel` | `2, 4, 6` | Health each resting pet regains per round at levels 1, 2 and 3. |
+| `speedMillisByLevel` | `20000, 45000, 90000` | Speed a pet gets on standing up at levels 1, 2 and 3, in milliseconds. |
 | `healEveryMillis` | `5000` | Time between healing rounds, in milliseconds. |
 | `radius` | `6` | Blocks around the bed a pet may sit. |
 | `awayDistance` | `24` | Blocks from the bed you must be for it to count as away. |
@@ -1418,13 +1521,12 @@ Passive: your pets sitting near a bed you placed heal a little every few seconds
 
 Third slot. No cooldown.
 
-Passive: while you carry a Chalk Wand with a drawn circle (a Master Builder guide only you see) in your off hand or hotbar, your standing pets near the circle go back inside it and attack any hostile mob that steps in. A circle wider than the stat line allows does nothing.
+Tie a pet to a fence post and it guards a chalk-ringed yard around it, going after hostiles that cross the line.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `diameterByLevel` | `6, 10, 16` | Widest circle that holds pets at levels 1, 2 and 3, in blocks across. |
-| `strayReach` | `12` | How far outside the circle a stray pet is still brought back, in blocks. |
+| `diameterByLevel` | `12, 20, 32` | Width of the yard a tied pet guards at levels 1, 2 and 3, in blocks across. |
 
 ## TragOul {#tragoul .pt-4 .pt-md-0}
 
@@ -1446,7 +1548,7 @@ Passive: blocks you placed recently carry thorns. Once a second, every hostile m
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowMillisByLevel` | `30000, 45000, 60000` | How long a placed block carries thorns at levels 1, 2 and 3, in milliseconds. |
+| `windowMillisByLevel` | `60000, 120000, 180000` | How long a placed block carries thorns at levels 1, 2 and 3, in milliseconds. |
 | `damageByLevel` | `1, 1.5, 2` | Damage a second to a touching hostile at levels 1, 2 and 3. |
 | `healShareByLevel` | `0.25, 0.4, 0.5` | Share of the damage you heal at levels 1, 2 and 3. |
 | `maxBlocksChecked` | `48` | Most of your newest blocks checked each second. |
@@ -1458,17 +1560,17 @@ Passive: blocks you placed recently carry thorns. Once a second, every hostile m
 <video aria-label="Third-person demonstration of Marrow Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/2-marrow-masonry.0d5bcef1c5d2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Magic Foundation](/adapt/12-skill-architect#magic-foundation-architect-foundation).
 
-Passive: while you sneak in midair with nothing under you, as when Skyhook's temporary floor (glass that forms under you while you sneak) has run out, bone blocks form under your feet instead. Every few bone blocks cost half a heart, and it stops when your health drops to a set number of hearts or after `blocksPerWindow` blocks within `windowMillis`. The bone blocks stay.
+When Magic Foundation runs out of glass, build a crossing from bone blocks. Stored blood pays before spare health. The block allowance recovers every 90 seconds.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksPerHealthByLevel` | `4, 6, 8` | Bone blocks laid for each point of health at levels 1, 2 and 3. |
+| `blocksPerHealthByLevel` | `4, 8, 16` | Bone blocks laid for each point of stored blood or health at levels 1, 2 and 3. |
 | `stopHeartsByLevel` | `3, 2, 1` | Hearts left at which it stops at levels 1, 2 and 3. |
 | `blocksPerWindow` | `32` | Most bone blocks laid within one window. |
-| `windowMillis` | `300000` | Length of the bone block window, in milliseconds, counted from its first block. |
+| `windowMillis` | `90000` | Length of the bone block window, in milliseconds, counted from its first block. |
 
 ### Splintering Brick
 
@@ -1483,8 +1585,8 @@ Passive: when a block you throw with Brickbat (punch a mob with a block in hand 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `mobsByLevel` | `2, 3, 4` | Most nearby hostiles sharing the hit at levels 1, 2 and 3. |
-| `damageByLevel` | `1, 1.5, 2` | Damage added to each shared splinter at levels 1, 2 and 3. |
+| `mobsByLevel` | `3, 5, 7` | Most nearby hostiles sharing the hit at levels 1, 2 and 3. |
+| `damageByLevel` | `2, 3, 4` | Damage added to each shared splinter at levels 1, 2 and 3. |
 | `sharedRatio` | `0.3` | Share of the brick's own hit each splinter carries. |
 | `radius` | `4` | Blocks around the struck creature splinters reach. |
 

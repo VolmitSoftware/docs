@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Swords"
 description: "The abilities of every mutation Swords leads"
 published: true
-date: 2026-12-23T15:41:55.568Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,73 +19,72 @@ Swords leading Agility makes the **Fleet Duelist**. [Swap lead to Agility](/adap
 
 [← Previous](/adapt/mutation-abilities/stealth#unarmed "Iron-Fisted Shade") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#architect "Stonewrought Duelist")
 
-**Footwork**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Footwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/2-footwork.c6eb25551d9a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Footwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/2-footwork.998af2d5aa7d-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Passing Cut**
+### Passing Cut
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Passing Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/1-passing-cut.4f9c780d128f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Passing Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/1-passing-cut.55d0b4d958ea-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Slipped Blow**
+First slot. No cooldown.
+
+Air Dash with a sword in hand cuts every creature you pass with a full sword hit, carrying everything your blade does. The first dash each jump that lands a cut gives back one dash.
+
+How to use: Air Dash through enemies with a sword.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `damageMultiplierByLevel` | `0.8, 1, 1.2` | Share of a full sword hit each creature in the lane takes at levels 1, 2 and 3. |
+| `maxTargetsByLevel` | `3, 4, 6` | Most creatures one dash cuts at levels 1, 2 and 3. |
+| `laneWidth` | `1.6` | Width of the lane the dash cuts, in blocks. |
+| `sweepTicks` | `8` | Ticks after the dash starts that the lane keeps cutting. |
+| `refundsPerAirtime` | `1` | Dashes given back per airtime by a dash that cuts. |
+| `pushSpeed` | `0.2` | Speed each cut creature is pushed along the dash, in blocks per tick. |
+| `streakLength` | `3` | Length of the plain wind streak along the dash, in blocks. |
+| `cutPitch` | `1.3` | Pitch of the first cut's sweep sound. |
+| `cutPitchStep` | `0.1` | Pitch added for each further cut of one dash. |
+
+### Footwork
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Footwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/2-footwork.c6eb25551d9a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Footwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/2-footwork.998af2d5aa7d-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown.
+
+Sword hits while sprinting no longer stop your sprint or reset your built-up speed, and each one adds Armor-Up plating that holds while you keep running. At the top level the running hit throws the target twice as far.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `platingByLevel` | `2, 3, 4` | Armor-Up plating each sprinting sword hit adds at levels 1, 2 and 3, in armor points. |
+| `capBonusByLevel` | `2, 3, 4` | Armor points the plating may go above Armor-Up's own cap at levels 1, 2 and 3. |
+| `knockbackLevel` | `3` | Lowest level at which a sprinting hit throws the target farther. |
+| `knockbackMultiplier` | `2` | Horizontal knockback multiplier of a sprinting hit from that level. |
+| `holdRunMillis` | `500` | Milliseconds Slipstream and Wind Up keep their run bonus through the sprint stop a hit causes. |
+| `drainHoldMillis` | `400` | Milliseconds plating stops draining after each sprinting hit or step. |
+
+### Slipped Blow
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Slipped Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/3-slipped-blow.287c43772649-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Slipped Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/3-slipped-blow.28b250789f97-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Sky Duel
+Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Sky Duel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/1-sky-duel.049428913117-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Slide, dash, wall jump or kip-up just before a melee blow lands and it misses you. Your next sword hit on that attacker within 2 seconds is a critical hit with extra damage.
 
-First slot. No cooldown.
-
-Passive: a sword hit while you are in the air stops your fall for a moment, a few times before you land. A sword kill in the air refills your Skyrunner charges (your mid-air jumps and dashes), so a fight can stay off the ground.
+How to use: Move just before the hit.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hoverTicksByLevel` | `4, 6, 8` | Ticks one hit holds you in the air at levels 1, 2 and 3. |
-| `hoversByLevel` | `2, 3, 4` | Hovers per airtime at levels 1, 2 and 3. |
-
-### Rising Lunge
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Rising Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/2-rising-lunge.bdfc7abec931-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. Cooldown: 14 s, 11 s, 8 s at levels 1, 2 and 3.
-
-Passive: a Lunge Strike (a sword hit while sprinting, which pushes you forward) landed while you are in the air lifts both you and the target a few blocks up, ready for a follow-up hit. It works only while you have Skyrunner.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `14000, 11000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `liftBlocksByLevel` | `2, 3, 4` | Blocks you and the target rise at levels 1, 2 and 3. |
-
-### Focused Plating
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Focused Plating" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/3-focused-plating.5c4bc2dab92e-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: while you fight with a sword in a Duelist's Verdict duel (exactly one hostile mob or player near you), the Armor-Up armor you built by sprinting stops draining, up to a cap, until the duel ends.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `maxArmorByLevel` | `2, 3, 4` | Most Armor-Up armor held through a duel, at levels 1, 2 and 3. |
-| `checkTicks` | `10` | Ticks between checks that top the held armor up and see whether the duel ended. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillisByLevel` | `350, 400, 450` | Milliseconds before the blow lands a move still dodges it, at levels 1, 2 and 3. |
+| `critBonusByLevel` | `0.3, 0.45, 0.6` | Extra damage of the critical answer at levels 1, 2 and 3, as a share of the hit. |
+| `critWindowMillis` | `2000` | Milliseconds after the dodge the critical answer waits for your sword hit. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
@@ -93,97 +92,97 @@ Swords leading Architect makes the **Stonewrought Duelist**. [Swap lead to Archi
 
 [← Previous](/adapt/mutation-abilities/swords#agility "Fleet Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#axes "Cleaving Duelist")
 
-**Load-Bearing**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Load-Bearing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-load-bearing.45b8b5cf18fa-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Load-Bearing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-load-bearing.4ef60d1f67ee-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Orrery**
+### Orrery
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Orrery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-orrery.886073115abd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Orrery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-orrery.030e4078352b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Bulwark**
+First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
+
+Your crimson slash sends your building blocks spinning around you. They hit and push back creatures that come close and stop arrows, then return to your pack.
+
+How to use: Release Crimson Cyclone while carrying building blocks.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `20000, 16000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `minBlocks` | `4` | Fewest plain building blocks you must carry for the ring to form. |
+| `blocksByLevel` | `4, 6, 8` | Blocks lifted into the ring at levels 1, 2 and 3. |
+| `durationTicksByLevel` | `100, 120, 160` | Ticks the ring orbits at levels 1, 2 and 3. |
+| `radius` | `2.5` | Distance of the ring from you in blocks. |
+| `chestHeight` | `1.2` | Height of the ring above your feet in blocks. |
+| `ticksPerTurn` | `20` | Ticks for one full turn of the ring. |
+| `stoneScale` | `1` | Size of each ring block, where 1 is a full block. |
+| `heftDamagePerPoint` | `1.5` | Damage per point of the block's heft, Brickbat's top-level rate. |
+| `heftDamageMin` | `0.5` | Least heft damage one ring block deals. |
+| `heftDamageMax` | `12` | Most heft damage one ring block deals. |
+| `bonusDamageByLevel` | `2, 3, 4` | Damage added to each ring hit at levels 1, 2 and 3. |
+| `playerShare` | `0.5` | Share of damage and knockback a player you may fight takes. |
+| `knockbackSpeed` | `0.4` | Outward speed of the knockback, about one block. |
+| `knockbackLift` | `0.1` | Upward speed added with the knockback. |
+| `perTargetTicks` | `20` | Ticks before the ring can hit the same creature again. |
+| `maxTargets` | `12` | Most creatures checked against the ring each tick. |
+| `shotLookahead` | `4` | Blocks beyond the ring a shot is looked for each tick. |
+| `shotBandPad` | `0.25` | Blocks above and below the band a shot still counts as crossing it. |
+| `dropSpeed` | `0.1` | Downward speed of a stopped arrow or trident. |
+| `crumbleShare` | `0.25` | Share of the ring's blocks that crumble when it ends, rounded down. |
+| `viewReach` | `48` | Blocks from you other players see the ring. |
+| `revealEveryTicks` | `10` | Ticks between checks for players who came into view of the ring. |
+| `particleEveryTicks` | `2` | Ticks between particle marks of each ring block where the server shows no display entities. |
+
+### Load-Bearing
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Load-Bearing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-load-bearing.45b8b5cf18fa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Load-Bearing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-load-bearing.4ef60d1f67ee-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown.
+
+While you hold a sword, a heavy hit crumbles one building block from your inventory and loses part of its damage. A soaked hit does not break your Tempest Flow.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `minDamage` | `3` | Least damage after armor a hit must deal to be soaked. |
+| `reductionByLevel` | `0.3, 0.4, 0.5` | Share of a creature's hit removed at levels 1, 2 and 3. |
+| `playerFactor` | `0.5` | Share of the cut that applies when a player hits you. |
+| `intervalMillisByLevel` | `2000, 1500, 1000` | Milliseconds between soaks against creatures at levels 1, 2 and 3. |
+| `playerIntervalMillis` | `3000` | Milliseconds between soaks against players. |
+| `flowGraceMillis` | `50` | Milliseconds after a soak in which damage does not break Tempest Flow, about one tick. |
+| `chestHeight` | `1.1` | Height above your feet of the crumble effect. |
+| `keptBlocks` | `"minecraft:diamond_block", "minecraft:emerald_block", "minecraft:gold_block", "minecraft:iron_block", "minecraft:netherite_block", "minecraft:lapis_block", "minecraft:redstone_block", "minecraft:coal_block", "minecraft:copper_block", "minecraft:amethyst_block", "minecraft:ancient_debris", "minecraft:spawner", "minecraft:beacon", "minecraft:shulker_box", "minecraft:budding_amethyst", "minecraft:crying_obsidian", "minecraft:respawn_anchor"` | Block ids never spent. |
+| `keptSuffixes` | `"_ore", "_shulker_box", "raw_iron_block", "raw_gold_block", "raw_copper_block"` | Block id endings never spent, such as ores and raw ore blocks. |
+
+### Bulwark
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark.6779bde75266-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark.d47b2c522a1e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Clearing Cut
+Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Clearing Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-clearing-cut.c8d167d722ba-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+In a fight, a block you place from your off hand grows into a wall from the same stack.
 
-First slot. Cooldown: 1 s, 0.75 s, 0.5 s at levels 1, 2 and 3.
-
-Passive: each Machete swing (left-click with a sword, which cuts plants in front of you) also removes blocks you placed recently within its reach and puts them back in your inventory. Containers such as chests are left alone.
+How to use: Sword in hand, place a block from your off hand during a fight.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `1000, 750, 500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `placementsByLevel` | `8, 16, 24` | Most placements one swing cuts at levels 1, 2 and 3. |
-| `freshMillis` | `120000` | How long a placement counts as recent, in milliseconds. |
-| `maxTracked` | `256` | Most recent placements remembered per player. |
-
-### Brick Parry
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Brick Parry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-brick-parry.82321840c5d8-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3.
-
-Place a block between you and a mob or player in the moment before its melee hit lands to cancel the hit. Your Riposte Window also arms as if you had blocked with a shield, so your next sword hit deals bonus damage.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `8000, 6000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowMillisByLevel` | `300, 400, 500` | Milliseconds before a swing lands in which the placement counts, at levels 1, 2 and 3. |
-
-### Stonecutter Hone
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Stonecutter Hone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-stonecutter-hone.3f67fa7a8539-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Sneak and right-click the air with a sword while you carry a stonecutter to do Whetstone Ritual (a sharpening that adds melee damage for a while) without a grindstone. It costs one more experience level than the ritual, and from level 2 the sharpening lasts longer.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `longerByLevel` | `0, 0.25, 0.5` | How much longer a stonecutter sharpening lasts than the ritual's own at levels 1, 2 and 3. |
-| `xpLevelCost` | `2` | Experience levels the ritual costs; Whetstone Ritual's default cost. |
-| `extraXpLevels` | `1` | Experience levels a stonecutter sharpening costs on top of the ritual's. |
-| `durabilityCost` | `15` | Sword durability one sharpening costs; Whetstone Ritual's default cost. |
-| `ritualCooldownMillis` | `60000` | Time before the next sharpening of any kind, in milliseconds; Whetstone Ritual's default delay. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `widthByLevel` | `3, 3, 5` | Wall width in blocks at levels 1, 2 and 3. |
+| `heightByLevel` | `2, 3, 3` | Wall height in blocks at levels 1, 2 and 3. |
+| `maxBlocks` | `15` | Most blocks one wall holds, the placed block included. |
+| `combatWindowMillis` | `8000` | Milliseconds after a hit you dealt or took in which a placement still grows a wall. |
+| `eraseWindowMillis` | `120000` | Milliseconds Mason's Eraser can take a wall block back. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
 Swords leading Axes makes the **Cleaving Duelist**. [Swap lead to Axes](/adapt/mutation-abilities/axes#swords)
 
 [← Previous](/adapt/mutation-abilities/swords#architect "Stonewrought Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#blocking "Shielded Duelist")
-
-**Flying Edge**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Flying Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/2-flying-edge.b1f6276a52d8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Flying Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/2-flying-edge.d9a2e30a14a4-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Barkblood**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Barkblood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood.dda45274d769-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Barkblood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood.a3e894e604a4-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Guardbreaker
 
@@ -192,58 +191,68 @@ Swords leading Axes makes the **Cleaving Duelist**. [Swap lead to Axes](/adapt/m
 <video aria-label="Third-person demonstration of Guardbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/1-guardbreaker.a610cc9844f9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 16 s, 12 s, 10 s at levels 1, 2 and 3.
+First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3. Requires [Lunge Strike](/adapt/30-skill-swords#lunge-strike-sword-lunge-strike).
 
-Passive: a Lunge Strike (a sword hit while sprinting, which pushes you forward) on a target raising a shield arms your Riposte Window, so your next sword hit deals bonus damage. Against a player it also disables the shield for a few seconds, as an axe does.
+A sprinting Lunge Strike hit lands like an axe. A raised shield is disabled, the target's armor splits at full Sundering shred for 6 seconds, a mob staggers under Slowness III for 1 second, and your Riposte Window opens for 2 seconds.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `16000, 12000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `disableMillisByLevel` | `3000, 4000, 5000` | How long a split shield stays disabled at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shieldDisableMillisByLevel` | `4000, 5000, 6000` | How long a split shield stays disabled at levels 1, 2 and 3, in milliseconds. |
+| `shredStacks` | `5` | Shred stacks the hit asks for; Sundering Cleave caps it at its own level's most. |
+| `shredTicks` | `120` | How long the shred lasts, in ticks. |
+| `staggerTicks` | `20` | How long a staggered mob is slowed, in ticks. |
+| `staggerAmplifier` | `2` | Slowness amplifier of the stagger; 2 is Slowness III. |
+| `riposteMillis` | `2000` | How long the Riposte Window stays armed after the hit, in milliseconds. |
 
-### Jungle Path
+### Flying Edge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Jungle Path" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/2-jungle-path.c69bc361e953-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Flying Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/2-flying-edge.b1f6276a52d8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Flying Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/2-flying-edge.d9a2e30a14a4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
+Second slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3.
 
-Passive: each Machete swing (left-click with a sword, which cuts plants in front of you) also cuts through the leaves connected to the ones it reaches, and their drops go straight into your inventory.
+Throw your sword like an axe. It spins out, cuts the first creature in its path with your sword's full damage and every sword effect, adds a Sundering shred stack, and returns to your hand. A raised shield stops it.
+
+How to use: Sneak and left-click air at a creature out of reach.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `1500, 1250, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `leavesByLevel` | `8, 16, 24` | Most leaves one swing cuts at levels 1, 2 and 3. |
-| `reach` | `8` | Farthest a chained leaf may be from you, in blocks. |
+| `cooldownMillisByLevel` | `3000, 2500, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `minRange` | `5` | Nearest the aimed creature may be, in blocks; closer ones are a normal swing. |
+| `rangeByLevel` | `16, 20, 24` | Farthest the aimed creature may be at levels 1, 2 and 3, in blocks. |
+| `multiplierByLevel` | `1.1, 1.3, 1.5` | Share of your sword's attack damage with enchantments the throw deals at levels 1, 2 and 3. |
+| `durabilityCost` | `2` | Sword durability one throw costs. |
+| `shredStacks` | `1` | Sundering shred stacks a hit adds. |
+| `flightSpeed` | `2` | Speed of the flying blade, in blocks per tick. |
+| `raySize` | `0.3` | Width of the aim ray, in blocks. |
+| `trailPoints` | `12` | Points of the plain steel trail along the throw. |
 
-### Hewn Guard
+### Barkblood
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hewn Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-hewn-guard.f81a4c14e60b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Barkblood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood.dda45274d769-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Barkblood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood.a3e894e604a4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: each kill with a sword hit adds a stack of Bark Hide (two hearts of absorption per stack, which you normally build by breaking logs with an axe), up to a cap. The stacks fade a while after the last one.
+Each sword kill grows a layer of bark: absorption hearts added on top of Crescent Guard. Bark Hide's log stacks count toward the cap, and every layer falls away together after your last kill.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `maxStacksByLevel` | `2, 3, 4` | Most Bark Hide stacks sword kills build, at levels 1, 2 and 3; Bark Hide's own cap still holds. |
+| `heartsPerStack` | `2` | Hearts of absorption each kill adds. |
+| `maxStacksByLevel` | `2, 3, 4` | Most layers at levels 1, 2 and 3, counting Bark Hide's own log stacks. |
+| `holdMillis` | `10000` | How long the layers hold after your last kill, in milliseconds. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
 Swords leading Blocking makes the **Shielded Duelist**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#swords)
 
 [← Previous](/adapt/mutation-abilities/swords#axes "Cleaving Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#brewing "Distilled Duelist")
-
-**Pent Cut**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Pent Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/3-pent-cut.a47d45713488-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pent Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/3-pent-cut.6a8ab13e6f3c-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Deflecting Edge
 
@@ -273,54 +282,46 @@ Swing a sword (left-click) as an arrow flies at you to send it back at whoever s
 <video aria-label="Third-person demonstration of Riposte Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/2-riposte-bash.4cc514a466c5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Riposte Window](/adapt/30-skill-swords#riposte-window-sword-riposte-window).
 
-Passive: your riposte (the next sword hit after a hit lands on your raised shield, which Riposte Window makes stronger) also knocks back the other mobs around you and slows them for a moment. Players and your pets are never pushed.
+The sword hit that spends your Riposte Window also strikes every other hostile creature around you for most of its damage and throws them back.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `2, 3, 4` | Blocks around you the shove reaches at levels 1, 2 and 3. |
-| `knockback` | `0.9` | Horizontal push of the shove. |
+| `splashByLevel` | `0.4, 0.6, 0.8` | Share of the riposte hit's final damage each other creature takes at levels 1, 2 and 3. |
+| `radiusByLevel` | `3, 4, 5` | Blocks around you the ring reaches at levels 1, 2 and 3. |
+| `playerSplashFactor` | `0.5` | Share of the splash a player takes when PvP allows the hit. |
+| `maxTargets` | `8` | Most creatures one riposte strikes besides its target. |
 | `upwardKnockback` | `0.3` | Upward push of the shove. |
-| `stunTicks` | `20` | Ticks of Slowness I on each shoved mob. |
-| `maxTargets` | `8` | Most mobs one shove throws back. |
+| `slowTicks` | `20` | Ticks of Slowness I on each creature struck. |
+| `fallbackKnockback` | `0.9` | Horizontal push used only when Bulwark Bash is not registered on the server. |
 
-### Crescent Mend
+### Pent Cut
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Crescent Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/3-crescent-mend.dd5a6db3aadf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pent Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/3-pent-cut.a47d45713488-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pent Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/3-pent-cut.6a8ab13e6f3c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: when your sword hit kills a mob or player while you hold a shield in your off hand, the shield regains some durability, and if an axe has disabled it, you can raise it again sooner.
+Each hit your shield blocks stores a blow. Your next sword hit spends every stored blow as extra damage, and becomes a critical hit once enough are stored.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `repairByLevel` | `5, 10, 15` | Shield durability repaired per kill at levels 1, 2 and 3. |
-| `cooldownCutMillisByLevel` | `1000, 2000, 3000` | Shield cooldown taken off per kill at levels 1, 2 and 3, in milliseconds. |
+| `maxBlowsByLevel` | `3, 4, 5` | Most blows stored at levels 1, 2 and 3. |
+| `damagePerBlowByLevel` | `2.5, 3, 3.5` | Extra damage each stored blow adds to the sword hit at levels 1, 2 and 3. |
+| `critAt` | `3` | Stored blows from which the unload hit is a critical. |
+| `critMultiplier` | `1.5` | Damage multiplier of the critical unload, as a vanilla critical hit. |
+| `keepMillis` | `6000` | How long blows are kept after the last block, in milliseconds. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
 Swords leading Brewing makes the **Distilled Duelist**. [Swap lead to Brewing](/adapt/mutation-abilities/brewing#swords)
 
 [← Previous](/adapt/mutation-abilities/swords#blocking "Shielded Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#chronos "Timeless Duelist")
-
-**Tonic Edge**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Tonic Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge.5cb86ce9acff-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tonic Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge.9edca9dcc9b0-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Splash Cut**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Splash Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/3-splash-cut.9c3384b20a8f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Splash Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/3-splash-cut.c8cf44b0c856-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Coated Edge
 
@@ -331,58 +332,66 @@ Swords leading Brewing makes the **Distilled Duelist**. [Swap lead to Brewing](/
 
 First slot. No cooldown.
 
-Hold a potion with a harmful effect, such as Poison or Weakness, in your off hand, and each sword hit gives the target that effect for a share of the potion's time. Every few hits use up one potion, leaving an empty bottle. Instant effects such as Harming do not carry over.
+Coat your sword with a harmful potion from your off hand. Each of your hits then lands its effects at full strength.
+
+How to use: Sneak and right-click with your sword while a harmful potion is in your off hand.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `durationShareByLevel` | `0.1, 0.15, 0.2` | Share of each effect's duration one hit lands at levels 1, 2 and 3. |
-| `hitsPerPotion` | `5` | Hits one potion coats before it is used up. |
-| `minimumTicks` | `20` | Shortest effect one coated hit lands, in ticks. |
+| `hitsByLevel` | `30, 45, 60` | Sword hits one coat lasts at levels 1, 2 and 3. |
+| `secondsByLevel` | `3, 4, 5` | Seconds each coated hit gives a creature the potion's effects at levels 1, 2 and 3. |
+| `perTargetMillis` | `2000` | Milliseconds before the same creature takes the coat again. |
+| `perPlayerEffectMillis` | `8000` | Milliseconds before the same player takes the same coated effect again. |
+| `playerDurationFactor` | `0.5` | Share of the application length a player gets. |
+| `playerExcluded` | `"blindness", "darkness", "nausea"` | Effects that never land on a player, by name. |
+| `instantDamage` | `6` | Base damage of an instant harming coat before its level doubles it. |
+| `instantMillis` | `3000` | Milliseconds between instant harming hits on one creature. |
 
-### Duelist's Draught
+### Tonic Edge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Duelist's Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-duelists-draught.407efa79171e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tonic Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge.5cb86ce9acff-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tonic Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge.9edca9dcc9b0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: when you fight with a sword in a Duelist's Verdict duel (exactly one hostile mob or player near you), the good potion effects on you stop running down until the duel ends, up to a time limit each duel.
+Each different beneficial effect on you that came from a potion adds sword damage, up to a cap. Each sword kill gives those effects time back.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdMillisByLevel` | `10000, 20000, 30000` | Most time potion effects are held in one duel, at levels 1, 2 and 3, in milliseconds. |
-| `checkTicks` | `20` | Ticks between the checks that give held effects their time back. |
+| `perEffectByLevel` | `0.06, 0.08, 0.1` | Sword damage each counted potion effect adds at levels 1, 2 and 3, as a share. |
+| `maxEffects` | `5` | Most different potion effects that add damage. |
+| `extendMillisByLevel` | `2000, 3000, 4000` | Time each sword kill adds to every counted effect at levels 1, 2 and 3, in milliseconds. |
 
-### Herb Cutter
+### Splash Cut
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Herb Cutter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/3-herb-cutter.c11ba2cc9503-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Splash Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/3-splash-cut.9c3384b20a8f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splash Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/3-splash-cut.c8cf44b0c856-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
+Third slot. No cooldown. Requires [Tempest Flow](/adapt/upgrades/swords#tempest-flow-upgraded-swords-tempest-flow).
 
-Passive: each Machete swing (left-click with a sword, which cuts plants in front of you) also cuts cobwebs, sugar cane and melon stems in its reach. Each one has a chance to add a spider eye, sugar or a glistering melon slice to your inventory.
+A Crimson Cyclone release shatters the first harmful splash or lingering potion on your hotbar over everything it cuts.
+
+How to use: Release Crimson Cyclone with a harmful splash or lingering potion on your hotbar.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `1500, 1250, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.05, 0.1, 0.15` | Chance per cut plant to turn up an ingredient at levels 1, 2 and 3. |
-| `maxPlantsPerSwing` | `8` | Most cobwebs, canes and stems one swing cuts. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusNoShelfByLevel` | `3.5, 4.5, 5.5` | Radius of the broken potion without Witch's Shelf at levels 1, 2 and 3, in blocks. |
+| `slashClockMillis` | `6000` | Length of Crimson Cyclone's slash clock, shown on the cooldown display, in milliseconds. |
+| `lingeringShare` | `0.25` | Share of a lingering potion's listed length its creatures get at once. |
+| `instantDamage` | `6` | Base damage of an instant harming potion before its level doubles it. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
 Swords leading Chronos makes the **Timeless Duelist**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#swords)
 
 [← Previous](/adapt/mutation-abilities/swords#brewing "Distilled Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#crafting "Forged Duelist")
-
-**Echoed Wounds**
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Echoed Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/2-echoed-wounds.a7d3c8ea860c-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Stolen Second
 
@@ -391,35 +400,46 @@ Swords leading Chronos makes the **Timeless Duelist**. [Swap lead to Chronos](/a
 <video aria-label="Third-person demonstration of Stolen Second" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/1-stolen-second.22b89a0d0957-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 6 s, 4.5 s, 3 s at levels 1, 2 and 3.
+First slot. Cooldown: 8 s, 7 s, 6 s at levels 1, 2 and 3, counted from when it ends. Requires [Time in a Bottle](/adapt/16-skill-chronos#time-in-a-bottle-chronos-time-bottle).
 
-Passive: a critical sword hit (one landed while falling) spends a little time from a chrono bottle you carry (Time Lord's bottle that fills with time), and your next sword swing within a few seconds is fully charged at once.
+A critical sword hit opens a stolen window. Every swing in it comes out fully charged and lands as a critical hit, each paid with bottled time.
+
+How to use: Land a critical hit with a charged chrono bottle on you.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `6000, 4500, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `spentSeconds` | `2` | Stored seconds one use takes from a chrono bottle. |
-| `attackSpeedSurge` | `9` | Attack speed added, as a multiple of your base, until your next sword hit. |
-| `surgeTicks` | `60` | Most ticks the swing surge waits for your next sword hit. |
+| `cooldownMillisByLevel` | `8000, 7000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillis` | `3000` | How long the stolen window stays open, in milliseconds. |
+| `minSpacingTicks` | `10` | Fewest ticks between two free swings. |
+| `bottleSecondsPerSwing` | `1` | Stored seconds one free swing takes from a chrono bottle. |
+| `critMultiplier` | `1.5` | Damage multiplier of a hit inside the window against creatures. |
+| `playerCritMultiplier` | `1.25` | Damage multiplier of a hit inside the window against players. |
+| `attackSpeedSurge` | `9` | Attack speed added, as a multiple of your base, for a free swing on clients without the Adapt mod. |
+| `surgeTicks` | `12` | Ticks the swing surge waits for the swing to land on clients without the Adapt mod. |
 
-### Rooting Hamstring
+### Echoed Wounds
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rooting Hamstring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/2-rooting-hamstring.694762e8b0aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Echoed Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/2-echoed-wounds.a7d3c8ea860c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Second Chance](/adapt/upgrades/chronos#second-chance-upgraded-chronos-second-chance).
 
-Passive: each Hamstring hit (a sword hit on a running target, which slows it) on the same target adds a stack, and stacks fade if a few seconds pass without another. At enough stacks the target is rooted (stopped in place) for a moment.
+When Second Chance rewinds you, every creature you cut with a sword during the rewound seconds takes that damage again.
+
+How to use: Rewind with Second Chance after a fight.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hitsByLevel` | `3, 3, 2` | Hamstring hits on one target that root it at levels 1, 2 and 3. |
-| `rootMillisByLevel` | `1000, 1500, 2000` | How long the root holds at levels 1, 2 and 3, in milliseconds. |
-| `stackMillis` | `6000` | How long one hamstring stack lasts without another, in milliseconds. |
-| `rootAmplifier` | `6` | Slowness amplifier of the root; 6 is Slowness VII. |
-| `maxTracked` | `128` | Most targets carrying stacks at once across all players. |
+| `windowMillisByLevel` | `4000, 5000, 6000` | How far back from the rewind the cuts count, at levels 1, 2 and 3, in milliseconds. |
+| `replayByLevel` | `0.4, 0.7, 1` | Share of the damage dealt that is replayed at levels 1, 2 and 3. |
+| `capPerTarget` | `40` | Most damage replayed on one creature. |
+| `playerFactor` | `0.5` | Multiplier applied to the replay against players. |
+| `playerCap` | `10` | Most damage replayed on one player before armor and Resistance. |
+| `replayDelayTicks` | `1` | Ticks after the rewind starts that the replay lands. |
+| `keepMillis` | `8000` | How long a cut is remembered, in milliseconds; keep it above the longest window. |
+| `maxCuts` | `256` | Most cuts remembered per player. |
 
 ### Read the Duel
 
@@ -428,16 +448,20 @@ Passive: each Hamstring hit (a sword hit on a running target, which slows it) on
 <video aria-label="Third-person demonstration of Read the Duel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/3-read-the-duel.66fe829f62e1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3. Requires [Deja Vu](/adapt/16-skill-chronos#deja-vu-chronos-deja-vu) and [Duelist's Focus](/adapt/30-skill-swords#duelists-focus-sword-duelists-focus).
 
-Passive: in a duel (exactly one hostile mob or player near you, with Duelist's Verdict), when that target hits you the same way as its last hit, such as another melee hit or another arrow, the hit deals less damage, and less again for each repeat in a row.
+In a duel, a blow from your foe that Deja Vu remembers can be read with bottled time. It misses you and your riposte opens. Players and bosses take a cut blow instead.
+
+How to use: Duel with a charged chrono bottle on you.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `memoryMillis` | `16000` | How long a foe's attack is remembered, in milliseconds; twice Deja Vu's own memory. |
-| `weakerPerRepeatByLevel` | `0.1, 0.15, 0.2` | How much weaker each repeat of the same attack is, at levels 1, 2 and 3. |
-| `maxRepeats` | `3` | Most repeats that add up; later repeats stay at this many. |
+| `cooldownMillisByLevel` | `4000, 3000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `bottleSecondsPerRead` | `3` | Stored seconds one read takes from a chrono bottle. |
+| `playerCutByLevel` | `0.25, 0.35, 0.45` | How much a read blow from a player is cut at levels 1, 2 and 3, as a share of its damage. |
+| `bossCut` | `0.5` | How much a read blow from a boss is cut, as a share of its damage. |
+| `riposteMillis` | `2000` | Milliseconds Riposte Window stays armed after a read, or the critical answer waits without it. |
+| `critMultiplier` | `1.5` | Damage multiplier of the critical answer when Riposte Window is not learned. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
@@ -458,7 +482,7 @@ Kill an armored mob with a sword for a chance to salvage one armor piece. You ge
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.15, 0.3, 0.5` | Chance a sword kill on an armored mob breaks a piece down, at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.35, 0.55, 0.8` | Chance a sword kill on an armored mob breaks a piece down, at levels 1, 2 and 3. |
 
 ### Weaver's Machete
 
@@ -473,7 +497,7 @@ Passive: each Machete swing (left-click with a sword, which cuts plants in front
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `1500, 1250, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `plantsPerItemByLevel` | `16, 12, 8` | Plants cut for one stick or string at levels 1, 2 and 3. |
+| `plantsPerItemByLevel` | `10, 7, 4` | Plants cut for one stick or string at levels 1, 2 and 3. |
 | `maxPlantsPerSwing` | `16` | Most plants one swing cuts. |
 
 ### Headsman's Due
@@ -482,14 +506,14 @@ Passive: each Machete swing (left-click with a sword, which cuts plants in front
 <video aria-label="First-person demonstration of Headsman's Due" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-crafting/3-headsmans-due.68f732de5feb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Executioner's Edge](/adapt/30-skill-swords#executioners-edge-sword-executioners-edge).
 
 Passive: when your sword kills a skeleton, zombie or creeper that was already at low health (Duelist's Verdict's finishing range), it may drop its head.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.05, 0.1, 0.15` | Chance an Executioner's Edge kill drops the head, at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.1, 0.2, 0.3` | Chance an Executioner's Edge kill drops the head, at levels 1, 2 and 3. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
 
@@ -497,49 +521,43 @@ Swords leading Discovery makes the **Wayfaring Duelist**. [Swap lead to Discover
 
 [← Previous](/adapt/mutation-abilities/swords#crafting "Forged Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#enchanting "Runic Duelist")
 
-**Learned Weakness**
+### Learned Weakness
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Learned Weakness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-learned-weakness.1bd3bde2a953-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Learned Weakness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-learned-weakness.0b79c781eb95-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Delver**
+First slot. No cooldown. Requires [Field Notes](/adapt/18-skill-discovery#field-notes-discovery-field-notes).
+
+Once you have killed enough of a species, every sword hit on it is a critical hit with no jump needed. From level 2 it also ignores part of their armor. Players are never a known species.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `knownKillsByLevel` | `20, 12, 6` | Counted kills of a species before it is known, at levels 1, 2 and 3. |
+| `critMultiplier` | `1.5` | Damage multiplier of a hit made critical here, as vanilla's 1.5. |
+| `armorIgnoreFromLevel` | `2` | First level at which hits on a known species ignore part of its armor. |
+| `armorIgnore` | `0.25` | Share of a known species' armor ignored from that level. |
+| `fightGapMillis` | `10000` | Milliseconds without a hit on the species after which its name shows again. |
+
+### Delver
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Delver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/2-delver.e16830e1922a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Storied Blade
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Storied Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-storied-blade.ea7cac233758-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: an Heirloom Edge sword (a sword you renamed at an anvil, which banks damage from its kills) remembers each kind of mob it has killed. The first kill of a new kind banks extra damage on it and, with Explorer's Luck, adds extra damage against that kind.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `multiplierByLevel` | `1.5, 2, 2.5` | Size of a new species' heirloom bank and Field Notes bonus, as a multiple of a normal one, at levels 1, 2 and 3. |
-| `fieldNotesBonus` | `0.15` | Field Notes damage bonus one normal kill banks against a species; new species add the multiple above it. |
-
-### Ruin Whetstone
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Ruin Whetstone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/2-ruin-whetstone.2cc72bfe6180-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Second slot. No cooldown.
 
-Passive: when you do Whetstone Ritual (sneak and right-click a grindstone with a sword to sharpen it for a while) at a grindstone inside a generated structure, such as a village or a ruin, the sharpening is one step stronger and lasts longer.
+Inside a generated structure with a sword in hand, your sword hits deal more damage and creatures hurt you less. Structures you build do not count.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `durationMillisByLevel` | `60000, 120000, 180000` | How long a ruin sharpening lasts at levels 1, 2 and 3, in milliseconds; never shorter than the ritual's own. |
+| `damageByLevel` | `0.2, 0.3, 0.4` | Sword damage added inside a structure at levels 1, 2 and 3, as a share. |
+| `guardByLevel` | `0.12, 0.18, 0.25` | Damage from creatures removed inside a structure at levels 1, 2 and 3, as a share. |
+| `checkTicks` | `20` | Ticks a structure check is reused before the lookup runs again for the same player. |
+| `revisitMillis` | `600000` | Milliseconds away from a structure before entering it again shows the entry cue. |
 
 ### Duel Notes
 
@@ -549,14 +567,18 @@ Passive: when you do Whetstone Ritual (sneak and right-click a grindstone with a
 
 Third slot. No cooldown.
 
-Passive: in a duel (exactly one hostile mob or player near you, with Duelist's Verdict), each sword hit on that target shows its remaining health. After a few hits in a row on it, your sword hits ignore part of its armor.
+A short chain of sword hits on one creature exposes it and others of its kind nearby. They glow for you through walls, show their health to you, and take more damage from everything you do. When one dies the exposure moves to another.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hitsByLevel` | `4, 3, 2` | Sword hits on the duel foe before its armor is pierced, at levels 1, 2 and 3. |
-| `pierceByLevel` | `0.1, 0.15, 0.2` | Share of the foe's armor ignored once pierced, at levels 1, 2 and 3. |
-| `resetMillis` | `5000` | Milliseconds without a hit after which the hit count starts over. |
+| `hitsByLevel` | `4, 3, 3` | Sword hits in a row on one creature that expose it, at levels 1, 2 and 3. |
+| `chainGapMillis` | `3000` | Milliseconds allowed between hits of the chain. |
+| `groupByLevel` | `4, 6, 8` | Others of the creature's species exposed with it, at levels 1, 2 and 3. |
+| `radiusByLevel` | `12, 16, 20` | Blocks around the struck creature searched for its kind, at levels 1, 2 and 3. |
+| `exposeMillisByLevel` | `8000, 10000, 12000` | How long the exposure lasts at levels 1, 2 and 3, in milliseconds. |
+| `bonusByLevel` | `0.2, 0.25, 0.3` | Extra damage exposed creatures take from you, your pets and your golems, at levels 1, 2 and 3, as a share. |
+| `playerBonusByLevel` | `0.1, 0.15, 0.2` | Extra damage an exposed player takes from you alone, at levels 1, 2 and 3, as a share. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
 
@@ -570,14 +592,14 @@ Swords leading Enchanting makes the **Runic Duelist**. [Swap lead to Enchanting]
 <video aria-label="First-person demonstration of Stolen Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/1-stolen-runes.30fc721cc77a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot.
 
 Passive: a sword hit on a mob or player wearing or holding enchanted gear takes one level from its highest enchantment for a few seconds and adds that level to your sword for the same time. Your sword holds one borrowed level at a time, and each target can be robbed again only after a while.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `loanMillisByLevel` | `6000, 8000, 10000` | How long the level stays stripped and lent at levels 1, 2 and 3, in milliseconds. |
+| `loanMillisByLevel` | `10000, 14000, 18000` | How long the level stays stripped and lent at levels 1, 2 and 3, in milliseconds. |
 | `targetCooldownMillisByLevel` | `12000, 10000, 8000` | Time before the same creature can be robbed again at levels 1, 2 and 3, in milliseconds. |
 
 ### Lapis Hone
@@ -586,7 +608,7 @@ Passive: a sword hit on a mob or player wearing or holding enchanted gear takes 
 <video aria-label="First-person demonstration of Lapis Hone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/2-lapis-hone.1b0e4313deb2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot.
 
 Hold lapis lazuli in your off hand while you do Whetstone Ritual (sneak and right-click a grindstone with a sword) to pay for the sharpening with lapis instead of experience levels. It still costs sword durability and shares the ritual's cooldown.
 
@@ -605,14 +627,14 @@ Hold lapis lazuli in your off hand while you do Whetstone Ritual (sneak and righ
 <video aria-label="Third-person demonstration of Flowing Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/3-flowing-script.db0a4a75a3b4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Tempest Flow](/adapt/upgrades/swords#tempest-flow-upgraded-swords-tempest-flow) and [Echo of Knowledge](/adapt/19-skill-enchanting#echo-of-knowledge-enchanting-echo-of-knowledge).
 
-Passive: when your Tempest Flow stacks (attack speed built by sword hits) lapse after your last hit and you took no damage meanwhile, they charge the enchanted book in your off hand. Each full charge raises one of the book's enchantments a level, up to the vanilla maximum.
+When a Blade Flow run ends without you being hit, its stacks pour into your enchanted sword as Echo of Knowledge charge.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chargePerStackByLevel` | `1, 2, 3` | Echo of Knowledge charge per flow stack, at levels 1, 2 and 3. |
+| `chargePerStackByLevel` | `2, 4, 6` | Echo of Knowledge charge per flow stack, at levels 1, 2 and 3. |
 | `chargeThreshold` | `120` | Charge needed to raise one enchantment a level; match Echo of Knowledge. |
 | `flowWindowMillis` | `4500` | Milliseconds a flow run lasts after the last hit; match Tempest Flow's window. |
 
@@ -635,7 +657,7 @@ Passive: each Machete swing (left-click with a sword, which cuts plants in front
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `1500, 1250, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `4, 8, 12` | Most soft blocks one swing digs at levels 1, 2 and 3. |
+| `blocksByLevel` | `6, 10, 16` | Most soft blocks one swing digs at levels 1, 2 and 3. |
 
 ### Graveside Kill
 
@@ -651,7 +673,7 @@ Passive: a sword kill on a mob standing on dirt, sand, gravel or similar soft gr
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.2, 0.35, 0.5` | Chance a sword kill on soft ground opens a grave, at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.5, 0.75, 1` | Chance a sword kill on soft ground opens a grave, at levels 1, 2 and 3. |
 | `graveMillis` | `30000` | How long a grave stays open for your shovel, in milliseconds. |
 
 ### Ground Riposte
@@ -671,7 +693,7 @@ Passive: your riposte (the next sword hit after a hit lands on your raised shiel
 | `throwBlocksByLevel` | `2, 3, 4` | About how many blocks the attacker is thrown at levels 1, 2 and 3. |
 | `speedPerBlock` | `0.35` | Push speed for each block of throw. |
 | `lift` | `0.35` | Upward lift of the throw. |
-| `slowMillisByLevel` | `1000, 2000, 3000` | How long the attacker is slowed at levels 1, 2 and 3, in milliseconds. |
+| `slowMillisByLevel` | `1800, 2600, 4000` | How long the attacker is slowed at levels 1, 2 and 3, in milliseconds. |
 | `slowAmplifier` | `1` | Slowness amplifier; 0 is Slowness I. |
 
 ## Golemancy {#golemancy .pt-4 .pt-md-0}
@@ -687,7 +709,7 @@ Swords leading Golemancy makes the **Clockwork Duelist**. [Swap lead to Golemanc
 <video aria-label="Third-person demonstration of Second Duel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/1-second-duel.d976b9ba9671-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Duelist's Focus](/adapt/30-skill-swords#duelists-focus-sword-duelists-focus).
 
 Passive: hostile mobs and players fighting one of your golems close to it do not count against Duelist's Verdict's duel (exactly one hostile mob or player near you), so your sword hits keep its bonus damage on the one left. At level 3 you also keep its damage reduction.
 
@@ -720,14 +742,14 @@ Passive: when your sword hit kills a mob or player, your nearest golem gets Abso
 <video aria-label="Third-person demonstration of Paired Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/3-paired-lunge.dab4776b3a79-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 Passive: when your Lunge Strike (a sword hit while sprinting, which pushes you forward) lands on a target that your golems near it are fighting, those golems strike it at the same moment with their full attack.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `golemRadiusByLevel` | `4, 6, 8` | Blocks from the target your golems can be at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `golemRadiusByLevel` | `8, 12, 16` | Blocks from the target your golems can be at levels 1, 2 and 3. |
 | `maxGolems` | `3` | Most golems that strike with one lunge. |
 | `fallbackAttack` | `7` | Attack damage for a golem with no attack attribute. |
 
@@ -750,7 +772,7 @@ Passive: each Machete swing (left-click with a sword, which cuts plants in front
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `1500, 1250, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `replantChanceByLevel` | `0.5, 0.75, 1` | Share of reaped crops planted again at levels 1, 2 and 3. |
+| `replantChanceByLevel` | `0.75, 0.9, 1` | Share of reaped crops planted again at levels 1, 2 and 3. |
 | `maxCropsPerSwing` | `16` | Most crops one swing reaps. |
 
 ### Flower Oil
@@ -778,11 +800,12 @@ Hold a wither rose, lily of the valley or oxeye daisy in your off hand during Wh
 
 Third slot. No cooldown.
 
-Passive: a sword kill on a mob standing on grass or farmland makes the crops around the body grow one stage.
+Sword kills on grass or farmland feed the surrounding crops. When no crops grow, store the pulse. Sneak and right-click a crop to spend it on the field.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `storedByLevel` | `3, 5, 8` | Growth pulses saved from wild kills away from crops at each rank. |
 | `radiusByLevel` | `3, 4, 5` | Radius around the body in which crops grow, in blocks, at levels 1, 2 and 3. |
 | `maxCrops` | `48` | Most crops one kill grows. |
 
@@ -799,7 +822,7 @@ Swords leading Hunter makes the **Feral Duelist**. [Swap lead to Hunter](/adapt/
 <video aria-label="Third-person demonstration of Bleeding Track" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/1-bleeding-track.66a59e52d02d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Bloody Blade](/adapt/30-skill-swords#bloody-blade-sword-bloody-blade).
 
 Passive: a sword hit on a mob that has Witherblade's Wither (your sword hits wither and bleed it) leaves a blood trail behind it that only you can see for a few seconds. While the trail lasts, your sword hits on that mob from behind deal more damage. Players never get a trail.
 
@@ -820,14 +843,14 @@ Passive: a sword hit on a mob that has Witherblade's Wither (your sword hits wit
 <video aria-label="Third-person demonstration of Trophy Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/2-trophy-edge.ed76e30d85c7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Predator Focus](/adapt/22-skill-hunter#predator-focus-hunter-predator-focus).
 
 Passive: a sword kill on a mob you hit several times in a row (big mobs count for more) rolls Stalker's Trail's trophy drops, such as extra leather, bones or a head, as a sneaking kill does, even when you are not sneaking. It needs Apex Predator.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stacksNeededByLevel` | `5, 4, 3` | Predator Focus stacks on the creature needed for the kill to count as clean, at levels 1, 2 and 3. |
+| `stacksNeededByLevel` | `4, 3, 2` | Predator Focus stacks on the creature needed for the kill to count as clean, at levels 1, 2 and 3. |
 | `decayMillis` | `3500` | Milliseconds after a hit before the focus on that creature lapses; match Apex Predator's decay. |
 | `bigGameStep` | `2` | Focus stacks a hit on a large or boss creature adds; match Apex Predator. |
 
@@ -860,16 +883,19 @@ Swords leading Kinetics makes the **Kinetic Duelist**. [Swap lead to Kinetics](/
 <video aria-label="Third-person demonstration of Plunging Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/1-plunging-cut.feab67623d26-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Tempest Flow](/adapt/upgrades/swords#tempest-flow-upgraded-swords-tempest-flow).
 
-Passive: when a sword hit releases Tempest Flow's slash (a critical hit at full stacks that also cuts the mobs around the target) after a fall, the hit deals extra damage for each block you fell, up to a cap.
+Run at a foe to put your speed into each sword hit. A falling Crimson Cyclone slash uses the stronger of your run and your drop.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `maxBonusByLevel` | `3, 5, 8` | Most extra damage from the fall at levels 1, 2 and 3. |
+| `maxBonusByLevel` | `3, 5, 8` | Most extra damage from speed or the fall at levels 1, 2 and 3. |
 | `damagePerBlock` | `1` | Extra damage per block fallen. |
 | `minFallBlocks` | `1.5` | Shortest fall in blocks that counts. |
+| `startSpeed` | `4.4` | Approach speed in blocks per second where the sword starts gaining damage. |
+| `topSpeed` | `8` | Approach speed in blocks per second giving the full bonus. |
+| `playerCap` | `3` | Maximum extra damage against another player. |
 
 ### Duelist's Space
 
@@ -878,14 +904,15 @@ Passive: when a sword hit releases Tempest Flow's slash (a critical hit at full 
 <video aria-label="Third-person demonstration of Duelist&#x27;s Space" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/2-duelists-space.f16944c84c83-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
+Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3. Requires [Duelist's Focus](/adapt/30-skill-swords#duelists-focus-sword-duelists-focus).
 
-Passive: in a duel (exactly one hostile mob or player near you, with Duelist's Verdict), when that target hits you from close up while you hold a sword, it is shoved back, and your next sword hit on it within a few seconds deals extra damage.
+Turn aside a close duel strike, shove your opponent away and land a stronger countercut. A rival player still deals half damage.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `spaceBlocks` | `2` | Blocks from you inside which the duel foe's strike shoves it back out. |
+| `playerDamageShare` | `0.5` | Share of a player duelist's damage that gets through a ready shove. |
 | `shoveForce` | `0.8` | Push given to the shoved foe. |
 | `bonusByLevel` | `0.2, 0.3, 0.4` | Extra damage of your next sword hit on the shoved foe, at levels 1, 2 and 3. |
 | `bonusWindowMillis` | `3000` | Milliseconds after the shove in which your next sword hit gets the bonus. |
@@ -897,9 +924,9 @@ Passive: in a duel (exactly one hostile mob or player near you, with Duelist's V
 <video aria-label="Third-person demonstration of Wind Cutter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/3-wind-cutter.8cd3cd794a17-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 8 s.
+Third slot. Cooldown: 8 s. Requires [Moon Jump](/adapt/23-skill-kinetics#moon-jump-kinetics-moon-jump).
 
-Swing a sword (left-click) at the top of a jump to throw a gust that pushes the mobs and players around you away and slightly up. It works only while you have Featherweight.
+Sprint and swing your sword to drive back and daze monsters ahead. Swing at the top of a Moon Jump to scatter them in every direction.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -908,6 +935,9 @@ Swing a sword (left-click) at the top of a jump to throw a gust that pushes the 
 | `speedPerBlock` | `0.3` | Push speed per block of push. |
 | `lift` | `0.3` | Upward speed of the push. |
 | `radius` | `4` | Blocks around you the gust reaches. |
+| `sweepReachByLevel` | `6, 8, 10` | Forward reach of a sprinting sword gust at each level. |
+| `minimumFacing` | `0.6` | Minimum facing cosine for a sprinting gust. |
+| `dazeTicksByLevel` | `20, 30, 40` | Ticks a running gust dazes struck monsters at each level. |
 | `apexSpeed` | `0.12` | Most vertical speed that still counts as the top of the jump. |
 | `maxPushed` | `12` | Most creatures one gust pushes. |
 
@@ -931,7 +961,7 @@ Passive: when a sword hit releases Tempest Flow's slash (a critical hit at full 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `burnMillisByLevel` | `1000, 2000, 3000` | How long the ground burns at levels 1, 2 and 3, in milliseconds. |
+| `burnMillisByLevel` | `2000, 3500, 5000` | How long the ground burns at levels 1, 2 and 3, in milliseconds. |
 | `maxCinders` | `12` | Most fire blocks one slash lights. |
 
 ### Blaze Heirloom
@@ -948,8 +978,8 @@ Passive: an Heirloom Edge sword (a sword you renamed at an anvil, which banks da
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blazeKillsByLevel` | `25, 20, 15` | Blaze kills an heirloom sword needs before it burns, at levels 1, 2 and 3. |
-| `igniteTicksByLevel` | `40, 60, 80` | How long a hit sets the target burning, in ticks, at levels 1, 2 and 3. |
+| `blazeKillsByLevel` | `12, 8, 5` | Blaze kills an heirloom sword needs before it burns, at levels 1, 2 and 3. |
+| `igniteTicksByLevel` | `60, 100, 140` | How long a hit sets the target burning, in ticks, at levels 1, 2 and 3. |
 
 ### Lava Lunge
 
@@ -958,13 +988,13 @@ Passive: an Heirloom Edge sword (a sword you renamed at an anvil, which banks da
 <video aria-label="Third-person demonstration of Lava Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/3-lava-lunge.209d4c8b30a4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 6.5 s, 4.5 s, 3 s at levels 1, 2 and 3. Requires [Lunge Strike](/adapt/30-skill-swords#lunge-strike-sword-lunge-strike).
 
-Passive: a Lunge Strike (a sword hit while sprinting, which pushes you forward) with a strip of lava just ahead of you launches you across it with a short Fire Resistance, and you land on the far side. The lava must be narrow enough, with ground to stand on beyond it.
+Swing a sword while sprinting toward open lava or use Lunge Strike to cross it. The stride checks the far bank and only corrects a short landing along the same path.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `6500, 4500, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `lavaBlocksByLevel` | `3, 4, 5` | Widest strip of lava the lunge crosses at levels 1, 2 and 3, in blocks. |
 | `strideSpeedPerBlock` | `0.22` | Forward speed per block of distance to the far bank. |
 | `maxStrideSpeed` | `1.6` | Most forward speed of the stride. |
@@ -979,36 +1009,27 @@ Swords leading Pickaxes makes the **Deep Duelist**. [Swap lead to Pickaxes](/ada
 
 [← Previous](/adapt/mutation-abilities/swords#nether "Infernal Duelist") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/swords#ranged "Far-Sighted Duelist")
 
-**Pickblade**
+### Pickblade
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pickblade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/1-pickblade.e07c3e7acb9d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pickblade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/1-pickblade.affc20ead5aa-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Shatter**
+First slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Shatter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/3-shatter.7d9ce3800439-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shatter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/3-shatter.a4764594d8a3-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+With a sword on your hotbar, your pickaxe hits creatures with the sword's damage and everything your Swords adaptations do. The pickaxe takes the wear, the sword takes none.
 
-### Stone Splitter
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Splitter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/1-stone-splitter.9ff8a3ccf604-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
-
-Sprint and left-click natural stone with a sword, with a pickaxe on your hotbar, to break a hole two blocks high in front of you and push forward through it. The pickaxe does the mining and loses the durability.
+How to use: Hit a creature with a pickaxe while a sword is on your hotbar.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `depthByLevel` | `1, 2, 3` | Blocks deep the hole goes at levels 1, 2 and 3. |
-| `durabilityPerBlock` | `1` | Pickaxe durability spent per block broken. |
-| `throughSurge` | `0.8` | Forward push through the hole. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `damageFactorByLevel` | `0.85, 0.95, 1` | Share of the sword's damage and damage enchantments the pickaxe hit deals at levels 1, 2 and 3. |
+| `swordDamageByTier` | `4, 4, 5, 5, 6, 7, 8` | Sword attack damage by material: wooden, golden, stone, copper, iron, diamond, netherite. |
+| `pickaxeDamageByTier` | `2, 2, 3, 3, 4, 5, 6` | Pickaxe attack damage by material, in the same order as the sword list. |
+| `unknownSwordDamage` | `6` | Attack damage of a sword that is not one of the listed materials. |
+| `unknownPickaxeDamage` | `4` | Attack damage of a pickaxe that is not one of the listed materials. |
 
 ### Deep Kill
 
@@ -1019,34 +1040,44 @@ Sprint and left-click natural stone with a sword, with a pickaxe on your hotbar,
 
 Second slot. No cooldown.
 
-Passive: a sword kill below sea level adds a stack, and every few stacks raise your Resistance by a level, up to your Eternal Pick level. The stacks fade a few seconds after your last kill, and it works only while you have Eternal Pick.
+Below sea level or with no sky above you, every sword or Pickblade hit adds a Stone Skin stack and every kill adds more, reaching Resistance II whatever your Stone Skin level. The stacks last 6 seconds and refresh on hits.
+
+How to use: Fight underground with a sword or Pickblade.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stacksPerKillByLevel` | `1, 2, 3` | Stone Skin stacks one kill adds, at levels 1, 2 and 3. |
-| `killsPerTier` | `4` | Stacks per resistance tier, as Stone Skin counts stone breaks. |
-| `stackDurationMillis` | `6000` | How long the stacks last without a new kill, in milliseconds. |
-| `effectDurationTicks` | `80` | How long each resistance refresh lasts, in ticks. |
-| `maxTier` | `4` | Highest resistance tier the stacks reach; your Stone Skin level caps it too. |
+| `hitStacks` | `1` | Stone Skin stacks one hit adds. |
+| `killStacksByLevel` | `3, 5, 7` | Stone Skin stacks one kill adds, at levels 1, 2 and 3. |
+| `tierCapByLevel` | `1, 2, 2` | Resistance tier these stacks reach whatever your Stone Skin level, at levels 1, 2 and 3. |
+| `stackLifeMillis` | `6000` | How long the stacks last without a new hit, in milliseconds. |
+| `killWindowMillis` | `2000` | How long after a counted hit a kill still counts as a sword kill, in milliseconds. |
 
-### Whetted Pick
+### Shatter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Whetted Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/3-whetted-pick.8bf154290383-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shatter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/3-shatter.7d9ce3800439-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shatter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/3-shatter.a4764594d8a3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Sneak and right-click a grindstone holding a pickaxe to do Whetstone Ritual on it: you break blocks faster for the ritual's usual time, more for each sharpness step the ritual gives. It costs pickaxe durability and experience levels and shares the ritual's cooldown.
+A critical sword or Pickblade hit stuns the creature for a moment and hits harder the more Efficiency your best hotbar pickaxe has. Natural stone or ore right behind it breaks too. Players are only slowed, bosses are not stunned, and each creature can be shattered once every 5 seconds.
+
+How to use: Land a critical hit with a sword in hand, or with a pickaxe while a sword is on your hotbar.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedPerStepByLevel` | `0.1, 0.15, 0.2` | Break speed added per sharpness step at levels 1, 2 and 3, as a share of your base speed. |
-| `xpLevelCost` | `2` | Experience levels one pickaxe sharpening costs; Whetstone Ritual's default cost. |
-| `durabilityCost` | `15` | Pickaxe durability one sharpening costs; Whetstone Ritual's default cost. |
-| `ritualCooldownMillis` | `60000` | Time before the next sharpening of any kind, in milliseconds; Whetstone Ritual's default delay. |
+| `bonusByLevel` | `0.4, 0.6, 0.8` | Extra damage of the critical hit at levels 1, 2 and 3, as a share. |
+| `perEfficiency` | `0.1` | Extra damage share per Efficiency level of your best hotbar pickaxe. |
+| `stunTicks` | `20` | Ticks a creature is stunned: held in place, unable to attack. |
+| `stunSlowAmplifier` | `4` | Slowness amplifier a stunned creature also carries, 4 being Slowness V. |
+| `playerSlowTicks` | `10` | Ticks of slowness a hit player takes; players are never stunned. |
+| `playerSlowAmplifier` | `2` | Slowness amplifier a hit player takes, 2 being Slowness III. |
+| `perTargetMillis` | `5000` | Milliseconds before the same creature can be shattered again. |
+| `wallReaches` | `0.6, 1, 1.5` | Blocks behind the creature, nearest first, searched for natural rock to break. |
+| `durabilityPerBlock` | `1` | Pickaxe durability spent per block broken. |
 
 ## Ranged {#ranged .pt-4 .pt-md-0}
 
@@ -1061,14 +1092,14 @@ Swords leading Ranged makes the **Far-Sighted Duelist**. [Swap lead to Ranged](/
 <video aria-label="Third-person demonstration of Marked Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/1-marked-cut.64f7d2791654-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+First slot. Cooldown: 9 s, 7 s, 5 s at levels 1, 2 and 3. Requires [Heartseeker](/adapt/26-skill-ranged#heartseeker-ranged-heartseeker).
 
 Passive: a sword hit makes the target your Trueflight lock (arrows you shoot curve to it) for a few seconds, so you can switch to a bow and fire without aiming at it while you draw. A lock you draw yourself still takes priority.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lockMillisByLevel` | `4000, 6000, 8000` | How long the sword lock lasts at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `9000, 7000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lockMillisByLevel` | `6000, 9000, 12000` | How long the sword lock lasts at levels 1, 2 and 3, in milliseconds. |
 
 ### Arrow Riposte
 
@@ -1084,7 +1115,7 @@ Passive: when your raised shield blocks a projectile, your next arrow that hits 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowMillisByLevel` | `2000, 3000, 4000` | How long the bow riposte stays armed at levels 1, 2 and 3, in milliseconds. |
+| `windowMillisByLevel` | `3000, 4500, 6000` | How long the bow riposte stays armed at levels 1, 2 and 3, in milliseconds. |
 
 ### Pulled Shafts
 
@@ -1093,14 +1124,14 @@ Passive: when your raised shield blocks a projectile, your next arrow that hits 
 <video aria-label="Third-person demonstration of Pulled Shafts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/3-pulled-shafts.e10ddb3e7243-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Executioner's Edge](/adapt/30-skill-swords#executioners-edge-sword-executioners-edge).
 
 Land a finishing blow with Duelist's Verdict to recover some of the arrows you recently shot into that target. Arrows from free shots, piercing arrows and arrows that another ability returned do not count.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `arrowsByLevel` | `1, 2, 3` | Most arrows one kill pulls back, at levels 1, 2 and 3. |
+| `arrowsByLevel` | `2, 4, 6` | Most arrows one kill pulls back, at levels 1, 2 and 3. |
 | `memoryMillis` | `60000` | How long an arrow you shot counts as stuck in a creature, in milliseconds. |
 
 ## Rift {#rift .pt-4 .pt-md-0}
@@ -1116,13 +1147,13 @@ Swords leading Rift makes the **Rifted Duelist**. [Swap lead to Rift](/adapt/mut
 <video aria-label="Third-person demonstration of Rift Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/1-rift-lunge.2d88f82072f9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+First slot. Cooldown: 8 s, 6 s, 4.5 s at levels 1, 2 and 3. Requires [Lunge Strike](/adapt/30-skill-swords#lunge-strike-sword-lunge-strike).
 
 Sprint and left-click the air with a sword at a mob or player a few blocks beyond your reach to teleport right next to it. The swing lands as a hit when you arrive.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 6000, 4500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `blinkBlocksByLevel` | `5, 6, 8` | Blocks past your reach the blink covers at levels 1, 2 and 3. |
 | `reach` | `3` | Your normal reach in blocks; only creatures beyond it pull the blink. |
 | `standOff` | `1.2` | Blocks short of the target you arrive. |
@@ -1134,14 +1165,14 @@ Sprint and left-click the air with a sword at a mob or player a few blocks beyon
 <video aria-label="Third-person demonstration of Killing Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/2-killing-step.9df467ef88b9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 10 s.
+Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3. Requires [Rift Blink](/adapt/27-skill-rift#rift-blink-rift-blink).
 
 Passive: a sword kill readies a free blink (no ender pearl) for a few seconds: press sneak in that time to teleport a short way in the direction you look. It works only while you have Phase Step.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 10000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `readyMillisByLevel` | `3000, 4000, 5000` | How long the free blink stays ready after a kill, in milliseconds, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `readyMillisByLevel` | `5000, 7500, 10000` | How long the free blink stays ready after a kill, in milliseconds, at levels 1, 2 and 3. |
 | `blinkDistance` | `8` | Farthest the free blink carries you, in blocks. |
 | `minDistance` | `2` | Shortest blink worth taking, in blocks. |
 
@@ -1152,13 +1183,13 @@ Passive: a sword kill readies a free blink (no ender pearl) for a few seconds: p
 <video aria-label="Third-person demonstration of Behind You" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/3-behind-you.9eab4cd3ec91-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 8 s.
+Third slot. Cooldown: 8 s, 6.5 s, 5 s at levels 1, 2 and 3.
 
 Passive: your riposte (the next sword hit after a hit lands on your raised shield, which Riposte Window makes stronger) teleports you a few blocks behind the target, facing it. Nothing happens when there is no safe ground there.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `8000, 8000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 6500, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `blocksBehindByLevel` | `2, 3, 4` | Blocks past the target you land at levels 1, 2 and 3. |
 
 ## Seaborne {#seaborne .pt-4 .pt-md-0}
@@ -1181,7 +1212,7 @@ Passive: when a sword hit releases Tempest Flow's slash (a critical hit at full 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `pullRadiusByLevel` | `3, 4, 6` | Blocks around you creatures are dragged in from at levels 1, 2 and 3. |
+| `pullRadiusByLevel` | `4, 6, 8` | Blocks around you creatures are dragged in from at levels 1, 2 and 3. |
 | `bleedScaleByLevel` | `1.25, 1.5, 2` | How much longer the slash bleed runs on wet targets at levels 1, 2 and 3, as a multiple. |
 | `slashBleedMillis` | `5000` | Length of Tempest Flow's slash bleed, in milliseconds; the extra bleed starts when it ends. |
 | `bleedPerPulse` | `0.6` | Damage of each extra bleed pulse. |
@@ -1196,14 +1227,14 @@ Passive: when a sword hit releases Tempest Flow's slash (a critical hit at full 
 <video aria-label="First-person demonstration of Kelp Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/2-kelp-machete.483da9bf006f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
+Second slot. Cooldown: 1.2 s, 0.9 s, 0.6 s at levels 1, 2 and 3.
 
 Passive: while you are in water, each Machete swing (left-click with a sword, which cuts plants in front of you) also cuts kelp and seagrass over a wider reach, and the kelp goes straight into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `1500, 1250, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachMultiplierByLevel` | `1.5, 2, 2.5` | Machete's reach times this underwater, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `1200, 900, 600` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachMultiplierByLevel` | `2, 2.5, 3` | Machete's reach times this underwater, at levels 1, 2 and 3. |
 | `maxPlantsPerSwing` | `24` | Most sea plants one swing cuts. |
 
 ### Brine Riposte
@@ -1213,13 +1244,14 @@ Passive: while you are in water, each Machete swing (left-click with a sword, wh
 <video aria-label="Third-person demonstration of Brine Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/3-brine-riposte.e3e5ced71146-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Riposte Window](/adapt/30-skill-swords#riposte-window-sword-riposte-window).
 
-Passive: your riposte (the next sword hit after a hit lands on your raised shield, which Riposte Window makes stronger) heals you a little while you are in water or rain.
+A riposte slows the attacking creature to a crawl. In water or rain it also restores health and refills your air.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `slowTicksByLevel` | `40, 60, 80` | Ticks a riposte drags a creature down at each rank. |
 | `healByLevel` | `1, 2, 3` | Health restored by a wet riposte at levels 1, 2 and 3; two points make one heart. |
 
 ## Stealth {#stealth .pt-4 .pt-md-0}
@@ -1273,15 +1305,16 @@ Passive: after your Hamstring slows a mob (a sword hit on a running target slows
 <video aria-label="Third-person demonstration of Blind Side" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/3-blind-side.6114f7d57392-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Executioner's Edge](/adapt/30-skill-swords#executioners-edge-sword-executioners-edge) and [Duelist's Verdict](/adapt/upgrades/swords#duelists-verdict-upgraded-swords-duelists-verdict).
 
-Passive: in a duel (exactly one hostile mob or player near you), Duelist's Verdict's extra damage against low-health targets starts at a higher share of health when the target cannot see you.
+In a one-on-one fight, a creature you first strike unseen stays blindsided for a few seconds: Executioner's Edge takes it at a higher share of its health.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `extraThresholdByLevel` | `0.1, 0.15, 0.2` | Share of max health added to the finishing threshold at levels 1, 2 and 3. |
 | `executionThreshold` | `0.3` | Executioner's Edge's own finishing threshold as a share of max health; keep it at Duelist's Verdict's value. |
+| `markMillis` | `8000` | Milliseconds a creature struck unseen stays blindsided. |
 
 ## Taming {#taming .pt-4 .pt-md-0}
 
@@ -1296,15 +1329,15 @@ Swords leading Taming makes the **Wild Duelist**. [Swap lead to Taming](/adapt/m
 <video aria-label="Third-person demonstration of Blood Scent" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/1-blood-scent.10904e0df480-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Bloody Blade](/adapt/30-skill-swords#bloody-blade-sword-bloody-blade).
 
 Passive: a sword hit on a target that has Witherblade's Wither (your sword hits wither it, bleed it and stop its healing) sends your pets near it to attack it. From level 2, their bites on it renew the Wither and the no-healing.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `petsByLevel` | `1, 2, 16` | Most pets sent at the bleeding target at levels 1, 2 and 3. |
-| `radiusByLevel` | `8, 10, 12` | Blocks around the bleeding target in which your pets answer, at levels 1, 2 and 3. |
+| `petsByLevel` | `2, 4, 16` | Most pets sent at the bleeding target at levels 1, 2 and 3. |
+| `radiusByLevel` | `12, 16, 20` | Blocks around the bleeding target in which your pets answer, at levels 1, 2 and 3. |
 | `refreshFromLevel` | `2` | Lowest level at which a sent pet's bite refreshes the bleed. |
 | `huntMillis` | `10000` | How long a sent pet's bites count toward the refresh, in milliseconds. |
 
@@ -1315,7 +1348,7 @@ Passive: a sword hit on a target that has Witherblade's Wither (your sword hits 
 <video aria-label="Third-person demonstration of Pack Duel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/2-pack-duel.a9aa902e419f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Duelist's Focus](/adapt/30-skill-swords#duelists-focus-sword-duelists-focus).
 
 Passive: hostile mobs and players busy fighting one of your pets near you do not count against Duelist's Verdict's duel (exactly one hostile mob or player near you). You keep its bonus damage and damage reduction against the one left for you.
 
@@ -1361,7 +1394,7 @@ Passive: a mob hit by your Tempest Flow slash (a critical hit at full stacks tha
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `servantMillisByLevel` | `8000, 14000, 20000` | How long a risen servant lasts at levels 1, 2 and 3, in milliseconds. |
+| `servantMillisByLevel` | `15000, 22500, 30000` | How long a risen servant lasts at levels 1, 2 and 3, in milliseconds. |
 | `servantsByLevel` | `1, 2, 2` | Servants this ability keeps up at once at levels 1, 2 and 3. |
 | `killWindowMillis` | `6000` | Time after the slash in which a cut creature's death raises it, in milliseconds; the slash bleed runs 5 s. |
 
@@ -1371,7 +1404,7 @@ Passive: a mob hit by your Tempest Flow slash (a critical hit at full stacks tha
 <video aria-label="First-person demonstration of Execution Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/2-execution-burst.3a57a9d02c8a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Executioner's Edge](/adapt/30-skill-swords#executioners-edge-sword-executioners-edge) and [Corpse Explosion](/adapt/32-skill-tragoul#corpse-explosion-tragoul-corpse-explosion).
 
 Passive: when your sword kills a target that was already at low health (Duelist's Verdict's finishing range), the body bursts a second time, dealing magic damage to the mobs and players around it on top of Plague Nova's blood nova. Your pets are spared.
 
@@ -1391,7 +1424,7 @@ Passive: when your sword kills a target that was already at low health (Duelist'
 <video aria-label="Third-person demonstration of Marrow Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/3-marrow-flow.d1ac34937252-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Marrow Armor](/adapt/32-skill-tragoul#marrow-armor-tragoul-marrow-armor).
 
 Passive: when Deathless spends a bone from your inventory to absorb part of a hit, you keep some of your Tempest Flow stacks (attack speed built by sword hits, which getting hurt normally ends), and all of them at level 3.
 
@@ -1422,7 +1455,7 @@ Passive: with your off hand empty, every few sword hits while you hold Tempest F
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `everyHitsByLevel` | `4, 3, 3` | Sword hits in Blade Flow per free punch, at levels 1, 2 and 3. |
+| `everyHitsByLevel` | `3, 3, 2` | Sword hits in Blade Flow per free punch, at levels 1, 2 and 3. |
 | `punchShareByLevel` | `0.5, 0.75, 1` | Share of a fist's damage the free punch adds, at levels 1, 2 and 3. |
 | `fistDamage` | `2` | Damage of a full fist punch. |
 | `maxSlownessAmplifier` | `1` | Highest Slowness amplifier the punch's pressure builds to; 0 is Slowness I. |
@@ -1435,14 +1468,16 @@ Passive: with your off hand empty, every few sword hits while you hold Tempest F
 <video aria-label="Third-person demonstration of Honed Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/2-honed-knuckles.092d2ad9ae50-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Requires [Iron Fists](/adapt/33-skill-unarmed#iron-fists-unarmed-iron-fists).
 
-Passive: while your Whetstone Ritual sharpening is running (sneak and right-click a grindstone with a sword), your Titan Fists punches, made with no tool in either hand, deal extra damage.
+Whetstone Ritual done with a bare hand hones your knuckles: Iron Fists hits harder for the ritual's time. A sharpened sword hones them too.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bonusByLevel` | `1, 2, 3` | Damage added to an Iron Fists hit at levels 1, 2 and 3. |
+| `bonusByLevel` | `2, 3, 4` | Damage added to an Iron Fists hit at levels 1, 2 and 3. |
+| `xpLevelCost` | `2` | Experience levels one bare-hand honing costs; Whetstone Ritual's default cost. |
+| `ritualCooldownMillis` | `60000` | Time before the next sharpening of any kind, in milliseconds; Whetstone Ritual's default delay. |
 
 ### Broken Blade
 
@@ -1451,15 +1486,15 @@ Passive: while your Whetstone Ritual sharpening is running (sneak and right-clic
 <video aria-label="Third-person demonstration of Broken Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/3-broken-blade.7234692e31f9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 6 s, 4.5 s, 3 s at levels 1, 2 and 3. Requires [Combo Chain](/adapt/33-skill-unarmed#combo-chain-unarmed-combo-chain).
 
-Passive: when your sword breaks, or you drop it, within a few seconds of giving or taking a hit, Unbroken Combo starts at once with several combo stacks (each one raises your unarmed damage and the target's Slowness).
+When you put your sword away or it breaks in a fight, your fists come up ready: Combo Chain starts with stacks on it.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `6000, 4500, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `stacksByLevel` | `2, 3, 4` | Combo Chain stacks you start with at levels 1, 2 and 3. |
-| `fightMillis` | `5000` | How long after your last hit given or taken you still count as fighting, in milliseconds. |
+| `fightMillis` | `5000` | How long after your last sword hit given, or hit taken with a sword out, you still count as fighting, in milliseconds. |
 | `comboWindowMillis` | `3000` | How long the head start shows on the combo timer, in milliseconds. |
 
 ## Fuel

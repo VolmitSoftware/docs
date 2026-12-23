@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Golemancy"
 description: "The abilities of every mutation Golemancy leads"
 published: true
-date: 2026-12-23T13:11:10.001Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,100 +19,106 @@ Golemancy leading Agility makes the **Fleet Artificer**. [Swap lead to Agility](
 
 [← Previous](/adapt/mutation-abilities/excavation#unarmed "Iron-Fisted Dredger") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#architect "Stonewrought Artificer")
 
-**Pounce Order**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Pounce Order" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/2-pounce-order.014a9b54db4b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pounce Order" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/2-pounce-order.ab1e6d77f1ef-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Living Ledge**
+### Living Ledge
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Living Ledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/1-living-ledge.9a77e9a54714-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Living Ledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/1-living-ledge.9b340d8a2254-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Feint Reply**
+First slot. Cooldown: 2 s.
+
+Hold Skyrunner's high jump beside an iron or copper golem and jump: it throws you far along your look and gives a spent dash charge and your wall latches back. Your golems also count as walls for your wall latch.
+
+How to use: Hold your high jump next to your golem and jump, or latch onto it in the air.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `2000, 2000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `12, 17, 22` | Blocks of flat reach of a throw at levels 1, 2 and 3. |
+| `heightByLevel` | `8, 11, 14` | Blocks of height of a throw straight up at levels 1, 2 and 3. |
+| `golemCooldownMillisByLevel` | `6000, 5000, 4000` | Time each golem waits between two throws at levels 1, 2 and 3, in milliseconds. |
+| `latchReleaseBonusByLevel` | `0.25, 0.4, 0.6` | Extra launch of a Wall Jump release off a golem at levels 1, 2 and 3. 0.25 is 25% harder. |
+| `throwReach` | `2` | Blocks from a golem within which a held Super Jump is thrown. |
+| `latchReach` | `1.2` | Blocks from a golem's side within which you latch onto it. |
+| `braceTicks` | `4` | Ticks the golem crouches before it throws. |
+| `braceRadius` | `2.5` | Blocks around the golem within which mobs are knocked back by its brace. |
+| `braceKnockback` | `3` | Blocks a braced mob is knocked away. |
+| `knockbackSpeedPerBlock` | `0.16` | Sideways speed per block of knockback, in blocks per tick. |
+| `braceLift` | `0.35` | Upward speed of a braced mob. |
+| `windChargePush` | `1.22` | Speed a wind charge's burst gives a player, in blocks per tick. |
+| `launchCapShare` | `1.6` | Most launch speed as a share of a wind charge's push. |
+| `throwAngleDegrees` | `25` | Degrees above level a forward throw leaves at. |
+| `upPitchDegrees` | `60` | Degrees above level you must look to be thrown straight up. |
+| `maxCarryTicks` | `12` | Most ticks a throw holds its forward speed against air drag to reach its full distance. |
+| `fallMarginBlocks` | `4` | Blocks of fall above the throw's apex the landing still waives. |
+| `waiverMillis` | `10000` | Longest a throw's landing waiver lasts, in milliseconds. |
+| `settleMillis` | `250` | Time after a throw before touching ground ends the waiver, in milliseconds. |
+
+### Pounce Order
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Pounce Order" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/2-pounce-order.014a9b54db4b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pounce Order" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/2-pounce-order.ab1e6d77f1ef-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot.
+
+Skyrunner air dash at a hostile creature and your golems pounce on it with you. Their landing hit is much stronger and slows the mobs around it.
+
+How to use: Air dash while looking at a hostile creature.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lookRangeByLevel` | `16, 20, 24` | Blocks along your look a dash finds its creature within, at levels 1, 2 and 3. |
+| `landingBonusByLevel` | `0.5, 0.75, 1` | Extra damage of a golem's landing over its punch at levels 1, 2 and 3. 0.5 is 50% more. |
+| `slowMillisByLevel` | `1000, 1500, 2000` | How long the mobs beside a landing are slowed at levels 1, 2 and 3, in milliseconds. |
+| `golemCooldownMillisByLevel` | `12000, 10000, 8000` | Time each golem waits between two pounces at levels 1, 2 and 3, in milliseconds. |
+| `golemRadius` | `24` | Blocks from you within which your golems answer the dash. |
+| `splashRadius` | `2.5` | Blocks around a landing within which mobs take the splash and the slow. |
+| `splashShare` | `0.5` | Share of the landing hit the mobs beside it take. |
+| `slowAmplifier` | `1` | Slowness amplifier of the splash; 1 is Slowness II. |
+| `sicHoldMillis` | `10000` | How long the creature stays the golems' target, in milliseconds. |
+| `crouchTicks` | `2` | Ticks a golem crouches before it leaps. |
+| `apex` | `2.5` | Blocks above the higher end a golem's leap peaks at. |
+| `landShortBlocks` | `0.8` | Blocks short of the creature, on the golem's side, a leap aims to land. |
+| `hitReach` | `3` | Blocks from the creature within which a landed golem still strikes it. |
+| `unarmedAttack` | `4` | Attack of a golem body with no attack of its own. |
+| `snowballBurst` | `3` | Snowballs a frost golem throws point blank as it lands. |
+| `snowballGapTicks` | `2` | Ticks between a frost golem's landing snowballs. |
+
+### Feint Reply
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Feint Reply" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/3-feint-reply.12a9b4af3a53-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Feint Reply" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/3-feint-reply.1ec0181ab7e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Running Frames
+Third slot.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Running Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/1-running-frames.7f1008583ab8-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+When Untouchable sidesteps a shot or its Kip-Up throws you out of a hit, your nearest golem charges the attacker and its next hit lands much harder.
 
-First slot. No cooldown.
-
-Passive: while you sprint, your golems in Follow mode get a share of your speed boost and hop over fences, walls and one-block steps to keep up. From level 2, frost golems leave a trail of snow where they run.
+This ability is passive.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedShareByLevel` | `0.7, 0.85, 1` | Share of your sprint speed bonus following golems get at levels 1, 2 and 3. |
-| `snowTrailLevel` | `2` | Level from which frost golems lay a snow trail while they run with you. |
-| `followRadius` | `24` | Blocks from you within which following golems run with you. |
-| `hop` | `0.5` | Upward speed of a golem's hop over a fence or wall. |
-
-### Sidestep Frames
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Sidestep Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/2-sidestep-frames.d7a2c0053ff2-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: your golems in Follow mode and your Guardian golems (golems bound with a Guardian Core) have a chance to dodge a projectile. The shot does no damage, and the golem slides aside and turns to face the shooter.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `dodgeChanceByLevel` | `0.15, 0.25, 0.35` | Chance a golem slips a shot at levels 1, 2 and 3. 0.15 is 15%. |
-| `golemCooldownMillisByLevel` | `3000, 2000, 1000` | Time each golem waits between two dodges at levels 1, 2 and 3, in milliseconds. |
-| `nudge` | `0.35` | Sideways speed of the dodge. |
-
-### Climbing Frames
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Climbing Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-agility/3-climbing-frames.9762f2b29902-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: your golems climb ladders, vines, scaffolding and other climbable blocks on their way somewhere, and they take no damage from short falls. Longer falls hurt them less.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `safeDropByLevel` | `3, 6, 10` | Blocks of fall a golem takes no harm from at levels 1, 2 and 3; longer falls hurt that much less. |
-| `climbShareByLevel` | `0.6, 0.8, 1` | Share of the climbing speed golems climb at, at levels 1, 2 and 3. |
-| `climbSpeed` | `0.2` | Upward speed of a full speed climb, about Ladder Slide's. |
-| `vanillaSafeDrop` | `3` | Blocks of fall that never hurt, on top of the safe drop. |
-| `radius` | `48` | Blocks from you within which your golems get climbing help. |
+| `radiusByLevel` | `16, 20, 24` | Blocks from you within which a golem answers at levels 1, 2 and 3. |
+| `bonusByLevel` | `0.6, 0.8, 1` | Extra damage of the golem's next hit on the attacker at levels 1, 2 and 3. 0.6 is 60% more. |
+| `golemCooldownMillis` | `4000` | Time each golem waits between two answers, in milliseconds. |
+| `windowMillis` | `5000` | Time the golem's harder hit waits for, in milliseconds. |
+| `speedTicks` | `60` | Ticks of Speed the answering golem gets. |
+| `speedAmplifier` | `1` | Speed amplifier of the answering golem; 1 is Speed II. |
+| `knockbackBlocks` | `3` | Blocks the harder hit knocks the attacker away from you. |
+| `knockbackSpeedPerBlock` | `0.16` | Sideways speed per block of knockback, in blocks per tick. |
+| `knockbackLift` | `0.35` | Upward speed of the knocked attacker. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
 Golemancy leading Architect makes the **Stonewrought Artificer**. [Swap lead to Architect](/adapt/mutation-abilities/architect#golemancy)
 
 [← Previous](/adapt/mutation-abilities/golemancy#agility "Fleet Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#axes "Cleaving Artificer")
-
-**Siege Ladder**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Siege Ladder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder.f48d8049f6b8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Siege Ladder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder.c041d2a92890-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Mason's Watch**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Mason&#x27;s Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/2-masons-watch.f5579b26b275-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mason&#x27;s Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/2-masons-watch.d215171412fb-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Builder Golem
 
@@ -121,55 +127,87 @@ Golemancy leading Architect makes the **Stonewrought Artificer**. [Swap lead to 
 <video aria-label="Third-person demonstration of Builder Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/1-builder-golem.4a550d6cfa65-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 45 s.
+First slot. No cooldown. Requires [Skyhook](/adapt/upgrades/architect#skyhook-upgraded-architect-skyhook) and [Node Weaving](/adapt/34-skill-golemancy#node-weaving-golem-node-weaving).
 
-Right-click a spot with a Mason's Template (Skyhook's build copier) to preview its copy there, then soon after right-click one of your golems with it. The golem builds the copy block by block from your nearest Deposit Node (the container your golems deliver to) and stops if you walk too far away.
+Right-click a golem with a previewed Mason's Template and it builds the stamp from its home chest and your Deposit Nodes, keeping the site loaded while you are elsewhere in the world. More golems can join the same job.
 
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillis` | `45000` | Cooldown after the ability fires, in milliseconds. |
-| `blocksAtFirstLevel` | `216` | Most blocks one golem lays for one order at level 1. |
-| `blocksAtTopLevel` | `2744` | Most blocks one golem lays for one order at the top level. |
-| `blocksPerSecondAtFirstLevel` | `1` | Blocks a golem lays per second at level 1. |
-| `blocksPerSecondAtTopLevel` | `4` | Blocks a golem lays per second at the top level. |
-| `nodeRadius` | `16` | Blocks around the golem searched for your Deposit Node. |
-| `golemReach` | `24` | Blocks from the golem a placement may be. |
-| `leashBlocks` | `32` | Blocks you may move from the golem before it stops building. |
-| `orderSeconds` | `60` | Seconds after a template preview during which a golem can be given that stamp. |
-
-### Demolition Golem
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Demolition Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/2-demolition-golem.0ff2c7379c8a-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Sneak and right-click one of your Breaker golems with an empty hand to have it take down the player-placed blocks around it, from the top down, a few each second, and put them in its home chest. Natural blocks, chests and other blocks that store items or data are left alone.
+How to use: Right-click a golem with a previewed Mason's Template.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `areaByLevel` | `4, 6, 8` | Blocks out from the golem it clears at levels 1, 2 and 3. |
-| `blocksPerSecondByLevel` | `1, 2, 3` | Placed blocks removed each second at levels 1, 2 and 3. |
-| `height` | `8` | Blocks above the golem's feet it reaches. |
-| `maxBlocks` | `512` | Most blocks one demolition queues. |
-| `maxJobMillis` | `600000` | Longest a demolition runs, in milliseconds. |
+| `blocksPerSecondByLevel` | `8, 16, 32` | Blocks each golem lays per second at levels 1, 2 and 3. |
+| `maxBlocksByLevel` | `4096, 8192, 16384` | Most blocks one job lays at levels 1, 2 and 3. |
+| `helpersByLevel` | `1, 2, 3` | More golems that can join a job at levels 1, 2 and 3. |
+| `depositRadius` | `64` | Blocks around the build within which your Deposit Nodes pay for it. |
+| `maxFootprintChunks` | `16` | Most chunks a stamp may cover; the job keeps them all loaded. |
+| `maxBlocksPerTick` | `4` | Most blocks one job lays in one tick, across all its golems. |
+| `golemReach` | `24` | Blocks from a working golem a block it lays may be. |
+| `shortTicketTicks` | `40` | Ticks a Deposit Node chunk that did not load at once keeps its short ticket. |
+| `outlineTicks` | `40` | Ticks between redraws of the stamp outline for players without the mod. |
+| `orderSeconds` | `60` | Seconds after a template preview during which a golem can be given that stamp. |
 
-### Runner Golem
+### Mason's Watch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Runner Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-runner-golem.b806f61db716-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mason&#x27;s Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/2-masons-watch.f5579b26b275-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mason&#x27;s Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/2-masons-watch.d215171412fb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 20 s, 12 s, 6 s at levels 1, 2 and 3.
+Second slot. No cooldown.
 
-Passive: when you place the last block of a stack, a Gatherer golem (a golem that picks up drops and delivers them) near you takes a stack of that block from its home chest and puts it straight into your inventory.
+Mark a build with your Chalk Line and give the line to a golem: it records the build and puts back any block that explosions, fire, mobs or lightning take out, using blocks from its chest. Changes made by players are kept.
+
+How to use: Right-click one of your golems with the Chalk Line after marking two corners.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 12000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `16, 24, 32` | Blocks from you within which a Gatherer answers at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `planCapByLevel` | `4096, 16384, 65536` | Most recorded blocks in one site at levels 1, 2 and 3. |
+| `sitesByLevel` | `1, 2, 3` | Sites you can keep at levels 1, 2 and 3. |
+| `rateByLevel` | `4, 8, 16` | Blocks a mason puts back per second at levels 1, 2 and 3. |
+| `storageRadius` | `64` | Blocks around the site within which your Deposit Nodes pay for repairs. |
+| `maxSide` | `64` | Longest side of a site, in blocks; at most 64. |
+| `masonReach` | `32` | Blocks from a cell the mason must stand within to put it back. |
+| `playerFireRadius` | `8` | Blocks around a fire a player lit within which burnt blocks count as their own edit. |
+| `playerFireMillis` | `60000` | How long fire a player lit counts as theirs, in milliseconds. |
+| `shortTicketTicks` | `40` | Ticks a Deposit Node chunk that did not load at once keeps its short ticket. |
+| `outlineTicks` | `60` | Ticks the recorded outline shows. |
+| `saveTicks` | `100` | Ticks between saves of a changed site. |
+| `reportTicks` | `100` | Ticks between two reports of missing blocks. |
+
+### Siege Ladder
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Siege Ladder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder.f48d8049f6b8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Siege Ladder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder.c041d2a92890-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Third slot.
+
+When your fighting golems cannot reach a mob on a ledge, pillar or across a gap, they build a scaffold ramp to it and climb up. Their first hit after the climb is stronger and knocks the mob down.
+
+This ability is passive.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `maxRiseByLevel` | `6, 9, 12` | Most blocks of height a ramp climbs at levels 1, 2 and 3. |
+| `maxGapByLevel` | `6, 9, 12` | Widest gap or water a bridge crosses at levels 1, 2 and 3, in blocks. |
+| `rateByLevel` | `8, 12, 16` | Ramp blocks laid per second at levels 1, 2 and 3. |
+| `blockCapByLevel` | `32, 48, 64` | Most blocks in one ramp at levels 1, 2 and 3. |
+| `climbBonusByLevel` | `0.5, 0.75, 1` | Extra damage of the first hit after the climb at levels 1, 2 and 3. 0.5 is 50% more. |
+| `golemCooldownMillisByLevel` | `8000, 6000, 4000` | Time each golem waits between two ramps at levels 1, 2 and 3, in milliseconds. |
+| `unreachableMillis` | `2000` | How long the golem's path to its target must fail before it builds, in milliseconds. |
+| `minRise` | `2` | Blocks above the golem's footing a target must stand to count as on a perch. |
+| `fadeTicks` | `200` | Ticks a ramp stays after its fight ends. |
+| `collapseStaggerTicks` | `2` | Ticks between two ramp blocks falling away, top first. |
+| `giveUpMillis` | `10000` | How long a golem leaves a target alone after a ramp to it was refused, in milliseconds. |
+| `climbWindowMillis` | `10000` | How long after the ramp is done the climb bonus waits for the first hit, in milliseconds. |
+| `knockSpeed` | `0.9` | Speed the bonus hit knocks the target away with. |
+| `knockLift` | `0.35` | Upward speed the bonus hit gives the target. |
+| `maxSearchCells` | `2048` | Most cells the route search looks at. |
+| `rampBlock` | `minecraft:bamboo_mosaic` | Block a ramp is built of. A block without gravity, so a broken ramp never falls as items. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
@@ -177,41 +215,31 @@ Golemancy leading Axes makes the **Cleaving Artificer**. [Swap lead to Axes](/ad
 
 [← Previous](/adapt/mutation-abilities/golemancy#architect "Stonewrought Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#blocking "Shielded Artificer")
 
-**Relay Throw**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Relay Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/3-relay-throw.7ce3a67ac48c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Relay Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/3-relay-throw.58a036282a70-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Felling Crew**
+### Felling Crew
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Felling Crew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/1-felling-crew.621554fe645d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Felling Crew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/1-felling-crew.c43d1ac0eeea-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Woodsman Golem
+First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Woodsman Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/1-woodsman-golem.537716e3e837-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Felling a natural tree with Wood-Miner sends your golems to fell the nearest natural trees around it, whole and at once, and replant them. What they drop goes to you, then to their cargo. A Lumber golem at a node fells whole trees from its first chop.
 
-First slot. No cooldown.
-
-Passive: when a Lumber golem (a golem that fells trees at a Lumber Node) chops a log, the logs connected to it come down too and go to its home chest. From level 2 it also clears the tree's leaves, and from level 3 your working Lumber golems hit nearby hostile mobs with a thrown axe every few seconds.
+How to use: Fell a tree with Wood-Miner near your golems.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `logsByLevel` | `16, 32, 64` | Most logs felled after each chop at levels 1, 2 and 3. |
-| `leafLevel` | `2` | Level from which the crown's leaves are cleared too. |
-| `maxLeaves` | `64` | Most leaves cleared after each felling. |
-| `throwLevel` | `3` | Level from which Lumber golems throw their axe at hostiles. |
-| `throwMillis` | `4000` | Time between two axe throws of your golems, in milliseconds. |
-| `throwDamage` | `6` | Damage of a thrown axe. |
-| `throwRange` | `10` | Blocks from a golem it throws at. |
-| `reach` | `96` | Blocks from you within which Lumber golems throw. |
+| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `groveRadiusByLevel` | `8, 12, 16` | Blocks from your tree your golems look for trees within at levels 1, 2 and 3. |
+| `treesByLevel` | `3, 6, 10` | Most trees your golems fell in one grove at levels 1, 2 and 3. |
+| `lumberLogsByLevel` | `64, 128, 256` | Most logs of one tree a golem fells whole, on a grove and at a Lumber node, at levels 1, 2 and 3. |
+| `golemRadius` | `24` | Blocks from you within which golems join a grove. |
+| `candidatesPerTree` | `4` | Candidate trunks scanned per tree to fell, so claimed or placed trees do not use up the count. |
+| `verticalReach` | `6` | Blocks above and below your tree a trunk base may stand. |
+| `trunkGap` | `2` | Blocks around your felled trunk, and around a refused trunk, no other trunk is taken from. |
+| `stepTicks` | `4` | Ticks between two trees of a grove falling. |
+| `swingTicks` | `20` | Ticks a golem holds its axe out when it fells. |
 
 ### Golem Cleave
 
@@ -222,46 +250,57 @@ Passive: when a Lumber golem (a golem that fells trees at a Lumber Node) chops a
 
 Second slot. No cooldown.
 
-Passive: each punch from one of your iron golems gives the mob a shred stack (lowers its armor and armor toughness for a few seconds), up to a cap. With Sundering Cleave, the punch also deals part of its damage to other mobs in an arc in front of the golem.
+Your iron and bone golems' punches sunder armor and cleave every mob in the cone in front of them. Every third punch on one mob is a Heavy Blow that launches it and doubles the cone.
+
+This ability is passive.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `sunderCapByLevel` | `2, 3, 4` | Most Sunder stacks golem punches build on one target at levels 1, 2 and 3. |
-| `coneShareByLevel` | `0.5, 0.75, 1` | Share of your Cleave cone's reach, targets and damage the golem uses at levels 1, 2 and 3. |
-| `shredPerStack` | `1` | Armor removed per Sunder stack when you have not learned Sunder; with Sunder your own value is used. |
+| `sunderCapByLevel` | `4, 5, 6` | Most Sunder stacks golem punches build on one target at levels 1, 2 and 3. |
+| `coneShareByLevel` | `0.6, 0.8, 1` | Share of the punch the mobs in the cone take at levels 1, 2 and 3. |
+| `shredPerStack` | `1` | Armor removed per Sunder stack when you have not learned Sunder; with Sunder your own value is used, at least this much. |
 | `toughnessShredRatio` | `0.5` | Share of the armor shred also taken from armor toughness. |
-| `sunderTicks` | `120` | Ticks the golem's Sunder stacks last. |
+| `sunderTicks` | `160` | Ticks the golem's Sunder stacks last. |
+| `coneDegrees` | `90` | Width of the cone in front of the golem, in degrees. |
+| `coneRange` | `3` | Blocks in front of the golem the cone reaches. |
+| `targetCap` | `12` | Most mobs one punch sweeps besides the target. |
+| `heavyEvery` | `3` | Punches on one mob that make the last one a Heavy Blow. |
+| `heavyWindowMillis` | `4000` | Milliseconds the punches of a Heavy Blow must fall within, and the least time between two Heavy Blows on one mob. |
+| `launchVelocity` | `0.55` | Upward speed a Heavy Blow gives the mob; 0.55 lifts it about 1.5 blocks. |
+| `heavyArcScale` | `2` | Factor a Heavy Blow widens the cone by. |
 
-### Timber Mending
+### Relay Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Timber Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/3-timber-mending.384eceda653c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Relay Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/3-relay-throw.7ce3a67ac48c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Relay Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/3-relay-throw.58a036282a70-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Throwing Axe](/adapt/13-skill-axes#throwing-axe-axe-throwing-axe).
 
-Passive: each log you break with an axe heals your hurt golems near that log a little.
+A thrown axe that hits a mob or lands near your golems is caught by the nearest golem and thrown on to the next hostile it can see. After its last relay it flies home with the throw cooldown reset.
+
+How to use: Throw an axe near your golems.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healByLevel` | `2, 3, 4` | Health each hurt golem nearby heals per log at levels 1, 2 and 3. |
-| `radius` | `12` | Blocks from the log within which golems mend. |
-| `maxGolems` | `8` | Most golems one log mends. |
+| `relaysByLevel` | `2, 3, 5` | Golem throws one axe throw relays through at levels 1, 2 and 3. |
+| `catchRadius` | `6` | Blocks from where the axe lands or strikes within which a golem catches it. |
+| `relayRange` | `12` | Blocks from the catching golem the next hostile is looked for within. |
+| `relaySpeed` | `1.6` | Blocks per tick a relayed axe flies at. |
+| `flightMargin` | `6` | Extra ticks a relayed axe may fly beyond its straight line. |
+| `unarmedAttack` | `4` | Attack of a golem body with no attack of its own. |
+| `sunderStacks` | `1` | Sunder stacks each relay hit adds when you hold Sundering Cleave. |
+| `homeTicks` | `12` | Ticks after the last relay before the axe lands in your hand and the pickup cue plays. |
+| `graceMillis` | `2000` | Milliseconds past a relay's flight before its throw counts as a new one. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
 Golemancy leading Blocking makes the **Shielded Artificer**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#golemancy)
 
 [← Previous](/adapt/mutation-abilities/golemancy#axes "Cleaving Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#brewing "Distilled Artificer")
-
-**Tower Shields**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Tower Shields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/2-tower-shields.51815c41dcf2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tower Shields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/2-tower-shields.d376b64e3153-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Shieldbearing Golems
 
@@ -279,26 +318,36 @@ Passive: while one of your Guardian golems (golems bound with a Guardian Core) i
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `radiusByLevel` | `4, 6, 8` | Blocks from you within which a shield-bearing Guardian covers you at levels 1, 2 and 3. |
 | `chanceByLevel` | `0.333, 0.5, 1` | Chance a shot at you is caught and sent back at levels 1, 2 and 3. 1 is every shot. |
+| `playerShotChance` | `0.333` | Chance a shot from another player is caught and sent back, at every level. |
 | `wearPerShot` | `1` | Durability a shield loses for each shot it returns. |
 | `returnSpeed` | `1.2` | Smallest speed a returned shot flies back at. |
 
-### Formation Wall
+### Tower Shields
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Formation Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/2-formation-wall.9bdbc5721bcb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tower Shields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/2-tower-shields.51815c41dcf2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tower Shields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/2-tower-shields.d376b64e3153-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: a shot that hits you deals less damage if it passed one of your golems in Follow mode on the way, so golems standing between you and the shooter work as a wall.
+Give an iron or bone golem a shield. It blocks most hits from its front, and every few seconds a Perfect Guard turns one aside and throws the attacker back.
+
+How to use: Sneak + right-click a golem with a shield.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reductionByLevel` | `0.15, 0.25, 0.35` | Share of a shot's damage taken away when it passes a golem at levels 1, 2 and 3. |
-| `formationRadius` | `8` | Blocks from you within which following golems form the wall. |
-| `wallWidth` | `1.2` | Sideways distance from a shot's path within which a golem blocks it, in blocks. |
-| `wallHeight` | `2.5` | Height distance from a shot's path within which a golem blocks it, in blocks. |
+| `reductionByLevel` | `0.5, 0.7, 0.9` | Share of a frontal hit's damage the shield takes away at levels 1, 2 and 3. |
+| `perfectEveryMillisByLevel` | `3000, 2500, 2000` | Milliseconds between Perfect Guards of one golem at levels 1, 2 and 3. |
+| `arcDegrees` | `120` | Width in degrees of the golem's front that the shield covers. |
+| `knockbackBlocks` | `3` | Blocks a Perfect Guard throws the attacker back. |
+| `staggerTicks` | `40` | Ticks the attacker is slowed after a Perfect Guard. |
+| `slowAmplifier` | `2` | Slowness amplifier after a Perfect Guard; 2 is Slowness III, about half speed. |
+| `wearPerHit` | `1` | Durability the shield loses for each hit it blocks. |
+| `repairPerHitPerLevel` | `1` | Durability Tempered Guard restores per level it holds on every blocked hit. |
+| `counterShavePerLevel` | `0.1` | Share of the Perfect Guard gap each Counter Guard level takes off. |
+| `counterShaveCap` | `0.4` | Most of the Perfect Guard gap Counter Guard can take off. |
 
 ### Bastion Rally
 
@@ -307,16 +356,22 @@ Passive: a shot that hits you deals less damage if it passed one of your golems 
 <video aria-label="Third-person demonstration of Bastion Rally" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/3-bastion-rally.3ed1cda287a6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Requires [Bastion Stance](/adapt/14-skill-blocking#bastion-stance-blocking-bastion-stance).
 
-While you sneak with a shield raised and have Living Wall, your hurt golems near you heal a little every second and take less knockback.
+While you hold Bastion Stance, your golems come to a ring round you, take far less damage, heal and ignore knockback. When you lower your shield, the ring bashes outward.
+
+How to use: Hold Bastion Stance.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `8, 10, 12` | Blocks from you within which golems rally at levels 1, 2 and 3. |
-| `knockbackCutByLevel` | `0.15, 0.2, 0.25` | Share of knockback rallied golems ignore at levels 1, 2 and 3. |
-| `healPerSecond` | `1` | Health each rallied golem heals per second, the rate golems heal at home. |
+| `radiusByLevel` | `24, 32, 48` | Blocks from you within which golems rally at levels 1, 2 and 3. |
+| `reductionByLevel` | `0.4, 0.55, 0.7` | Share of damage rallied golems ignore at levels 1, 2 and 3. |
+| `regenByLevel` | `2, 3, 4` | Health each rallied golem heals per second at levels 1, 2 and 3. |
+| `ringTolerance` | `3` | Blocks from its formation slot within which a golem counts as in the ring and bashes. |
+| `bashRadius` | `6` | Blocks from you within which the outward bash hits. |
+| `bashKnockbackBlocks` | `5` | Blocks the outward bash throws what it hits. |
+| `bashCooldownMillisByLevel` | `30000, 25000, 20000` | Milliseconds before the outward bash can happen again at levels 1, 2 and 3. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
@@ -324,57 +379,56 @@ Golemancy leading Brewing makes the **Distilled Artificer**. [Swap lead to Brewi
 
 [← Previous](/adapt/mutation-abilities/golemancy#blocking "Shielded Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#chronos "Timeless Artificer")
 
-**Brewmaster**
+### Brewmaster
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brewmaster" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/1-brewmaster.f8f01ec4b85b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Brewmaster" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/1-brewmaster.15215361025e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Censer Walk**
+First slot. No cooldown.
+
+Sneak and right-click a brewing stand near your Sorter golem with a finished potion to set the stand's recipe. The Sorter then brews it from its home chest, every step from water to splash or lingering, and carries the potions home. Your Lingering Brew and Super Heated Brew apply as if you owned the stand.
+
+How to use: Sneak + right-click a brewing stand with a potion.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `standsByLevel` | `2, 4, 8` | Most brewing stands one Sorter tends at levels 1, 2 and 3. |
+| `radiusByLevel` | `4, 6, 8` | Blocks from the Sorter within which a stand is tended at levels 1, 2 and 3. |
+| `setReach` | `6` | Blocks from a working Sorter within which a stand can be given its recipe. |
+| `golemRadius` | `96` | Blocks from you within which Sorters tend stands. |
+| `stepDelayMillis` | `1500` | Time a stand waits between two steps of the Sorter, in milliseconds. |
+
+### Censer Walk
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Censer Walk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/2-censer-walk.b221d6c460ec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Censer Walk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/2-censer-walk.eb8b217e5e7e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Alchemist Golem
+Second slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Alchemist Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/1-alchemist-golem.fda3ef67d158-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Splash or throw a lingering potion of yours onto one of your golems and it wears the brew as an aura. Helpful effects keep reaching you, your pets and your team near it, harmful ones keep dosing hostile mobs near it, refreshed every 3 seconds. Healing and Harming pay a quarter each refresh. Lingering Brew lengthens it, lingering potions by half again.
 
-First slot. No cooldown.
-
-Passive: your Sorter golems (golems that sort items into containers) in Work mode keep the brewing stands next to them running from their home chest. They add blaze powder, fill empty slots with water bottles, add nether wart and put finished potions in the home chest.
+How to use: Throw a splash or lingering potion at your golem.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `standsByLevel` | `1, 2, 3` | Most brewing stands one golem tends at levels 1, 2 and 3. |
-| `standReach` | `3` | Blocks from the golem a stand may stand. |
-| `radius` | `96` | Blocks from you within which Sorters tend stands. |
-
-### Medic Golem
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Medic Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/2-medic-golem.f09f1ad13edb-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
-
-Passive: a Guardian golem (a golem bound with a Guardian Core) near you uses splash potions from its home chest. When your health runs low it throws Healing or Regeneration at you, and in a fight it throws Harming, Poison, Slowness or Weakness at the mob it is attacking. Each throw uses one potion.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `8, 10, 12` | Blocks within which a Guardian throws at levels 1, 2 and 3. |
-| `lowHealthShare` | `0.4` | Share of your maximum health at or below which the Guardian throws healing. |
-| `heal` | `4` | Health a splash of Healing gives. |
-| `strongHeal` | `8` | Health a splash of Healing II gives. |
-| `harm` | `6` | Damage a splash of Harming deals. |
-| `strongHarm` | `12` | Damage a splash of Harming II deals. |
-| `effectTicks` | `400` | Ticks a thrown lasting effect such as Poison or Regeneration lasts. |
+| `radiusByLevel` | `3, 4, 5` | Blocks around the golem the aura reaches at levels 1, 2 and 3. |
+| `secondsByLevel` | `30, 45, 60` | Seconds a brew lasts on the golem at levels 1, 2 and 3, before duration multipliers. |
+| `lingeringFactor` | `1.5` | Factor a lingering potion lengthens the aura by. |
+| `maxSeconds` | `90` | Most seconds one brew can last on a golem after every multiplier. |
+| `slotsByLevel` | `1, 1, 2` | Brews one golem holds at levels 1, 2 and 3; a new brew replaces the oldest. |
+| `carriersByLevel` | `2, 3, 4` | Golems that carry a brew at once at levels 1, 2 and 3. |
+| `pulseSeconds` | `3` | Seconds between two refreshes of the aura. |
+| `instantParts` | `4` | Parts an instant brew such as Healing or Harming is split into, one paid each refresh. |
+| `helpfulDoseTicks` | `80` | Ticks a refreshed helpful effect lasts. |
+| `harmfulDoseTicks` | `60` | Ticks a refreshed harmful effect lasts. |
+| `maxTargets` | `16` | Most creatures one refresh gives an effect to. |
+| `lingerReach` | `3` | Blocks from where a lingering potion lands within which a golem soaks it. |
 
 ### Brewed Rune
 
@@ -401,20 +455,6 @@ Golemancy leading Chronos makes the **Timeless Artificer**. [Swap lead to Chrono
 
 [← Previous](/adapt/mutation-abilities/golemancy#brewing "Distilled Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#crafting "Forged Artificer")
 
-**Iron Debt**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/3-iron-debt.bf8b4e2a1ed2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Iron Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/3-iron-debt.bd3393eaf0cb-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Still Sentry**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Still Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/2-still-sentry.3829bf082e2d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Still Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/2-still-sentry.8a34b0070651-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 ### Tick Keeper
 
 <div class="adapt-demo">
@@ -424,49 +464,67 @@ Golemancy leading Chronos makes the **Timeless Artificer**. [Swap lead to Chrono
 
 First slot. No cooldown.
 
-Passive: your golems near you that are set to Work mode, busy or idle, carry a small version of your time aura, Time Lord's area that speeds things up. Furnaces, smokers, blast furnaces and brewing stands around them run faster, and nearby crops grow, at a share of your aura's rate.
+Every golem in Work mode runs its node's whole work area in fast time while you are within range and active. Crops and saplings get extra random ticks, and furnaces, smokers, blast furnaces and brewing stands cook and brew faster. Where your Accelerate aura already runs a block faster, the higher speed applies. Crops it grows pay no harvest experience.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `2, 3, 4` | Blocks around a working golem its aura reaches at levels 1, 2 and 3. |
-| `rateByLevel` | `0.4, 0.7, 1` | Share of your Accelerate's rate the aura applies each second at levels 1, 2 and 3. |
-| `maxBlocksPerGolem` | `256` | Most blocks visited around each working golem per second. A level 3 aura spans 243 blocks. |
-| `maxGolems` | `8` | Most working golems that carry the aura at once. |
-| `radius` | `64` | Blocks from you within which working golems carry the aura. |
+| `speedByLevel` | `2, 3, 4` | Tick speed of crops, saplings, furnaces, smokers, blast furnaces and brewing stands in a working golem's node area at levels 1, 2 and 3. |
+| `ownerRange` | `128` | Blocks from you within which a golem's work area is sped up. |
+| `idleLimitMillis` | `120000` | Milliseconds after your last block break or placement, attack, interaction, view turn, chat line or command the speed-up keeps running. |
+| `ticksPerNodePerSecond` | `48` | Most blocks of one node area sped up or checked per second; a larger area is sampled. |
+| `holdTicks` | `100` | Ticks a sped-up block keeps its speed before the next sample. |
+| `areaMargin` | `3` | Blocks a golem may stand outside its node's area and still count as working it. |
+| `nodeReach` | `24` | Blocks from a golem within which its nearest work node is found when it stands in none. |
+| `cropChancePerSecond` | `0.004` | Chance per second that a crop gains a growth stage for each extra multiple of speed, on servers where blocks cannot be sped up directly. |
 
-### Dormant Hours
+### Still Sentry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dormant Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/2-dormant-hours.f1406d8bc697-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Still Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/2-still-sentry.3829bf082e2d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Still Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/2-still-sentry.8a34b0070651-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: while you carry Dormant Golems (golems packed into blocks with the Crook) and a chrono bottle, each Dormant Golem adds a little stored time to the bottle every minute, until the bottle reaches a cap.
+A golem you tell to hold, or a Guardian working a Guard Node, projects a still field. Hostile mobs inside move and attack slower, and their shots lose most of their speed and drop. Bosses are slowed 15 percent and enemy players get Slowness I; boss shots fly on untouched.
+
+How to use: Tell a golem to hold, or set a Guardian to work a Guard Node.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bankedMillisPerHourByLevel` | `10000, 20000, 30000` | Time banked per hour a Dormant Golem sleeps at levels 1, 2 and 3, in milliseconds. |
-| `capMillisByLevel` | `300000, 600000, 900000` | Most time the bottle fills to from sleeping golems at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `5, 6, 8` | Radius of a golem's field in blocks at levels 1, 2 and 3. |
+| `slowByLevel` | `0.4, 0.55, 0.7` | Share of a hostile mob's speed and attack rate the field takes at levels 1, 2 and 3. |
+| `golemsByLevel` | `2, 3, 4` | Most golems that project a field at once at levels 1, 2 and 3. |
+| `projectileDamp` | `0.9` | Share of a hostile shot's speed the field takes when it enters. |
+| `dropTicks` | `20` | Ticks after entering the field before a stalled shot drops. |
+| `stallMillis` | `5000` | Milliseconds a stalled shot is left alone before the field may stall it again. |
+| `ownerRange` | `48` | Blocks from you within which a golem projects its field. |
+| `guardNodeReach` | `24` | Blocks from a working Guardian within which one of your Guard Nodes lets it project a field. |
+| `bossSlow` | `0.15` | Share of speed and attack rate the field takes from boss creatures. |
+| `bossTypes` | `"minecraft:wither", "minecraft:warden", "minecraft:ender_dragon", "minecraft:elder_guardian"` | Creature types treated as bosses by the field. |
+| `bossProjectiles` | `"minecraft:wither_skull", "minecraft:dragon_fireball"` | Projectile types the field never touches, the shots of bosses. |
+| `playerSlowAmplifier` | `0` | Slowness level enemy players inside the field get, 0 for Slowness I. |
+| `refreshTicks` | `12` | Ticks a slow lasts before the field refreshes it. |
 
-### Golem Collateral
+### Iron Debt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Collateral" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/3-golem-collateral.4de016309093-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Iron Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/3-iron-debt.bf8b4e2a1ed2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/3-iron-debt.bd3393eaf0cb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Borrowed Time](/adapt/16-skill-chronos#borrowed-time-chronos-borrowed-time).
 
-Passive: when you take damage while one of your golems is near you, the nearest golem takes part of the hit in your place: a share of what Borrowed Time would delay (deal to you over the next few seconds). The golem never drops below a set share of its health.
+While Borrowed Time is holding damage back, your nearest golem is charged part of every repayment pulse instead of you. A golem never drops below a floor of its health this way, and what it cannot take comes back to you.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.2, 0.35, 0.5` | Share of the debt Borrowed Time would hold back that the golem pays instead, at levels 1, 2 and 3. |
-| `golemFloor` | `0.25` | Share of its maximum health a golem always keeps. |
-| `radius` | `8` | Blocks from you within which a golem pays. |
+| `shareByLevel` | `0.5, 0.75, 1` | Share of each repayment pulse charged to the golem at levels 1, 2 and 3. |
+| `radiusByLevel` | `12, 16, 20` | Blocks from you within which a golem pays at levels 1, 2 and 3. |
+| `floorFraction` | `0.2` | Share of its maximum health a golem always keeps. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
@@ -474,74 +532,77 @@ Golemancy leading Crafting makes the **Forged Artificer**. [Swap lead to Craftin
 
 [← Previous](/adapt/mutation-abilities/golemancy#chronos "Timeless Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#discovery "Wayfaring Artificer")
 
-**Scrap Hands**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Scrap Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/2-scrap-hands.93d1db02c00b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Scrap Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/2-scrap-hands.2b9a55a57d1e-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Assembly Golem**
+### Assembly Golem
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Assembly Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-assembly-golem.6be4f7d1bf6f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Assembly Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-assembly-golem.b572ea6d60f4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Powder Gallery**
+First slot. No cooldown.
+
+Frame an item on a crafting table near your Sorter or Gatherer and it crafts that item from its home chest, making the parts it needs on the way.
+
+How to use: Put an item in an item frame on a crafting table.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `craftMillisByLevel` | `2000, 1000, 500` | Milliseconds between two crafts at one table at levels 1, 2 and 3. |
+| `depthByLevel` | `0, 2, 3` | Steps of parts the golem crafts on the way to the framed item at levels 1, 2 and 3; 0 crafts only the item itself. |
+| `tablesByLevel` | `1, 1, 3` | Most framed tables one golem runs at levels 1, 2 and 3. |
+| `tableRadius` | `4` | Blocks from the golem's home chest a framed table may stand. |
+| `planBudget` | `256` | Most recipes the planner tries for one craft. |
+
+### Scrap Hands
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Scrap Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/2-scrap-hands.93d1db02c00b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Scrap Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/2-scrap-hands.2b9a55a57d1e-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. No cooldown.
+
+Your golems' punches tear weapons and armor off mobs. Disarmed archers must close in, bareheaded undead burn in daylight, and torn gear salvages into its main crafting material.
+
+This ability is passive.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `chanceByLevel` | `0.2, 0.3, 0.4` | Chance a golem's punch tears off a piece at levels 1, 2 and 3. |
+| `forcedHit` | `3` | Punches on one mob within the window that always tear a piece. |
+| `hitWindowMillis` | `10000` | Milliseconds a mob's punch count lasts after its last punch. |
+| `salvageByLevel` | `0.5, 0.75, 1` | Share of Deconstruction's salvage a torn piece drops at levels 1, 2 and 3. |
+| `weaponOrder` | `"bow", "crossbow", "trident", "_sword", "_axe"` | Held items torn first: an item id path, or a suffix starting with an underscore. |
+| `keepWeaponTypes` | `"piglin_brute"` | Mob kinds whose held weapon is part of what they are and is never torn. |
+
+### Powder Gallery
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Powder Gallery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/3-powder-gallery.c2a8cfc65b57-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Powder Gallery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/3-powder-gallery.83b639dde93e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Bench Golem
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bench Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-bench-golem.501d7adccaa6-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: a Sorter golem sorts items into containers. When one finishes a job with a crafting table close by, it compacts full stacks in its home chest into blocks. This covers ingots, gems, raw ores, nuggets, coal, redstone, wheat, slime balls, bone meal and dried kelp.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stacksByLevel` | `1, 2, 4` | Most stacks compacted after each job at levels 1, 2 and 3. |
-| `tableReach` | `3` | Blocks from the golem a crafting table may stand. |
-
-### Scrapper Golem
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Scrapper Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/2-scrapper-golem.ffa57e5447e0-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: a Gatherer golem picks up drops and delivers them. With shears in its home chest, it takes apart the damaged iron, gold, copper, chainmail, diamond and netherite tools and armor it picks up. It puts the materials in its home chest. The more worn an item is, the less comes back.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `itemsPerMinuteByLevel` | `1, 2, 3` | Most items one golem takes apart a minute at levels 1, 2 and 3. |
-| `returnByLevel` | `0.5, 0.5, 0.75` | Share of the materials left in the item that comes back at levels 1, 2 and 3. |
-
-### Tinkered Repairs
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Tinkered Repairs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/3-tinkered-repairs.ea74ddac6e68-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Third slot. No cooldown.
 
-Passive: iron and copper ingots, iron and copper blocks, snow blocks and bone meal you craft carry your stamp. Healing one of your golems by right-clicking it with a stamped item heals it more.
+Iron and copper golems carrying firework rockets fire them at the mobs you are fighting, with extra damage. Rockets you craft can roll a masterwork extra star.
+
+How to use: Give your golem starred rockets.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healMultiplierByLevel` | `1.25, 1.5, 2` | Heal multiplier for a mend with an item you crafted, at levels 1, 2 and 3. |
-| `windowMillis` | `250` | How long after the click the mend counts, in milliseconds. |
+| `intervalTicksByLevel` | `60, 50, 40` | Ticks between two rockets from one golem at levels 1, 2 and 3. |
+| `fireMultiplierByLevel` | `1, 1.25, 1.5` | Factor on a rocket's own blast damage at levels 1, 2 and 3. |
+| `gunnersByLevel` | `2, 3, 4` | Most golems firing at once at levels 1, 2 and 3. |
+| `minRange` | `6` | Nearest a target may be to the golem, in blocks. |
+| `maxRange` | `24` | Farthest a target may be from the golem, in blocks. |
+| `ammoChestReach` | `16` | Blocks from the golem its home chest may stand to supply rockets. |
+| `fightMillis` | `8000` | Milliseconds after a hit dealt or taken that a mob still counts as fought. |
+| `shotSpeed` | `1.6` | Blocks per tick the rocket leaves the golem at. |
+| `masterworkStarDamage` | `2` | Blast damage one extra star adds, as vanilla gives each star, before the level factor. |
+| `shotLifeMillis` | `4000` | Milliseconds a fired rocket's blast still counts as the golem's. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
 
@@ -549,80 +610,95 @@ Golemancy leading Discovery makes the **Wayfaring Artificer**. [Swap lead to Dis
 
 [← Previous](/adapt/mutation-abilities/golemancy#crafting "Forged Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#enchanting "Runic Artificer")
 
-**Pathfinder**
+### Pathfinder
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pathfinder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/1-pathfinder.4d1127e0796e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pathfinder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/1-pathfinder.83978380bcc4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Watchful Frames**
+First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3. Requires [Insight](/adapt/18-skill-discovery#insight-discovery-insight), [Keen Eye](/adapt/18-skill-discovery#keen-eye-discovery-keen-eye) and [Sixth Sense](/adapt/18-skill-discovery#sixth-sense-discovery-sixth-sense).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Watchful Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/3-watchful-frames.aede5dcc3d5c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Watchful Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/3-watchful-frames.48a8b2ec5fb3-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Send Sic at a far block and the spot is surveyed at once: every creature there glows for you with its Insight readout, spawners and unopened loot are outlined, and the nearest structure is named with its direction. Your nearest following golem then runs out at Speed II and holds the spot as a lookout, refreshing the survey around itself until you walk back to it. Players are never shown.
 
-**Hoarded Grit**
+How to use: Send Sic while looking at a block.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `64, 96, 128` | Blocks away the target block may be at levels 1, 2 and 3. Sic's own range limits it further. |
+| `surveyRadiusByLevel` | `16, 24, 32` | Blocks around the target the survey covers at levels 1, 2 and 3. |
+| `surveySeconds` | `20` | Seconds each outline and readout stays up. |
+| `structureRadius` | `48` | Blocks around the target within which the nearest structure is named. |
+| `maxMobs` | `48` | Most creatures marked by one survey. |
+| `maxBlocks` | `32` | Most blocks outlined by one survey. |
+| `spreadTicks` | `10` | Ticks the outlines of one survey are spread over. |
+| `golemRadius` | `32` | Blocks from you within which a following golem answers. |
+| `lookoutSeconds` | `60` | Seconds the lookout holds the spot. |
+| `refreshTicks` | `40` | Ticks between the lookout's refreshes of the survey around itself. |
+| `refreshOverlapTicks` | `10` | Extra ticks a refreshed outline outlasts the next refresh, so none flickers off. |
+| `speedAmplifier` | `1` | Speed amplifier of the golem's run to the spot; 1 is Speed II. |
+| `walkSpeed` | `1.2` | Path speed multiplier of the golem's run. |
+| `arriveRadius` | `3` | Blocks from the spot within which the golem counts as arrived. |
+| `recallRadius` | `8` | Blocks from the lookout within which you call it back by walking up. |
+| `ringRadiusCap` | `12` | Widest ring of the survey cue, in blocks. |
+
+### Hoarded Grit
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hoarded Grit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/2-hoarded-grit.37d5242fc5c9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hoarded Grit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/2-hoarded-grit.21e5c4d5612c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Scout Golem
+Second slot. Requires [Experimental Resistance](/adapt/18-skill-discovery#experimental-resistance-discovery-xp-resist).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Scout Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/1-scout-golem.c6e5ea872f18-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Experimental Resistance pays from the essence stored in your golems instead of your levels, nearest golem first, and removes more of the hit. With no essence left it spends levels as usual. Against players the cut is halved.
 
-First slot. No cooldown.
-
-Passive: your golems in Follow mode scan around themselves, and chests and spawners near them get an outline only you can see for a few seconds. At level 3, a golem that finds a chest walks to it and waits there until you catch up.
+This ability is passive.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `12, 18, 24` | Blocks around the golem it searches at levels 1, 2 and 3. |
-| `waitLevel` | `3` | Level from which the golem waits at the first chest it finds. |
-| `catchUpRadius` | `6` | Blocks from the chest at which you count as caught up. |
-| `glimmerTicks` | `60` | Ticks each outline lasts. |
-| `maxHighlights` | `8` | Most outlines shown per scan. |
-| `followRadius` | `32` | Blocks from you within which following golems scout. |
+| `essencePerLevelByLevel` | `20, 16, 12` | Essence taken from your golems for each level Experimental Resistance would cost, at levels 1, 2 and 3. |
+| `floorReductionByLevel` | `0.45, 0.55, 0.65` | Least share of the hit a save paid this way removes at levels 1, 2 and 3. 0.45 is 45%. |
+| `saveCooldownMillisByLevel` | `10000, 8000, 6000` | Wait before the next save while essence pays, at levels 1, 2 and 3, in milliseconds. |
+| `playerFactor` | `0.5` | Share of the cut that stays when the hit came from another player. |
 
-### Dig Site Golem
+### Watchful Frames
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dig Site Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/2-dig-site-golem.dbabd933c26a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Watchful Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/3-watchful-frames.aede5dcc3d5c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Watchful Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/3-watchful-frames.48a8b2ec5fb3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Third slot. No cooldown. Requires [Insight](/adapt/18-skill-discovery#insight-discovery-insight).
 
-Passive: a Breaker golem mines the blocks a Breaker Node lists. When one with a brush in its home chest breaks a block, it checks the nearest suspicious sand or gravel around it. It may find an Archaeologist reward, which goes in its home chest. Each block is checked once and stays for you to brush.
+A hostile creature that targets you from out of sight, or one of a species you have studied, is outlined through walls with its Insight readout, and your nearest following or guarding golem goes for it. Golems shove creepers that close in, and at level 3 creeper blasts near you hurt less.
+
+This ability is passive.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.5, 0.75, 1` | Share of your Archaeologist bonus chance the golem rolls at levels 1, 2 and 3. |
-| `reach` | `4` | Blocks around the golem searched for suspicious sand and gravel. |
-| `rememberedSites` | `4096` | Most worked sites remembered so each pays only once. |
-
-### Stoneset Golems
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Stoneset Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/3-stoneset-golems.c84d3d375dab-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: your golems gain bonus armor from the hard blocks around them, a share of what World Armor would give you in the same spot. Harder blocks, such as stone, deepslate and obsidian, give more.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.5, 0.75, 1` | Share of the World Armor you would get at the golem's spot that the golem gets, at levels 1, 2 and 3. |
-| `radius` | `48` | Blocks from you within which your golems are armored. |
-| `maxGolems` | `16` | Most golems armored in one pulse. |
+| `radiusByLevel` | `16, 20, 24` | Blocks from you within which a following or guarding golem answers at levels 1, 2 and 3. |
+| `glowSeconds` | `6` | Seconds the creature stays outlined with its readout. |
+| `maxRange` | `48` | Blocks from you within which a creature that targets you from out of sight counts. |
+| `studiedRange` | `32` | Blocks from you within which a studied species counts even in plain view. |
+| `viewConeDegrees` | `70` | Half angle of your view in degrees; a creature outside it counts as out of sight. |
+| `perMobMillis` | `10000` | Wait before the same creature is flagged again, in milliseconds. |
+| `holdMillis` | `8000` | How long the golem keeps the creature as its target, in milliseconds. |
+| `speedTicks` | `60` | Ticks the golem's Speed effect lasts. |
+| `speedAmplifier` | `1` | Speed amplifier of the golem's charge; 1 is Speed II. |
+| `trackRadius` | `12` | Blocks from you within which a creeper that targeted you stays watched. |
+| `shoveTrigger` | `4` | Blocks from you at which a golem shoves a watched creeper. |
+| `golemShoveRadius` | `8` | Blocks from the creeper within which a golem can shove it. |
+| `shoveDistance` | `4` | Blocks a shove throws the creeper. |
+| `shoveAirTicks` | `12` | Ticks a shoved creeper is expected to stay in the air, which sets its speed. |
+| `shoveLift` | `0.42` | Upward speed of a shove. |
+| `shoveGapMillis` | `2000` | Wait before the same creeper is shoved again, in milliseconds. |
+| `creeperReductionLevel` | `3` | Level from which creeper blasts hurt you less. |
+| `creeperReduction` | `0.5` | Share of a creeper blast taken off, from 0 to 1. |
+| `blastRadius` | `6` | Blocks from you within which a creeper blast is softened. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
 
@@ -644,8 +720,8 @@ Passive: when you use an enchanting table, the essence (stored experience) your 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `essencePerPowerByLevel` | `3, 2, 2` | Essence levels a golem needs for one point of table power at levels 1, 2 and 3. |
-| `maxPowerByLevel` | `6, 10, 15` | Most table power golems give at levels 1, 2 and 3. |
+| `essencePerPowerByLevel` | `2, 2, 1` | Essence levels a golem needs for one point of table power at levels 1, 2 and 3. |
+| `maxPowerByLevel` | `8, 12, 15` | Most table power golems give at levels 1, 2 and 3. |
 | `radius` | `8` | Blocks from the table within which Gatherers count. |
 
 ### Bookbound Runes
@@ -662,7 +738,7 @@ Hold a single rune in your main hand and an enchanted book in your off hand, the
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `tiersByLevel` | `1, 1, 2` | Tiers a rune rises at levels 1, 2 and 3. |
-| `bookLevelByLevel` | `3, 2, 1` | Lowest enchantment level the book must hold at levels 1, 2 and 3. |
+| `bookLevelByLevel` | `2, 1, 1` | Lowest enchantment level the book must hold at levels 1, 2 and 3. |
 
 ### Orb Collector
 
@@ -713,15 +789,15 @@ Passive: a Breaker golem mines the blocks a Breaker Node lists. When one with a 
 <video aria-label="Third-person demonstration of Golem Stomp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/2-golem-stomp.78c9373df1e5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot.
 
 Passive: when one of your iron golems punches a mob, the mob is knocked up into the air and gets Slowness for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `slowMillisByLevel` | `1000, 2000, 3000` | How long the slammed mob is slowed at levels 1, 2 and 3, in milliseconds. |
-| `golemCooldownMillisByLevel` | `8000, 6000, 4000` | Time each golem waits between two stomps at levels 1, 2 and 3, in milliseconds. |
+| `slowMillisByLevel` | `1500, 2500, 4000` | How long the slammed mob is slowed at levels 1, 2 and 3, in milliseconds. |
+| `golemCooldownMillisByLevel` | `6500, 5000, 3500` | Time each golem waits between two stomps at levels 1, 2 and 3, in milliseconds. |
 | `lift` | `0.6` | Upward speed given to the slammed mob. |
 | `slowAmplifier` | `1` | Slowness amplifier; 0 is Slowness I. |
 
@@ -732,7 +808,7 @@ Passive: when one of your iron golems punches a mob, the mob is knocked up into 
 <video aria-label="Third-person demonstration of Sinkhole Retreat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/3-sinkhole-retreat.452eb4e48a14-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot.
 
 Passive: when a hit leaves one of your golems low on health while it stands on dirt, sand, gravel, clay, mud, snow or similar soft ground, it sinks into the ground, cannot be hurt and heals for a few seconds, then climbs back out. Each golem can do this only once in a while.
 
@@ -789,7 +865,7 @@ Passive: after each job a Harvester golem (a golem that harvests and replants cr
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `tilesByLevel` | `4, 8, 12` | Most farmland tiles planted after each task at levels 1, 2 and 3. |
+| `tilesByLevel` | `8, 12, 16` | Most farmland tiles planted after each task at levels 1, 2 and 3. |
 | `reach` | `4` | Blocks around the worked crop searched for empty farmland. |
 
 ### Mossy Frame
@@ -806,7 +882,7 @@ Passive: your hurt golems standing on grass, moss, mycelium, podzol or rooted di
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healByLevel` | `1, 2, 3` | Health each rooted golem heals every five seconds at levels 1, 2 and 3. |
+| `healByLevel` | `2, 3, 5` | Health each rooted golem heals every five seconds at levels 1, 2 and 3. |
 | `radius` | `48` | Blocks from you within which your golems are checked. |
 | `maxGolems` | `16` | Most golems healed in one pulse. |
 
@@ -823,7 +899,7 @@ Golemancy leading Hunter makes the **Feral Artificer**. [Swap lead to Hunter](/a
 <video aria-label="Third-person demonstration of Trail Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/1-trail-golems.f3ddc9e64558-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Blood Trail](/adapt/22-skill-hunter#blood-trail-hunter-blood-trail).
 
 Passive: with Stalker's Trail, when your hit leaves a mob badly wounded, your nearest Guardian golems (golems bound with a Guardian Core) drop what they are doing and chase and attack it for several seconds.
 
@@ -831,7 +907,7 @@ Passive: with Stalker's Trail, when your hit leaves a mob badly wounded, your ne
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `radiusByLevel` | `12, 18, 24` | Blocks from you within which Guardians join the chase at levels 1, 2 and 3. |
-| `golemsByLevel` | `1, 2, 64` | Most Guardians sent after one wounded mob at levels 1, 2 and 3. |
+| `golemsByLevel` | `2, 4, 64` | Most Guardians sent after one wounded mob at levels 1, 2 and 3. |
 | `woundShare` | `0.5` | Share of its health left at which a mob counts as wounded into a trail. |
 | `chaseMillis` | `10000` | How long Guardians follow the trail before they return, in milliseconds. |
 
@@ -842,14 +918,14 @@ Passive: with Stalker's Trail, when your hit leaves a mob badly wounded, your ne
 <video aria-label="Third-person demonstration of Clean Cull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/2-clean-cull.57331e4cbb6c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Trophy Skinner](/adapt/22-skill-hunter#trophy-skinner-hunter-trophy-skinner).
 
 Passive: with Stalker's Trail, animals your Rancher golems (golems that tend animals at a Pasture Node) cull can drop bonus trophy items, leather for most animals, and sometimes a few bones.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.5, 0.75, 1` | Share of your Trophy Skinner chances a cull rolls at levels 1, 2 and 3. |
+| `shareByLevel` | `0.75, 0.9, 1` | Share of your Trophy Skinner chances a cull rolls at levels 1, 2 and 3. |
 
 ### Giant Killers
 
@@ -858,14 +934,14 @@ Passive: with Stalker's Trail, animals your Rancher golems (golems that tend ani
 <video aria-label="Third-person demonstration of Giant Killers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/3-giant-killers.3751680a1cdc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Big Game Hunter](/adapt/22-skill-hunter#big-game-hunter-hunter-big-game).
 
 Passive: your golems' hits and shots deal bonus damage to ravagers, iron golems, wardens, elder guardians and bosses. The bonus is a share of the big game damage bonus your Apex Predator level gives.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.5, 0.75, 1` | Share of your Big Game Hunter damage bonus your golems deal, at levels 1, 2 and 3. 1 is all of it. |
+| `shareByLevel` | `0.75, 1, 1.25` | Share of your Big Game Hunter damage bonus your golems deal, at levels 1, 2 and 3. 1 is all of it. |
 
 ## Kinetics {#kinetics .pt-4 .pt-md-0}
 
@@ -882,12 +958,12 @@ Golemancy leading Kinetics makes the **Kinetic Artificer**. [Swap lead to Kineti
 
 First slot. No cooldown.
 
-Passive: fall onto one of your own golems, without sneaking, to take no fall damage and bounce back up higher than you fell. A mace smash within a few seconds of the bounce counts part of the bounce height as fall distance, so it hits harder.
+Your own golem counts as a slime block for you: land on it or right beside it to bounce back up with no fall damage. A mace smash from that bounce counts the arc as fall.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bounceByLevel` | `1.25, 1.5, 2` | Bounce height as a multiple of the fall at levels 1, 2 and 3. |
+| `bounceByLevel` | `1.5, 2, 2.5` | Bounce height as a multiple of the fall at levels 1, 2 and 3. |
 | `arcByLevel` | `0.5, 0.75, 1` | Share of the bounce height a mace smash counts as fall at levels 1, 2 and 3. |
 | `maxBounceHeight` | `24` | Highest bounce, in blocks. |
 | `maxBounceSpeed` | `2.2` | Highest upward speed a bounce gives. |
@@ -895,8 +971,8 @@ Passive: fall onto one of your own golems, without sneaking, to take no fall dam
 | `arcMillis` | `4000` | How long after a bounce a mace smash still counts the arc, in milliseconds. |
 | `smashFall` | `1.5` | Fall distance from which a smash counts as a mace smash. |
 | `searchRadius` | `4` | Blocks around you searched for your golem. |
-| `topMargin` | `0.6` | How far above or below the golem's top your feet may be, in blocks. |
-| `edgeMargin` | `0.4` | How far past the golem's edge you may land, in blocks. |
+| `topMargin` | `0.6` | How far over the golem's head or under its feet your feet may be, in blocks. |
+| `edgeMargin` | `1.5` | How far past the golem's edge a landing still counts, in blocks. |
 
 ### Ground Pound
 
@@ -905,7 +981,7 @@ Passive: fall onto one of your own golems, without sneaking, to take no fall dam
 <video aria-label="Third-person demonstration of Ground Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/2-ground-pound.31802180320f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot.
 
 Passive: when one of your iron golems punches a mob, that mob and a few mobs right next to it are thrown away from you. Players, pets and golems are never thrown.
 
@@ -913,7 +989,7 @@ Passive: when one of your iron golems punches a mob, that mob and a few mobs rig
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `blocksByLevel` | `2, 3, 4` | About how far a punched mob is thrown at levels 1, 2 and 3, in blocks. |
-| `golemCooldownMillisByLevel` | `6000, 5000, 4000` | Time each golem waits between two throwing punches at levels 1, 2 and 3, in milliseconds. |
+| `golemCooldownMillisByLevel` | `5000, 3500, 2500` | Time each golem waits between two throwing punches at levels 1, 2 and 3, in milliseconds. |
 | `speedPerBlock` | `0.16` | Sideways speed given per block of throw. |
 | `lift` | `0.35` | Upward speed given to each thrown mob. |
 | `packRadius` | `2.5` | Blocks around the punched mob within which its pack is thrown too. |
@@ -933,8 +1009,10 @@ While Mass Shift has you in Pocket form (shrunk: sneak, look down and press swap
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedByLevel` | `0.1, 0.2, 0.3` | Extra speed share your copper golem gets with you aboard at levels 1, 2 and 3. |
+| `speedByLevel` | `0.2, 0.35, 0.5` | Extra speed share your copper golem gets with you aboard at levels 1, 2 and 3. |
 | `pocketScale` | `0.75` | Largest size at which you count as in Pocket form, as your scale. |
+| `steerSpeed` | `0.2` | Walking speed of the golem you steer, in blocks per tick before its speed share. |
+| `hop` | `0.42` | Upward speed of the golem's hop when you press the rider key. |
 
 ## Nether {#nether .pt-4 .pt-md-0}
 
@@ -956,7 +1034,7 @@ Passive: each of your golems with gold ingots in its home chest drops one at the
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `tossMillisByLevel` | `10000, 8000, 5000` | Time each golem waits between two tosses at levels 1, 2 and 3, in milliseconds. |
+| `tossMillisByLevel` | `8000, 5000, 3000` | Time each golem waits between two tosses at levels 1, 2 and 3, in milliseconds. |
 | `piglinsByLevel` | `1, 2, 3` | Most piglins one golem tosses to at a time at levels 1, 2 and 3. |
 | `piglinRadius` | `8` | Blocks around the golem it looks for piglins. |
 | `radius` | `96` | Blocks from you within which golems barter. |
@@ -975,7 +1053,7 @@ Passive: your Breaker golems (golems that mine the blocks a Breaker Node lists) 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fasterByLevel` | `0.25, 0.5, 0.75` | How much faster Breakers clear Nether rock at levels 1, 2 and 3: each block they break banks this share of one more basalt, blackstone or netherrack break. 0.25 is 25% faster. |
+| `fasterByLevel` | `0.25, 0.5, 0.75` | How much faster Breakers clear Nether rock at levels 1, 2 and 3: each block they break there banks this share of one more basalt, blackstone or netherrack break. 0.25 is 25% faster. |
 | `reach` | `3` | How far from the golem a banked break reaches, in blocks. |
 
 ### Ghast Guard
@@ -985,7 +1063,7 @@ Passive: your Breaker golems (golems that mine the blocks a Breaker Node lists) 
 <video aria-label="Third-person demonstration of Ghast Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/3-ghast-guard.54e5f878d1d1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot.
 
 Passive: when a ghast's fireball is about to hit you while one of your Guardian golems (golems bound with a Guardian Core) is near you, the golem knocks it back toward the ghast and the hit never lands.
 
@@ -993,7 +1071,7 @@ Passive: when a ghast's fireball is about to hit you while one of your Guardian 
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `radiusByLevel` | `8, 12, 16` | Blocks from you within which a Guardian knocks fireballs back at levels 1, 2 and 3. |
-| `golemCooldownMillisByLevel` | `10000, 8000, 6000` | Time each Guardian waits between two knocks at levels 1, 2 and 3, in milliseconds. |
+| `golemCooldownMillisByLevel` | `7000, 5000, 3000` | Time each Guardian waits between two knocks at levels 1, 2 and 3, in milliseconds. |
 | `returnSpeed` | `1.2` | Speed of a knocked back fireball. |
 
 ## Pickaxes {#pickaxes .pt-4 .pt-md-0}
@@ -1016,7 +1094,7 @@ Passive: when a Breaker golem with a pickaxe in its home chest breaks a block, i
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `veinByLevel` | `4, 8, 16` | Most connected ore blocks mined after each break at levels 1, 2 and 3. |
+| `veinByLevel` | `8, 16, 24` | Most connected ore blocks mined after each break at levels 1, 2 and 3. |
 | `smeltLevel` | `2` | Level from which iron, gold and copper come out smelted. |
 | `durabilityFloorLevel` | `3` | Level from which the golem's pickaxe never drops below 1 durability. |
 
@@ -1027,7 +1105,7 @@ Passive: when a Breaker golem with a pickaxe in its home chest breaks a block, i
 <video aria-label="Third-person demonstration of Golem Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-pickaxe/2-golem-survey.41e2c1216988-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot.
 
 Passive: when a Breaker golem (a golem that mines the blocks a Breaker Node lists) breaks a block, the ore around the golem gets an outline you can see through blocks for a while, as Quarry Sense shows you.
 
@@ -1035,8 +1113,8 @@ Passive: when a Breaker golem (a golem that mines the blocks a Breaker Node list
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `radiusByLevel` | `6, 9, 12` | Blocks around the golem the scan reaches at levels 1, 2 and 3; half of it up and down. |
-| `glowMillisByLevel` | `10000, 15000, 20000` | How long found ore glows at levels 1, 2 and 3, in milliseconds. |
-| `golemCooldownMillisByLevel` | `60000, 45000, 30000` | Time each golem waits between two scans at levels 1, 2 and 3, in milliseconds. |
+| `glowMillisByLevel` | `15000, 25000, 35000` | How long found ore glows at levels 1, 2 and 3, in milliseconds. |
+| `golemCooldownMillisByLevel` | `35000, 25000, 18000` | Time each golem waits between two scans at levels 1, 2 and 3, in milliseconds. |
 | `maxChecked` | `8000` | Most blocks one scan looks at. |
 | `maxShown` | `24` | Most ore blocks one scan shows. |
 
@@ -1054,7 +1132,7 @@ Passive: each block a Breaker golem (a golem with a Breaker Core, which mines wh
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `maxStacksByLevel` | `2, 3, 4` | Most Stone Skin stacks one golem builds at levels 1, 2 and 3. |
+| `maxStacksByLevel` | `3, 4, 5` | Most Stone Skin stacks one golem builds at levels 1, 2 and 3. |
 | `decayMillis` | `10000` | Time without a break after which a golem's stacks are lost, in milliseconds. |
 | `stacksPerAmplifier` | `2` | Stacks needed for each Resistance level above the first. |
 | `maxAmplifier` | `1` | Highest Resistance amplifier; 1 is Resistance II. |
@@ -1097,7 +1175,7 @@ Passive: every few seconds your iron golems and Guardian golems near you shoot t
 <video aria-label="Third-person demonstration of Pinning Snow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/2-pinning-snow.db2e042b1b78-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Pinning Shot](/adapt/26-skill-ranged#pinning-shot-ranged-pinning-shot).
 
 Passive: with Hunter's Web, each snowball from your frost golems pins the mob it hits, giving it Slowness for part of the time Hunter's Web pins a target. The same mob is pinned again only after a short pause.
 
@@ -1121,7 +1199,7 @@ Passive: when an arrow shot by a mob hits one of your Guardian golems (golems bo
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `returnedByLevel` | `0.3, 0.45, 0.6` | Share of the arrow's damage the shooter takes back, at levels 1, 2 and 3. |
+| `returnedByLevel` | `0.45, 0.65, 0.85` | Share of the arrow's damage the shooter takes back, at levels 1, 2 and 3. |
 | `maxRange` | `32` | Farthest shooter the golem can send an arrow back to, in blocks. |
 
 ## Rift {#rift .pt-4 .pt-md-0}
@@ -1144,7 +1222,7 @@ Passive: a golem whose home chest is an ender chest puts everything it carries i
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `golemsByLevel` | `1, 2, 3` | Most golems that deliver into your ender chest at levels 1, 2 and 3. |
+| `golemsByLevel` | `2, 4, 6` | Most golems that deliver into your ender chest at levels 1, 2 and 3. |
 
 ### Pocket Stasis
 
@@ -1159,7 +1237,7 @@ Passive: when you pack a golem into a Dormant Golem with the Crook, the block mo
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `heldByLevel` | `1, 2, 3` | Most Dormant Golems your ender chest holds this way at levels 1, 2 and 3. |
+| `heldByLevel` | `2, 4, 6` | Most Dormant Golems your ender chest holds this way at levels 1, 2 and 3. |
 
 ### Magnet Gatherers
 
@@ -1175,7 +1253,7 @@ Passive: every second, your Gatherer golems (golems that pick up drops and deliv
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `4, 6, 8` | Blocks around a Gatherer its pull reaches at levels 1, 2 and 3. |
+| `radiusByLevel` | `6, 10, 14` | Blocks around a Gatherer its pull reaches at levels 1, 2 and 3. |
 | `pullSpeed` | `0.4` | Speed drops are pulled at. |
 | `closeEnough` | `1` | Blocks from the golem at which a drop is left alone. |
 | `maxItems` | `16` | Most drops one Gatherer pulls per pulse. |
@@ -1195,7 +1273,7 @@ Golemancy leading Seaborne makes the **Tidal Artificer**. [Swap lead to Seaborne
 <video aria-label="Third-person demonstration of Fortune Anglers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/1-fortune-anglers.ca206b00ccd1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Fisher's Fantasy](/adapt/28-skill-seaborne#fishers-fantasy-seaborne-fishers-fantasy).
 
 Passive: with Deep Fortune, each catch an Angler golem (a golem that fishes at a Fishing Node) lands may add an extra fish to its home chest, and your Angler golems wait less for a bite.
 
@@ -1203,7 +1281,7 @@ Passive: with Deep Fortune, each catch an Angler golem (a golem that fishes at a
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `shareByLevel` | `0.5, 0.75, 1` | Share of your Fisher's Fantasy chance the golem rolls at levels 1, 2 and 3. |
-| `shorterWaitByLevel` | `0.1, 0.2, 0.3` | How much shorter the golem waits for a bite with Fish Whisperer at levels 1, 2 and 3. |
+| `shorterWaitByLevel` | `0.15, 0.3, 0.45` | How much shorter the golem waits for a bite with Fish Whisperer at levels 1, 2 and 3. |
 | `chancePerFantasyLevel` | `0.08` | Chance per Fisher's Fantasy level of one extra catch. |
 
 ### Swimming Gatherers
@@ -1220,7 +1298,7 @@ Passive: every second, your Gatherer golems (golems that pick up drops and deliv
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `6, 9, 12` | Blocks around a Gatherer it reaches drops in water at levels 1, 2 and 3. |
+| `reachByLevel` | `8, 12, 16` | Blocks around a Gatherer it reaches drops in water at levels 1, 2 and 3. |
 | `pullSpeed` | `0.3` | Speed drops in water are drawn in at. |
 | `graceTicks` | `40` | Ticks of Dolphin's Grace a Gatherer in water gets each pulse. |
 | `maxItems` | `16` | Most drops one Gatherer draws in per pulse. |
@@ -1242,7 +1320,7 @@ Passive: your golems standing in water or out in the rain get Regeneration while
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `regenerationByLevel` | `0, 0, 1` | Regeneration amplifier given to wet golems at levels 1, 2 and 3; 0 is Regeneration I. |
-| `reductionByLevel` | `0.05, 0.1, 0.15` | Share of damage wet golems ignore at levels 1, 2 and 3. |
+| `reductionByLevel` | `0.15, 0.25, 0.4` | Share of damage wet golems ignore at levels 1, 2 and 3. |
 | `regenerationTicks` | `60` | Ticks each Regeneration lasts; it is renewed while the golem stays wet. |
 | `radius` | `48` | Blocks from you within which your golems are checked. |
 | `maxGolems` | `16` | Most golems given Regeneration in one pulse. |
@@ -1260,7 +1338,7 @@ Golemancy leading Stealth makes the **Silent Artificer**. [Swap lead to Stealth]
 <video aria-label="Third-person demonstration of Silent Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/1-silent-sentry.9e19bfd905b8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot.
 
 Passive: your Guardian golems (golems bound with a Guardian Core) near you turn invisible and silent. When a mob targets you, the nearest hidden Guardian appears behind it and attacks, and with Death Mark its first hit deals bonus damage. That golem then waits a while before it hides again.
 
@@ -1282,15 +1360,15 @@ Passive: your Guardian golems (golems bound with a Guardian Core) near you turn 
 <video aria-label="Third-person demonstration of Smoking Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/2-smoking-frame.8cb9933eb7d0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot.
 
 Passive: when one of your golems takes a heavy hit (one that costs it a large share of its health), it puffs out a smoke cloud that gives Blindness to its attacker and the mobs around it. If you stand close to the golem, you turn invisible for as long as the cloud lasts.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `cloudMillisByLevel` | `2000, 3000, 4000` | How long the cloud blinds and hides at levels 1, 2 and 3, in milliseconds. |
-| `golemCooldownMillisByLevel` | `40000, 30000, 20000` | Time each golem waits between two clouds at levels 1, 2 and 3, in milliseconds. |
+| `cloudMillisByLevel` | `3000, 5000, 7000` | How long the cloud blinds and hides at levels 1, 2 and 3, in milliseconds. |
+| `golemCooldownMillisByLevel` | `30000, 20000, 14000` | Time each golem waits between two clouds at levels 1, 2 and 3, in milliseconds. |
 | `heavyHitShare` | `0.1` | Share of the golem's maximum health one hit must take to count as heavy. |
 | `heavyHitMinimum` | `4` | Smallest hit that counts as heavy, in health. |
 | `cloudRadius` | `3` | Blocks around the golem the cloud covers. |
@@ -1303,14 +1381,14 @@ Passive: when one of your golems takes a heavy hit (one that costs it a large sh
 <video aria-label="Third-person demonstration of Shared Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/3-shared-shadow.02997d4e246e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Shadowmeld](/adapt/29-skill-stealth#shadowmeld-stealth-shadowmeld).
 
 Passive: while Umbral Form keeps you invisible (sneaking unseen), your nearest golems in Follow mode turn invisible too and mobs cannot target them. They reappear as soon as your invisibility ends.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `golemsByLevel` | `1, 2, 3` | Most following golems hidden with you at levels 1, 2 and 3. |
+| `golemsByLevel` | `2, 4, 6` | Most following golems hidden with you at levels 1, 2 and 3. |
 | `followRadius` | `16` | Blocks from you within which a following golem is hidden. |
 
 ## Swords {#swords .pt-4 .pt-md-0}
@@ -1319,28 +1397,23 @@ Golemancy leading Swords makes the **Bladed Artificer**. [Swap lead to Swords](/
 
 [← Previous](/adapt/mutation-abilities/golemancy#stealth "Silent Artificer") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/golemancy#taming "Wild Artificer")
 
-**Drilled Golems**
+### Drilled Golems
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Drilled Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/1-drilled-golems.e4091386ac49-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Drilled Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/1-drilled-golems.0260fd45a8ec-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Drilled Skeletons
+First slot.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Drilled Skeletons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/1-drilled-skeletons.b568ef2bd0aa-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: when one of your bone golems hits a mob while holding a sword, the hit makes it bleed (damage every second for a few seconds), poisons it and gives it Slowness. Bleed and poison grow with your Witherblade level and Slowness with your Hamstring level. Each golem does this once every few seconds.
+Your golems fighting beside you while you hold a sword strike with your sword skills: Bloody Blade bleeds, Poisoned Blade poisons and Hamstring slows.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.5, 0.7, 1` | Share of your own level of each sword adaptation the golem fights with, at levels 1, 2 and 3. |
+| `shareByLevel` | `0.65, 0.85, 1` | Share of your own level of each sword adaptation the golem fights with, at levels 1, 2 and 3. |
 | `golemCooldownMillis` | `3000` | Time each golem waits between two hits that carry your sword effects, in milliseconds. |
+| `ownerRadius` | `16` | Blocks from the golem within which you must stand, sword in hand. |
 | `bleedDamagePerPulse` | `1` | Bleed damage dealt each second while a bleed lasts. |
 | `bleedPulsesPerLevel` | `1` | Seconds a bleed lasts per level of Bloody Blade the golem fights with. |
 | `poisonTicksPerLevel` | `40` | Poison ticks per level of Poisoned Blade the golem fights with. |
@@ -1354,13 +1427,13 @@ Passive: when one of your bone golems hits a mob while holding a sword, the hit 
 <video aria-label="Third-person demonstration of Golem Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/2-golem-riposte.d11958f69c78-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 Passive: when a mob hits one of your Guardian golems (golems bound with a Guardian Core) near you, Riposte Window opens on that mob as if you had blocked it. Your next sword hit on it before the window closes deals bonus damage.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `coverRadius` | `8` | Blocks from you within which a Guardian's hit counts as meant for you. |
 
 ### Golem Whetstone
@@ -1370,19 +1443,18 @@ Passive: when a mob hits one of your Guardian golems (golems bound with a Guardi
 <video aria-label="Third-person demonstration of Golem Whetstone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/3-golem-whetstone.5e294e8e35dc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot.
 
-Passive: your copper golems standing near their home chest with a grindstone close by sharpen the swords in that chest, one at a time. A sharpened sword deals a little extra damage per hit for a long while.
+Stand by one of your copper golems working beside a grindstone with a sword in hand and it sharpens the blade, as Whetstone Ritual does, so it hits harder for a while after you head out.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `sharpMillisByLevel` | `1200000, 1800000, 2400000` | How long a sharpened sword stays sharp at levels 1, 2 and 3, in milliseconds. |
+| `sharpMillisByLevel` | `1800000, 2700000, 3600000` | How long a sharpened sword stays sharp at levels 1, 2 and 3, in milliseconds. |
 | `golemCooldownMillis` | `60000` | Time each golem waits between two swords, in milliseconds. |
 | `bonusDamage` | `1.5` | Extra damage a sharp sword deals per hit. |
-| `homeReach` | `6` | Blocks from its home chest a golem counts as at home. |
 | `grindstoneReach` | `3` | Blocks from the golem a grindstone may stand. |
-| `radius` | `96` | Blocks from you within which golems sharpen. |
+| `ownerReach` | `4` | Blocks from you a copper golem may stand to sharpen the sword in your hand. |
 
 ## Taming {#taming .pt-4 .pt-md-0}
 
@@ -1427,7 +1499,7 @@ Passive: when a mob hurts one of your pets, your nearest Guardian golem (a golem
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `16, 20, 24` | Blocks from the hurt pet within which a Guardian takes up its defence at levels 1, 2 and 3. |
+| `radiusByLevel` | `20, 26, 32` | Blocks from the hurt pet within which a Guardian takes up its defence at levels 1, 2 and 3. |
 | `commandMillis` | `15000` | How long the Guardian stays on the attacker before it returns, in milliseconds. |
 
 ### Stasis Kennel
@@ -1436,14 +1508,14 @@ Passive: when a mob hurts one of your pets, your nearest Guardian golem (a golem
 <video aria-label="First-person demonstration of Stasis Kennel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/3-stasis-kennel.4deaedd020ae-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Stasis](/adapt/34-skill-golemancy#stasis-golem-stasis).
 
 Right-click one of your pets with the Artificer's Crook to freeze it where it stands: it cannot move or be hurt until you right-click it with the Crook again. Only a few pets can be held this way at once.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `petsByLevel` | `1, 2, 3` | Pets held in stasis at once at levels 1, 2 and 3. |
+| `petsByLevel` | `2, 4, 6` | Pets held in stasis at once at levels 1, 2 and 3. |
 
 ## TragOul {#tragoul .pt-4 .pt-md-0}
 
@@ -1478,14 +1550,14 @@ Right-click one of your skeletal servants while holding a Blank Animus Core or a
 <video aria-label="Third-person demonstration of Bone Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/2-bone-shift.35e97a151e8c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Skeletal Servant](/adapt/32-skill-tragoul#skeletal-servant-tragoul-skeletal-servant).
 
 Passive: when one of your golems dies near you, a skeletal servant rises where it fell and fights for you for a while. It counts toward your skeletal servant limit.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shiftTicksByLevel` | `200, 400, 600` | How long the servant fights at levels 1, 2 and 3, in ticks. |
+| `shiftTicksByLevel` | `400, 800, 1200` | How long the servant fights at levels 1, 2 and 3, in ticks. |
 | `ownerReach` | `64` | Farthest you can be from the fallen golem for a servant to rise, in blocks. |
 
 ### Painful Guard
@@ -1502,7 +1574,7 @@ Passive: each time a mob hits or shoots one of your Guardian golems (golems boun
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `drainByLevel` | `1, 1.5, 2` | Health drained from the attacker and given to the golem per hit, at levels 1, 2 and 3. |
+| `drainByLevel` | `1.5, 2, 3` | Health drained from the attacker and given to the golem per hit, at levels 1, 2 and 3. |
 
 ## Unarmed {#unarmed .pt-4 .pt-md-0}
 
@@ -1524,10 +1596,13 @@ Passive: each of your iron golems counts its punches, and when it lands enough i
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `punchesByLevel` | `6, 5, 4` | Golem punches in a run before the last one hurls the target, at levels 1, 2 and 3. |
+| `punchesByLevel` | `5, 4, 3` | Golem punches in a run before the last one hurls the target, at levels 1, 2 and 3. |
 | `comboWindowMillis` | `4000` | Longest pause between two punches that keeps the run going, in milliseconds. |
 | `hurlSpeed` | `1.1` | Sideways speed of the hurl. |
 | `hurlLift` | `0.5` | Upward speed of the hurl. |
+| `liftTicks` | `12` | Ticks the golem holds the target overhead before the throw, where held throws run. |
+| `liftMass` | `6` | Heaviest target the golem can lift overhead, in hold mass. |
+| `landingDamage` | `4` | Damage the thrown target takes when it lands, where held throws run. |
 
 ### Golem Clap
 
@@ -1536,13 +1611,13 @@ Passive: each of your iron golems counts its punches, and when it lands enough i
 <video aria-label="Third-person demonstration of Golem Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/2-golem-clap.d77c72fa7ec6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+Second slot. Cooldown: 9 s, 7 s, 5 s at levels 1, 2 and 3.
 
 Passive: when enough hostile mobs crowd close around you and one of your Guardian golems (golems bound with a Guardian Core) is nearby, the golem claps and knocks them all back away from you.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `9000, 7000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `swarmSize` | `3` | Hostiles that must be close around you before the golem claps. |
 | `swarmRadius` | `4` | Blocks around you that count as close. |
 | `guardianRadius` | `10` | Blocks from you within which a Guardian can clap. |
@@ -1557,13 +1632,13 @@ Passive: when enough hostile mobs crowd close around you and one of your Guardia
 <video aria-label="Third-person demonstration of Opening Bell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/3-opening-bell.75f8a5bd97c4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 Passive: when one of your iron golems takes a hit right beside you, your next punch with an empty hand within a few seconds deals bonus damage. The bonus grows with your Titan Fists level.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `armedMillis` | `3000` | How long after the golem's hit your bare hand punch counts, in milliseconds. |
 | `besideRadius` | `4` | Blocks from you within which the golem counts as beside you. |
 

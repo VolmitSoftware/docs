@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Nether"
 description: "The abilities of every mutation Nether leads"
 published: true
-date: 2026-12-23T15:41:00.857Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,78 +19,75 @@ Nether leading Agility makes the **Fleet Ashwalker**. [Swap lead to Agility](/ad
 
 [← Previous](/adapt/mutation-abilities/kinetics#unarmed "Iron-Fisted Meteor") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#architect "Stonewrought Ashwalker")
 
-**Brimstone Dash**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Brimstone Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash.766f739dcf24-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Brimstone Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash.d9bcb1a383ec-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Cinder Wake**
+### Cinder Wake
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cinder Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/1-cinder-wake.71fa3898b804-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cinder Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/1-cinder-wake.3df6aac788b0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Thermals**
+First slot. No cooldown.
+
+Passive: after a second of sprinting, your path burns behind you. Anything that runs into the wake is seared and slowed for a moment.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `wakePointMillisByLevel` | `2000, 2500, 3000` | How long each wake point burns, in milliseconds, at levels 1, 2 and 3. |
+| `searDpsByLevel` | `2, 3, 4` | Sear damage per second a creature takes after stepping into the wake, at levels 1, 2 and 3. |
+| `searTicks` | `60` | How long a sear burns, in ticks. |
+| `slowTicks` | `20` | How long a seared mob is slowed, in ticks. Players are never slowed. |
+| `searGapMillis` | `1000` | Shortest time between two sears of one creature, in milliseconds. |
+| `warmMillis` | `1000` | How long you must sprint before the wake starts, in milliseconds. |
+| `dropMillis` | `500` | Time between wake points while you sprint, in milliseconds. |
+| `pointRadius` | `1` | Radius of each wake point, in blocks. |
+| `maxPoints` | `12` | Most live wake points per player. |
+| `checkTicks` | `5` | Ticks between wake checks. |
+
+### Brimstone Dash
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Brimstone Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash.766f739dcf24-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brimstone Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash.d9bcb1a383ec-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. Cooldown: 5 s, 4 s, 3 s at levels 1, 2 and 3.
+
+Passive: an Air Dash that runs into a creature bursts on it, hurting everything close and setting it burning. Bursts need a few seconds between them.
+
+How to use: Sprint, jump and left-click the air to Air Dash into a creature.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `5000, 4000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `damageByLevel` | `5, 7, 9` | Burst damage at the centre, at levels 1, 2 and 3. |
+| `edgeShare` | `0.4` | Share of the centre damage dealt at the burst's edge. |
+| `radius` | `3` | Burst radius, in blocks. |
+| `searTicksByLevel` | `40, 60, 80` | How long creatures in the burst are seared, in ticks, at levels 1, 2 and 3. |
+| `knockback` | `0.8` | Push away from the burst. |
+| `playerShare` | `0.5` | Share of the damage a player in the burst takes; players are never pushed or seared. |
+| `reachBlocks` | `1.5` | How close the dash must pass to a creature, body to body, in blocks. |
+| `sampleTicks` | `6` | Ticks of the dash's path watched for a creature after it starts. |
+| `fallGuardMillis` | `5000` | How long after a burst your next landing takes no fall damage, at most, in milliseconds. |
+
+### Thermals
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Thermals" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/3-thermals.652425ff1db3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Thermals" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/3-thermals.db155bb58cde-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Blaze Stride
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Blaze Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/1-blaze-stride.b90584c6a9e4-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: while you are on fire or standing on a magma block, you sprint faster. Each fire, lava or magma hit that is cancelled before it hurts you, such as by Hellwalker's fire immunity, adds a point of armor, up to a cap, until a few seconds pass without one.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `topSpeedBonus` | `0.33` | Speed bonus while you sprint hot, as a share of base speed; Wind Up's top bonus at its top level. |
-| `speedTicks` | `30` | How long one speed refresh lasts, in ticks. |
-| `refreshMillis` | `1000` | Shortest time between speed refreshes, in milliseconds. |
-| `maxArmorByLevel` | `2, 4, 6` | Most armor plates, at levels 1, 2 and 3. |
-| `plateMillis` | `5000` | How long plates last after the last burn turned away, in milliseconds. |
-
-### Skull Launch
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-skull-launch.001dbab165cc-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. Cooldown: 25 s, 20 s, 15 s at levels 1, 2 and 3.
-
-While you are in midair, look steeply down and throw a wither skull with Wither King (right-click with a wither skeleton skull): instead of flying, it bursts under you and flings you forward the way you face. Your fall distance resets with the launch.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `25000, 20000, 15000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `launchBlocksByLevel` | `6, 8, 10` | Rough launch distance in blocks, at levels 1, 2 and 3. |
-| `lift` | `0.45` | Upward speed the launch adds. |
-| `minimumPitch` | `45` | How far down you must look, in degrees, for the throw to count as at the ground. |
-
-### Fungus Runner
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Fungus Runner" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/3-fungus-runner.61c6d2b7a5a1-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Third slot. No cooldown.
 
-Passive: after you eat a Nether plant with Crimson Feast (right-click a fungus, roots, sprouts or vines to eat it), for a while sprinting costs no hunger, and you sprint faster on netherrack, basalt, soul sand and soul soil.
+Passive: while you are in the air above lava, fire, magma or a lit campfire, your mid-air jumps come back and you fall slowly.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowMillisByLevel` | `30000, 60000, 90000` | How long the meal lasts, in milliseconds, at levels 1, 2 and 3. |
-| `strideSpeed` | `0.2` | Speed bonus while sprinting on netherrack, basalt and soul ground, as a share of base speed. |
+| `columnHeightByLevel` | `8, 12, 16` | How high above a heat block the lift reaches, in blocks, at levels 1, 2 and 3. |
+| `refillMillisByLevel` | `1000, 750, 500` | Time over heat between charge refills, in milliseconds, at levels 1, 2 and 3. |
+| `gravityCutByLevel` | `0.4, 0.5, 0.6` | Share of gravity taken away over heat, at levels 1, 2 and 3. Needs the real gravity attribute. |
+| `checkTicks` | `5` | Ticks between heat checks while you are airborne. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
@@ -98,75 +95,70 @@ Nether leading Architect makes the **Stonewrought Ashwalker**. [Swap lead to Arc
 
 [← Previous](/adapt/mutation-abilities/nether#agility "Fleet Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#axes "Cleaving Ashwalker")
 
-**Lava Casting**
+### Lava Casting
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lava Casting" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/1-lava-casting.c118a369228b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lava Casting" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/1-lava-casting.d805e1447674-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Cooling Field**
+First slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Cooling Field" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-cooling-field.8fc0ac8d0175-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cooling Field" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-cooling-field.1fbf86ba9072-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Passive: when an Architect build lays basalt or blackstone you have run out of, it is cast from a lava bucket you carry. One bucket lays many blocks, and the block you hold as the pattern is never spent.
 
-**Hellroad**
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `blocksPerBucketByLevel` | `16, 32, 64` | Blocks one emptied lava bucket casts, at levels 1, 2 and 3. |
+| `castable` | `"minecraft:basalt", "minecraft:smooth_basalt", "minecraft:polished_basalt", "minecraft:blackstone", "minecraft:polished_blackstone", "minecraft:polished_blackstone_bricks"` | Block ids a build may cast from lava. Keep to plain stone; anything rarer becomes free. |
+| `cooledCuesPerBuild` | `24` | Most cast blocks one build shows cooling. |
+| `cueStaggerTicks` | `1` | Ticks between the cooling of one shown block and the next. |
+
+### Hellroad
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hellroad" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/2-hellroad.0d2beddc06ab-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hellroad" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/2-hellroad.ec0e1d73b7f5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Brickfired Quarry
+Second slot. Cooldown: 45 s, 35 s, 25 s at levels 1, 2 and 3. Requires [Chalk Line](/adapt/12-skill-architect#chalk-line-architect-chalk-line).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Brickfired Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/1-brickfired-quarry.bddaba33a5c2-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Run a chalk fill on a line guide with a pickaxe in your off hand: the netherrack along the line is cleared into a tunnel. Ores and debris stay, glowing, and blocks beside lava or water stay so the tunnel never floods. Nothing drops.
 
-First slot. No cooldown.
-
-Passive: when you mine netherrack, basalt or blackstone, the block can drop already dressed: netherrack as nether bricks, basalt as polished basalt and blackstone as polished blackstone bricks.
+How to use: Sneak-right-click with the chalk wand, pickaxe in the off hand.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.4, 0.7, 1` | Share of matching drops that come out dressed, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `45000, 35000, 25000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lengthByLevel` | `32, 64, 96` | Guide blocks one bore follows, at levels 1, 2 and 3. |
+| `widthByLevel` | `3, 3, 3` | Tunnel width in blocks, at levels 1, 2 and 3. |
+| `heightByLevel` | `3, 3, 4` | Tunnel height in blocks, at levels 1, 2 and 3. |
+| `boreable` | `"minecraft:netherrack", "minecraft:basalt", "minecraft:blackstone", "minecraft:soul_sand", "minecraft:soul_soil", "minecraft:crimson_nylium", "minecraft:warped_nylium", "minecraft:magma_block"` | Block ids the bore clears; placed blocks, ores, debris and containers always stay. |
+| `blocksPerDurability` | `9` | Blocks cleared per point of pickaxe durability. |
+| `markTicks` | `200` | How long ores and blocks left beside lava stay outlined, in ticks. |
+| `marksPerBore` | `48` | Most blocks one bore outlines. |
+| `crackSpacing` | `4` | Guide blocks between the cracks drawn ahead of the bore. |
 
-### Soul Road
+### Cooling Field
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soul Road" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/2-soul-road.439a917bc138-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cooling Field" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-cooling-field.8fc0ac8d0175-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cooling Field" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-cooling-field.1fbf86ba9072-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Third slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3. Requires [Chalk Line](/adapt/12-skill-architect#chalk-line-architect-chalk-line).
 
-Passive: sprinting on soul sand or soul soil that a player placed gives you a burst of speed, so a road you lay through the Nether becomes a fast lane.
+Draw a chalk box over lava and run a chalk fill with an empty off hand: the lava inside cools into basalt. Hold blackstone or basalt to choose the stone; it is not spent.
+
+How to use: Sneak-right-click with the chalk wand, off hand empty or holding the stone to lay.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `soulStriderSpeed` | `0.2` | Soul Strider's speed bonus on soul ground, as a share of base speed. |
-| `multiplierByLevel` | `1.25, 1.5, 2` | How much your own soul road multiplies that bonus, at levels 1, 2 and 3. |
-
-### Strider Paver
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Strider Paver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-strider-paver.5cd5c284727b-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: while you ride a strider over lava, the lava just ahead of and beside it turns to basalt, leaving a path others can walk across. The path cannot be mined and melts back into lava after a while.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `widthByLevel` | `1, 2, 3` | Width of the path in blocks, at levels 1, 2 and 3. |
-| `lead` | `2` | Blocks of path laid ahead of the strider. |
-| `pathTicks` | `400` | How long the path stays before it melts back to lava, in ticks. |
-| `maxPaved` | `512` | Most path blocks standing at once across the server. |
+| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `maxSideByLevel` | `16, 24, 32` | Longest side of the box one fill cools, in blocks, at levels 1, 2 and 3. |
+| `allowedBlocks` | `"minecraft:basalt", "minecraft:smooth_basalt", "minecraft:polished_basalt", "minecraft:blackstone", "minecraft:polished_blackstone", "minecraft:polished_blackstone_bricks"` | Block ids an off-hand block may pick to lay instead of basalt. |
+| `blocksPerTick` | `16` | Lava blocks cooled per tick. |
+| `cueEveryTicks` | `2` | Ticks between the cooling cues of one fill. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
@@ -174,77 +166,78 @@ Nether leading Axes makes the **Cleaving Ashwalker**. [Swap lead to Axes](/adapt
 
 [← Previous](/adapt/mutation-abilities/nether#architect "Stonewrought Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#blocking "Shielded Ashwalker")
 
-**Splitting Heat**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Splitting Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/3-splitting-heat.7d29c86fa5e8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Splitting Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/3-splitting-heat.f86e82a21da7-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Brand Cleave**
+### Brand Cleave
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brand Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/1-brand-cleave.0424f9c3dc02-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Brand Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/1-brand-cleave.2f67c5c1bc04-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Hellfire Axe**
+First slot. No cooldown. Requires [Sundering Cleave](/adapt/upgrades/axes#sundering-cleave-upgraded-axes-sundering-cleave).
+
+Passive: creatures your Cleave reaches are seared by hellfire for a few seconds, and burning targets take an extra armor shred.
+
+How to use: Hit a creature with an axe while you have Sundering Cleave.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `searDpsByLevel` | `1.5, 2, 2.5` | Sear damage per second on each creature the cleave reaches, at levels 1, 2 and 3. |
+| `searTicks` | `80` | How long the sear lasts, in ticks; a new swing restarts it rather than stacking. |
+| `extraShredOnBurning` | `1` | Extra shred stacks a target takes when it was already burning or seared as the swing landed. |
+| `playerDpsShare` | `0.5` | Share of the sear damage a player in the cleave takes. |
+
+### Hellfire Axe
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hellfire Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/2-hellfire-axe.a13aec1723a4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Burning Cleave
+Second slot. No cooldown. Requires [Worldsplitter](/adapt/upgrades/axes#worldsplitter-upgraded-axes-worldsplitter).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Burning Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/1-burning-cleave.764b45c61221-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Passive: where your thrown axe smashes down, the ground burns for a few seconds and sears whatever stands in it. Creatures it passes on the way back are seared too.
 
-First slot. No cooldown.
-
-Passive: while you are on fire, each axe hit also sets a few other mobs in front of you burning, never players or passive animals. If the target you hit is already burning, it also gains an extra shred stack (lowers its armor), building up with repeated hits and fading a few seconds later.
+How to use: Left-click the air with an axe to throw it with Worldsplitter.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `spreadByLevel` | `2, 3, 4` | Most mobs in the cone your fire spreads to, at levels 1, 2 and 3. |
-| `sunderMultiplierByLevel` | `1.25, 1.5, 2` | How strongly Sunder strips a burning target, at levels 1, 2 and 3; 1 adds nothing. |
-| `radius` | `3.5` | Reach of the cone in blocks. |
-| `halfArcDegrees` | `45` | Half the cone's width in degrees. |
-| `shredPerStack` | `1` | Armor one Sunder layer strips before the multiplier. |
-| `toughnessShredRatio` | `0.5` | Toughness stripped per point of armor stripped. |
-| `maxStacks` | `4` | Most extra layers one target carries. |
-| `sunderTicks` | `100` | How long the extra layers last, in ticks. |
+| `radiusByLevel` | `4, 5, 6` | Radius of the burning ground, in blocks, at levels 1, 2 and 3. |
+| `durationTicksByLevel` | `60, 80, 100` | How long the ground burns, in ticks, at levels 1, 2 and 3. |
+| `dpsByLevel` | `2, 3, 4` | Damage per second to creatures in the field and to those the returning axe sears, at levels 1, 2 and 3. |
+| `periodTicks` | `10` | Ticks between the field's damage pulses; each pulse deals the damage of that many ticks. |
+| `returnSearTicks` | `60` | How long creatures struck by the returning axe are seared, in ticks. |
+| `playerDpsShare` | `0.5` | Share of the return sear a player takes. |
 
-### Ember Lumber
+### Splitting Heat
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ember Lumber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/2-ember-lumber.393e73023a3f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Splitting Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/3-splitting-heat.7d29c86fa5e8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splitting Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/3-splitting-heat.f86e82a21da7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-Passive: while you are on fire, logs and wood you break with an axe in your main hand can drop as charcoal instead.
+Passive: swing your axe at an arrow, fireball or wither skull coming at you to chop it apart. It bursts ahead of you as embers that burn what they hit.
+
+How to use: Swing an axe at an arrow, fireball or wither skull flying at you.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.333, 0.667, 1` | Chance each log drop comes out as charcoal, at levels 1, 2 and 3. |
-
-### Ghast Splitter
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghast Splitter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/3-ghast-splitter.12849aead09f-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
-
-Swing an axe (left-click) while a ghast fireball is close to you to destroy it in midair, so it never explodes.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `2, 3, 4` | How close the fireball must be to split, in blocks, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `3, 4, 5` | How close the shot must be to catch it, in blocks, at levels 1, 2 and 3. |
+| `approachDegrees` | `45` | Most degrees a shot's flight may point away from you and still count as coming at you. |
+| `coneRange` | `6` | Length of the ember cone, in blocks. |
+| `coneDegrees` | `90` | Full width of the ember cone, in degrees. |
+| `maxTargets` | `12` | Most creatures one cone hits. |
+| `damageMultiplier` | `1.5` | Cone damage as a multiple of what the shot would have dealt. |
+| `playerShare` | `0.5` | Share of the cone damage a player takes. |
+| `searDps` | `1.5` | Sear damage per second on creatures the cone hits. |
+| `searTicks` | `60` | How long the cone sears what it hits, in ticks. |
+| `arrowBaseDamage` | `2` | Arrow damage per block per tick of speed when the arrow reports none, as vanilla's base of 2. |
+| `fireballDamage` | `6` | What a caught ghast fireball counts as having dealt. |
+| `smallFireballDamage` | `5` | What a caught blaze fireball counts as having dealt. |
+| `witherSkullDamage` | `8` | What a caught wither skull counts as having dealt. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
@@ -252,80 +245,84 @@ Nether leading Blocking makes the **Shielded Ashwalker**. [Swap lead to Blocking
 
 [← Previous](/adapt/mutation-abilities/nether#axes "Cleaving Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#brewing "Distilled Ashwalker")
 
-**Heat Sink**
+### Heat Sink
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Heat Sink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/1-heat-sink.8095d92d4fd3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Heat Sink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/1-heat-sink.098c0f76971a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Molten Wall**
+First slot. Cooldown: 4 s.
+
+Hits your shield blocks fill it with heat. Press swap-hands while blocking to vent it all as a cone of fire.
+
+How to use: Swap-hands while blocking.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `4000, 4000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `capByLevel` | `12, 18, 24` | Most heat the shield holds at levels 1, 2 and 3; a blocked hit stores its damage. |
+| `decayDelayMillis` | `5000` | How long the heat holds after the last blocked hit before it starts to fade, in milliseconds. |
+| `decayPerSecond` | `1` | Heat lost each second once it fades. |
+| `fieryMultiplier` | `2` | Heat multiplier for blocked fire, blasts and wither shots. |
+| `rangeByLevel` | `5, 6, 7` | Length of the vent cone at levels 1, 2 and 3, in blocks. |
+| `coneDegrees` | `70` | Full width of the vent cone, in degrees. |
+| `maxTargets` | `6` | Most creatures one vent hits. |
+| `minShare` | `0.5` | Least share of the whole vented heat each target takes. |
+| `playerShare` | `0.5` | Share of the vent damage and sear a player takes. |
+| `knockback` | `0.9` | Horizontal push the vent gives each creature it hits. |
+| `lift` | `0.35` | Upward push the vent gives each creature it hits. |
+| `searDps` | `1` | Sear damage per second on creatures the vent hits. |
+| `searTicks` | `60` | How long the vent sears what it hits, in ticks. |
+
+### Molten Wall
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Molten Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/2-molten-wall.925318778187-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Molten Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/2-molten-wall.b463a42d4d3c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Scorched Rim**
+Second slot. No cooldown. Requires [Living Wall](/adapt/upgrades/blocking#living-wall-upgraded-blocking-living-wall).
+
+Your planted shield wall glows hot. Monsters pressing it burn, fireballs and wither skulls die against it, and each one caught feeds a burst when you take the wall back.
+
+How to use: Plant a Living Wall, then pick it up.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `searDpsByLevel` | `2, 3, 4` | Sear damage per second on hostile mobs against the wall, at levels 1, 2 and 3. |
+| `searRefreshTicks` | `30` | How long each pulse's sear lasts, in ticks; it is refreshed while the mob stays at the wall. |
+| `pulseTicks` | `20` | Ticks between the wall's sear pulses. |
+| `contactReach` | `0.8` | How far from the glass a mob still counts as pressing the wall, in blocks. |
+| `maxSeared` | `12` | Most mobs one pulse sears. |
+| `burstPerShot` | `2` | Burst damage each caught fireball, blaze shot or wither skull adds. |
+| `burstCapByLevel` | `10, 15, 20` | Most burst damage at levels 1, 2 and 3. |
+| `burstRadius` | `4` | Burst radius around the wall's middle, in blocks. |
+| `edgeShare` | `0.5` | Share of the burst damage left at the edge of its radius. |
+| `burstSearTicks` | `60` | How long the burst sears what it hits, in ticks. |
+| `burstKnockback` | `0.8` | Push the burst gives each creature away from the wall. |
+| `playerShare` | `0.5` | Share of the burst damage a player takes; players are never seared by the wall. |
+
+### Scorched Rim
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Scorched Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/3-scorched-rim.cd752d9f80f5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Scorched Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/3-scorched-rim.f1608d38a069-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Lava Plow
+Third slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Plow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/1-lava-plow.fe07d9739569-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. Cooldown: 3 s.
-
-Raise your shield while you stride across lava with Hellwalker (moving on lava pushes you across it) to push a wave ahead of you that sets mobs in front of you burning and throws them back. Each wave that hits costs a hunger point (half a drumstick).
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `3000, 3000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `waveByLevel` | `1, 2, 3` | Length of the wave ahead of you in blocks, at levels 1, 2 and 3. |
-| `burnTicksByLevel` | `40, 60, 80` | How long struck mobs burn, in ticks, at levels 1, 2 and 3. |
-| `halfWidth` | `1.5` | Half the wave's width in blocks. |
-| `knockback` | `0.9` | Speed the wave throws mobs back with. |
-| `lift` | `0.35` | Upward speed the wave adds. |
-| `foodCost` | `1` | Hunger each wave costs. |
-
-### Ghast Shelter
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghast Shelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/2-ghast-shelter.0484029421a8-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: while you raise your shield, players standing behind you take less damage from ghast fireballs and other explosions.
+Passive: whatever hits your raised shield in melee is seared and weakened for a few seconds, and your shield repairs faster from it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `wardShareByLevel` | `0.5, 0.75, 1` | Share of your Ghast Ward the players behind you get, at levels 1, 2 and 3. |
-| `rangeByLevel` | `4, 6, 8` | How far behind you the cover reaches, in blocks, at levels 1, 2 and 3. |
-
-### Heat Tempered
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Heat Tempered" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/3-heat-tempered.1755ff2c212d-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 1.5 s.
-
-Passive: when a fiery hit lands while your shield is raised (a fireball, a burning arrow or attacker, or a Fire Aspect weapon), you gain a little food and Regeneration, and your shield regains some durability.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `1500, 1500, 1500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `repairByLevel` | `4, 6, 8` | Shield durability restored per blocked fire hit, at levels 1, 2 and 3. |
-| `foodRestore` | `1` | Hunger a blocked fire hit restores. |
-| `saturationRestore` | `0.6` | Saturation a blocked fire hit restores. |
-| `regenTicks` | `40` | Regeneration a blocked fire hit gives, in ticks. |
+| `searDpsByLevel` | `1, 1.5, 2` | Sear damage per second on the attacker, at levels 1, 2 and 3. |
+| `searTicks` | `60` | How long the sear lasts, in ticks; a new block restarts it rather than stacking. |
+| `weaknessTicksByLevel` | `40, 60, 80` | How long the attacker is weakened, in ticks, at levels 1, 2 and 3. |
+| `perAttackerGapMillis` | `1500` | Least time between two sears of the same attacker, in milliseconds. |
+| `repairMultiplier` | `2` | Tempered Aegis repair multiplier from an attacker this shield keeps seared. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
@@ -333,40 +330,25 @@ Nether leading Brewing makes the **Distilled Ashwalker**. [Swap lead to Brewing]
 
 [← Previous](/adapt/mutation-abilities/nether#blocking "Shielded Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#chronos "Timeless Ashwalker")
 
-**Sulphur Pool**
+### Sulphur Pool
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sulphur Pool" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/1-sulphur-pool.42d5058beeb2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sulphur Pool" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/1-sulphur-pool.7cbc43c6cc3e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Burning Draught**
+First slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Burning Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught.9c94a42445fd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Burning Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught.76558a132700-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-### Brimstone Flask
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Brimstone Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/1-brimstone-flask.a47bd87d7eb2-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
-
-Passive: a splash potion you throw leaves a ring of harmless soul fire where it lands for a few seconds. Each mob or player that enters the ring gets the potion's effects once more for part of their time, but harmful effects never touch you. Only your newest ring burns.
+Passive: every splash or lingering potion you throw leaves a patch of soul fire. Hostile creatures that walk into a harmful one are dosed once more and seared while they stand in it. Allies who walk into a helpful one get Fire Resistance and the potion's lasting effects once. A new throw puts the old patch out.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after a ring at levels 1, 2 and 3, in milliseconds. |
-| `radiusAtFirstLevel` | `2` | Ring radius at level 1, in blocks. |
-| `radiusAtTopLevel` | `3.5` | Ring radius at the top level, in blocks. |
-| `durationShareAtFirstLevel` | `0.5` | Share of each lasting effect's duration the ring gives at level 1. |
-| `durationShareAtTopLevel` | `1` | Share of each lasting effect's duration the ring gives at the top level. |
-| `ringTicks` | `80` | How long a ring burns, in ticks. |
-| `pulseTicks` | `10` | Ticks between two checks of who stands in the ring. |
-| `maxTargetsPerPulse` | `12` | Most creatures one check of the ring reaches. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `3, 3.5, 4` | Patch radius in blocks, at levels 1, 2 and 3. |
+| `durationTicksByLevel` | `80, 100, 120` | How long a patch burns, in ticks, at levels 1, 2 and 3. |
+| `searDpsByLevel` | `2, 3, 4` | Sear damage per second inside a harmful patch, at levels 1, 2 and 3. |
+| `fireResistanceTicks` | `200` | Fire Resistance a helpful patch gives allies who walk in, in ticks. |
+| `checkTicks` | `10` | Ticks between two checks of who stands in the patch. |
 
 ### Skull Flask
 
@@ -374,51 +356,50 @@ Passive: a splash potion you throw leaves a ring of harmless soul fire where it 
 <video aria-label="First-person demonstration of Skull Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/2-skull-flask.3572e24fbc13-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-Hold a lingering potion in your off hand and throw a wither skull with Wither King (right-click with a wither skeleton skull) to use the potion: where the skull hits, a cloud gives its effects to everything inside for a few seconds. Harmful effects reach only others, helpful ones only you.
+Sneak and right-click with a splash or lingering potion to throw it as a wither skull. It flies far, hits and blasts where it lands, and leaves a cloud of the potion at full strength. Harmful effects reach only what you may hurt, helpful ones only you and your allies, and Harming and Healing still turn on the undead.
+
+How to use: Sneak-right-click with a splash or lingering potion.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `2, 2.5, 3` | Radius of the cloud in blocks, at levels 1, 2 and 3. |
-| `durationShareByLevel` | `0.5, 0.75, 1` | Share of the potion's effect length the cloud gives, at levels 1, 2 and 3. |
-| `cloudTicks` | `60` | How long the cloud keeps dosing newcomers, in ticks. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cloudRadiusByLevel` | `3, 3.5, 4` | Radius of the cloud in blocks, at levels 1, 2 and 3. |
+| `cloudTicksByLevel` | `80, 120, 160` | How long the cloud keeps dosing newcomers, in ticks, at levels 1, 2 and 3. |
+| `directDamage` | `8` | Damage the skull deals to the creature it strikes. |
+| `blastRadius` | `2.5` | Radius of the skull's blast in blocks. |
+| `witherAmplifier` | `0` | Wither level the struck creature gets, 0 for Wither I. |
+| `witherTicks` | `0` | How long the struck creature withers, in ticks. 0 gives no Wither. |
+| `pulseTicks` | `10` | Ticks between two checks of who stands in the cloud. |
 
-### Piglin Apothecary
+### Burning Draught
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Piglin Apothecary" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-piglin-apothecary.d32f8c42e89a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Burning Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught.9c94a42445fd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Burning Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught.76558a132700-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-Passive: when a piglin near you finishes a barter, it can add a ghast tear, magma cream or blaze powder to what it hands over.
+Passive: drinking a potion within 5 seconds of hitting or being hit sends a ring of fire out from you. Hostile creatures in it take damage, are thrown back and sear for 3 seconds. Players in it are only thrown back.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.05, 0.1, 0.15` | Chance a credited barter adds a brewing ingredient, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `4, 5, 6` | Radius of the ring in blocks, at levels 1, 2 and 3. |
+| `damageByLevel` | `4, 6, 8` | Damage the ring deals to hostile creatures, at levels 1, 2 and 3. |
+| `edgeShare` | `1` | Share of the damage left at the edge of the ring, from 0 to 1. |
+| `searTicks` | `60` | How long hostile creatures sear after the ring, in ticks. |
+| `knockback` | `1` | How hard the ring pushes creatures away. |
+| `combatWindowMillis` | `5000` | How long after a hit given or taken a drink still counts as in a fight, in milliseconds. |
+| `chestHeight` | `1` | Height above your feet the ring starts at, in blocks. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
 Nether leading Chronos makes the **Timeless Ashwalker**. [Swap lead to Chronos](/adapt/mutation-abilities/chronos#nether)
 
 [← Previous](/adapt/mutation-abilities/nether#brewing "Distilled Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#crafting "Forged Ashwalker")
-
-**Quickened Flame**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Quickened Flame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-quickened-flame.562998bf1627-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Quickened Flame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-quickened-flame.ded429acc46d-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Borrowed Heat**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Borrowed Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/3-borrowed-heat.da90cf4a57eb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Borrowed Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/3-borrowed-heat.82f0ade66aae-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Withering Hour
 
@@ -429,50 +410,61 @@ Nether leading Chronos makes the **Timeless Ashwalker**. [Swap lead to Chronos](
 
 First slot. No cooldown.
 
-Passive: where a wither skull you throw with Wither King (right-click with a wither skeleton skull) hits, it leaves a field that lasts a few seconds. Mobs inside are slowed hard and get Wither, and arrows that fly into it stop in midair. Players are not affected.
+Passive: monsters in your Frozen Moment field are withered, their wither and fire stop running out, they cannot heal, and they burn a little more each second. Enemy players there only get Wither I and keep healing.
+
+How to use: Throw an amethyst shard to open a Frozen Moment field.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fieldTicksByLevel` | `40, 60, 60` | How long the field lasts, in ticks, at levels 1, 2 and 3. |
-| `radiusByLevel` | `2, 2.5, 3` | Radius of the field in blocks, at levels 1, 2 and 3. |
-| `slownessAmplifier` | `2` | Slowness strength inside the field, 0 for Slowness I. |
-| `witherTicks` | `40` | Wither length each pulse refreshes, in ticks. |
+| `searDpsByLevel` | `1, 1.5, 2` | Extra sear damage per second on hostile creatures in the field, at levels 1, 2 and 3. |
+| `witherAmplifier` | `1` | Wither strength on hostile creatures in the field, 1 for Wither II. |
+| `playerWitherAmplifier` | `0` | Wither strength on players in the field, 0 for Wither I. |
+| `witherTicks` | `40` | Wither length kept topped up while a creature is in the field, in ticks. |
+| `searTicks` | `20` | Sear length kept topped up while a creature is in the field, in ticks. |
+| `checkTicks` | `2` | Ticks between field sweeps. |
+| `memberCueTicks` | `40` | How long the still flame on a held creature draws, in ticks. |
 
-### Caught Fireball
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Caught Fireball" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-caught-fireball.9cefbc5a781d-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. Cooldown: 10 s.
-
-Passive: a ghast fireball about to hit you stops in midair for a moment instead, then flies on unless you punch it back first.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `10000, 10000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `frozenTicksByLevel` | `20, 30, 40` | How long the fireball stays frozen, in ticks, at levels 1, 2 and 3. |
-
-### Slow Burn
+### Quickened Flame
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Slow Burn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/3-slow-burn.1de2a7a646c4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quickened Flame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-quickened-flame.562998bf1627-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quickened Flame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-quickened-flame.ded429acc46d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Second slot. No cooldown. Requires [Time Lord](/adapt/upgrades/chronos#time-lord-upgraded-chronos-time-lord).
 
-Passive: part of each fire, lava or magma hit on you is delayed and dealt to you a little at a time over the next seconds. Sometimes when fire hurts you or you hit a burning target in melee, some of what you still owe is cleared.
+Passive: hitting a burning creature spends a little bottled time to make the rest of its burn land at once, stronger. Once per target every few seconds.
+
+How to use: Hit a burning creature while you carry Time in a Bottle.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `leechChance` | `0.35` | Chance a fire hit on you, or your hit on a burning target, counts as a Blaze Leech feed. |
-| `leechGapMillis` | `1400` | Shortest time between two Blaze Leech feeds, in milliseconds. |
-| `deferredByLevel` | `0.3, 0.4, 0.5` | Share of fire and lava damage deferred, at levels 1, 2 and 3. |
-| `paidPerProc` | `2` | Debt each Blaze Leech proc pays off; 2 is one heart. |
-| `paidPerPulse` | `1` | Debt taken as damage each payback pulse; 2 is one heart. |
-| `paybackTicks` | `40` | Ticks between payback pulses. |
+| `multiplierByLevel` | `2, 2.5, 3` | Times the remaining burn lands in the burst, at levels 1, 2 and 3. |
+| `capByLevel` | `16, 20, 24` | Most damage one burst deals to a creature, at levels 1, 2 and 3. |
+| `pvpCap` | `8` | Most damage one burst deals to a player. |
+| `bottleMillis` | `5000` | Bottled time one burst spends, in milliseconds. |
+| `perTargetGapMillis` | `3000` | Time before the same target can be burst again, in milliseconds. |
+| `vanillaBurnDps` | `1` | Damage per second vanilla fire deals, used to count the burn left. |
+| `minBurst` | `2` | Least burst worth spending bottled time on. |
+
+### Borrowed Heat
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Borrowed Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/3-borrowed-heat.da90cf4a57eb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/3-borrowed-heat.82f0ade66aae-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Third slot. No cooldown. Requires [Second Chance](/adapt/upgrades/chronos#second-chance-upgraded-chronos-second-chance).
+
+Passive: the damage Second Chance lets you owe is paid by burning enemies near you instead. Needs burning enemies in range; otherwise you pay as usual.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `8, 10, 12` | How far a burning mob can be and still pay a pulse, in blocks, at levels 1, 2 and 3. |
+| `multiplierByLevel` | `1, 1.25, 1.5` | Share of the pulse the paying mob takes, at levels 1, 2 and 3. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
@@ -489,7 +481,7 @@ Nether leading Crafting makes the **Forged Ashwalker**. [Swap lead to Crafting](
 
 First slot. No cooldown.
 
-Passive: netherrack you mine drops as a nether brick instead. From level 2, basalt drops as polished basalt, and at level 3, blackstone drops as polished blackstone.
+Mine netherrack for nether bricks. Higher ranks polish basalt and blackstone. Sneak while mining to keep the raw blocks.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -510,7 +502,7 @@ Passive: when a piglin near you finishes a barter, it can hand over all of its i
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.1, 0.2, 0.3` | Chance a credited barter pays its items a second time, at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.2, 0.35, 0.5` | Chance a credited barter pays its items a second time, at levels 1, 2 and 3. |
 
 ### Smelted Wounds
 
@@ -521,14 +513,16 @@ Passive: when a piglin near you finishes a barter, it can hand over all of its i
 
 Third slot. No cooldown.
 
-Passive: sometimes when fire, lava or magma hurts you, or you hit a burning target in melee, a few raw iron, gold or copper in your inventory smelt into ingots.
+Blaze Leech smelts carried raw iron, gold or copper. Each ingot in the batch adds two temporary hearts, up to six. Stronger absorption stays in place.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `itemsByLevel` | `1, 2, 3` | Raw ores smelted per proc, at levels 1, 2 and 3. |
+| `guardTicksByLevel` | `120, 160, 200` | Duration of the absorption from a batch of ingots, in ticks. |
+| `maxGuardTiers` | `3` | Most absorption tiers a batch grants. |
 | `leechChance` | `0.35` | Chance a fire hit on you, or your hit on a burning target, counts as a Blaze Leech feed. |
 | `leechGapMillis` | `1400` | Shortest time between two Blaze Leech feeds, in milliseconds. |
-| `itemsByLevel` | `1, 2, 3` | Raw ores smelted per proc, at levels 1, 2 and 3. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
 
@@ -567,7 +561,7 @@ Passive: Nether stone you break (netherrack, basalt, blackstone and their polish
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksPerFindByLevel` | `200, 150, 100` | One find per this many Nether stone breaks on average, at levels 1, 2 and 3. |
+| `blocksPerFindByLevel` | `96, 64, 32` | One find per this many Nether stone breaks on average, at levels 1, 2 and 3. |
 | `rareChance` | `0.15` | Share of finds that are a pottery sherd or a gold ingot. |
 
 ### Skull Seek
@@ -595,34 +589,26 @@ Nether leading Enchanting makes the **Runic Ashwalker**. [Swap lead to Enchantin
 
 [← Previous](/adapt/mutation-abilities/nether#discovery "Wayfaring Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#excavation "Earthen Ashwalker")
 
-**Soulbrand**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Soulbrand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/3-soulbrand.46a3f7a384c0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Soulbrand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/3-soulbrand.a1ace5e09e7c-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Soul Kindling**
+### Soul Kindling
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Soul Kindling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/1-soul-kindling.d7252027ca2e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Soul Kindling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/1-soul-kindling.5f0f8d757e85-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Ash Lettering
+First slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Ash Lettering" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/1-ash-lettering.01d83e91a4cd-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. Cooldown: 3 min, 2 min, 90 s at levels 1, 2 and 3.
-
-Passive: when you kill a burning mob while you are on fire or hold a Fire Aspect weapon, it can drop an enchanted book holding the highest enchantment on the gear it wore. Only mobs wearing enchanted gear count.
+Passive: Fire Aspect and Flame burn with soul fire for you: stronger, and even fire-proof monsters burn. Monsters that die burning drop more experience.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `180000, 120000, 90000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.3, 0.5, 0.7` | Chance a burning kill leaves a book, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `searDpsByLevel` | `2, 2.5, 3` | Sear damage per second on mobs, at levels 1, 2 and 3. |
+| `playerSearDps` | `1` | Sear damage per second on players, who take about vanilla burn damage. |
+| `fireAspectTicksPerLevel` | `80` | Sear ticks per Fire Aspect level. |
+| `flameTicks` | `100` | Sear ticks for a Flame arrow. |
+| `xpMultiplierByLevel` | `1.5, 2, 2.5` | Experience multiplier on a natural mob that dies while seared by you, at levels 1, 2 and 3. |
+| `minDamageShare` | `0.6` | Share of the mob's maximum health you must have dealt this life for the experience bonus. |
 
 ### Kindled Blade
 
@@ -631,29 +617,45 @@ Passive: when you kill a burning mob while you are on fire or hold a Fire Aspect
 <video aria-label="Third-person demonstration of Kindled Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/2-kindled-blade.f0abc328c0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 10 s.
+Second slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
 
-Passive: a melee hit with a Fire Aspect weapon while you are not on fire deals bonus damage, and your melee hits keep that bonus for a few seconds after.
+Sneak and swap hands with an enchanted weapon to burn 3 levels: for a few seconds it hits harder for each enchantment level and sears.
+
+How to use: Sneak and press swap-hands with an enchanted weapon.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 10000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `kindledMillisByLevel` | `3000, 4000, 5000` | How long you count as burning after a Fire Aspect hit, in milliseconds, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `levelCost` | `3` | Experience levels the burst costs. |
+| `durationMillisByLevel` | `6000, 7000, 8000` | How long the burst lasts, in milliseconds, at levels 1, 2 and 3. |
+| `bonusCapByLevel` | `8, 12, 16` | Most extra damage per hit, at levels 1, 2 and 3; the extra damage is the weapon's total enchantment levels up to this. |
+| `pvpMultiplier` | `0.5` | Share of the extra damage and sear that lands on players. |
+| `searDps` | `2` | Sear damage per second on mobs for each burst hit. |
+| `playerSearDps` | `1` | Sear damage per second on players for each burst hit. |
+| `searTicks` | `60` | Sear time of each burst hit, in ticks. |
 
-### Bartered Lore
+### Soulbrand
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bartered Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/3-bartered-lore.d81884576866-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soulbrand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/3-soulbrand.46a3f7a384c0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soulbrand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/3-soulbrand.a1ace5e09e7c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: when a piglin near you finishes a barter, it can add an enchanted book of Soul Speed or Fire Protection at a random level.
+Passive: a creature you kill with an enchanted weapon bursts in soul fire, hurting those around it by your weapon's enchantment levels.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.03, 0.05, 0.08` | Chance a credited barter adds an enchanted book, at levels 1, 2 and 3. |
+| `windowMillis` | `5000` | Milliseconds after an enchanted hit in which a kill of that creature bursts. |
+| `capByLevel` | `10, 14, 18` | Most damage a burst deals, at levels 1, 2 and 3; the damage is the weapon's total enchantment levels up to this. |
+| `radiusByLevel` | `3, 4, 5` | Burst radius in blocks, at levels 1, 2 and 3. |
+| `burstsPerSecond` | `6` | Most bursts one player sets off in a second. |
+| `pvpMultiplier` | `0.5` | Share of the burst damage a player in range takes. |
+| `searTicks` | `60` | Sear time on creatures the burst hurts, in ticks. |
+| `chainWindowMillis` | `2000` | Milliseconds in which a creature a burst hurt bursts too if it dies. |
+| `chainDelayTicks` | `2` | Ticks a chained burst waits after the death that set it off. |
 
 ## Excavation {#excavation .pt-4 .pt-md-0}
 
@@ -667,13 +669,13 @@ Nether leading Excavation makes the **Earthen Ashwalker**. [Swap lead to Excavat
 <video aria-label="First-person demonstration of Blasting Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/1-blasting-skull.df5dcee84211-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+First slot. Cooldown: 14 s, 10 s, 6 s at levels 1, 2 and 3.
 
 Passive: when a wither skull you throw with Wither King (right-click with a wither skeleton skull) hits a block, it digs out a 3 by 3 pocket of netherrack and soft ground such as dirt, sand and gravel. The blocks go to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `14000, 10000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `depthByLevel` | `1, 2, 3` | Depth of the 3 by 3 pocket in blocks, at levels 1, 2 and 3. |
 
 ### Ash Treasure
@@ -700,14 +702,14 @@ Passive: Nether stone you break (netherrack, basalt, blackstone and their polish
 <video aria-label="Third-person demonstration of Crater Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/3-crater-salvage.01c9b3d41cfd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 20 s.
+Third slot. Cooldown: 16 s, 12 s, 8 s at levels 1, 2 and 3.
 
 Passive: when a ghast fireball explodes near you, the blocks it destroys close to the blast drop straight into your inventory instead of being lost.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 20000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `1, 2, 3` | Radius around the blast whose blocks you salvage, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `16000, 12000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `2, 3, 4` | Radius around the blast whose blocks you salvage, at levels 1, 2 and 3. |
 | `reach` | `8` | How near the blast you must be to salvage it, in blocks. |
 
 ## Golemancy {#golemancy .pt-4 .pt-md-0}
@@ -715,20 +717,6 @@ Passive: when a ghast fireball explodes near you, the blocks it destroys close t
 Nether leading Golemancy makes the **Clockwork Ashwalker**. [Swap lead to Golemancy](/adapt/mutation-abilities/golemancy#nether)
 
 [← Previous](/adapt/mutation-abilities/nether#excavation "Earthen Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#herbalism "Verdant Ashwalker")
-
-**Furnace Heart**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Furnace Heart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-furnace-heart.36b81bd77629-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Furnace Heart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-furnace-heart.174d67e88f51-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Skull Battery**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Battery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-skull-battery.aaaff1c5af60-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Skull Battery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-skull-battery.e1158cebb498-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Hellforge
 
@@ -739,46 +727,65 @@ Nether leading Golemancy makes the **Clockwork Ashwalker**. [Swap lead to Golema
 
 First slot. No cooldown.
 
-Passive: while you are on fire, your golems near you take no fire, lava or magma damage, and their hits deal bonus damage and set the target burning.
+Passive: your golems cannot be hurt by fire, lava or magma, walk on lava, and shrug off most of a blast.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `6, 9, 12` | How near your golems must be, in blocks, at levels 1, 2 and 3. |
+| `blastWardByLevel` | `0.5, 0.65, 0.8` | Share of explosion and fireball damage your golems ignore, at levels 1, 2 and 3. |
+| `followRange` | `32` | How far from you, in blocks, a golem is still brought along. |
+| `followGapTicks` | `20` | Ticks between the times a golem that cannot reach you is moved to you. |
+| `floatTicks` | `5` | Ticks between checks that keep a golem in lava afloat. |
+| `reach` | `6` | Distance in blocks past which a following golem counts as left behind. |
+| `landRadius` | `3` | How close to you, in blocks, a moved golem lands. |
 
-### Ember Mending
+### Skull Battery
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ember Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-ember-mending.253f057ed86d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Battery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-skull-battery.aaaff1c5af60-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skull Battery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-skull-battery.e1158cebb498-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
 
-Passive: sometimes when fire, lava or magma hurts you, or you hit a burning target in melee, your golems near you regain some health.
+Passive: some of your golems hurl wither skulls at whatever they are fighting, every few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `leechChance` | `0.35` | Chance a fire hit on you, or your hit on a burning target, counts as a Blaze Leech feed. |
-| `leechGapMillis` | `1400` | Shortest time between two Blaze Leech feeds, in milliseconds. |
-| `healByLevel` | `2, 3, 4` | Health each nearby golem regains, at levels 1, 2 and 3. |
-| `range` | `8` | How near your golems must be, in blocks. |
+| `throwersByLevel` | `2, 3, 4` | How many golems throw at once, at levels 1, 2 and 3. |
+| `intervalMillisByLevel` | `8000, 6000, 5000` | Milliseconds between one golem's throws, at levels 1, 2 and 3. |
+| `range` | `16` | Blocks within which a golem's target draws a skull. |
+| `directDamage` | `8` | Damage the skull deals to the creature it strikes. |
+| `blastRadius` | `2` | Radius of the skull blast in blocks. |
+| `witherAmplifier` | `1` | Wither level a struck creature gets, 0 for I. |
+| `witherTicks` | `100` | Ticks the Wither lasts. |
+| `checkTicks` | `10` | Ticks between looks at your golems for targets. |
+| `handHeight` | `0.8` | How high on a golem the skull leaves, as a share of its height. |
+| `muzzle` | `1.2` | How far in front of the golem the skull appears, in blocks. |
 
-### Wither Recruit
+### Furnace Heart
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wither Recruit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-wither-recruit.8737210869fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Furnace Heart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-furnace-heart.36b81bd77629-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Furnace Heart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-furnace-heart.174d67e88f51-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot.
 
-Passive: a wither skeleton you kill can rise again as your servant for a while, holding a stone sword. It attacks the mobs you hit and never targets players, and you can have only one at a time.
+Passive: when one of your golems would be destroyed, it erupts in fire and gets back up with some of its health.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.1, 0.143, 0.2` | Chance a wither skeleton you kill rises for you, at levels 1, 2 and 3. |
-| `servantTicks` | `1200` | How long a recruit serves, in ticks. |
+| `damageByLevel` | `6, 8, 10` | Damage at the centre of the eruption, at levels 1, 2 and 3. |
+| `healthShareByLevel` | `0.25, 0.35, 0.5` | Share of its health the golem returns with, at levels 1, 2 and 3. |
+| `golemCooldownMillisByLevel` | `300000, 240000, 180000` | Milliseconds before the same golem can be saved again, at levels 1, 2 and 3. |
+| `radius` | `4` | Radius of the eruption in blocks. |
+| `edgeShare` | `0.5` | Share of the eruption's damage left at its edge. |
+| `searTicks` | `60` | Ticks the eruption sears what it hits. |
+| `knockback` | `0.6` | How hard the eruption throws creatures back. |
+| `playerShare` | `0.5` | Share of the damage a player takes from the eruption. |
 
 ## Herbalism {#herbalism .pt-4 .pt-md-0}
 
@@ -800,7 +807,7 @@ Passive: each Nether plant you eat with Crimson Feast (right-click a fungus, roo
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fireResistTicksByLevel` | `100, 160, 200` | Fire Resistance each plant gives, in ticks, at levels 1, 2 and 3. |
+| `fireResistTicksByLevel` | `400, 800, 1200` | Fire Resistance each plant gives, in ticks, at levels 1, 2 and 3. |
 
 ### Fungus Rein
 
@@ -809,14 +816,14 @@ Passive: each Nether plant you eat with Crimson Feast (right-click a fungus, roo
 <video aria-label="Third-person demonstration of Fungus Rein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/2-fungus-rein.b2058f4291d1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 20 s.
+Second slot. Cooldown: 18 s, 15 s, 12 s at levels 1, 2 and 3.
 
 Passive: while you ride a strider and carry warped fungus, the strider eats one from your inventory for a burst of speed lasting a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 20000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `burstTicksByLevel` | `80, 120, 160` | How long the burst lasts, in ticks, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `18000, 15000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `burstTicksByLevel` | `160, 240, 360` | How long the burst lasts, in ticks, at levels 1, 2 and 3. |
 | `speedBonus` | `0.6` | Speed bonus of the burst, as a share of the strider's speed. |
 
 ### Leech Feast
@@ -828,14 +835,17 @@ Passive: while you ride a strider and carry warped fungus, the strider eats one 
 
 Third slot. No cooldown.
 
-Passive: sometimes when fire, lava or magma hurts you, or you hit a burning target in melee, you gain a hunger point or two (half a drumstick each).
+Blaze Leech sends a heat wave through nearby hostile creatures, searing them for three seconds even at full hunger. When hungry, you also gain extra food from Herbalist’s Hippo.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `hippoShareByLevel` | `0.5, 0.75, 1` | Share of Herbalist's Hippo's bonus each feed adds, at levels 1, 2 and 3. |
+| `radiusByLevel` | `4, 6, 8` | Heat wave radius in blocks. |
+| `damageByLevel` | `3, 4.5, 6` | Damage at the centre of the wave. |
+| `searTicks` | `60` | Time in ticks the wave sears a hostile. |
 | `leechChance` | `0.35` | Chance a fire hit on you, or your hit on a burning target, counts as a Blaze Leech feed. |
 | `leechGapMillis` | `1400` | Shortest time between two Blaze Leech feeds, in milliseconds. |
-| `hippoShareByLevel` | `0.5, 0.75, 1` | Share of Herbalist's Hippo's bonus each feed adds, at levels 1, 2 and 3. |
 
 ## Hunter {#hunter .pt-4 .pt-md-0}
 
@@ -843,77 +853,73 @@ Nether leading Hunter makes the **Feral Ashwalker**. [Swap lead to Hunter](/adap
 
 [← Previous](/adapt/mutation-abilities/nether#herbalism "Verdant Ashwalker") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/nether#kinetics "Kinetic Ashwalker")
 
-**Kindled Ramp**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Kindled Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-kindled-ramp.9c0521594ce4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Kindled Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-kindled-ramp.4c50c218f07e-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Hunting Skull**
+### Hunting Skull
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hunting Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/1-hunting-skull.6de0ce4a575d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hunting Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/1-hunting-skull.cb512ea0d3dc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Firebrand Quarry**
+First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3. Requires [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail).
+
+Press swap-hands to send a wither skull after the creature you are trailing. It follows the blood trail and counts as a precise kill.
+
+How to use: Swap-hands while trailing a wounded creature.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `32, 48, 64` | How far the trailed creature may be, in blocks, at levels 1, 2 and 3. |
+| `directDamage` | `8` | Damage the skull deals to the creature it strikes. |
+| `blastRadius` | `2` | Radius of the skull blast in blocks. |
+| `witherAmplifier` | `1` | Wither level a struck creature gets, 0 for I. |
+| `witherTicks` | `100` | Ticks the Wither lasts. |
+| `speed` | `1.1` | Blocks the skull moves each tick. |
+| `turnRate` | `0.35` | How sharply the skull turns each step toward its next trail point, from 0 to 1. |
+| `flightTicks` | `160` | Ticks the skull keeps flying before it gives up. |
+| `reach` | `2.5` | Blocks from a trail point at which the skull moves on to the next. |
+| `finishRange` | `6` | Blocks from the prey at which the skull leaves the trail and homes on it. |
+| `creditRange` | `10` | Blocks from the prey inside which a kill counts as precise for Stalker's trophies. |
+| `muzzle` | `1.2` | How far in front of your eyes the skull appears, in blocks. |
+
+### Firebrand Quarry
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Firebrand Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/2-firebrand-quarry.cc8f106aac9e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Firebrand Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/2-firebrand-quarry.acc16d56c68a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Trailing Skull
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Trailing Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/1-trailing-skull.504f43fd8e75-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: a wither skull you throw with Wither King (right-click with a wither skeleton skull) homes in on the last mob you left at half health or lower, if it is close enough. Mobs your skulls kill can drop trophies such as bones, leather or gunpowder, and some drop their head.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `seekRangeByLevel` | `16, 24, 32` | How far the trailed creature may be for the skull to seek it, in blocks, at levels 1, 2 and 3. |
-| `trophyChanceByLevel` | `0.5, 0.75, 1` | Chance a skull kill drops trophies, at levels 1, 2 and 3. |
-| `trailMillis` | `30000` | How long a wounded creature stays trailed, in milliseconds. |
-| `turn` | `0.3` | How sharply the skull turns each step, from 0 to 1. |
-| `seekTicks` | `60` | How long the skull keeps seeking, in ticks. |
-
-### Lucky Barter
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Lucky Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/2-lucky-barter.07c61a8e4bcf-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 Second slot. No cooldown.
 
-Passive: when a piglin near you finishes a barter, it can hand over one of its item stacks a second time.
+Passive: creatures you set on fire are marked as your prey. You see them through walls, rain cannot save them, and your hits on them land harder.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.1, 0.2, 0.3` | Chance a credited barter adds one more of an item it paid, at levels 1, 2 and 3. |
+| `markMillisByLevel` | `8000, 10000, 12000` | How long a mark lasts after the last ignite, in milliseconds, at levels 1, 2 and 3. |
+| `damageBonusByLevel` | `0.15, 0.25, 0.35` | Extra damage your hits deal to a marked mob, at levels 1, 2 and 3. |
+| `pvpBonusCap` | `0.1` | Most extra damage on a marked player, as a share. |
+| `refreshFireTicks` | `60` | Fire ticks a hit on a marked burning creature restores at least. |
+| `refreshSearTicks` | `60` | Ticks a hit restarts a marked creature's sear for. |
+| `keptBurnDps` | `1` | Damage per second of the fire that water cannot put out on a marked mob. |
+| `sweepRadius` | `24` | Blocks around you scanned each second for creatures your fire lit. |
 
-### Blast Adrenaline
+### Kindled Ramp
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blast Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-blast-adrenaline.c4eea2f27fc7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kindled Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-kindled-ramp.9c0521594ce4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kindled Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-kindled-ramp.4c50c218f07e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Apex Predator](/adapt/upgrades/hunter#apex-predator-upgraded-hunter-apex-predator).
 
-Passive: when a ghast fireball or other explosion hurts you, for a few seconds your hits deal bonus damage as if you were badly wounded. If your health is already that low, it adds nothing.
+Passive: when you kill a target you had built up Apex Predator on, your stacks jump to the nearest burning monster.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healthFloorByLevel` | `0.75, 0.5, 0.25` | Health share Adrenaline acts as if you were at, at levels 1, 2 and 3. |
-| `rushMillisByLevel` | `4000, 5000, 6000` | How long the rush lasts, in milliseconds, at levels 1, 2 and 3. |
-| `damageWithoutAdrenaline` | `0.2` | Adrenaline's top damage bonus used when you have not learned Adrenaline. |
+| `rangeByLevel` | `8, 10, 12` | How far from the kill the next burning creature may be, in blocks, at levels 1, 2 and 3. |
+| `keepShareByLevel` | `0.6, 0.8, 1` | Share of the stacks the next creature keeps, at levels 1, 2 and 3. |
 
 ## Kinetics {#kinetics .pt-4 .pt-md-0}
 
@@ -937,6 +943,7 @@ Passive: while you stride across lava with Hellwalker (moving on lava pushes you
 | `cooldownMillisByLevel` | `1000, 1000, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `sprintShareByLevel` | `0.7, 0.85, 1` | Skating speed as a share of sprint speed, at levels 1, 2 and 3. |
 | `bounceBlocksByLevel` | `2, 3, 4` | Height of a bounce off lava in blocks, at levels 1, 2 and 3. |
+| `carve` | `0.3` | Share of the turn toward the look a predicted skater makes each tick, from 0 to 1. |
 
 ### Ghast Launch
 
@@ -945,13 +952,13 @@ Passive: while you stride across lava with Hellwalker (moving on lava pushes you
 <video aria-label="Third-person demonstration of Ghast Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/2-ghast-launch.1000363f6ce7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 12 s, 9 s, 6 s at levels 1, 2 and 3.
 
-Passive: a ghast fireball or explosion that hurts you throws you the way you are looking instead of knocking you back. The landing after it does no fall damage, up to a set height.
+Crouch and jump with your mace to launch along your aim. Blasts can launch you too. Your next landing is cushioned.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `12000, 9000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `launchBlocksByLevel` | `4, 6, 8` | Rough launch distance in blocks, at levels 1, 2 and 3. |
 | `speedPerBlock` | `0.18` | Launch speed per block of distance. |
 | `lift` | `0.35` | Upward speed the launch adds. |
@@ -965,7 +972,7 @@ Passive: a ghast fireball or explosion that hurts you throws you the way you are
 
 Third slot. No cooldown.
 
-Passive: while you ride a strider, your spear hits deal extra damage the faster the strider moves, plus bonus fire damage, and set the target burning.
+Sprint with a spear in the Nether or under Fire Resistance to ignite your target. Lava strides work at any speed, and a strider adds its momentum.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -991,13 +998,14 @@ Nether leading Pickaxes makes the **Deep Ashwalker**. [Swap lead to Pickaxes](/a
 
 First slot. No cooldown.
 
-Passive: while you are on fire, iron, gold and copper ore you mine can drop ingots instead of raw ore. At the top level, ancient debris drops as netherite scrap.
+Smelt ore as you mine in the Nether, near heat, while burning or with Fire Resistance. Rank III also refines ancient debris.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `smeltedByLevel` | `0.5, 0.75, 1` | Share of raw ore drops smelted while you burn, at levels 1, 2 and 3. |
+| `smeltedByLevel` | `0.5, 0.75, 1` | Share of raw ore drops smelted while you burn or mine beside heat, at levels 1, 2 and 3. |
 | `debrisFromLevel` | `3` | First level at which ancient debris comes out as netherite scrap. |
+| `heatReach` | `2` | How many blocks from the ore lava, magma or fire still heats it. |
 
 ### Skull Blast
 
@@ -1005,13 +1013,13 @@ Passive: while you are on fire, iron, gold and copper ore you mine can drop ingo
 <video aria-label="First-person demonstration of Skull Blast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/2-skull-blast.43057e14d815-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 Passive: when a wither skull you throw with Wither King (right-click with a wither skeleton skull) hits a block, it breaks the stone, Nether stone and iron, gold or copper ore around that spot. The blocks go to your inventory, with the ore smelted into ingots.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `radiusByLevel` | `1, 2, 3` | Radius of the blast in blocks, at levels 1, 2 and 3. |
 
 ### Brimstone Skin
@@ -1028,7 +1036,7 @@ Passive: each netherrack, basalt or blackstone block you break adds a stack, and
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksPerStackByLevel` | `6, 4, 3` | Nether stone breaks per stack, at levels 1, 2 and 3. |
+| `blocksPerStackByLevel` | `4, 3, 2` | Nether stone breaks per stack, at levels 1, 2 and 3. |
 | `tierCapByLevel` | `2, 3, 4` | Most Resistance tiers, at levels 1, 2 and 3; Stone Skin reaches 4 at its top level. |
 | `stackDurationMillis` | `6000` | How long stacks last after the last break, in milliseconds. |
 | `effectDurationTicks` | `80` | Resistance length each break refreshes, in ticks. |
@@ -1048,7 +1056,7 @@ Nether leading Ranged makes the **Far-Sighted Ashwalker**. [Swap lead to Ranged]
 
 First slot. No cooldown.
 
-Passive: while you are on fire, arrows you shoot fly burning and set the mob or player they hit burning. From level 2, each such hit also gives you a little food and Regeneration, at most once every few seconds.
+In the Nether, while burning or with Fire Resistance, loose flaming arrows. From rank II, hitting wild prey also feeds you.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1088,13 +1096,14 @@ Start sneaking with a wither skeleton skull in your main hand to see a line, sho
 
 Third slot. No cooldown.
 
-Passive: each time Wither damage on you is cancelled, such as by Wither King's Wither resistance, your next few arrows are charged. A charged arrow gives the mob or player it hits Wither for a few seconds.
+Kill a wild monster or withstand Wither to coat your next arrows with Wither I. A fresh kill refills spent charges.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `arrowsByLevel` | `1, 2, 3` | Arrows charged each time, at levels 1, 2 and 3. |
 | `witherTicks` | `60` | How long a charged arrow withers its target, in ticks. |
+| `chargeTicks` | `600` | How long charged arrows stay charged, in ticks. |
 
 ## Rift {#rift .pt-4 .pt-md-0}
 
@@ -1109,15 +1118,15 @@ Nether leading Rift makes the **Rifted Ashwalker**. [Swap lead to Rift](/adapt/m
 <video aria-label="Third-person demonstration of Ashen Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return.c01b732aa135-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
+First slot. Cooldown: 35 s, 24 s, 15 s at levels 1, 2 and 3.
 
-Passive: when lava hurts you after a fall into it, or would leave your health low, and you carry an ender pearl, the pearl is used and you blink back to the last solid block you stood on, with the fire put out.
+A fall into lava or a dangerous burn sends you back to your last safe footing for one plain pearl. The landing must still be clear, solid and open to you.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healthBelowByLevel` | `3, 4, 5` | Health the lava must drop you below to blink, at levels 1, 2 and 3. |
-| `fallBlocks` | `4` | Fall in blocks that counts as falling into the lava, which blinks you at any health. |
+| `cooldownMillisByLevel` | `35000, 24000, 15000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `healthBelowByLevel` | `5, 7, 10` | Health the lava must drop you below to blink, at levels 1, 2 and 3. |
+| `fallBlocks` | `2.5` | Fall in blocks that counts as falling into the lava, which blinks you at any health. |
 
 ### Warped Step
 
@@ -1126,13 +1135,13 @@ Passive: when lava hurts you after a fall into it, or would leave your health lo
 <video aria-label="Third-person demonstration of Warped Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/2-warped-step.04c8b2654cdc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 10 s.
+Second slot. Cooldown: 8 s, 5 s, 3 s at levels 1, 2 and 3.
 
-Eat a warped fungus with Crimson Feast (right-click it) to blink forward the way you face, to the farthest safe spot on solid ground before a wall.
+Eat warped roots or warped fungus with Crimson Feast to blink toward the farthest clear landing ahead. Sneak to use it even when full.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 10000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 5000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `blinkBlocksByLevel` | `8, 12, 16` | Longest blink in blocks, at levels 1, 2 and 3. |
 
 ### Strider Gate
@@ -1144,13 +1153,14 @@ Eat a warped fungus with Crimson Feast (right-click it) to blink forward the way
 
 Third slot. No cooldown.
 
-Passive: when a teleport, such as a Rift Gate jump (a gate item that returns you to a bound spot), moves you while you ride a strider, the strider is taken along and you land back in its saddle.
+Take your strider through a Rift Gate or along on a pearl jump. It follows a successful landing with room for both of you.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `carryRangeByLevel` | `64, 128, 256` | Longest jump the strider is carried on, in blocks, at levels 1, 2 and 3. |
 | `minimumJump` | `4` | Shortest teleport that counts as a gate jump, in blocks. |
+| `rideGraceMillis` | `1500` | How long after leaving a strider's saddle a jump still takes it along, in milliseconds. |
 
 ## Seaborne {#seaborne .pt-4 .pt-md-0}
 
@@ -1197,7 +1207,7 @@ Passive: while you are wet (in water or rain) and not on fire, your melee hits d
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `bonusShareByLevel` | `0.5, 0.75, 1` | Share of Magma Skin's bonus damage a wet hit deals, at levels 1, 2 and 3. |
-| `burnTicksByLevel` | `20, 40, 60` | How long a scalded target burns, in ticks, at levels 1, 2 and 3. |
+| `burnTicksByLevel` | `60, 90, 120` | How long a scalded target burns, in ticks, at levels 1, 2 and 3. |
 
 ### Hot Spring
 
@@ -1206,14 +1216,14 @@ Passive: while you are wet (in water or rain) and not on fire, your melee hits d
 <video aria-label="Third-person demonstration of Hot Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring.9cf452a2c24f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 4 s.
+Third slot. Cooldown: 3.5 s, 3 s, 2.5 s at levels 1, 2 and 3.
 
 Passive: while you move through water with magma blocks or lava close below or beside you, every few seconds you heal a little, gain some food and get Regeneration.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `4000, 4000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healByLevel` | `1, 2, 3` | Health restored each time, at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `3500, 3000, 2500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `healByLevel` | `2, 3, 4` | Health restored each time, at levels 1, 2 and 3. |
 | `foodRestore` | `1` | Hunger restored each time. |
 | `saturationRestore` | `0.6` | Saturation restored each time. |
 | `regenTicks` | `100` | Regeneration given each time, in ticks. |
@@ -1233,7 +1243,7 @@ Nether leading Stealth makes the **Silent Ashwalker**. [Swap lead to Stealth](/a
 
 First slot. Cooldown: 6 s, 4 s, 3 s at levels 1, 2 and 3.
 
-Passive: while fire, lava or magma is burning you, you leave a smoke cloud where you stand every few seconds. Mobs inside a cloud lose track of you and cannot target you until it clears.
+Crouch in the Nether or under Fire Resistance to drop smoke and lose nearby pursuers. Fire damage also triggers the cloud.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1256,7 +1266,7 @@ Passive: piglins do not target you while you sneak, and at the top level not at 
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `alwaysFromLevel` | `3` | First level at which piglins ignore you even when you are not sneaking. |
-| `extraBrokerRangeByLevel` | `4, 6, 8` | Blocks added to Piglin Broker's range for crediting your barters, at levels 1, 2 and 3. |
+| `extraBrokerRangeByLevel` | `8, 12, 16` | Blocks added to Piglin Broker's range for crediting your barters, at levels 1, 2 and 3. |
 
 ### Ash Cover
 
@@ -1267,13 +1277,14 @@ Passive: piglins do not target you while you sneak, and at the top level not at 
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
 
-Passive: when a ghast fireball hits you and you survive, ghasts and blazes stop targeting you and cannot target you again for a few seconds.
+Stay crouched when a ghast or blaze spots you to disappear in a cloud of ash. Surviving a ghast fireball also hides you from both.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `coverMillisByLevel` | `2000, 3000, 4000` | How long ghasts and blazes lose sight of you, in milliseconds, at levels 1, 2 and 3. |
+| `coverMillisByLevel` | `4000, 6000, 8000` | How long ghasts and blazes lose sight of you, in milliseconds, at levels 1, 2 and 3. |
 | `loseSightRange` | `48` | How far away ghasts and blazes already after you drop you, in blocks. |
+| `cloudRadius` | `3` | Radius of the ash cloud in blocks, where the cloud is a real volume that blocks sight. |
 
 ## Swords {#swords .pt-4 .pt-md-0}
 
@@ -1290,7 +1301,7 @@ Nether leading Swords makes the **Bladed Ashwalker**. [Swap lead to Swords](/ada
 
 First slot. No cooldown.
 
-Passive: while you are on fire, a sword hit makes the target bleed (takes small damage in quick pulses) for a moment. Each pulse sets it burning and can feed you a little food and Regeneration. A new bleed can start only every few seconds.
+While burning, open a bleed with a critical sword strike. Its pulses ignite the target and can feed you. A jump critical keeps its normal damage.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1304,6 +1315,7 @@ Passive: while you are on fire, a sword hit makes the target bleed (takes small 
 | `foodRestore` | `1` | Hunger a feed restores. |
 | `saturationRestore` | `0.6` | Saturation a feed restores. |
 | `regenTicks` | `40` | Regeneration a feed gives, in ticks. |
+| `openingMultiplier` | `1.5` | Damage multiplier for opening cuts that were not already critical. |
 
 ### Skull Opener
 
@@ -1319,7 +1331,7 @@ Passive: when a wither skull you throw with Wither King (right-click with a with
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowMillisByLevel` | `3000, 4000, 5000` | How long a struck mob stays open, in milliseconds, at levels 1, 2 and 3. |
+| `windowMillisByLevel` | `5000, 7500, 10000` | How long a struck mob stays open, in milliseconds, at levels 1, 2 and 3. |
 | `openedHitMultiplier` | `1.5` | Damage multiplier of the follow-up sword hit. |
 
 ### Hot Flow
@@ -1361,7 +1373,7 @@ Passive: your pets near you take no fire, lava or magma damage, and their melee 
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `rangeByLevel` | `6, 9, 12` | How near your pets must be, in blocks, at levels 1, 2 and 3. |
-| `igniteChanceByLevel` | `0.3, 0.6, 1` | Chance a pet's bite sets the target alight, at levels 1, 2 and 3. |
+| `igniteChanceByLevel` | `0.75, 0.9, 1` | Chance a pet's bite sets the target alight, at levels 1, 2 and 3. |
 
 ### Lava Leash
 
@@ -1377,9 +1389,10 @@ Passive: while you stride across lava with Hellwalker (moving on lava pushes you
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `1000, 1000, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `petsByLevel` | `1, 2, 3` | Most pets carried, at levels 1, 2 and 3. |
+| `petsByLevel` | `2, 3, 5` | Most pets carried, at levels 1, 2 and 3. |
 | `range` | `4` | How near your pets must be, in blocks. |
 | `leashMillis` | `2000` | How long a carried pet stays safe from the lava after the last step, in milliseconds. |
+| `followSpeed` | `1.2` | Walking speed of a pet following you over lava, where pets can walk on it. |
 | `pull` | `0.4` | Speed pulling a pet toward you. |
 | `lift` | `0.2` | Upward speed that keeps a pet on the lava surface. |
 
@@ -1397,7 +1410,7 @@ Passive: your pets near you take less damage from ghast fireballs and other expl
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rangeByLevel` | `8, 12, 16` | How near your pets must be, in blocks, at levels 1, 2 and 3. |
+| `rangeByLevel` | `12, 16, 20` | How near your pets must be, in blocks, at levels 1, 2 and 3. |
 | `wardShareByLevel` | `0.5, 0.75, 1` | Share of your Ghast Ward cut your pets get, at levels 1, 2 and 3. |
 
 ## TragOul {#tragoul .pt-4 .pt-md-0}
@@ -1419,7 +1432,7 @@ Passive: damage from a wither skull you throw with Wither King (right-click with
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `siphonByLevel` | `0.2, 0.35, 0.5` | Share of skull damage drunk, at levels 1, 2 and 3. |
+| `siphonByLevel` | `0.3, 0.45, 0.6` | Share of skull damage drunk, at levels 1, 2 and 3. |
 | `novaFromLevel` | `3` | First level at which a skull kill bursts. |
 | `novaRadius` | `4` | Radius of the burst in blocks. |
 | `novaHealthShare` | `0.25` | Share of the corpse's max health the burst deals. |
@@ -1435,7 +1448,7 @@ Passive: damage from a wither skull you throw with Wither King (right-click with
 
 Second slot. No cooldown.
 
-Passive: while you are on fire, damage you deal to a mob or player heals you for a share of it, up to a limit each second. This heals on top of Crimson Tide's own healing.
+Draw health from your attacks with Soul Siphon while in the Nether, under Fire Resistance or burning.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1451,13 +1464,16 @@ Passive: while you are on fire, damage you deal to a mob or player heals you for
 
 Third slot. No cooldown.
 
-Passive: when a mob dies from fire, burning or lava within a few blocks of you, it adds blood to your blood reservoir (Crimson Tide's store of overhealing, spent by TragOul abilities before your health).
+Nearby fire deaths fill your blood reservoir. The latest death leaves a pyre that weakens surrounding hostiles and sears any that stand in it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `heartsByLevel` | `1, 1.5, 2` | Hearts of blood each burned mob stores, at levels 1, 2 and 3. |
 | `reach` | `8` | How near the mob must die, in blocks. |
+| `pyreTicksByLevel` | `120, 160, 200` | Duration of a burial pyre in ticks. |
+| `pyreRadius` | `2.5` | Radius of a burial pyre in blocks. |
+| `pyreDamage` | `3` | Damage per second to hostiles standing in the pyre. |
 
 ## Unarmed {#unarmed .pt-4 .pt-md-0}
 
@@ -1480,7 +1496,7 @@ Passive: while you stand in fire or lava, on a magma block or campfire, or are b
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `chargeMillis` | `2000` | Time between charges while you stand in the heat, in milliseconds. |
-| `maxChargesByLevel` | `2, 3, 5` | Most charges banked at once, at levels 1, 2 and 3. |
+| `maxChargesByLevel` | `3, 4, 5` | Most charges banked at once, at levels 1, 2 and 3. |
 | `damagePerChargeByLevel` | `2, 2.5, 3` | Fire damage each charge adds to the hit, at levels 1, 2 and 3. |
 
 ### Burning Grip
@@ -1492,12 +1508,15 @@ Passive: while you stand in fire or lava, on a magma block or campfire, or are b
 
 Second slot. No cooldown.
 
-While you are on fire, sneak and punch a mob or player with no tool in either hand (the same input that grabs with Seismic Throw) to set it burning. It then takes fire damage every second while you keep sneaking close to it, for a few seconds at most.
+Grapple a creature in the Nether, under Fire Resistance or while burning. Your grip sets it alight and sears it every second you hold on.
+
+How to use: While on fire, sneak and punch with no tool in either hand; keep sneaking to hold on.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damagePerSecondByLevel` | `1, 2, 3` | Fire damage each second a creature stays held, at levels 1, 2 and 3. |
+| `maxHeldMass` | `40` | Heaviest creature a burning grip lifts and holds, where creatures can be held. |
+| `damagePerSecondByLevel` | `2, 3, 4` | Fire damage each second a creature stays held, at levels 1, 2 and 3. |
 | `holdMillis` | `6000` | Longest a hold keeps burning, in milliseconds. |
 | `holdRange` | `5` | How far the held creature may be before the burn stops, in blocks. |
 

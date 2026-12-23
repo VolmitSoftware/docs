@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Hunter"
 description: "The abilities of every mutation Hunter leads"
 published: true
-date: 2026-12-23T15:48:14.378Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,77 +19,68 @@ Hunter leading Agility makes the **Fleet Predator**. [Swap lead to Agility](/ada
 
 [← Previous](/adapt/mutation-abilities/herbalism#unarmed "Iron-Fisted Warden") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/hunter#architect "Stonewrought Predator")
 
-**Near Miss**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Near Miss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/3-near-miss.e1ecdb2b878a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Near Miss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/3-near-miss.0f7e0061e60e-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Skyfang**
+### Skyfang
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Skyfang" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/1-skyfang.c9cce6928e45-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Skyfang" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/1-skyfang.8c6441b93c33-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Run Down**
+First slot. Cooldown: 5 s, 4 s, 3 s at levels 1, 2 and 3. Requires [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner) and [Apex Predator](/adapt/upgrades/hunter#apex-predator-upgraded-hunter-apex-predator).
+
+Air dash toward a creature to dive onto it. Your next hit on it starts with Apex Predator's ramp part built and gives back a mid-air charge.
+
+How to use: Look at a creature and air dash.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `5000, 4000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `coneDegrees` | `25` | Half-angle of the look cone a creature must be in, in degrees. |
+| `reachByLevel` | `10, 12, 14` | Farthest creature a dive locks onto at levels 1, 2 and 3, in blocks. |
+| `rampShareByLevel` | `0.4, 0.6, 0.8` | Share of Apex Predator's ramp cap the dive's hit opens with at levels 1, 2 and 3. |
+| `hitWindowMillis` | `1000` | Time after the dive ends in which the hit still counts, in milliseconds. |
+| `playerStacks` | `2` | Stacks the dive's hit adds against a player instead of the share. |
+| `homingTicks` | `10` | Ticks the dash keeps curving toward the creature. |
+| `turnRadiansPerTick` | `0.35` | Most the dash turns toward the creature each tick, in radians. |
+| `stopReach` | `1.5` | Distance from the creature at which the dive stops, in blocks. |
+
+### Run Down
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Run Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/2-run-down.c9530ae63570-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Run Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/2-run-down.46bc9ef0d7c9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Startle Leap
+Second slot. No cooldown. Requires [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream) and [Apex Predator](/adapt/upgrades/hunter#apex-predator-upgraded-hunter-apex-predator).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Startle Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/1-startle-leap.7d4926d444f0-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
-
-Passive: when a mob or player hits you in melee while you sprint, you are thrown clear, away from the attacker. With Blood Frenzy, the Regeneration from that hit lasts longer and you also get a short burst of Speed.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `throwBlocksByLevel` | `3, 4, 5` | How far you are thrown at levels 1, 2 and 3, in blocks. |
-| `longerByLevel` | `0.25, 0.5, 0.75` | How much longer Blood Frenzy's regeneration and speed last at levels 1, 2 and 3. |
-| `pushPerBlock` | `0.3` | Push per block thrown. |
-| `lift` | `0.4` | Upward lift of the throw. |
-| `frenzySpeedTicks` | `60` | Length of Blood Frenzy's speed burst the extra speed is a share of, in ticks. |
-
-### Running Kill
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Running Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/2-running-kill.204f81fb8be4-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: a kill you make while running at Slipstream's top speed rolls for Stalker's Trail trophies (extra drops and sometimes a head) as if you had sneaked, and may also drop a feather or a rabbit's foot.
+Sprint hits no longer slow you or reset Slipstream's speed, and they add an extra Apex Predator stack. At full speed they hit harder, and a kill passes half your ramp to your next target.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraChanceByLevel` | `0.1, 0.15, 0.2` | Chance of the extra feather or rabbit's foot at levels 1, 2 and 3. |
+| `carryMillis` | `1500` | How long a sprint hit keeps Slipstream's run counted as carried, in milliseconds. |
+| `buildSteps` | `1` | Slipstream build steps each sprint hit adds. |
+| `extraStacks` | `1` | Extra Apex Predator stacks a sprint hit adds on a creature. |
+| `bigGameExtraStacks` | `2` | Extra Apex Predator stacks a sprint hit adds on big game. |
+| `fullSpeedBonusByLevel` | `0.08, 0.12, 0.16` | Extra damage of a sprint hit at Slipstream's top speed at levels 1, 2 and 3. |
+| `carryShare` | `0.5` | Share of the ramp a full-speed kill carries to the next creature. |
+| `carryWindowMillis` | `3000` | How long a carried ramp waits for the next creature hit, in milliseconds. |
+| `sprintBlocksPerTick` | `0.2806` | Sprinting ground speed the restored speed is scaled from, in blocks per tick. |
 
-### Ghost Slide
+### Near Miss
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghost Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/3-ghost-slide.288792146347-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Near Miss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/3-near-miss.e1ecdb2b878a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Near Miss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/3-near-miss.0f7e0061e60e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
+Third slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3. Requires [Untouchable](/adapt/upgrades/agility#untouchable-upgraded-agility-untouchable) and [Blood Frenzy](/adapt/upgrades/hunter#blood-frenzy-upgraded-hunter-blood-frenzy).
 
-Passive: when you start a Slipstream slide (sprint, then sneak) while invisible, the slide carries you farther, and mobs hunting you that you pass close by during it lose track of you.
+A projectile Untouchable sidesteps sets off Blood Frenzy as if it had hit you, and puts its shooter on your blood trail.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `15000, 12000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `longerByLevel` | `0.2, 0.35, 0.5` | How much further the slide carries you at levels 1, 2 and 3. |
-| `slideTicks` | `20` | How long passing mobs are shaken off after the slide starts, in ticks. |
-| `passRadius` | `2` | How close a mob must be to lose track of you, in blocks. |
+| `cooldownMillisByLevel` | `4000, 3000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
@@ -97,76 +88,84 @@ Hunter leading Architect makes the **Stonewrought Predator**. [Swap lead to Arch
 
 [← Previous](/adapt/mutation-abilities/hunter#agility "Fleet Predator") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/hunter#axes "Cleaving Predator")
 
-**Killing Pen**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Killing Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-killing-pen.a2e71c80867a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Killing Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-killing-pen.e712bc42e5e9-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Snap Cover**
+### Snap Cover
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Snap Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/1-snap-cover.57fc6f2fdbfd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Snap Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/1-snap-cover.a312f59eeafe-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Site Watch**
+First slot. Cooldown: 15 s, 12 s, 9 s at levels 1, 2 and 3.
+
+When a shot hits you, a wall of tinted glass rises between you and the shooter for a few seconds. Nothing can break or blow it up. With Stalker's Trail, the shooter goes on your blood trail.
+
+How to use: Get hit by a shot from a mob or player.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `15000, 12000, 9000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `widthByLevel` | `3, 4, 5` | Wall width at levels 1, 2 and 3, in blocks. |
+| `height` | `3` | Wall height in blocks. |
+| `distance` | `2` | Blocks between you and the wall, toward the shooter. |
+| `ticksByLevel` | `100, 140, 180` | How long the wall stands at levels 1, 2 and 3, in ticks. |
+| `rowDelayTicks` | `1` | Ticks between one row of glass and the next as the wall rises. |
+
+### Killing Pen
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Killing Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-killing-pen.a2e71c80867a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Killing Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-killing-pen.e712bc42e5e9-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Second slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3. Requires [Apex Predator](/adapt/upgrades/hunter#apex-predator-upgraded-hunter-apex-predator) and [Master Builder](/adapt/upgrades/architect#master-builder-upgraded-architect-master-builder).
+
+Raise a ring of tinted glass around you and your prey for a while. Walking mobs cannot cross it and your Apex Predator ramp on mobs inside never fades, with an extra stack per hit. It has no roof: flyers, climbers and teleporters still get in. Players can break it, and it stays open beside villagers, golems, pets, mounts and bosses.
+
+How to use: Sneak and press swap hands with a weapon or tool near your prey.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `4, 5, 6` | Ring radius at levels 1, 2 and 3, in blocks. |
+| `height` | `3` | Ring height in blocks. |
+| `ticksByLevel` | `200, 240, 300` | How long the ring stands at levels 1, 2 and 3, in ticks. |
+| `extraStacks` | `1` | Extra Apex Predator stacks each hit on a mob inside the ring adds. |
+| `preyReach` | `8` | How near prey on your ramp or blood trail must be to raise the ring, in blocks. |
+| `gap` | `1` | Blocks of ring left open round bosses, claimed creatures and other players. |
+| `buildBlocksPerTick` | `64` | Most ring blocks placed in one tick. |
+| `snapUp` | `2` | Blocks above your feet a ring column may stand. |
+| `snapDown` | `4` | Blocks below your feet a ring column may stand. |
+| `holdRefreshTicks` | `10` | Ticks between refreshes of the ramp hold on mobs inside. |
+| `holdMarginMillis` | `1000` | Milliseconds the ramp hold outlasts each refresh. |
+
+### Site Watch
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Site Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/3-site-watch.3fd0dc0bf081-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Site Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/3-site-watch.aeed8d27ffd2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Sudden Blind
+Third slot. No cooldown. Requires [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail) and [Master Builder](/adapt/upgrades/architect#master-builder-upgraded-architect-master-builder).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Sudden Blind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/1-sudden-blind.daff1e49e196-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
-
-Passive: when a mob hits you in melee, a wall of tinted glass two blocks high rises in the open space between you and it, then vanishes after a few seconds. Killing that mob before the wall vanishes rolls for Stalker's Trail trophies (extra drops, sometimes a head) as if you had sneaked.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `20000, 16000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `widthByLevel` | `1, 3, 3` | Wall width at levels 1, 2 and 3, in blocks. |
-| `lastsTicksByLevel` | `60, 80, 100` | How long the wall stands at levels 1, 2 and 3, in ticks. |
-
-### Chalked Trail
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Chalked Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-chalked-trail.d06d297010b3-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: while a mob is on your blood trail, white ash marks are left on the ground along its path. Each mark stays for a while, so you can still follow the path after the blood trail itself has ended.
+While you are near what you placed in the last half hour, creepers by it cannot light, mob blasts do not break it, and hostile mobs that come close are snared, put on your blood trail and outlined for you. Stops when you walk away or stand idle for two minutes.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lastsMillisByLevel` | `30000, 45000, 60000` | How long each chalk mark lasts at levels 1, 2 and 3, in milliseconds. |
-| `spacing` | `1.5` | Least distance between two chalk marks, in blocks. |
-| `maxMarks` | `48` | Most chalk marks one player has down at once. |
-
-### Home Ground
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Home Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/3-home-ground.63d676ee40ab-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: your hits on a target standing on a block you placed add extra Apex Predator stacks, so your damage bonus on it climbs faster. Placed blocks stop counting after a while.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraStacksByLevel` | `1, 1, 2` | Extra ramp stacks per hit at levels 1, 2 and 3. |
-| `memoryMillisByLevel` | `600000, 1200000, 1800000` | How long a placed block counts as your ground at levels 1, 2 and 3, in milliseconds. |
-| `maxBlocks` | `2048` | Placed blocks remembered per player. |
+| `creeperRadiusByLevel` | `6, 8, 10` | Creepers this close to your recent placements cannot light, at levels 1, 2 and 3, in blocks. |
+| `snareRadiusByLevel` | `4, 5, 6` | Hostile mobs this close to your recent placements are snared, at levels 1, 2 and 3, in blocks. |
+| `rootTicksByLevel` | `60, 80, 100` | How long a snared mob is rooted at levels 1, 2 and 3, in ticks. |
+| `presenceRange` | `32` | How near your recent placements you must be for the site to be watched, in blocks. |
+| `idleMillis` | `120000` | Milliseconds without moving or acting before the site stops being watched. |
+| `recatchMillis` | `30000` | Milliseconds before the same mob can be snared again. |
+| `placementWindowMillis` | `1800000` | How long a placed block counts as recent work, in milliseconds. |
+| `extraStacks` | `1` | Extra Apex Predator stacks each hit on a snared mob adds. |
+| `presenceGraceMillis` | `1000` | Milliseconds a scan's verdict that you are at the site lasts for blasts and fuses. |
+| `swellReach` | `3` | Distance in blocks from its target at which a creeper counts as lighting, for the snuff effect. |
+| `snuffCueMillis` | `1500` | Least milliseconds between two snuff effects on one creeper. |
+| `sparedCuesPerBlast` | `8` | Most spared blocks one blast flashes. |
+| `flashTicks` | `10` | Ticks the snuff and spared flashes last. |
+| `reloadSlices` | `6` | Slices the half hour is cut into when a saved site is read back after a restart. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
@@ -174,93 +173,81 @@ Hunter leading Axes makes the **Cleaving Predator**. [Swap lead to Axes](/adapt/
 
 [← Previous](/adapt/mutation-abilities/hunter#architect "Stonewrought Predator") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/hunter#blocking "Shielded Predator")
 
-**Wild Turn**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Wild Turn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/3-wild-turn.1f9c9fad4cba-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wild Turn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/3-wild-turn.c394373b6d3b-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Deadfall**
+### Deadfall
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deadfall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/1-deadfall.3be03406351b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deadfall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/1-deadfall.f4fd11307016-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Marking Throw**
+First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3. Requires [Timberfall](/adapt/upgrades/axes#timberfall-upgraded-axes-timberfall) and [Apex Predator](/adapt/upgrades/hunter#apex-predator-upgraded-hunter-apex-predator).
+
+Felling a tree with mobs ahead drops the trunk on them: they take damage, are pinned, and gain your Apex stacks. Big game takes 50% more. Players under it take half and are slowed instead.
+
+How to use: Fell a natural tree with Timberfall while a hostile mob stands ahead of you.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `20000, 16000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `lengthCapByLevel` | `6, 8, 10` | Most blocks the fallen trunk reaches at levels 1, 2 and 3; a shorter trunk reaches its own length. |
+| `damageByLevel` | `6, 9, 12` | Damage each creature under the trunk takes at levels 1, 2 and 3. |
+| `bigGameMultiplier` | `1.5` | Damage multiplier on big game such as hoglins, ravagers and bosses. |
+| `pinTicksByLevel` | `30, 40, 50` | Ticks a creature stays pinned under the trunk at levels 1, 2 and 3; 20 ticks is 1 s. |
+| `stacksByLevel` | `2, 3, 4` | Apex Predator stacks each creature under the trunk starts at, at levels 1, 2 and 3. |
+| `coneDegrees` | `40` | Full width in degrees of the cone round your look that a hostile must stand in. |
+| `range` | `10` | Blocks a hostile may stand from you and still set off the fall. |
+| `maxTargets` | `8` | Most creatures one fall can strike. |
+| `minTrunkLogs` | `3` | Logs a felled trunk needs before it falls on anything. |
+| `hitWidth` | `0.9` | Blocks either side of the trunk's line that a creature's feet may stand and still be struck. |
+| `fallTicks` | `20` | Ticks between the felling and the trunk landing; matches Timberfall's topple. |
+| `playerDamageShare` | `0.5` | Share of the damage a player under the trunk takes. 0.5 is half. |
+| `playerSlowTicks` | `20` | Ticks of Slowness a player under the trunk gets instead of a pin. |
+| `playerSlowAmplifier` | `1` | Slowness amplifier for a player under the trunk; 1 is Slowness II. |
+
+### Marking Throw
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Marking Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/2-marking-throw.fc5399cc2f2a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Marking Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/2-marking-throw.cd23d3ba0c16-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Wounded Swing
+Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3. Requires [Worldsplitter](/adapt/upgrades/axes#worldsplitter-upgraded-axes-worldsplitter), [Apex Predator](/adapt/upgrades/hunter#apex-predator-upgraded-hunter-apex-predator) and [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Wounded Swing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/1-wounded-swing.b22f5021c949-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+An axe you throw marks what it hits: blood trail, Apex Predator stacks and full Sundering Cleave shred.
 
-First slot. No cooldown.
-
-Passive: while you are below full health, your axe hits widen Sundering Cleave's arc (the side hits on targets in front of you), more the lower your health. With Blood Frenzy, those side hits also gain a share of its low-health boost, so they hit harder as your health falls.
+How to use: Throw your axe with Worldsplitter and hit a creature.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bonusShareByLevel` | `0.5, 0.75, 1` | Share of Blood Frenzy's low-health boost added to side hits at levels 1, 2 and 3. |
-| `coneWidthByLevel` | `1.5, 1.75, 2` | How many times as wide Sundering Cleave's cone gets near zero health, at levels 1, 2 and 3. |
-| `maxHalfArcDegrees` | `90` | Widest half angle the widened cone may reach, in degrees. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `stacksByLevel` | `3, 4, 5` | Apex Predator stacks a thrown axe adds to what it hits at levels 1, 2 and 3. |
 
-### Bark Mend
+### Wild Turn
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bark Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/2-bark-mend.1d1b71f56412-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wild Turn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/3-wild-turn.1f9c9fad4cba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wild Turn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/3-wild-turn.c394373b6d3b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
+Third slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3. Requires [Sundering Cleave](/adapt/upgrades/axes#sundering-cleave-upgraded-axes-sundering-cleave) and [Blood Frenzy](/adapt/upgrades/hunter#blood-frenzy-upgraded-hunter-blood-frenzy).
 
-Passive: when a hit you take sets off Blood Frenzy while you carry Bark Hide absorption (a layer of absorption hearts for each log you break with an axe), one layer is spent to make Blood Frenzy's Regeneration last longer.
+After a hit sets off Blood Frenzy, your next axe swing spins all the way round and shreds everything it hits to full.
+
+How to use: Take a hit that sets off Blood Frenzy, then swing your axe within 2 seconds.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraTicksByLevel` | `20, 40, 60` | Regeneration ticks added per spent layer at levels 1, 2 and 3. |
-
-### Big Game Sunder
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Big Game Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/3-big-game-sunder.4eb2d8df4122-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: with Apex Predator, your axe hits on big game (ravagers, iron golems, wardens, elder guardians and bosses) deal extra damage for each Sundering Cleave shred stack it carries. Keep hitting it with an axe to build more shred.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bonusPerStackByLevel` | `0.03, 0.04, 0.05` | Damage added per Sundering Cleave layer on big game at levels 1, 2 and 3. 0.03 is 3%. |
+| `cooldownMillisByLevel` | `8000, 6000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillis` | `2000` | Millis after the frenzy that the next axe swing still turns. |
+| `radiusByLevel` | `4, 4.5, 5` | Blocks round you the turn reaches at levels 1, 2 and 3. |
+| `shareByLevel` | `0.9, 1, 1.1` | Share of the swing's damage every creature round you takes at levels 1, 2 and 3. 1.0 is the full swing. |
+| `playerShare` | `0.75` | Share of that damage a player round you takes; players also get one shred stack, not the full shred. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
 Hunter leading Blocking makes the **Shielded Predator**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#hunter)
 
 [← Previous](/adapt/mutation-abilities/hunter#axes "Cleaving Predator") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/hunter#brewing "Distilled Predator")
-
-**Snaring Wall**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Snaring Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-snaring-wall.9f5055e9095a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Snaring Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-snaring-wall.bfeb3252284d-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Braced Fury**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Braced Fury" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/2-braced-fury.db4fcc58574f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Braced Fury" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/2-braced-fury.52a6a01c7eb7-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Cornered Quarry
 
@@ -269,46 +256,55 @@ Hunter leading Blocking makes the **Shielded Predator**. [Swap lead to Blocking]
 <video aria-label="Third-person demonstration of Cornered Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/1-cornered-quarry.a9e2d215ca14-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Apex Predator](/adapt/upgrades/hunter#apex-predator-upgraded-hunter-apex-predator).
 
-Passive: while you hold a shield in your off hand, melee hits from a target on your blood trail that stands in front of you have a chance to be stopped, without raising the shield. Each stopped hit adds an Apex Predator stack on that target, so your next hits on it deal more damage.
+With a shield in your off hand, front hits from the creature you are ramping are sometimes stopped, more often the more Apex Predator stacks you hold on it. Each stop wears the shield as a block does and adds a stack.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stopChanceByLevel` | `0.333, 0.5, 0.667` | Chance a front melee hit from a trailed mob is stopped at levels 1, 2 and 3. |
+| `perStackByLevel` | `0.06, 0.08, 0.1` | Chance per Apex stack on the attacker that a front hit is stopped, at levels 1, 2 and 3. |
+| `capByLevel` | `0.6, 0.7, 0.8` | Most chance a hit from a creature is stopped, at levels 1, 2 and 3. |
+| `playerPerStackByLevel` | `0.03, 0.04, 0.05` | Chance per Apex stack that a front hit from a player is stopped, at levels 1, 2 and 3. |
+| `playerCap` | `0.3` | Most chance a hit from a player is stopped. |
+| `coneDegrees` | `90` | Width of the front cone a hit must come from, in degrees. |
+| `stacksPerStop` | `1` | Apex Predator stacks each stopped hit adds on the attacker. |
 
-### Tusk Guard
+### Braced Fury
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tusk Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/2-tusk-guard.e463248ea6ed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Braced Fury" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/2-braced-fury.db4fcc58574f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Braced Fury" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/2-braced-fury.52a6a01c7eb7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3. Requires [Blood Frenzy](/adapt/upgrades/hunter#blood-frenzy-upgraded-hunter-blood-frenzy) and [Mirror Guard](/adapt/upgrades/blocking#mirror-guard-upgraded-blocking-mirror-guard).
 
-Passive: with Apex Predator, when big game (ravagers, iron golems, wardens, elder guardians and bosses) hits you while your shield is raised, you take no knockback from that hit and the shield loses less durability.
+Hits you stop with your shield set off Blood Frenzy as if they had landed, and add Apex Predator stacks to the attacker.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `wearCutByLevel` | `0.5, 0.7, 0.9` | Share of the shield wear taken away at levels 1, 2 and 3. |
-| `windowMillis` | `250` | How long after the blocked hit knockback and wear are cut, in milliseconds. |
+| `cooldownMillisByLevel` | `1500, 1250, 1000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `stacksByLevel` | `1, 1, 2` | Apex Predator stacks added on the attacker of each stopped hit, at levels 1, 2 and 3. |
 
-### Trail Return
+### Snaring Wall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trail Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-trail-return.43f2f98774e9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Snaring Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-snaring-wall.9f5055e9095a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Snaring Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-snaring-wall.bfeb3252284d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Living Wall](/adapt/upgrades/blocking#living-wall-upgraded-blocking-living-wall) and [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail).
 
-Passive: with Mirror Guard, projectiles that strike your raised shield are steered at the nearest target on your blood trail within range, instead of going back at the shooter.
+Creatures that reach your planted Living Wall, front, back or ends, are snared there and marked. Each one snared brings your next wall back sooner.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `seekByLevel` | `8, 12, 16` | Farthest trailed mob a sent-back shot seeks at levels 1, 2 and 3, in blocks. |
-| `minSpeed` | `1.2` | Slowest speed a bent shot flies at. |
+| `band` | `2` | How far past each face and end of the wall a creature is snared, in blocks. |
+| `rootTicksByLevel` | `60, 80, 100` | How long a snared creature stays rooted at levels 1, 2 and 3, in ticks. |
+| `extraStacks` | `1` | Apex Predator stacks added to each of your hits on a rooted creature. |
+| `cooldownCutMillis` | `2000` | Time each snared creature takes off Living Wall's next cooldown, in milliseconds. |
+| `maxCutShare` | `0.5` | Most of Living Wall's cooldown the snares of one wall can cut. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
@@ -316,35 +312,25 @@ Hunter leading Brewing makes the **Distilled Predator**. [Swap lead to Brewing](
 
 [← Previous](/adapt/mutation-abilities/hunter#blocking "Shielded Predator") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/hunter#chronos "Timeless Predator")
 
-**Marked Dose**
+### Marked Dose
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Marked Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/1-marked-dose.23804c669009-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Marked Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/1-marked-dose.daf7014876d2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Bitter Blood**
+First slot. No cooldown. Requires [Witch's Shelf](/adapt/upgrades/brewing#witchs-shelf-upgraded-brewing-witchs-shelf) and [Apex Predator](/adapt/upgrades/hunter#apex-predator-upgraded-hunter-apex-predator).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bitter Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/3-bitter-blood.74e8f8b1c36e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bitter Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/3-bitter-blood.ed91fd4a7255-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
+A harmful splash or lingering potion you throw puts every creature it doses on your blood trail. Each holds an Apex Predator floor of one stack per harmful effect on it, for as long as the dose lasts, so switching between them never drops below it. Against players the floor is halved.
 
-### Trophy Reagents
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Reagents" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/1-trophy-reagents.7245e54d6977-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: your Stalker's Trail trophy kills (kills made while sneaking or with a long-range shot) of spiders, blazes, ghasts, rabbits, phantoms, magma cubes and big game may drop an extra brewing item, such as a spider eye or blaze powder. At the top level, big game drops two.
+How to use: Throw a harmful splash or lingering potion at creatures.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.25, 0.5, 0.75` | Chance of the ingredient at levels 1, 2 and 3. |
-| `bigGameReagent` | `"minecraft:ghast_tear"` | Ingredient big game drops, as it has no ingredient of its own. |
+| `perEffectStacks` | `1` | Apex Predator stacks the floor holds per harmful effect on the creature. |
+| `capByLevel` | `2, 3, 4` | Highest floor a dosed creature can hold at levels 1, 2 and 3. |
+| `playerShare` | `0.5` | Share of the floor a dosed player gets, rounded down. |
 
 ### Reflex Swig
 
@@ -353,30 +339,42 @@ Passive: your Stalker's Trail trophy kills (kills made while sneaking or with a 
 <video aria-label="Third-person demonstration of Reflex Swig" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/2-reflex-swig.ec439468a72d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
+Second slot. Cooldown: 40 s, 30 s, 20 s at levels 1, 2 and 3.
 
-Passive: when a hit leaves you below a share of your health, you instantly drink the first Potion of Healing or Regeneration in your hotbar, without switching to it or stopping. The empty bottle stays in its slot.
+A non-lethal hit that drops you low makes you drink the first protective potion from the left of your hotbar at once: healing, regeneration, resistance, absorption, health boost, fire resistance against fire, or the Apothecary elixir. Turtle Master is skipped. Against mobs the potion lasts longer and heals more the closer to death you are. A hit from a player drinks it as brewed and doubles the cooldown. While ready, a swirl of potion colour circles your head.
+
+How to use: Take a non-lethal hit that leaves you low, with a protective potion on your hotbar.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `60000, 45000, 30000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healthFraction` | `0.5` | Share of your health a hit must drop you below. |
+| `cooldownMillisByLevel` | `40000, 30000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `healthFractionByLevel` | `0.5, 0.5, 0.6` | Share of your health a hit must leave you below, at levels 1, 2 and 3. |
+| `boostByLevel` | `1.25, 1.5, 2` | Most a drink can lengthen its effects and its instant healing, at levels 1, 2 and 3, reached at zero health. |
+| `playerBoost` | `1` | Strength multiplier of a drink after a hit from a player. |
+| `playerCooldownMultiplier` | `2` | How many times longer the cooldown lasts after a hit from a player. |
+| `protectiveEffects` | `"minecraft:instant_health", "minecraft:regeneration", "minecraft:resistance", "minecraft:absorption", "minecraft:health_boost"` | Effects that make a potion protective. |
+| `excludedEffects` | `"minecraft:slowness"` | Effects that keep a potion from being drunk by the reflex. |
 
-### Blooded Vial
+### Bitter Blood
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blooded Vial" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/3-blooded-vial.0e1ca7ce99d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bitter Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/3-bitter-blood.74e8f8b1c36e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bitter Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/3-bitter-blood.ed91fd4a7255-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3. Requires [Blood Frenzy](/adapt/upgrades/hunter#blood-frenzy-upgraded-hunter-blood-frenzy) and [Witch's Shelf](/adapt/upgrades/brewing#witchs-shelf-upgraded-brewing-witchs-shelf).
 
-Passive: killing a mob on your blood trail may drop a Blooded Vial, a honey bottle that gives you Strength for a while when you drink it, along with what honey normally does.
+When Blood Frenzy fires from a hit by a living attacker, your harmful effects with the most time left (poison, wither, slowness, weakness, mining fatigue, blindness, darkness, nausea, levitation) leave you and land on the attacker for their remaining time. Effects passed to a player last at most 10 seconds.
+
+How to use: Carry a harmful effect and get hit by a living attacker so Blood Frenzy fires.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.1, 0.15, 0.2` | Chance of a vial at levels 1, 2 and 3. |
-| `draughtTicksByLevel` | `600, 900, 1200` | Strength the vial gives at levels 1, 2 and 3, in ticks. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `effectsByLevel` | `1, 1, 2` | How many harmful effects move at levels 1, 2 and 3. |
+| `amplifierBonusByLevel` | `0, 0, 1` | Levels added to each returned effect at levels 1, 2 and 3. |
+| `playerCapTicks` | `200` | Longest an effect passed to a player can last, in ticks. |
+| `effects` | `"minecraft:poison", "minecraft:wither", "minecraft:slowness", "minecraft:weakness", "minecraft:mining_fatigue", "minecraft:blindness", "minecraft:darkness", "minecraft:nausea", "minecraft:levitation"` | Effects that can move, never Blood Frenzy's own Hunger. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
@@ -384,74 +382,75 @@ Hunter leading Chronos makes the **Timeless Predator**. [Swap lead to Chronos](/
 
 [← Previous](/adapt/mutation-abilities/hunter#brewing "Distilled Predator") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/hunter#crafting "Forged Predator")
 
-**Reprise**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Reprise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/2-reprise.4b389e4ba154-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Reprise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/2-reprise.1bb23cdd015b-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Slow Blood**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Slow Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/3-slow-blood.86b3a0b0b86c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Slow Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/3-slow-blood.577ce65d5b5a-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Wound Clock**
+### Wound Clock
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wound Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/1-wound-clock.954f18db2656-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wound Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/1-wound-clock.41e2eac148d0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Patient Predator
+First slot. No cooldown. Requires [Frozen Moment](/adapt/upgrades/chronos#frozen-moment-upgraded-chronos-frozen-moment) and [Apex Predator](/adapt/upgrades/hunter#apex-predator-upgraded-hunter-apex-predator).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Patient Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/1-patient-predator.f2c049a1b363-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Creatures you strike inside your stasis field gain Apex Predator stacks every second they stay in it, each on its own count, and keep them a little after. Your hits in the field ramp twice as fast. Players in the field gain at most 2 stacks this way.
 
-First slot. No cooldown.
-
-Passive: Apex Predator remembers your stacks on your last few targets for a while. If you switch targets or stop hitting, then come back to one of them in time, your next hit on it picks up its old stacks again.
+How to use: Throw a Frozen Moment field, then hit each creature inside it once.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `keptMillisByLevel` | `10000, 20000, 30000` | How long a mob's stacks are kept at levels 1, 2 and 3, in milliseconds. |
-| `targetsByLevel` | `2, 3, 4` | Mobs whose stacks are kept at once at levels 1, 2 and 3. |
+| `stacksPerSecond` | `1` | Stacks a struck creature gains each second in your field. |
+| `bigGameStacksPerSecond` | `2` | Stacks big game gains each second in your field. |
+| `hitStacksInField` | `2` | Stacks each of your hits on a creature in the field counts, instead of one. |
+| `holdAfterMillisByLevel` | `3000, 4000, 5000` | How long stacks hold after a creature leaves the field or it closes, at levels 1, 2 and 3, in milliseconds. |
+| `playerMaxStacks` | `2` | Most stacks a player in your field gains this way. |
+| `maxTracked` | `16` | Most struck creatures counted at once. |
+| `pulseMillis` | `1000` | Milliseconds between two field pulses; the stack hold covers one pulse more than the hold. |
 
-### Hunted Mark
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunted Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/2-hunted-mark.9855098310d6-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. Cooldown: 90 s, 70 s, 50 s at levels 1, 2 and 3.
-
-Passive: when a hit leaves you below half health, the spot where you stood a moment before is marked for a while. Your next Second Chance rewind input (sneak and press swap hands) takes you back to that spot instead, restoring the health you had there if it was higher.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `90000, 70000, 50000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `backMillisByLevel` | `1000, 2000, 3000` | How far back the mark reaches at levels 1, 2 and 3, in milliseconds. |
-| `markMillis` | `30000` | How long the mark waits for your rewind, in milliseconds. |
-
-### Clean Hour
+### Reprise
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Clean Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/3-clean-hour.0e12a768e8e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Reprise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/2-reprise.4b389e4ba154-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reprise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/2-reprise.1bb23cdd015b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Second slot. No cooldown. Requires [Second Chance](/adapt/upgrades/chronos#second-chance-upgraded-chronos-second-chance), [Blood Frenzy](/adapt/upgrades/hunter#blood-frenzy-upgraded-hunter-blood-frenzy) and [Apex Predator](/adapt/upgrades/hunter#apex-predator-upgraded-hunter-apex-predator).
 
-Passive: with Time Lord, each Stalker's Trail trophy kill (a kill made while sneaking or with a long-range shot) adds stored time to the first chrono bottle you carry that is not full. Big game (ravagers, iron golems, wardens, elder guardians and bosses) adds extra time.
+Kills at full Apex Predator ramp wind Second Chance back. Every rewind sets off Blood Frenzy as if you were at the lowest health you had in those seconds, free of Hunger, and keeps your ramp on your last target at half its cap or more. Player kills and farmed kills do not count.
+
+How to use: Kill creatures at full Apex Predator ramp, then rewind with Second Chance.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `secondsByLevel` | `2, 3, 5` | Seconds banked per clean kill at levels 1, 2 and 3. |
-| `bigGameSecondsByLevel` | `10, 8, 6` | Extra seconds banked for big game at levels 1, 2 and 3. |
+| `refillMillisByLevel` | `10000, 15000, 20000` | Recharge a kill at full ramp takes off Second Chance at levels 1, 2 and 3, in milliseconds. |
+| `bigGameRefillMillisByLevel` | `20000, 30000, 40000` | Recharge a big game kill at full ramp takes off at levels 1, 2 and 3, in milliseconds. |
+| `manualFloorMillis` | `45000` | Soonest Second Chance can come back after a manual rewind, in milliseconds. |
+| `saveFloorMillis` | `90000` | Soonest Second Chance can come back after a death save, in milliseconds. |
+| `rampShareKept` | `0.5` | Share of the ramp cap the last target's ramp is raised to on a rewind. |
+
+### Slow Blood
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Slow Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/3-slow-blood.86b3a0b0b86c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slow Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/3-slow-blood.577ce65d5b5a-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Third slot. No cooldown. Requires [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail) and [Frozen Moment](/adapt/upgrades/chronos#frozen-moment-upgraded-chronos-frozen-moment).
+
+Creatures on your blood trail are slowed, cannot regenerate, attack less often, and their shots at you fly slower but hit as hard as normal. Bosses are only slowed. Players are slowed for a few seconds, then not again for a while.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `slowAmplifierByLevel` | `0, 1, 1` | Slowness amplifier on trailed creatures at levels 1, 2 and 3; 0 is Slowness I. |
+| `attackSlowByLevel` | `0.25, 0.35, 0.5` | Share by which trailed melee mobs swing less often at levels 1, 2 and 3. |
+| `projectileSpeedByLevel` | `0.7, 0.6, 0.5` | Speed of a trailed mob's shot at you at levels 1, 2 and 3, as a share of its normal speed. |
+| `range` | `24` | How far trailed creatures may be from you, in blocks. |
+| `playerSlowMillis` | `6000` | Longest a player on your trail stays slowed, in milliseconds. |
+| `playerImmuneMillis` | `20000` | How long a player cannot be slowed again afterwards, in milliseconds. |
+| `playerSlowAmplifier` | `0` | Slowness amplifier on players; 0 is Slowness I. |
+| `refreshTicks` | `30` | Ticks each refresh of the slow lasts; refreshed every second. |
+| `swingTicks` | `20` | A melee mob's normal ticks between swings, which the attack slow stretches. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
@@ -466,14 +465,15 @@ Hunter leading Crafting makes the **Forged Predator**. [Swap lead to Crafting](/
 <video aria-label="Third-person demonstration of Field Dressing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/1-field-dressing.86810043b9ea-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Bulk Artisan](/adapt/17-skill-crafting#bulk-artisan-crafting-bulk-artisan).
 
 Passive: with Field Workshop, a few of the drops from each mob you kill are turned into useful items on the spot: bones into bone meal, string into white wool and rotten flesh into leather. Items Drop to Inventory then sends them to your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `itemsByLevel` | `2, 4, 8` | Drop items converted per kill at levels 1, 2 and 3. |
+| `itemsByLevel` | `4, 8, 16` | Drop items converted per kill at levels 1, 2 and 3. |
+| `halfwayTicks` | `6` | Ticks the raw drop flies before it turns into its product where clients draw fly-ins. |
 
 ### Lucky Craft
 
@@ -481,15 +481,15 @@ Passive: with Field Workshop, a few of the drops from each mob you kill are turn
 <video aria-label="First-person demonstration of Lucky Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/2-lucky-craft.0e6f0797ffa6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Hunter's Luck](/adapt/22-skill-hunter#hunters-luck-hunter-luck) and [Masterwork](/adapt/17-skill-crafting#masterwork-crafting-masterwork).
 
-Passive: for a while after a hit you take gives you Hunter's Luck, any tool or armor you craft that comes out without a Grand Artisan masterwork bonus (extra durability and an enchantment) gets a second chance to roll one.
+Hunter's Luck from a hit also raises your Masterwork rolls for a few minutes: gear you craft plain gets a second Masterwork chance.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.05, 0.08, 0.12` | Second Masterwork chance at levels 1, 2 and 3. |
-| `windowMillis` | `60000` | How long the luck lasts after the hit, in milliseconds. |
+| `chanceByLevel` | `0.15, 0.25, 0.4` | Second Masterwork chance at levels 1, 2 and 3. |
+| `windowMillis` | `300000` | How long the luck lasts after the hit, in milliseconds. |
 
 ### Honed Focus
 
@@ -505,7 +505,7 @@ Passive: once your Apex Predator stacks on a target reach their cap, each furthe
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `durabilityPerStepByLevel` | `150, 120, 100` | Masterwork durability per extra ramp step at levels 1, 2 and 3. |
+| `durabilityPerStepByLevel` | `100, 75, 50` | Masterwork durability per extra ramp step at levels 1, 2 and 3. |
 | `maxSteps` | `3` | Most extra ramp steps. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
@@ -521,16 +521,16 @@ Hunter leading Discovery makes the **Wayfaring Predator**. [Swap lead to Discove
 <video aria-label="Third-person demonstration of Big Game Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass.03a56cd1d73b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. Cooldown: 7 s, 5 s, 3 s at levels 1, 2 and 3. Requires [Omniscience](/adapt/upgrades/discovery#omniscience-upgraded-discovery-omniscience).
 
-Passive: with Omniscience, your action bar shows the nearest ravager, warden or elder guardian within range, with its distance and compass direction. The readout updates every couple of seconds while one is near.
+Omniscience points out the biggest wild game near you: a ravager, warden or elder guardian stays on your compass, and the first hoglin, polar bear or other big beast you come near is flagged once.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `7000, 5000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `reachByLevel` | `64, 96, 128` | How far the quarry is sensed at levels 1, 2 and 3, in blocks. |
 | `verticalReach` | `48` | How far above and below you the search reaches, in blocks. |
-| `quarries` | `"minecraft:ravager", "minecraft:warden", "minecraft:elder_guardian"` | Entity ids counted as quarry. |
+| `speciesQuietMillis` | `300000` | How long a species of elite game stays quiet after it was flagged, in milliseconds. |
 
 ### First Trophy
 
@@ -545,7 +545,7 @@ Passive: the first time you kill each kind of mob (the kill Explorer's Luck rewa
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `headMultiplierByLevel` | `1.5, 2, 3` | Times Trophy Skinner's head chance on a first kill at levels 1, 2 and 3. |
+| `headMultiplierByLevel` | `2, 3, 5` | Times Trophy Skinner's head chance on a first kill at levels 1, 2 and 3. |
 
 ### Snare Alarm
 
@@ -561,7 +561,7 @@ Passive: with Omniscience, when one of your Stalker's Trail snares roots or catc
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shownMillisByLevel` | `10000, 20000, 30000` | How long the catch is shown at levels 1, 2 and 3, in milliseconds. |
+| `shownMillisByLevel` | `20000, 40000, 60000` | How long the catch is shown at levels 1, 2 and 3, in milliseconds. |
 | `reachByLevel` | `64, 128, 256` | Farthest you can be from the catch at levels 1, 2 and 3, in blocks. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
@@ -577,14 +577,14 @@ Hunter leading Enchanting makes the **Runic Predator**. [Swap lead to Enchanting
 <video aria-label="Third-person demonstration of Enchanted Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/1-enchanted-quarry.90ee88855e89-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail).
 
 Passive: killing a mob on your blood trail that wears or holds enchanted gear may drop one of that gear's enchantments as an enchanted book, on top of Arcane Siphon's own chance.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bookChanceByLevel` | `0.5, 0.75, 1` | Chance of the book at levels 1, 2 and 3. |
+| `bookChanceByLevel` | `0.75, 0.9, 1` | Chance of the book at levels 1, 2 and 3. |
 
 ### Trophy Tome
 
@@ -593,14 +593,16 @@ Passive: killing a mob on your blood trail that wears or holds enchanted gear ma
 <video aria-label="Third-person demonstration of Trophy Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/2-trophy-tome.e0150bee0297-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail).
 
-Passive: a Stalker's Trail trophy kill (made while sneaking or with a long-range shot) of big game may drop an enchanted book for hunting its kind. Big game is ravagers, iron golems, wardens, elder guardians and bosses. Smite is for undead, Impaling for elder guardians, Sharpness for the rest.
+A clean kill of big game, from hoglins and ghasts to ravagers, can leave an enchanted book made for that quarry: Smite for the undead, Impaling for sea beasts, Sharpness for the rest.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.2, 0.35, 0.5` | Chance of the book at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.35, 0.6, 0.85` | Chance of the book from big game at levels 1, 2 and 3. |
+| `eliteChanceShare` | `0.5` | Share of that chance an elite kill, such as a hoglin or ghast, rolls at. |
+| `eliteMaxBookLevel` | `2` | Highest book level an elite kill leaves. |
 
 ### Rune Trail
 
@@ -609,13 +611,14 @@ Passive: a Stalker's Trail trophy kill (made while sneaking or with a long-range
 <video aria-label="Third-person demonstration of Rune Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/3-rune-trail.015f462c97a4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail).
 
-Passive: while the nearest mob on your blood trail wears or holds enchanted gear, your action bar names the enchantments on that gear, with their levels. Higher levels name more of them.
+Read the enchantments on a tracked mob and strike it harder while its gear and trail are visible to you.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `bonusByLevel` | `0.15, 0.25, 0.4` | Bonus damage to the enchanted mob whose gear you are reading. |
 | `shownByLevel` | `1, 2, 99` | Enchantments named at levels 1, 2 and 3; the all-at value or more names every one. |
 | `allAt` | `99` | Count at which every enchantment is named. |
 
@@ -625,20 +628,6 @@ Hunter leading Excavation makes the **Earthen Predator**. [Swap lead to Excavati
 
 [← Previous](/adapt/mutation-abilities/hunter#enchanting "Runic Predator") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/hunter#golemancy "Clockwork Predator")
 
-**Grit Blind**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Grit Blind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-grit-blind.4585832d77e2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grit Blind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-grit-blind.cb0812306422-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Tripping Ground**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Tripping Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-tripping-ground.f8b274e616c0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tripping Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-tripping-ground.744650da5558-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 ### Go to Ground
 
 <div class="adapt-demo">
@@ -646,48 +635,71 @@ Hunter leading Excavation makes the **Earthen Predator**. [Swap lead to Excavati
 <video aria-label="Third-person demonstration of Go to Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/1-go-to-ground.83f07c18cfe7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 25 s, 20 s, 15 s at levels 1, 2 and 3.
+First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3. Requires [Landshaper](/adapt/upgrades/excavation#landshaper-upgraded-excavation-landshaper) and [Blood Frenzy](/adapt/upgrades/hunter#blood-frenzy-upgraded-hunter-blood-frenzy).
 
-Passive: when you survive a hit while standing on dirt, grass, sand, gravel or other soft ground, you sink two blocks into it and the ground closes over you for a few seconds, then you return to the surface. Mobs hunting you lose track of you, and any Regeneration you have becomes one level stronger.
+Sneak-dig the ground under you while hunted to sink out of sight for a few seconds. Mobs lose you, your regeneration runs a level stronger, and the ground bursts open when you come up, throwing creatures nearby and arming an ambush hit.
+
+How to use: Sneak and dig the block under you with a shovel.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `25000, 20000, 15000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `underTicksByLevel` | `40, 60, 60` | How long you stay under at levels 1, 2 and 3, in ticks. |
+| `cooldownMillisByLevel` | `20000, 16000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `underTicksByLevel` | `60, 80, 100` | How long the ground stays closed over you at levels 1, 2 and 3, in ticks. |
+| `ambushStacksByLevel` | `4, 5, 6` | Apex Predator stacks your first hit after coming up adds at levels 1, 2 and 3. |
+| `huntedTicks` | `100` | How long after a hostile targets you that you may still dive, in ticks. |
 | `shakeRadius` | `24` | How far around you hunting mobs lose you, in blocks. |
+| `regenExtraLevels` | `1` | Levels added to your regeneration while you are under. |
+| `minUnderTicks` | `10` | Ticks you must spend under before a jump brings you up. |
+| `closeGraceTicks` | `20` | Extra ticks the earth is held beyond your time under, as a safety margin. |
+| `burstRadius` | `3` | How far from where you surface creatures are thrown up, in blocks. |
+| `burstLift` | `0.6` | Upward speed the burst gives creatures. |
+| `ambushTicks` | `60` | How long after coming up your next hit counts as the ambush, in ticks. |
+| `preciseMillis` | `2000` | How long a kill by the ambush hit counts as precise, in milliseconds. |
 
-### Ambush Shaft
+### Grit Blind
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ambush Shaft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-ambush-shaft.7d297e798b82-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grit Blind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-grit-blind.4585832d77e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grit Blind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-grit-blind.cb0812306422-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. Requires [Clod Hurler](/adapt/20-skill-excavation#clod-hurler-excavation-clod-hurler) and [Apex Predator](/adapt/upgrades/hunter#apex-predator-upgraded-hunter-apex-predator).
 
-Passive: while a solid block is just above your head, as in a shaft you dug, each hit you land adds several Apex Predator stacks at once instead of one. Kills you make from there roll for Stalker's Trail trophies (extra drops, sometimes a head) as if you had sneaked.
+Clods you hurl burst into grit in the creature's face. It loses you and cannot notice you beyond a few blocks, and your first hit on it starts your Apex Predator ramp partway up and counts as unseen.
+
+How to use: Dig soft ground with a shovel while a mob is in sight.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stacksByLevel` | `2, 3, 4` | Ramp stacks a shaft hit lands at levels 1, 2 and 3. |
-| `coverDepth` | `3` | How far above your head ground counts as cover, in blocks. |
+| `blindTicksByLevel` | `40, 60, 80` | How long a hit creature stays blind at levels 1, 2 and 3, in ticks. |
+| `rampShareByLevel` | `0.3, 0.4, 0.5` | Share of your Apex Predator cap the first hit opens at, at levels 1, 2 and 3. |
+| `maxTargetRange` | `3` | Farthest a blind creature can take a new target, in blocks. |
+| `perMobCooldownTicks` | `160` | Time before the same creature can be blinded again, in ticks. |
+| `playerBlindTicks` | `20` | How long a hit player is blind, in ticks. |
+| `playerStackCap` | `2` | Most Apex Predator stacks the opener builds on a player. |
+| `preciseMillis` | `2000` | How long a kill by the opening hit counts as precise, in milliseconds. |
 
-### Lucky Sifting
+### Tripping Ground
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lucky Sifting" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-lucky-sifting.bcb5393d5455-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tripping Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-tripping-ground.f8b274e616c0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tripping Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-tripping-ground.744650da5558-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Requires [Earth Mover](/adapt/20-skill-excavation#earth-mover-excavation-earth-mover) and [Apex Predator](/adapt/upgrades/hunter#apex-predator-upgraded-hunter-apex-predator).
 
-Passive: for a while after a hit you take gives you Hunter's Luck, sand and gravel you break may drop a small extra treasure, such as a gold nugget, flint or an emerald.
+Earth Mover holds the creatures you are hunting where they stand instead of throwing them back, and adds Apex Predator stacks on each. The rest of the wave is thrown as usual.
+
+How to use: Sneak-right-click the air with a shovel near creatures you hold stacks on.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.02, 0.04, 0.06` | Extra treasure chance per block at levels 1, 2 and 3. 0.02 is 2 points. |
-| `windowMillis` | `60000` | How long the luck lasts after the hit, in milliseconds. |
-| `treasures` | `"minecraft:gold_nugget", "minecraft:iron_nugget", "minecraft:flint", "minecraft:emerald", "minecraft:amethyst_shard", "minecraft:prismarine_crystals"` | Treasures the extra roll picks from. |
+| `tripTicksByLevel` | `20, 30, 40` | How long a held creature cannot move or attack at levels 1, 2 and 3, in ticks. |
+| `stacksByLevel` | `2, 3, 4` | Apex Predator stacks each held creature gains at levels 1, 2 and 3. |
+| `perMobCooldownTicks` | `120` | Time before the same creature can be tripped again, in ticks. |
+| `maxQuarryPerWave` | `3` | Most quarry one wave holds. |
 
 ## Golemancy {#golemancy .pt-4 .pt-md-0}
 
@@ -710,7 +722,7 @@ Passive: when a hit you take sets off Blood Frenzy, your golems near you get Str
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `radiusByLevel` | `8, 12, 16` | How far from you golems share the buffs at levels 1, 2 and 3, in blocks. |
-| `shareByLevel` | `0.5, 0.75, 1` | Share of the buff's length the golems get at levels 1, 2 and 3. |
+| `shareByLevel` | `0.7, 0.85, 1` | Share of the buff's length the golems get at levels 1, 2 and 3. |
 | `frenzyTicks` | `100` | Full length of the strength and speed golems take from Blood Frenzy, in ticks. |
 
 ### Gatherer Spoils
@@ -720,14 +732,14 @@ Passive: when a hit you take sets off Blood Frenzy, your golems near you get Str
 <video aria-label="Third-person demonstration of Gatherer Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/2-gatherer-spoils.51cccc021523-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Items Drop to Inventory](/adapt/22-skill-hunter#items-drop-to-inventory-hunter-drop-to-inventory).
 
 Passive: when you kill a mob and its drops do not all fit in your inventory, the rest land beside your nearest Gatherer golem (a golem with Forgemaster's Gatherer Core) instead of at your feet, for it to gather.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `16, 24, 32` | How far your Gatherer golem may be at levels 1, 2 and 3, in blocks. |
+| `reachByLevel` | `24, 36, 48` | How far your Gatherer golem may be at levels 1, 2 and 3, in blocks. |
 
 ### Iron Adrenaline
 
@@ -751,20 +763,6 @@ Hunter leading Herbalism makes the **Verdant Predator**. [Swap lead to Herbalism
 
 [← Previous](/adapt/mutation-abilities/hunter#golemancy "Clockwork Predator") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/hunter#kinetics "Kinetic Predator")
 
-**Bramble Ground**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Bramble Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-bramble-ground.4f5e3f88ca98-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bramble Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-bramble-ground.55e374112f8e-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Hunter's Larder**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunter&#x27;s Larder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/3-hunters-larder.de66de550a79-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hunter&#x27;s Larder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/3-hunters-larder.effd950a47cc-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
 ### Swarm Call
 
 <div class="adapt-demo">
@@ -772,72 +770,75 @@ Hunter leading Herbalism makes the **Verdant Predator**. [Swap lead to Herbalism
 <video aria-label="Third-person demonstration of Swarm Call" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/1-swarm-call.a7a11aa4e74f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+First slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3. Requires [Wildgrowth](/adapt/upgrades/herbalism#wildgrowth-upgraded-herbalism-wildgrowth).
 
-Passive: with Wildgrowth, when a mob hits you, in melee or with a projectile, while you hold a flower in your main hand, bees near you turn and attack it. Players who hit you are never targeted.
+When something hurts you with a plant within 8 blocks, bees burst out of the plant and sting it for 6 seconds. The swarm's damage is capped and the bees die to any hit.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `beesByLevel` | `2, 4, 8` | Most bees sent at levels 1, 2 and 3. |
-| `beeRadius` | `16` | How far from you bees answer the call, in blocks. |
-| `flowers` | `"minecraft:dandelion", "minecraft:poppy", "minecraft:blue_orchid", "minecraft:allium", "minecraft:azure_bluet", "minecraft:red_tulip", "minecraft:orange_tulip", "minecraft:white_tulip", "minecraft:pink_tulip", "minecraft:oxeye_daisy", "minecraft:cornflower", "minecraft:lily_of_the_valley", "minecraft:torchflower", "minecraft:sunflower", "minecraft:lilac", "minecraft:rose_bush", "minecraft:peony", "minecraft:pink_petals", "minecraft:wither_rose"` | Items that count as a flower in hand. |
+| `cooldownMillisByLevel` | `15000, 12000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `beesByLevel` | `3, 5, 8` | Bees conjured at levels 1, 2 and 3. |
+| `damageCapByLevel` | `24, 30, 36` | Most damage one swarm deals to a creature at levels 1, 2 and 3. |
+| `plantReach` | `8` | How far from you a plant can be for the bees to rise from it, in blocks. |
+| `swarmTicks` | `120` | Ticks the swarm lasts before the bees vanish. |
+| `stingsPerSecond` | `3` | Stings the whole swarm lands per second on a creature. |
+| `stingDamage` | `2` | Damage of one sting on a creature. |
+| `poisonTicks` | `80` | Ticks of poison one sting gives a creature. |
+| `poisonAmplifier` | `0` | Poison level a sting gives a creature, 0 being level I. |
+| `playerStingsPerSecond` | `1` | Stings the whole swarm lands per second on a player. |
+| `playerDamage` | `1` | Damage of one sting on a player. |
+| `playerDamageCap` | `6` | Most damage one swarm deals to a player. |
+| `beeHealth` | `2` | Health of a conjured bee; any hit kills it. |
+| `stingReach` | `3` | Blocks from the attacker a bee must be within to sting. |
+| `flightSpeed` | `1.4` | Speed the bees fly at. |
 
-### Baited Snare
+### Bramble Ground
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Baited Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-baited-snare.1c5468d6aea1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bramble Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-bramble-ground.4f5e3f88ca98-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bramble Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-bramble-ground.55e374112f8e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Wildgrowth](/adapt/upgrades/herbalism#wildgrowth-upgraded-herbalism-wildgrowth) and [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail).
 
-Right-click a block with a snare while holding wheat, carrots or seeds in your off hand to bait the snare with one of them. For a while, nearby animals that eat that food (cows and sheep for wheat, pigs and horses for carrots, chickens for seeds) walk to it and are held still beside it.
+While Wildgrowth's aura runs, hostile mobs near you that stand on or beside plants are seized by roots and put on your blood trail. Your hits on a rooted mob add an extra Apex Predator stack.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lureRadiusByLevel` | `8, 12, 16` | How far animals smell the bait at levels 1, 2 and 3, in blocks. |
-| `holdTicksByLevel` | `200, 400, 600` | How long a lured animal is held at levels 1, 2 and 3, in ticks. |
-| `holdRadius` | `1.6` | How close to the snare an animal is held, in blocks. |
-| `baitMillis` | `120000` | How long bait keeps drawing animals, in milliseconds. |
-| `animalsPerBait` | `3` | Animals one bait draws and holds. |
-| `maxBaitsPerPlayer` | `4` | Baited snares one player may have at once. |
-| `maxBaits` | `64` | Baited snares on the server at once. |
+| `radiusByLevel` | `6, 8, 10` | How far from you creatures are seized at levels 1, 2 and 3, in blocks. |
+| `pulseTicks` | `40` | Ticks between pulses. |
+| `rootTicksByLevel` | `30, 40, 50` | How long a creature stays rooted at levels 1, 2 and 3, in ticks. |
+| `recatchMillis` | `8000` | Milliseconds before the same creature can be rooted again. |
+| `maxPerPulse` | `6` | Most creatures one pulse roots. |
+| `plantReach` | `1` | How far from the creature a plant may stand for its roots to rise, in blocks. |
+| `extraStacks` | `1` | Apex Predator stacks added to each of your hits on a rooted creature. |
 
-### Rooted Stand
+### Hunter's Larder
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rooted Stand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/3-rooted-stand.ffdb5c9d6e54-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hunter&#x27;s Larder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/3-hunters-larder.de66de550a79-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hunter&#x27;s Larder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/3-hunters-larder.effd950a47cc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Blood Frenzy](/adapt/upgrades/hunter#blood-frenzy-upgraded-hunter-blood-frenzy) and [Iron Stomach](/adapt/upgrades/herbalism#iron-stomach-upgraded-herbalism-iron-stomach).
 
-Passive: when a hit you take gives you Resistance from Hunter's Resistance while you stand on grass, dirt, farmland, moss or mycelium, that Resistance is one level stronger and lasts longer. Resistance you already had before the hit is not boosted.
+Blood Frenzy costs food instead of Hunger or Poison, and hits Iron Stomach absorbs still set it off. The first food you finish in each frenzy heals you.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `lengthByLevel` | `1.25, 1.5, 2` | How many times as long the resistance lasts at levels 1, 2 and 3. |
+| `foodCost` | `2` | Food points each frenzy costs; no frenzy fires below this. |
+| `healPerFood` | `1` | Health healed per food point the first meal of a frenzy restores. |
+| `healCap` | `6` | Most health the first meal of a frenzy heals. |
+| `pvpHealCap` | `3` | Most health that meal heals when a player hit you recently. |
+| `pvpWindowMillis` | `10000` | How long after a hit from a player the lower heal cap applies, in milliseconds. |
 
 ## Kinetics {#kinetics .pt-4 .pt-md-0}
 
 Hunter leading Kinetics makes the **Kinetic Predator**. [Swap lead to Kinetics](/adapt/mutation-abilities/kinetics#hunter)
 
 [← Previous](/adapt/mutation-abilities/hunter#herbalism "Verdant Predator") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/hunter#nether "Infernal Predator")
-
-**Run Through**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Run Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/3-run-through.083d75372783-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Run Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/3-run-through.b62b51415e99-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Stooping Strike**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Stooping Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/2-stooping-strike.5d83de6f4e05-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stooping Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/2-stooping-strike.49f0ac9cb05f-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Wounded Charge
 
@@ -846,9 +847,11 @@ Hunter leading Kinetics makes the **Kinetic Predator**. [Swap lead to Kinetics](
 <video aria-label="Third-person demonstration of Wounded Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/1-wounded-charge.187893a87c58-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Blood Frenzy](/adapt/upgrades/hunter#blood-frenzy-upgraded-hunter-blood-frenzy) and [Lancer](/adapt/upgrades/kinetics#lancer-upgraded-kinetics-lancer).
 
-Passive: when a hit you take sets off Blood Frenzy, your next melee hit with a spear within a few seconds deals extra damage, a share of Lancer's top running bonus, as if you had charged in at full speed.
+The speed burst Blood Frenzy gives you after a hit counts as a charge: your next spear hit within 3 seconds deals part of Lancer's full charge damage.
+
+How to use: Take a hit that sets off Blood Frenzy, then thrust your spear within 3 seconds.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -856,39 +859,50 @@ Passive: when a hit you take sets off Blood Frenzy, your next melee hit with a s
 | `windowMillis` | `3000` | How long after the hit the charge waits for a spear hit, in milliseconds. |
 | `chargeShareByLevel` | `0.5, 0.75, 1` | Share of Lancer's full charge damage the hit deals at levels 1, 2 and 3. |
 
-### Big Game Breach
+### Stooping Strike
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Big Game Breach" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/2-big-game-breach.f1e825f1fb3c-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stooping Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/2-stooping-strike.5d83de6f4e05-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stooping Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/2-stooping-strike.49f0ac9cb05f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Comet](/adapt/upgrades/kinetics#comet-upgraded-kinetics-comet) and [Apex Predator](/adapt/upgrades/hunter#apex-predator-upgraded-hunter-apex-predator).
 
-Passive: with Apex Predator, a mace smash attack that lands on big game (ravagers, iron golems, wardens, elder guardians and bosses) strips extra armor from it for a while, on top of Comet's shred.
+A landed mace smash adds Apex Predator stacks for the height you fell, ready for your next hit, and gives back the wind charge you threw to climb.
+
+How to use: Smash a creature with a mace after a fall. Throw a wind charge in the 5 seconds before to get one back.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stripByLevel` | `1.25, 1.5, 2` | How many times Comet's armor strip big game takes at levels 1, 2 and 3. |
+| `blocksPerStackByLevel` | `3, 2.5, 2` | Blocks of fall that earn one Apex Predator stack at levels 1, 2 and 3. |
+| `bigGameMultiplier` | `2` | Multiplier on the stacks a smash on big game earns. |
+| `smashRampShare` | `0.5` | Share of the ramp cap a smash's own hit may use. |
+| `playerSmashStacks` | `2` | Most ramp stacks a smash on a player uses. |
+| `playerShare` | `0.5` | Share of the stacks a smash on a player earns. |
+| `refundWindowMillis` | `5000` | How long after throwing a wind charge a smash still gives it back, in milliseconds. |
 
-### Trail Lunge
+### Run Through
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trail Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/3-trail-lunge.05d3731d6e3d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Run Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/3-run-through.083d75372783-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Run Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-kinetics/3-run-through.b62b51415e99-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+Third slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3. Requires [Lancer](/adapt/upgrades/kinetics#lancer-upgraded-kinetics-lancer) and [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail).
 
-Passive: when you lunge with a spear enchanted with Lunge while facing a mob on your blood trail (the trail a mob leaves once your hit leaves it badly wounded), the lunge steers you straight at it if it is within reach.
+A fast spear hit that kills or badly wounds keeps your speed and also strikes the next creature ahead.
+
+How to use: Charge a creature with a spear at 0.3 blocks per tick or faster and leave it dead or under half health.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reachByLevel` | `6, 8, 10` | Farthest trailed mob the lunge homes onto at levels 1, 2 and 3, in blocks. |
-| `minAim` | `0.5` | How closely you must face the prey, as the cosine of the angle off your aim. |
-| `speedPerBlock` | `0.22` | Lunge speed per block of distance to the prey. |
-| `maxSpeed` | `2.2` | Fastest the homing lunge may launch you. |
-| `lift` | `0.15` | Upward lift added to the lunge. |
+| `cooldownMillisByLevel` | `3000, 2500, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `3, 4, 5` | Blocks past the first target that the spear still reaches at levels 1, 2 and 3. |
+| `shareByLevel` | `0.6, 0.8, 1` | Share of the first hit's damage the second creature takes at levels 1, 2 and 3. |
+| `minSpeed` | `0.3` | Slowest spear hit that runs through, in blocks per tick. |
+| `woundedBelow` | `0.5` | Share of its maximum health a creature must be left under for the hit to run through. |
+| `lineWidth` | `1` | How far to either side of the charge line a creature still counts as in line, in blocks. |
 
 ## Nether {#nether .pt-4 .pt-md-0}
 
@@ -903,9 +917,9 @@ Hunter leading Nether makes the **Infernal Predator**. [Swap lead to Nether](/ad
 <video aria-label="Third-person demonstration of Fire Blooded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/1-fire-blooded.906b587120bd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Blood Frenzy](/adapt/upgrades/hunter#blood-frenzy-upgraded-hunter-blood-frenzy).
 
-Passive: burns from lava and magma blocks set off Blood Frenzy (bonus damage, a speed burst and Regeneration), which normally ignores them, at most once every few seconds. Each of these frenzies costs food as usual.
+Strike a burning wild monster to start Blood Frenzy. Lava and magma also set it off.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -926,7 +940,7 @@ Passive: your Stalker's Trail trophy kills (kills made while sneaking or with a 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.1, 0.2, 0.3` | Chance of the extra rare drop at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.15, 0.25, 0.4` | Chance of the extra rare drop at levels 1, 2 and 3. |
 
 ### Ember Snare
 
@@ -942,7 +956,7 @@ Passive: a mob your snare roots or catches (Stalker's Trail snares, set by right
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `fireTicksByLevel` | `40, 60, 80` | How long the caught mob burns at levels 1, 2 and 3, in ticks. |
+| `fireTicksByLevel` | `80, 120, 180` | How long the caught mob burns at levels 1, 2 and 3, in ticks. |
 
 ## Pickaxes {#pickaxes .pt-4 .pt-md-0}
 
@@ -964,7 +978,7 @@ Passive: once you have killed enough mobs that came out of one spawner, breaking
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `killsByLevel` | `40, 30, 20` | Kills from one spawner needed at levels 1, 2 and 3. |
+| `killsByLevel` | `24, 16, 10` | Kills from one spawner needed at levels 1, 2 and 3. |
 | `spawnerReach` | `4` | How far from a spawned mob its spawner is looked for, in blocks. |
 | `maxTracked` | `4096` | Spawner mobs remembered at once. |
 
@@ -975,14 +989,14 @@ Passive: once you have killed enough mobs that came out of one spawner, breaking
 <video aria-label="Third-person demonstration of Stone Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/2-stone-trail.15e852bc14e9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail).
 
 Passive: when the nearest mob on your blood trail is hidden from you behind a few solid blocks, it glows red for you through them, so you can keep following it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `throughBlocksByLevel` | `4, 8, 12` | Most solid blocks the glow shows through at levels 1, 2 and 3. |
+| `throughBlocksByLevel` | `8, 16, 24` | Most solid blocks the glow shows through at levels 1, 2 and 3. |
 | `maxDistance` | `48` | Farthest prey that can glow through rock, in blocks. |
 
 ### Hard Hide
@@ -992,9 +1006,9 @@ Passive: when the nearest mob on your blood trail is hidden from you behind a fe
 <video aria-label="Third-person demonstration of Hard Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide.c285154de111-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
+Third slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3. Requires [Eternal Pick](/adapt/upgrades/pickaxe#eternal-pick-upgraded-pickaxe-eternal-pick).
 
-Passive: with Eternal Pick, a hit you take within a few seconds of breaking a block with a pickaxe adds one of its mining stacks, the stacks that raise your Resistance every few steps.
+Mine natural ore to build Stone Skin before a fight. Hits taken just after mining also build it, up to the Eternal Pick limit.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1033,6 +1047,8 @@ Passive: while you hold a Tracker's Compass set to a kind of mob, the nearest wi
 | `turnDegreesPerTick` | `10` | Steering per tick in flight, in degrees. |
 | `lungeTurnDegreesPerTick` | `18` | Steering per tick near the quarry, in degrees. |
 | `cooldownMillis` | `0` | Cooldown after a called shot, in milliseconds. |
+| `launchers` | `"minecraft:bow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
+| `projectiles` | `"minecraft:arrow", "minecraft:spectral_arrow", "#minecraft:arrows", "minecraft:trident"` | Entity or item ids or #tags of the projectiles it works with, such as minecraft:trident or #minecraft:arrows; * for any. |
 
 ### Spooked Draw
 
@@ -1041,14 +1057,14 @@ Passive: while you hold a Tracker's Compass set to a kind of mob, the nearest wi
 <video aria-label="Third-person demonstration of Spooked Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/2-spooked-draw.25e7d8224d49-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
+Second slot. Cooldown: 12 s, 9 s, 6 s at levels 1, 2 and 3.
 
 Passive: after any hit you take, the next arrow you shoot within a few seconds flies faster, and the target it strikes is rooted (stopped in place) for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `15000, 12000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowMillisByLevel` | `3000, 4000, 5000` | How long after the hit the arrow is on edge at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `12000, 9000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `windowMillisByLevel` | `6000, 9000, 12000` | How long after the hit the arrow is on edge at levels 1, 2 and 3, in milliseconds. |
 | `speedFactor` | `1.5` | How many times as fast the edged arrow flies. |
 | `pinTicks` | `40` | How long a struck target is pinned, in ticks. |
 | `flightTicks` | `200` | How long an edged arrow keeps its pin, in ticks. |
@@ -1083,13 +1099,13 @@ Hunter leading Rift makes the **Rifted Predator**. [Swap lead to Rift](/adapt/mu
 <video aria-label="Third-person demonstration of Pearl Yank" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/1-pearl-yank.89c5085fac9c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+First slot. Cooldown: 15 s, 10 s, 6 s at levels 1, 2 and 3. Requires [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail).
 
 Passive: when an ender pearl you throw lands, the nearest mob on your blood trail within range is teleported to the landing spot too, so it arrives right beside you.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `15000, 10000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `reachByLevel` | `16, 24, 32` | Farthest trailed mob the pearl pulls at levels 1, 2 and 3, in blocks. |
 
 ### Hunted Blink
@@ -1106,7 +1122,9 @@ Passive: when a hit you take sets off Blood Frenzy, Phase Step's blink (double j
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `intervalMillisByLevel` | `12000, 9000, 6000` | Shortest time between two rearms at levels 1, 2 and 3, in milliseconds. |
+| `intervalMillisByLevel` | `8000, 6000, 4000` | Shortest time between two rearms at levels 1, 2 and 3, in milliseconds. |
+| `pipTicks` | `40` | Ticks the readied blink shows at the screen edge where the client draws it. |
+| `chainSpeed` | `0.8` | Speed the frenzy burst keeps along the blink when the readied blink fires, in blocks per tick. |
 
 ### Pearl Snare
 
@@ -1117,12 +1135,14 @@ Passive: when a hit you take sets off Blood Frenzy, Phase Step's blink (double j
 
 Third slot. No cooldown.
 
-Passive: when your snare roots or catches a mob, it is tagged for a while, and the next ender pearl you throw teleports it to where the pearl lands, beside you.
+After your snare catches something, an ender pearl thrown toward it rifts you straight to the trapped mob.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `tagMillisByLevel` | `10000, 20000, 30000` | How long the tag lasts at levels 1, 2 and 3, in milliseconds. |
+| `tagMillisByLevel` | `20000, 35000, 50000` | How long the tag lasts at levels 1, 2 and 3, in milliseconds. |
+| `reachByLevel` | `32, 48, 64` | Farthest the snared mob may be when you throw, at levels 1, 2 and 3, in blocks. |
+| `aimDegrees` | `30` | How far off the bearing to the snared mob a pearl may be thrown and still count, in degrees. |
 
 ## Seaborne {#seaborne .pt-4 .pt-md-0}
 
@@ -1137,14 +1157,14 @@ Hunter leading Seaborne makes the **Tidal Predator**. [Swap lead to Seaborne](/a
 <video aria-label="Third-person demonstration of Blood in the Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/1-blood-in-the-water.3c7b8436e4c1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 2 s.
+First slot. Cooldown: 2 s. Requires [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail).
 
 Passive: when you hit a mob on your blood trail while it is in water, nearby dolphins and axolotls attack it, and it gets Slowness for a few seconds so it cannot outswim you.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `2000, 2000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `huntersByLevel` | `1, 2, 4` | Dolphins and axolotls sent at levels 1, 2 and 3. |
+| `huntersByLevel` | `2, 3, 5` | Dolphins and axolotls sent at levels 1, 2 and 3. |
 | `reachByLevel` | `12, 18, 24` | How far the sea hunters answer at levels 1, 2 and 3, in blocks. |
 | `slowTicks` | `100` | How long the prey is slowed, in ticks. |
 | `slowAmplifier` | `1` | Amplifier of the prey's slowness. |
@@ -1181,7 +1201,7 @@ Passive: your Stalker's Trail trophy kills (made while sneaking or with a long-r
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rareChanceByLevel` | `0.03, 0.05, 0.08` | Chance of the rare trophy at levels 1, 2 and 3. |
+| `rareChanceByLevel` | `0.08, 0.15, 0.25` | Chance of the rare trophy at levels 1, 2 and 3. |
 | `commonChance` | `0.5` | Chance of prismarine or an ink sac. |
 
 ## Stealth {#stealth .pt-4 .pt-md-0}
@@ -1204,7 +1224,7 @@ Passive: when a hit you take turns you invisible through Vanishing Step, mobs ne
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `hiddenMillisByLevel` | `2000, 3000, 4000` | How long mobs cannot pick you up at levels 1, 2 and 3, in milliseconds. |
+| `hiddenMillisByLevel` | `4000, 6000, 9000` | How long mobs cannot pick you up at levels 1, 2 and 3, in milliseconds. |
 | `dropRadius` | `24` | How far around you hunting mobs drop you, in blocks. |
 
 ### Smoke Flight
@@ -1214,13 +1234,13 @@ Passive: when a hit you take turns you invisible through Vanishing Step, mobs ne
 <video aria-label="Third-person demonstration of Smoke Flight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/2-smoke-flight.e05c968ba5b7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 30 s, 24 s, 18 s at levels 1, 2 and 3.
+Second slot. Cooldown: 20 s, 14 s, 10 s at levels 1, 2 and 3.
 
 Passive: when a hit you take sets off Blood Frenzy and you carry gunpowder, one is used to leave a smoke cloud where you stand for a few seconds. Mobs inside it lose track of any player and cannot pick a new player target.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `30000, 24000, 18000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `20000, 14000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `cloudRadius` | `3` | Radius of the smoke cloud, in blocks. |
 | `cloudMillis` | `6000` | How long the smoke cloud lasts, in milliseconds. |
 | `maxClouds` | `32` | Smoke clouds on the server at once. |
@@ -1232,9 +1252,9 @@ Passive: when a hit you take sets off Blood Frenzy and you carry gunpowder, one 
 <video aria-label="Third-person demonstration of Shadow Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/3-shadow-mend.279c1a232461-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Blood Frenzy](/adapt/upgrades/hunter#blood-frenzy-upgraded-hunter-blood-frenzy).
 
-Passive: when a hit you take while invisible or inside a Smoke Flight cloud sets off Blood Frenzy's Regeneration, that Regeneration is one level stronger and lasts longer. Regeneration you already had before the hit is not boosted.
+Blood Frenzy's regeneration after a hit is one level stronger and lasts longer while you sneak, are invisible or stand in a Smoke Flight cloud.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1261,8 +1281,9 @@ Passive: with Duelist's Verdict, a sword hit that would leave its target below a
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `perStackByLevel` | `0.02, 0.035, 0.05` | Finishing threshold added per stack at levels 1, 2 and 3. 0.02 is 2% of its health. |
+| `perStackByLevel` | `0.03, 0.045, 0.06` | Finishing threshold added per stack at levels 1, 2 and 3. 0.02 is 2% of its health. |
 | `capByLevel` | `0.2, 0.3, 0.4` | Highest finishing threshold at levels 1, 2 and 3. |
+| `notchTicks` | `80` | Ticks the finish line stays on the target's health bar after a hit where clients draw marks. |
 
 ### Trail Closer
 
@@ -1271,14 +1292,14 @@ Passive: with Duelist's Verdict, a sword hit that would leave its target below a
 <video aria-label="Third-person demonstration of Trail Closer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/2-trail-closer.6c579a3a1637-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 2 s.
+Second slot. Cooldown: 2 s. Requires [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail).
 
 Passive: when you sprint and hit a target on your blood trail with a sword, you are pushed farther forward on top of Lunge Strike's lunge (the dash a sprinting sword hit gives), so you stay on it.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `2000, 2000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraBlocksByLevel` | `1, 2, 3` | Extra lunge at levels 1, 2 and 3, in blocks. |
+| `extraBlocksByLevel` | `2, 3, 5` | Extra lunge at levels 1, 2 and 3, in blocks. |
 | `surgePerBlock` | `0.3` | Push given per block of extra lunge. |
 
 ### Desperate Bleed
@@ -1288,9 +1309,9 @@ Passive: when you sprint and hit a target on your blood trail with a sword, you 
 <video aria-label="Third-person demonstration of Desperate Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/3-desperate-bleed.5eab51f25534-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Witherblade](/adapt/upgrades/swords#witherblade-upgraded-swords-witherblade).
 
-Passive: when a sword hit gives a target Witherblade's Wither (it bleeds and cannot heal) while you are below full health, that Wither lasts longer, more the lower your health is.
+Witherblade wounds on monsters last at least half the extra time even at full health. Missing health deepens the wound, including against players.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1340,7 +1361,7 @@ Passive: when a hit you take sets off Blood Frenzy, your pets near you get Speed
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `radiusByLevel` | `8, 12, 16` | How far from you pets share the frenzy at levels 1, 2 and 3, in blocks. |
+| `radiusByLevel` | `12, 18, 24` | How far from you pets share the frenzy at levels 1, 2 and 3, in blocks. |
 | `frenzyTicks` | `100` | Full length of Blood Frenzy's speed and strength for pets, in ticks; pets get half. |
 
 ### Trophy Treats
@@ -1356,7 +1377,7 @@ Passive: when you make a Stalker's Trail trophy kill (a kill made while sneaking
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healByLevel` | `4, 6, 8` | Health each wolf regains at levels 1, 2 and 3. |
+| `healByLevel` | `8, 12, 16` | Health each wolf regains at levels 1, 2 and 3. |
 | `strengthTicks` | `100` | How long the wolves' strength lasts, in ticks. |
 | `feedRadius` | `8` | How far from the body wolves eat, in blocks. |
 
@@ -1373,7 +1394,7 @@ Hunter leading TragOul makes the **Sanguine Predator**. [Swap lead to TragOul](/
 <video aria-label="Third-person demonstration of Bleeding Kin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/1-bleeding-kin.8620256af397-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail).
 
 Passive: each melee hit on a mob on your blood trail also hurts the nearest other mob of the same kind near it, for a share of the hit's damage.
 
@@ -1381,7 +1402,7 @@ Passive: each melee hit on a mob on your blood trail also hurts the nearest othe
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `reachByLevel` | `8, 12, 16` | How far the kin may be at levels 1, 2 and 3, in blocks. |
-| `shareByLevel` | `0.3, 0.4, 0.5` | Share of the hit the kin takes at levels 1, 2 and 3. |
+| `shareByLevel` | `0.4, 0.55, 0.7` | Share of the hit the kin takes at levels 1, 2 and 3. |
 
 ### Bleeding Snare
 
@@ -1397,7 +1418,7 @@ Passive: a mob your snare roots or catches bleeds for a few seconds, losing some
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `drainByLevel` | `1, 1.5, 2` | Health drained each second at levels 1, 2 and 3. |
+| `drainByLevel` | `1.5, 2.5, 3.5` | Health drained each second at levels 1, 2 and 3. |
 | `drains` | `4` | Seconds the snared mob bleeds, about as long as a snare holds it. |
 
 ### Trophy Bones
@@ -1414,7 +1435,7 @@ Passive: a Stalker's Trail trophy kill (made while sneaking or with a long-range
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.25, 0.4, 0.6` | Chance of the globe at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.45, 0.65, 0.9` | Chance of the globe at levels 1, 2 and 3. |
 
 ## Unarmed {#unarmed .pt-4 .pt-md-0}
 
@@ -1446,14 +1467,14 @@ Passive: with Blood Frenzy, your hits without a weapon deal extra damage the low
 <video aria-label="Third-person demonstration of Trail Pounce" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/2-trail-pounce.7b476027a2ad-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Stalker's Trail](/adapt/upgrades/hunter#stalkers-trail-upgraded-hunter-stalkers-trail).
 
 Passive: a sprinting hit without a weapon on a target on your blood trail deals extra damage and starts its blood trail over at full length.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `bonusByLevel` | `0.2, 0.35, 0.5` | Extra punch damage at levels 1, 2 and 3. 0.2 is 20%. |
+| `bonusByLevel` | `0.3, 0.45, 0.6` | Extra punch damage at levels 1, 2 and 3. 0.2 is 20%. |
 
 ### Clean Fist
 

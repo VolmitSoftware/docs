@@ -2,7 +2,7 @@
 title: "Mutation Abilities - Unarmed"
 description: "The abilities of every mutation Unarmed leads"
 published: true
-date: 2026-12-23T15:48:44.907Z
+date: 2026-12-23T18:48:43.000Z
 tags: "adapt"
 editor: markdown
 dateCreated: 2026-11-29T00:00:00.000Z
@@ -19,81 +19,73 @@ Unarmed leading Agility makes the **Fleet Brawler**. [Swap lead to Agility](/ada
 
 [← Previous](/adapt/mutation-abilities/tragoul#unarmed "Iron-Fisted Bloodbinder") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#architect "Stonewrought Brawler")
 
-**Updraft Knuckles**
+### Updraft Knuckles
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Updraft Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/1-updraft-knuckles.570b482cc463-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Updraft Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/1-updraft-knuckles.aebe4f06acf0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Hook Slide**
+First slot. No cooldown. Requires [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
+
+Punches you land in the air hold you up and give back Skyrunner charges, so a fight can stay off the ground.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `liftTicksByLevel` | `12, 16, 20` | Ticks each airborne hit holds you up at levels 1, 2 and 3. |
+| `gravityCut` | `0.7` | Share of gravity taken off while you hang. |
+| `targetLiftByLevel` | `0.35, 0.45, 0.55` | Upward speed given to an airborne mob you hit at levels 1, 2 and 3. |
+| `hitsPerChargeByLevel` | `2, 2, 1` | Airborne hits per Skyrunner charge given back at levels 1, 2 and 3. |
+| `airBudgetMillisByLevel` | `3000, 4000, 5000` | Time off the ground the effects work for at levels 1, 2 and 3, in milliseconds. |
+| `maxLiftsPerTarget` | `3` | Most times one mob is lifted per airtime. |
+
+### Hook Slide
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hook Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/2-hook-slide.b8ef32d7bc64-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hook Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/2-hook-slide.c759d180f420-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Running Count**
+Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3. Requires [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream) and [Titan Fists](/adapt/upgrades/unarmed#titan-fists-upgraded-unarmed-titan-fists).
+
+A Slipstream slide into a creature sweeps it off its feet with a sprint punch. From level 2 it ends in your grip, ready to throw.
+
+How to use: Slide into a creature.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reach` | `1.2` | Blocks from your feet a creature is swept, in blocks. |
+| `footHeight` | `0.6` | Most height between your feet and a creature's feet for the slide to reach it, in blocks. |
+| `downTicksByLevel` | `20, 30, 40` | Ticks a mob stays knocked down at levels 1, 2 and 3. |
+| `tripsByLevel` | `1, 1, 3` | Creatures one slide trips at levels 1, 2 and 3. |
+| `grabLevel` | `2` | Level from which the first creature ends the slide in Seismic Throw's grip. |
+| `maxSweepTicks` | `30` | Ticks of a slide that can trip, at most. |
+| `playerSlowTicks` | `15` | Ticks a tripped player stays slowed. |
+| `playerSlowAmplifier` | `1` | Slowness amplifier on a tripped player; 1 is Slowness II. |
+| `mobSlowAmplifier` | `3` | Slowness amplifier on a mob a daze cannot hold; 3 is Slowness IV. |
+
+### Running Count
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Running Count" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/3-running-count.91a00fa773e1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Running Count" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/3-running-count.3bb78d012ec6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Rebound Charge
+Third slot. No cooldown. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Rebound Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/1-rebound-charge.217eb5b28a9d-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
-
-Sprint and punch a mob or player with an empty main hand to spring back up and away from it. You take no fall damage when you land.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reboundByLevel` | `2, 2.5, 3` | Blocks you spring back at levels 1, 2 and 3. |
-| `speedPerBlock` | `0.3` | Launch speed per block of rebound. |
-| `lift` | `0.55` | Upward speed of the rebound. |
-| `softLandingMillis` | `3000` | Time after the rebound a fall does no damage, in milliseconds. |
-
-### Grapple Vault
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Grapple Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/2-grapple-vault.35c4eef58be9-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
-
-Throw a mob or player with Seismic Throw (sneak and punch to grab it, then punch again or stop sneaking to throw) while you are in the air to push off it. You launch up and back, away from where you look, and your fall so far is cleared.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `launchShareByLevel` | `0.6, 0.8, 1` | Share of a wall launch you get at levels 1, 2 and 3. |
-| `wallJumpPush` | `0.8` | Sideways push of a full wall launch. |
-| `wallJumpLift` | `0.7` | Upward speed of a full wall launch. |
-
-### Calm Before Sprint
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Calm Before Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/3-calm-before-sprint.2ff0885b97bd-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. No cooldown.
-
-Passive: after you Meditate (sneak and stand still with both hands empty, out of combat) long enough to build some absorption, start sprinting within a few seconds of stopping to get a short burst of extra speed.
+Wall jumps, air dashes, slides and dodged arrows add Unbroken Combo stacks and keep the combo alive.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
-| `windUpByLevel` | `0.4, 0.7, 1` | Share of Wind Up's top speed you start with at levels 1, 2 and 3. |
-| `absorptionNeededByLevel` | `3, 2, 1` | Absorption the Meditation must have built at levels 1, 2 and 3. |
-| `windUpTop` | `0.3` | Wind Up's top speed bonus, as a share of your walking speed. |
-| `sprintTicks` | `60` | Ticks the built speed lasts once you sprint. |
-| `primedMillis` | `5000` | Time after Meditation the sprint stays primed, in milliseconds. |
+| `capByLevel` | `3, 5, 7` | Most combo stacks moves can build at levels 1, 2 and 3. |
+| `belowMax` | `3` | Stacks below Unbroken Combo's maximum that moves always stop at. |
+| `intervalMillisByLevel` | `500, 400, 300` | Least time between two move stacks at levels 1, 2 and 3, in milliseconds. |
+| `dodgeStacks` | `2` | Stacks a dodged projectile adds. |
+| `foeRange` | `12` | Blocks within which a hostile mob or a player you may hurt must be for a move to count. |
+| `minTravel` | `2` | Blocks of ground a movement must cover since the last move stack. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
 
@@ -101,77 +93,90 @@ Unarmed leading Architect makes the **Stonewrought Brawler**. [Swap lead to Arch
 
 [← Previous](/adapt/mutation-abilities/unarmed#agility "Fleet Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#axes "Cleaving Brawler")
 
-**Backstop**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Backstop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop.a27d3884016c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Backstop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop.60603c1f397a-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Hard Walls**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Hard Walls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/3-hard-walls.261c863bcc1d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hard Walls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/3-hard-walls.7868b680ca53-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Brick Ring**
+### Brick Ring
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brick Ring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/1-brick-ring.d7a6036685e7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Brick Ring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/1-brick-ring.d241fe5c4581-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Boxed In
+First slot. Cooldown: 45 s, 40 s, 35 s at levels 1, 2 and 3.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Boxed In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/1-boxed-in.93aaa8bdc1ca-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Raise a ring of tinted glass around you and the creature you look at. Nothing inside gets out, nothing outside gets in.
 
-First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
-
-Passive: when a mob or player you throw with Seismic Throw (sneak and punch to grab it, then punch again or stop sneaking to throw) hits a wall, blocks from your hotbar box it in on every side and above. After a few seconds the box vanishes and the blocks return to your inventory.
+How to use: Right-click the air with empty hands at a creature; sneak to ring yourself.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 16000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `holdTicksByLevel` | `40, 60, 80` | Ticks the box holds at levels 1, 2 and 3. |
-| `maxFlightTicks` | `40` | Longest a thrown creature is watched for a wall, in ticks. |
+| `cooldownMillisByLevel` | `45000, 40000, 35000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `4, 5, 6` | Ring radius at levels 1, 2 and 3, in blocks. |
+| `height` | `3` | Ring height in blocks. |
+| `secondsByLevel` | `8, 10, 12` | How long the ring stands at levels 1, 2 and 3, in seconds. |
+| `targetRange` | `8` | How far the creature you look at may be, in blocks. |
+| `aimWidth` | `0.3` | Width of the look ray that finds the creature, in blocks. |
+| `insideMargin` | `1.5` | Blocks inside the ring kept between its edge and you and the creature, when they stand farther apart than the radius allows. |
+| `reachMargin` | `1` | Blocks past the radius from which a player can still punch a ring block out. |
+| `playerGap` | `1` | Blocks of ring left open round other players. |
+| `buildBlocksPerTick` | `64` | Most ring blocks placed in one tick. |
+| `riseTicks` | `4` | Ticks the rising glass takes to sweep round the ring in the effect. |
+| `snapUp` | `2` | Blocks above the center a ring column may stand. |
+| `snapDown` | `4` | Blocks below the center a ring column may stand. |
 
-### Breach Charge
+### Backstop
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Breach Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-breach-charge.f41399d7adbd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Backstop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop.a27d3884016c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Backstop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop.60603c1f397a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 4 s.
+Second slot. Cooldown: 8 s, 7 s, 6 s at levels 1, 2 and 3.
 
-Sprint and punch a placed block with an empty main hand to smash through the wall: placed blocks in a short, two-high line in front of you break and go into your inventory. Natural blocks are not affected.
+Your clap raises a glass wall behind the creature in front of you. It stops arrows, and your punches slam creatures into it.
+
+How to use: Sneak and punch the air.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `4000, 4000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blocksByLevel` | `3, 4, 5` | Blocks one charge breaks at levels 1, 2 and 3. |
-| `depth` | `2` | How many blocks deep past the punched one the charge reaches. |
+| `cooldownMillisByLevel` | `8000, 7000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `widthByLevel` | `5, 5, 7` | Wall width at levels 1, 2 and 3, in blocks. |
+| `height` | `3` | Wall height in blocks. |
+| `secondsByLevel` | `6, 8, 10` | How long the wall stands at levels 1, 2 and 3, in seconds. |
+| `behind` | `1` | Blocks behind the creature's back the wall rises. |
+| `fallbackDistance` | `3` | Blocks ahead the wall rises when no creature is in front. |
+| `playerGap` | `1` | Blocks of wall left open round other players. |
+| `snapUp` | `2` | Blocks above the spot a wall column may stand. |
+| `snapDown` | `4` | Blocks below the spot a wall column may stand. |
+| `range` | `6.5` | How far the clap reaches, in blocks. |
+| `force` | `1.6` | How hard the clap pushes. |
+| `upwardForce` | `0.4` | Upward part of the push. |
+| `coneDot` | `0.45` | Look dot a creature needs to be inside the cone. |
+| `maxPushed` | `12` | Most creatures one clap pushes. |
 
-### Quiet Room
+### Hard Walls
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quiet Room" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/3-quiet-room.5857178264a7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hard Walls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/3-hard-walls.261c863bcc1d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hard Walls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/3-hard-walls.7868b680ca53-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
 
-Passive: Meditation (sneak and stand still with both hands empty, out of combat) builds absorption faster while placed blocks close you in within a few blocks on enough sides, counting the four walls and the roof.
+A creature you knock into a built block or one of your glass walls takes a crushing impact and reels.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
-| `speedByLevel` | `1.5, 1.75, 2` | How many times as fast Meditation builds inside at levels 1, 2 and 3. |
-| `sidesByLevel` | `4, 4, 3` | Sides, out of four walls and the roof, that must be placed blocks at levels 1, 2 and 3. |
-| `reach` | `3` | Blocks away a wall may stand and still close you in. |
-| `meditationGain` | `0.5` | Absorption Meditation builds per second on its own, which this multiplies. |
+| `perSpeed` | `2.5` | Impact damage per block per tick of the creature's speed when it hits. |
+| `minByLevel` | `5, 7, 9` | Least impact damage at levels 1, 2 and 3. |
+| `maxByLevel` | `10, 14, 18` | Most impact damage at levels 1, 2 and 3. |
+| `dazeTicksByLevel` | `30, 40, 50` | Ticks the creature stays dazed at levels 1, 2 and 3. |
+| `slownessAmplifier` | `3` | Slowness amplifier of the daze on mobs; 3 is Slowness IV. |
+| `weaknessAmplifier` | `1` | Weakness amplifier of the daze on mobs; 1 is Weakness II. |
+| `playerSlownessAmplifier` | `1` | Slowness amplifier of the daze on players; 1 is Slowness II. |
+| `spacingMillis` | `1500` | Milliseconds before the same creature can take the impact again. |
+| `playerScale` | `0.5` | Share of the impact damage players take. |
+| `followTicks` | `30` | Ticks a creature is followed after you send it flying. |
+| `minSpeed` | `0.3` | Least speed, in blocks per tick, that counts as hitting the wall. |
 
 ## Axes {#axes .pt-4 .pt-md-0}
 
@@ -179,98 +184,82 @@ Unarmed leading Axes makes the **Cleaving Brawler**. [Swap lead to Axes](/adapt/
 
 [← Previous](/adapt/mutation-abilities/unarmed#architect "Stonewrought Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#blocking "Shielded Brawler")
 
-**Knife-Hand**
+### Knife-Hand
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Knife-Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/1-knife-hand.8e9ac05ba7a3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Knife-Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/1-knife-hand.cbaac0c3f9bd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Bark Plunder**
+First slot. No cooldown. Requires [Sundering Cleave](/adapt/upgrades/axes#sundering-cleave-upgraded-axes-sundering-cleave).
+
+Your punches count as axe hits for Sundering Cleave: they shred armor and cleave the creatures beside your target.
+
+How to use: Punch a creature with empty hands.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shareByLevel` | `0.4, 0.5, 0.6` | Share of the punch each cleaved creature takes at levels 1, 2 and 3, before attack strength. |
+| `capByLevel` | `4, 6, 8` | Most creatures one cleave strikes at levels 1, 2 and 3. |
+| `cleaveSpacingMillis` | `500` | Least time between two cleaves from one player, in milliseconds. |
+| `playerShare` | `0.5` | Share of the cleave damage players caught in the arc take. |
+
+### Bark Plunder
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bark Plunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder.b6ac40d785c4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bark Plunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder.8b5899eb2963-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Chopping Block**
+Second slot. No cooldown.
+
+Armor you strip from creatures with your fists is yours for the fight. It fades soon after you stop hitting.
+
+How to use: Punch an armored creature with empty hands.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `perHitByLevel` | `1, 1.5, 2` | Armor points one bare-hand hit takes at levels 1, 2 and 3. |
+| `capByLevel` | `6, 9, 12` | Most armor points you hold at levels 1, 2 and 3. |
+| `perTargetCapByLevel` | `6, 9, 12` | Most armor points one creature loses to you while its strip lasts, at levels 1, 2 and 3. |
+| `playerScale` | `0.5` | Share of the take and the per-target cap that applies to players. |
+| `stripMillis` | `6000` | Milliseconds a target's armor stays taken after your last hit on it. |
+| `holdMillis` | `4000` | Milliseconds without a gain before your plunder starts to fade. |
+| `decayPerSecond` | `1` | Armor points your plunder loses each second once it fades. |
+
+### Chopping Block
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Chopping Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/3-chopping-block.a7742608b590-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Chopping Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/3-chopping-block.e4313bc4510d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Knuckle Felling
+Third slot. No cooldown. Requires [Seismic Throw](/adapt/upgrades/unarmed#seismic-throw-upgraded-unarmed-seismic-throw).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Knuckle Felling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/1-knuckle-felling.747532ae600e-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+A creature you throw splits the ground where it lands. Everything on the crack is cut, thrown up and fully shredded.
 
-First slot. No cooldown.
-
-Punch the bottom log of a tree with an empty main hand to pull a few logs off it per punch, from the top down, straight into your inventory. Trees over a size limit are left alone, and logs players placed stay.
+How to use: Throw a creature with Seismic Throw.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `logsPerPunchByLevel` | `1, 2, 3` | Logs one punch takes at levels 1, 2 and 3. |
-| `treeSizeByLevel` | `16, 32, 48` | Most logs a tree may have to be felled at levels 1, 2 and 3. |
-
-### Stolen Hatchet
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Stolen Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-stolen-hatchet.40be6cfa7a47-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) knocks an axe out of a mob's hand, the mob takes extra damage.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damageByLevel` | `4, 6, 8` | Damage of the flung axe at levels 1, 2 and 3. |
-
-### Clap Shake
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Clap Shake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/3-clap-shake.d0b7789961a8-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
-
-Sneak and punch the air or a block, with no tool in either hand, while facing natural leaves within a few blocks. The leaves in front of you break and drop what they normally drop, and a shockwave knocks back the targets in a cone.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `range` | `6.5` | How far the clap reaches, in blocks. |
-| `force` | `1.6` | How hard the clap pushes. |
-| `upwardForce` | `0.4` | Upward part of the push. |
-| `coneDot` | `0.45` | Look dot a creature needs to be inside the cone. |
-| `maxPushed` | `12` | Most creatures one clap pushes. |
-| `leavesByLevel` | `8, 16, 24` | Leaves one clap strips at levels 1, 2 and 3. |
-| `leafReach` | `5` | Blocks from your eyes the clap strips leaves. |
+| `lengthByLevel` | `6, 8, 10` | Blocks the crack runs on from the landing at levels 1, 2 and 3. |
+| `width` | `1.5` | Width of the crack in blocks. |
+| `damageByLevel` | `6, 8, 10` | Damage to each creature on the crack at levels 1, 2 and 3, before Worldsplitter's multiplier. |
+| `lift` | `0.6` | Upward speed given to creatures on the crack, in blocks per tick. |
+| `fullShredMillis` | `6000` | Milliseconds the full shred lasts. |
+| `fullShredBonus` | `0.15` | Extra share of damage your bare-hand hits deal to a creature you fully shredded. |
+| `playerStacks` | `2` | Shred stacks a player on the crack takes instead of the full shred. |
+| `heightReach` | `1.5` | Most blocks above or below the landing a creature may stand and still be on the crack. |
+| `maxFlightTicks` | `60` | Longest a thrown creature is watched for its landing, in ticks. |
 
 ## Blocking {#blocking .pt-4 .pt-md-0}
 
 Unarmed leading Blocking makes the **Shielded Brawler**. [Swap lead to Blocking](/adapt/mutation-abilities/blocking#unarmed)
 
 [← Previous](/adapt/mutation-abilities/unarmed#axes "Cleaving Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#brewing "Distilled Brawler")
-
-**Loaded Palms**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Loaded Palms" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/3-loaded-palms.144ff84814ee-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Loaded Palms" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/3-loaded-palms.667159ba16f0-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Turning Palm**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Turning Palm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm.eb096132a07d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Turning Palm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm.76acd6149a1e-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Iron Guard
 
@@ -298,45 +287,55 @@ Right-click with both hands empty just before a hit lands, facing the attacker, 
 | `cooldownMillisAtFirstLevel` | `3000` | Time between parries at level 1, in milliseconds. |
 | `cooldownMillisAtTopLevel` | `2000` | Time between parries at the top level, in milliseconds. |
 
-### Shield Cracker Clap
+### Turning Palm
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shield Cracker Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-shield-cracker-clap.bd73b787a19e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Turning Palm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm.eb096132a07d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Turning Palm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm.76acd6149a1e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
-Sneak and punch the air or a block, with no tool in either hand, while a mob or player in front of you holds up a shield. You clap a shockwave that knocks back everything in a cone in front of you, and each player in it with a raised shield has the shield put on cooldown.
+Your clap turns every arrow, trident and fireball in front of you back at whoever fired it. Archers in front of you lose their bows for a few seconds.
+
+How to use: Sneak and punch the air.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `reflectShareWithoutMirror` | `1` | Share of a turned shot's damage when you do not have Mirror Guard. |
+| `playerShotShare` | `0.5` | Extra share applied to a shot a player fired, on top of the damage share. |
+| `guardDownSecondsByLevel` | `3, 4, 5` | Seconds a mob's bow stays out of its hand at levels 1, 2 and 3. |
+| `playerShieldLockSecondsByLevel` | `1, 1.5, 2` | Seconds a player's shield is locked after a turned shot strikes them at levels 1, 2 and 3. |
 | `range` | `6.5` | How far the clap reaches, in blocks. |
 | `force` | `1.6` | How hard the clap pushes. |
 | `upwardForce` | `0.4` | Upward part of the push. |
 | `coneDot` | `0.45` | Look dot a creature needs to be inside the cone. |
 | `maxPushed` | `12` | Most creatures one clap pushes. |
-| `shieldDownTicksByLevel` | `40, 60, 80` | Ticks a clapped shield stays down at levels 1, 2 and 3. |
 
-### Guarded Stillness
+### Loaded Palms
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Guarded Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/3-guarded-stillness.cdf76b4d8684-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Loaded Palms" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/3-loaded-palms.144ff84814ee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Loaded Palms" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/3-loaded-palms.667159ba16f0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).
 
-Sneak and stand still, out of combat, with a shield in your off hand and nothing in your main hand to meditate and build absorption (extra hearts), up to a higher cap than Meditation's. Raise the shield while you meditate to build it faster.
+An Iron Guard parry adds combo stacks and readies your finisher. A finisher soon after hits with the damage you caught.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
-| `extraCapByLevel` | `2, 4, 6` | Absorption cap added on top of Meditation's at levels 1, 2 and 3. |
-| `raisedBonusByLevel` | `0.25, 0.5, 0.75` | Extra build speed while the shield is raised at levels 1, 2 and 3. |
-| `meditationGain` | `0.5` | Absorption gained each second, as Meditation builds it. |
-| `calmMillis` | `8000` | Time after a fight before the shield meditation starts, in milliseconds. |
-| `stillSquared` | `0.01` | Squared distance you may drift and still count as still. |
+| `stacks` | `3` | Unbroken Combo stacks one parry adds. |
+| `windowMillis` | `3000` | Time after a parry the finisher still returns the caught damage, in milliseconds. |
+| `multiplierByLevel` | `1, 1.5, 2` | Share of the caught damage the finisher returns at levels 1, 2 and 3. |
+| `storedCap` | `20` | Most damage one parry stores, before the multiplier. |
+| `resetSpacingMillis` | `8000` | Least time between two finisher resets from parried mobs, in milliseconds. |
+| `playerScale` | `0.5` | Share of the returned damage dealt to players. |
+| `knockdownTicks` | `20` | Ticks the target is knocked down. |
+| `playerSlowAmplifier` | `1` | Slowness amplifier on a knocked down player; 1 is Slowness II. |
+| `mobSlowAmplifier` | `3` | Slowness amplifier on a mob a daze cannot hold; 3 is Slowness IV. |
 
 ## Brewing {#brewing .pt-4 .pt-md-0}
 
@@ -351,14 +350,15 @@ Unarmed leading Brewing makes the **Distilled Brawler**. [Swap lead to Brewing](
 <video aria-label="Third-person demonstration of Stolen Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/1-stolen-tonic.072145406191-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
+First slot. Cooldown: 15 s, 11 s, 7 s at levels 1, 2 and 3.
 
-Sprint and punch a mob or player with an empty main hand to steal its beneficial effect with the most time left. It loses the effect and you get it at the same level, up to a time cap, stretched further if you have Master Distiller.
+A sprint punch rips one effect off the target. A buff is stolen as it is; Slowness, Poison, Mining Fatigue or Blindness is brewed into its opposite at level I, so the combo's Slowness becomes Speed. Lingering Brew stretches both.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `20000, 15000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `15000, 11000, 7000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `maxTicksByLevel` | `600, 900, 1200` | Most ticks of the effect you take at levels 1, 2 and 3. |
+| `brewedTicksByLevel` | `160, 260, 400` | Ticks of the brewed opposite you get at levels 1, 2 and 3, whatever the target carried. |
 
 ### Still Water
 
@@ -367,15 +367,15 @@ Sprint and punch a mob or player with an empty main hand to steal its beneficial
 <video aria-label="Third-person demonstration of Still Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/2-still-water.f1e73e004e20-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Meditation](/adapt/33-skill-unarmed#meditation-unarmed-meditation).
 
 Passive: while you Meditate (sneak and stand still with both hands empty, out of combat), harmful effects on you, such as Poison, Wither or Slowness, run out faster.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `decayByLevel` | `2, 3, 4` | How many times as fast harmful effects run out at levels 1, 2 and 3. |
 | `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
-| `decayByLevel` | `1.5, 2, 2.5` | How many times as fast harmful effects run out at levels 1, 2 and 3. |
 
 ### Gust Dose
 
@@ -385,18 +385,21 @@ Passive: while you Meditate (sneak and stand still with both hands empty, out of
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
-Sneak and punch the air or a block, with no tool in either hand, next to or facing a lingering potion cloud. The cloud is blown a few blocks forward, a shockwave knocks back the targets in a cone, and each target it pushes gets the cloud's effects for a few seconds.
+A Shockwave Clap blows your last harmful splash potion, or a lingering cloud, forward along its cone. Mobs it throws carry the potion's lasting effect for a few seconds.
+
+How to use: Sneak and punch the air.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `effectTicksByLevel` | `100, 160, 240` | Ticks of the potion's effect thrown creatures carry at levels 1, 2 and 3. |
+| `blowBlocks` | `4` | Blocks the clap blows the cloud forward. |
+| `splashWindowMillis` | `8000` | How long a splash potion you threw stays ready for the clap, in milliseconds. |
 | `range` | `6.5` | How far the clap reaches, in blocks. |
 | `force` | `1.6` | How hard the clap pushes. |
 | `upwardForce` | `0.4` | Upward part of the push. |
 | `coneDot` | `0.45` | Look dot a creature needs to be inside the cone. |
 | `maxPushed` | `12` | Most creatures one clap pushes. |
-| `effectTicksByLevel` | `60, 100, 160` | Ticks of the cloud's effect thrown creatures carry at levels 1, 2 and 3. |
-| `blowBlocks` | `4` | Blocks the clap blows the cloud forward. |
 
 ## Chronos {#chronos .pt-4 .pt-md-0}
 
@@ -411,15 +414,15 @@ Unarmed leading Chronos makes the **Timeless Brawler**. [Swap lead to Chronos](/
 <video aria-label="Third-person demonstration of Echo Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/1-echo-knuckles.db8e72edd37a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).
 
-Passive: every few Unbroken Combo stacks you build (each punch without a melee weapon adds one), that punch lands again a moment later for a share of its damage. The echo gives the target Slowness and restarts your combo timer.
+Every combo punch echoes a second later, striking again for part of the damage. The echo slows your target and keeps the combo alive.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `echoShareByLevel` | `0.3, 0.4, 0.5` | Share of the punch's damage the echo deals at levels 1, 2 and 3. |
-| `everyPunches` | `4` | Every how many combo stacks a punch echoes. |
+| `everyPunches` | `1` | Every how many combo stacks a punch echoes. |
 | `delayTicks` | `20` | Ticks after the punch the echo lands. |
 | `slowTicks` | `40` | Ticks of Slowness the echo adds, as Aberrant Touch does. |
 
@@ -430,13 +433,13 @@ Passive: every few Unbroken Combo stacks you build (each punch without a melee w
 <video aria-label="Third-person demonstration of Hung Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/2-hung-throw.16569bfd5bc8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 14 s, 12 s, 10 s at levels 1, 2 and 3.
+Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
 
 Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab it, then punch again or stop sneaking to throw) stops at the top of its arc and hangs in the air for a moment before it drops. You can keep hitting it while it hangs.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `14000, 12000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `holdTicksByLevel` | `20, 30, 40` | Ticks the creature hangs at levels 1, 2 and 3. |
 | `maxFlightTicks` | `40` | Longest a thrown creature is watched for the top of its arc, in ticks. |
 
@@ -447,15 +450,15 @@ Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab i
 <video aria-label="Third-person demonstration of Quiet Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours.5f49efa83bc3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Meditation](/adapt/33-skill-unarmed#meditation-unarmed-meditation).
 
 Passive: while you Meditate (sneak and stand still with both hands empty, out of combat), the cooldown of Second Chance's rewind runs down faster.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `speedByLevel` | `2, 2.5, 3` | How many times as fast the cooldown runs at levels 1, 2 and 3. |
 | `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
-| `speedByLevel` | `1.5, 2, 2.5` | How many times as fast the cooldown runs at levels 1, 2 and 3. |
 
 ## Crafting {#crafting .pt-4 .pt-md-0}
 
@@ -463,78 +466,68 @@ Unarmed leading Crafting makes the **Forged Brawler**. [Swap lead to Crafting](/
 
 [← Previous](/adapt/mutation-abilities/unarmed#chronos "Timeless Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#discovery "Wayfaring Brawler")
 
-**Tailored Fit**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Tailored Fit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/3-tailored-fit.3b3d6ecc8c10-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tailored Fit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/3-tailored-fit.a027260868a2-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Stripped for Parts**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Stripped for Parts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts.4ed6ca4f5047-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stripped for Parts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts.f47783e6b811-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Scrap Temper**
+### Scrap Temper
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Scrap Temper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/1-scrap-temper.9d7b7bc240c0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Scrap Temper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/1-scrap-temper.ece200730c7f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Knuckle Breakdown
+First slot. No cooldown.
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Knuckle Breakdown" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/1-knuckle-breakdown.0f9df175aa68-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
+Break down weapons, tools and armor into Temper. Your punches burn it for extra damage that bites through armor.
 
-First slot. Cooldown: 0.5 s.
-
-Left-click the air with an empty main hand while looking at a dropped item to break it into a share of the material it was mostly made from, as Unmaker does with shears. Titan Fists makes it return more.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `500, 500, 500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `returnByLevel` | `0.3, 0.4, 0.5` | Share of the item's main material returned at levels 1, 2 and 3. |
-| `ironFistsByLevel` | `0.1, 0.15, 0.25` | Share added while you hold Titan Fists, which took in Iron Fists, at levels 1, 2 and 3. |
-| `reach` | `3.5` | How far a punch reaches a dropped item, in blocks. |
-
-### Mindful Craft
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Mindful Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-mindful-craft.e0bb457d4da1-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Meditate (sneak and stand still with both hands empty, out of combat) within a few blocks of a crafting table a player placed to charge it. The next tool or armor you craft near that table gets extra maximum durability.
+How to use: Sneak and press swap-hands twice with the item in hand.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
-| `secondsByLevel` | `10, 8, 5` | Seconds of Meditation that charge the table at levels 1, 2 and 3. |
-| `bonusByLevel` | `0.1, 0.2, 0.3` | Extra maximum durability the charged craft gets at levels 1, 2 and 3. |
-| `tableReach` | `3` | Blocks around you searched for your crafting table, and how near it you must craft. |
+| `capByLevel` | `64, 128, 192` | Most Temper you can hold at levels 1, 2 and 3. |
+| `damageByLevel` | `2, 3, 4` | Damage one Temper adds to a bare-hand hit at levels 1, 2 and 3. |
+| `armorCutByLevel` | `0.25, 0.35, 0.5` | Share of the target's armor a Temper hit ignores at levels 1, 2 and 3. |
+| `temperByTier` | `2, 3, 4, 6, 10` | Temper one piece gives by material tier: leather, wood and gold; stone and chainmail; iron and copper; diamond; netherite. |
+| `perEnchantLevel` | `1` | Temper added for each enchantment level on the broken piece. |
+| `spendPerPunch` | `1` | Temper one punch spends. |
+| `confirmMillis` | `2000` | Milliseconds the second press has to follow the first. |
+| `playerScale` | `0.5` | Share of the damage bonus and the armor bite that works on players. |
 
-### Padded Cannon
+### Stripped for Parts
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Padded Cannon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/3-padded-cannon.e32464b8e215-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stripped for Parts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts.4ed6ca4f5047-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stripped for Parts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts.f47783e6b811-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Second slot. No cooldown. Requires [Seismic Throw](/adapt/upgrades/unarmed#seismic-throw-upgraded-unarmed-seismic-throw).
 
-Passive: with Titan Fists, whose punches are far stronger with no armor on, wearing only leather armor keeps a share of that no-armor bonus. It works up to a set number of leather pieces, and any other armor piece turns it off.
+A mob you throw or finish loses its armor and weapon. The pieces hit everything near it and feed your Temper.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `shareByLevel` | `0.5, 0.65, 0.8` | Share of Glass Cannon's bare-skin bonus kept in leather at levels 1, 2 and 3. |
-| `piecesByLevel` | `2, 3, 4` | Most leather pieces worn that still count at levels 1, 2 and 3. |
-| `windowTicks` | `100` | Ticks one firing keeps the bonus working before it fires again. |
+| `radiusByLevel` | `3, 4, 5` | Blocks around the mob the shrapnel reaches at levels 1, 2 and 3. |
+| `shrapnelByTier` | `2, 3, 4, 6, 8` | Shrapnel damage one piece deals by material tier: leather, wood and gold; stone and chainmail; iron and copper; diamond; netherite. |
+| `temperShareByLevel` | `0.5, 1, 1` | Share of each piece's Scrap Temper value you keep at levels 1, 2 and 3. |
+| `maxFlightTicks` | `100` | Most ticks a thrown mob is watched for its landing. |
+
+### Tailored Fit
+
+<div class="adapt-demo">
+<video aria-label="First-person demonstration of Tailored Fit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/3-tailored-fit.3b3d6ecc8c10-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tailored Fit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/3-tailored-fit.a027260868a2-observer.webm" muted loop playsinline controls preload="none"></video>
+</div>
+
+Third slot. No cooldown. Requires [Titan Fists](/adapt/upgrades/unarmed#titan-fists-upgraded-unarmed-titan-fists).
+
+Armor you crafted or smithed yourself counts as no armor for Titan Fists. Higher levels cover heavier armor.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `firstLevelTiers` | `"leather", "chainmail", "golden"` | Armor materials your own work counts as no armor from the first level. |
+| `secondLevelTiers` | `"iron", "copper", "turtle"` | Armor materials added at the second level. |
+| `thirdLevelTiers` | `"diamond", "netherite"` | Armor materials added at the third level. |
+| `cueGapTicks` | `20` | Ticks between two seam glints for one player. |
 
 ## Discovery {#discovery .pt-4 .pt-md-0}
 
@@ -548,14 +541,14 @@ Unarmed leading Discovery makes the **Wayfaring Brawler**. [Swap lead to Discove
 <video aria-label="First-person demonstration of Knocking Fist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/1-knocking-fist.5a0cf041a614-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
+First slot. Cooldown: 5 s, 4 s, 3 s at levels 1, 2 and 3.
 
 Punch stone, deepslate, andesite, diorite, granite or tuff with an empty main hand to sound out the rock behind it. Chests, spawners and the first open cave along your line of sight sparkle for you for a few seconds.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `depthByLevel` | `6, 9, 12` | Blocks behind the punched face the knock reaches at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `5000, 4000, 3000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `depthByLevel` | `8, 12, 16` | Blocks behind the punched face the knock reaches at levels 1, 2 and 3. |
 | `glowPulses` | `3` | Seconds a find glows. |
 | `maxFinds` | `8` | Most finds one knock shows. |
 
@@ -566,16 +559,16 @@ Punch stone, deepslate, andesite, diorite, granite or tuff with an empty main ha
 <video aria-label="Third-person demonstration of Still Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/2-still-compass.9a6cee473429-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Meditation](/adapt/33-skill-unarmed#meditation-unarmed-meditation).
 
 Passive: when you start to Meditate (sneak and stand still with both hands empty, out of combat), your chat lists every structure within range, each with its direction and distance.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
-| `rangeByLevel` | `64, 96, 128` | Blocks around you the listing reaches at levels 1, 2 and 3. |
+| `rangeByLevel` | `96, 144, 192` | Blocks around you the listing reaches at levels 1, 2 and 3. |
 | `searchStepsPerSecond` | `10` | Search steps run each second. |
+| `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
 
 ### Sifting Fists
 
@@ -591,7 +584,7 @@ Break naturally generated gravel, sand, red sand, dirt, coarse dirt or rooted di
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.02, 0.03, 0.04` | Chance per block at levels 1, 2 and 3. |
+| `chanceByLevel` | `0.1, 0.2, 0.3` | Chance per block at levels 1, 2 and 3. |
 
 ## Enchanting {#enchanting .pt-4 .pt-md-0}
 
@@ -606,14 +599,14 @@ Unarmed leading Enchanting makes the **Runic Brawler**. [Swap lead to Enchanting
 <video aria-label="Third-person demonstration of Stripping Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/1-stripping-blow.6c5282537609-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).
 
-Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) knocks an enchanted item out of a mob's hand, its highest-level enchantment has a chance to come off and drop beside it as an enchanted book.
+Unbroken Combo's finisher strips experience out of a mob. It drops a few points at the mob's feet, once per mob.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.1, 0.2, 0.3` | Chance the best enchantment comes off as a book at levels 1, 2 and 3. |
+| `experienceByLevel` | `5, 10, 15` | Experience points the finisher strips out of a mob at levels 1, 2 and 3. |
 
 ### Knockout Lore
 
@@ -624,13 +617,12 @@ Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) k
 
 Second slot. No cooldown.
 
-Passive: when a sprinting punch with an empty main hand kills a mob that wears or holds enchanted gear, experience orbs drop at your feet, more for each enchantment on its gear.
+A bare-hand knockout feeds the enchantments on your armor. Each enchanted piece you wear mends a little.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `siphonTimesByLevel` | `1.5, 2, 2.5` | How many times Arcane Siphon's experience drops at levels 1, 2 and 3. |
-| `xpPerEnchant` | `12` | Experience per enchantment, as Arcane Siphon pays it. |
+| `repairByLevel` | `4, 8, 12` | Durability each enchanted armor piece mends per kill at levels 1, 2 and 3. |
 
 ### Unwritten Grip
 
@@ -639,35 +631,22 @@ Passive: when a sprinting punch with an empty main hand kills a mob that wears o
 <video aria-label="Third-person demonstration of Unwritten Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/3-unwritten-grip.7895f83de579-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 8 s, 10 s, 12 s at levels 1, 2 and 3.
+Third slot. No cooldown.
 
-Passive: once your Unbroken Combo has enough stacks, a punch with no tool in either hand on a mob removes the highest enchantment from the item in its main hand. The enchantment returns after a while.
+At a high Unbroken Combo, your bare hands hit harder for every experience level you carry unspent.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `8000, 10000, 12000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stacksByLevel` | `5, 4, 3` | Combo stacks needed at levels 1, 2 and 3. |
-| `ticksByLevel` | `160, 200, 240` | Ticks the enchantment stays off at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `stacksByLevel` | `4, 3, 2` | Combo stacks the combo must already hold at levels 1, 2 and 3. |
+| `damagePerLevelByLevel` | `0.03, 0.04, 0.05` | Damage each carried experience level adds at levels 1, 2 and 3. |
+| `maxBonusByLevel` | `1, 1.25, 1.5` | Most damage one punch gains at levels 1, 2 and 3. |
 
 ## Excavation {#excavation .pt-4 .pt-md-0}
 
 Unarmed leading Excavation makes the **Earthen Brawler**. [Swap lead to Excavation](/adapt/mutation-abilities/excavation#unarmed)
 
 [← Previous](/adapt/mutation-abilities/unarmed#enchanting "Runic Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#golemancy "Clockwork Brawler")
-
-**Six Feet Under**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Six Feet Under" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/2-six-feet-under.34760d7e5075-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Six Feet Under" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/2-six-feet-under.d66de6ea4015-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-**Sod Skin**
-
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Sod Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-sod-skin.54ecf75b3ca5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sod Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-sod-skin.35c77a2c7fec-observer.webm" muted loop playsinline controls preload="none"></video>
-</div>
 
 ### Earth Clap
 
@@ -676,56 +655,66 @@ Unarmed leading Excavation makes the **Earthen Brawler**. [Swap lead to Excavati
 <video aria-label="Third-person demonstration of Earth Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap.33cb802c933a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+First slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3.
 
-Sneak and punch the air or a block, with no tool in either hand, while standing on dirt, sand, gravel or other soft ground. A few natural soft blocks in front of you tear loose and drop, each one hits a target in the cone for damage, and a shockwave knocks the cone back.
+Digging soft ground stores Earth. Your clap hurls 6 Earth as clods that hit everything in front of you.
+
+How to use: Sneak and punch the air.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 6000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `earthPerBlock` | `1` | Earth stored per natural soft block dug. |
+| `perClap` | `6` | Earth one clap spends. |
+| `capByLevel` | `64, 96, 128` | Most Earth stored at levels 1, 2 and 3. |
+| `damageByLevel` | `6, 8, 10` | Damage to each creature the clap hits at levels 1, 2 and 3. |
+| `maxTargetsByLevel` | `6, 8, 10` | Most creatures one clap hits at levels 1, 2 and 3. |
+| `slowMillis` | `2000` | Milliseconds the slowness on a hit creature lasts. |
+| `slowAmplifier` | `1` | Slowness amplifier on a hit creature; 1 is Slowness II. |
 | `range` | `6.5` | How far the clap reaches, in blocks. |
 | `force` | `1.6` | How hard the clap pushes. |
 | `upwardForce` | `0.4` | Upward part of the push. |
 | `coneDot` | `0.45` | Look dot a creature needs to be inside the cone. |
 | `maxPushed` | `12` | Most creatures one clap pushes. |
-| `blocksByLevel` | `2, 4, 6` | Blocks torn out at levels 1, 2 and 3. |
-| `clodShareByLevel` | `0.5, 0.75, 1` | Share of a Clod Hurler clod's damage each clod deals at levels 1, 2 and 3. |
-| `clodDamage` | `4` | Damage of one Clod Hurler clod. |
-| `tearReach` | `3` | Blocks ahead the clap tears ground from. |
 
-### Planted Throw
+### Six Feet Under
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Planted Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/2-planted-throw.e61e6db69f63-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Six Feet Under" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/2-six-feet-under.34760d7e5075-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Six Feet Under" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/2-six-feet-under.d66de6ea4015-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Seismic Throw](/adapt/upgrades/unarmed#seismic-throw-upgraded-unarmed-seismic-throw).
 
-Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab it, then punch again or stop sneaking to throw) that lands on dirt, sand, gravel or other soft ground is rooted (stopped in place) for a moment.
+A wounded creature you throw is buried where it lands and dies. A healthier one is stuck in the ground for a moment.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `rootTicksByLevel` | `20, 30, 40` | Ticks the mob stays rooted at levels 1, 2 and 3. |
-| `slowAmplifier` | `6` | Slowness amplifier while rooted. |
-| `maxFlightTicks` | `60` | Longest a thrown mob is watched for its landing, in ticks. |
+| `thresholdByLevel` | `0.2, 0.3, 0.4` | Health share at or under which a landing buries the creature, at levels 1, 2 and 3. |
+| `rootTicksByLevel` | `20, 30, 40` | Ticks a healthier creature is stuck in the ground at levels 1, 2 and 3. |
+| `playerRootTicks` | `10` | Ticks a thrown player is held. |
+| `playerSlowAmplifier` | `6` | Slowness amplifier that holds a player, or a mob the root cannot take. |
+| `overkill` | `25` | Times the creature's health the burying blow deals, so armor cannot stop it. |
+| `maxFlightTicks` | `60` | Longest a thrown creature is watched for its landing, in ticks. |
 
-### Grave Brawler
+### Sod Skin
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grave Brawler" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-grave-brawler.17d22b8219f1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sod Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-sod-skin.54ecf75b3ca5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sod Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-sod-skin.35c77a2c7fec-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. Cooldown: 0.5 s.
 
-Passive: digging any dirt, grass block, podzol or mycelium with a shovel may open a grave, raising a zombie or skeleton that attacks you. Graves you open have a cooldown. When you kill a mob raised from any grave with no tool in either hand, it may drop all its loot twice.
+Hits on you spend stored Earth to land softer.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `graveChance` | `0.03` | Chance an earthen shovel dig opens a grave. |
-| `graveCooldownMillis` | `20000` | Milliseconds between graves for one player. |
-| `chanceByLevel` | `0.3, 0.6, 1` | Chance of the second roll at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `500, 500, 500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `absorbByLevel` | `0.3, 0.4, 0.5` | Share of a hit absorbed at levels 1, 2 and 3. |
+| `damagePerEarth` | `2` | Damage one Earth absorbs. |
+| `minDamage` | `2` | Smallest hit, after armor, that spends Earth. |
 
 ## Golemancy {#golemancy .pt-4 .pt-md-0}
 
@@ -733,55 +722,54 @@ Unarmed leading Golemancy makes the **Clockwork Brawler**. [Swap lead to Goleman
 
 [← Previous](/adapt/mutation-abilities/unarmed#excavation "Earthen Brawler") · [All mutations](/adapt/mutation-abilities) · [Next →](/adapt/mutation-abilities/unarmed#herbalism "Verdant Brawler")
 
-**Golem Catch**
+### Golem Catch
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Golem Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/1-golem-catch.04d9c8e480cf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Golem Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/1-golem-catch.3fdc50bd07e9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-**Squad Finisher**
+First slot. No cooldown. Requires [Seismic Throw](/adapt/upgrades/unarmed#seismic-throw-upgraded-unarmed-seismic-throw).
+
+A creature you throw with Seismic Throw curves to your nearest combat golem, which catches it, holds it for a moment and slams it down. The slam sets off Seismic Throw's landing shockwave at the golem and adds 2 combo stacks.
+
+| Key | Default | What it does |
+|---|---|---|
+| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `rangeByLevel` | `8, 12, 16` | Blocks around you a combat golem must be within to catch a throw, at levels 1, 2 and 3. |
+| `slamByLevel` | `1, 1.5, 2` | Share of the golem's attack the slam deals at levels 1, 2 and 3. |
+| `steer` | `0.35` | Most radians per tick the flight bends toward the golem. |
+| `catchRadius` | `1.5` | Blocks across from the golem the creature must come to be caught. |
+| `catchReach` | `3` | Blocks above or below the golem the creature may pass and still be caught. |
+| `holdTicks` | `12` | Ticks the golem holds the caught creature before the slam. |
+| `stacks` | `2` | Combo stacks the slam adds to you. |
+| `waveScale` | `1` | Size of Seismic Throw's landing wave at the golem, as a share of its normal radius and damage. |
+| `maxFlightTicks` | `40` | Longest a throw is steered, in ticks. |
+| `fallbackAttack` | `15` | Attack used when the golem's attack cannot be read. |
+
+### Squad Finisher
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Squad Finisher" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/2-squad-finisher.65af1c7e7f67-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Squad Finisher" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/2-squad-finisher.f532dc107a25-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-### Tag Team
+Second slot. No cooldown. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).
 
-<div class="adapt-demo">
-<video aria-label="First-person demonstration of Tag Team" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/1-tag-team.e0e27a407762-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-First slot. No cooldown.
-
-Passive: when a mob or player you throw with Seismic Throw (sneak and punch to grab it, then punch again or stop sneaking to throw) flies past one of your bound iron golems, the golem slams it upward for a share of its attack damage. The slam adds a stack to your Unbroken Combo.
+Your Unbroken Combo finisher makes every combat golem of yours nearby slam the creature it is fighting, or your target, at the same moment, weakening and slowing it. Each golem hit on a creature adds a combo stack to you.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `slamShareByLevel` | `0.5, 0.75, 1` | Share of the golem's attack the slam deals at levels 1, 2 and 3. |
-| `catchRadius` | `2.5` | Blocks from your golem the thrown creature must pass to be caught. |
-| `fallbackAttack` | `15` | Attack used when the golem's attack cannot be read. |
-| `slamLift` | `0.6` | Upward speed of the slam. |
-| `maxFlightTicks` | `40` | Longest a thrown creature is watched, in ticks. |
-
-### Shared Calm
-
-<div class="adapt-demo">
-<video aria-label="Third-person demonstration of Shared Calm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/2-shared-calm.3f2569a8a2c7-ingame.webm" muted loop playsinline controls preload="none"></video>
-</div>
-
-Second slot. No cooldown.
-
-Passive: while you Meditate (sneak and stand still with both hands empty, out of combat), your bound golems nearby heal a little every second.
-
-| Key | Default | What it does |
-|---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
-| `healByLevel` | `1, 2, 3` | Health each golem gets back per second at levels 1, 2 and 3. |
-| `radius` | `6` | Blocks around you golems must be to share the calm. |
+| `slamByLevel` | `1.5, 2, 2.5` | Share of each golem's attack its slam deals at levels 1, 2 and 3. |
+| `golemCap` | `4` | Most golems that slam on one finisher. |
+| `range` | `16` | Blocks around you golems must be within to slam, and the farthest a golem's own target may be from it. |
+| `playerScale` | `0.5` | Share of the slam a player takes where player fighting is allowed. |
+| `weaknessMaxAmplifier` | `1` | Highest Weakness amplifier a slam leaves; 0 is Weakness I. |
+| `weaknessTicks` | `100` | Weakness duration after a slam, in ticks. |
+| `slownessMaxAmplifier` | `2` | Highest Slowness amplifier a slam leaves; 0 is Slowness I. |
+| `slownessTicks` | `60` | Slowness duration after a slam, in ticks. |
+| `fallbackAttack` | `15` | Attack used when a golem's attack cannot be read. |
 
 ### Golem Toss
 
@@ -792,18 +780,24 @@ Passive: while you Meditate (sneak and stand still with both hands empty, out of
 
 Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
 
-Sneak and right-click your own copper or frost golem with both hands empty to throw it where you look. It damages the first mob or player it hits and gives it Slowness, and it takes no fall damage when it lands.
+Lift your own golem and throw it. It lands with a quake that hurts and flings every creature around it, takes no fall damage and gets straight back to work.
+
+How to use: Sneak and right-click your golem with empty hands, then stop sneaking.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `15000, 12000, 10000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damageByLevel` | `3, 4, 5` | Damage the landing golem deals at levels 1, 2 and 3. |
-| `force` | `1.4` | Hurl force. |
-| `upward` | `0.4` | Upward part of the hurl. |
-| `hitRadius` | `1.3` | Blocks from the flying golem a creature is struck. |
-| `slowTicks` | `60` | Ticks of Slowness on the struck creature. |
-| `safeMillis` | `4000` | Time the tossed golem takes no fall damage, in milliseconds. |
-| `maxFlightTicks` | `40` | Longest the toss is followed, in ticks. |
+| `radiusByLevel` | `3, 4, 5` | Blocks around the landing the quake reaches at levels 1, 2 and 3. |
+| `factorByLevel` | `1, 1.25, 1.5` | Share of the golem's attack the quake deals at levels 1, 2 and 3. |
+| `maxMassByLevel` | `520, 640, 760` | Heaviest golem the lift can hold at levels 1, 2 and 3, where real holds exist; an iron golem weighs about 465. |
+| `lift` | `0.6` | Upward speed the quake gives creatures it hits, players excepted. |
+| `force` | `1.4` | Throw force. |
+| `upward` | `0.4` | Upward part of the throw. |
+| `holdTicks` | `100` | Ticks the golem can be held before it is dropped. |
+| `carryLift` | `0.3` | Blocks above your head the golem rides, where real holds do not exist. |
+| `safeMillis` | `6000` | Time the golem takes no fall damage after a lift or throw, in milliseconds. |
+| `maxFlightTicks` | `40` | Longest the throw is followed, in ticks, where real holds do not exist. |
+| `fallbackAttack` | `15` | Attack used when the golem's attack cannot be read. |
 
 ## Herbalism {#herbalism .pt-4 .pt-md-0}
 
@@ -819,12 +813,14 @@ Unarmed leading Herbalism makes the **Verdant Brawler**. [Swap lead to Herbalism
 
 First slot. No cooldown.
 
-Punch a fully grown crop with an empty main hand to harvest and replant it, along with grown crops right beside it, a few per punch. Each harvest also restarts your Unbroken Combo timer, so the combo does not run out.
+Punch a ripe crop bare-handed to reap a patch around it, replant from the drops and keep your combo. At full rank one blow covers a nine by nine field.
+
+How to use: Punch a ripe crop with an empty hand.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `cropsByLevel` | `1, 3, 5` | Crops one punch harvests at levels 1, 2 and 3. |
+| `cropsByLevel` | `1, 25, 81` | Crops one punch harvests at levels 1, 2 and 3. |
 
 ### Field Snack
 
@@ -840,7 +836,7 @@ Passive: when you kill a mob with no tool in either hand while you are not full,
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `foodByLevel` | `2, 3, 4` | Extra food the eaten crop gives at levels 1, 2 and 3. |
+| `foodByLevel` | `4, 6, 8` | Extra food the eaten crop gives at levels 1, 2 and 3. |
 
 ### Snaring Finish
 
@@ -849,13 +845,13 @@ Passive: when you kill a mob with no tool in either hand while you are not full,
 <video aria-label="Third-person demonstration of Snaring Finish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/3-snaring-finish.2b6f9abd11c2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 8 s.
+Third slot. Cooldown: 7 s, 5.5 s, 4 s at levels 1, 2 and 3.
 
 Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) hits a target standing on a grass block, a cobweb grows at its feet and holds it there for a moment, then disappears.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `8000, 8000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `7000, 5500, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `holdTicksByLevel` | `20, 30, 40` | Ticks the cobweb holds at levels 1, 2 and 3. |
 
 ## Hunter {#hunter .pt-4 .pt-md-0}
@@ -878,7 +874,7 @@ Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab i
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stacksByLevel` | `1, 2, 3` | Predator Focus stacks the landing gives at levels 1, 2 and 3. |
+| `stacksByLevel` | `2, 3, 4` | Predator Focus stacks the landing gives at levels 1, 2 and 3. |
 | `perStackBonus` | `0.07` | Damage each stack adds, as Predator Focus ramps. |
 | `markMillis` | `5000` | Time the stacks wait for your punch, in milliseconds. |
 | `trailLevel` | `2` | Level from which the landing also starts a Blood Trail. |
@@ -892,17 +888,18 @@ Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab i
 <video aria-label="Third-person demonstration of Wounded Calm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/2-wounded-calm.fc419d594923-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Meditation](/adapt/33-skill-unarmed#meditation-unarmed-meditation).
 
-Passive: while your health is low, Meditation (sneak and stand still with both hands empty, out of combat) builds absorption faster. It still stops at Meditation's usual cap.
+Meditate in sight of a hostile mob to build absorption faster before a fight. Below half health the same bonus works anywhere.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
+| `alertRadius` | `10` | Radius in blocks for sensing a visible threat during meditation. |
 | `speedByLevel` | `1.5, 2, 2.5` | How many times as fast Meditation builds absorption when hurt, at levels 1, 2 and 3. |
 | `meditationGain` | `0.5` | Absorption Meditation builds per second on its own, which this multiplies. |
 | `woundedShare` | `0.5` | Share of your maximum health below which you count as hurt. |
+| `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
 
 ### Snatched Weapon
 
@@ -918,7 +915,7 @@ Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) k
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `extraRollByLevel` | `0.2, 0.35, 0.5` | Chance of an extra loot roll when the disarmed mob dies, at levels 1, 2 and 3. |
+| `extraRollByLevel` | `0.35, 0.6, 0.85` | Chance of an extra loot roll when the disarmed mob dies, at levels 1, 2 and 3. |
 
 ## Kinetics {#kinetics .pt-4 .pt-md-0}
 
@@ -933,22 +930,22 @@ Unarmed leading Kinetics makes the **Kinetic Brawler**. [Swap lead to Kinetics](
 <video aria-label="Third-person demonstration of Falling Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/1-falling-clap.680d6671fe8f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+First slot. Cooldown: 9 s, 7 s, 5 s at levels 1, 2 and 3.
 
 Sneak and punch the air or a block, with no tool in either hand, while falling from a height to send a shockwave in all directions that knocks back mobs and players around you. The fall damage you take on landing in the next few seconds is reduced.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `9000, 7000, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `radiusByLevel` | `4, 5, 6` | Radius of the slam around you at levels 1, 2 and 3. |
+| `fallCutByLevel` | `0.5, 0.75, 1` | Share of the fall damage cut at levels 1, 2 and 3. |
+| `minFall` | `4` | Blocks you must have fallen before the clap slams. |
+| `cushionMillis` | `4000` | Time after the clap the fall cut waits for the landing, in milliseconds. |
 | `range` | `6.5` | How far the clap reaches, in blocks. |
 | `force` | `1.6` | How hard the clap pushes. |
 | `upwardForce` | `0.4` | Upward part of the push. |
 | `coneDot` | `0.45` | Look dot a creature needs to be inside the cone. |
 | `maxPushed` | `12` | Most creatures one clap pushes. |
-| `radiusByLevel` | `3, 4, 5` | Radius of the slam around you at levels 1, 2 and 3. |
-| `fallCutByLevel` | `0.5, 0.75, 1` | Share of the fall damage cut at levels 1, 2 and 3. |
-| `minFall` | `4` | Blocks you must have fallen before the clap slams. |
-| `cushionMillis` | `4000` | Time after the clap the fall cut waits for the landing, in milliseconds. |
 
 ### Running Ram
 
@@ -964,7 +961,7 @@ Sprint and punch a mob or player with an empty main hand for bonus damage that g
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `maxBonusByLevel` | `2, 3, 4` | Most extra damage at full speed at levels 1, 2 and 3. |
+| `maxBonusByLevel` | `3, 5, 7` | Most extra damage at full speed at levels 1, 2 and 3. |
 | `walkSpeed` | `0.2` | Blocks per tick that count as walking, with no bonus. |
 | `topSpeed` | `0.6` | Blocks per tick that give the full bonus. |
 | `freshMillis` | `750` | Time a speed sample stays fresh, in milliseconds. |
@@ -1006,7 +1003,7 @@ Passive: once your Unbroken Combo (each hit without a melee weapon adds a stack)
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `stacksToIgniteByLevel` | `4, 4, 3` | Combo stacks that set the target on fire at levels 1, 2 and 3. |
+| `stacksToIgniteByLevel` | `4, 3, 2` | Combo stacks that set the target on fire at levels 1, 2 and 3. |
 | `punchesPerFeedByLevel` | `3, 2, 1` | Punches on a burning target per food refill at levels 1, 2 and 3. |
 | `burnTicks` | `80` | Ticks the target burns. |
 | `food` | `1` | Food one refill gives, as Blaze Leech does. |
@@ -1026,7 +1023,7 @@ Passive: with an empty main hand you break netherrack, soul sand and soul soil f
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `speedShareByLevel` | `0.5, 0.75, 1` | Share of a stone tool's speed your fists reach at levels 1, 2 and 3. |
+| `speedShareByLevel` | `0.75, 1, 1.5` | Share of a stone tool's speed your fists reach at levels 1, 2 and 3. |
 | `netherrackToolSpeed` | `13.3` | How many times faster a stone pickaxe breaks netherrack than a bare hand. |
 | `soulToolSpeed` | `4` | How many times faster a stone shovel breaks soul sand and soul soil than a bare hand. |
 | `hasteTicks` | `20` | Ticks the faster digging lasts after each punch. |
@@ -1040,7 +1037,7 @@ Passive: with an empty main hand you break netherrack, soul sand and soul soil f
 
 Third slot. No cooldown.
 
-Passive: when you kill a mob with no tool in either hand while you are on fire, the fire goes out and you get Fire Resistance.
+Finish a wild creature bare-handed to guard against fire before you enter lava. A bare-hand kill while burning also puts you out.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1067,7 +1064,7 @@ Punch natural ore with an empty main hand for a chance to knock off one drop. Fr
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `1500, 1500, 1500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceShareByLevel` | `0.3, 0.5, 0.7` | Share of Ore Chisel's chance a punch has at levels 1, 2 and 3. |
+| `chanceShareByLevel` | `0.5, 0.75, 1` | Share of Ore Chisel's chance a punch has at levels 1, 2 and 3. |
 | `chiselChance` | `0.29` | Ore Chisel's chance at its top level, which the share scales. |
 | `smeltLevel` | `2` | Level from which iron, gold and copper come out as ingots. |
 
@@ -1085,7 +1082,7 @@ Passive: when a mob or player you throw with Seismic Throw hits a wall of stone,
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `damageByLevel` | `2, 3, 4` | Extra damage the thrown creature takes at levels 1, 2 and 3. |
+| `damageByLevel` | `3, 5, 7` | Extra damage the thrown creature takes at levels 1, 2 and 3. |
 | `depthByLevel` | `1, 2, 2` | How many blocks deep the hole goes at levels 1, 2 and 3. |
 | `maxFlightTicks` | `40` | Longest a thrown creature is watched for a wall, in ticks. |
 
@@ -1096,15 +1093,15 @@ Passive: when a mob or player you throw with Seismic Throw hits a wall of stone,
 <video aria-label="Third-person demonstration of Quarry Rest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest.91bc0ff1d0f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. No cooldown.
+Third slot. No cooldown. Requires [Meditation](/adapt/33-skill-unarmed#meditation-unarmed-meditation).
 
 Passive: while you Meditate (sneak and stand still with both hands empty, out of combat) with blocks above your head, such as underground, the pickaxes on your hotbar regain durability every second.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `repairByLevel` | `3, 6, 10` | Durability each hotbar pickaxe gets back per second at levels 1, 2 and 3. |
 | `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
-| `repairByLevel` | `1, 2, 3` | Durability each hotbar pickaxe gets back per second at levels 1, 2 and 3. |
 
 ## Ranged {#ranged .pt-4 .pt-md-0}
 
@@ -1119,13 +1116,13 @@ Unarmed leading Ranged makes the **Far-Sighted Brawler**. [Swap lead to Ranged](
 <video aria-label="Third-person demonstration of Living Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/1-living-arrow.80225ac55d00-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 6 s.
+First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
 Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab it, then punch again or stop sneaking to throw) flies faster and damages the mobs and players it passes. From level 2 it bounces off the first wall it hits.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `6000, 6000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `piercesByLevel` | `1, 2, 3` | Creatures the thrown body pierces at levels 1, 2 and 3. |
 | `bouncesByLevel` | `0, 1, 1` | Times it bounces off a wall at levels 1, 2 and 3. |
 | `speed` | `1.5` | How many times faster the throw flies, as Force Shot speeds an arrow. |
@@ -1140,15 +1137,14 @@ Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab i
 <video aria-label="Third-person demonstration of Arrow Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/2-arrow-catch.3fa74dedb469-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
+Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
 
-Left-click the air with both hands empty just as an arrow flies at you from the front to catch it. The arrow goes into your inventory instead of hitting you.
+Arrows that fly at you from the front while your main hand is empty are caught bare-handed. The arrow goes into your inventory.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `4000, 3000, 2000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `reach` | `3` | Blocks from your eyes an arrow can be caught. |
-| `coneDot` | `0.6` | Look dot an arrow must be inside to be caught. |
+| `cooldownMillisByLevel` | `6000, 5000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `coneDot` | `0.6` | Look dot the arrow's flight must come from to be caught. |
 
 ### Banked Combo
 
@@ -1164,9 +1160,10 @@ Switch to a bow or crossbow while your Unbroken Combo has stacks, then shoot wit
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `perStackByLevel` | `0.04, 0.06, 0.08` | Extra shot damage per banked stack at levels 1, 2 and 3. |
+| `perStackByLevel` | `0.06, 0.08, 0.1` | Extra shot damage per banked stack at levels 1, 2 and 3. |
 | `holdMillis` | `5000` | Time the stacks stay banked after the switch, in milliseconds. |
 | `maxTrackedShots` | `64` | Most banked shots remembered before old ones are dropped. |
+| `launchers` | `"minecraft:bow", "minecraft:crossbow"` | Item ids or #tags of the bows, crossbows and other launchers it works with, modded ones included; * for any. |
 
 ## Rift {#rift .pt-4 .pt-md-0}
 
@@ -1181,13 +1178,13 @@ Unarmed leading Rift makes the **Rifted Brawler**. [Swap lead to Rift](/adapt/mu
 <video aria-label="Third-person demonstration of Punt Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/1-punt-through.3dcd7809ae0b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
+First slot. Cooldown: 10 s, 7.5 s, 5 s at levels 1, 2 and 3.
 
 Sprint and punch a mob with an empty main hand to send it through a rift. It teleports several blocks ahead the way you face and drops from a few blocks up. Players and bosses are not sent.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `10000, 7500, 5000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `blocksByLevel` | `4, 6, 8` | Blocks the mob is sent along your look at levels 1, 2 and 3. |
 | `dropBlocks` | `3` | Blocks above the landing the mob comes out, so it takes fall damage. |
 
@@ -1198,9 +1195,9 @@ Sprint and punch a mob with an empty main hand to send it through a rift. It tel
 <video aria-label="Third-person demonstration of Pocket Disarm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/2-pocket-disarm.ce1570e5bdf2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).
 
-Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) knocks a weapon, tool or bow out of a mob's hand, it goes into your ender chest instead of onto the ground. From level 2 shields go there too, and from level 3 any held item.
+Disarm sends eligible drops to your ender chest. If it is full, they go in your pack. Anything that will not fit stays on the ground.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1215,18 +1212,19 @@ Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) k
 <video aria-label="Third-person demonstration of Blink Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/3-blink-charge.ecd1823b501a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 Sprint and left-click the air with an empty main hand while aiming at a mob or player just beyond punching reach. You blink next to it, and it takes damage and is knocked back.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `blinkByLevel` | `2, 3, 4` | Extra blocks the blink closes at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `blinkByLevel` | `3, 5, 7` | Extra blocks the blink closes at levels 1, 2 and 3. |
 | `reach` | `3` | Blocks a punch reaches on its own; targets nearer than this need no blink. |
 | `stopShort` | `1.2` | Blocks short of the target you arrive. |
 | `damage` | `4` | Damage the blinked charge deals. |
 | `knockback` | `1` | Push of the blinked charge, as Battering Charge shoves. |
+| `dashTicks` | `3` | Ticks the predicted closing dash takes on modded clients. |
 
 ## Seaborne {#seaborne .pt-4 .pt-md-0}
 
@@ -1241,9 +1239,9 @@ Unarmed leading Seaborne makes the **Tidal Brawler**. [Swap lead to Seaborne](/a
 <video aria-label="Third-person demonstration of Drowning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip.b13ad7a3c0a0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. No cooldown. Requires [Seismic Throw](/adapt/upgrades/unarmed#seismic-throw-upgraded-unarmed-seismic-throw).
 
-Grab a mob or player with Seismic Throw (sneak and punch it with no tool in either hand) while you and it are in water. For a few seconds it is pulled down and loses air every second, even after you let go or throw it.
+Grapple a submerged creature to pull it under and take its remaining air for yourself. The drain stops when either of you leaves the water.
 
 | Key | Default | What it does |
 |---|---|---|
@@ -1265,15 +1263,15 @@ Sneak and punch the air or a block, with no tool in either hand, while you are i
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `extraBlocksByLevel` | `4, 6, 8` | Extra blocks of push underwater at levels 1, 2 and 3. |
+| `forcePerBlock` | `0.25` | Push added per extra block. |
+| `itemPull` | `0.6` | Speed loose items wash back toward you. |
+| `maxItems` | `16` | Most items one clap washes back. |
 | `range` | `6.5` | How far the clap reaches, in blocks. |
 | `force` | `1.6` | How hard the clap pushes. |
 | `upwardForce` | `0.4` | Upward part of the push. |
 | `coneDot` | `0.45` | Look dot a creature needs to be inside the cone. |
 | `maxPushed` | `12` | Most creatures one clap pushes. |
-| `extraBlocksByLevel` | `2, 3, 4` | Extra blocks of push underwater at levels 1, 2 and 3. |
-| `forcePerBlock` | `0.25` | Push added per extra block. |
-| `itemPull` | `0.6` | Speed loose items wash back toward you. |
-| `maxItems` | `16` | Most items one clap washes back. |
 
 ### Breath Taken
 
@@ -1288,7 +1286,7 @@ Passive: when you kill a mob with no tool in either hand while you are in water,
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `graceTicksByLevel` | `60, 100, 160` | Ticks of Dolphin's Grace at levels 1, 2 and 3. |
+| `graceTicksByLevel` | `120, 240, 400` | Ticks of Dolphin's Grace at levels 1, 2 and 3. |
 
 ## Stealth {#stealth .pt-4 .pt-md-0}
 
@@ -1303,14 +1301,13 @@ Unarmed leading Stealth makes the **Silent Brawler**. [Swap lead to Stealth](/ad
 <video aria-label="Third-person demonstration of Pickpocket Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/1-pickpocket-jab.d4aaada7ecea-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. No cooldown.
+First slot. Cooldown: 8 s, 5.5 s, 3.5 s at levels 1, 2 and 3.
 
-Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) knocks the held item out of a mob that was not targeting you, the item has a chance to go straight into your inventory instead of onto the ground.
+A sneaking jab on a mob that has not noticed you lifts the item from its hand. It lands in your inventory as often as the mob would have dropped it.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.25, 0.5, 1` | Chance the item goes to your inventory at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `8000, 5500, 3500` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 
 ### Nerve Strike
 
@@ -1344,14 +1341,14 @@ Sneak and punch the air or a block, with no tool in either hand, while you stand
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `distanceByLevel` | `4, 6, 8` | Blocks ahead the smoke lands at levels 1, 2 and 3. |
+| `cloudRadius` | `3` | Radius of the blown cloud in blocks. |
+| `cloudPulses` | `8` | Pulses the blown cloud lasts, half a second each. |
 | `range` | `6.5` | How far the clap reaches, in blocks. |
 | `force` | `1.6` | How hard the clap pushes. |
 | `upwardForce` | `0.4` | Upward part of the push. |
 | `coneDot` | `0.45` | Look dot a creature needs to be inside the cone. |
 | `maxPushed` | `12` | Most creatures one clap pushes. |
-| `distanceByLevel` | `4, 6, 8` | Blocks ahead the smoke lands at levels 1, 2 and 3. |
-| `cloudRadius` | `3` | Radius of the blown cloud in blocks. |
-| `cloudPulses` | `8` | Pulses the blown cloud lasts, half a second each. |
 
 ## Swords {#swords .pt-4 .pt-md-0}
 
@@ -1366,14 +1363,13 @@ Unarmed leading Swords makes the **Bladed Brawler**. [Swap lead to Swords](/adap
 <video aria-label="Third-person demonstration of Catch Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/1-catch-blade.b2da06c03c54-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-First slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
+First slot. Cooldown: 16 s, 12 s, 8 s at levels 1, 2 and 3. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).
 
-Passive: when Unbroken Combo's finisher (sneak and punch at full combo stacks) knocks a sword out of a mob's hand while your main hand is empty, the sword may land in your hand. Your next sword hit within a few seconds deals bonus damage.
+Catch the sword your finisher takes from a mob. Your first strike with that blade within ten seconds hits 50% harder.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `30000, 25000, 20000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `chanceByLevel` | `0.33, 0.66, 1` | Chance the sword lands in your hand at levels 1, 2 and 3. |
+| `cooldownMillisByLevel` | `16000, 12000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `executeBonus` | `0.5` | Damage bonus of the first hit, as Executioner's Edge at its top level adds. |
 | `edgeMillis` | `10000` | Time the execution waits for its hit, in milliseconds. |
 
@@ -1401,13 +1397,13 @@ Switch to a sword while your Unbroken Combo has stacks to turn them into Tempest
 <video aria-label="Third-person demonstration of Low Tackle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/3-low-tackle.359d993f21af-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
 
 Sprint and punch a mob or player with an empty main hand to give it Slowness for a few seconds. A sprinting player you hit also stops sprinting.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `8000, 6000, 4000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `slowTicksByLevel` | `40, 60, 80` | Ticks of Slowness at levels 1, 2 and 3. |
 | `slowAmplifier` | `1` | Slowness amplifier, as Hamstring applies it. |
 
@@ -1450,7 +1446,7 @@ Passive: when you throw a mob or player with Seismic Throw (sneak and punch to g
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `biteBonusByLevel` | `0.3, 0.5, 0.7` | Extra damage of each pet's first bite at levels 1, 2 and 3. |
+| `biteBonusByLevel` | `0.5, 0.75, 1` | Extra damage of each pet's first bite at levels 1, 2 and 3. |
 | `petRadius` | `16` | Blocks around you pets must be to join in. |
 | `biteMillis` | `6000` | Time the first bite bonus waits, in milliseconds. |
 
@@ -1468,7 +1464,7 @@ Passive: when you kill a mob with no tool in either hand, each hurt pet near you
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
-| `healByLevel` | `2, 3, 4` | Health each pet gets back at levels 1, 2 and 3. |
+| `healByLevel` | `4, 6, 8` | Health each pet gets back at levels 1, 2 and 3. |
 | `petRadius` | `8` | Blocks around you pets must be to be healed. |
 
 ## TragOul {#tragoul .pt-4 .pt-md-0}
@@ -1493,7 +1489,7 @@ Passive: Unbroken Combo's finisher (sneak and punch at full combo stacks) spends
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
 | `damagePerHeartByLevel` | `0.5, 1, 1.5` | Damage each spent heart adds at levels 1, 2 and 3. |
 | `heartsByLevel` | `6, 8, 10` | Most hearts one finisher spends at levels 1, 2 and 3. |
-| `bleedTicks` | `4` | Seconds the bleed lasts; the same damage again is split over them. |
+| `bleedSeconds` | `4` | Seconds the bleed lasts; the same damage again is split over them. |
 
 ### Still Blood
 
@@ -1502,15 +1498,15 @@ Passive: Unbroken Combo's finisher (sneak and punch at full combo stacks) spends
 <video aria-label="Third-person demonstration of Still Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/2-still-blood.6563da265385-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Second slot. No cooldown.
+Second slot. No cooldown. Requires [Meditation](/adapt/33-skill-unarmed#meditation-unarmed-meditation).
 
 Passive: while you Meditate (sneak and stand still with both hands empty, out of combat), each second adds blood to Crimson Tide's reservoir, the store that healing past full health fills and other abilities spend.
 
 | Key | Default | What it does |
 |---|---|---|
 | `cooldownMillisByLevel` | `0, 0, 0` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `heartsByLevel` | `1, 1.5, 2.5` | Hearts of blood each pulse stores at levels 1, 2 and 3. |
 | `windowTicks` | `100` | Ticks one firing keeps the effect working before it fires again. |
-| `heartsByLevel` | `0.5, 1, 1.5` | Hearts of blood each pulse stores at levels 1, 2 and 3. |
 
 ### Plague Clap
 
@@ -1518,19 +1514,22 @@ Passive: while you Meditate (sneak and stand still with both hands empty, out of
 <video aria-label="First-person demonstration of Plague Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/3-plague-clap.cb4dfbb169bb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
-Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
+Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
 
-Sneak and punch the air or a block, with no tool in either hand, while a target in front of you has Poison or Wither. You clap a shockwave that knocks back the targets in a cone, and each of them gets that effect at the same level for a share of the longest time left on it.
+A Shockwave Clap breathes plague over its cone. It spreads the Poison or Wither already there, or infects clean creatures, Wither for the undead.
+
+How to use: Sneak and punch the air.
 
 | Key | Default | What it does |
 |---|---|---|
-| `cooldownMillisByLevel` | `10000, 8000, 6000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `cooldownMillisByLevel` | `12000, 10000, 8000` | Cooldown after the ability fires, at levels 1, 2 and 3, in milliseconds. |
+| `shareByLevel` | `0.75, 0.9, 1` | Share of the remaining Poison or Wither time spread at levels 1, 2 and 3. |
+| `seedTicksByLevel` | `60, 80, 100` | Ticks of Poison I, or Wither I on the undead, a clean cone gets at levels 1, 2 and 3. |
 | `range` | `6.5` | How far the clap reaches, in blocks. |
 | `force` | `1.6` | How hard the clap pushes. |
 | `upwardForce` | `0.4` | Upward part of the push. |
 | `coneDot` | `0.45` | Look dot a creature needs to be inside the cone. |
 | `maxPushed` | `12` | Most creatures one clap pushes. |
-| `shareByLevel` | `0.5, 0.75, 1` | Share of the remaining Poison or Wither time spread at levels 1, 2 and 3. |
 
 ## Fuel
 
