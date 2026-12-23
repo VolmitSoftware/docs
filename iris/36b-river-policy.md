@@ -2,7 +2,7 @@
 title: "Hydrology Policy"
 description: "hydrologyPolicy: rainfall, pond density, climate zones and their wetness bounds, where streams and ponds may form, the fluid of an area's streams, rivers, ponds, lakes and cave pools, and the biomes along the water"
 published: true
-date: 2026-12-10T12:00:00.000Z
+date: 2026-12-21T05:13:56.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -53,7 +53,7 @@ dateCreated: 2026-09-19T00:00:00.000Z
 
 A column's policy is resolved from the biome first, then from the biomes it grows inside as a [child](/iris/13-biomes#children): its parent, then that parent's own parent, back to the biome the region placed. The region comes next, then the dimension. The first scope that sets a value wins; an unset or `null` value falls through to the next scope. The parent is the biome the child grows inside at that column, so a child listed under two parents takes each parent's values inside that parent, and a biome a region lists directly has no parent where the region places it. With no value at any scope, rainfall and pond density are `1`, climate zones apply with their wetness unbounded, streams and ponds are allowed, ponds and lakes keep `ponds.fluid`, channels keep their tier's `fluid`, and no shore biome is placed.
 
-Cave pools resolve `fluid` from the cave biome at the pool, then the region, then the dimension, and keep `cavePools.fluid` when no scope sets one. Cave biomes grow no children in caves, so a cave biome takes nothing from a biome that lists it under `children`. The surface biome above a cave never counts, even near the surface where the cave uses the surface biome.
+Cave pools resolve `fluid` from the cave biome at the pool, then the region, then the dimension, and use `cavePools.fluid` or the configured `deepFluid` below its threshold when no scope sets one. Cave streams follow the same rule. Inlets carry the fluid from their surface channel or pond into a cave and skip conflicting cave policies. Cave biomes grow no children in caves, so a cave biome takes nothing from a biome that lists it under `children`. The surface biome above a cave never counts, even near the surface where the cave uses the surface biome.
 
 `wetness` is inherited as one value: a scope that sets it replaces both bounds, and a bound it leaves out is `0` for `min` and `1` for `max`. A swamp biome with `"wetness": {"min": 0.7}` inside a region with `"wetness": {"max": 0.35}` is bounded by `0.7` and `1`.
 

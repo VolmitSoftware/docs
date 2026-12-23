@@ -2,7 +2,7 @@
 title: "Sulfur Galleries — Cave Biome"
 description: "Sulfur Galleries and Sulfur Hollows, with sulfur pools, banded spires, short mineral drips and native cube ecology"
 published: true
-date: 2026-12-21T00:52:24.458Z
+date: 2026-12-21T04:15:19.000Z
 tags: "iris, biome-atlas, cave, sulfur"
 editor: markdown
 dateCreated: 2026-09-03T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-09-03T00:00:00.000Z
 
 `carving/sulfur` is a regional cave root in the Overworld and Underworld packs, with `carving/sulfur-hollows` as its child. Both require Minecraft 26.2.
 
-The noise profiles in this family disable standalone cave aquifers. Mineral pool objects, cave pools and the surface water above the caves use water in Overworld and lava in Underworld; the dimension-selected mineral chamber retains its own lava basin in both packs. The profiles retain their separate deep-lava permission.
+Overworld permits aquifers in both sulfur noise profiles. The shaped passages allow floor-supported water up to Y `-48` at least 18 blocks below the surface. Deep lava has its own level. Underworld uses lava pools. The dimension-selected mineral chamber has a lava basin in both packs.
 
 ## Named caves
 
@@ -37,18 +37,22 @@ Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to
 
 ## Selection and shape
 
-The dimension’s `subterrainFeatures` entry places and shapes this room. The biome supplies its materials and decorations.
+Both packs use the same [regional cave weights](/iris/12-regions). Each weight sets the width of a range in the regional noise selector. Noise values cluster near the middle, so the share of the range differs from the share of caves in a world.
 
-| Pack | Regional slots | Biome rarity | Relative biome weight |
-|---|---|---|---|
-| Overworld | Estranged 1/6; Hot 1/7; Temperate 1/6; Tropical 1/6 | `1` | `1/1` |
-| Underworld | Estranged 1/6; Hot 1/7; Temperate 1/6; Tropical 1/6 | `1` | `1/1` |
-
-Slot fractions describe the regional lists, not whole-world probabilities. The root has one child selected with Simplex noise at zoom `0.62` and shrink factor `1.3`.
+| Region | Cave key | Weight | Total in region |
+|---|---|---:|---:|
+| `estranged` | `carving/sulfur` | 225 | 3686 |
+| `estranged` | `carving/sulfur-hollows` | 746 | 3686 |
+| `hot` | `carving/sulfur` | 92 | 3401 |
+| `hot` | `carving/sulfur-hollows` | 624 | 3401 |
+| `temperate` | `carving/sulfur` | 225 | 3686 |
+| `temperate` | `carving/sulfur-hollows` | 746 | 3686 |
+| `tropical` | `carving/sulfur` | 230 | 3770 |
+| `tropical` | `carving/sulfur-hollows` | 763 | 3770 | The root has one child selected with Simplex noise at zoom `0.62` and shrink factor `1.3`.
 
 The `sulfur-colonnades` dimension feature also selects this root independently of regional cave slots. It places an irregular chamber within radius `32` and height `36`, inside absolute world Y `-156..-52`, with spacing `1280`, probability `0.16` and `shapeWarp: 0.96`. A three-block lava basin follows uneven mineral banks. Continuous pillars and built-in roof formations are disabled. Yellow terracotta supplies the solid chamber boundary.
 
-Both caves use dripstone-derived profiles with a declared engine-local vertical range `12..620`, sample step `2`, minimum surface depth `18`, surface clearance `12`, and surface breaks disabled. The root retains the larger dripstone profile; the hollows use the companion child profile. Profiles, child layout, regional selectors, formation dimensions and pool silhouettes match across both packs.
+Both caves use dripstone-derived profiles with a declared engine-local vertical range `12..620`, sample step `2`, minimum surface depth `18`, surface clearance `12`, and surface breaks disabled. The root retains the larger dripstone profile; the hollows use the companion child profile. Child layout, regional selectors, formation dimensions and pool silhouettes match across both packs.
 
 ## Overworld treatment
 
@@ -80,9 +84,9 @@ Three authored objects provide sealed, irregular mineral pools. The ordinary poc
 |---|---|---|---|---|
 | `carving/sulfur/pool-1` | 5 × 5 × 5 | 5 | 1 | Tiny irregular pocket |
 | `carving/sulfur/pool-2` | 7 × 5 × 5 | 9 | 1 | Elongated shallow pocket |
-| `carving/sulfur/pool-3` | 11 × 5 × 9 | 55 | 1–2 | Rare magma-heated geyser bowl |
+| `carving/sulfur/pool-3` | 11 × 5 × 9 | 55 | 1–2 | Magma-heated geyser bowl |
 
-Ordinary pool placements attempt at chance `0.12` in galleries and `0.34` in hollows; geyser placements use `0.025` and `0.06`. Each successful roll attempts one object, subject to cave anchor and placement checks. These values do not guarantee a pool in every selected chunk. Pools anchor to dry cave floors, with `bottom: false` and `translate.y: -2`: their lowest bed is four blocks below the sampled anchor, their water surface and rim are one below it, and their rim spikes reach the anchor.
+Ordinary pools roll at `0.78` for three attempts in galleries and `0.94` for four in hollows. Geyser bowls roll at `0.34` for one attempt and `0.52` for two, respectively. Pools anchor to dry cave floors with `bottom: false` and `translate.y: -2`. The rim sits one block below the anchor. Continuous potent sulfur vents on sulfur or cinnabar floors have chances of `0.014` in galleries and `0.026` in hollows.
 
 The ordinary bowls store potent sulfur in its native `wet` state. The magma-backed bowl stores it in `dormant`, which allows the native countdown to begin. Minecraft supplies the gas, nausea and geyser behavior. Underlying source water is contained by the object even when its surrounding cave opens into a larger space.
 
@@ -103,12 +107,12 @@ The derivative is `minecraft:basalt_deltas`, retaining native Nether ecology inc
 Use these commands on a Minecraft 26.2 server:
 
 ```none
-/iris goto cave-biome carving/sulfur
-/iris find subterrain sulfur-colonnades radius=8192 teleport=false
+/iris goto cave sulfur
+/iris goto cave sulfur-colonnades radius=8192 teleport=false
 /iris what biome
 /iris edit biome carving/sulfur
 ```
 
-On Bukkit, `goto cave-biome` looks for a safe floor inside the cave. Use `/iris what biome` to confirm the biome at your feet.
+On Bukkit, `goto cave` looks for a safe floor inside the cave. Use `/iris what biome` to confirm the biome at your feet.
 
 For the general placement and ecology contracts, see [15 - Caves & Carving](/iris/15-caves-carving), [16 - Surfaces, Decorators, Deposits](/iris/16-surfaces-decorators-deposits), and [23b - Entities & Spawners](/iris/23b-entities-spawners).

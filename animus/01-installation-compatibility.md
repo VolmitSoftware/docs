@@ -2,7 +2,7 @@
 title: "Animus: Installation and Compatibility"
 description: "Requirements, installation, data folder layout and platform differences"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-21T07:24:09.176Z
 tags: "animus, installation, compatibility, paper, spigot, folia, fabric, neoforge, forge"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -35,7 +35,7 @@ Optional plugins on plugin servers:
 ## Install on a plugin server
 
 1. Stop the server.
-2. Put `Animus v0.1.0 [CraftBukkit] 26.1.2-26.4.1.jar` in `plugins/`. The same jar runs on Paper, Purpur, Leaf, Folia, Canvas and Spigot for every supported Minecraft version.
+2. Put `Animus v0.1.1 [CraftBukkit] 26.1.2-26.4.1.jar` in `plugins/`. The same jar runs on Paper, Purpur, Leaf, Folia, Canvas and Spigot for every supported Minecraft version.
 3. Start the server. Animus creates `plugins/Animus/` and writes a default `config.toml`.
 4. Run `/animus status` to check that it started.
 
@@ -50,9 +50,9 @@ Put the jar for your loader and Minecraft version in the server's `mods/` folder
 
 | Loader | Jar |
 |---|---|
-| Fabric | `Animus v0.1.0 [Fabric] <minecraft>+<fabric-loader>.jar` |
-| NeoForge | `Animus v0.1.0 [NeoForge] <minecraft>+<neoforge>.jar` |
-| Forge | `Animus v0.1.0 [Forge] <minecraft>+<forge>.jar` |
+| Fabric | `Animus v0.1.1 [Fabric] <minecraft>+<fabric-loader>.jar` |
+| NeoForge | `Animus v0.1.1 [NeoForge] <minecraft>+<neoforge>.jar` |
+| Forge | `Animus v0.1.1 [Forge] <minecraft>+<forge>.jar` |
 
 The Fabric jar carries the Fabric API modules it needs, so the full Fabric API is not required. The data folder is `config/animus/`. See [mod servers](/animus/16-mod-servers), then the [tutorial introduction](/animus/20-tutorial-introduction).
 

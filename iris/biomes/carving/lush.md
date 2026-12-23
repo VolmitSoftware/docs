@@ -2,7 +2,7 @@
 title: "Lush Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/lush"
 published: true
-date: 2026-12-21T00:52:24.458Z
+date: 2026-12-21T05:13:56.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -10,11 +10,19 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 `carving/lush` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
-The noise profiles in this family disable standalone cave aquifers. Cave pools and the surface water above the caves are water in Overworld and lava in Underworld. The profiles retain their separate deep-lava permission.
+The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
 Both packs use `density: 2` for the tree placement in the root and child, with `scale.size: 0.75`. Underworld uses its corresponding Nether object assets.
 
+## Upside-Down Garden
+
+Walk on clay beneath moss and ribbons of glow berries. The child has longer, denser curtains. Underworld uses weeping vines over blackstone.
+
+Use `/iris goto cave upside-down-garden` on Bukkit. The [gallery](/iris/15b-subterrain-features#design-a-gallery) uses `HANGING_GARDEN` within world Y `-98..0`. Its secondary passages use `carving/lush-child`. The structural block is `minecraft:moss_block` in Overworld and `minecraft:crimson_nylium` in Underworld.
+
 ## Named caves
+
+In Overworld the child favors thicker patches of grass and azaleas under hanging cave vines. Underworld uses warped fungus and nether sprouts. For the noise passages, `lush` uses `thresholdBias` of `0.156`. `lush-child` uses `thresholdBias` of `0.156`.
 
 Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values list Overworld first and Underworld second.
 
@@ -27,19 +35,20 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/lush/fern-banks` | 7–9 × 5 | 38 × 16 | Continuous, spacing 22 |
-| `shapes/lush/hanging-bowers` | 4 × 5–7 | 21 × 22 | Variable, spacing 13 |
+| `shapes/lush/fern-banks` | 7–9 × 5 | 38 × 16 | Continuous, thickness 5, spacing 22 |
+| `shapes/lush/hanging-bowers` | 4 × 5–7 | 21 × 22 | Variable, thickness 3, spacing 13 |
 
 On Bukkit, use `/iris goto cave shapes/lush/fern-banks` to visit this shape. Add `teleport=false` to print coordinates.
 
 ## Selection role and weight
 
-Biome and region `rarity` values contribute relative weight as `1 / rarity`; slot fractions below show this key's entries in each region role list, not a whole-world probability.
+Both packs use the same [regional cave weights](/iris/12-regions). Each weight sets the width of a range in the regional noise selector. Noise values cluster near the middle, so the share of the range differs from the share of caves in a world.
 
-| Pack | Role and regional slots | Declared biome rarity | Relative biome weight |
-|------|-------------------------|-----------------------|-----------------------|
-| Overworld | `forests` (1/4 slots; region rarity 1, weight `1/1`); `swamp` (1/5 slots; region rarity 2, weight `1/2`); `tropical` (1/6 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
-| Underworld | `forests` (1/4 slots; region rarity 1, weight `1/1`); `swamp` (1/5 slots; region rarity 2, weight `1/2`); `tropical` (1/6 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
+| Region | Cave key | Weight | Total in region |
+|---|---|---:|---:|
+| `forests` | `carving/lush` | 169 | 822 |
+| `swamp` | `carving/lush` | 191 | 1366 |
+| `tropical` | `carving/lush` | 355 | 3770 |
 
 ## Terrain and generator
 
@@ -51,11 +60,11 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:moss_block`, `minecraft:clay`, `minecraft:deepslate`, `minecraft:grass_block`, `minecraft:mossy_cobblestone`. Decorator blocks: `minecraft:big_dripleaf`, `minecraft:short_grass`, `minecraft:azalea_leaves`, `minecraft:azalea`, `minecraft:flowering_azalea`, `minecraft:flowering_azalea_leaves`, `minecraft:cave_vines`, `minecraft:spore_blossom`, and 2 more. Object set: `clutter/jungleclutt11`, `clutter/jungleclutt12`, `clutter/jungleclutt13`, `clutter/jungleclutt4`, `trees/jungle/mgeneric1`, `trees/jungle/mgeneric2`, `trees/jungle/mgeneric3`, `trees/jungle/mgeneric4`, and 16 more.
+The lush cave floor uses clay and moss. Moss and rooted dirt support cave vines, glow berries and spore blossoms. The parent caps vine length at seven blocks and its child at twelve.
 
 ## Underworld treatment
 
-Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_wart_block`, `minecraft:netherrack`, `minecraft:warped_nylium`, `minecraft:blackstone`. Decorator blocks: `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:warped_wart_block`, `minecraft:warped_roots`, `minecraft:twisting_vines`, `minecraft:glowstone`. Object set: `underworld/warped/clutter/jungleclutt11`, `underworld/warped/clutter/jungleclutt12`, `underworld/warped/clutter/jungleclutt13`, `underworld/warped/clutter/jungleclutt4`, `underworld/warped/trees/jungle/mgeneric1`, `underworld/warped/trees/jungle/mgeneric2`, `underworld/warped/trees/jungle/mgeneric3`, `underworld/warped/trees/jungle/mgeneric4`, and 16 more. Custom registered biome id: `underworld_carving_lush_15cd2878`.
+The warped forest uses blackstone and basalt under a crimson ceiling of wart blocks, weeping vines and shroomlights. The registered biome ID is `underworld_carving_lush_15cd2878`.
 
 ## Child and floating variants
 
@@ -71,9 +80,9 @@ These variants are reached through the root; they are not additional regional sl
 Run these from a world generated by the relevant pack:
 
 ```none
-/iris goto cave-biome carving/lush
+/iris goto cave lush
 /iris what biome
 /iris edit biome carving/lush
 ```
 
-On Bukkit, `goto cave-biome` looks for a safe floor inside the cave. Use `/iris what biome` to confirm the biome at your feet.
+On Bukkit, `goto cave` looks for a safe floor inside the cave. Use `/iris what biome` to confirm the biome at your feet.

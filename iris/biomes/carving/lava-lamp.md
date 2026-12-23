@@ -2,13 +2,15 @@
 title: "Ochre Hollows - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/lava-lamp"
 published: true
-date: 2026-12-21T00:52:24.458Z
+date: 2026-12-21T05:18:52.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
 ---
 
 `carving/lava-lamp` is selected through dimension `subterrainFeatures` beneath the Hot region in both built-in packs. A narrow lava stream runs through a winding passage with uneven banks, changing widths and an irregular roof. Dripstone, mushrooms, mineral clusters and hanging growth decorate the ochre rock.
+
+The `shapes/volcanic/magma-tubes` shape has 27 × 14 block chambers. Its columns are roughly 13–21 blocks apart and 5–7 blocks thick at the waist. Changes with height let the pillars lean or split.
 
 ## Named caves
 
@@ -22,7 +24,7 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/volcanic/magma-tubes` | 6–8 × 6 | 27 × 14 | — |
+| `shapes/volcanic/magma-tubes` | 6–8 × 6 | 27 × 14 | Variable, spacing 13–21 |
 
 ## Procedural objects
 
@@ -44,8 +46,8 @@ The feature ID is `lava-lamp-tubes`. Its `allowedRegions: ["hot"]` restriction s
 | Placement spacing | `1280 blocks` |
 | Placement probability | `0.2` |
 | Vault height | `21 blocks` |
-| Radius | `12 blocks` |
-| Continuous pillar spacing | `0` |
+| Radius | `15 blocks` |
+| Continuous pillar spacing | `8` |
 | Roof and floor formation fraction | `0.11` |
 | Shape variation (`shapeWarp`) | `0.84` |
 | Passage length | `172 blocks` |
@@ -91,8 +93,8 @@ Underworld uses the room-specific `carving/lava-lamp` CAVE pool for magma cubes 
 On Bukkit-family servers:
 
 ```none
-/iris find subterrain lava-lamp-tubes radius=8192 teleport=false
-/iris find underground-biome carving/lava-lamp radius=8192 teleport=false
+/iris goto cave lava-lamp-tubes radius=8192 teleport=false
+/iris goto cave lava-lamp radius=8192 teleport=false
 /iris what biome
 ```
 

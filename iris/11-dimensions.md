@@ -2,7 +2,7 @@
 title: "Dimensions"
 description: "Iris documentation: Dimensions"
 published: true
-date: 2026-12-20T22:57:32.375Z
+date: 2026-12-21T19:51:10.289Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -263,9 +263,9 @@ Tune this group in Studio with a fixed seed. Compare the same coordinates betwee
 
 ## Authored underground features
 
-`subterrainFeatures` is a list of bounded underground fault, cenote, lava-tube and travertine definitions. Each entry supplies a unique stable `id`, `family`, `biome`, absolute `worldYRange`, placement `spacing` and `probability`, and geometry and material settings. The entire feature including its solid seals must fit its Y band and the dimension height. Optional `fluid: "WATER"` or `"LAVA"` selects the retained fluid independently of geometry; omission uses water for cenotes/terraces and lava for lava tubes. Tectonic faults remain dry.
+`subterrainFeatures` is a list of bounded underground fault, cenote, lava-tube, terrace and gallery definitions. Each entry supplies a unique stable `id`, `family`, `biome`, absolute `worldYRange`, placement `spacing` and `probability`, and geometry and material settings. The entire feature including its solid seals must fit its Y band and the dimension height. Optional `fluid: "WATER"` or `"LAVA"` selects the retained fluid independently of geometry; omission uses water for cenotes/terraces and lava for lava tubes. Tectonic faults remain dry.
 
-The feature biome owns only its air, water and lava volume. Solid rims, shelves, walkways and pillars remain protected against unrelated carving and placement. See [Authored Subterrain Features](/iris/15b-subterrain-features) for every field and a complete four-family configuration with biome and spawn resources.
+The feature biome owns only its air, water and lava volume. Solid rims, shelves, walkways and pillars remain protected against unrelated carving and placement. See [Authored Subterrain Features](/iris/15b-subterrain-features) for every field and configuration examples. Use `family: "GALLERY"` and `layout` to select an interior, `childBiome` for its secondary passages and `accent` for a contrasting structural block.
 
 ## Hydrology
 
@@ -373,14 +373,15 @@ Three fields at dimension scope decide whether caves exist and what they look li
 
 Choose named designs with `caves` or set `caveProfile` for inline noise. The same object exists on regions and biomes. The most specific enabled profile wins: dimension, then region, then surface biome, then cave biome. A dimension-level profile is the default cave system. A region can replace it wholesale for its own climate.
 
-`carving` maps absolute world-Y bands to cave biomes. That is how the bundled pack puts a deep-dark biome between Y -250 and -175 without touching surface biome selection. Entries can nest through `children` for patchy sub-regions, bounded by `childRecursionDepth`.
+`carving` maps absolute world-Y bands to cave biomes. In both bundled packs the Deep Dark begins at Y −250. Its ceiling varies around Y −175 with patches of the adjoining biome along the edge. Entries can nest through `children` for patchy sub-regions, bounded by `childRecursionDepth`.
 
 Set `carvingEnabled: false` to disable cave carving throughout the dimension.
 
 ```json
 {
   "carvingEnabled": true,
-  "caveProfile": { "enabled": true },
+  "carvingCeilingVariation": 26,
+  "varyCaveWalls": true,
   "carving": [
     {
       "id": "global-deepdark-band",
@@ -398,6 +399,8 @@ Set `carvingEnabled: false` to disable cave carving throughout the dimension.
 | `caves` | string list | empty | One named noise profile and any number of [tunnel and cavern designs](/iris/15-caves-carving). |
 | `caveMode` | enum | `ADD` | Use `ADD`, `REPLACE` or `DISABLE` for inherited shapes. Noise selection is independent. |
 | `caveProfile` | `IrisCaveProfile` | disabled default object | The dimension default 3D cave system: density styles, vertical range, threshold, surface clearance. Regions and biomes override it when they enable their own. Full field reference in [15 - Caves & Carving](/iris/15-caves-carving) |
+| `carvingCeilingVariation` | integer | `0` | Maximum displacement in blocks of the highest enabled carving band’s ceiling, from 0 to 128. Seeded noise shapes the boundary. Zero preserves the exact Y range. |
+| `varyCaveWalls` | boolean | `false` | Blend noise profiles across neighbouring child biomes inside a carving band. Vary the edges of noise caves, tunnels and caverns with height. |
 | `carving` | `IrisDimensionCarvingEntry[]` | empty | Cave-biome overrides keyed to absolute world-Y bands. Each has a stable `id`, a `biome`, a `worldYRange`, optional `children`, `childStyle`, `childShrinkFactor`, and `childRecursionDepth`. Use it for depth-banded cave themes such as a deep dark layer |
 | `useMantle` | boolean | `true` | When false, disables caves, objects, jigsaw structures, features, entities and deferred block updates. Terrain and decoration still run |
 | `disabledComponents` | mantle flag strings | empty | Disables selected features: `OBJECT` for objects, `JIGSAW` for Iris structures, `CARVED` for caves, `RIVER_HYDROLOGY` for the falling water of waterfalls and cascades and cave pools, and `FLOATING_OBJECT` for floating-biome objects |
@@ -580,6 +583,8 @@ Applications are `TERRAIN_HEIGHT`, `BIOME`, `REGION`, `SURFACE_BLOCK`, `MASK`, a
 
 Generator styles reference the first-class `image-maps` resource key directly through `imageMap`; the resource is not embedded in the style. The source PNG remains under `images/`. Read [37 - Image Maps](/iris/37-image-maps) before authoring and use [43 - Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates) for every field and coordinate rule.
 
+Use `landmarks` on the host dimension to place image maps and objects together at seed-dependent sites. The list defaults to empty. The dimension's own `imageMaps` stay at fixed coordinates. See [Place a coastal landmark](/iris/37-image-maps#place-a-coastal-landmark) and [Landmark fields](/iris/43-image-map-config-coordinates#landmark-fields).
+
 ## World boundary
 
 `worldBoundary` configures Minecraft's native world border for worlds using this dimension:
@@ -675,7 +680,7 @@ Path: `packs/overworld/dimensions/overworld.json` under the platform data direct
 | `mode` | omitted | Runs `OVERWORLD` by default |
 | `preventLeafDecay` | `true` | Custom trees keep their canopies |
 | `caves` | `noise/dimension`, `shapes/passages/crossings` | Default noise and connecting passages |
-| `carving` | one deep-dark band, world Y -250 to -175 | Depth-banded cave biome |
+| `carving` | one deep-dark band, floor −250, ceiling −175 with up to 26 blocks of variation | Depth-banded cave biome |
 | `ores` / `deposits` / `depositVariants` | 11 / 23 / 0 | Bedrock and stone bands plus Minecraft 26.2 ore shapes. Height providers and biome exceptions are normalized from the vanilla 384-block span into this dimension 768-block span. The 19 subterranean ore passes retain 70% of their configured attempts, while exterior terrain-surface ore may replace exact stone only. Cave walls retain their normal host rules. Host-aware automatic deepslate conversion still applies |
 | `importedStructures` | adjustments for stronghold, trial chambers, mineshaft, village | Native structures re-fitted to Iris terrain |
 | `structures` | ancient city with `nativeSuppression: REPLACE_SOURCE` | Vanilla placement replaced by an Iris-anchored one |

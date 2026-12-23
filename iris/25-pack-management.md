@@ -2,7 +2,7 @@
 title: "Pack Management"
 description: "Iris documentation: Pack Management"
 published: true
-date: 2026-12-21T01:13:32.481Z
+date: 2026-12-21T03:28:17.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -183,7 +183,7 @@ Omitting the pack validates every visible pack and reports how many are broken. 
 |-------|---------------------|
 | Pack folder missing, `dimensions/` missing, or no dimension JSON in it | Blocking, stops the rest of validation |
 | Dimension JSON integrity | As emitted |
-| Enabled `subterrainFeatures` in an active dimension, including duplicate IDs, spacing, size and world Y bounds | Blocking during live content validation. [Tectonic faults](/iris/15b-subterrain-features) require a length of at least 200 blocks. |
+| Enabled `subterrainFeatures` in an active dimension, including duplicate IDs, spacing, size, world Y bounds, `solid` and gallery `accent` materials | Blocking during live content validation. [Tectonic faults](/iris/15b-subterrain-features) require a length of at least 200 blocks. Structural blocks must be dry, full, opaque and unaffected by gravity. |
 | Biome `terrain3D` profiles and `snippet/terrain-3d/` files: unknown fields, wrong types, out-of-range numbers, unknown noise styles, nesting past 32 levels, snippet references that escape the pack | Blocking. See [47 - Volumetric Terrain](/iris/47-volumetric-terrain) |
 | Loot graph: every referenced loot table resolves | Blocking |
 | Hydrology (`hydrology` and `hydrologyPolicy`): keys the settings do not define, at any depth, named by full JSON path | Advisory. See [36 - Hydrology](/iris/36-rivers#validation) |

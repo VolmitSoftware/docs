@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Iris documentation: Configuration"
 published: true
-date: 2026-12-21T01:13:32.481Z
+date: 2026-12-21T07:24:09.176Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -99,7 +99,7 @@ Missing groups use their defaults.
 | `splashLogoStartup` | `true` | **Restart** | Shows the Iris logo and version at startup |
 | `useConsoleCustomColors` | `true` | Live | Enables gradient and hex colors in console messages |
 | `useCustomColorsIngame` | `true` | Live | Enables gradient and hex colors in player messages |
-| `progressBossBar` | `true` | Live | Shows boss bars for supported jobs, Studio opens and downloads. Ordinary world creation uses an action bar |
+| `progressBossBar` | `true` | Live | Shows boss bars for supported jobs, Studio opens and downloads. The search bar clears when a search finishes, fails or is cancelled. Ordinary world creation uses an action bar |
 | `adjustVanillaHeight` | `false` | **Restart** | **Bukkit only.** Applies Iris height to the vanilla Overworld, Nether and End dimension types when generating the datapack |
 | `autoIngestDatapacks` | `true` | **Restart** | **Bukkit only.** Imports configured datapack sources and ZIPs in `plugins/Iris/datapacks/imports/` at startup. Drop-folder imports apply to all Iris dimensions |
 | `autoImportDatapackStructures` | `false` | Live, next import | **Bukkit only.** Copies registered datapack structures into editable pack files. Use `/iris structure import <dimension>` for a manual import |
@@ -217,6 +217,11 @@ See [04 - Commands & Permissions](/iris/04-commands-permissions) and [28 - Integ
 | `entitySpawning` | `true` | Allows mobs in Studio worlds. Natural spawning still requires an eligible player outside spectator mode |
 | `disableTimeAndWeather` | `true` | Freezes the day cycle at noon and disables weather when Studio opens |
 | `autoStartDefaultStudio` | `false` | Opens the default pack's Studio world automatically at startup |
+| `editor.listenAddress` | `127.0.0.1` | IP address the [standalone editor](/iris/10-studio-vscode-schemas#pair-a-local-server) link listens on. Any address outside this computer needs both TLS files |
+| `editor.port` | `0` | Port for the link. `0` picks a free port each time. Set a fixed port when using `advertisedUrl` |
+| `editor.advertisedUrl` | empty | Public `https://` address that pairing codes carry, without a path. See [Pair a server on another computer](/iris/10-studio-vscode-schemas#pair-a-server-on-another-computer) |
+| `editor.tlsCertificate`, `editor.tlsPrivateKey` | empty | PEM files relative to `plugins/Iris/`. Set both or neither |
+| `editor.trustedProxies` | empty list | Proxy addresses whose forwarded client address counts toward the pairing attempt limit |
 
 See [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas).
 

@@ -2,13 +2,15 @@
 title: "Ember Vaults - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/ember-vaults"
 published: true
-date: 2026-12-21T00:52:24.458Z
+date: 2026-12-21T05:13:56.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
 ---
 
 `carving/ember-vaults` is selected through dimension `subterrainFeatures` in both built-in packs. Dry basalt chambers have asymmetric lobed outlines, uneven ceilings and shallow mineral banks. Crimson growth, bent mushrooms, hanging vines and patches of light accompany the broken stone.
+
+The `shapes/volcanic/magma-tubes` shape has 27 × 14 block chambers. Its columns are roughly 13–21 blocks apart and 5–7 blocks thick at the waist. Changes with height let the pillars lean or split.
 
 ## Named caves
 
@@ -22,7 +24,7 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/volcanic/magma-tubes` | 6–8 × 6 | 27 × 14 | — |
+| `shapes/volcanic/magma-tubes` | 6–8 × 6 | 27 × 14 | Variable, spacing 13–21 |
 
 ## Procedural objects
 
@@ -88,8 +90,8 @@ Underworld uses the `carving/ember-vaults` CAVE pool for skeletons and magma cub
 On Bukkit-family servers:
 
 ```none
-/iris find subterrain ember-vaults radius=8192 teleport=false
-/iris find underground-biome carving/ember-vaults radius=8192 teleport=false
+/iris goto cave ember-vaults radius=8192 teleport=false
+/iris goto cave ember-vaults radius=8192 teleport=false
 /iris what biome
 ```
 

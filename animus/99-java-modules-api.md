@@ -2,7 +2,7 @@
 title: "Animus: Java Modules and API"
 description: "The NPC service for Bukkit plugins and trusted Java modules: creating, editing and driving NPCs, definition modules, events, capabilities, import converters and integration hooks"
 published: true
-date: 2026-11-15T00:00:00.000Z
+date: 2026-12-15T18:55:00.000Z
 tags: "animus, api, modules, developers, integration"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-11-05T00:00:00.000Z
 
 Animus has its own API for other plugins. A Bukkit plugin or a trusted Java module can create, edit, remove and drive NPCs, add its own data and hooks to NPC definitions the way Citizens plugins added traits, and listen to NPC events. Java modules also add behavior actions, conditions, triggers, import converters and integration hooks.
 
-The API comes in two artifacts. `animus-api` (package `art.arcane.animus.api`, Java 25, no other dependencies) holds the platform-neutral contracts: the NPC service, definitions, capabilities and modules. `animus-bukkit-api` (packages `art.arcane.animus.bukkit.api` and `art.arcane.animus.bukkit.event`) adds the Bukkit service lookup and the NPC events. The current API version is 1.3.0.
+The API comes in two artifacts. `animus-api` (package `art.arcane.animus.api`, Java 25, no other dependencies) holds the platform-neutral contracts: the NPC service, definitions, capabilities and modules. `animus-bukkit-api` (packages `art.arcane.animus.bukkit.api` and `art.arcane.animus.bukkit.event`) adds the Bukkit service lookup and the NPC events. The current API version is 1.4.0.
 
 Two examples show the API in use:
 
@@ -40,7 +40,7 @@ To build the API locally instead, run this in an Animus checkout with Java 25:
 ./gradlew :animus-api:publishToMavenLocal :animus-bukkit-api:publishToMavenLocal
 ```
 
-This writes `art.arcane.animus:animus-api:1.3.0-SNAPSHOT` and `art.arcane.animus:animus-bukkit-api:1.3.0-SNAPSHOT` to `~/.m2/repository`, with sources and JavaDoc jars. Add `mavenLocal()` to your build and depend on them with `compileOnly`.
+This writes `art.arcane.animus:animus-api:1.4.0-SNAPSHOT` and `art.arcane.animus:animus-bukkit-api:1.4.0-SNAPSHOT` to `~/.m2/repository`, with sources and JavaDoc jars. Add `mavenLocal()` to your build and depend on them with `compileOnly`.
 
 The API classes ship inside the Animus plugin and mod jars, so leave them out of your own jar. A Bukkit plugin adds `depend: [Animus]` to its `plugin.yml`, or `softdepend: [Animus]` and checks that the service is there before using it.
 

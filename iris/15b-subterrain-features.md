@@ -1,17 +1,17 @@
 ---
 title: "Authored Subterrain Features"
-description: "Configure bounded faults, cenotes, lava tubes and travertine terraces with underground biomes and retained fluids"
+description: "Configure bounded faults, cenotes, lava tubes and galleries with underground biomes and retained fluids"
 published: true
-date: 2026-12-21T00:48:10.950Z
+date: 2026-12-21T05:18:52.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-04T12:39:17.121Z
 ---
 Add `subterrainFeatures` to a dimension to place deliberate underground rooms and passages. Each feature has a bounded volume, an absolute Y band, its own biome, solid boundaries and optional retained fluid. In a [Studio workspace](/iris/10-studio-vscode-schemas), use JSON completion to select `family`, `fluid` and the region keys inside `allowedRegions`. Use [named caves](/iris/15-caves-carving) alongside these features for surrounding noise caves.
 
-Compare the built-in layouts with `/iris find subterrain sulfur-colonnades` and `/iris find subterrain travertine-gardens`. The first has pillars spaced about 12 blocks apart around a lava basin. The second spreads seven basins along a passage. The [carving atlas](/iris/biomes/carving#authored-room-selection) lists the nine feature IDs.
+Compare the built-in layouts with `/iris goto cave sulfur-colonnades` and `/iris goto cave travertine-gardens`. The first has pillars spaced about 12 blocks apart around a lava basin. The second spreads seven basins along a passage. Use `/iris goto cave travertine-columns` for a domed chamber in the same biome with mineral pillars around a single pool. The [carving atlas](/iris/biomes/carving#authored-room-selection) lists the feature IDs.
 
-## Four geometry families
+## Geometry families
 
 | `family` | Geometry |
 |---|---|
@@ -19,10 +19,74 @@ Compare the built-in layouts with `/iris find subterrain sulfur-colonnades` and 
 | `CENOTE` | A round chamber with a domed ceiling, sealed basin and sloping dry bank. Retains water by default |
 | `LAVA_TUBE` | An arched tubular passage with tapered ends, elevated side walkways and two connected hornito shafts. Retains lava by default. The shafts end underground within the configured Y band |
 | `TRAVERTINE_TERRACES` | Stepped basins with curved retaining rims, raised bank paths and an irregular vaulted chamber that narrows at its ends. Retains water by default |
+| `GALLERY` | A room with a selected interior layout, optional child biome and protected formations. The default fluid is water. |
 
 Set `shapeWarp` toward `1` for asymmetric lobed chambers, variable-width winding passages, and uneven rock floors and vaults. Wet basins have rounded, uneven rock undersides that must also fit inside the configured Y band. Basins retain their fluid. Set `pillarSpacing`, `formationFraction` and `chimneyHeight` to `0` when the room should rely on its eroded boundaries and biome decoration.
 
 `solid` supplies the structural base and material fallback for boundaries, shelves, rims, pillars and rock formations. It accepts a dry, full, opaque vanilla block state without gravity. Air, fluids, waterlogged states, partial blocks, transparent blocks and gravity blocks are not valid boundary materials. `fluidDepth: 0` disables retained fluid. Set optional `fluid` to `"WATER"` or `"LAVA"` independently of the geometry. Omitting `fluid`, or setting it to null, uses water for cenotes and terraces and lava for lava tubes. Tectonic faults remain dry with either value.
+
+## Design a gallery
+
+Choose a block that the server treats as opaque for both `solid` and `accent`. Shroomlight works for luminous formations. CraftBukkit 26.4 treats sea lanterns and glowstone as non-occluding for these settings. Live pack validation checks both fields.
+
+Add this entry to the `subterrainFeatures` array in an Overworld dimension that includes the swamp biome files. Set the absolute Y band below the local terrain. On Bukkit, use `/iris goto cave quiet-shore` in a Studio world. Add `teleport=false` for coordinates.
+
+```json
+{
+  "id": "quiet-shore",
+  "family": "GALLERY",
+  "layout": "STILLWATER",
+  "biome": "carving/swamp",
+  "childBiome": "carving/swamp-child",
+  "worldYRange": { "min": -61, "max": -37 },
+  "spacing": 408,
+  "probability": 0.68,
+  "length": 166,
+  "radius": 24,
+  "height": 8,
+  "shapeWarp": 0.86,
+  "fluidDepth": 2,
+  "fluid": "WATER",
+  "solid": "minecraft:deepslate",
+  "accent": "minecraft:clay"
+}
+```
+
+The shelf has a narrow approach, an open sightline and a dry bank. Use `length` along the passage and `radius` across it. Set `shapeWarp` to vary the walls and banks. The water surface stays level. A gallery can meet surrounding cave passages where they intersect.
+
+`OPEN` uses a vaulted passage with the ordinary pillar and formation controls. All other layouts require at least 48 blocks of length, 12 blocks of radius and 16 blocks of height. `STILLWATER` permits height 8. Set `fluidDepth` to 0 for a dry gallery. The shape of each layout determines its internal formations. `pillarSpacing` sets the scatter distance for trunks, stems, teeth, spires and pendants with a minimum spacing of six. `RIMSTONE` reads `terraceCount`. The following examples use the materials and depths of the built-in packs.
+
+| Layout | Interior |
+|---|---|
+| `STILLWATER` | Follow the low crack to a dry rim. One or two blocks of fluid cover the floor under three to five blocks of air. A single island breaks the long view. |
+| `ICE_FOREST` | Flared trunks surround a clearing. In the hollows, the middle of each support breaks away into two teeth. |
+| `SPLIT_BEDS` | Three gently folded passages stack above one another. Slanting cuts link them, with more pronounced folds in the child. |
+| `HANGING_GARDEN` | Walk on clay beneath moss and ribbons of glow berries. The child has longer, denser curtains. Underworld uses weeping vines over blackstone. |
+| `BROKEN_STAIR` | Ledges project from alternating walls at different heights. Gaps at the back lead to narrow bypasses above the deep floor. |
+| `FALLEN_COLUMN` | A sloping broken column connects two banks. Pass underneath in Overworld or cross the basalt span above lava in Underworld. |
+| `OASIS` | A low sandstone channel opens into a shaded basin. The Overworld child concentrates moss, roots and palms around the water. |
+| `GILLS` | Flared stems support broad caps. The child adds curved ribs between the stems, with shroomlights near their bases. |
+| `GEODE` | Follow the narrow breach into a large spherical shell and a smaller side geode. Amethyst clusters point inward in Overworld. Underworld has a quartz lining and a crying obsidian core. |
+| `RIMSTONE` | Seven separately sealed bowls descend beside a raised bank. Each curved rim divides two fluid levels. |
+| `WAVE` | A curved slab rises from the floor and curls back overhead. Follow the ramp or pass beneath it and look up through the cracks. |
+| `JAWS` | Opposing teeth crowd the sides of a low passage that opens into a high chamber with shorter formations. |
+| `COMPASS` | Slanted mineral ridges point at a suspended knot. The central formation is obsidian in Overworld and shroomlight in Underworld. |
+| `WINDOWS` | Look through high windows from the dry gallery. In Overworld, swim beneath the second divider into an air pocket. Underworld separates lava pools and lowers part of the dry path. |
+| `SPIRES` | Broken spires rise from the floor. The child adds descending teeth that interlock with them. |
+| `SEDIMENT` | Long sediment beds fold over one another. The child divides the lower passages with narrow ribs. |
+| `FLUTES` | Vertical tubes open into ring passages at successive heights. |
+| `SLABS` | Stepped slabs flank a diagonal cut through several flights. |
+| `ARCHES` | A row of stone arches crosses the floor. The dry layout has small passages through the feet of the arches. With fluid, slanted spans cross a winding channel at varying intervals. |
+| `CROSSINGS` | Thin crossings run at different heights above the lower floor. Look up between them to see the staggered spans. |
+| `FOLDS` | Wavy folds line the gallery. Small rounded pockets break up the folds in the child. |
+| `CHUTES` | Sloping channels descend into a central bowl. Thin fins separate the winding lanes at the bottom. |
+| `VAULTS` | Tall rounded vaults open into small raised side pockets. |
+| `VEINS` | Branching fissures follow a vein of shroomlight. Narrow vents rise above the forks. |
+| `PETALS` | Overlapping domes meet at low waists. Side alcoves fan out in the child. |
+| `ORGAN` | Upright pipes rise on one side of the gallery and uneven pendants hang opposite them. |
+| `GORGE` | A steep gorge bends around exposed cuts. Small bays widen the winding route. In wet gorges a continuous dry bank follows the channel. |
+| `WELLS` | Pale shafts narrow towards shroomlight ceilings above a chain of low connected rooms. |
+| `HONEYCOMB` | Vaulted courts open through low doorways. A honeycomb of small chambers perforates one wall. |
 
 ## Dimension configuration
 
@@ -157,7 +221,11 @@ A dimension accepts at most 64 feature definitions. Disabled definitions do not 
 |---|---|---|
 | `id` | empty | Required unique stable ID using letters, digits, `_`, `/` or `-` |
 | `enabled` | `true` | Enables this definition |
-| `family` | `CENOTE` | One of the four families above |
+| `family` | `CENOTE` | One of the five families above |
+| `layout` | `OPEN` | Interior geometry for `GALLERY` |
+| `childBiome` | empty | Biome key for secondary areas in a shaped gallery. Empty uses the parent biome |
+| `accent` | empty | Full dry opaque block ID without gravity for selected features such as the deck, vein or rim |
+| `crystals` | `false` | Place supported inward-facing amethyst clusters in a `GEODE` gallery |
 | `biome` | empty | Biome load key for occupied cells. Empty retains ordinary biome selection |
 | `allowedRegions` | empty | Region load keys allowed at the placement center. Empty permits all regions; `["hot"]` restricts placement to the Hot region |
 | `worldYRange` | `-48..48` | Inclusive absolute world Y band for the entire feature |
@@ -170,7 +238,7 @@ A dimension accepts at most 64 feature definitions. Disabled definitions do not 
 | `fluid` | family default | Optional `WATER` or `LAVA`; omitted or null selects water for cenotes/terraces and lava for lava tubes. Faults remain dry |
 | `fluidDepth` | `4` | 0..32, limited to one third of `height`. Zero disables retained fluid; faults remain dry regardless |
 | `chimneyHeight` | `16` | 0..96 blocks above a lava-tube vault; 0 disables hornitos. Other families ignore it |
-| `terraceCount` | `6` | 2..16 basins; used by travertine terraces |
+| `terraceCount` | `6` | 2..16 basins; used by travertine terraces and rimstone galleries |
 | `pillarSpacing` | `24` | 0..128 blocks; typical spacing between tapered, irregularly positioned continuous pillars. 0 disables them |
 | `formationFraction` | `0.15` | 0..0.4 of the local vault height for each stalactite or stalagmite; 0 disables them |
 | `solid` | `minecraft:stone` | Dry, full, opaque vanilla block state without gravity; structural base and fallback for owned boundaries and formations |
@@ -178,7 +246,7 @@ A dimension accepts at most 64 feature definitions. Disabled definitions do not 
 
 ## Boundaries, overlaps and decorations
 
-Authored air volumes join existing dry caves through their outer skin. Dry outer boundaries texture rock that already exists and leave adjoining air or fluid openings intact. Where authored rooms overlap, occupied air can pass through another room’s dry outer skin; retained fluid basins, rims, seals and structural formations remain protected. Fluids stay sealed against adjacent dry openings and incompatible fluid. Ordinary cave aquifers and dimension deep-lava settings do not replace a feature’s authored fluid intent.
+Gallery floors, roofs, seals and internal formations can reserve rock. The geode shell has a single entrance. Other authored air volumes join existing dry caves through their outer skin. Dry outer boundaries texture rock that already exists and leave adjoining air or fluid openings intact. Where authored rooms overlap, occupied air can pass through another room’s dry outer skin; retained fluid basins, rims, seals and structural formations remain protected. Fluids stay sealed against adjacent dry openings and incompatible fluid. Ordinary cave aquifers and dimension deep-lava settings do not replace a feature’s authored fluid intent.
 
 The feature biome also textures exposed solid boundaries. Set its `layers` for floor tops, `caveCeilingLayers` for ceilings, and `wall` for vertical faces. Only the top exposed block is painted, and only where it borders occupied air, water or lava belonging to the same feature. Floor material wins when a block also exposes a ceiling or wall. Pillars, rims, walkways and rock formations follow the same rules; interior solids keep `solid`.
 
@@ -290,13 +358,15 @@ The cenote example enables both custom native glow-squid spawning and an Iris gl
 
 ## Find an authored underground room
 
+Use `/iris goto cave stone-river` to visit a winding water channel in Overworld. The tropical `root-arches` gallery spans water with arches. Use `basalt-run` for a lava gorge or `ember-arches` for a crossing above lava. Underworld fills all four with lava. These channels hold standing fluid within the gallery bounds and have no connection to the surface river network.
+
 On Bukkit-family servers:
 
 ```none
-/iris goto biome biome=subterrain/cenote
-/iris find subterrain calcite-cenote radius=8192 teleport=false
-/iris find subterrain lava_tube radius=8192 teleport=false
-/iris find underground-biome subterrain/cenote radius=8192 teleport=false
+/iris goto cave subterrain/cenote
+/iris goto cave calcite-cenote radius=8192 teleport=false
+/iris goto cave lava_tube radius=8192 teleport=false
+/iris goto cave subterrain/cenote radius=8192 teleport=false
 ```
 
-The radius is 0..32768 blocks and defaults to 8192. Search results include X, absolute Y and Z for an occupied point, and account for the definitions retained by existing generated chunks. Search does not generate chunks or mantle data. A teleport can then load destination chunks. `underground-biome` searches authored feature volumes, rather than every ordinary noise cave. See [Commands & Permissions](/iris/04-commands-permissions#find-iris-find-goto) and [API - Terrain](/iris/91-api-terrain).
+Use `type=feature` to select a feature ID or family explicitly. The radius defaults to 32768 blocks and accepts 0 to 32768. Feature searches account for definitions retained by generated chunks. With `teleport=false` the search returns an occupied point without loading the destination. Teleporting loads the destination and checks for safe footing inside the room. See [Commands & Permissions](/iris/04-commands-permissions#find-iris-find-goto) and [API - Terrain](/iris/91-api-terrain).

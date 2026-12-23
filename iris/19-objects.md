@@ -2,7 +2,7 @@
 title: "Objects"
 description: "Iris documentation: Objects"
 published: true
-date: 2026-12-21T00:48:10.950Z
+date: 2026-12-21T21:07:01.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -31,7 +31,7 @@ Prerequisites: a writable pack, operator access on a Bukkit-family server, and s
 
 ## Inspect objects on the desktop
 
-On a graphical server host, open an Iris world from the pack and run `/iris studio ui`. Choose **Objects** in the Studio view list, then select an object from its folder tree. The preview shows its dimensions, block count, block types and filled volume. Studio uses [VolmitAtlas](/iris/10-studio-vscode-schemas) automatically. Its simplified models and textures can differ from what players see in game. Modded blocks share a marker texture.
+On a graphical server host, open an Iris world from the pack and run `/iris studio ui`. Choose **Objects** in the Studio view list, then select an object from its folder tree. The preview shows its dimensions, block count, block types and filled volume. Studio uses [vanilla Minecraft textures by default or the local textures you select](/iris/10-studio-vscode-schemas). Its simplified models and textures can differ from what players see in game. Modded blocks share a marker texture.
 
 Drag to orbit, right-drag or middle-drag to pan, and scroll to zoom. Page Up and Page Down move the layer cut so you can inspect the interior. Click a block type in the inspector to see through it; **Show all solid** restores the complete view. `R` resets the camera.
 

@@ -2,7 +2,7 @@
 title: "Hydrology"
 description: "Rivers, streams, ponds, lakes, sea inlets, grottos and cave pools that follow the terrain: the dimension's hydrology settings, wet and dry climate zones, terrain shaping, bank styles and materials"
 published: true
-date: 2026-12-21T00:48:10.950Z
+date: 2026-12-21T05:13:56.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-22T00:00:00.000Z
@@ -93,9 +93,17 @@ Each tier is one size class of flowing water. The tiers are ranked by `minCatchm
 | `inset` | `1` | Blocks the water surface sits below the ground it flows through, `0..16` |
 | `cascades` | `true` | Groups the drops of a run into step-pools: the drops within 2.5 to 5 channel widths, from 6 to 32 blocks, join into one step. A step that starts with a cascade is at most `waterfallMinDrop` plus 2 blocks, and that limit ends the group early on steep ground. A step that starts with a waterfall is that waterfall plus the small drops it gathers below it. See [cascades and waterfalls](#what-appears-in-the-world). When false, drops are spread into a gentler slope where the terrain allows, including the step where a channel joins lower water; drops that cannot be spread, such as a junction right below a pond outlet, stay as small cascades below the waterfall minimum |
 | `waterfallMinDrop` | `6` | Smallest drop in blocks that becomes a waterfall, `2..64` |
-| `stepHeight` | `2` | Smallest step in blocks between this tier's water surfaces, `1..2`. `2` keeps channel surfaces on every second height above the sea. `1` is experimental: it lets a channel fall one block at a time, and works best with `cascades` false. **Warning:** on slanted steps, water at inner corners converts to source blocks, so terraces can rise a block and water can reach dry banks once the game updates those cells. Falls and plunge pools are unchanged. Ponds and lakes always use `2`. A tier cannot use a larger step than the next larger tier |
+| `stepHeight` | `2` | Smallest step in blocks between this tier's water surfaces, `1..2`. `2` keeps channel surfaces on every second height above the sea. `1` lets a channel fall one block at a time, and works best with `cascades` false. Where a one-block step runs diagonally, a dry sill of bed blocks holds the upper water. Falls and plunge pools are the same at both heights. Ponds and lakes always use `2`. A tier cannot use a larger step than the next larger tier |
 | `bankBand` | `0` | Width in blocks of the band beside the water where the ground is reshaped into banks, `0..64`; `0` leaves the ground beside the channel as it is |
 | `bankStyle` | `SMOOTH` | Shape of the banks inside the bank band; see [bank styles](#bank-styles) |
+| `widthVariation` | `0` | How much the half-width swings along the channel, as a share of it, `0..0.6`: narrow runs and wide pools every 50 to 150 blocks. `0` keeps the width the catchment gives |
+| `bendAsymmetry` | `0` | How different the two banks of a bend are, `0..1`. The outside gets a steeper bank and the deepest water, the inside a gentler bank, shallow water and a wider floodplain |
+| `floodplain` | `0` | Width in blocks of the flat ground one block above the water between the channel and its bank band, `0..32`. `bankBand x (1 + 0.5 x bendAsymmetry)` plus `floodplain x (1 + bendAsymmetry) x 1.5` must not exceed 64 |
+| `edge` | `LINE` | How the channel finds the edge of its water, `LINE` or `CONTOUR`; see [river shapes](#river-shapes) |
+| `coverCuts` | `false` | Paints the ground the channel cuts away with the layers the uncut slope would have had, so a lowered bank keeps its grass |
+| `cleanShores` | `false` | Floods ground one block wide that stands between two sides of the same water |
+| `contour`, `riverbed`, `valley`, `bars`, `rocks`, `falls` | see below | Parts of a river with edge `CONTOUR`; see [river shapes](#river-shapes) |
+| `meander`, `bed`, `source` | see below | Bends, bed and source of any channel; see [river shapes](#river-shapes) |
 | `estuary.length` | `48` | Most blocks upstream of the mouth that the channel runs as an estuary, `0..256`; the estuary stops where the lower bank rises more than `deformation.maxFill` blocks above sea level, and `0` ends the channel in a plain mouth. See [mouths and estuaries](#what-appears-in-the-world) |
 | `estuary.flare` | `2.5` | Half-width at the mouth of a full-length estuary as a multiple of the channel's own half-width, `1..4`; `1` keeps the channel's width |
 | `delta.channels` | `0` | Delta channels that branch from each estuary of this tier and fan out to the sea, `0` for no delta or `2..4`; each has the half-width of the channel where its estuary starts divided by the square root of this count. See [deltas](#what-appears-in-the-world) |
@@ -114,6 +122,81 @@ The default tiers:
 | `major` | `320000` | `[8, 16]` | `0.5` | `3` | `48` |
 
 Every other field of the default tiers keeps the value in the table above.
+
+### River shapes
+
+With `edge` set to `LINE`, a channel fills a strip of its half-width whatever the ground beside it does. With `CONTOUR`, the water also spreads over low ground beside that strip, so the shoreline follows the land, and `contour` shapes the banks instead of `bankBand` and `bankStyle`. A `riverbed`, `valley`, `bars`, `rocks` and `falls` need edge `CONTOUR`.
+
+```json
+{
+  "name": "river",
+  "minCatchment": 20000,
+  "halfWidth": [4, 12],
+  "stepHeight": 1,
+  "cascades": false,
+  "edge": "CONTOUR",
+  "coverCuts": true,
+  "cleanShores": true,
+  "bed": { "shape": "SHALLOW", "noise": 0.6 },
+  "meander": { "shape": "WINDING" },
+  "riverbed": { "enabled": true, "water": 0.6 },
+  "valley": { "enabled": true },
+  "rocks": { "enabled": true },
+  "falls": { "enabled": true },
+  "source": { "growth": 160, "minLength": 64 }
+}
+```
+
+A tier cannot use a larger `stepHeight` than the next larger tier, so give the smaller tiers `1` as well.
+
+These settings shape every channel:
+
+| Field | Default | Purpose |
+|-------|---------|---------|
+| `meander.shape` | `SINE` | Curve of the bends. `SINE` sums three sine waves. `KINOSHITA` bends lean downstream and widen at their apex. `WINDING` draws the same bends along the whole river on a smoothed valley line, in long loops that run on past side rivers |
+| `meander.angle` | `72` | Largest angle in degrees between the channel and its valley, `10..85`. Not for `SINE` |
+| `meander.wavelength` | `11` | Length of one full pair of bends in channel widths, `2..40`. Not for `SINE` |
+| `meander.irregularity` | `0.45` | Random spread of each bend's length and size, `0..1`. Not for `SINE` |
+| `meander.skew` | `0.03` | How far each bend leans downstream, `-0.2..0.2`. Not for `SINE` |
+| `meander.fatness` | `0.06` | How much each bend widens at its apex, `-0.2..0.2`. Not for `SINE` |
+| `meander.steepSlope` | `0.08` | Blocks of drop per block at which the bends shrink to about 30% of their size, `0.001..0.5`. Not for `SINE` |
+| `meander.smoothing` | `0.22` | Share of the bend length over which the valley line is smoothed, `0..0.5`. Only for `WINDING` |
+| `meander.bendLength` | `[38, 230]` | Shortest and longest pair of bends in blocks, within `24..320`. Only for `WINDING` |
+| `bed.shape` | `BOWL` | `BOWL` is deepest at the middle. `SHALLOW` keeps shallow water along both banks |
+| `bed.noise` | `0` | Extra unevenness of the bed in blocks, `0..4`. The bed stays at least one block under the water |
+| `source.growth` | `24` | Blocks over which a channel grows from nothing to its full width, `8..320`. Above `24` it keeps growing past the places where smaller channels join it |
+| `source.minLength` | `0` | Shortest channel in blocks, `0..320`; shorter ones are left out |
+
+These need edge `CONTOUR`. Each part except `contour` has an `enabled` switch that is off by default:
+
+| Field | Default | Purpose |
+|-------|---------|---------|
+| `contour.spread` | `1.35` | How far past the channel line the water may spread over low ground, as a multiple of the half-width, `1..3` |
+| `contour.wobble` | `0.2` | Slow swing of each shoreline as a share of the half-width, `0..1` |
+| `contour.roughness` | `0` | How broken the shoreline is along rough stretches, in blocks, `0..3` |
+| `contour.cutReach` | `6` | Blocks beside the water over which the lowered ground eases back into the land, `0..32` |
+| `contour.cutReachPerWidth` | `2.5` | Blocks added to `cutReach` per block of half-width, `0..8`. The spread, the cut and the floodplain reach at most 64 blocks from the water |
+| `riverbed.water` | `0.3` | Share of the bed's width the water fills, `0.1..1`. The tier's `halfWidth` is then the half-width of the whole bed, and the rest of it is dry ground painted with the bed blocks |
+| `riverbed.lean` | `0.65` | How far the water moves to the outside of a bend, `0..1` |
+| `riverbed.wander` | `0.3` | How far the water wanders across the bed on straight stretches, `0..1` |
+| `riverbed.variation` | `0.45` | How much the width of the water changes along the river, `0..1` |
+| `riverbed.arms` | `0.6` | How many side arms leave the water and join it again with an island between, `0..1`. Steep and narrow stretches have none |
+| `riverbed.armSize` | `[0.2, 0.5]` | Width of the side arms as a share of the main water, above `0` and at most `1` |
+| `riverbed.overgrown` | `0.4` | Share of the high, dry parts of the bed that carry the bank blocks and their plants, `0..1` |
+| `valley.plain` | `4` | Blocks of flat ground beside the narrowest channel, `0..32`. A valley replaces `floodplain`, `contour.cutReach` and `contour.cutReachPerWidth` |
+| `valley.plainPerWidth` | `1.2` | Blocks of flat ground added per block of half-width, `0..4` |
+| `valley.slope` | `0.24` | Blocks the valley sides rise per block, `0.05..2`. Beside steep channels they are up to 3.5 times as steep |
+| `valley.variation` | `0.5` | How much the flat ground and the sides change along the channel, `0..1` |
+| `valley.outerSlope` | `0.22` | Blocks the ground falls per block where low land beside the channel is filled up to the water, `0.05..2` |
+| `valley.reach` | `30` | Blocks from the bed over which the valley eases back into the land, `4..128` |
+| `valley.reachPerWidth` | `4` | Blocks added to `reach` per block of half-width, `0..8`. A valley reaches at most 128 blocks |
+| `bars.minHalfWidth` | `4` | Narrowest half-width in blocks that gets gravel bars on the inside of its bends, `1..32` |
+| `bars.reach` | `0.55` | How far into the channel a bar reaches on the sharpest bends, as a share of the half-width, `0..0.8` |
+| `rocks.density` | `0.6` | Chance of a rock group every 34 blocks along a rough stretch, `0..1` |
+| `rocks.size` | `3` | Size of the rocks in blocks, `1..6` |
+| `falls.run` | `0.6` | Blocks a waterfall stretches along the river for every block it drops, `0..2`. `0` keeps the water falling straight down |
+| `falls.size` | `2.4` | Width in blocks of the rock slabs the water breaks over, `1.5..6` |
+| `falls.rocks` | `0.4` | Share of the slabs at the sides of the water that stand dry above it, `0..1` |
 
 ### Bank styles
 
@@ -141,6 +224,7 @@ Use a `SIMPLEX` palette style for material patches or `STATIC` for scattered blo
 | `shore` | unset | Palette painted on the strip of ground along the water's edge, and on the rim of a dammed pond |
 | `shoreDepth` | `2` | Layers of the shore palette painted downward from the surface, in blocks, `1..8` |
 | `bank` | unset | Palette painted only where the bank cuts or raises the ground beyond the shore. Columns at their natural height keep the biome surface |
+| `rock` | unset | Palette of the rocks of a tier's `rocks` and `falls`. Left unset, they use the bed palette. Tiers only |
 | `allowGravityBlocks` | `true` | Allows sand, gravel and other falling blocks in the bed, shore and banks. When false, falling blocks in every column with a water role (bed, shore, bank and dam) are replaced by the column's rock, so nothing can collapse into the water |
 
 ```json
@@ -270,11 +354,11 @@ A hollow becomes a lake only when it is also at least `ponds.natural.minDepth` d
 
 | Field | Default | Purpose |
 |-------|---------|---------|
-| `maxFill` | `6` | Most blocks the ground may be raised to hold water in, such as a berm beside a perched stream, `0..32`. Where a pond's outlet leaves at the pond's level over ground that falls away, the outlet's edge is raised to the water's surface, even past this limit |
+| `maxFill` | `6` | Maximum rise in blocks for low banks, `0..32`. Ordinary bank fill stops level with the highest adjacent water block. Natural slopes and dams can rise higher. Where the ground drops at a level pond outlet, the edge can rise to water level even beyond this limit |
 | `bankSlope` | `0.2` | Base slope of banks, as rise over run, `0..4` |
 | `bankSteepFactor` | `3.5` | How much steeper a bank stays where the natural ground between it and the water is steep, `0..16` |
 | `bankNoise` | `0.2` | Strength of broad and fine variations in bank height, `0..2` |
-| `caveMask` | `true` | Keeps caves from opening under water, so rivers and ponds never drain into them |
+| `caveMask` | `true` | Keeps caves from opening under water, so rivers and ponds never drain into them. In the valley of a contour river it also leaves up to three blocks of rock over caves |
 
 ### `hydrology.underground`
 
@@ -324,6 +408,8 @@ A grotto is a sea cave: a water passage at sea level that runs from the sea into
 |-------|---------|---------|
 | `enabled` | `true` | Fills dips in cave floors with standing water |
 | `density` | `0.15` | Candidate pool sites per chunk, `0..8` |
+| `streamChance` | `0` | Probability from 0 to 1 that a site first tries a shallow channel within `radius`. A stream needs at least six supported floor blocks. It can descend up to three blocks per step. A failed attempt falls back to a pool. |
+| `inletChance` | `0` | Probability from 0 to 1 per chunk, scaled by `hydrology.density`, to look for a connection through 2–24 blocks of rock between a channel or pond and an existing cave. The inlet carries the surface fluid. |
 | `minArea` | `6` | Smallest pool surface in square blocks, `1..961` |
 | `maxArea` | `400` | Largest pool surface in square blocks, `1..961`, the area of the 31 by 31 block box of the widest `radius` |
 | `maxDepth` | `4` | Deepest pool in blocks, `1..16` |
@@ -470,11 +556,12 @@ When those pass, the validator compiles the settings exactly as a starting world
 - a `climate.dryness`, `climate.transition` or `climate.dryRainfall` outside `0..1`;
 - a `drainage.fillEpsilon` that is not above `0`;
 - a `bankBand` outside `0..64`, a `widthFactor` or `depthRatio` below `0`, a `waterfallMinDrop` below `2`, or a `stepHeight` outside `1..2` or above that of a larger tier;
+- a [river shape](#river-shapes) setting outside its range, or a `bankBand` and `floodplain` that together reach more than 64 blocks;
 - an `estuary.length` outside `0..256` or an `estuary.flare` outside `1..4`;
 - a `delta.channels` other than `0`, `2`, `3` or `4`, a `delta.spreadDegrees` outside `10..80`, a `delta.length` outside `8..384`, or a delta whose `length`, plus the tier's `halfWidth` max, plus `bankBand`, plus `3` exceeds `512`;
 - a `minArea` above its `maxArea`, on `ponds.natural`, `lakes` or `cavePools`, or a `lakes.maxArea` above `4194304`;
 - a `ponds.seeded.density` outside `0..64`, or a `deformation.maxFill` below `0`;
-- a `materials` palette (`bed`, `shore` or `bank`, on a tier or on `ponds`) whose `palette` list is missing, misspelled or empty, or a `materials.shoreDepth` below `1`; a palette written as a single block, such as `{ "palette": [{ "block": "minecraft:stone" }] }`, loads;
+- a `materials` palette (`bed`, `shore`, `bank` or `rock`, on a tier or on `ponds`) whose `palette` list is missing, misspelled or empty, or a `materials.shoreDepth` below `1`; a palette written as a single block, such as `{ "palette": [{ "block": "minecraft:stone" }] }`, loads;
 - a fluid profile name that is duplicated, or a profile with an empty palette;
 - a `seam` that names no profile, a seam profile that names a seam of its own, or a seam profile used as the `fluid` of a tier, of `ponds` or of `cavePools`, as `cavePools.deepFluid` or as the `fluid` of enabled springs;
 - `seaInlets.spacing` below `1`, `mouthHalfWidth` outside `2..32` or below `headHalfWidth` max, `headHalfWidth` outside `1..8`, `depth` outside `2..16`, `maximumBankHeight` outside `2..128`, `taper` outside `0.5..4`, `widthVariation` outside `0..0.5`, `meanderWidth` outside `1..16`, `bankBand` outside `4..64`, an inlet floor below the world bottom, or an inlet reach above 512 blocks;
@@ -486,14 +573,15 @@ A starting world runs the same compile, and also checks the `fluid` of every tie
 `/iris pack validate` also warns, without blocking the pack, about settings that load but are often unintended:
 
 - a key the settings do not define, at any depth of `hydrology` or of a `hydrologyPolicy` on the dimension, a region or a reachable biome, including inside `tiers[]`, `fluids[]`, `decorators[]` and the `snippet/` files they reference, so its value is ignored and the setting keeps its default. The warning gives the full path of the key, such as `Dimension 'overworld'.hydrology.tiers[2].estuary.flair`, and lists the keys accepted there. Key names are case-sensitive. The `data` and `tileData` maps of a block accept any key. A disabled `hydrology` block gets the `hydrology` check; policies are checked only while it is enabled;
-- a tier written in `tiers` that leaves out `halfWidth` or `bankBand`, so it takes the stream default `[0.5, 2]` or `0` whatever its size;
+- a tier written in `tiers` that leaves out `halfWidth`, or `bankBand` with edge `LINE`, so it takes the stream default `[0.5, 2]` or `0` whatever its size;
+- a tier that enables a `riverbed`, `valley`, `bars`, `rocks` or `falls` while its `edge` is `LINE`, so that part is ignored;
 - `useMantle: false`, or `RIVER_HYDROLOGY` in `disabledComponents`, while hydrology is enabled, so the falling water at waterfalls and cascades, cave pools and cave springs are not generated;
 - a `hydrologyPolicy.shoreBiomes` list that no `shoreBiomeWidth` above `0` applies to, so it places no shore biomes ([36b - Hydrology Policy](/iris/36b-river-policy#shore-biomes));
 - a fluid profile that is not plain water and has no `seam`, when its rivers can meet the sea or another river fluid, so the two fluids lie side by side. A river takes a profile from the `fluid` of a tier, or from a `hydrologyPolicy.fluid` on the dimension, a region or a land or sea biome; cave pools and `ponds.fluid` do not count. The sea counts when `fluidHeight` lies above the bottom of the dimension and `fluidPalette` holds different blocks, and another river fluid counts when it holds different blocks and has no `seam` of its own. The check reads the settings alone, so it also warns about a river that the terrain keeps from the sea. The warning names the profile, what it can meet, and the tier or policy each river comes from.
 
 ## Managed packs
 
-The Overworld and Underworld packs share one hydrology configuration. Underworld names a single `lava` profile and fills every tier, pond and cave pool with it; Overworld defines `water` and `lava` and fills the tiers, ponds and cave pools with water, with lava in the streams, rivers, ponds and lakes of the volcanic biomes through their policies. Sea inlets carry each dimension's sea fluid.
+Both packs use the same surface drainage settings. Underworld names a single `lava` profile and fills every tier, pond and cave pool with it; Overworld defines `water` and `lava` and fills ordinary surface waters and shallow cave pools with water, with lava in the streams, rivers, ponds and lakes of the volcanic biomes through their policies. Sea inlets carry each dimension's sea fluid.
 
 | Setting | Managed value |
 |---|---|
@@ -506,7 +594,8 @@ The Overworld and Underworld packs share one hydrology configuration. Underworld
 | `ponds.seeded` | density `10`, radius `[6, 22]`, max slope `0.7`, chain spacing `[80, 192]` |
 | `ponds.freeboard` / `dryDrawdown` | `[1, 2]` / `3` |
 | `underground.seaInlets` | every field at its default |
-| `underground.cavePools` | density `0.3`, radius `15`, fluid `water` (Overworld) or `lava` (Underworld), every other field at its default |
+| `underground.cavePools` | density `0.3`, radius `15`, fluid `water` (Overworld) or `lava` (Underworld). Overworld sets `deepFluid` to `lava`, `deepFluidMaxY` to `-114`, `streamChance` to `0.38` and `inletChance` to `0.18` |
+| `underground.caveSprings` | Overworld tries lava springs at density `0.075` with at least 28 blocks of cover. Underworld leaves wall springs disabled. |
 | `lakes`, `deformation`, `prefetchRings`, `persist` | defaults |
 
 The dimension policies set rainfall `1.2` and pond density `1.5`, and list the temperate beaches as shore biomes without a `shoreBiomeWidth`, so the shore biome band is off. The per-region and per-biome policies are listed on [36b - Hydrology Policy](/iris/36b-river-policy#managed-pack-policies).
@@ -654,7 +743,17 @@ The managed Overworld settings, written explicitly:
         "maxDepth": 4,
         "radius": 15,
         "freeboard": [0, 1],
-        "fluid": "water"
+        "fluid": "water",
+        "deepFluid": "lava",
+        "deepFluidMaxY": -114,
+        "streamChance": 0.38,
+        "inletChance": 0.18
+      },
+      "caveSprings": {
+        "enabled": true,
+        "density": 0.075,
+        "fluid": "lava",
+        "minDepthBelowSurface": 28
       }
     },
     "fluids": [

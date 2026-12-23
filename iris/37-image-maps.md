@@ -2,7 +2,7 @@
 title: "Image Maps"
 description: "Drive Iris generation from PNG data: the resource model, accepted source images, and the Image Map Studio workflow"
 published: true
-date: 2026-12-21T00:48:10.950Z
+date: 2026-12-21T19:51:10.290Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-24T00:00:00.000Z
@@ -59,6 +59,69 @@ Definitions are reusable: two dimensions may bind the same image-map resource to
 | `CUSTOM` | Exposes the compiled map by binding key without assigning a built-in generation role |
 
 Each binding names the image-map resource in `map`; the binding `key` is the stable name shown in Studio previews and used by mask references and custom lookups.
+
+## Place a coastal landmark
+
+Use a host dimension with dry land and sea. Prepare two 65 × 65 grayscale PNGs, `images/cliff.png` for height and `images/edge.png` for blending. Paint the sea side toward the top of the image and dry ground toward the bottom. In the mask, use white over the cliff and fade to black along the rim. Save a small root object at `objects/roots.iob`.
+
+In `image-maps/cliff.json`, put pixel 32,32 at the center of the landmark.
+
+```json
+{
+  "source": "cliff",
+  "type": "GRAYSCALE_HEIGHT",
+  "sourceOrigin": {"x": 32, "z": 32},
+  "minimumHeight": 50,
+  "maximumHeight": 90
+}
+```
+
+Give `image-maps/edge.json` the same anchor.
+
+```json
+{
+  "source": "edge",
+  "type": "GRAYSCALE_MASK",
+  "sourceOrigin": {"x": 32, "z": 32}
+}
+```
+
+Add this list to the dimension. With sea level at Y 63, the back probe requires dry ground and prefers Y 70. The front probe requires at least six blocks of water.
+
+```json
+{
+  "landmarks": [
+    {
+      "id": "chalk-cliff",
+      "spacing": 32,
+      "radius": 32,
+      "attempts": 16,
+      "rotations": ["DEG_0", "DEG_90", "DEG_180", "DEG_270"],
+      "probes": [
+        {"z": 28, "maxDepth": 0, "targetY": 70},
+        {"z": -28, "minDepth": 6}
+      ],
+      "variants": [
+        {
+          "weight": 1,
+          "imageMaps": [
+            {"key": "edge", "map": "edge", "application": "MASK"},
+            {"key": "cliff", "map": "cliff", "application": "TERRAIN_HEIGHT",
+             "masks": [{"map": "edge", "falloff": 1}]}
+          ],
+          "objects": [
+            {"object": "roots", "position": {"x": 4, "y": 76, "z": -2}}
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+Run `/iris pack validate pack=coast` with your pack key in place of `coast`. Open the Studio world and hover over a landmark on the biome or region map. Hold Shift to see its origin and rotation. Check the roots in the world. The saved object origin sits at world Y 76 and turns with the cliff. A cell can stay empty if no location passes the probes or a neighboring landmark wins the space.
+
+Add `BIOME`, `REGION` or `SURFACE_BLOCK` bindings to the same variant to rotate those maps with the cliff. Reference the same mask on each layer that should fade or switch back to the surrounding terrain. See [Landmark fields](/iris/43-image-map-config-coordinates#landmark-fields).
 
 ## Source images
 

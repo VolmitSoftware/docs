@@ -2,7 +2,7 @@
 title: "Frost Vaults - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/frost-vaults"
 published: true
-date: 2026-12-21T00:52:24.458Z
+date: 2026-12-21T04:59:33.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -58,6 +58,8 @@ Floors, roofs and retaining boundaries remain solid. Decorations fit within the 
 
 ## Overworld treatment
 
+Ice crystals grow on ice, packed ice, blue ice, snow blocks and calcite. The floor decorator uses chance `0.035` and the ceiling decorator uses `0.055`.
+
 Calcite, packed ice and stone form broad muted patches with small blue-ice accents. Snow varies from one to three layers, with glow lichen and amethyst buds across the exposed surfaces. Partly embedded fragments, short icicles and irregular ice clusters occur on the floor and ceiling. Small mushrooms, grass and ferns occupy mossy thaw patches; roots and short berry vines hang above them.
 
 ## Underworld treatment
@@ -89,8 +91,8 @@ Underworld uses the `carving/frost-vaults` CAVE pool for skeletons and endermen.
 On Bukkit-family servers:
 
 ```none
-/iris find subterrain frost-vaults radius=8192 teleport=false
-/iris find underground-biome carving/frost-vaults radius=8192 teleport=false
+/iris goto cave frost-vaults radius=8192 teleport=false
+/iris goto cave frost-vaults radius=8192 teleport=false
 /iris what biome
 ```
 

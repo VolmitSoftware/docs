@@ -2,7 +2,7 @@
 title: "Mushroom Tunnels — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/mushroom"
 published: true
-date: 2026-12-21T00:52:24.458Z
+date: 2026-12-21T05:13:56.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -10,9 +10,15 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 `carving/mushroom` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
-The noise profiles in this family disable standalone cave aquifers. Cave pools and the surface water above the caves are water in Overworld and lava in Underworld. The profiles retain their separate deep-lava permission.
+The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
 Both packs use `density: 2` for the small-mushroom and mushroom-clutter placements in the root and child. Underworld uses its corresponding Nether fungi assets.
+
+## Under the Gills
+
+Flared stems support broad caps. The child adds curved ribs between the stems, with shroomlights near their bases.
+
+Use `/iris goto cave under-the-gills` on Bukkit. The [gallery](/iris/15b-subterrain-features#design-a-gallery) uses `GILLS` within world Y `-154..-30`. Its secondary passages use `carving/mushroom-child`. The structural block is `minecraft:mushroom_stem` in Overworld and `minecraft:warped_wart_block` in Underworld.
 
 ## Named caves
 
@@ -27,19 +33,18 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/fungal/cap-halls` | 5–7 × 5 | 39 × 20 | Continuous, spacing 16 |
-| `shapes/fungal/gills` | 3 × 5–7 | 23 × 10 | Continuous, spacing 9 |
+| `shapes/fungal/cap-halls` | 5–7 × 5 | 39 × 20 | Continuous, thickness 5, spacing 20 |
+| `shapes/fungal/gills` | 3 × 5–7 | 23 × 10 | Continuous, thickness 3, spacing 9 |
 
 On Bukkit, use `/iris goto cave shapes/fungal/cap-halls` to visit this shape. Add `teleport=false` to print coordinates.
 
 ## Selection role and weight
 
-Biome and region `rarity` values contribute relative weight as `1 / rarity`; slot fractions below show this key's entries in each region role list, not a whole-world probability.
+Both packs use the same [regional cave weights](/iris/12-regions). Each weight sets the width of a range in the regional noise selector. Noise values cluster near the middle, so the share of the range differs from the share of caves in a world.
 
-| Pack | Role and regional slots | Declared biome rarity | Relative biome weight |
-|------|-------------------------|-----------------------|-----------------------|
-| Overworld | `mushroom` (1/5 slots; region rarity 15, weight `1/15`) | `1` | `1/1` |
-| Underworld | `mushroom` (1/5 slots; region rarity 15, weight `1/15`) | `1` | `1/1` |
+| Region | Cave key | Weight | Total in region |
+|---|---|---:|---:|
+| `mushroom` | `carving/mushroom` | 376 | 1366 |
 
 ## Terrain and generator
 
@@ -51,11 +56,11 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:mycelium`, `minecraft:stone`, `minecraft:red_mushroom_block`. Decorator blocks: `minecraft:shroomlight`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`. Object set: `trees/mushroom/smolshroom1`, `trees/mushroom/smolshroom2`, `trees/mushroom/smolshroom3`, `trees/mushroom/smolshroom4`, `trees/mushroom/smolshroom5`, `clutter/rock1`, `clutter/rock2`, `clutter/rock3`, and 32 more.
+Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:mycelium`, `minecraft:stone`, `minecraft:red_mushroom_block`. Decorator blocks: `minecraft:shroomlight`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`.
 
 ## Underworld treatment
 
-Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_nylium`, `minecraft:netherrack`, `minecraft:warped_wart_block`. Decorator blocks: `minecraft:shroomlight`, `minecraft:warped_fungus`. Object set: `underworld/warped/trees/mushroom/smolshroom1`, `underworld/warped/trees/mushroom/smolshroom2`, `underworld/warped/trees/mushroom/smolshroom3`, `underworld/warped/trees/mushroom/smolshroom4`, `underworld/warped/trees/mushroom/smolshroom5`, `underworld/warped/clutter/rock1`, `underworld/warped/clutter/rock2`, `underworld/warped/clutter/rock3`, and 32 more. Custom registered biome id: `underworld_carving_mushroom_b5c083e3`.
+Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_nylium`, `minecraft:netherrack`, `minecraft:warped_wart_block`. Decorator blocks: `minecraft:shroomlight`, `minecraft:warped_fungus`. Custom registered biome id: `underworld_carving_mushroom_b5c083e3`.
 
 ## Child and floating variants
 
@@ -70,9 +75,9 @@ These variants are reached through the root; they are not additional regional sl
 Run these from a world generated by the relevant pack:
 
 ```none
-/iris goto cave-biome carving/mushroom
+/iris goto cave mushroom
 /iris what biome
 /iris edit biome carving/mushroom
 ```
 
-On Bukkit, `goto cave-biome` looks for a safe floor inside the cave. Use `/iris what biome` to confirm the biome at your feet.
+On Bukkit, `goto cave` looks for a safe floor inside the cave. Use `/iris what biome` to confirm the biome at your feet.

@@ -2,7 +2,7 @@
 title: "Caves & Carving"
 description: "Iris documentation: Caves & Carving"
 published: true
-date: 2026-12-21T00:48:10.950Z
+date: 2026-12-21T05:13:56.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -75,21 +75,25 @@ For fields that take a range, write a number for a fixed value or `{ "min": 4, "
 
 Open [Studio’s cave explorer](/iris/10-studio-vscode-schemas#inspect-underground-shapes). Compare a named shape with **Combined carving** at the same coordinates. For Moss Pillars, compare a vertical slice through a column with the combined view to see where other tunnels pass through the rock.
 
+A named shape narrows near the edge of the biomes that use it. To carry a passage across a boundary, list the same shape key on both sides.
+
 When several dimension entries share a Y range, the last matching enabled entry selects the root. Put its child entries first and reference their IDs in `children`. The selected entry supplies the band’s biome, noise and shapes. The Deep Dark root allows two child selections, reaching the side passages of City Basin and Dark Depths.
 
 ## Explore the built-in designs
 
-On Bukkit, run `/iris goto cave shapes/frozen/ice-caves` to visit vaulted rooms. Compare `/iris goto cave ice-caves-hollows` for low shelves. Use `/iris goto cave-biome carving/ice-caves` for the biome regardless of which design made the opening.
+Use `/iris goto cave forest-of-ice` for a bounded clearing flanked by protected ice columns. Use `/iris goto cave shapes/frozen/ice-caves` for the noise-driven passages around this family. A named cave describes a recurring field, while an [authored gallery](/iris/15b-subterrain-features#design-a-gallery) coordinates several shapes within one room. The [carving atlas](/iris/biomes/carving#authored-room-selection) lists the feature IDs for both packs.
+
+On Bukkit, run `/iris goto cave shapes/frozen/ice-caves` to visit vaulted rooms. Compare `/iris goto cave shapes/frozen/ice-caves-hollows` for low shelves. Use `/iris goto cave ice-caves` for the biome regardless of which design made the opening.
 
 | Open under `caves/shapes/` | What to look for |
 |---|---|
 | `passages/crossings.json` | Dimension tunnels with variable width and a noise mask for coverage. The Temperate region adds `passages/foothills`. |
 | `lush/moss-pillars.json` | Tunnels through high rooms with flared pillars. Overworld uses water pockets. Underworld uses lava pockets. |
 | `stone/dripstone-cathedral.json` | Tall rooms with broken columns. Compare with the continuous pillars in `fungal/cap-halls`. |
-| `frozen/ice-caves.json` | Narrow, tall passages join vaults with broken columns. The Hollows child has wider, lower passages and more floor spires. |
+| `frozen/ice-caves.json` | Narrow, tall passages join vaults with closely spaced, flared columns. The Hollows child has lower passages and pillars that vary with height. |
 | `frozen/blue-ice.json` | The Ice Spikes surface biome puts ice chambers below it. The chamber names its underground biome explicitly. |
 | `volcanic/magma-tubes.json` | Low passages with lava up to world Y −144. |
-| `deep/echo-halls.json` | The deep dark family replaces inherited shapes in its world Y −250 to −175 band. |
+| `deep/echo-halls.json` | The deep dark family replaces inherited shapes above Y −250 with a rolling ceiling near Y −175. |
 
 The [biome atlas](/iris/44-biome-catalog) lists each family’s noise and shape keys. Use an Iris world for the full shape set. [Vanilla export](/iris/49-datapack-export) supports noise profiles and stops when a referenced tunnel or cavern requires Iris.
 
@@ -248,7 +252,7 @@ A biome used by an enabled dimension `carving` band does not also need to appear
 
 Aquifers and deep lava are two independent mechanisms. Neither changes cave geometry.
 
-Both packs disable standalone aquifers in dimension, region, and biome cave profiles. Cave pools on the cave floors, and the rivers, ponds and lakes above the caves, are water in Overworld and lava in Underworld. Deep lava retains its separate controls.
+Dimension and region profiles disable standalone aquifers. Individual caves can enable their own aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. Deep lava retains its separate controls.
 
 **Deep lava** fills profile-carved space at or below `caveLavaHeight`, measured above the build floor (default `8`). Set the profile's `allowLava` to false to keep those caves dry. This setting does not prevent other features, such as structure boring, from creating lava-filled openings below that height.
 
@@ -265,6 +269,8 @@ With `hydrology.deformation.caveMask` on (the default), caves stay at least two 
 `caveMask` covers only the surface water: rivers, ponds, lakes and sea inlets. Grottos keep two blocks of solid rock around their own water whatever `caveMask` says, and caves above the water can open into them. With `caveMask: false`, or with hydrology disabled, caves carve as if that water were not there. The cave pools below ignore `caveMask`. See [36 - Hydrology](/iris/36-rivers).
 
 ## Cave pools
+
+To let streams cut into ordinary caves, set `streamChance` under [hydrology.underground.cavePools](/iris/36-rivers#undergroundcavepools). The stream starts in a shallow basin, follows the existing cave floor and can spill over a drop. Set `inletChance` to let a surface channel or pond feed an opening below its bed. Both options default to zero.
 
 With `hydrology.underground.cavePools.enabled` on (the default, with hydrology enabled, `carvingEnabled` on and `CARVED` not disabled), the low points of carved caves collect standing water. Pools form after the caves of a chunk and its neighbors are carved:
 
@@ -401,6 +407,12 @@ A placement using `ObjectPlaceMode.CEILING_HANG` is forced to the `CEILING` anch
 
 Snippet key: `dimension-carving-entry`. These override the cave biome inside an absolute world-Y band, independent of what the surface biome above is. If the selected biome has an enabled `caveProfile`, that profile also shapes caves within the band, in addition to the surrounding profiles.
 
+Set `carvingCeilingVariation` on the dimension to let the highest carving band rise and fall. Both built-in packs use 26 blocks around Y −175. The upper boundary can reach Y −149 or dip to Y −201. Smaller three-dimensional patches mix the adjoining biomes along that boundary. The lower edge stays at Y −250.
+
+Set `varyCaveWalls` to `true` on the dimension to let neighbouring child profiles meet gradually. Within three blocks of a boundary, seeded 3D noise moves the wall in and out at different heights. This also affects regional noise transitions and named shapes that end at a biome boundary. A shape shared by both biomes continues across the boundary at full strength. The setting defaults to `false`. Both built-in dimensions enable it.
+
+Give the designs enough headroom for the peaks. In the built-in packs the six deep shapes use `depth.max` of −149. The noise profiles use `verticalRange.max` of 107 measured from the world bottom at −256. An earlier cutoff on a design limits it even if the biome extends higher.
+
 Cave biomes excluded on the running Minecraft version do not generate or enable their associated native structures. Other cave biomes remain available.
 
 | Field | Type | Default | What it does |
@@ -416,6 +428,8 @@ Cave biomes excluded on the running Minecraft version do not generate or enable 
 
 ```json
 {
+  "carvingCeilingVariation": 26,
+  "varyCaveWalls": true,
   "carving": [
     {
       "id": "global-deepdark-band",

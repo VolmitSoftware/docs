@@ -2,7 +2,7 @@
 title: "Lantern Grotto - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/lantern-grotto"
 published: true
-date: 2026-12-21T00:52:24.458Z
+date: 2026-12-21T05:13:56.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -30,7 +30,7 @@ The feature ID is `lantern-grottos`. Room frequency comes from its placement pro
 | Placement probability | `0.22` |
 | Vault height | `19 blocks` |
 | Radius | `21 blocks` |
-| Continuous pillar spacing | `0` |
+| Continuous pillar spacing | `16` |
 | Roof and floor formation fraction | `0.23` |
 | Shape variation (`shapeWarp`) | `0.95` |
 
@@ -74,8 +74,8 @@ Underworld uses the `subterrain/lantern-grotto` CAVE spawner for striders and en
 On Bukkit-family servers:
 
 ```none
-/iris find subterrain lantern-grottos radius=8192 teleport=false
-/iris find underground-biome carving/lantern-grotto radius=8192 teleport=false
+/iris goto cave lantern-grottos radius=8192 teleport=false
+/iris goto cave lantern-grotto radius=8192 teleport=false
 /iris what biome
 ```
 

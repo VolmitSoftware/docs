@@ -2,7 +2,7 @@
 title: "Pregeneration"
 description: "Iris documentation: Pregeneration"
 published: true
-date: 2026-12-21T00:48:10.950Z
+date: 2026-12-21T19:36:41.417Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -44,6 +44,8 @@ The command root also accepts `/iris pregenerate`.
 Status reports the world, completed and total chunks, progress, generation rate, elapsed time, estimated time remaining, and pause state. Failed chunks are reported separately when present. Check the final console summary for the completed and failed counts.
 
 On the server desktop, `gui=true` selects **Generation → Pregeneration** in the target world's Studio window. To see a running job at any time, including one started with `gui=false`, run `/iris std ui` in the same Iris world and press `F9`. The graphical display and `gui.useServerLaunchedGuis` must be available. Worlds generated without Iris have a standalone progress window.
+
+Leave **Blocks** on to see the top non-air blocks of chunks generated while the map is active. The overview shows average surface colors. Zoom in to see individual blocks and their [Studio textures](/iris/10-studio-vscode-schemas) in recently generated chunks. Existing chunks and chunks without a captured surface keep their progress colors. Turn **Blocks** off to read the status colors across the whole map.
 
 The progress page shows chunk coverage beside the job statistics. It includes generated and already-present chunks as the job reaches them, including starting-area chunks processed while the window opens. Hover over the map to read chunk coordinates. The sidebar shows the current generation rate, estimated time remaining, longer-term rates, elapsed time, and memory use. Failure details appear at the top of the sidebar and can be selected and copied.
 

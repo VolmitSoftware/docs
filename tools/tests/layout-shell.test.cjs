@@ -58,8 +58,19 @@ async function boot(pathname, body, title = 'Page', caption = 'Caption', options
   });
   const { window } = dom;
   window.IntersectionObserver = class { observe() {} unobserve() {} disconnect() {} };
-  window.requestAnimationFrame = (callback) => window.setTimeout(callback, 0);
-  window.cancelAnimationFrame = (id) => window.clearTimeout(id);
+  const frames = new Set();
+  window.requestAnimationFrame = (callback) => {
+    const id = window.setTimeout(() => {
+      frames.delete(id);
+      callback();
+    }, 0);
+    frames.add(id);
+    return id;
+  };
+  window.cancelAnimationFrame = (id) => {
+    frames.delete(id);
+    window.clearTimeout(id);
+  };
   let observerCalls = 0;
   const observers = [];
   if (options.liveObserver) {
@@ -112,6 +123,10 @@ async function boot(pathname, body, title = 'Page', caption = 'Caption', options
   };
   window.eval(source);
   await new Promise((resolve) => setTimeout(resolve, 30));
+  const deadline = Date.now() + 2000;
+  while (frames.size > 0 && Date.now() < deadline) {
+    await new Promise((resolve) => setTimeout(resolve, 0));
+  }
   return {
     window,
     calls,

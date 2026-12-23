@@ -5,7 +5,15 @@ const { test } = require('node:test');
 const { JSDOM } = require('jsdom');
 
 const source = fs.readFileSync(path.join(__dirname, '../../theme/minimal-brutalism.js'), 'utf8');
-const settle = () => new Promise((resolve) => setTimeout(resolve, 30));
+const frames = new Set();
+
+async function settle() {
+  await new Promise((resolve) => setTimeout(resolve, 30));
+  const deadline = Date.now() + 2000;
+  while (frames.size > 0 && Date.now() < deadline) {
+    await new Promise((resolve) => setTimeout(resolve, 0));
+  }
+}
 
 async function boot(body, pathname = '/login', beforeMount) {
   const dom = new JSDOM(`<div id="root"><div class="v-application">${body}</div></div>`, {
@@ -13,8 +21,19 @@ async function boot(body, pathname = '/login', beforeMount) {
   });
   const { window } = dom;
   window.IntersectionObserver = class { observe() {} unobserve() {} disconnect() {} };
-  window.requestAnimationFrame = (callback) => window.setTimeout(callback, 0);
-  window.cancelAnimationFrame = (id) => window.clearTimeout(id);
+  frames.clear();
+  window.requestAnimationFrame = (callback) => {
+    const id = window.setTimeout(() => {
+      frames.delete(id);
+      callback();
+    }, 0);
+    frames.add(id);
+    return id;
+  };
+  window.cancelAnimationFrame = (id) => {
+    frames.delete(id);
+    window.clearTimeout(id);
+  };
   window.fetch = async () => ({ ok: true, json: async () => [{
     name: 'Iris', path: 'iris', href: '/iris', description: 'World generation',
     sections: [{ title: 'Reference', groups: [{ title: '', links: [{ title: 'Page', href: '/iris/page' }] }] }]

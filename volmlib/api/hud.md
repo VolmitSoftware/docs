@@ -2,7 +2,7 @@
 title: "Shared action bars, titles, and sidebars"
 description: "Coordinate player overlays between participating Volmit plugins"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-12-20T00:00:00.000Z
 tags: "volmlib, api, bukkit, hud, folia"
 editor: markdown
 dateCreated: 2026-09-10T20:57:00.000Z
@@ -36,6 +36,14 @@ Create a `HudTitleService(plugin)` and call `open(player, purpose, priority, ttl
 Use `dismiss()` when a replacement notice, setting change, or lifecycle event should remove an unfinished title. A superseded or expired claim cannot dismiss the winning title of another participating plugin. Keep claim identities in delayed cleanup callbacks so an older timeout cannot affect a newer title.
 
 Metadata coordination covers participating HUD producers. Titles sent directly by unrelated plugins without this protocol are outside its ownership tracking. Scheduling and cancellation of feature callbacks remain the consuming plugin's responsibility.
+
+## Sidebar ownership
+
+Check `Board.ownsScoreboardAssignment()` before each scheduled refresh. The Bukkit renderer
+expects the scoreboard it assigned to the player. When the board switches to packets to hide
+score numbers or render MiniMessage, it restores the player's original scoreboard and checks
+against that assignment. If another plugin assigns a different scoreboard, stop refreshing and
+call `Board.remove()` to clean up the sidebar while preserving the replacement.
 
 ## Sidebar row identities
 

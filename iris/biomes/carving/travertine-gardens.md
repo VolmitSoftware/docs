@@ -2,13 +2,23 @@
 title: "Travertine Gardens - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/travertine-gardens"
 published: true
-date: 2026-12-21T00:52:24.458Z
+date: 2026-12-21T05:18:52.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
 ---
 
 `carving/travertine-gardens` is selected through dimension `subterrainFeatures` in both built-in packs. Seven shallow mineral basins descend through a winding gallery with uneven roofs and curved retaining edges. Mossy banks, dripleaves, mushrooms and calcite growth surround the pools beneath hanging roots and vines.
+
+## Travertine Columns
+
+Use `/iris goto cave travertine-columns` to visit a second form of this biome. Flared mineral pillars spaced about 11 blocks apart surround a shallow pool. This cenote has a radius of 27 blocks and a vault height of 25. It forms between Y −118 and −40 with water in Overworld and lava in Underworld. The central path stays open.
+
+## Rimstone Cascade
+
+Seven separately sealed bowls descend beside a raised bank. Each curved rim divides two fluid levels.
+
+Use `/iris goto cave travertine-gardens` on Bukkit. The [gallery](/iris/15b-subterrain-features#design-a-gallery) uses `RIMSTONE` within world Y `-154..-30`. The structural block is `minecraft:calcite` in Overworld and `minecraft:quartz_block` in Underworld.
 
 ## Named caves
 
@@ -22,7 +32,7 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/stone/terraced-gardens` | 6–8 × 4 | 38 × 14 | Continuous, spacing 18 |
+| `shapes/stone/terraced-gardens` | 6–8 × 4 | 38 × 14 | Continuous, thickness 5, spacing 18 |
 
 ## Procedural objects
 
@@ -34,20 +44,18 @@ Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to
 
 The dimension’s `subterrainFeatures` entry places and shapes this room. The biome supplies its materials and decorations.
 
-The feature ID is `travertine-gardens`. Room frequency comes from its placement probability and spacing; biome rarity does not control these rooms. Both packs use the same room geometry and absolute Y band.
+The cascade uses the feature ID `travertine-gardens`. Room frequency comes from its placement probability and spacing; biome rarity does not control these rooms. Both packs use the same room geometry and absolute Y band.
 
 | Setting | Both packs |
 |---|---|
-| Geometry | `TRAVERTINE_TERRACES` |
-| Absolute world Y band | `-150..-52` |
-| Placement spacing | `1152 blocks` |
-| Placement probability | `0.2` |
-| Vault height | `24 blocks` |
-| Radius | `17 blocks` |
-| Continuous pillar spacing | `0` |
-| Roof and floor formation fraction | `0.07` |
-| Shape variation (`shapeWarp`) | `0.78` |
-| Passage length | `122 blocks` |
+| Geometry | `GALLERY` |
+| Absolute world Y band | `-154..-30` |
+| Placement spacing | `712 blocks` |
+| Placement probability | `0.68` |
+| Vault height | `32 blocks` |
+| Radius | `21 blocks` |
+| Shape variation (`shapeWarp`) | `0.86` |
+| Passage length | `128 blocks` |
 | Basin count | `7` |
 
 | Treatment | Overworld | Underworld |
@@ -91,9 +99,9 @@ Underworld uses the `carving/travertine-gardens` CAVE spawner for striders in la
 On Bukkit-family servers:
 
 ```none
-/iris goto biome biome=carving/travertine-gardens
-/iris find subterrain travertine-gardens radius=8192 teleport=false
-/iris find underground-biome carving/travertine-gardens radius=8192 teleport=false
+/iris goto cave travertine-gardens
+/iris goto cave travertine-gardens radius=8192 teleport=false
+/iris goto cave travertine-gardens radius=8192 teleport=false
 /iris what biome
 ```
 

@@ -2,7 +2,7 @@
 title: "Image Map Configuration & Coordinates"
 description: "Complete Iris image-map, binding, coordinate, sampling, and world-boundary reference"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-21T19:51:10.290Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-24T00:00:00.000Z
@@ -147,6 +147,28 @@ Each mask reference has these fields:
 | `falloff` | double 0..1 | `0` | Soft transition above the reference threshold |
 
 A dimension may declare multiple `MASK` and `CUSTOM` bindings, but at most one binding for each built-in generation application: `TERRAIN_HEIGHT`, `BIOME`, `REGION`, and `SURFACE_BLOCK`. A `MASK` binding cannot contain additional mask references.
+
+## Landmark fields
+
+The host dimension's optional `landmarks` array groups [local maps and objects](/iris/37-image-maps#place-a-coastal-landmark). Each group can place one variant per grid cell. Use an empty list for fixed maps only. Upper dimensions and separate stack layers use fixed bindings.
+
+| Group field | Default | Meaning |
+|---|---|---|
+| `id` | Required | Unique, stable name. Changing it changes the candidate locations. |
+| `spacing` | `32` | Grid cell width in chunks, 1 to 4,096. |
+| `radius` | `32` | Square half-width in blocks, including both edges. Use 1 through eight times `spacing`. The whole object must fit. |
+| `attempts` | `4` | Number of candidate origins to try per cell, 1 to 64. Origins lie on chunk corners. |
+| `rotations` | `[]` | Allowed clockwise quarter turns. An empty list allows all four. |
+| `probes` | `[]` | All probes must pass. With no probes, any terrain qualifies. |
+| `variants` | Required | One or more choices, each with `weight` from 1 to 1,000 (default 1), `imageMaps` and optional `objects`. |
+
+Each probe uses local block offsets `x` and `z`, both zero by default, inside the footprint. Set inclusive limits with `minY` and `maxY` for absolute ground elevation, `minDepth` and `maxDepth` for blocks below the dimension water line, and `minSlope` and `maxSlope` for vertical rise per horizontal block. Depth uses sea level before river and pond shaping. Use `biomes` for an allowed list of underlying biome keys. Omit a constraint to accept any value. Set `targetY` on one or more probes to prefer the smallest sum of absolute elevation differences.
+
+Iris checks the terrain with fixed maps applied and all landmarks excluded. The seed and group ID determine the candidate sites, variant and priority when footprints intersect. A site must outrank all overlapping candidates, including candidates across cell boundaries. Changing the seed can move or omit the landmark.
+
+Each variant has its own binding keys and masks. Include at least one terrain height, biome, region or surface block binding. Image origins use local X/Z. A height mask blends into the underlying height, and a categorical mask selects the landmark at a weight of 0.5 or greater. A map using `ERROR` must cover the entire footprint including its sampling kernel.
+
+Attached objects use [static object fields](/iris/19-objects). Their `position.x` and `position.z` are offsets from the group origin. Their `position.y` is absolute world Y. Rotation turns both the offsets and the objects. Fixed dimension objects take precedence where blocks coincide. Vanilla datapack exports omit image maps and landmarks.
 
 ## Axes and anchor
 

@@ -2,7 +2,7 @@
 title: "Vanilla Passthrough"
 description: "Iris documentation: Vanilla Passthrough"
 published: true
-date: 2026-12-20T22:57:32.376Z
+date: 2026-12-21T05:13:56.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-20T00:00:00.000Z
@@ -39,7 +39,7 @@ Vanilla and mod worldgen run only where Iris runs them.
 | Entity drops | Vanilla until an Iris entity `loot` is set | Entity loot **replaces** vanilla drops |
 | Block drops | Vanilla plus any `blockDrops` | `replaceVanillaDrops: true` suppresses vanilla |
 
-The bundled overworld leaves `importedFeatures` off, keeps native structures on with terrain `adjustments`, and replaces only ancient cities. It reimplements ores as Iris `deposits` and caves as [named noise profiles and shapes](/iris/15-caves-carving).
+The bundled Overworld selects `LAKES`, `LOCAL_MODIFICATIONS` and `UNDERGROUND_DECORATION`. Its feature filters leave ordinary amethyst geodes, rare surface lava lakes and the vanilla ice cave features for large icicles, clusters, crystals and crevasses. Minecraft attempts a surface lava lake in one out of 200 eligible chunks on average. The terrain must also support the lake. Mods and datapacks can supply other features in these steps. Overworld keeps native structures on with terrain `adjustments` and replaces only ancient cities. It reimplements ores as Iris `deposits` and caves as [named noise profiles and shapes](/iris/15-caves-carving).
 
 ## Task 1: Import selected vanilla features
 
@@ -107,7 +107,7 @@ An Iris biome matches through the registry biome that supplies its features and 
 
 A cold `derivative` tints grass and can freeze water but does **not** stamp snow layers. Snow layers need Iris decorators, object `snow`, or this task with `TOP_LAYER_MODIFICATION`. Iris `postProcessing` only paints slabs and walls from biome palettes.
 
-The bundled overworld does not enable this. It places ores with `deposits` using `shape: VANILLA_ELLIPSOID`. Deposit `minHeight` / `maxHeight` are engine-local Y (`worldY - dimensionHeight.min`), `depositVariants` bands are absolute world Y, and `biomeScope` defaults to `CAVE`. Palette `weight` is ignored on deposits; duplicate the block entry instead.
+The height warning for vanilla ores applies only when `UNDERGROUND_ORES` is active. The bundled Overworld excludes this step. It places ores with `deposits` using `shape: VANILLA_ELLIPSOID`. Deposit `minHeight` / `maxHeight` are engine-local Y (`worldY - dimensionHeight.min`), `depositVariants` bands are absolute world Y, and `biomeScope` defaults to `CAVE`. Palette `weight` is ignored on deposits; duplicate the block entry instead.
 
 ## Task 2: Control mob spawning
 

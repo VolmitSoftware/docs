@@ -2,7 +2,7 @@
 title: "Regions"
 description: "Iris documentation: Regions"
 published: true
-date: 2026-12-21T00:55:00.404Z
+date: 2026-12-21T19:59:31.918Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -34,7 +34,15 @@ To give a biome a different share in each pool, edit the corresponding lists in 
 }
 ```
 
-With these biome files installed, `plains` gets a quarter of the land range and two thirds of the shore range. The cave pool gives `moss` four fifths of its range. This does not change where caves carve. Each list can still select a [child variant](/iris/13-biomes#children) where applicable.
+In this example, Iris targets a quarter of land picks and two thirds of shore picks for `plains`. The cave list gives `moss` four fifths of cave picks. Changing these weights leaves cave carving alone.
+
+### Biome shares
+
+Iris automatically samples each region’s land, sea, shore and cave selection noise. It uses the distribution of those samples to divide the list by inverse rarity or weight. With seven equally rare biomes and a `SIMPLEX` style, each entry targets about one seventh of the picks over a large area, including the first and last entries. Vanilla datapack exports target the same shares.
+
+Local results vary. A flat field always picks one entry, and a field with few distinct values can leave entries out. [Child biomes](/iris/13-biomes#children) and image maps can replace the initial pick. Use the Studio biome chart to see what the current view samples.
+
+Existing chunks stay as generated. After upgrading, biome borders in new chunks can shift where they meet explored terrain.
 
 ### The shore band
 

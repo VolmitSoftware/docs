@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Iris documentation: Commands & Permissions"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-21T20:56:23.684Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -219,10 +219,7 @@ Both hash commands use `center-x` and `center-z` in chunk coordinates. `gen-hash
 | Command | Params | Description |
 |---------|--------|-------------|
 | `biome` | **Bukkit:** `<biome> [teleport=true]`. **Modded:** `<key>` | Find a surface biome. Bukkit also accepts exact underground keys for existing commands |
-| `cave` | **Bukkit** `<design> [teleport=true]` | Find an opening carved by a named tunnel, chamber or noise profile |
-| `cave-biome` | **Bukkit** `<biome> [teleport=true]` | Search underground for a cave biome or one of its children |
-| `subterrain` | **Bukkit:** `<feature-id or family> [radius=8192] [teleport=true]` | Find an occupied authored underground feature by definition ID or `tectonic_fault`, `cenote`, `lava_tube`, `travertine_terraces` |
-| `underground-biome` | **Bukkit:** `<biome> [radius=8192] [teleport=true]` | Find an occupied authored underground feature with this biome |
+| `cave` | **Bukkit** `<name> [teleport=true] [type=auto] [radius=32768]` | Find an underground biome, feature, family or named design |
 | `region` | **Bukkit:** `<region> [teleport=true]`. **Modded:** `<key>` | Find an Iris region |
 | `object` | **Bukkit:** `<object> [teleport=true]`. **Modded:** `<key>` | Find an object placement (Bukkit may teleport to the object studio first) |
 | `river` | **Bukkit:** `type=<type> [teleport=true]`. **Modded:** `<type>` | Find water. `type` is `stream`, `river`, `major_river`, `cascade`, `waterfall`, `mouth`, `pond`, `lake`, `dam`, `sea_inlet`, `grotto` or `cave_pool`; `cave_pool` searches generated chunks only. Modded always teleports. See [36c - Water Inspection](/iris/36c-river-inspection) |
@@ -230,15 +227,21 @@ Both hash commands use `center-x` and `center-z` in chunk coordinates. `gen-hash
 | `poi` | **Bukkit:** `<type> [teleport=true]`. **Modded:** `<type>` | Find a supported point of interest |
 | `unregistered` | — | Print structures excluded from goto completion, and the rejection reasons, to console |
 
-On Bukkit, use `/iris goto biome ice-spikes` for the surface, `/iris goto cave blue-ice` for the shape beneath it and `/iris goto cave-biome ice-caves` for the underground biome. Short keys work when unique. Use the full path from tab completion if two names match. Add `teleport=false` to print coordinates. Cave teleports check for two air blocks above a safe solid floor. The design search samples the active pack and can skip closer caves.
-
-Bukkit biome suggestions follow surface regions, children, image maps and active hydrology shores. Use `cave-biome` for underground suggestions.
-
 `find river` searches 7,168 blocks around the player, merging the water recorded in generated chunks with the water planned for ungenerated terrain for every type but `cave_pool`, which is found in generated chunks only. Each player has one search at a time, and a new one replaces the running one. A search stops after 30 seconds and reports the nearest water found by then without teleporting. A type the dimension cannot form is answered at once with the setting that turns it off ([36c - Water Inspection](/iris/36c-river-inspection)). An unknown type is rejected with the accepted keys, and a planning failure is reported as an error rather than "not found". On Bukkit, a water teleport stays tied to the world where the search started; changing worlds cancels it. Destination chunks load asynchronously, and the success message appears only after the teleport succeeds. A rejected or failed teleport reports failure.
 
 ---
 
-`subterrain` and `underground-biome` return X, absolute Y and Z for an occupied point. Radius accepts 0..32768 blocks. Their searches do not generate chunks or mantle data; teleporting can load the destination afterward. They honor retained definitions in generated chunks. `underground-biome` searches authored feature volumes, not ordinary noise caves. Biome completion includes enabled `subterrainFeatures` references. See [Authored Subterrain Features](/iris/15b-subterrain-features).
+On Bukkit, use `/iris goto biome ice-spikes` for the surface and `/iris goto cave ice-caves` underground. Press Tab after `cave` for the active pack’s names. A short name can match a biome and a feature. Iris searches those sources together and uses the first usable result. A named shape or noise profile with the same name is available by its full path or with `type=design`.
+
+| Command | Search |
+|---|---|
+| `/iris goto cave sulfur` | Sulfur caves and authored chambers using that biome |
+| `/iris goto cave ice-caves-hollows type=biome` | The cave environment identified by the biome key |
+| `/iris goto cave stone-river type=feature` | A particular feature ID. A family such as `gallery` also works |
+| `/iris goto cave ice-caves type=design` | The named design. Use a full path such as `shapes/frozen/ice-caves` if the short name is ambiguous |
+| `/iris goto cave forest-of-ice radius=8192 teleport=false` | Print coordinates within the requested search range |
+
+Radius accepts 0 to 32768 blocks. Feature searches measure distance to the room anchor in three dimensions. Biome and design searches use horizontal distance. Design searches sample the active pack and can skip closer caves. Feature searches honor retained room definitions. A teleport checks for two air blocks above a safe floor and can load the destination chunk. Starting another cave search replaces your previous search. See [Authored Subterrain Features](/iris/15b-subterrain-features).
 
 ## What: `/iris what`
 
@@ -328,6 +331,7 @@ See [07 - Pregeneration](/iris/07-pregeneration).
 | `package` | `pkg` | **Modded** | `[pack]` | Zip and package a pack. On Bukkit this node lives under `/iris pack pkg` instead |
 | `version` | | Both | **Bukkit:** `[dimension=default]`. **Modded:** `[pack]` | Pack version |
 | `regions` | | Both | **Bukkit:** `[radius=500]`, player origin. **Modded:** `[radius]`, default 500 | Sample the active generator at chunk centers in a square twice the radius on each side. This includes unexplored terrain and ignores saved chunk counts. Weighted lists report weight, noise band and sampled percentage |
+| `editor` | | **Bukkit** | `[pack=overworld] [stop=false] [apply=false] [pregen=false] [launch=manual]` | Pair one installed authoring pack with the [standalone editor](/iris/10-studio-vscode-schemas#pair-a-local-server). Use the local console or a player with `iris.all`. `pregen=true` allows pausing and cancelling pregeneration. The local console can grant `apply=true` for reviewed changes and request `launch=web` or `launch=desktop` on the host. The default `manual` leaves the editor closed. `stop=true` closes the link |
 | `ui` | `map`, `render` | Both | Bukkit uses the current Iris world or `world=<name>`. Modded uses the current dimension. | Open or focus the desktop Studio window for this world |
 | `vscode` | `vsc` | Both | **Bukkit:** `[dimension=default]`. **Modded:** `[pack]` | Generate and open the code workspace |
 | `update` | | Both | same pack argument as `vscode` | Regenerate the workspace only |

@@ -2,7 +2,7 @@
 title: "Workspace builds"
 description: "Parallel plugin builds, test workers, local dependencies, and build logs"
 published: true
-date: 2026-12-01T00:00:00.000Z
+date: 2026-12-21T07:28:57.000Z
 tags: "volmlib, development, builds, testing"
 editor: markdown
 dateCreated: 2026-09-03T03:00:00.000Z
@@ -73,9 +73,11 @@ Local composite builds substitute `volmlib-localization` with `:localization`, `
 
 Run `./gradlew packedJar` from a plugin project to write its selected jar to `build/libs/` under the artifact's normal file name. React's project root is `React/React/`. BileTools and Gloss produce one selected jar for both their server and Velocity editions, and Wormholes produces one for its server, Velocity, and BungeeCord editions.
 
-Each build compares the complete ordinary package with its XZ package and writes only the smaller candidate to `build/libs/`. The ordinary candidate is built in `build/tmp/packaging/<artifact>/`. Selection is automatic and needs no flag. Iris includes the native adapters in both candidates, so either selected format remains portable.
+VolmLib compares the complete ordinary jar with its XZ package and writes the smaller file to `build/libs/`. The ordinary candidate is built in `build/tmp/packaging/<artifact>/`. Iris includes the native adapters in both formats.
 
-The XZ package keeps plugin descriptors, licences, slimjar data, the startup classes and the packed-runtime loader in the outer jar. Every other class and resource ships once, in the compact payload `META-INF/volmit/runtime.xz`. On first start the loader rebuilds the runtime jar from the payload and the outer jar into the plugin's writable `cache/runtime/` directory and checks its SHA-256; later starts reuse the verified cache. Build tools that need the runtime contents read them with `PackedJar.readRuntime`. The ordinary format loads directly without a cache. Required external libraries retain their normal download and cache behavior.
+Release compression also tries grouping similar Java bytecode and metadata before XZ compression. VolmLib uses this layout only when the complete jar is smaller and the extra decoder class fits `packedMaximumBootstrapClasses`. The build restores the selected XZ package and checks each entry against the input. Selection is automatic. Use the same `PackedJar.readRuntime` API for both XZ layouts.
+
+The XZ package keeps plugin descriptors, licences, slimjar data, the startup classes and the packed-runtime loader in the outer jar. Every other class and resource ships once, in the compact payload `META-INF/volmit/runtime.xz`. On first start the loader rebuilds the runtime jar from the payload and the outer jar into the plugin's writable `cache/runtime/` directory and checks its SHA-256; later starts reuse the verified cache. The ordinary format loads directly without a cache. Required external libraries retain their normal download and cache behavior.
 
 `assemble` and `build` also produce the selected artifact in `build/libs/`. Multiplexor captures the exact final path declared by the project and exports only artifacts with the `runtime` role. BileTools and Gloss use the same combined jar on their supported servers and Velocity. Mod jars identify their loader and Minecraft target. Maven and API artifacts remain ordinary jars for compile-time use. Test fixtures and mod jars are not packed. Install only one artifact for each plugin.
 

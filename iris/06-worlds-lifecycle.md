@@ -2,7 +2,7 @@
 title: "Worlds & Lifecycle"
 description: "Iris documentation: Worlds & Lifecycle"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-21T20:00:54.582Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -41,7 +41,7 @@ You can preview a pack before creating a permanent world:
 /iris studio close
 ```
 
-Studio worlds are temporary. Keep your edits in the pack folder. See [Studio & VSCode Schemas](/iris/10-studio-vscode-schemas).
+Studio worlds are temporary. On Paper 26.4, opening a Studio world uses a temporary generator entry in memory. Leave `config/paper-global.yml` unchanged for Studio and keep your edits in the pack folder. See [Studio & VSCode Schemas](/iris/10-studio-vscode-schemas).
 
 ### Fabric, Forge, and NeoForge
 

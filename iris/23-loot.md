@@ -109,7 +109,7 @@ Folder: `loot/`.
 
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|
-| `type` | string | `""` | Required. A plain material name (`diamond`, `DIAMOND_SWORD`). Namespaced values are reserved for items from other plugins or mods, resolved through the external-data service — `minecraft:` prefixes are not the pattern here |
+| `type` | string | `""` | Required. The item key, such as `minecraft:diamond_sword`. `diamond_sword` and `DIAMOND_SWORD` name the same item. Items from mods and other plugins need their namespace |
 | `slotTypes` | `InventorySlotType` | `STORAGE` | Which inventory slot family the entry targets. Generated containers only ever request `STORAGE`, so `FUEL`, `FURNACE`, `BLAST_FURNACE`, and `SMOKER` entries are inert in world generation |
 | `rarity` | int >= 1 | `1` | 1-in-N chance for this entry, multiplied by the table's rarity. Use it to make one entry rare inside an otherwise common table |
 | `minAmount` / `maxAmount` | int 1..64 | `1` / `1` | Inclusive stack-size range rolled per pick |
@@ -118,10 +118,10 @@ Folder: `loot/`.
 | `minDurability` / `maxDurability` | 0..1 | `0` / `1` | Fraction of durability *remaining*, rolled per pick. `0`/`1` gives anything from nearly broken to pristine. Set both to 1 for undamaged gear |
 | `customModel` | int | null | Custom model data, written into the item's model-data component as a float. For resource packs that key off model data |
 | `unbreakable` | boolean | `false` | Marks the item unbreakable |
-| `itemFlags` | string[] | `[]` | Bukkit `ItemFlag` names, for hiding enchantments or attributes in the tooltip. Unrecognised names are skipped silently |
+| `itemFlags` | string[] | `[]` | Bukkit `ItemFlag` names, for hiding enchantments or attributes in the tooltip. Case does not matter. An unknown name is skipped and logged once |
 | `enchantments` | `IrisEnchantment[]` | `[]` | Each has its own level range and application chance |
 | `attributes` | `IrisAttributeModifier[]` | `[]` | Attribute modifiers baked into the item. Their values and modifier identities follow the loot roll’s seeded randomness |
-| `dyeColor` | string | null | A `DyeColor` name, applied to items that are colourable |
+| `dyeColor` | string | null | The base colour of a shield, as a `DyeColor` name such as `LIGHT_BLUE`. Case does not matter. Other items ignore it, and an unknown colour is logged once |
 | `leatherColor` | string | null | `#RRGGBB`, applied to leather armour |
 | `customNbt` | object | null | Raw platform NBT merged into the item. Also carries the payload for namespaced third-party items |
 

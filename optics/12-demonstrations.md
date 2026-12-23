@@ -2,7 +2,7 @@
 title: "Optics Demonstrations"
 description: "Run the standalone Optics scene plugin and compare first-person renderer recordings"
 published: true
-date: 2026-10-29T19:18:51.000Z
+date: 2026-12-15T18:55:00.000Z
 tags: "optics, api, demos"
 editor: markdown
 dateCreated: 2026-10-11T16:20:00.000Z
@@ -18,7 +18,7 @@ Use Java 25 and Paper for Minecraft 26.2 or 26.3. Build the plugin from the Opti
 ./gradlew -p demo build
 ```
 
-Install `demo/build/libs/OpticsDemo-0.1.0.jar` in the server's `plugins` directory and restart the server. Join with a matching Minecraft client. For Crisp rendering, install the matching Wormholes Fabric client jar; the server needs only OpticsDemo. As an operator, run:
+Install `demo/build/libs/OpticsDemo-0.1.1.jar` in the server's `plugins` directory and restart the server. Join with a matching Minecraft client. For Crisp rendering, install the matching Wormholes Fabric client jar; the server needs only OpticsDemo. As an operator, run:
 
 ```text
 /opticsdemo list

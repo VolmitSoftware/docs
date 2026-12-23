@@ -2,7 +2,7 @@
 title: "Magnetic Hollows — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/magnetic-hollows"
 published: true
-date: 2026-12-21T00:52:24.458Z
+date: 2026-12-21T05:13:56.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -10,7 +10,13 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 `carving/magnetic-hollows` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
-The noise profiles in this family disable standalone cave aquifers. Cave pools and the surface water above the caves are water in Overworld and lava in Underworld. The profiles retain their separate deep-lava permission.
+The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
+
+## Compass Chamber
+
+Slanted mineral ridges point at a suspended knot. The central formation is obsidian in Overworld and shroomlight in Underworld.
+
+Use `/iris goto cave compass-chamber` on Bukkit. The [gallery](/iris/15b-subterrain-features#design-a-gallery) uses `COMPASS` within world Y `-154..-30`. Its secondary passages use `carving/magnetic-hollows-child`. The structural block is `minecraft:polished_basalt` in Overworld and `minecraft:obsidian` in Underworld.
 
 ## Named caves
 
@@ -25,19 +31,18 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/magnetic/lodestone-rings` | 4–6 × 5 | 31 × 17 | Continuous, spacing 17 |
-| `shapes/magnetic/iron-filings` | 3 × 4 | 17 × 14 | — |
+| `shapes/magnetic/lodestone-rings` | 4–6 × 5 | 31 × 17 | Continuous, thickness 6, spacing 17 |
+| `shapes/magnetic/iron-filings` | 4 × 8 | 17 × 14 | — |
 
 On Bukkit, use `/iris goto cave shapes/magnetic/lodestone-rings` to visit this shape. Add `teleport=false` to print coordinates.
 
 ## Selection role and weight
 
-Biome and region `rarity` values contribute relative weight as `1 / rarity`; slot fractions below show this key's entries in each region role list, not a whole-world probability.
+Both packs use the same [regional cave weights](/iris/12-regions). Each weight sets the width of a range in the regional noise selector. Noise values cluster near the middle, so the share of the range differs from the share of caves in a world.
 
-| Pack | Role and regional slots | Declared biome rarity | Relative biome weight |
-|------|-------------------------|-----------------------|-----------------------|
-| Overworld | `magnetics` (1/3 slots; region rarity 15, weight `1/15`) | `1` | `1/1` |
-| Underworld | `magnetics` (1/3 slots; region rarity 15, weight `1/15`) | `1` | `1/1` |
+| Region | Cave key | Weight | Total in region |
+|---|---|---:|---:|
+| `magnetics` | `carving/magnetic-hollows` | 123 | 344 |
 
 ## Terrain and generator
 
@@ -53,20 +58,20 @@ Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:blackstone`, `minecraft:crying_obsidian`, `minecraft:glowstone`, `minecraft:netherrack`, `minecraft:soul_soil`. Decorator blocks: `minecraft:crying_obsidian`, `minecraft:glowstone`. Object set: `underworld/basalt/clutter/rock1`, `underworld/basalt/clutter/rock2`, `underworld/basalt/clutter/rock3`, `underworld/basalt/clutter/rock4`, `underworld/basalt/clutter/boulder1`, `underworld/basalt/clutter/boulder2`, `underworld/basalt/clutter/boulder3`, `underworld/basalt/clutter/boulder4`, and 8 more.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:blackstone`, `minecraft:crying_obsidian`, `minecraft:glowstone`, `minecraft:netherrack`, `minecraft:soul_soil`. Decorator blocks: `minecraft:crying_obsidian`, `minecraft:glowstone`. Object set: `underworld/basalt/clutter/rock1`, `underworld/basalt/clutter/rock2`, `underworld/basalt/clutter/rock3`, `underworld/basalt/clutter/boulder1`, `underworld/basalt/clutter/boulder2`, `underworld/basalt/clutter/boulder3`, `underworld/basalt/clutter/boulder4`, and 8 more.
 
 ## Child and floating variants
 
-`carving/magnetic-hollows-child` is selected through its parent. Its Overworld walls use `smooth_basalt`, `andesite`, `tuff`, `iron_ore`. Underworld walls use `basalt`, `blackstone`, `smooth_basalt`, `gilded_blackstone`. Both use `procedural/formations/carving/flux-mineral-fissure`.
+`carving/magnetic-hollows-child` is selected through its parent. Its Overworld walls use `smooth_basalt`, `andesite`, `tuff`, `deepslate`. Underworld walls use `basalt`, `blackstone`, `smooth_basalt`. Both use `procedural/formations/carving/flux-mineral-fissure`.
 
 ## Inspect it in game
 
 Run these from a world generated by the relevant pack:
 
 ```none
-/iris goto cave-biome carving/magnetic-hollows
+/iris goto cave magnetic-hollows
 /iris what biome
 /iris edit biome carving/magnetic-hollows
 ```
 
-On Bukkit, `goto cave-biome` looks for a safe floor inside the cave. Use `/iris what biome` to confirm the biome at your feet.
+On Bukkit, `goto cave` looks for a safe floor inside the cave. Use `/iris what biome` to confirm the biome at your feet.

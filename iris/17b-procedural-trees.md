@@ -2,7 +2,7 @@
 title: "Procedural Trees"
 description: "Iris documentation: Procedural Trees"
 published: true
-date: 2026-12-20T21:00:00.000Z
+date: 2026-12-21T07:25:01.030Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -123,7 +123,7 @@ Surface placement anchors the trunk base to the selected terrain height. Roots k
 
 Use `rootDepth: 2` and `rootFlare: 1.5` for compact buttress roots, or choose `TAPROOT` for a narrow spindle base. Larger flares suit swamp trees and broad trunks. Surface trees use these bounded root extensions with stilt placement modes, while the selected mode still determines the tree's anchor height. Explicit-height placement, cave placement, `PAINT`, and `FLOATING` retain their own anchoring rules.
 
-`groundWhitelist`, `groundBlacklist` and `groundFilterFootprint` limit which terrain block the trunk may stand on, or with `groundFilterFootprint: true` the blocks under the whole tree. They are listed with the shared placement fields on [17 - Procedural Objects](/iris/17-procedural-objects#shared-placement-fields) and described under [Ground filter](/iris/20-object-placement#ground-filter).
+`groundWhitelist`, `groundBlacklist` and `groundFilterFootprint` limit which terrain block the trunk may stand on, or with `groundFilterFootprint: true` the blocks under the whole tree. They are listed with the shared placement fields on [17 - Procedural Objects](/iris/17-procedural-objects#shared-inline-placement-fields) and described under [Ground filter](/iris/20-object-placement#ground-filter).
 
 ## Canopy (`IrisTreeCanopy`)
 

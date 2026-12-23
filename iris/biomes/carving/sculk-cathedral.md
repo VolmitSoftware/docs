@@ -2,7 +2,7 @@
 title: "Sculk Cathedral - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sculk-cathedral"
 published: true
-date: 2026-12-21T00:52:24.458Z
+date: 2026-12-21T04:15:19.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -74,8 +74,8 @@ Underworld uses the `carving/sculk-cathedral` CAVE pool for endermen and occasio
 On Bukkit-family servers:
 
 ```none
-/iris find subterrain sculk-cathedrals radius=8192 teleport=false
-/iris find underground-biome carving/sculk-cathedral radius=8192 teleport=false
+/iris goto cave sculk-cathedrals radius=8192 teleport=false
+/iris goto cave sculk-cathedral radius=8192 teleport=false
 /iris what biome
 ```
 
