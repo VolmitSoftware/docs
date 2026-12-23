@@ -266,7 +266,7 @@ Set `allowFluid: false` to disable generated cave aquifers. It does not remove n
 
 With `hydrology.deformation.caveMask` on (the default), caves stay at least two solid blocks below every river bed, pond floor and sea inlet bed, and the same ceiling applies to every column within two blocks of the water, so no cave opens sideways into a stream, pond or lake. The ore pass keeps a bed or floor it would otherwise clear, and the orphan sweep leaves solid pockets above that ceiling alone. Authored subterrain features and the `CENOTE`, `LAVA_TUBE` and other room families keep the same distance from the water. Cave floors and ceilings under a river or pond are decorated as normal.
 
-`caveMask` covers only the surface water: rivers, ponds, lakes and sea inlets. Grottos keep two blocks of solid rock around their own water whatever `caveMask` says, and caves above the water can open into them. With `caveMask: false`, or with hydrology disabled, caves carve as if that water were not there. The cave pools below ignore `caveMask`. See [36 - Hydrology](/iris/36-rivers).
+`caveMask` covers only the surface water: rivers, ponds, lakes and sea inlets. Grottos and sinking rivers keep solid rock beside and below their own water whatever `caveMask` says, and caves above the water can open into them. The [dry tunnels](/iris/36-rivers#dry-tunnels) that lead from them into the cave passages keep two blocks of rock under their floor, so a cave that crosses one leaves a bridge. With `caveMask: false`, or with hydrology disabled, caves carve as if that water were not there. The cave pools below ignore `caveMask`. See [36 - Hydrology](/iris/36-rivers).
 
 ## Cave pools
 

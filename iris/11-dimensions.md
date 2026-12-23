@@ -296,7 +296,7 @@ The feature biome owns only its air, water and lava volume. Solid rims, shelves,
 | `ponds` | Natural ponds in hollows, seeded cups and the chains of cups along streams, dams, freeboard, climate drawdown, shore shape, materials and plants |
 | `lakes` | The area range of hollows that become single-level lakes |
 | `deformation` | How far ground is raised to hold water, the bank slopes and noise, and the cave mask under water |
-| `underground` | Sea inlets that wind inland from low coasts at sea level, grottos that run into tall coasts as sea caves, and pools on the floors of carved caves |
+| `underground` | Sea inlets that wind inland from low coasts at sea level, grottos that run into tall coasts as sea caves, side rivers that sink into caves, and pools on the floors of carved caves |
 | `fluids` | Named fluid profiles that tiers, ponds, cave pools and policies fill with |
 | `prefetchRings`, `persist` | Planning windows prepared ahead of generation, and whether plans are saved with the world |
 

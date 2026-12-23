@@ -1,6 +1,6 @@
 ---
 title: "Water Inspection"
-description: "Find rivers, ponds, lakes, sea inlets, grottos and cave pools with /iris find river, view them in the Studio map, and validate hydrology settings"
+description: "Find rivers, ponds, lakes, sea inlets, grottos, sinking rivers and cave pools with /iris find river, view them in the Studio map, and validate hydrology settings"
 published: true
 date: 2026-12-21T00:48:10.950Z
 tags: "iris"
@@ -30,6 +30,7 @@ Use `/iris find river` to reach the water of an Iris world, the Studio map's **R
 | `dam` | A pond held up by a raised rim |
 | `sea_inlet` | A tidal arm of the sea winding inland from a low coast at sea level; a search lands over its water in the half toward the sea |
 | `grotto` | A sea cave running from the sea into coastal rock; a search lands at its mouth, at the edge of the water |
+| `sinking_river` | A side river that runs into a cave and drops underground; a search lands at the cave mouth |
 | `cave_pool` | A pool on the floor of a carved cave |
 
 A tier's `name` sets the type of its channels: `stream`, `river`, or `major` (also `major_river`). A tier with any other name takes the type of its rank by `minCatchment`: the lowest tier is a stream, the highest a major river, and every tier between them a river. A one-tier dimension whose tier keeps the default name `stream` has streams only. Generated chunks keep the channel type they recorded when they generated: their water is found by that type even after the pack's tier names or tier count change, while chunks generated later record the type the current tiers give. A cascade, waterfall or mouth is also found by the type of the channel it belongs to, and a dammed pond is found as both `pond` and `dam`. The type is parsed without regard to case, and `-` or a space may stand in for `_`.
@@ -74,16 +75,17 @@ When the dimension cannot form the requested type, the command answers at once, 
 | `lake` | `hydrology.lakes.enabled` is `false` |
 | `sea_inlet` | `hydrology.underground.seaInlets.enabled` is `false` |
 | `grotto` | `hydrology.underground.grottos.enabled` is `false` |
+| `sinking_river` | `hydrology.underground.sinkingRivers.enabled` is `false` |
 | `cave_pool` | `hydrology.underground.cavePools.enabled` is `false` |
 
 ## Studio map
 
 Use shaded terrain to inspect the slope where a riverbank meets the surrounding ground. The map uses fractional bank heights for shading, so a smooth slope can span several columns at the same block height.
 
-The Studio map (`/iris studio ui`) has a **Rivers** view in the World group. Its legend lists what the map draws: waterfall, cascade, mouth, major river, river, stream, sea inlet, grotto, pond, lake, dam and cave pool, with the color used for each feature. Where several surface features share a pixel, the strongest one is drawn, in that order; cave pools are drawn beneath them.
+The Studio map (`/iris studio ui`) has a **Rivers** view in the World group. Its legend lists what the map draws: waterfall, cascade, mouth, major river, river, stream, sea inlet, grotto, sinking river, pond, lake, dam and cave pool, with the color used for each feature. Where several surface features share a pixel, the strongest one is drawn, in that order; cave pools are drawn beneath them.
 
 - At 2 blocks per pixel or closer, the map draws the planned water of each chunk, including the dam rings of dammed ponds and sea inlets. While chunk detail is preparing, cached water plans remain visible.
-- Between 2 and 16 blocks per pixel, the map draws the channel center lines, pond outlines, lake outlines, sea inlets and grottos from the plans that are already in memory. Dam rings are not drawn at these zooms.
+- Between 2 and 16 blocks per pixel, the map draws the channel center lines, pond outlines, lake outlines, sea inlets, grottos and sinking rivers from the plans that are already in memory. Dam rings are not drawn at these zooms.
 - Beyond 16 blocks per pixel the map draws no water.
 - Cave pools are drawn only where generated chunks recorded them, at every zoom that draws water. At 4 blocks per pixel or closer, pools that chunks record later are added to tiles already on screen. Beyond 4 blocks per pixel, they appear after **Refresh** (`R`) redraws the map.
 
@@ -107,7 +109,7 @@ For every dimension with `hydrology.enabled: true`, the validator works in two s
 
 First it checks the settings it can read without compiling them, and reports every failure of this kind at once as a blocking error:
 
-- a range (`tiers[].halfWidth`, `ponds.freeboard`, `ponds.seeded.radius`, `ponds.seeded.depth`, `ponds.seeded.channelSpacing`, `underground.seaInlets.length`, `mouthHalfWidth`, `headHalfWidth`, `depth`, `underground.grottos.radius`, `headroom`, `mouthWidth`, `length`, `underground.cavePools.freeboard`) that is not `[min, max]` of two finite numbers with `min` at or below `max`, that holds fractions where whole numbers are required, or that goes below its floor (`freeboard` not below `0`, the others above `0`);
+- a range (`tiers[].halfWidth`, `ponds.freeboard`, `ponds.seeded.radius`, `ponds.seeded.depth`, `ponds.seeded.channelSpacing`, `underground.seaInlets.length`, `mouthHalfWidth`, `headHalfWidth`, `depth`, `underground.grottos.radius`, `headroom`, `mouthWidth`, `length`, `underground.sinkingRivers.length`, `drop`, `radius`, `headroom`, `fallHeight`, `hallRadius`, `underground.cavePools.freeboard`) that is not `[min, max]` of two finite numbers with `min` at or below `max`, that holds fractions where whole numbers are required, or that goes below its floor (`freeboard` not below `0`, the others above `0`);
 - a tier `halfWidth` above `64`;
 - a `fluid` on a tier, on `ponds`, on `cavePools`, or on the `hydrologyPolicy` of the dimension, a region or a reachable biome that `hydrology.fluids` does not define;
 - a `hydrologyPolicy.fluid` that names a seam profile;
@@ -127,7 +129,8 @@ When those pass, it compiles the settings exactly as a starting world does. The 
 - a `materials` palette on a tier or on `ponds` whose `palette` list is missing, misspelled or empty, or a `shoreDepth` below `1`;
 - a duplicated fluid profile name, or a profile with an empty palette;
 - a `seam` that names no profile, a seam profile that names a seam of its own, or a seam profile used as the `fluid` of a tier, of `ponds`, of `cavePools` or of enabled `caveSprings`, or as `cavePools.deepFluid`;
-- sea inlet bounds (`spacing` below `1`, `mouthHalfWidth` outside `2..32` or below `headHalfWidth` max, `headHalfWidth` outside `1..8`, `depth` outside `2..16`, `maximumBankHeight` outside `2..128`, `taper` outside `0.5..4`, `widthVariation` outside `0..0.5`, `meanderWidth` outside `1..16`, `bankBand` outside `4..64`, a floor below the world bottom, a reach above 512 blocks), grotto bounds (`spacing` below `64`, `radius` outside `2..16`, `headroom` outside `3..32`, `mouthWidth` outside `3..24`, `length` max above `384`, `roughness` outside `0..1`) and, while cave pools are enabled, cave pool bounds (`radius` outside `1..15`, `maxDepth` below `1`, a `freeboard` max at or above `maxDepth`, a `maxArea` above `961`);
+- sea inlet bounds (`spacing` below `1`, `mouthHalfWidth` outside `2..32` or below `headHalfWidth` max, `headHalfWidth` outside `1..8`, `depth` outside `2..16`, `maximumBankHeight` outside `2..128`, `taper` outside `0.5..4`, `widthVariation` outside `0..0.5`, `meanderWidth` outside `1..16`, `bankBand` outside `4..64`, a floor below the world bottom, a reach above 512 blocks), grotto bounds (`spacing` below `64`, `radius` outside `2..16`, `headroom` outside `3..32`, `mouthWidth` outside `3..24`, `length` max above `384`, `roughness` outside `0..1`, `arms` outside `0..4`, `linkChance` outside `0..1`), sinking river bounds (`length` outside `64..512`, `drop` outside `8..320`, `lowestY` outside `-2032..2031`, `radius` outside `2..16`, `headroom` outside `3..32`, `fallHeight` outside `2..32`, `hallRadius` outside `6..32`, `chance`, `linkChance` or `roughness` outside `0..1`) and, while cave pools are enabled, cave pool bounds (`radius` outside `1..15`, `maxDepth` below `1`, a `freeboard` max at or above `maxDepth`, a `maxArea` above `961`);
+- an `underground.passages` that names no tunnel or cavern shape under `caves/`, or a `biome` of `grottos` or `sinkingRivers` that does not exist;
 - a water `decorators` entry with a `partOf` other than `SEA_FLOOR`, `SEA_SURFACE` or `SHORE_LINE`, a missing, misspelled or empty `palette`, an unknown block, a `forceBlock`, a `chance` outside `0..1`, or `stackMin` and `stackMax` out of order; the validator also resolves every plant block and rejects fluids, floor plants that cannot stand in water, and surface or shore plants that hold water.
 
 Settings that pass the validator also pass when the world starts. Settings that fail the compile, or name an undefined `fluid` on a tier, on `ponds` or on `cavePools`, make the engine refuse to start with the same message. An undefined or seam-profile `hydrologyPolicy.fluid` on the dimension, a region or any biome the dimension reaches also stops the engine at start. **Fix validation errors before creating a world, opening Studio, or packaging the pack.**
@@ -137,6 +140,6 @@ The validator also reports warnings, which do not block the pack:
 - a key the settings do not define, at any depth of `hydrology` or of a `hydrologyPolicy` on the dimension, a region or a reachable biome, including inside `tiers[]`, `fluids[]`, `decorators[]` and the `snippet/` files they reference, so its value is ignored and the setting keeps its default. The warning gives the full path of the key, such as `Dimension 'overworld'.hydrology.tiers[2].estuary.flair`, and lists the keys accepted there. Key names are case-sensitive. The `data` and `tileData` maps of a block accept any key. A disabled `hydrology` block gets the `hydrology` check; policies are checked only while it is enabled;
 - a tier written in `tiers` that leaves out `halfWidth`, or `bankBand` with edge `LINE`, so it takes the stream default `[0.5, 2]` or `0` whatever its size;
 - a tier that enables a `riverbed`, `valley`, `bars`, `rocks` or `falls` while its `edge` is `LINE`, so that part is ignored;
-- `useMantle: false`, or `RIVER_HYDROLOGY` in `disabledComponents`, while hydrology is enabled, so the falling water at waterfalls and cascades, grottos and cave pools are not generated;
+- `useMantle: false`, or `RIVER_HYDROLOGY` in `disabledComponents`, while hydrology is enabled, so the falling water at waterfalls and cascades, grottos, sinking rivers and cave pools are not generated;
 - a `hydrologyPolicy.shoreBiomes` list on the dimension, a region or a biome that no `shoreBiomeWidth` above `0` applies to, so none of its shore biomes are placed. The warning names the policy that lists them.
 - a fluid profile that is not plain water and has no `seam`, when its rivers can meet the sea or another river fluid, so the two fluids lie side by side. A river takes a profile from the `fluid` of a tier, or from a `hydrologyPolicy.fluid` on the dimension, a region or a land or sea biome; cave pools and `ponds.fluid` do not count. The sea counts when `fluidHeight` lies above the bottom of the dimension and `fluidPalette` holds different blocks, and another river fluid counts when it holds different blocks and has no `seam` of its own. The check reads the settings alone, so it also warns about a river that the terrain keeps from the sea. The warning names the profile, what it can meet, and the tier or policy each river comes from.
