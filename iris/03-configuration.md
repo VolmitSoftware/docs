@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Iris documentation: Configuration"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T04:27:25.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -83,6 +83,7 @@ Missing groups use their defaults.
 | `performance` | Caches and background maintenance |
 | `pregen` | Pregeneration scheduling, limits and timeouts |
 | `treeFeller` | Survival tree felling |
+| `betterBoats` | Boats that climb ledges and streams, and jump |
 
 ## `general`
 
@@ -206,6 +207,37 @@ Both settings apply live after reload. Players need `iris.treefeller` on Bukkit 
 | `durabilityPreservationChance` | `0` | Percentage chance per block that the axe loses no durability. Range: 0–100 |
 
 See [04 - Commands & Permissions](/iris/04-commands-permissions) and [28 - Integrations](/iris/28-integrations).
+
+## `betterBoats`
+
+Lets boats climb onto ledges, up stepped streams and up waterfalls. Off by default. All settings apply live after reload, on Bukkit and mod loaders, and players need no client mod or permission.
+
+| Key | Default | Use |
+|-----|---------|-----|
+| `enabled` | `false` | Turns the feature on |
+| `irisWorldsOnly` | `false` | Limits it to Iris worlds. When `false` it covers every world on the server |
+| `playersOnly` | `true` | Limits it to boats carrying a player |
+| `climbInWater` | `true` | Lets floating boats climb |
+| `climbUnderwater` | `true` | Lets sunken boats climb, including boats under a waterfall |
+| `climbOnLand` | `true` | Lets boats climb from ice and other ground |
+| `climbSpeed` | `0.35` | Upward speed of a climb in blocks per tick. The default clears ledges up to 1.25 blocks, so fences and walls still stop a boat. Raise it for taller ledges. Range: 0–4 |
+| `lookAheadBlocks` | `0.5` | Extra distance before a ledge at which a moving boat starts to climb. Range: 0–8 |
+| `groundBlocks` | `[]` | Blocks a boat on land can climb from. Empty allows all |
+| `obstacleBlocks` | `[]` | Blocks a boat can climb onto. Empty allows all |
+| `allowJumping` | `false` | Lets the driver jump the boat with the jump key |
+| `allowAirJumps` | `false` | Lets the driver jump again in the air. Requires `allowJumping` |
+| `jumpMultiplier` | `1.2` | Jump speed as a multiple of `climbSpeed`. Range: 0–8 |
+| `ejectTicks` | `200` | Ticks under water before riders are thrown out. Vanilla uses 60. Range: 0–10000 |
+
+Block lists take block IDs and block tags. This example lets boats climb from ice only and turns on jumping:
+
+```json
+"betterBoats": {
+  "enabled": true,
+  "groundBlocks": ["#minecraft:ice"],
+  "allowJumping": true
+}
+```
 
 ## `studio`
 

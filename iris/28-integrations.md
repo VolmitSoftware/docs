@@ -2,12 +2,12 @@
 title: "Integrations"
 description: "Iris documentation: Integrations"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-24T04:27:25.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Install supported integrations separately to use their items, blocks, entities and tools in Iris. Tree felling is included in Iris and works on Bukkit and mod loaders.
+Install supported integrations separately to use their items, blocks, entities and tools in Iris. Tree felling and better boats are included in Iris and work on Bukkit and mod loaders.
 
 See also [04 - Commands & Permissions](/iris/04-commands-permissions), [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle), [09 - PlaceholderAPI](/iris/09-placeholderapi), [19 - Objects](/iris/19-objects), and [93 - API - Tree Feller](/iris/93-api-tree-feller).
 
@@ -257,6 +257,14 @@ Bukkit plugins can also provide tree-felling integrations. See [93 - API - Tree 
 - Each log costs one durability point, subject to the preservation setting and unbreakable items. Leaves cost none.
 - A second player cannot fell the same tree simultaneously; their overlapping break is cancelled without drops.
 
+## Better boats
+
+Set `betterBoats.enabled` to `true` in `iris.json` to let boats climb. Steer a boat into a ledge, a stream that steps upward or the foot of a waterfall and it rises onto the next level, keeping its speed. Walls too tall for the climb and gaps too low for the hull still stop it.
+
+Set `betterBoats.allowJumping` to `true` to jump with the jump key. Hold sneak to leave the boat as usual.
+
+The remaining settings cover climb height, allowed blocks and time under water. See [03 - Configuration](/iris/03-configuration#betterboats).
+
 ## Platforms
 
-WorldEdit, Multiverse-Core, the external data providers, the Mythic conditions, and PlaceholderAPI are Bukkit-family only; mod loaders do not use these plugin declarations. The tree feller is the exception and runs on every platform. See [30 - Platform Differences](/iris/30-platform-differences).
+WorldEdit, Multiverse-Core, the external data providers, the Mythic conditions, and PlaceholderAPI are Bukkit-family only; mod loaders do not use these plugin declarations. The tree feller and better boats are the exceptions and run on every platform. See [30 - Platform Differences](/iris/30-platform-differences).

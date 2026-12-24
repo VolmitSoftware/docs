@@ -2,7 +2,7 @@
 title: "Overview"
 description: "Iris documentation: Overview"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T04:27:25.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -93,7 +93,7 @@ Use `/iris`, `/ir`, or `/irs`. Most commands require `iris.all`; survival tree f
 | Datapack export | Compile a pack into a vanilla worldgen datapack for Minecraft 26.3 and later | [49 - Datapack Export](/iris/49-datapack-export) |
 | Minimal pack example | Walkthrough | [26 - Example - Minimal Dimension](/iris/26-example-minimal-dimension) |
 | Overworld example | Editing the bundled overworld | [27 - Example - Configuring Overworld](/iris/27-example-configuring-overworld) |
-| Integrations | WorldEdit, Multiverse, Mythic, item plugins, tree feller | [28 - Integrations](/iris/28-integrations) |
+| Integrations | WorldEdit, Multiverse, Mythic, item plugins, tree feller, better boats | [28 - Integrations](/iris/28-integrations) |
 | Client HUD | Client HUD controls and maps | [29 - Client HUD & Maps](/iris/29-client-hud-protocol) |
 | Platform matrix | Bukkit vs Fabric / Forge / NeoForge differences | [30 - Platform Differences](/iris/30-platform-differences) |
 | Multiverse | What Multiverse may and may not do with Iris worlds | [34 - Multiverse](/iris/34-multiverse) |

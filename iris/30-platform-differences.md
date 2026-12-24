@@ -2,7 +2,7 @@
 title: "Platform Differences"
 description: "Iris documentation: Platform Differences"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T04:27:25.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -110,6 +110,7 @@ Full command tables: [04 - Commands & Permissions](/iris/04-commands-permissions
 | Integration API | [Plugin API](/iris/90-api-getting-started) | [Modded API](/iris/94-api-modded) | same | same |
 | Client HUD and maps | optional client mod | optional client mod | optional | optional |
 | Tree feller | settings + `iris.treefeller` | settings + loader permission | same | same |
+| Better boats | settings | settings | same | same |
 | Auto Spigot/Paper timeout and watchdog config | yes | no | no | no |
 | Custom biome restart prompts | yes (`iris.all` / op) | different datapack flow | same | same |
 
