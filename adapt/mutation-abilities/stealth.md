@@ -698,7 +698,7 @@ Press sneak holding dirt, sand, gravel or another soft ground block, and no gunp
 
 Second slot. No cooldown. Requires [Phantom Decoy](/adapt/upgrades/stealth#phantom-decoy-upgraded-stealth-phantom-decoy).
 
-A shadow decoy uses one loose block of dirt, sand or other soft ground from your pack to stand up to four times longer. Hold the block to choose its disguise.
+A shadow decoy uses one loose block of dirt, sand or other soft ground from your pack to stand up to four times longer. A block in your main hand is used first.
 
 How to use: Leave a decoy with a soft block in hand or in your pack.
 

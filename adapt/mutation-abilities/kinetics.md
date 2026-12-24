@@ -101,8 +101,8 @@ How to use: Sprint, then Slipstream Slide into a creature with a spear in your m
 | `speedFactor` | `2` | Charge Lance bonus per block per tick of entry speed. |
 | `bonusCap` | `1.25` | Most Charge Lance bonus, as a share of the spear's damage. |
 | `endKnockback` | `0.4` | Knockback of the end hit, in blocks per tick. |
-| `contactReach` | `0.3` | Gap between your box and a creature's that counts as touching, in blocks. |
-| `contactRadius` | `2.5` | Search reach for creatures near the slide, in blocks. |
+| `contactReach` | `1.5` | Gap between your box and a creature's that counts as touching, in blocks. |
+| `contactRadius` | `3.5` | Search reach for creatures near the slide, in blocks. |
 | `wallReach` | `0.35` | How far ahead of the creature a wall or another creature counts as met, in blocks. |
 
 ## Architect {#architect .pt-4 .pt-md-0}
