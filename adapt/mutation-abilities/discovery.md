@@ -150,9 +150,9 @@ When Experimental Resistance saves you, mobs beside you are shoved away and a gl
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3. Requires [Mason's Eraser](/adapt/12-skill-architect#masons-eraser-architect-demolition).
 
-Your Mason's Eraser opens a doorway through any structure wall, and the wall closes behind you.
+Your Mason's Eraser opens a doorway through the wall of a structure you have logged, and the wall closes behind you.
 
-How to use: Use the Mason's Eraser on the wall of a structure you have found.
+How to use: Log the structure with Trailblazer or Explorer's Luck, then use the Mason's Eraser on its wall.
 
 | Key | Default | What it does |
 |---|---|---|

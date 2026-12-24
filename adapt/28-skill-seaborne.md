@@ -119,7 +119,7 @@ Personal controls: Sneak trigger (on/off); Attack trigger (on/off); Sneak requir
 
 | Key | Code default | Behavior / units |
 |-----|--------------|------------------|
-| `dashDistanceBase` | `6` | Dash distance in blocks before level scaling. |
+| `dashDistanceBase` | `6` | Farthest dash distance in blocks before level scaling. A player who is not sprint swimming gets less, as water slows the dash. |
 | `dashDistanceFactor` | `8` | Extra dash blocks added at max level. |
 | `cooldownTicksBase` | `140` | Cooldown in server ticks before level scaling (20 ticks = 1 second). |
 | `cooldownTicksFactor` | `80` | Cooldown ticks removed at max level. The result floors at 20 ticks. |
