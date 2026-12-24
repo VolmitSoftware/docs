@@ -2,7 +2,7 @@
 title: "Image Maps"
 description: "Drive Iris generation from PNG data: the resource model, accepted source images, and the Image Map Studio workflow"
 published: true
-date: 2026-12-21T19:51:10.290Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-24T00:00:00.000Z
@@ -12,6 +12,8 @@ Image maps let a pack author supply spatial generation data as pixels. Set the m
 - **This page** — the model, what PNG files Iris accepts, and the Studio workflow.
 - [38 - Image Map Encodings](/iris/38-image-map-encodings) — how each map type decodes its pixels.
 - [43 - Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates) — every field, the coordinate contract, and `worldBoundary`.
+
+The [Image maps](/iris/studio/59-image-maps) view of Iris Studio does the same without a server. The settings list for [image maps](/iris/studio/settings/image-maps) has every key with its default and its limits.
 
 ## Resource model
 

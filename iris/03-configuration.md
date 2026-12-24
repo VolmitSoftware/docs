@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Iris documentation: Configuration"
 published: true
-date: 2026-12-21T07:24:09.176Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -217,9 +217,9 @@ See [04 - Commands & Permissions](/iris/04-commands-permissions) and [28 - Integ
 | `entitySpawning` | `true` | Allows mobs in Studio worlds. Natural spawning still requires an eligible player outside spectator mode |
 | `disableTimeAndWeather` | `true` | Freezes the day cycle at noon and disables weather when Studio opens |
 | `autoStartDefaultStudio` | `false` | Opens the default pack's Studio world automatically at startup |
-| `editor.listenAddress` | `127.0.0.1` | IP address the [standalone editor](/iris/10-studio-vscode-schemas#pair-a-local-server) link listens on. Any address outside this computer needs both TLS files |
+| `editor.listenAddress` | `127.0.0.1` | IP address the [Iris Studio](/iris/studio/70-connect-server) link listens on. Any address outside this computer needs both TLS files |
 | `editor.port` | `0` | Port for the link. `0` picks a free port each time. Set a fixed port when using `advertisedUrl` |
-| `editor.advertisedUrl` | empty | Public `https://` address that pairing codes carry, without a path. See [Pair a server on another computer](/iris/10-studio-vscode-schemas#pair-a-server-on-another-computer) |
+| `editor.advertisedUrl` | empty | Public `https://` address that pairing codes carry, without a path. See [Pair a server on another computer](/iris/studio/70-connect-server#a-server-on-another-computer) |
 | `editor.tlsCertificate`, `editor.tlsPrivateKey` | empty | PEM files relative to `plugins/Iris/`. Set both or neither |
 | `editor.trustedProxies` | empty list | Proxy addresses whose forwarded client address counts toward the pairing attempt limit |
 

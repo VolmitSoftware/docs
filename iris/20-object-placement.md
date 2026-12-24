@@ -2,12 +2,14 @@
 title: "Object Placement"
 description: "Iris documentation: Object Placement"
 published: true
-date: 2026-12-24T02:00:00.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 A biome or region `objects[]` entry distributes objects over terrain. If publishing an object into a chunk fails, earlier completed placements in that chunk remain intact. A dimension `staticObjects[]` entry places one saved object at an exact world position with fixed rotation, scale, and block edits. Building the objects themselves is [19 - Objects](/iris/19-objects). Multi-piece assemblies are [21 - Jigsaw Structures](/iris/21-jigsaw-structures).
+
+The [Objects](/iris/studio/54-objects) view of Iris Studio edits placements next to a picture of the result. The settings list for [object placement](/iris/studio/settings/object-placement) has every key with its default and its limits.
 
 ## Static objects at fixed coordinates
 
@@ -338,7 +340,7 @@ Objects made from a recipe rest on the ground under their own lowest blocks inst
 ```json
 {
   "mode": "CENTER_STILT",
-  "stiltSettings": { "yMax": 4, "yRand": 1, "overStilt": 1 }
+  "stiltSettings": { "yMax": 4, "yRand": 2, "overStilt": 2 }
 }
 ```
 
@@ -552,8 +554,8 @@ Candidate blocks are shuffled, so which ones get marked varies per placement. `m
 
 | Field | Default | Effect |
 |---|---|---|
-| `yMax` | `0` | Caps how far a leg extends before the random and over-stilt terms apply |
-| `yRand` | `0` | Random extra leg length per column |
+| `yMax` | `0` | Caps how far a leg extends before `yRand` and `overStilt` apply. `0` sets no cap |
+| `yRand` | `0` | Makes each leg shorter by chance, always by fewer blocks than this value. Keep it at or below `overStilt`, so that every leg reaches the ground |
 | `overStilt` | `0` | Pushes every leg this much further under the surface. Use it with the `FAST_` modes |
 | `exclude` | `[]` | Additional material keys that must never become support columns, such as `["minecraft:calcite"]`. Containers and block entities are always excluded |
 | `palette` | unset | Material for the legs. Without it Iris repeats the object bottom block and swaps grass-family blocks for dirt |
@@ -626,7 +628,7 @@ Ruins on stilts with loot:
   "chance": 0.08,
   "density": 2,
   "mode": "CENTER_STILT",
-  "stiltSettings": { "yMax": 4, "yRand": 1, "overStilt": 1 },
+  "stiltSettings": { "yMax": 4, "yRand": 2, "overStilt": 2 },
   "translate": { "y": -1 },
   "slopeCondition": { "maximumSlope": 3 },
   "loot": [

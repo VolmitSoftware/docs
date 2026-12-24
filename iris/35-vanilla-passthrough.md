@@ -2,14 +2,14 @@
 title: "Vanilla Passthrough"
 description: "Iris documentation: Vanilla Passthrough"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-20T00:00:00.000Z
 ---
 Iris replaces the chunk generator, not every vanilla system. Native structures still generate unless you deny them, placed features stay off unless you opt in, carvers never run, and mob spawning, loot, saplings, and dimension-type gameplay each have their own default. Use these settings to select vanilla features, mobs, loot, sapling growth, and dimension gameplay.
 
-Generation changes apply to new chunks. For a production world, stage edits with `/iris developer update-world world=<w> pack=<dim> confirm=true`, then restart, or open a fresh world.
+Generation changes apply to new chunks. For a production world, stage edits with `/iris developer update-world world=<w> pack=<dim> confirm=true`, which restarts the server, or open a fresh world.
 
 ## Pick a task
 

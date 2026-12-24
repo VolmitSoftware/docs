@@ -2,12 +2,14 @@
 title: "Volumetric Terrain"
 description: "Iris documentation: Volumetric Terrain"
 published: true
-date: 2026-10-24T00:00:00.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-08T12:00:00.000Z
 ---
 `terrain3D` adds overhangs, undercuts, covered ledges, and fissures around the height produced by a biome's `generators`. This optional per-biome profile is off unless a biome declares it. Height generators still set the broad landform, while the profile shapes solid volume around it.
+
+In the settings lists, `terrain3D` is a part of [biomes](/iris/studio/settings/biomes#terrain3D).
 
 ## What it does
 

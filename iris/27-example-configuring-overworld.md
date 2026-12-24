@@ -2,7 +2,7 @@
 title: "Example - Configuring Overworld"
 description: "Iris documentation: Example - Configuring Overworld"
 published: true
-date: 2026-12-20T22:57:32.375Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -134,7 +134,6 @@ From `dimensions/overworld.json`:
 | `environment` | `NORMAL` | Contract field |
 | `landChance` | `0.69` | Land-heavy world |
 | `regionZoom` | `16.15` | Continent-sized climate regions |
-| `coordFractureZoom` | `0.15` | Aggressive coordinate warping. The source of the swirled borders |
 | `dimensionAngleDeg` | `69` | Off-axis rotation that hides grid artifacts |
 | `regions` | `frozen`, `hot`, `terralost`, `mushroom`, `forests`, `tundra`, `magnetics`, `temperate`, `estranged`, `tropical`, `swamp`, `prismatics` | The twelve climate regions your biome must be attached to one of |
 | `loot` | mode `FALLBACK`, tables `["global-clutter"]` | Fallback only. Objects that declare their own loot keep it |
@@ -214,13 +213,13 @@ Ordinary mobs follow the native biome spawn tables. Native structures supply the
 
 ## Pushing changes into an existing world
 
-World creation records the first pack epoch. Changing `packs/` does **not** update an existing world until you stage and restart it.
+World creation records the first pack epoch. Changing `packs/` does **not** update an existing world until you stage the pack for it.
 
 ```
 /iris dev update-world world=<world> pack=my-overworld confirm=true
 ```
 
-Without `confirm=true` it prints the warning and does nothing. The selected pack takes effect after a restart. Existing chunks keep their blocks, and new chunks use the updated pack. **Back up the complete dimension root, including `iris/generation/`, first.**
+Without `confirm=true` it prints the warning and does nothing. With it, Iris stages the pack and [restarts the server](/iris/06-worlds-lifecycle#update-a-worlds-pack), which puts the pack into effect. Existing chunks keep their blocks, and new chunks use the updated pack. **Back up the complete dimension root, including `iris/generation/`, first.**
 
 On Fabric, Forge, and NeoForge use `/iris world update <dimension> my-overworld`, which stages the same transition and keeps the current runtime active until restart.
 

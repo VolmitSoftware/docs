@@ -2,12 +2,14 @@
 title: "Generators, Noise & Expressions"
 description: "Iris documentation: Generators, Noise & Expressions"
 published: true
-date: 2026-12-21T00:55:00.404Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Generators combine noise layers into a value from 0 to 1 for each terrain column. Biomes reference generators by key and map their values into height ranges. A generator also controls cliffs, cell fractures, and blending across biome borders. Noise can come from styles, expressions, or PNG image maps.
+
+The [Noise](/iris/studio/58-noise) view of Iris Studio draws a generator while you change it. The settings lists for [generators](/iris/studio/settings/generators) and [noise](/iris/studio/settings/noise) have every key and every style.
 
 ## Where files live
 
@@ -48,7 +50,7 @@ An empty `composite` produces flat terrain at the bottom of the biome band.
 Then two optional post-passes:
 
 - **Cliffs** run when `cliffHeightMax > 0`. The value is quantized to steps of a per-column cliff height drawn between `cliffHeightMin` and `cliffHeightMax`. That turns smooth slopes into terraces and mesa walls.
-- **Cell fracture** runs when `cellFractureHeight` is non-zero. A cell distance field is sampled. Outside the cell cores the value is multiplied by `cellFractureHeight`, cutting canyon-like veins between plateaus.
+- **Cell fracture** runs when `cellFractureHeight` is non-zero. Iris divides the land into cells. In the middle of each cell the value is multiplied by `cellFractureHeight`, and the bands between the cells keep their height. Below 1 this sinks basins between ridges, above 1 it raises plateaus between low bands.
 
 Noise and expression fields are bound to the current world seed and generation context. Reusing a generator or expression in another world does not carry the first world's pattern into it; keep the seed, pack, and Iris build unchanged when reproducing a world.
 
@@ -159,10 +161,10 @@ Prefer the first when only one biome needs to be flat. Prefer the second when yo
 | `cliffHeightMin` | double 0..8192 | `0` | Lower bound of the per-column cliff step height. |
 | `cliffHeightMax` | double 0..8192 | `0` | Upper bound. Cliffs are active whenever this is above 0. `cliffHeightMin` alone does nothing. Larger steps give taller terraces. |
 | `cliffHeightGenerator` | noise-layer object | default layer | Picks the step height between min and max per column, so terrace heights can vary across the map. `CELLULAR` gives one height per cell; `CELLULAR_HEIGHT` varies smoothly toward cell interiors. |
-| `cellFractureHeight` | double | `0` | `0` disables cell cracks. Non-zero multiplies the height outside cell cores. `0.2` drops the veins to a fifth of the plateau height and carves canyons. |
+| `cellFractureHeight` | double | `0` | `0` disables the cells. Any other value multiplies the height in the middle of each cell. `0.2` drops the middles to a fifth of their height and leaves ridges between them. |
 | `cellFractureZoom` | double >= 0.001 | `1` | Size of the cells. |
-| `cellFractureShuffle` | double >= 0 | `12` | Randomizes the cell centers. Low values give a regular lattice. High values look organic. |
-| `cellPercentSize` | double 0..1 | `0.75` | How much of a cell is core versus vein. `0.1` means thick veins and small plateaus. |
+| `cellFractureShuffle` | double >= 0 | `12` | Randomizes the cell centers. Low values give straight edges. High values look organic. |
+| `cellPercentSize` | double 0..1 | `0.75` | Where the middle of a cell begins. Lower values make the middles larger and the bands between them narrower: `0.1` leaves thin ridges, `0.75` wide land with small basins. |
 
 ### Interpolator
 
@@ -476,7 +478,6 @@ Dimensions also use generator styles for content placement. Their behavior belon
 | `landBiomeStyle` / `seaBiomeStyle` / `shoreBiomeStyle` / `caveBiomeStyle` | Which biome within the region list for that role |
 | `biomeZoom`, `landZoom`, `seaZoom` | Global biome size multipliers applied before the region own zooms |
 | `overlayNoise` | An array of height offsets added on top of every column, each with its own `generator` style and `min`/`max` |
-| `coordFractureDistance` / `coordFractureZoom` | Global coordinate warp, the source of the large-scale "Iris swirls" |
 | `rockPalette` / `fluidPalette` | Fill materials below the biome layers and in water. See [16 - Surfaces, Decorators & Deposits](/iris/16-surfaces-decorators-deposits) |
 
 ## Overworld examples

@@ -2,7 +2,7 @@
 title: "Iris"
 description: "Iris world generation engine for Paper, Purpur, Leaf, Folia, Canvas, Spigot, and mod servers"
 published: true
-date: 2026-12-23T06:00:00.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -38,6 +38,13 @@ Use Iris commands to create and remove worlds. For Multiverse commands and suppo
 - [Getting Started](/iris/02-getting-started)
 - [Configuration](/iris/03-configuration)
 - [Commands & Permissions](/iris/04-commands-permissions)
+{.links-list}
+
+## Iris Studio
+
+- [Iris Studio *Design dimensions in your browser or in an app*](/iris/studio)
+- [Your first dimension *From a template to a saved pack*](/iris/studio/10-first-dimension)
+- [Settings *Every setting of every file*](/iris/studio/80-settings)
 {.links-list}
 
 ## Concepts and worlds

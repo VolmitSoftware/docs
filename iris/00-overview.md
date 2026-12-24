@@ -2,7 +2,7 @@
 title: "Overview"
 description: "Iris documentation: Overview"
 published: true
-date: 2026-12-23T06:00:00.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -16,6 +16,7 @@ The guides cover server operation and pack authoring. Pages `90`–`94` cover th
 | You want to | Read, in order |
 |---|---|
 | Get Iris running and make one world | [01 - Installation & Platforms](/iris/01-installation-platforms) → [02 - Getting Started](/iris/02-getting-started) |
+| Design a dimension on a screen, without writing JSON | [Iris Studio](/iris/studio) → [Your first dimension](/iris/studio/10-first-dimension) |
 | Write a pack from scratch | [05 - Concepts & Pack Layout](/iris/05-concepts-pack-layout) → [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas) → [26 - Example - Minimal Dimension](/iris/26-example-minimal-dimension) |
 | Shape terrain and lay out biomes | [11 - Dimensions](/iris/11-dimensions) → [12 - Regions](/iris/12-regions) → [13 - Biomes](/iris/13-biomes) → [14 - Generators & Noise](/iris/14-generators-noise) → [47 - Volumetric Terrain](/iris/47-volumetric-terrain) |
 | Drive generation from PNG data | [37 - Image Maps](/iris/37-image-maps) → [38 - Image Map Encodings](/iris/38-image-map-encodings) → [43 - Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates) |
@@ -58,6 +59,7 @@ Use `/iris`, `/ir`, or `/irs`. Most commands require `iris.all`; survival tree f
 | Pregeneration | Starting, pausing, stopping, and viewing jobs | [07 - Pregeneration](/iris/07-pregeneration) |
 | Localization | Locales, overrides, client lang | [08 - Localization](/iris/08-localization) |
 | PlaceholderAPI | `%iris_…%` keys and display formats | [09 - PlaceholderAPI](/iris/09-placeholderapi) |
+| Iris Studio | The editor in the browser and as an app, and the list of every setting | [Iris Studio](/iris/studio) |
 | Studio and schemas | Studio worlds, VSCode workspace, hotload | [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas) |
 | Dimensions | Dimension JSON, modes, height, imports | [11 - Dimensions](/iris/11-dimensions) |
 | Regions | Region-level content | [12 - Regions](/iris/12-regions) |

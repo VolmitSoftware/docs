@@ -1,0 +1,337 @@
+---
+title: "Iris Studio: Objects"
+description: "Import a tree, rock or building, look at it and decide where it stands in the world"
+published: true
+date: 2026-12-24T00:00:00.000Z
+tags: "iris, iris-studio, objects, placement, trees"
+editor: markdown
+dateCreated: 2026-12-24T00:00:00.000Z
+---
+
+An object is a saved model made of blocks: a tree, a rock, a camp, a whole house. It is one file that ends in `.iob`. Iris stamps it into the world as often as you like. The **Objects** view shows these files, takes in your own and gives them a place. Press `O` or click **Objects** to open it.
+
+If you want many different trees instead of copies of one, use a [recipe](/iris/studio/56-procedural). Recipes are placed the same way, so this page counts for them too.
+
+## The view
+
+![The Objects view with a stone obelisk and nine numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects.webp)
+
+| | Name | What it does |
+|---|---|---|
+| 1 | File list | Every `.iob` file of the pack. **Search Objects** narrows it, and the plus adds one |
+| 2 | Preview | The object. Right-drag turns it, scroll zooms, left-drag moves it |
+| 3 | **X**, **Y** and **Z** sliders | Cut slices off. The one on the right takes the top away, layer by layer |
+| 4 | **Frame selection**, **Surface**, **Fit object**, **Save model image** | Bring the camera to the marked block, back to the whole object, or save a picture |
+| 5 | **Models** | Small pictures of the objects, a few at a time. The arrows turn the page |
+| 6 | **Import .iob**, **Replace object**, **Save file** | Add a file, swap the blocks of this one and keep its name, or save it to your computer |
+| 7 | **Place object** | Puts the object into a biome or region |
+| 8 | **Used by** | The files that place this object, each with the setting that names it below. Click one to open it there |
+| 9 | Block states | Every kind of block in the object and how many there are |
+
+The line under the name gives the size from west to east, bottom to top and north to south. **Tile records** are blocks with contents, such as chests and signs.
+
+## Look inside an object
+
+<div class="studio-demo">
+<p><strong>Turn a tree and look into it</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-look-editor.webm" aria-label="Choosing a tree, turning it, cutting its top off with the slider and marking one kind of block" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Click `trees/oak/antioch3` in the list.
+2. Hold the right mouse button and drag to turn the tree.
+3. Drag the slider at the right edge down. The layers above it disappear, and you see the branches between the leaves. **Surface** brings them back.
+4. Click a block in the list on the right. The preview marks all places where the object uses it. **Clear highlight** ends that, and **Inspect block** shows the block with its [states](/iris/studio/57-blocks-mods).
+
+## Import your own object
+
+You get `.iob` files from friends, from other packs, or from your own server: build something in the game, mark it with the Iris wand and save it. [Objects](/iris/19-objects) explains the wand and how to convert `.schem` files.
+
+<div class="studio-demo">
+<p><strong>Add a camp from a file</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-import-editor.webm" aria-label="Opening the panel for an added object, typing the key camps/hunter-camp and choosing the file" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Click the plus beside **Search Objects**.
+2. Type `camps/hunter-camp` in **Resource key**. The key is the name of the object in your pack. Use small letters, digits, `_` and `-`. Each `/` makes a folder.
+3. Click **Import .iob** and choose the file. The object opens at once.
+
+The object is in the pack, and no biome uses it yet. That comes next.
+
+| You want to | Do this |
+|---|---|
+| Swap the blocks of an object that is placed already | Open it and click **Replace object**. The key stays, so all placements show the other model |
+| Send an object to somebody | **Save file** downloads the `.iob` |
+| Rename, copy or delete it | Click the three dots, **Manage resource**, above the preview |
+
+> A key must not be used twice. An object at `objects/trees/oak.iob` and a recipe with the same key get in each other's way.
+{.is-warning}
+
+## Place an object in a biome
+
+Iris builds the world in chunks, columns of 16 by 16 blocks. For every chunk it rolls dice for each object of the biome. Studio lets you try the numbers on a piece of land before you keep them.
+
+<div class="studio-demo">
+<p><strong>Try a tree on the land and add it</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-place-editor.webm" aria-label="Placing a tree in the starter biome, raising the chance to 1 and the density to 4 and adding the placement" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Open the object and click **Place object**.
+2. Choose `biomes/starter.json`. A [biome](/iris/studio/01-concepts#biome) puts the object into its own land. A [region](/iris/studio/01-concepts#region) puts it into all of its biomes.
+3. Scroll on the picture to come closer.
+4. Type `1` in **Chance per chunk**. Every chunk gets a tree.
+5. Type `4` in **Density per chunk**. Every chunk gets up to four.
+6. Click **Add placement**. The entry is written into the biome, and its settings open. One **Undo** takes it out again.
+
+![The trial of a placement with eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-trial.webp)
+
+| | Name | What it does |
+|---|---|---|
+| 1 | **Placed**, **Original**, **Object** | The land with the object, the land as it is in your pack, or the object alone. The line below says **Not compared with the original** until you open **Original**, and then it counts the changed blocks |
+| 2 | The land | A sketch of 512 by 512 blocks of the biome. It has the seed and position you last looked at. The camera stays where it is when you change a number |
+| 3 | **Fit region** | Shows the whole piece again. **Focus changed blocks** beside it compares the two lands and flies to a placed object |
+| 4 | Distribution | [How many there are](#how-many) |
+| 5 | **Y offset**, **Mirror** | [How it sits](#how-it-sits-on-the-ground) |
+| 6 | **Surface** | [Land, water or cave](#land-water-or-cave) |
+| 7 | **Placement mode** | [What happens on a slope](#slopes) |
+| 8 | **Add placement** | Writes the entry. **Cancel** closes the panel without a change |
+
+### How many
+
+| Name on screen | What it does | Starts with | What changes |
+|---|---|---|---|
+| **Chance per chunk** | The chance that a chunk gets this object at all | `0.1`, from 0 to 1 | `0.1` is about every tenth chunk, `0.01` every hundredth. Use small values for landmarks and values near 1 for forests |
+| **Density per chunk** | How many times Iris tries in such a chunk | `1` | Chance times density is the average number per chunk. Every try lands on a spot of its own, and a try that finds no room is lost |
+| **Spacing** | The least distance between two of them, in blocks | `0`, up to 128 | Above 0 each chunk has one try, and **Density per chunk** does not count. Use it to keep houses or giant trees apart |
+
+| Chance 0.1 | Chance 1 | Chance 1, density 4 |
+|---|---|---|
+| ![A few trees on green hills](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-chance-low.webp) | ![A tree in every chunk](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-chance-high.webp) | ![A dense forest](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-density.webp) |
+
+| Chance 1, spacing 12 | Chance 1, spacing 40 |
+|---|---|
+| ![Trees with some distance between them](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-spacing-12.webp) | ![Few trees, far apart](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-spacing-40.webp) |
+
+> Trees shade the ground. Many plants and spawn rules need open ground, so a very dense forest has fewer flowers and other animals than a loose one.
+{.is-info}
+
+### How it sits on the ground
+
+| Name on screen | What it does | Starts with | What changes |
+|---|---|---|---|
+| **Y offset** | Moves the object up or down after it found the ground | `0`, from -128 to 128 | `-1` presses it one block into the ground, which hides a flat underside. Large values bury it or let it hover |
+| **Mirror** | `RANDOM` flips half of the copies, left for right | `NONE` | More variety for free. Leave it at `NONE` for objects with writing on them |
+
+| Offset -4 | Offset 0 | Offset 6 |
+|---|---|---|
+| ![Huts sunk into the ground](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-offset-low.webp) | ![Huts on the ground](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-mode-center.webp) | ![Huts hovering above the ground](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-offset-high.webp) |
+
+### Slopes
+
+An object has a flat underside and the land does not. **Placement mode** decides who gives way. These white huts are 13 blocks wide and stand on steep hills.
+
+| **CENTER_HEIGHT** | **MIN_HEIGHT** | **MAX_HEIGHT** |
+|---|---|---|
+| ![Huts at the height of their middle, partly in the hill](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-mode-center.webp) | ![Huts at the lowest corner, deep in the hill](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-mode-min-height.webp) | ![Huts at the highest corner, hanging over the slope](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-mode-max-height.webp) |
+
+| **STILT** | **PAINT** |
+|---|---|
+| ![Huts on legs that reach down to the slope](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-mode-stilt.webp) | ![Huts whose blocks follow the slope](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-mode-paint.webp) |
+
+| Mode | What happens | Good for |
+|---|---|---|
+| **CENTER_HEIGHT** | Sits at the height of the ground under its middle | Trees, small things. This is the preset |
+| **MAX_HEIGHT**, **FAST_MAX_HEIGHT** | Sits at the highest ground below it. Nothing is buried, one side hangs in the air | Flat land |
+| **MIN_HEIGHT**, **FAST_MIN_HEIGHT** | Sits at the lowest ground below it. Nothing hangs, the hill swallows one side | Rocks, ruins |
+| **STILT**, **MIN_STILT**, **CENTER_STILT** and the `FAST_` ones | Sits like the mode of that name and gets legs down to the ground, made of its lowest blocks | Houses, bridges, towers |
+| **ERODE_STILT** | Legs that get thinner and break off, like weathered rock | Rock formations |
+| **ORGANIC_STILT** | Moves down to the cave floor and closes small gaps with rock | Things in caves |
+| **CEILING_HANG** | Turns the object upside down and hangs it from a cave roof | Stalactites, roots |
+| **VACUUM** and the other four | Pulls the land up or cuts it down until it meets the object, with a soft edge around it | Buildings that need a level place |
+| **PAINT** | Each column of the object follows the ground | Paths, patches of flowers, flat decoration |
+| **FLOATING** | Hangs in the air at the height you set and checks nothing | Sky islands, balloons |
+| **STRUCTURE_PIECE** | Used by Minecraft's structures. Leave it alone | |
+
+`FAST_` modes look at fewer spots of the ground, so they are a little less exact. [How does it sit on the terrain?](/iris/20-object-placement#5-how-does-it-sit-on-the-terrain) shows the details of every mode, and the settings for legs (**stiltSettings**) and for bent land (**vacuumSettings**).
+
+### Land, water or cave
+
+| Name on screen | What it does | What changes |
+|---|---|---|
+| **Ground** | Stands on land | It never lands in water. This is the preset |
+| **On water** | Floats on the surface of seas, rivers and lakes | For boats, lily pads and icebergs |
+| **Underwater** | Stands on the bottom, below the water | For wrecks, corals and kelp. Blocks that can hold water are filled with it |
+| **In caves** | Stands in the caves of this place | Adds **Stands on**, **Lowest headroom** and **Highest headroom** |
+| **Waterlog supported blocks** | Fills stairs, slabs, fences and leaves that end up in water, so they have no dry gaps | `False` at first |
+
+With **On water**, these obelisks stand on the open sea:
+
+![Obelisks standing on the surface of the sea](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-water-on.webp)
+
+| In caves | What it does | Starts with |
+|---|---|---|
+| **Stands on** | **FLOOR** needs rock below, **CEILING** needs rock above, **CENTER** needs neither, **ANY** takes every open spot. **PROFILE_DEFAULT** asks the [cave settings](/iris/studio/62-cave-explorer) | **PROFILE_DEFAULT** |
+| **Lowest headroom** | The least open height from the floor to the ceiling | `1`, from 1 to 256 |
+| **Highest headroom** | The most open height | `256`, which means any |
+
+Set **Lowest headroom** a little above the height of the object, or it is cut off in low tunnels.
+
+## Every setting of a placement
+
+After **Add placement** you stand in the settings of the entry. You come back at any time: open the biome in **Pack**, then **objects**, then the entry.
+
+![The settings of a placement with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-settings.webp)
+
+| | Name | What it does |
+|---|---|---|
+| 1 | Path | Where you are: the first entry in the list of objects of this biome |
+| 2 | **Search nested** | Searches in this entry and everything below it |
+| 3 | **Add property** | Adds a setting from a list |
+| 4 | **Find a setting** | Type a word such as `slope` |
+| 5 | **All**, **Set** | Shows all settings, or only those with a value of your own |
+
+The gray lines under **Available settings** are unused. **Add** gives one a value, and the cross at the end of a line takes it away again. [Edit settings](/iris/studio/41-edit-settings) explains this page.
+
+<div class="studio-demo">
+<p><strong>Keep a tree off steep hills</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-settings-editor.webm" aria-label="Searching the placement for slope, adding slopeCondition and setting maximumSlope to 2" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Type `slope` in **Find a setting**.
+2. Click **Add** beside **slopeCondition**. Its own settings open below it.
+3. Click **Add** beside **maximumSlope** and type `2`.
+
+The tables below name all of them. The trial and the 3D views of the browser show the settings from the trial panel. Rotation, scale, ground rules, snow, bent land and swapped blocks appear in the [desktop app](/iris/studio/73-desktop-app) and in the world.
+
+### Which object, how often
+
+| Setting | What it does | Default | What changes |
+|---|---|---|---|
+| **place** | The list of objects. Each try picks one at random | the one you placed | Add relatives such as three oaks, and the forest has three kinds. Name one twice to see it twice as often |
+| **chance**, **density**, **separation** | [See above](#how-many). **separation** is **Spacing** | `1`, `1`, `0` | |
+| **chanceStyle** | A noise pattern that is multiplied with the chance | unset | Objects gather in groves with clearings between them |
+| **densityStyle** | A noise pattern that gives the number of tries, with **min** and **max** | unset | Dense and thin parts of a forest flow into each other. Always set both numbers, because the presets are 16 and 32 tries |
+
+### Turn, scale and shift
+
+![The same camp turned by 0, 90, 180 and 270 degrees](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-turned.webp)
+
+*One object in the four directions that a placement gives it.*
+
+| Setting | What it does | Default | What changes |
+|---|---|---|---|
+| **rotation** | Turns every copy at random. **yAxis** turns it like a compass needle, **xAxis** and **zAxis** tip it over. Each has **enabled**, **min**, **max** and **interval** | Y on, in steps of 90 degrees | Set **min** and **max** of the Y axis to the same value for one fixed direction. Steps other than 90 look ragged on anything with straight walls |
+| **rotateTowardsSlope** | Turns it so that its front looks downhill | `false` | Good for cabins and cave mouths |
+| **mirror** | [See above](#how-it-sits-on-the-ground) | `NONE` | |
+| **scale** | Makes it larger or smaller. **size** is one fixed factor. With **size** at 1, each copy gets a size between **minimumScale** and **maximumScale**, in as many steps as **variations** | the factor of the dimension | `0.8` to `1.3` makes a forest less even. From about 2 on, single blocks turn into cubes. **interpolation** rounds them |
+| **translate** | Moves it by **x**, **y** and **z** blocks after turning. **yRandom** adds a random part to the height | `0` | **y** is the **Y offset** of the trial |
+| **warp** | Bends the object with noise | flat | Crooked pillars and trees |
+| **bottom** | In caves, structures and saplings: counts the height from the lowest block instead of the middle | `false` | |
+
+### Where it may stand
+
+| Setting | What it does | Default | What changes |
+|---|---|---|---|
+| **slopeCondition** | The steepness of the ground it accepts | 0 to 10, which is any | **maximumSlope** `2` keeps houses off the hillsides |
+| **groundWhitelist** | The only blocks it may stand on | empty, any block | `minecraft:grass_block` keeps trees off the sand |
+| **groundBlacklist** | Blocks it must not stand on | empty | Wins over the list above. `#minecraft:logs` stops trees on fallen trunks |
+| **groundFilterFootprint** | Checks the ground below the whole object instead of its middle | `false` | Fewer places fit |
+| **clamp** | The lowest and highest place it may reach | no limit | Counted from the bottom of the dimension. In a world from -64 to 320, sea level 63 is 127 |
+| **requireSurfaceSupport** | Refuses a place above a hole or a cave mouth | `true` | `false` lets it bridge holes |
+| **surfaceSupportBuffer**, **surfaceSupportDepth** | How far around it and how deep the ground must be whole | `2` (0 to 16), `2` (1 to 16) | Higher values keep it away from cliffs and thin roofs |
+| **carvingSupport** | On land (**SURFACE_ONLY**), in caves (**CARVING_ONLY**) or both (**ANYWHERE**) | **SURFACE_ONLY** | **In caves** in the trial sets it |
+| **caveAnchorMode**, **headroom** | [In caves](#land-water-or-cave): what it stands on and the height it needs | profile, 1 to 256 | |
+| **underwater**, **onwater**, **waterloggable** | [Water](#land-water-or-cave) | `false` | |
+| **forbiddenCollisions**, **allowedCollisions** | Objects it must not touch, and exceptions | empty | Name your house here to keep trees out of it |
+| **heightmap** | Takes its height from a noise pattern instead of the land | unset | For layers of floating things |
+| **fromBottom** | Counts from the bottom of the world | `false` | |
+| **forcePlace** | Skips nearly all of these checks | `false` | It also lands in rivers and above caves. Use it for a single landmark at most |
+
+### What it does to the land
+
+| Setting | What it does | Default | What changes |
+|---|---|---|---|
+| **mode**, **stiltSettings**, **vacuumSettings** | [Slopes](#slopes) | **CENTER_HEIGHT** | |
+| **bore** | Empties the whole box around the object first | `false` | No grass or stone inside a house, but a square hole in a hillside. **boreExtendMinY** and **boreExtendMaxY** make the box taller by up to 64 blocks |
+| **smartBore** | Empties closed rooms only | `false` | The better choice for buildings |
+| **meld** | Replaces solid ground only and leaves the air alone | `false` | Veins, buried ruins and fossils |
+| **snow** | Lays up to this many layers of snow on top | `0` | For cold biomes |
+
+### Swap blocks of an object
+
+**edit** is a list of rules that replace blocks while the object is placed. The file stays as it is, so one house can be oak in the meadow and spruce in the taiga.
+
+1. Click **Add** beside **edit**, and open the entry it makes.
+2. Put the block to look for into **find**, such as `oak_planks`.
+3. Put the other block into the palette in **replace**. With several blocks in it, they are [mixed by weight](/iris/studio/53-palettes#mix-blocks-in-a-layer).
+
+| Setting | What it does | Default |
+|---|---|---|
+| **find** | The blocks to replace | required |
+| **replace** | A [palette](/iris/studio/53-palettes) to replace them with | |
+| **exact** | Also compares the states, so `oak_log` with `axis=x` leaves standing logs alone | `false` |
+| **chance** | The share of blocks that is replaced | `1` |
+
+### Contents
+
+| Setting | What it does |
+|---|---|
+| **loot** | Fills chests and barrels of the object from a loot table of your pack. **filter** says which blocks |
+| **vanillaLoot** | The same with a loot table of Minecraft |
+| **overrideGlobalLoot** | Uses these tables only, without those of the biome, region and dimension |
+| **isDolphinTarget** | With **underwater**: dolphins lead players to its chest |
+| **markers** | Puts invisible [markers](/iris/23c-markers) on some of its blocks, which bring mobs or villagers |
+| **trees** | Lets the object grow from a sapling that a player plants |
+
+[Entities and loot](/iris/studio/61-entities-loot) shows how to make a loot table. [Object placement](/iris/20-object-placement) has examples in full for each of these settings.
+
+## Put an object at one fixed spot
+
+A spawn house or a monument needs one exact position. That is a setting of the dimension.
+
+<div class="studio-demo">
+<p><strong>A tree at X 120, Z -40</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-fixed-editor.webm" aria-label="Adding staticObjects to the dimension, choosing an oak and typing its x, y and z position" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Open **Pack** and click your dimension, such as `dimensions/amber-hills.json`.
+2. Type `staticObjects` in **Find a setting** and click **Add**.
+3. Click **Add item** at the top. Scroll down to **Item 1**.
+4. Click the name beside **object** and choose yours, for example `trees/oak/antioch3`.
+5. Click **position**. Click **Add** beside **x** and type `120`. Do the same with `96` for **y** and `-40` for **z**. These are the coordinates you see in the game when you press `F3`. The spot is the middle of the object.
+
+| Setting | What it does | Default |
+|---|---|---|
+| **object** | The object, without `.iob` | required |
+| **position** | Its middle in the world | required |
+| **rotation** | Fixed degrees around **x**, **y** and **z**, from -360 to 360 | `0` |
+| **scale** | A fixed size from 0.01 to 50 | the factor of the dimension |
+| **scaleInterpolation** | Rounds the cubes of an enlarged object | `NONE` |
+| **edit** | [Swaps blocks](#swap-blocks-of-an-object) | none |
+| **bore**, **smartBore** | Empties the box around it, or its rooms only | `false` |
+| **seed** | Another throw of the dice for rules with a chance | `0` |
+
+A fixed object stands there whatever the land is like. Iris does not look for the ground, for water or for the right biome. Work out the height first: look at the spot in [3D world](/iris/studio/51-world-3d), and add half the height of the object. The browser does not draw fixed objects.
+
+> The object must fit between the bottom and the top of the dimension. It replaces what is there, even bedrock.
+{.is-warning}
+
+## Remove an object
+
+- **From a biome:** open the biome, then **objects**, and click the cross in the line of the entry. The object itself stays in the pack.
+- **From the pack:** open the object, click **Manage resource** (the three dots) and then **Delete**. Look at **Used by** first, and remove the placements there. A placement whose object is missing puts nothing into the world, and [the check](/iris/studio/45-check-export) lists it as an error.
+
+Changes to a placement show in land that Iris has not made yet. Places where players have been keep what they have, see [Changes on a server](/iris/studio/71-server-changes).
+
+## What Iris needs to place an object
+
+Iris tries places in the biome that holds the placement, and leaves out every place that breaks one of these rules:
+
+| Setting | The rule |
+|---|---|
+| **chance** | How many chunks get a try at all. At `0.002` that is one chunk in about 500. While you test, set it to 1 |
+| **mode** and **slopeCondition** | The ground must be flat enough. A large house rarely fits on steep hills |
+| **groundWhitelist** | The top layer of the biome must be in the list |
+| **surfaceSupportBuffer** | The ground below must be solid. Caves close to the surface rule many places out |
+| **headroom** | A cave must be at least this high |
+
+To see it, look at a place where the biome is. The map [Biomes](/iris/studio/50-maps) shows them.

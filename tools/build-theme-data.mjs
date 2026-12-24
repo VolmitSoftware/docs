@@ -26,6 +26,8 @@ const projectMeta = new Map([
   ["servermultiplexor", { color: "#818cf8" }]
 ]);
 
+const guides = new Set(["/iris/studio"]);
+
 function plainText(value) {
   return value.replace(/<[^>]*>/g, " ").replace(/\{\.[^}]*\}/g, "")
     .replace(/[`*_]/g, "").replace(/&amp;/g, "&").replace(/&quot;/g, '"')
@@ -145,6 +147,24 @@ function navigation(source, projectHref) {
   })).filter((section) => section.groups.length > 0);
 }
 
+async function withGuides(projectSections) {
+  return Promise.all(projectSections.map(async (section) => {
+    const guide = section.groups.flatMap((group) => group.links).find((link) => guides.has(link.href));
+    if (!guide) {
+      return section;
+    }
+    const groups = navigation((await readPage(guide.href)).body, guide.href).map(({ title, groups }) => ({
+      title,
+      links: groups.flatMap((group) => group.links).filter((link) => link.href.startsWith(`${guide.href}/`))
+    })).filter((group) => group.links.length > 0);
+    const inside = new Set(groups.flatMap((group) => group.links.map((link) => link.href)));
+    return {
+      title: section.title,
+      groups: [...section.groups.map((group) => ({ title: group.title, links: group.links.filter((link) => !inside.has(link.href)) })), ...groups]
+    };
+  }));
+}
+
 async function buildCatalog() {
   const home = await readPage("/home");
   const projects = [];
@@ -163,7 +183,7 @@ async function buildCatalog() {
       if (landing.fields.get("published") === "false") {
         continue;
       }
-      const projectSections = navigation(landing.body, link.href);
+      const projectSections = await withGuides(navigation(landing.body, link.href));
       for (const projectSection of projectSections) {
         for (const group of projectSection.groups) {
           for (const entry of group.links) {

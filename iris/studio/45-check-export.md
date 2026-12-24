@@ -1,0 +1,193 @@
+---
+title: "Iris Studio: Check and export"
+description: "What every message means, how to fix it, and all the ways to take your pack with you"
+published: true
+date: 2026-12-24T00:00:00.000Z
+tags: "iris, iris-studio, export, issues, zip, datapack"
+editor: markdown
+dateCreated: 2026-12-24T00:00:00.000Z
+---
+
+Studio checks your pack while you work and tells you what would not work in the game. When everything is fine, you export the pack and give it to a server. This page explains the messages and every kind of export.
+
+## Project issues
+
+The sign at the top right of the workspace tells you how the pack is doing:
+
+| Sign | Meaning |
+|---|---|
+| None | Nothing to do |
+| Yellow triangle | Warnings. The pack works, but something may not be what you want |
+| Red sign | At least one error. You cannot export until it is fixed |
+
+Click it to see the list.
+
+![The list of issues with one error and one warning](https://media.volmitsoftware.com/iris-assets/studio/workspace/issues.webp)
+
+| Name | What it does |
+|---|---|
+| **Filter results** | Finds messages by file or word |
+| A message | Click it to go to the setting it is about |
+| **Repair** | Helps with a [missing file](#repair-a-missing-file) |
+| The crossed-out eye | **Ignore warning**. Hides it until you close the project |
+| **Show ignored** | Shows the hidden ones, where **Restore warning** brings them back |
+
+Errors cannot be ignored.
+
+## Repair a missing file
+
+The most common error is a file that points at another file which is not there, for example because it was deleted.
+
+<div class="studio-demo">
+<p><strong>Repair a region that lost a biome</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/repair-editor.webm" aria-label="Opening the error, choosing another biome and applying the replacement" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Click the red sign. The message reads **… needs biomes/temperate/meadows.json**.
+2. Click **Repair**.
+3. Click **Choose replacement** and pick another biome, here `temperate/flower-forest`.
+4. Click **Apply replacement**.
+
+![The Repair reference panel](https://media.volmitsoftware.com/iris-assets/studio/workspace/repair-panel.webp)
+
+| Name | What it does |
+|---|---|
+| **Used by** | The places that point at the missing file |
+| **Update all … matching references** | Changes every place that points at it. It is there when more than one place does |
+| **Choose replacement** | Uses another file |
+| **Create missing resource** | Makes a file with the missing name. Everything that pointed at it works again |
+
+If you deleted the file by mistake, **Undo** is quicker.
+
+## Errors and what to do
+
+| Message | What it means | What to do |
+|---|---|---|
+| **… needs …** | A setting names a file that does not exist | Click **Repair** |
+| **… needs a region** | A dimension has no region, so it has no land | Open the dimension and add an entry to `regions` |
+| **… needs land biomes** | A region has no biome for land | Open the region and add an entry to `landBiomes` |
+| **… must be one of …** | A number that is not allowed here | Click the message and choose one of the listed numbers |
+| **Cannot read …** | The file is not valid JSON. This happens with packs that were edited by hand | Open the file in a text editor, fix the place it names and open the pack again |
+| **… must contain a JSON object** | The file is empty or holds something else | The same |
+| **… creates a circular block reference to …** | A block of your pack is based on itself, maybe through another one | Open one of them and choose a normal block |
+| **minPicked exceeds maxPicked** and similar | The smallest number is above the largest | Swap them or change one |
+| **logicalHeight must be between 0 and …**, **dimensionHeight needs a range …** | The height of the world, its logical height and the sea level do not fit together | Click the message, then **Edit build limits** |
+| **… is not a tunnel or cavern.** | An underground river needs a cave that is a tunnel or a cavern | Choose another cave |
+| A message about `hydrology` or `hydrologyPolicy` | Rivers, lakes or cave water have a value that cannot work. The message says what to set, for example **Choose at least one block for …** | Click it. [Hydrology](/iris/studio/60-hydrology) explains the settings |
+| A message about `imageMaps` | A picture that shapes the land is missing or has the wrong type | Click it. See [Image maps](/iris/studio/59-image-maps) |
+
+## Warnings and what to do
+
+A warning never stops an export.
+
+| Message | What it means | What to do |
+|---|---|---|
+| **… Unlisted keys: …** | The file has settings that this version of Iris does not know. Iris ignores them | Nothing. If you typed the name yourself, look for a typing mistake |
+| **… has an unlisted value …** | A name that is not in the list, for example a creature of a mod | Check the spelling, or leave it if the mod is on the server |
+| **… is outside the suggested range** | The number is allowed but unusual | Look at the preview. If it looks right, leave it |
+| **… is outside the block catalog** | Neither Minecraft nor a mod that Studio knows has a block of this name | Check the spelling or choose another block |
+| **… has no listed state …** | The block does not have this state, for example after you changed the block but not its states | Open the block and choose the state again |
+| **Unused resources refer to …** | A file that nothing uses points at a file that is missing | Delete the unused file or repair it |
+
+## Project health
+
+**Overview** and **Export dimension** both show **Project health**. It sums up the result and has some hints that **Project issues** does not show.
+
+![The export page with three numbered places](https://media.volmitsoftware.com/iris-assets/studio/workspace/export-page.webp)
+
+| | Name | What it does |
+|---|---|---|
+| 1 | The buttons | The [ways to export](#export) your pack |
+| 2 | The result | **Local reference checks passed.** means that you can export. Otherwise it says how many issues are left, with **Review issues** and **Inspect references** below |
+| 3 | **Design observations** | Hints about your world, for example a land biome without trees and plants. If you want bare ground there, do nothing. Otherwise [add plants](/iris/studio/17-course-plants) |
+
+There can be more groups. Click one to see what is in it.
+
+| Group | What it lists |
+|---|---|
+| **Block compatibility** | Blocks and states that are not in the block catalog |
+| **Files with unlisted keys** | Files with settings that Iris does not know |
+| **Outside the dimension graph** | Files that no dimension uses. They do no harm, and they are in the ZIP |
+
+If you ignored warnings, **Manage ignored warnings** brings you to them.
+
+## Export
+
+1. Click **Export dimension** at the bottom right, or press `Ctrl` + `S` (on a Mac `Command` + `S`).
+2. If **Project health** names an issue, fix it first. The buttons stay gray until then.
+3. Click **Save ZIP**. Your browser downloads `amber-hills.zip`. The desktop app asks where to put it.
+
+The ZIP holds a folder with the name of your dimension and all its files. To use it on a server, unpack it into the folder `plugins/Iris/packs`, so that the dimension is at `plugins/Iris/packs/amber-hills/dimensions/amber-hills.json`. [Play your dimension](/iris/studio/21-course-play) goes on from there. If Studio is [connected to the server](/iris/studio/70-connect-server), you do not need the ZIP.
+
+A ZIP is also the best backup. **Open ZIP** on the start page turns it into a project again, on any computer.
+
+| Way to export | What you get | Browser | Desktop |
+|---|---|---|---|
+| **Save ZIP** | One file with the whole pack | Yes | Yes |
+| **Export pack folder** | The pack as a folder, without unpacking | No | Yes |
+| **Save as template** | A copy in [My templates](/iris/studio/44-projects-templates#my-templates) | Yes | Yes |
+| **Git handoff** | A file that [Git](#git-handoff) can clone | Yes | Yes |
+| **Region screenshot** | A [picture of the land](#region-screenshot) | Yes | Yes |
+| **Validate with Iris** | A report from Iris itself | No | Yes |
+| **Compile .iris** | One compiled file | No | Yes |
+| **Minecraft datapack** | A world for Minecraft without Iris | No | Yes |
+
+**Export pack folder** makes a folder with the name of your dimension at the place you choose. There must not be a folder of that name yet.
+
+## Git handoff
+
+Git is a program that keeps the history of files, often used by teams. If you keep your packs in Git, this is for you. If not, use the ZIP.
+
+![The Git handoff panel](https://media.volmitsoftware.com/iris-assets/studio/workspace/export-git.webp)
+
+1. Click **Git handoff**, then **Save Git bundle**. You get `amber-hills.bundle`.
+2. Open a terminal in the folder with the download and run the command from the panel:
+
+```bash
+git clone amber-hills.bundle amber-hills
+```
+
+The new folder `amber-hills` holds the pack with one commit on the branch `main`. The history from Studio is not in it. Nothing is sent over the internet.
+
+## Region screenshot
+
+**Region screenshot** makes a picture of a piece of land, 512 × 512 blocks. It uses the region and the seed you have open in the [3D world](/iris/studio/51-world-3d).
+
+![A region ready for its picture](https://media.volmitsoftware.com/iris-assets/studio/workspace/export-screenshot.webp)
+
+1. Go to a place you like in **3D world**.
+2. Open **Export dimension** and click **Region screenshot**.
+3. Hold the right mouse button and drag to turn the land. Scroll to come closer. The rulers cut it open.
+4. Wait until the land is complete, then click **Save region PNG** below it.
+
+## Build with Iris on the desktop
+
+The [desktop app](/iris/studio/73-desktop-app) has Iris inside. Its export page has one more group, **Build with Iris**. Studio gives Iris a copy of your pack, so nothing here changes your project. To use it for a project from the browser, save a ZIP and open it in the desktop app.
+
+### Validate with Iris
+
+Iris loads the pack the way a server does and reports what it finds. This is the most exact check there is. The report says **Iris validation passed** or lists the errors. **Save report** keeps it as a file.
+
+### Compile an .iris file
+
+An `.iris` file is the pack in one file, with only what the dimension uses.
+
+| Name | What it does |
+|---|---|
+| **Minify JSON** | Leaves out spaces and line breaks, which makes the file smaller. Switch it off if you want to read the files inside later |
+| **Build and review** | Builds the file, opens it again as a check and shows the report |
+
+In the report, the button **Save**, followed by the name of the file, puts it on your disk. Keep the ZIP as well. It has every file of your project, and an `.iris` file does not.
+
+### Minecraft datapack
+
+A datapack changes the world of Minecraft without a plugin. Your dimension then works in a single-player world, too.
+
+| Name | What it does |
+|---|---|
+| **Target version** | The Minecraft version, 26.3 or 26.4.1 |
+| **World type** | **Overworld** puts your land into the normal world. **Dimension** adds a world of its own that you reach by its name. **Preset** adds a choice to the world types when a player creates a world |
+| **Namespace** | The first part of all names in the datapack. Small letters, digits, `_` and `-` |
+| **Include objects** | Also takes your trees and builds along |
+
+Minecraft can do less than Iris. Some things look different, and others cannot be exported at all, such as caverns and tunnels that you designed. The report lists them before you save. [Datapack export](/iris/49-datapack-export) has the details.

@@ -40,6 +40,287 @@
         ]
       },
       {
+        "title": "Iris Studio",
+        "groups": [
+          {
+            "title": "",
+            "links": [
+              {
+                "title": "Iris Studio",
+                "href": "/iris/studio"
+              }
+            ]
+          },
+          {
+            "title": "Start here",
+            "links": [
+              {
+                "title": "Overview",
+                "href": "/iris/studio/00-overview"
+              },
+              {
+                "title": "The words",
+                "href": "/iris/studio/01-concepts"
+              },
+              {
+                "title": "Open Studio",
+                "href": "/iris/studio/02-open-studio"
+              },
+              {
+                "title": "Screen tour",
+                "href": "/iris/studio/03-screen-tour"
+              },
+              {
+                "title": "Your first dimension",
+                "href": "/iris/studio/10-first-dimension"
+              }
+            ]
+          },
+          {
+            "title": "Build your own dimension",
+            "links": [
+              {
+                "title": "A blank project",
+                "href": "/iris/studio/11-course-blank"
+              },
+              {
+                "title": "Terrain",
+                "href": "/iris/studio/12-course-terrain"
+              },
+              {
+                "title": "Biomes",
+                "href": "/iris/studio/13-course-biomes"
+              },
+              {
+                "title": "Ground",
+                "href": "/iris/studio/14-course-materials"
+              },
+              {
+                "title": "Water",
+                "href": "/iris/studio/15-course-water"
+              },
+              {
+                "title": "Caves",
+                "href": "/iris/studio/16-course-caves"
+              },
+              {
+                "title": "Plants",
+                "href": "/iris/studio/17-course-plants"
+              },
+              {
+                "title": "Buildings",
+                "href": "/iris/studio/18-course-structures"
+              },
+              {
+                "title": "Creatures",
+                "href": "/iris/studio/19-course-creatures"
+              },
+              {
+                "title": "Check",
+                "href": "/iris/studio/20-course-check"
+              },
+              {
+                "title": "Play",
+                "href": "/iris/studio/21-course-play"
+              }
+            ]
+          },
+          {
+            "title": "The design steps",
+            "links": [
+              {
+                "title": "Project and Foundation",
+                "href": "/iris/studio/30-wizard-project"
+              },
+              {
+                "title": "World settings",
+                "href": "/iris/studio/31-wizard-world"
+              },
+              {
+                "title": "Geography",
+                "href": "/iris/studio/32-wizard-geography"
+              },
+              {
+                "title": "Regions and Biomes",
+                "href": "/iris/studio/33-wizard-regions-biomes"
+              },
+              {
+                "title": "Materials",
+                "href": "/iris/studio/34-wizard-materials"
+              },
+              {
+                "title": "Water",
+                "href": "/iris/studio/35-wizard-water"
+              },
+              {
+                "title": "Underground",
+                "href": "/iris/studio/36-wizard-underground"
+              },
+              {
+                "title": "Vegetation",
+                "href": "/iris/studio/37-wizard-vegetation"
+              },
+              {
+                "title": "Structures",
+                "href": "/iris/studio/38-wizard-structures"
+              },
+              {
+                "title": "Review",
+                "href": "/iris/studio/39-wizard-review"
+              }
+            ]
+          },
+          {
+            "title": "The workspace",
+            "links": [
+              {
+                "title": "Workspace",
+                "href": "/iris/studio/40-workspace"
+              },
+              {
+                "title": "Change settings",
+                "href": "/iris/studio/41-edit-settings"
+              },
+              {
+                "title": "Blocks and references",
+                "href": "/iris/studio/42-blocks-references"
+              },
+              {
+                "title": "Search and history",
+                "href": "/iris/studio/43-search-history"
+              },
+              {
+                "title": "Projects and templates",
+                "href": "/iris/studio/44-projects-templates"
+              },
+              {
+                "title": "Check and export",
+                "href": "/iris/studio/45-check-export"
+              },
+              {
+                "title": "Shortcuts",
+                "href": "/iris/studio/46-shortcuts"
+              }
+            ]
+          },
+          {
+            "title": "Views",
+            "links": [
+              {
+                "title": "Maps",
+                "href": "/iris/studio/50-maps"
+              },
+              {
+                "title": "3D world",
+                "href": "/iris/studio/51-world-3d"
+              },
+              {
+                "title": "Geography",
+                "href": "/iris/studio/52-geography"
+              },
+              {
+                "title": "Palettes",
+                "href": "/iris/studio/53-palettes"
+              },
+              {
+                "title": "Objects",
+                "href": "/iris/studio/54-objects"
+              },
+              {
+                "title": "Object designer",
+                "href": "/iris/studio/55-object-designer"
+              },
+              {
+                "title": "Procedural",
+                "href": "/iris/studio/56-procedural"
+              },
+              {
+                "title": "Blocks and mods",
+                "href": "/iris/studio/57-blocks-mods"
+              },
+              {
+                "title": "Noise",
+                "href": "/iris/studio/58-noise"
+              },
+              {
+                "title": "Image maps",
+                "href": "/iris/studio/59-image-maps"
+              },
+              {
+                "title": "Hydrology",
+                "href": "/iris/studio/60-hydrology"
+              },
+              {
+                "title": "Entities and loot",
+                "href": "/iris/studio/61-entities-loot"
+              },
+              {
+                "title": "Cave explorer",
+                "href": "/iris/studio/62-cave-explorer"
+              },
+              {
+                "title": "Jigsaw",
+                "href": "/iris/studio/63-jigsaw"
+              },
+              {
+                "title": "Pack references",
+                "href": "/iris/studio/64-pack-references"
+              },
+              {
+                "title": "Load views",
+                "href": "/iris/studio/67-load-views"
+              }
+            ]
+          },
+          {
+            "title": "Server and desktop app",
+            "links": [
+              {
+                "title": "Pregeneration",
+                "href": "/iris/studio/65-pregeneration"
+              },
+              {
+                "title": "Iris checks",
+                "href": "/iris/studio/66-iris-checks"
+              },
+              {
+                "title": "Connect a server",
+                "href": "/iris/studio/70-connect-server"
+              },
+              {
+                "title": "Server changes",
+                "href": "/iris/studio/71-server-changes"
+              },
+              {
+                "title": "Server monitor",
+                "href": "/iris/studio/72-server-monitor"
+              },
+              {
+                "title": "Desktop app",
+                "href": "/iris/studio/73-desktop-app"
+              },
+              {
+                "title": "MCP",
+                "href": "/iris/studio/74-mcp"
+              }
+            ]
+          },
+          {
+            "title": "Reference",
+            "links": [
+              {
+                "title": "Settings",
+                "href": "/iris/studio/80-settings"
+              },
+              {
+                "title": "Controls",
+                "href": "/iris/studio/90-controls"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "title": "Concepts and worlds",
         "groups": [
           {

@@ -93,6 +93,17 @@ int count = 2;
   assert.deepEqual(page.metadata.tags, ['plugin', 'commands']);
 });
 
+test('clips play from the checkout, and from the bucket when the checkout has none', async (t) => {
+  const { localMedia } = await preview;
+  const directory = await realpath(await mkdtemp(path.join(tmpdir(), 'volmit-preview-')));
+  t.after(() => rm(directory, { recursive: true, force: true }));
+  await mkdir(path.join(directory, 'plugin-assets/demos'), { recursive: true });
+  await writeFile(path.join(directory, 'plugin-assets/demos/here-editor.webm'), 'clip');
+  const clip = (name, host = 'https://media.volmitsoftware.com') => `<video src="${host}/plugin-assets/demos/${name}"></video>`;
+  const source = [clip('here-editor.webm'), clip('gone-editor.webm'), clip('here-editor.webm')].join('\n');
+  assert.equal(await localMedia(source, directory), [clip('here-editor.webm', ''), clip('gone-editor.webm'), clip('here-editor.webm', '')].join('\n'));
+});
+
 test('heading IDs preserve explicit anchors and remain unique in nested outlines', async () => {
   const { renderMarkdownPage } = await renderer;
   const page = renderMarkdownPage(documentSource('## Usage\n\n### Usage\n\n## Reserved {#usage-2}\n\n<h2 id="custom">HTML heading</h2>'), 'plugin/reference');

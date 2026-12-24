@@ -1,0 +1,462 @@
+---
+title: "Settings: Parts of a recipe"
+description: "Stems, branches, blobs, materials and the other parts of a recipe"
+published: true
+date: 2026-12-24T00:00:00.000Z
+tags: "iris, iris-studio, reference, settings, procedural-parts"
+editor: markdown
+dateCreated: 2026-12-24T00:00:00.000Z
+---
+
+A [recipe](/iris/studio/settings/procedural) is made of parts, and each part has one shape: a stem, a blob, branches and so on. Here are all of these shapes, and the materials, themes and decorations that go with them.
+
+How it works in the world is on [Procedural Objects](/iris/17-procedural-objects).
+
+## Part {#proceduralpart}
+
+One piece of a procedural object. Set at most one shape, or choose between alternatives; children grow from this part.
+
+Used by [Procedural objects: Parts](/iris/studio/settings/procedural#parts), [Branches: Part](#partbranches-part), [Cluster: Part](#partcluster-part), [Colony: Part](#partcolony-part), [Alternative: Part](#proceduralchoice-part), [Part: Children](#proceduralpart-children).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Role**<br>`role`{#proceduralpart-role} | The role of the blocks this part places, matching a material's role, such as wood or leaves. Unset, it takes its parent's role. | A name from `materials.role` | As the part it belongs to |
+| **At**<br>`at`{#proceduralpart-at} | Where on its parent this part sits, from the base (0) to the tip (1). Unset, it sits at the tip of a stem or the top of a blob. A copy slides there from its place in the layout, and one on a colony slides back along its branch. | [Number, range or curve](/iris/studio/settings/values#numbers) | `1` |
+| **Offset**<br>`offset`{#proceduralpart-offset} | Moves this part from where it sits, in blocks. | [Shift](#partoffset) | Not set |
+| **Mode**<br>`mode`{#proceduralpart-mode} | How this part's blocks combine with the blocks earlier parts placed. | `ADD`, `FILL` or `CARVE`, see [what they do](#values-partmode) | `ADD` |
+| **Density**<br>`density`{#proceduralpart-density} | The fraction of this part's blocks that are placed, for sparse leaves or eroded carving. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `1` |
+| **Pattern**<br>`pattern`{#proceduralpart-pattern} | How the density is spread over the blocks. | `RANDOM` or `PATCHES`, see [what they do](#values-partpattern) | `RANDOM` |
+| **Scale**<br>`scale`{#proceduralpart-scale} | The size of the patches in blocks for the `PATCHES` pattern. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 or more | `3` |
+| **Falloff**<br>`falloff`{#proceduralpart-falloff} | Thins the blocks toward the edge of the shape: 1 thins evenly, 2 keeps a dense core. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 or more | `0` |
+| **Joined**<br>`joined`{#proceduralpart-joined} | If true a block is added wherever a block of this part would meet another only at an edge or corner, so a thin leaning stem has no gaps. Leaves, plants, chains and pointed dripstone stay as they are, and so do buildings and placed objects. Unset, it takes its parent's, and a part at the base takes the recipe's. | `true` or `false` | As the part it belongs to |
+| **Stem**<br>`stem`{#proceduralpart-stem} | A line that grows from here: a trunk, branch, spire, stalk or shard. | [Stem](#partstem) | Not set |
+| **Blob**<br>`blob`{#proceduralpart-blob} | A rounded volume: a leaf crown, boulder, cap or coral head. | [Blob](#partblob) | Not set |
+| **Branches**<br>`branches`{#proceduralpart-branches} | Copies of a part grown out of this part's parent along its length. | [Branches](#partbranches) | Not set |
+| **Cluster**<br>`cluster`{#proceduralpart-cluster} | Copies of a part placed around this spot. | [Cluster](#partcluster) | Not set |
+| **Colony**<br>`colony`{#proceduralpart-colony} | Branches that grow toward free space inside a crown. | [Colony](#partcolony) | Not set |
+| **Field**<br>`field`{#proceduralpart-field} | A solid cut from noise. | [Rock from noise](#partfield) | Not set |
+| **Object**<br>`object`{#proceduralpart-object} | Another object placed here. | [Object as a part](#partobject) | Not set |
+| **Box**<br>`box`{#proceduralpart-box} | A square block of material, solid or hollow. | [Box](/iris/studio/settings/procedural-buildings#partbox) | Not set |
+| **Wall**<br>`wall`{#proceduralpart-wall} | A straight wall. | [Wall](/iris/studio/settings/procedural-buildings#partwall) | Not set |
+| **Roof**<br>`roof`{#proceduralpart-roof} | A roof over the parent, or over its own width and depth. | [Roof](/iris/studio/settings/procedural-buildings#partroof) | Not set |
+| **Steps**<br>`steps`{#proceduralpart-steps} | Steps up from here, straight or winding. | [Steps](/iris/studio/settings/procedural-buildings#partsteps) | Not set |
+| **Building**<br>`building`{#proceduralpart-building} | A whole building. | [Building](/iris/studio/settings/procedural-buildings#partbuilding) | Not set |
+| **Blocks**<br>`blocks`{#proceduralpart-blocks} | Single blocks around this spot, such as a bench, a lamp or a market stall. Its front is to the south. | List. Each entry: [block of a piece of furniture](/iris/studio/settings/procedural-buildings#furnitureblock) | Empty |
+| **Turn**<br>`turn`{#proceduralpart-turn} | Degrees a box, wall, roof, steps, building or set of blocks is turned clockwise, seen from above. What grows from it is not turned. | Whole number: `0`, `90`, `180` or `270` | `0` |
+| **Choose**<br>`choose`{#proceduralpart-choose} | Alternatives, one of which grows here instead of this part's own shape. | List. Each entry: [alternative](#proceduralchoice) | Empty |
+| **Chance**<br>`chance`{#proceduralpart-chance} | The chance this part grows at all, with everything on it. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `1` |
+| **When**<br>`when`{#proceduralpart-when} | What has to hold for this part to grow. | [Condition](#proceduralcondition) | Not set |
+| **Anchor**<br>`anchor`{#proceduralpart-anchor} | Names this spot for whatever places the object, such as entrance for where a path arrives from the front, the south. | Text | Empty |
+| **Children**<br>`children`{#proceduralpart-children} | The parts that grow from this one. | List. Each entry: [part](#proceduralpart) | Empty |
+
+## Shift {#partoffset}
+
+A shift in blocks along each axis. Each axis takes a number or a \[min, max\] range.
+
+Used by [Part: Offset](#proceduralpart-offset).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **X**<br>`x`{#partoffset-x} | Blocks east (negative is west). | [Number, range or curve](/iris/studio/settings/values#numbers) | `0` |
+| **Y**<br>`y`{#partoffset-y} | Blocks up (negative is down). | [Number, range or curve](/iris/studio/settings/values#numbers) | `0` |
+| **Z**<br>`z`{#partoffset-z} | Blocks south (negative is north). | [Number, range or curve](/iris/studio/settings/values#numbers) | `0` |
+
+## Stem {#partstem}
+
+A line that grows from where the part sits: a trunk, branch, spire, stalk, root or shard. Values given as a curve run over where the stem sits on its parent, except taper, lean curve, bend curve and helix radius, which run from the stem's base (0) to its tip (1).
+
+Used by [Part: Stem](#proceduralpart-stem).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Length**<br>`length`{#partstem-length} | How long the stem grows, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers) | `8` |
+| **Length scale**<br>`lengthScale`{#partstem-lengthScale} | If above 0, the stem is this fraction of its parent stem's length instead, for branches that shrink as they split. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 or more | `0` |
+| **Radius**<br>`radius`{#partstem-radius} | The radius at the base in blocks. 0.5 is one block wide. | [Number, range or curve](/iris/studio/settings/values#numbers) | `0.5` |
+| **Taper**<br>`taper`{#partstem-taper} | A multiplier on the radius from the base (0) to the tip (1), such as \[\[0, 1\], \[1, 0\]\] to taper to a point. | [Number, range or curve](/iris/studio/settings/values#numbers) | `1` |
+| **Section**<br>`section`{#partstem-section} | The cross-section of the stem. | `ROUND`, `SQUARE`, `DIAMOND` or `HEX`, see [what they do](#values-partsection) | `ROUND` |
+| **Pitch**<br>`pitch`{#partstem-pitch} | The angle in degrees above the horizon the stem grows toward: 90 is straight up, -90 straight down. Unset, it carries on its parent's direction (up for a root part). | [Number, range or curve](/iris/studio/settings/values#numbers) | As the part it belongs to |
+| **Azimuth**<br>`azimuth`{#partstem-azimuth} | The compass direction in degrees the stem grows toward when pitch is set. Unset, it keeps its parent's direction, or grows toward its facing. | [Number, range or curve](/iris/studio/settings/values#numbers) | As the part it belongs to |
+| **Facing**<br>`facing`{#partstem-facing} | The compass direction in degrees the stem leans and bends toward. Unset, it leans away from the center of its cluster or branch, or a random way. | [Number, range or curve](/iris/studio/settings/values#numbers) | Outward |
+| **Lean**<br>`lean`{#partstem-lean} | How far the stem leans, in degrees from its direction, by the time it reaches its tip. | [Number, range or curve](/iris/studio/settings/values#numbers) | `0` |
+| **Lean curve**<br>`leanCurve`{#partstem-leanCurve} | How the lean builds up from base (0) to tip (1), from 0 to 1. | [Number, range or curve](/iris/studio/settings/values#numbers) | `{"shape": "linear"}` |
+| **Bend**<br>`bend`{#partstem-bend} | How far the stem turns, in degrees, by its tip: 90 turns an upright stem sideways, 180 brings it back down like an arch. | [Number, range or curve](/iris/studio/settings/values#numbers) | `0` |
+| **Bend curve**<br>`bendCurve`{#partstem-bendCurve} | How the bend builds up from base (0) to tip (1), from 0 to 1. | [Number, range or curve](/iris/studio/settings/values#numbers) | `{"shape": "linear"}` |
+| **Droop**<br>`droop`{#partstem-droop} | How much the stem sags under its own weight, as a fraction of its length: 0.2 drops the tip a fifth of the length. | [Number, range or curve](/iris/studio/settings/values#numbers) | `0` |
+| **Sway**<br>`sway`{#partstem-sway} | How far the stem wanders sideways at random, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers) | `0` |
+| **Wave**<br>`wave`{#partstem-wave} | How far the stem waves from side to side, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers) | `0` |
+| **Wave periods**<br>`wavePeriods`{#partstem-wavePeriods} | How many full waves the stem makes over its length. | [Number, range or curve](/iris/studio/settings/values#numbers) | `1` |
+| **Helix radius**<br>`helixRadius`{#partstem-helixRadius} | The radius in blocks of a corkscrew the stem winds around, from base (0) to tip (1). It starts on the facing side, so copies facing apart wind as a double helix. | [Number, range or curve](/iris/studio/settings/values#numbers) | `0` |
+| **Helix turns**<br>`helixTurns`{#partstem-helixTurns} | How many full turns the corkscrew makes over the stem's length. | [Number, range or curve](/iris/studio/settings/values#numbers) | `1` |
+| **Roughness**<br>`roughness`{#partstem-roughness} | How rough the surface is, from 0 (smooth) to 1 (heavily pitted). | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **Jitter**<br>`jitter`{#partstem-jitter} | How many blocks along the surface are knocked off at random, from 0 to 1. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+
+## Blob {#partblob}
+
+A rounded volume centered where the part sits: a leaf crown, boulder, cap, coral head or base. Values given as a curve run over where the blob sits on its parent.
+
+Used by [Part: Blob](#proceduralpart-blob).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Radius**<br>`radius`{#partblob-radius} | The horizontal radius in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers) | `2` |
+| **Height**<br>`height`{#partblob-height} | How far the blob reaches above its center, in blocks. Unset, it matches the radius. | [Number, range or curve](/iris/studio/settings/values#numbers) | As [`radius`](#partblob-radius) |
+| **Depth**<br>`depth`{#partblob-depth} | How far the blob reaches below its center, in blocks. Unset, it matches the height; 0 makes a dome. | [Number, range or curve](/iris/studio/settings/values#numbers) | As [`height`](#partblob-height) |
+| **Stretch X**<br>`stretchX`{#partblob-stretchX} | Stretches the blob along east-west; 0.1 flattens it into a north-south fan. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 or more | `1` |
+| **Stretch Z**<br>`stretchZ`{#partblob-stretchZ} | Stretches the blob along north-south; 0.1 flattens it into an east-west fan. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 or more | `1` |
+| **Profile**<br>`profile`{#partblob-profile} | A multiplier on the radius from the bottom (0) to the top (1) of the blob. Unset, the blob is an ellipsoid; \[\[0, 1\], \[1, 0\]\] makes a cone, \[\[0, 1\], \[1, 1\]\] a cylinder. | [Number, range or curve](/iris/studio/settings/values#numbers) | Ellipsoid |
+| **Section**<br>`section`{#partblob-section} | The horizontal cross-section of the blob. | `ROUND`, `SQUARE`, `DIAMOND` or `HEX`, see [what they do](#values-partsection) | `ROUND` |
+| **Shell**<br>`shell`{#partblob-shell} | If above 0, the blob is hollow, keeping only the blocks this many blocks or fewer from its surface. | [Number, range or curve](/iris/studio/settings/values#numbers) | `0` |
+| **Open**<br>`open`{#partblob-open} | If true the shell has no floor: only the surface above and around counts, like a mushroom cap. | `true` or `false` | `false` |
+| **Roughness**<br>`roughness`{#partblob-roughness} | How lumpy the surface is, from 0 (smooth) to 1 (very lumpy). | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **Jitter**<br>`jitter`{#partblob-jitter} | How many blocks along the surface are knocked off at random, from 0 to 1. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+
+## Branches {#partbranches}
+
+Grows copies of a part out of its parent: branches off a trunk, arms off a coral stalk, forks at a tip. Values given as a curve run from the parent's base (0) to its tip (1).
+
+Used by [Part: Branches](#proceduralpart-branches).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Part**<br>`part`{#partbranches-part} | The part each copy is made of. | [Part](#proceduralpart) | **Required** |
+| **Count**<br>`count`{#partbranches-count} | How many copies grow. Ignored when chance is set. | [Number, range or curve](/iris/studio/settings/values#numbers) | `4` |
+| **Chance**<br>`chance`{#partbranches-chance} | If set, every block along the parent rolls this chance to grow a copy, such as `{"shape": "power", "exponent": 2}` for more toward the top. | [Number, range or curve](/iris/studio/settings/values#numbers) | Not set |
+| **Along**<br>`along`{#partbranches-along} | The stretch of the parent copies grow from; from 1 to 1 grows them all at the tip. | [Stretch of a part](#proceduralspan) | The defaults of [Stretch of a part](#proceduralspan) |
+| **Azimuth**<br>`azimuth`{#partbranches-azimuth} | Which way around the parent each copy points. | `RANDOM`, `GOLDEN`, `ALTERNATE`, `WHORL`, `EVEN` or `FAN`, see [what they do](#values-branchazimuth) | `RANDOM` |
+| **Azimuth offset**<br>`azimuthOffset`{#partbranches-azimuthOffset} | Turns every copy this many degrees further around the parent. | [Number, range or curve](/iris/studio/settings/values#numbers) | `0` |
+| **Whorl**<br>`whorl`{#partbranches-whorl} | How many copies make a ring for the `WHORL` azimuth. | Whole number, 1 or more | `4` |
+| **Fan**<br>`fan`{#partbranches-fan} | The degrees between copies for the `FAN` azimuth. | [Number, range or curve](/iris/studio/settings/values#numbers) | `40` |
+| **Pitch**<br>`pitch`{#partbranches-pitch} | The angle in degrees above the horizon each copy grows toward; negative droops. With relative set, the angle is added to the parent's own. | [Number, range or curve](/iris/studio/settings/values#numbers) | `0` |
+| **Relative**<br>`relative`{#partbranches-relative} | If true the copies point relative to the parent's direction instead of the compass, as forks and twigs do. | `true` or `false` | `false` |
+| **Depth**<br>`depth`{#partbranches-depth} | How many times branching repeats: 2 grows copies off the copies too, and so on. | Whole number, 1 to 6 | `1` |
+
+## Stretch of a part {#proceduralspan}
+
+A stretch between two points from 0 to 1, such as from the base (0) to the tip (1) of a part.
+
+Used by [Swap within a material: Height](#materialrule-height), [Swap within a material: Along](#materialrule-along), [Branches: Along](#partbranches-along), [Condition: Decay](#proceduralcondition-decay).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **From**<br>`from`{#proceduralspan-from} | Where the stretch starts. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **To**<br>`to`{#proceduralspan-to} | Where the stretch ends. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `1` |
+
+## Cluster {#partcluster}
+
+Places copies of a part around a center: columns in a causeway, peaks on an iceberg, shards on a crystal. Each copy leans away from the center unless its stem says otherwise.
+
+Used by [Part: Cluster](#proceduralpart-cluster).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Part**<br>`part`{#partcluster-part} | The part each copy is made of. | [Part](#proceduralpart) | **Required** |
+| **Count**<br>`count`{#partcluster-count} | How many copies to place. `SURFACE` places fewer when there is no room for more. | [Number, range or curve](/iris/studio/settings/values#numbers) | `5` |
+| **Radius**<br>`radius`{#partcluster-radius} | How far sideways from the center copies are placed, in blocks. Unset, 2, or for `SURFACE` as far as the role reaches. | [Number, range or curve](/iris/studio/settings/values#numbers) | `2` |
+| **Layout**<br>`layout`{#partcluster-layout} | How the copies are laid out. | `RANDOM`, `RING`, `LINE`, `GOLDEN`, `GRID` or `SURFACE`, see [what they do](#values-clusterlayout) | `RANDOM` |
+| **Facing**<br>`facing`{#partcluster-facing} | The compass direction in degrees a `LINE` runs, the first copy of a `RING` or `GOLDEN` layout sits, or the rows of a `GRID` look. Unset, any direction. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | Random |
+| **Rows**<br>`rows`{#partcluster-rows} | How many rows a `GRID` has. Unset, as many as it has columns. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 256 | Fitted |
+| **Spacing**<br>`spacing`{#partcluster-spacing} | Blocks between the copies of a `GRID`, or the least between any two for `SURFACE`. Unset, a `GRID` fills the radius. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 256 | Fitted |
+| **On**<br>`on`{#partcluster-on} | The role `SURFACE` covers. Unset, everything placed so far. | A name from `materials.role` | Not set |
+| **Face**<br>`face`{#partcluster-face} | The faces `SURFACE` covers. | `ANY`, `UP`, `DOWN` or `SIDE`, see [what they do](#values-ruleface) | `ANY` |
+| **Tilt**<br>`tilt`{#partcluster-tilt} | How far each copy tilts away from the center, in degrees from straight up, or for `SURFACE` from straight out. A range gives each copy its own tilt; a curve runs from the center (0) to the edge (1). | [Number, range or curve](/iris/studio/settings/values#numbers) | `0` |
+
+## Colony {#partcolony}
+
+Branches that grow toward free space inside a crown, splitting where space opens up. For trees, roots, vines and coral: it grows up unless pitch points it down or sideways.
+
+Used by [Part: Colony](#proceduralpart-colony).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Radius**<br>`radius`{#partcolony-radius} | How far the crown reaches from its middle, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), 0.5 to 96 | `6` |
+| **Height**<br>`height`{#partcolony-height} | How tall the crown is, in blocks, measured the way the colony grows. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 256 | `8` |
+| **Crown**<br>`crown`{#partcolony-crown} | The form of the crown. | One of [7 values](#values-colonycrown) | `ROUND` |
+| **Profile**<br>`profile`{#partcolony-profile} | The width of the crown from its near end (0) to its far end (1), as a fraction of the radius. Set, it is used instead of the crown's form. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 2 | As [`crown`](#partcolony-crown) |
+| **Hollow**<br>`hollow`{#partcolony-hollow} | How much of the crown's middle stays free of twigs, from 0 to 1, for long bare branches that only fill out at the edge. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **Flatten**<br>`flatten`{#partcolony-flatten} | Squeezes the crown into a fan, from 0 (round) to 1 (flat). | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **Sweep**<br>`sweep`{#partcolony-sweep} | How far the crown sits off to one side, in blocks, like a tree bent by wind. | [Number, range or curve](/iris/studio/settings/values#numbers), -256 to 256 | `0` |
+| **Trunk**<br>`trunk`{#partcolony-trunk} | How far the trunk grows before the crown starts, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 256 | `4` |
+| **Trunk radius**<br>`trunkRadius`{#partcolony-trunkRadius} | The radius of the trunk at its base, in blocks. 0.5 is one block wide. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 256 | `0.5` |
+| **Taper**<br>`taper`{#partcolony-taper} | How thick branches stay as they split. At 1 a branch carrying half the tree is half as thick as the trunk; 2 is like most trees, 4 keeps even small limbs heavy. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 8 | `2` |
+| **Points**<br>`points`{#partcolony-points} | How many spots in the crown the branches grow toward. More gives more and finer branches. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 2000 | `80` |
+| **Spacing**<br>`spacing`{#partcolony-spacing} | How close a branch gets to such a spot before it is done with it, in blocks. More leaves wider gaps between branches. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 256 | `2` |
+| **Reach**<br>`reach`{#partcolony-reach} | How far away a branch notices such a spot, in blocks. Less makes it wander more. Unset, any distance. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 256 | Not set |
+| **Droop**<br>`droop`{#partcolony-droop} | How strongly branches hang, from the trunk (0) to the edge of the crown (1). 1 pulls them well down, below 0 turns them up. | [Number, range or curve](/iris/studio/settings/values#numbers), -2 to 2 | `0` |
+| **Gnarl**<br>`gnarl`{#partcolony-gnarl} | How crooked the trunk and branches are, from 0 to 1. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0.15` |
+| **Pitch**<br>`pitch`{#partcolony-pitch} | The angle in degrees above the horizon the colony grows toward: 90 is straight up, -90 straight down, 0 sideways. Unset, it carries on its parent's direction (up for a root part). | [Number, range or curve](/iris/studio/settings/values#numbers), -90 to 90 | As the part it belongs to |
+| **Azimuth**<br>`azimuth`{#partcolony-azimuth} | The compass direction in degrees the colony grows toward when pitch is set. Unset, its facing. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | As [`facing`](#partcolony-facing) |
+| **Facing**<br>`facing`{#partcolony-facing} | The compass direction in degrees the sweep goes and a fan lies along. Unset, away from the center of its cluster or branch, or a random way. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | Outward |
+| **Part**<br>`part`{#partcolony-part} | The part that grows at the tip of every branch, such as a clump of leaves. Values given as a curve run from the near end of the crown (0) to its far end (1). | [Part](#proceduralpart) | Not set |
+
+## Rock from noise {#partfield}
+
+A solid cut from noise, standing on its spot. For eroded rock, layered cliffs, honeycomb and hollow masses. Nothing it leaves floats.
+
+Used by [Part: Field](#proceduralpart-field).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Radius**<br>`radius`{#partfield-radius} | How far it reaches from its middle, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), 0.5 to 96 | `6` |
+| **Height**<br>`height`{#partfield-height} | How tall it is, in blocks. Below 0 it hangs down from its spot instead. | [Number, range or curve](/iris/studio/settings/values#numbers), -256 to 256 | `8` |
+| **Profile**<br>`profile`{#partfield-profile} | Its width from its base (0) to its top (1), as a fraction of the radius. Unset, a boulder. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 2 | Boulder |
+| **Stretch**<br>`stretch`{#partfield-stretch} | How many times longer it is along its facing than across it. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 8 | `1` |
+| **Facing**<br>`facing`{#partfield-facing} | The compass direction in degrees it is stretched and leans toward. Unset, away from the center of its cluster or branch, or a random way. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | Outward |
+| **Lean**<br>`lean`{#partfield-lean} | How far its top sits off to one side, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), -256 to 256 | `0` |
+| **Erosion**<br>`erosion`{#partfield-erosion} | How deep weather has cut into it, from 0 (smooth) to 1 (ragged, with overhangs and gullies). | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0.4` |
+| **Scale**<br>`scale`{#partfield-scale} | How far apart the bumps and gullies of erosion are, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 256 | `5` |
+| **Ledges**<br>`ledges`{#partfield-ledges} | How far hard rock layers stand out over soft ones, from 0 to 1. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **Layer**<br>`layer`{#partfield-layer} | How thick each rock layer is, in blocks, when it has ledges. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 256 | `[2, 3]` |
+| **Dip**<br>`dip`{#partfield-dip} | How steeply the rock layers tilt, in degrees. | [Number, range or curve](/iris/studio/settings/values#numbers), -80 to 80 | `0` |
+| **Holes**<br>`holes`{#partfield-holes} | How much of its surface has round pockets, from 0 to 1. 1 is a honeycomb. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **Hole size**<br>`holeSize`{#partfield-holeSize} | How wide each pocket is, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 256 | `3` |
+| **Shell**<br>`shell`{#partfield-shell} | Hollows it out, leaving a wall this many blocks thick. 0 keeps it solid. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 256 | `0` |
+| **Terraces**<br>`terraces`{#partfield-terraces} | Steps its slopes into terraces this many blocks high. 0 or 1 leaves them smooth. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 256 | `0` |
+| **Facets**<br>`facets`{#partfield-facets} | How many flat faces it has, for angular boulders and crystals. 0 leaves it round. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 24 | `0` |
+| **Cracks**<br>`cracks`{#partfield-cracks} | How many cracks split it. The piece beyond a crack may have sunk a little. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 12 | `0` |
+| **Undercut**<br>`undercut`{#partfield-undercut} | How far its foot is cut back so it overhangs, from 0 to 1. The side it rests on stays flat. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+
+## Object as a part {#partobject}
+
+Another object placed as a part, standing on its spot: a procedural object or a saved one. It keeps its own blocks; give the part a role of its own to decorate them.
+
+Used by [Part: Object](#proceduralpart-object).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Place**<br>`place`{#partobject-place} | The objects to choose from. | List. Each entry: name of an object in `objects`, or of a [recipe](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
+| **Facing**<br>`facing`{#partobject-facing} | The compass direction in degrees its front looks, to the nearest quarter turn. 0 is south, the way objects are drawn. Unset, away from the center of its cluster or branch, or as drawn. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | Outward |
+| **Mirror**<br>`mirror`{#partobject-mirror} | Whether it may be flipped left to right. | `NONE` or `RANDOM`, see [what they do](/iris/studio/settings/object-placement#values-objectmirror) | `NONE` |
+
+## Alternative {#proceduralchoice}
+
+One of the alternatives a part chooses from.
+
+Used by [Part: Choose](#proceduralpart-choose).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Part**<br>`part`{#proceduralchoice-part} | The part that grows when this alternative is chosen, where the choosing part sits. Without shapes or children it leaves the spot empty. | [Part](#proceduralpart) | **Required** |
+| **Weight**<br>`weight`{#proceduralchoice-weight} | How often this alternative is chosen compared to the others. | Whole number, 1 to 1000 | `1` |
+
+## Condition {#proceduralcondition}
+
+When something is there. Everything that is set has to hold.
+
+Used by [Roof: When](/iris/studio/settings/procedural-buildings#partroof-when), [Furniture: When](/iris/studio/settings/procedural-buildings#roomfurniture-when), [Decoration: When](#proceduraldecoration-when), [Block with contents: When](#proceduralfixture-when), [Part: When](#proceduralpart-when).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Param**<br>`param`{#proceduralcondition-param} | The param whose value is checked against min and max. | A name from `params.name` | Empty |
+| **Min**<br>`min`{#proceduralcondition-min} | The lowest value of the param, included. | Number | Not set |
+| **Max**<br>`max`{#proceduralcondition-max} | The highest value of the param, included. | Number | Not set |
+| **Theme**<br>`theme`{#proceduralcondition-theme} | The theme that has to be drawn. | A name from `themes.name` | Empty |
+| **Decay**<br>`decay`{#proceduralcondition-decay} | How worn the object has to be, from 0 (intact) to 1 (only foundations). A "from" of 0.3 is only met by ruins. | [Stretch of a part](#proceduralspan) | Not set |
+
+## Material {#proceduralmaterial}
+
+The blocks of one role. Logs are turned along the part they belong to, and leaves get decay distances.
+
+Used by [Procedural objects: Materials](/iris/studio/settings/procedural#materials), [Theme: Materials](#proceduraltheme-materials).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Role**<br>`role`{#proceduralmaterial-role} | The role the parts refer to, such as wood, leaves, rock or cap. | Text | **Required.** Starts as `main` |
+| **Takes**<br>`takes`{#proceduralmaterial-takes} | The role of the theme's material it takes instead of the one for its own role, such as a theme's stone for the walls of a tower among timber houses. | A name from `themes.materials.role`, or another name | Empty |
+| **Block**<br>`block`{#proceduralmaterial-block} | The block. Ignored when palette is set. | [Block](/iris/studio/80-settings#block) | `minecraft:stone` |
+| **Palette**<br>`palette`{#proceduralmaterial-palette} | A noise palette mixing several blocks. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Bands**<br>`bands`{#proceduralmaterial-bands} | If above 0, the palette changes every this many blocks of height, for strata. | Whole number, 0 or more | `0` |
+| **Smooth**<br>`smooth`{#proceduralmaterial-smooth} | If true stepped edges are rounded off with stairs and slabs of the same material. | `true` or `false` | `false` |
+| **Forms**<br>`forms`{#proceduralmaterial-forms} | Blocks used for this material's stairs, slabs, fences and doors instead of the ones named after its block. | [Cut blocks of a material](/iris/studio/settings/procedural-buildings#materialforms) | Not set |
+| **Rules**<br>`rules`{#proceduralmaterial-rules} | Swaps for blocks that meet conditions; the first rule that applies wins. | List. Each entry: [swap within a material](#materialrule) | Empty |
+
+## Swap within a material {#materialrule}
+
+Swaps a material's block where its conditions hold, such as moss on top faces or a cap on the highest blocks. Use `minecraft:air` to erode blocks away.
+
+Used by [Material: Rules](#proceduralmaterial-rules).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Block**<br>`block`{#materialrule-block} | The block to swap in. Ignored when palette is set. | [Block](/iris/studio/80-settings#block) | Not set |
+| **Palette**<br>`palette`{#materialrule-palette} | A noise palette to swap in. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Bands**<br>`bands`{#materialrule-bands} | If above 0, the palette changes every this many blocks of height, for strata. | Whole number, 0 or more | `0` |
+| **Chance**<br>`chance`{#materialrule-chance} | The chance a block that meets the conditions is swapped. A curve runs from the bottom (0) to the top (1) of the object. | [Number, range or curve](/iris/studio/settings/values#numbers) | `1` |
+| **Pattern**<br>`pattern`{#materialrule-pattern} | How the chance is spread over the blocks. | `RANDOM` or `PATCHES`, see [what they do](#values-partpattern) | `RANDOM` |
+| **Scale**<br>`scale`{#materialrule-scale} | The size of the patches in blocks for the `PATCHES` pattern. | Number, 1 or more | `3` |
+| **Height**<br>`height`{#materialrule-height} | Only swaps blocks within this stretch of the object's height, from the bottom (0) to the top (1). | [Stretch of a part](#proceduralspan) | Not set |
+| **Along**<br>`along`{#materialrule-along} | Only swaps blocks within this stretch of their own part, from its base (0) to its tip (1). | [Stretch of a part](#proceduralspan) | Not set |
+| **Face**<br>`face`{#materialrule-face} | Only swaps blocks open to the air on this side. | `ANY`, `UP`, `DOWN` or `SIDE`, see [what they do](#values-ruleface) | Not set |
+
+## Decoration {#proceduraldecoration}
+
+Blocks placed against the finished object, such as vines, moss, fruit or lanterns. Vines and lichen attach to the block they touch.
+
+Used by [Procedural objects: Decorations](/iris/studio/settings/procedural#decorations), [Wear: Overgrowth](#proceduralwear-overgrowth), [Dungeon: Overgrowth](/iris/studio/settings/structure-layouts#dungeonlayout-overgrowth).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Block**<br>`block`{#proceduraldecoration-block} | The block to place. Ignored when palette is set. | [Block](/iris/studio/80-settings#block) | `minecraft:vine` |
+| **Palette**<br>`palette`{#proceduraldecoration-palette} | A noise palette to place. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Takes**<br>`takes`{#proceduraldecoration-takes} | The role of a theme's material to place instead, such as climbers that are vines in one theme and air in another. Themes without it leave the block as it is. | A name from `themes.materials.role`, or another name | Empty |
+| **On**<br>`on`{#proceduraldecoration-on} | The roles to decorate. Empty decorates every block. | List. Each entry: a name from `materials.role` | Empty |
+| **At**<br>`at`{#proceduraldecoration-at} | Where on those blocks to place it. | One of [7 values](#values-decorationspot) | `SIDE` |
+| **Chance**<br>`chance`{#proceduraldecoration-chance} | The chance each spot gets one. | Number, 0 to 1 | `0.3` |
+| **Pattern**<br>`pattern`{#proceduraldecoration-pattern} | How the chance is spread over the spots. | `RANDOM` or `PATCHES`, see [what they do](#values-partpattern) | `RANDOM` |
+| **Scale**<br>`scale`{#proceduraldecoration-scale} | The size of the patches in blocks for the `PATCHES` pattern. | Number, 1 or more | `3` |
+| **Length**<br>`length`{#proceduraldecoration-length} | How many blocks long a strand hangs down for `SIDE`, `BELOW` and `BOTTOM`. Vines need a whole block beside them to start from and can hang on below it. Lichen and ladders stop where that block ends. | [Number, range or curve](/iris/studio/settings/values#numbers) | `1` |
+| **Radius**<br>`radius`{#proceduraldecoration-radius} | How far from where the object stands `GROUND` decorations spread, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers) | `3` |
+| **Max**<br>`max`{#proceduraldecoration-max} | The most of these one object gets, on spots picked at random. 0 sets no limit. | Whole number, 0 to 4096 | `0` |
+| **Loot**<br>`loot`{#proceduraldecoration-loot} | Loot tables when the block is a container, from this pack or the game such as `minecraft:chests/simple_dungeon`. One is rolled. | List. Each entry: name of a file in [`loot`](/iris/studio/settings/loot) or [loot table](/iris/studio/80-settings#loot-table) | Empty |
+| **Spawner**<br>`spawner`{#proceduraldecoration-spawner} | The entity a spawner makes, such as `minecraft:zombie`. | [Entity type](/iris/studio/80-settings#entity-type) | Empty |
+| **Marker**<br>`marker`{#proceduraldecoration-marker} | The marker placed on each block, whose spawners bring villagers or mobs. | Name of a file in [`markers`](/iris/studio/settings/markers) | Empty |
+| **When**<br>`when`{#proceduraldecoration-when} | What has to hold for it to be placed. | [Condition](#proceduralcondition) | Not set |
+
+## Block with contents {#proceduralfixture}
+
+A block with something in it: a chest with loot, a spawner, a sign, or a block mobs spawn on.
+
+Used by [Block of a piece of furniture: Fixture](/iris/studio/settings/procedural-buildings#furnitureblock-fixture).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Block**<br>`block`{#proceduralfixture-block} | The block. | [Block](/iris/studio/80-settings#block) | `minecraft:chest` |
+| **Loot**<br>`loot`{#proceduralfixture-loot} | Loot tables for a container, from this pack or the game such as `minecraft:chests/simple_dungeon`. One is rolled. | List. Each entry: name of a file in [`loot`](/iris/studio/settings/loot) or [loot table](/iris/studio/80-settings#loot-table) | Empty |
+| **Spawner**<br>`spawner`{#proceduralfixture-spawner} | The entity a spawner makes, such as `minecraft:zombie`. | [Entity type](/iris/studio/80-settings#entity-type) | Empty |
+| **Marker**<br>`marker`{#proceduralfixture-marker} | The marker placed on this block, whose spawners bring villagers or mobs. | Name of a file in [`markers`](/iris/studio/settings/markers) | Empty |
+| **Sign**<br>`sign`{#proceduralfixture-sign} | The lines written on a sign. | List of texts | Empty |
+| **When**<br>`when`{#proceduralfixture-when} | What has to hold for the block to have its contents. Otherwise it is a plain block. | [Condition](#proceduralcondition) | Not set |
+
+## Param {#proceduralparam}
+
+A number with a name. It is rolled once for each version of the object, and every part can use it as `{"param": "name", "times": 0.5, "plus": 1}`, so that sizes that belong together stay in proportion. A structure can set it too.
+
+Used by [Procedural objects: Params](/iris/studio/settings/procedural#params), [Theme: Params](#proceduraltheme-params).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Name**<br>`name`{#proceduralparam-name} | The name part values use. A structure sets width and depth to fit the plot, and a cave placement sets room to the free height. | Text | **Required** |
+| **Value**<br>`value`{#proceduralparam-value} | The value, rolled once per variant when nothing else sets it. | [Number, range or curve](/iris/studio/settings/values#numbers) | `1` |
+| **Whole**<br>`whole`{#proceduralparam-whole} | If true the value is a whole number, as sizes in blocks and numbered kinds are. | `true` or `false` | `false` |
+
+## Theme {#proceduraltheme}
+
+Materials that go together. One theme is drawn per variant, and its materials replace the object's materials of the same roles. A structure may give every building in it the same theme.
+
+Used by [Procedural objects: Themes](/iris/studio/settings/procedural#themes), [Layout: Themes](/iris/studio/settings/structure-layouts#structurelayout-themes).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Materials**<br>`materials`{#proceduraltheme-materials} | The materials, one per role. | List. Each entry: [material](#proceduralmaterial) | **Required** |
+| **Name**<br>`name`{#proceduraltheme-name} | A name conditions can check for. | Text | Empty |
+| **Weight**<br>`weight`{#proceduraltheme-weight} | How often this theme is drawn compared to the others. | Whole number, 1 to 1000 | `1` |
+| **Params**<br>`params`{#proceduraltheme-params} | Values the theme gives to params of the object, such as one that picks the kind of roof. A param the object does not have is left out, and one the structure sets stays as set. | List. Each entry: [param](#proceduralparam) | Empty |
+
+## Wear {#proceduralwear}
+
+How time has worn the object down. Blocks fall away from the top and the open edges, whatever is left hanging drops, and part of it piles up as rubble.
+
+Used by [Procedural objects: Wear](/iris/studio/settings/procedural#wear).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Decay**<br>`decay`{#proceduralwear-decay} | How far gone it is, from 0 (intact) to 1 (only foundations). A structure placing this object may set it instead. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **Keep**<br>`keep`{#proceduralwear-keep} | Roles that never wear away by themselves, such as foundations. They still fall when nothing holds them up any more. | List. Each entry: a name from `materials.role` | Empty |
+| **Rubble**<br>`rubble`{#proceduralwear-rubble} | The share of fallen blocks that lies around as rubble, from 0 to 1. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0.3` |
+| **Overgrowth**<br>`overgrowth`{#proceduralwear-overgrowth} | What grows over the worn parts. Its chance is scaled by the decay. A spawner only goes where a floor or roof is left over it. | List. Each entry: [decoration](#proceduraldecoration) | Empty |
+
+## Values to choose from {#choices}
+
+### Branches, Azimuth {#values-branchazimuth}
+
+Used by [Branches: Azimuth](#partbranches-azimuth).
+
+| Value | What it does |
+|---|---|
+| `RANDOM` | Any direction. |
+| `GOLDEN` | Each branch turns the golden angle (about 137.5 degrees) from the last, so none line up. |
+| `ALTERNATE` | Each branch points opposite the last. |
+| `WHORL` | Branches come in rings of 'whorl' evenly spaced branches. |
+| `EVEN` | All branches are spread evenly around the parent. |
+| `FAN` | Branches fan out side by side around the parent's own direction, 'fan' degrees apart. |
+
+### Cluster, Layout {#values-clusterlayout}
+
+Used by [Cluster: Layout](#partcluster-layout).
+
+| Value | What it does |
+|---|---|
+| `RANDOM` | Anywhere inside the radius. |
+| `RING` | Evenly spaced on a circle of the radius. |
+| `LINE` | In a row across the radius. |
+| `GOLDEN` | A sunflower spiral filling the radius evenly. |
+| `GRID` | In rows and columns. |
+| `SURFACE` | Over the open faces of a role earlier parts placed, each copy growing straight out of its face, such as fungi on a log. |
+
+### Colony, Crown {#values-colonycrown}
+
+Used by [Colony: Crown](#partcolony-crown).
+
+| Value | What it does |
+|---|---|
+| `ROUND` | A ball. |
+| `DOME` | Widest at the near end, rounded at the far end. |
+| `CONE` | Widest at the near end, narrowing to a point. |
+| `VASE` | Narrow at the near end, opening up toward the far end. |
+| `COLUMN` | As wide all the way. |
+| `UMBRELLA` | A flat layer at the far end, over bare branches. |
+| `TIERS` | Three flat layers with gaps between them, like a cedar. |
+
+### Decoration, At {#values-decorationspot}
+
+Used by [Decoration: At](#proceduraldecoration-at).
+
+| Value | What it does |
+|---|---|
+| `ABOVE` | On every block that is open above. |
+| `BELOW` | Under every block that is open below; set length for hanging strands. |
+| `SIDE` | Against every open horizontal side; set length for hanging strands. |
+| `TOP` | On the highest block of each column. |
+| `BOTTOM` | Under the lowest block of each column; set length for hanging strands. |
+| `TIPS` | Just past the end of every stem. |
+| `GROUND` | On the ground around where the object stands, out to the radius. |
+
+### Part, Mode {#values-partmode}
+
+Used by [Part: Mode](#proceduralpart-mode).
+
+| Value | What it does |
+|---|---|
+| `ADD` | Places blocks, replacing whatever earlier parts put there. |
+| `FILL` | Places blocks only where nothing is yet, like leaves around wood. |
+| `CARVE` | Removes the blocks earlier parts put inside this part's shape. |
+
+### Swap within a material, Pattern {#values-partpattern}
+
+Used by [Swap within a material: Pattern](#materialrule-pattern), [Decoration: Pattern](#proceduraldecoration-pattern), [Part: Pattern](#proceduralpart-pattern).
+
+| Value | What it does |
+|---|---|
+| `RANDOM` | Every block rolls on its own, for an even speckle. |
+| `PATCHES` | Smooth noise decides, so blocks come in patches the size of the scale. |
+
+### Blob, Section {#values-partsection}
+
+Used by [Blob: Section](#partblob-section), [Stem: Section](#partstem-section).
+
+| Value | What it does |
+|---|---|
+| `ROUND` | A circle. |
+| `SQUARE` | A square, like a vanilla trunk. |
+| `DIAMOND` | A diamond (a square turned 45 degrees). |
+| `HEX` | A hexagon, like a basalt column. |
+
+### Swap within a material, Face {#values-ruleface}
+
+Used by [Swap within a material: Face](#materialrule-face), [Cluster: Face](#partcluster-face).
+
+| Value | What it does |
+|---|---|
+| `ANY` | Any side open to the air. |
+| `UP` | Open above. |
+| `DOWN` | Open below. |
+| `SIDE` | Open on a horizontal side. |

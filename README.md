@@ -82,9 +82,11 @@ Gloss demonstrations label Minecraft client footage and browser editor footage s
 
 Animus demonstrations use `.animus-demo` containers with one clip each: `-ingame.webm` for Minecraft client footage and `-editor.webm` for browser editor footage.
 
-Demonstrations use half the article width on desktop and the full article width on phones and tablets. Visible clips autoplay muted and loop, including when reduced motion is enabled. Readers can pause or enable audio with the playback controls. Hidden, offscreen, and background clips pause.
+Iris Studio demonstrations use `.studio-demo` containers with one `-editor.webm` clip each. The scenes in the `iris-studio` repository under `tool/docs/scenes` record every clip and picture in `iris-assets/studio`; `node tool/docs/film.cjs` records them again.
 
-### Video clips
+Demonstrations use half the article width on desktop, except Iris Studio clips, which use up to 1120px, and the full article width on phones and tablets. Visible clips autoplay muted and loop, including when reduced motion is enabled. Readers can pause or enable audio with the playback controls. Hidden, offscreen, and background clips pause.
+
+### Media
 
 Clips are WebM files in the Cloudflare R2 bucket `volmit-docs-media`, served from `https://media.volmitsoftware.com`. In a checkout they stay in their project's assets folder, but Git ignores them (`*.webm` in `.gitignore`). Each clip has the same path in the bucket, and pages embed it by full URL:
 
@@ -94,14 +96,18 @@ Clips are WebM files in the Cloudflare R2 bucket `volmit-docs-media`, served fro
 
 The theme finds clips by their `-pov.webm`, `-observer.webm`, `-ingame.webm`, and `-editor.webm` endings, so keep those endings.
 
+The pictures of the Iris Studio guide are in the bucket as well. Git ignores `iris-assets/studio`, and its pages embed pictures by full URL. Pictures of other projects stay in Git.
+
 Copy clips between a checkout and the bucket with [rclone](https://rclone.org) and a remote named `r2` that holds an R2 API token for the bucket:
 
 ```sh
 rclone copy r2:volmit-docs-media . --include "/*-assets/**.webm" --update
 rclone copy . r2:volmit-docs-media --include "/*-assets/**.webm" --update --header-upload "Content-Type: video/webm" --header-upload "Cache-Control: public, max-age=86400"
+rclone copy r2:volmit-docs-media . --include "/iris-assets/studio/**.webp" --update
+rclone copy . r2:volmit-docs-media --include "/iris-assets/studio/**.webp" --update --header-upload "Content-Type: image/webp" --header-upload "Cache-Control: public, max-age=86400"
 ```
 
-The first command downloads clips the checkout does not have, and clips the bucket holds a newer copy of. The second uploads clips the bucket does not have, and clips that changed in the checkout since the bucket copy was written, such as a re-recorded clip saved over the old file. `--update` never replaces a file with an older one, so an old copy of another project's clip cannot overwrite the bucket. Run the download first, so your checkout is current before you upload. Upload a new clip before pushing the page that links it.
+The first command downloads clips the checkout does not have, and clips the bucket holds a newer copy of. The second uploads clips the bucket does not have, and clips that changed in the checkout since the bucket copy was written, such as a re-recorded clip saved over the old file. The last two do the same for the pictures of the Iris Studio guide. `--update` never replaces a file with an older one, so an old copy of another project's clip cannot overwrite the bucket. Run the download first, so your checkout is current before you upload. Upload a new clip or picture before pushing the page that links it.
 
 Cloudflare caches clips for up to a day, so a replaced clip can play its old version until the cache expires. Purge the clip's URL in the Cloudflare dashboard to show the new one at once. Do not upload clips through the Wiki.js editor, which stores uploads in the wiki's database.
 
@@ -122,4 +128,4 @@ From this repository, run the local documentation preview:
 node tools/theme-preview.mjs
 ```
 
-Open `http://127.0.0.1:4177`. Set `PORT` to use another port. Markdown, assets, the theme, and the navigation catalog come from this checkout; reload a page to see edits. The Wiki.js application shell and search use the hosted wiki, so the preview requires an internet connection and search results reflect published content. Add `?plain=1` to view local pages with the original Wiki.js styling.
+Open `http://127.0.0.1:4177`. Set `PORT` to use another port. Markdown, assets, the theme, and the navigation catalog come from this checkout; reload a page to see edits. Clips play from the checkout too, or from the bucket when the checkout does not have them. The Wiki.js application shell and search use the hosted wiki, so the preview requires an internet connection and search results reflect published content. Add `?plain=1` to view local pages with the original Wiki.js styling.

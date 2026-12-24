@@ -2,7 +2,7 @@
 title: "Worlds & Lifecycle"
 description: "Iris documentation: Worlds & Lifecycle"
 published: true
-date: 2026-12-21T20:00:54.582Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -106,7 +106,11 @@ On Fabric, Forge, or NeoForge:
 /iris world update irisworldgen:myworld overworld
 ```
 
-Restart to apply the update. Editing the installed pack alone does not update a production world. See [Pack Management](/iris/25-pack-management).
+On Bukkit, Iris stages the update and then restarts the server by itself, also while players are online. It runs the `restart` command of the server, which needs a start script under `settings.restart-script` in `spigot.yml`. Without that script the server stops and stays off until you start it. If the world already uses the pack with the same settings, nothing restarts.
+
+On Fabric, Forge, or NeoForge, restart the server yourself to apply the update.
+
+Editing the installed pack alone does not update a production world. See [Pack Management](/iris/25-pack-management).
 
 Pack updates affect newly generated chunks. Existing terrain remains unchanged, including when you select an older pack again. Iris adjusts new terrain heights and water levels toward the saved boundary. `generator.generationTransitionWidthBlocks` controls the band width. Cave openings and physical biome matching extend only four blocks into new terrain. Large terrain changes can still leave visible seams. Trees, floating and static objects, and Iris structure assemblies that extend beyond the saved frontier retain their pending pieces across updates. New object placements leave those pieces clear and must fit entirely outside saved chunks.
 

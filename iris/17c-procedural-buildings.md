@@ -2,7 +2,7 @@
 title: "Procedural Buildings"
 description: "Write recipes for houses and towers with rooms, furniture, roofs, themes and decay"
 published: true
-date: 2026-12-23T06:00:00.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-12-23T06:00:00.000Z
@@ -10,6 +10,8 @@ dateCreated: 2026-12-23T06:00:00.000Z
 The `building` part makes a whole house or tower: walls, floors, stairs, rooms, windows, doors, a roof and furniture. You give it a size and lists of roofs, windows, doors and rooms to choose from, and every variant is a building of its own. The rest of the file is an ordinary [recipe](/iris/17-procedural-objects).
 
 ![The same two-storey cottage in oak, in spruce and in sandstone](/iris-assets/procedural/building-themes.png)
+
+You can build a house with a live preview in the [Object designer](/iris/studio/55-object-designer) of Iris Studio. The settings list for [recipe buildings](/iris/studio/settings/procedural-buildings) has every key with its default and its limits.
 
 ## Build a cottage
 

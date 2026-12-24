@@ -2,7 +2,7 @@
 title: "Jigsaw Structures"
 description: "Iris documentation: Jigsaw Structures"
 published: true
-date: 2026-12-23T06:00:00.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -14,6 +14,8 @@ An Iris jigsaw structure is a structure with a `startPool`: a set of objects (pi
 - A project created with `compatibility=vanilla` can also be exported as a strict vanilla datapack for the running server version on 26.3 and 26.4.1 servers, or Minecraft 26.2 on earlier supported servers.
 
 The JSON schema, the assembly rules, natural placement, and datapack export are on [21b - Jigsaw Resources](/iris/21b-jigsaw-resources). General Studio behavior is in [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas). Placement context is in [18 - Structures Overview](/iris/18-structures-overview). Native and datapack structures are in [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks).
+
+The [Jigsaw](/iris/studio/63-jigsaw) views of Iris Studio replay how a structure is assembled and show the connections of every piece. The settings lists for [structures](/iris/studio/settings/structures), [pools](/iris/studio/settings/jigsaw-pools) and [pieces](/iris/studio/settings/jigsaw-pieces) have every key with its default and its limits.
 
 ## Build a village kit
 

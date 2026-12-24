@@ -1,13 +1,15 @@
 ---
 title: "Hydrology Policy"
-description: "hydrologyPolicy: rainfall, pond density, climate zones and their wetness bounds, where streams and ponds may form, the fluid of an area's streams, rivers, ponds, lakes and cave pools, and the biomes along the water"
+description: "hydrologyPolicy: rainfall, pond density, climate zones and their wetness bounds, where streams and ponds may form, the fluid of an area's streams, rivers, ponds, lakes and cave pools, the biomes along the water, and the pools and crevasses of its caves"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
 ---
-`hydrologyPolicy` tunes the water of one area without changing the dimension's physical settings: how much rain falls there, how many ponds it gets, whether the dimension's wet and dry climate zones apply there and how wet they may make it, whether streams and ponds may form at all, what fluid fills its streams, rivers, ponds, lakes and cave pools, which plants grow in and beside the water, and which biomes line the water's edge. It sits on the dimension, on regions and on biomes, and every value a region or biome leaves unset is inherited, except that a `wetness` bound left out is `0` for `min` and `1` for `max` (see [Inheritance](#inheritance)). The physical settings are on [36 - Hydrology](/iris/36-rivers), and `hydrology.enabled: true` on the dimension is what makes any policy take effect.
+`hydrologyPolicy` tunes the water of one area without changing the dimension's physical settings: how much rain falls there, how many ponds it gets, whether the dimension's wet and dry climate zones apply there and how wet they may make it, whether streams and ponds may form at all, what fluid fills its streams, rivers, ponds, lakes and cave pools, which plants grow in and beside the water, which biomes line the water's edge, and what the pools and crevasses in its caves look like. It sits on the dimension, on regions and on biomes, and every value a region or biome leaves unset is inherited, except that a `wetness` bound left out is `0` for `min` and `1` for `max` (see [Inheritance](#inheritance)). The physical settings are on [36 - Hydrology](/iris/36-rivers), and `hydrology.enabled: true` on the dimension is what makes any policy take effect.
+
+The settings list for the [water of a biome or region](/iris/studio/settings/water-policy) has every key with its default and its limits.
 
 ## Workflow
 
@@ -32,6 +34,8 @@ dateCreated: 2026-09-19T00:00:00.000Z
 | `decorators` | inherit, none | Plants for the rivers, streams, ponds and lakes in this area, replacing the `tiers[].decorators` and `ponds.decorators` lists there; an empty list grows no plants |
 | `shoreBiomes` | inherit, none | Biomes placed along the water's edge in this area, in a band as wide as `shoreBiomeWidth`; without a width above `0` the list places nothing. An empty list clears the inherited biomes |
 | `shoreBiomeWidth` | inherit, `0` | Width in blocks of the shore biome band along the water, `0..31`; `0` places no shore biome |
+| `cavePools` | inherit, none | Overrides for the pools in the caves of this area: how many, how large, and their bed, rim, crust and plants. Each value inside is inherited on its own; see [`cavePools`](#cavepools) |
+| `crevasses` | inherit, none | Cracks in the cave floors of this area; see [`crevasses`](#crevasses) |
 
 ```json
 {
@@ -56,6 +60,8 @@ A column's policy is resolved from the biome first, then from the biomes it grow
 Cave pools resolve `fluid` from the cave biome at the pool, then the region, then the dimension, and use `cavePools.fluid` or the configured `deepFluid` below its threshold when no scope sets one. Cave streams follow the same rule. Inlets carry the fluid from their surface channel or pond into a cave and skip conflicting cave policies. Cave biomes grow no children in caves, so a cave biome takes nothing from a biome that lists it under `children`. The surface biome above a cave never counts, even near the surface where the cave uses the surface biome.
 
 `wetness` is inherited as one value: a scope that sets it replaces both bounds, and a bound it leaves out is `0` for `min` and `1` for `max`. A swamp biome with `"wetness": {"min": 0.7}` inside a region with `"wetness": {"max": 0.35}` is bounded by `0.7` and `1`.
+
+`cavePools` is inherited value by value: a cave biome that sets only `crust` keeps the density and the size of its region or dimension. `crevasses` is inherited as one value, so a scope that sets it replaces the inherited cracks with everything they set. Both follow the cave biome, then the region, then the dimension, and never the surface biome above. A named cave that sets a `biome` takes them from that biome.
 
 `shoreBiomes` and `decorators` are lists. An explicitly empty list (`[]`) at a scope clears the inherited shore biomes, or grows no plants, in that area.
 
@@ -94,6 +100,63 @@ Shore biomes are an option that `shoreBiomeWidth` turns on. The width defaults t
 The width is a separate value from the list, so a dimension can set `shoreBiomeWidth` once and let every region supply its own `shoreBiomes`. A region or biome with `shoreBiomeWidth: 0` keeps the inherited list but places none of it.
 
 The list and the width resolve separately for every column, as the first list and the first width set on the biome, on the biomes it grows inside as a child, on the region and on the dimension. A listed shore biome is a reachable biome only where its list resolves together with a width above `0` while hydrology is enabled: `/iris find biome` and `/iris goto biome` then accept it, and it needs no entry in a region's biome lists. A list that no width above `0` reaches places nothing and adds nothing to the reachable biomes, and `/iris pack validate` warns about it, naming the dimension, region or biome that lists it. A shore biome that does not exist fails generation with an error that names the biome, the biome, region or dimension that lists it, the biome it was resolved for and the region.
+
+### `cavePools`
+
+`cavePools` changes the pools that stand in the caves of a cave biome, a region or the whole dimension. A value that no scope sets comes from [`hydrology.underground.cavePools`](/iris/36-rivers#undergroundcavepools), and nothing here has an effect while `enabled` is `false` there. The biome at the floor of the pool decides, so a pool that spreads into the next biome keeps one look. Only the plants ask each column for its own biome.
+
+| Field | Unset | Purpose |
+|-------|-------|---------|
+| `density` | from `hydrology` | Candidate pool sites per chunk, `0..8`, before `hydrology.density` thins them. `0` leaves the area without pools |
+| `streamChance` | from `hydrology` | Chance that a site cuts a shallow stream along the cave floor in place of a pool, `0..1` |
+| `minArea`, `maxArea` | from `hydrology` | Smallest and largest pool surface in square blocks, `1..2025` |
+| `maxDepth` | from `hydrology` | Deepest pool in blocks, `1..16` |
+| `radius` | from `hydrology` | Half-size in blocks of the square a pool may spread over, written as `[min, max]` within `1..22` and drawn per site |
+| `freeboard` | from `hydrology` | Blocks the surface sits below the highest level the cave holds, written as `[min, max]`, with `max` below `maxDepth` |
+| `cut` | `0` | Blocks of cave floor a pool may cut away to spread, `0..4`. `0` only fills dips the cave already has. `1` sinks a pool into level floor, and higher values also level the slopes around it, which makes room for large lakes |
+| `steps` | `1` | Pools in one flight, `1..8`. Each stands `cut` blocks above the one before, up the slope of the floor. More than one needs a `cut` of at least `1` |
+| `bed` | the cave floor | Palette of solid blocks under the water and on its sides |
+| `rim`, `rimWidth` | none, `1` | Palette of solid blocks on the shore around the pool, and its width in blocks, `1..6` |
+| `crust`, `crustCover` | none, `1` | Palette of solid blocks that cap the pool, such as ice, and the share of the pool they cover, `0..1`. Below `1` the crust leaves rounded open patches |
+| `decorators` | none | Plants for the pools, written like [`decorators`](#decorators). An empty list grows none |
+
+### `crevasses`
+
+`crevasses` cuts long, narrow cracks into cave floors. They taper to a point at both ends, and both ends slope up to the floor, so there is a way out. A crack only opens where solid rock lies under and beside it: it never drops into another cave, drains a pool or reaches lava. With no value at any scope there are none.
+
+| Field | Default | Purpose |
+|-------|---------|---------|
+| `chance` | `0.12` | Chance per chunk to try for a crevasse, `0..1`. Most tries on short or broken floors find no room |
+| `length` | `[18, 34]` | Length in blocks from tip to tip, within `8..40`. The `min` must be at least one and a half times the `min` of `depth` |
+| `width` | `[2, 4]` | Width in blocks at the middle, within `2..8`. It narrows toward the tips and the bottom |
+| `depth` | `[7, 11]` | Blocks from the cave floor down to the bottom at the middle, within `3..24`. A fall into the default depth costs a player 4 to 8 health, and from 23 blocks on it kills |
+| `forkChance` | `0.25` | Chance for a side crack, `0..1` |
+| `lid`, `lidCover` | none, `0.75` | Palette of solid blocks that bridge the top, level with the floor, and the share of the crack they still cover, `0..1` |
+| `walls` | the cave wall | Palette of solid blocks for the sides |
+| `bottom` | plain floor | What lies at the bottom: a `fluid` profile or a `fill` palette such as powder snow, never both, their `depth` in blocks (`[1, 2]`, within `1..6`), and a `floor` palette. The `max` of this `depth` must stay two blocks below the `min` of the crack's `depth` |
+
+A frozen cave biome with wide, partly frozen lakes and covered cracks:
+
+```json
+{
+  "hydrologyPolicy": {
+    "cavePools": {
+      "radius": [8, 22],
+      "maxArea": 2025,
+      "cut": 2,
+      "crust": { "palette": [{ "block": "minecraft:ice" }] },
+      "crustCover": 0.6
+    },
+    "crevasses": {
+      "chance": 0.3,
+      "lid": { "palette": [{ "block": "minecraft:packed_ice" }] },
+      "bottom": { "fill": { "palette": [{ "block": "minecraft:powder_snow" }] } }
+    }
+  }
+}
+```
+
+The settings list has every field of [cave pools](/iris/studio/settings/water-policy#cavepoolpolicy) and [crevasses](/iris/studio/settings/water-policy#crevasses).
 
 ## Managed pack policies
 

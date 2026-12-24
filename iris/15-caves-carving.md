@@ -2,12 +2,14 @@
 title: "Caves & Carving"
 description: "Iris documentation: Caves & Carving"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 A named cave is a JSON file under `caves/`. A dimension, region or biome lists the files to use. Noise profiles carve the underlying cave network. Tunnels and caverns open more space within it. Cave biomes supply floor, ceiling and wall materials, decorations and objects.
+
+The [Cave explorer](/iris/studio/62-cave-explorer) of Iris Studio shows a cave from the side and from the inside while you change it. The settings list for [caves](/iris/studio/settings/caves) has every key with its default and its limits.
 
 ## Make a cave with pillars
 
@@ -274,7 +276,7 @@ To let streams cut into ordinary caves, set `streamChance` under [hydrology.unde
 
 With `hydrology.underground.cavePools.enabled` on (the default, with hydrology enabled, `carvingEnabled` on and `CARVED` not disabled), the low points of carved caves collect standing water. Pools form after the caves of a chunk and its neighbors are carved:
 
-1. Each chunk tries `cavePools.density` sites. Around each site column lies a square box of `radius` blocks (at most 15), and everything about the pool happens inside it.
+1. Each chunk tries `cavePools.density` sites. Around each site lies a square box of `radius` blocks (at most 22), and everything about the pool happens inside it.
 2. The site settles downhill to the lowest floor that water poured on it would reach inside the box.
 3. The pool rises from that floor, level by level up to `maxDepth`, as long as the surrounding rock holds it, it stays inside the box, covers no more than `maxArea` columns, keeps three blocks under the surface and never opens to the sky or drains into a lower cave.
 4. The surface sits `freeboard` blocks below the highest held level, and a pool needs at least `minArea` columns.

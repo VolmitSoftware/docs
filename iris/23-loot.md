@@ -2,12 +2,14 @@
 title: "Loot"
 description: "Iris documentation: Loot"
 published: true
-date: 2026-10-13T20:46:13.395196+00:00
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
 ---
 Loot tables decide what appears inside generated chests, what custom mobs drop, and what a broken block gives up. Mobs and spawning are [23b - Entities & Spawners](/iris/23b-entities-spawners). Marker-driven spawns are [23c - Markers](/iris/23c-markers).
+
+The [Entities and loot](/iris/studio/61-entities-loot) view of Iris Studio edits loot tables. The settings list for [loot](/iris/studio/settings/loot) has every key with its default and its limits.
 
 ## Loot sources
 

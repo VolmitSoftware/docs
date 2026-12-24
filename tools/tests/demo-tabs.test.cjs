@@ -22,6 +22,8 @@ async function page(t, perspective, single = false, reducedMotion = false, rende
     + '<div class="gloss-demo"><p>Menu authoring. Browser editor. Silent capture.</p><video src="/gloss-assets/demos/menu-editor.webm" aria-label="Menu authoring in the browser editor"></video></div>'
     + '<div class="animus-demo"><p>Wand selection. Minecraft client.</p><video src="/animus-assets/tutorial/03-wand-selection-ingame.webm" aria-label="Selecting NPCs with the wand"></video></div>'
     + '<div class="animus-demo"><p>Pairing. Browser editor.</p><video src="/animus-assets/tutorial/01-pair-server-editor.webm" aria-label="Pairing the web editor"></video></div>'
+    + '<p><img src="https://media.volmitsoftware.com/iris-assets/studio/first/start.webp" alt="The start page"></p>'
+    + '<div class="studio-demo"><p>Create a dimension.</p><video src="/iris-assets/studio/course/create-editor.webm" aria-label="Creating a dimension in Iris Studio"></video></div>'
     + '</div></main></div></div>', { url: 'https://example.test/wormholes/03-building-portals', runScripts: 'outside-only' });
   t.after(() => dom.window.close());
   const { window } = dom;
@@ -141,6 +143,26 @@ test('single-view Animus clips mount in-game and editor footage without tabs', a
     visible(demo, false);
     assert.equal(video.paused, true);
   }
+});
+
+test('Studio clips mount without tabs and play while visible', async t => {
+  const { window, visible } = await page(t, 'third-person');
+  const demo = window.document.querySelector('.studio-demo');
+  const video = demo.querySelector('video');
+  assert.equal(demo.classList.contains('demo-ready'), true);
+  assert.equal(demo.querySelector('[role="tablist"]'), null);
+  visible(demo, true);
+  assert.equal(video.paused, false);
+  visible(demo, false);
+  assert.equal(video.paused, true);
+});
+
+test('Studio pictures open at full size', async t => {
+  const { window } = await page(t);
+  const link = window.document.querySelector('img[src$="start.webp"]').parentElement;
+  assert.equal(link.tagName, 'A');
+  assert.equal(link.href, 'https://media.volmitsoftware.com/iris-assets/studio/first/start.webp');
+  assert.equal(link.target, '_blank');
 });
 
 test('keyboard navigation selects client tabs and the camera uses a separate selector', async t => {

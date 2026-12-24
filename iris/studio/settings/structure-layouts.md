@@ -1,0 +1,487 @@
+---
+title: "Settings: Generated structures"
+description: "Towns, castles, stone circles and dungeons made from rules"
+published: true
+date: 2026-12-24T00:00:00.000Z
+tags: "iris, iris-studio, reference, settings, structure-layouts"
+editor: markdown
+dateCreated: 2026-12-24T00:00:00.000Z
+---
+
+A layout builds a structure from rules instead of a list of pieces: a town along streets, a castle inside a wall, stones in a ring, or a dungeon. It is part of a structure file.
+
+How it works in the world is on [Generated Structures](/iris/21c-generated-structures).
+
+## Layout {#structurelayout}
+
+A structure that is generated from rules instead of a start pool. Set exactly one of town, compound, site and dungeon.
+
+Used by [Structures: Layout](/iris/studio/settings/structures#layout).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Themes**<br>`themes`{#structurelayout-themes} | Themes, one of which is drawn for the whole site and given to every procedural object in it. Empty leaves each object its own. | List. Each entry: [theme](/iris/studio/settings/procedural-parts#proceduraltheme) | Empty |
+| **Decay**<br>`decay`{#structurelayout-decay} | How decayed the site is, from 0 (intact) to 1 (only foundations), rolled once per site. Unset leaves each object its own. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | Not set |
+| **Blocks to next site**<br>`apart`{#structurelayout-apart} | Blocks from the middle of this site to the middle of any other site that sets this too. The smaller number of the two counts, and the larger site stays. 0 lets sites stand side by side. | Whole number, 0 to 512 | `0` |
+| **Town**<br>`town`{#structurelayout-town} | Buildings along streets around a center. | [Town](#townlayout) | Not set |
+| **Compound**<br>`compound`{#structurelayout-compound} | Buildings inside a curtain wall with towers and a gate. | [Compound](#compoundlayout) | Not set |
+| **Site**<br>`site`{#structurelayout-site} | Objects in a ring, a grid, along an axis or scattered. | [Site](#sitelayout) | Not set |
+| **Dungeon**<br>`dungeon`{#structurelayout-dungeon} | Rooms and corridors under the ground. | [Dungeon](#dungeonlayout) | Not set |
+
+## Town {#townlayout}
+
+Buildings along streets around a square, from a hamlet to a town with fields around it.
+
+Used by [Layout: Town](#structurelayout-town).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Buildings**<br>`buildings`{#townlayout-buildings} | The buildings. Each faces a road. A recipe with the params width and depth gets a plot of its own size within their ranges. | List. Each entry: [objects to choose from](#layoutpiece) | **Required** |
+| **Count**<br>`count`{#townlayout-count} | How many buildings the town has, if the land has room for them. About 5 make a hamlet and 35 a town. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 200 | `[12, 18]` |
+| **Center**<br>`center`{#townlayout-center} | One of these stands in the middle of the square: a well, a market cross, a statue. Empty leaves the square open. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Square**<br>`square`{#townlayout-square} | How wide the square is, in blocks. It is always wide enough for what stands in its middle. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 48 | `[13, 19]` |
+| **Square surface**<br>`squareSurface`{#townlayout-squareSurface} | What the square is paved with. Unset paves it like the main roads. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Roads**<br>`roads`{#townlayout-roads} | How many main roads leave the square. A road that would end in water or at a cliff is left out. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 6 | `[3, 4]` |
+| **Road**<br>`road`{#townlayout-road} | The main roads. They lead from the square out of the town and fade into a track. | [Road](#townroad) | The defaults of [Road](#townroad) |
+| **Lane**<br>`lane`{#townlayout-lane} | The lanes that branch off the main roads where there is room for more buildings, and the paths to the doors. | [Road](#townroad) | `{"width": 3}` |
+| **Spacing**<br>`spacing`{#townlayout-spacing} | How many free blocks are kept between buildings, as a curve from the square (0) to the edge of the town (1). | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 32 | `2` |
+| **Setback**<br>`setback`{#townlayout-setback} | How many blocks lie between a building and its road, as a curve from the square (0) to the edge of the town (1). | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 12 | `2` |
+| **Fields**<br>`fields`{#townlayout-fields} | Fields, pens and orchards along the roads, laid out after the buildings. | List. Each entry: [field](#townfield) | Empty |
+| **Field count**<br>`fieldCount`{#townlayout-fieldCount} | How many fields the town has, if the land has room for them. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 64 | `[4, 7]` |
+| **Gardens**<br>`gardens`{#townlayout-gardens} | Gardens behind the buildings. | List. Each entry: [field](#townfield) | Empty |
+| **Garden chance**<br>`gardenChance`{#townlayout-gardenChance} | How many of the buildings have a garden, from 0 (none) to 1 (all that have room). | Number, 0 to 1 | `0.7` |
+| **Furniture**<br>`furniture`{#townlayout-furniture} | What stands along the roads and around the square: lamps, benches, carts, stalls. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Furniture spacing**<br>`furnitureSpacing`{#townlayout-furnitureSpacing} | How many blocks along the road lie between two pieces of furniture, as a curve from the square (0) to the edge of the town (1). | [Number, range or curve](/iris/studio/settings/values#numbers), 2 to 64 | `10` |
+| **Wall**<br>`wall`{#townlayout-wall} | A wall around the town. The main roads leave through its gates, and the fields lie outside. Where a river runs through the town the wall ends in a tower at each bank. A walled town needs two or three more chunks than an open one. Unset builds none. | [Defensive wall](#layoutwall) | Not set |
+| **Clearance**<br>`clearance`{#townlayout-clearance} | Trees that reach lower than this many blocks above the town are cleared. Lower values leave ruins overgrown. | Whole number, 0 to 64 | `64` |
+| **Retaining**<br>`retaining`{#townlayout-retaining} | What holds the edges of terraces on a slope. Unset slopes them into the land. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+
+## Objects to choose from {#layoutpiece}
+
+Objects a layout may place, and how often.
+
+Used on the page [Generated structures](/iris/studio/settings/structure-layouts).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Place**<br>`place`{#layoutpiece-place} | The procedural objects or saved objects to choose from. Their front faces south. | List. Each entry: name of an object in `objects`, or of a [recipe](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
+| **Weight**<br>`weight`{#layoutpiece-weight} | How often this entry is chosen compared to the others. | Whole number, 1 to 1000 | `1` |
+| **Sink**<br>`sink`{#layoutpiece-sink} | How many of its lowest layers go into the ground. Saved houses often keep their floor in the lowest layer, which needs 1. | Whole number, 0 to 16 | `0` |
+| **Min**<br>`min`{#layoutpiece-min} | How many the site has at least, if they fit. | Whole number, 0 to 256 | `0` |
+| **Max**<br>`max`{#layoutpiece-max} | How many the site has at most. 0 sets no limit. | Whole number, 0 to 256 | `0` |
+| **Zone**<br>`zone`{#layoutpiece-zone} | Where in the site it may stand, as \[from, to\] from the middle (0) to the edge (1). In a dungeon it runs from the entrance (0) to the end room (1). | List of numbers, at least 2 | `[0, 1]` |
+
+## Road {#townroad}
+
+What a road of a town is made of. It follows the land, bridges water and breaks up where the town is decayed.
+
+Used by [Town: Road](#townlayout-road), [Town: Lane](#townlayout-lane).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Surface**<br>`surface`{#townroad-surface} | What it is paved with. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | [Filled in](#townroad-surface-default) |
+| **Width**<br>`width`{#townroad-width} | How wide it is, in blocks. | Whole number, 1 to 11 | `4` |
+| **Steps**<br>`steps`{#townroad-steps} | What it is made of where it climbs steeply. Stairs are turned up the slope. Unset keeps the surface. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Bridge**<br>`bridge`{#townroad-bridge} | What its bridges are made of. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | `{"palette": [{"block": "minecraft:spruce_planks"}]}` |
+| **Railing**<br>`railing`{#townroad-railing} | What stands along both sides of its bridges. Unset leaves them open. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | `{"palette": [{"block": "minecraft:spruce_fence"}]}` |
+
+**Surface** starts as:{#townroad-surface-default}
+
+```json
+"surface": {
+  "palette": [
+    {"block": "minecraft:dirt_path"},
+    {"block": "minecraft:gravel"},
+    {"block": "minecraft:coarse_dirt"}
+  ]
+}
+```
+
+## Field {#townfield}
+
+A patch of ground that is worked: a field, a pen, an orchard or a garden. It is level where the land allows it and follows the slope elsewhere.
+
+Used by [Town: Fields](#townlayout-fields), [Town: Gardens](#townlayout-gardens).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Weight**<br>`weight`{#townfield-weight} | How often this entry is chosen compared to the others. | Whole number, 1 to 1000 | `1` |
+| **Max**<br>`max`{#townfield-max} | How many the town has at most. 0 sets no limit. | Whole number, 0 to 64 | `0` |
+| **Zone**<br>`zone`{#townfield-zone} | Where in the town it may lie, as \[from, to\] from the square (0) to the edge (1). | List of numbers, at least 2 | `[0, 1]` |
+| **Width**<br>`width`{#townfield-width} | How wide it is along the road, in blocks. Uneven land gets the lowest width. A garden is as wide as its house instead. | [Number, range or curve](/iris/studio/settings/values#numbers), 3 to 48 | `[9, 15]` |
+| **Depth**<br>`depth`{#townfield-depth} | How far it reaches away from the road or the house, in blocks. Uneven land gets the lowest depth. | [Number, range or curve](/iris/studio/settings/values#numbers), 3 to 48 | `[8, 13]` |
+| **Ground**<br>`ground`{#townfield-ground} | What its ground is made of. Unset keeps the biome's surface. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Plants**<br>`plants`{#townfield-plants} | What grows on it, one block high. Unset plants nothing. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Planted**<br>`planted`{#townfield-planted} | How much of it the plants cover, from 0 to 1. | Number, 0 to 1 | `1` |
+| **Furrow**<br>`furrow`{#townfield-furrow} | What takes the place of every so many rows, like water between crops. Slopes have none. Unset leaves no furrows. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Furrow spacing**<br>`furrowSpacing`{#townfield-furrowSpacing} | How many rows lie between two furrows. | Whole number, 1 to 32 | `4` |
+| **Objects**<br>`objects`{#townfield-objects} | Objects that stand on it in rows, like the trees of an orchard, a trough or a haystack. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Object spacing**<br>`objectSpacing`{#townfield-objectSpacing} | How many free blocks are kept between its objects. | Whole number, 1 to 32 | `2` |
+| **Fence**<br>`fence`{#townfield-fence} | Surrounds it. Its gate opens to the road, or beside the house. Unset leaves it open. | [Fence](#layoutfence) | Not set |
+
+## Fence {#layoutfence}
+
+A fence or low wall around a site. It follows the ground, connects, and falls apart where the site is decayed.
+
+Used by [Site: Fence](#sitelayout-fence), [Field: Fence](#townfield-fence).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Blocks**<br>`blocks`{#layoutfence-blocks} | What it is made of: fences, walls, bars or full blocks. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | **Required.** Starts as `{"palette": [{"block": "minecraft:cobblestone_wall"}]}` |
+| **Height**<br>`height`{#layoutfence-height} | How high it is, in blocks. | Whole number, 1 to 8 | `1` |
+| **Posts**<br>`posts`{#layoutfence-posts} | What its posts are made of. They stand one block higher, at the gate and along the fence. Unset builds none. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Post spacing**<br>`postSpacing`{#layoutfence-postSpacing} | How many blocks apart the posts stand. | Whole number, 2 to 32 | `6` |
+| **Gate**<br>`gate`{#layoutfence-gate} | How wide the opening at the entrance is. 0 closes the fence all around. | Whole number, 0 to 16 | `3` |
+
+## Defensive wall {#layoutwall}
+
+A defensive wall around a town or a compound, with towers, gates and a walk on top. It stays level and steps where the land rises, and falls to ruin where the site is decayed.
+
+Used by [Compound: Wall](#compoundlayout-wall), [Inner wall: Wall](#compoundward-wall), [Town: Wall](#townlayout-wall).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Kind**<br>`kind`{#layoutwall-kind} | How it is built. | `STONE` or `PALISADE`, see [what they do](#values-wallkind) | `STONE` |
+| **Role**<br>`role`{#layoutwall-role} | The material of the site's theme it is built of. If the theme also has materials of this name ending in -trim or -floor, they replace trim and floor. Where the theme has none, blocks is used. | A name from `themes.materials.role`, or another name | `rampart` |
+| **Blocks**<br>`blocks`{#layoutwall-blocks} | What it is built of. Unset takes stone bricks, or spruce logs for a `PALISADE`. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Trim**<br>`trim`{#layoutwall-trim} | What its foot, its corbels and the arches of its gates are made of. A `PALISADE` stands on it where the ground falls away. Unset takes the same as the wall, or cobblestone under a `PALISADE`. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Floor**<br>`floor`{#layoutwall-floor} | What its walk and the floors of its towers are made of. Unset takes the same as the wall, or spruce planks for a `PALISADE`. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Height**<br>`height`{#layoutwall-height} | How high the walk on top is above the ground, in blocks. | Whole number, 3 to 32 | `7` |
+| **Thickness**<br>`thickness`{#layoutwall-thickness} | How thick it is, in blocks. One block leaves no room for a walk. | Whole number, 1 to 9 | `3` |
+| **Battlements**<br>`battlements`{#layoutwall-battlements} | If true it has battlements. If false a plain ledge runs along the top. | `true` or `false` | `true` |
+| **Overhang**<br>`overhang`{#layoutwall-overhang} | If true the battlements stand out over the wall on corbels. A `PALISADE` has none. | `true` or `false` | `true` |
+| **Stairs**<br>`stairs`{#layoutwall-stairs} | If true stairs lead up to the walk from the inside, beside every gate and along every long run. | `true` or `false` | `true` |
+| **Towers**<br>`towers`{#layoutwall-towers} | Its towers. | [Towers](#walltowers) | The defaults of [Towers](#walltowers) |
+| **Gates**<br>`gates`{#layoutwall-gates} | Its gates. | [Gates](#wallgates) | The defaults of [Gates](#wallgates) |
+| **Moat**<br>`moat`{#layoutwall-moat} | A ditch around it with a bridge at every gate. Unset digs none. | [Moat](#wallmoat) | Not set |
+
+## Towers {#walltowers}
+
+The towers of a wall. One stands at every corner, at both ends of a gap and along long runs.
+
+Used by [Defensive wall: Towers](#layoutwall-towers).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Shape**<br>`shape`{#walltowers-shape} | Their ground plan. | `ROUND`, `SQUARE` or `NONE`, see [what they do](#values-walltowershape) | `ROUND` |
+| **Width**<br>`width`{#walltowers-width} | How wide they are, in blocks. An even width is rounded up. | Whole number, 3 to 21 | `7` |
+| **Rise**<br>`rise`{#walltowers-rise} | How much higher than the walk their tops are, in blocks. From 4 up they have a room the walk leads through. | Whole number, 0 to 24 | `5` |
+| **Spacing**<br>`spacing`{#walltowers-spacing} | About how many blocks apart they stand along a long run. | Whole number, 8 to 128 | `28` |
+| **Roof**<br>`roof`{#walltowers-roof} | Gives them pointed roofs of this. Unset leaves the tops open. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Objects**<br>`objects`{#walltowers-objects} | Objects that stand in place of the generated towers. Their front faces into the site, and a recipe may read how high the walk is above their ground from its param rampart. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+
+## Gates {#wallgates}
+
+The gates of a wall. The site decides where they are: where its roads leave it.
+
+Used by [Defensive wall: Gates](#layoutwall-gates).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Width**<br>`width`{#wallgates-width} | How wide the way through is, in blocks. | Whole number, 1 to 9 | `3` |
+| **Flanked**<br>`flanked`{#wallgates-flanked} | If true two towers flank the way through. If false it is an arch in the wall. | `true` or `false` | `true` |
+| **Objects**<br>`objects`{#wallgates-objects} | Objects that stand in place of the generated gates, with the way through them in the middle. Their front faces out, and a recipe may read how high the walk is above the road from its param rampart. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+
+## Moat {#wallmoat}
+
+A ditch all around a wall, with its water at one level. Where the land is too uneven for that there is none.
+
+Used by [Defensive wall: Moat](#layoutwall-moat).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Width**<br>`width`{#wallmoat-width} | How wide it is, in blocks. | Whole number, 2 to 16 | `5` |
+| **Depth**<br>`depth`{#wallmoat-depth} | How deep it is, in blocks. | Whole number, 1 to 12 | `4` |
+| **Water**<br>`water`{#wallmoat-water} | If true it holds water. If false it is dry. | `true` or `false` | `true` |
+| **Bridge**<br>`bridge`{#wallmoat-bridge} | What the bridges to the gates are made of. Unset takes spruce planks. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+
+## Compound {#compoundlayout}
+
+Buildings around a courtyard inside a wall with towers and a gate: castles, monasteries and forts. It is as large as its buildings need.
+
+Used by [Layout: Compound](#structurelayout-compound).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Main**<br>`main`{#compoundlayout-main} | One of these is the main building: the keep of a castle, the church of a monastery, the hall of a fort. It is placed first. | List. Each entry: [objects to choose from](#layoutpiece) | **Required** |
+| **Outline**<br>`outline`{#compoundlayout-outline} | The ground plan of the wall. | `RECTANGLE`, `ROUNDED` or `FITTED`, see [what they do](#values-compoundoutline) | `RECTANGLE` |
+| **Wall**<br>`wall`{#compoundlayout-wall} | The wall around it. | [Defensive wall](#layoutwall) | The defaults of [Defensive wall](#layoutwall) |
+| **Main place**<br>`mainPlace`{#compoundlayout-mainPlace} | Where the main building stands. With a cloister it stands beside that. | `HIGH_GROUND` or `OPPOSITE_GATE`, see [what they do](#values-mainplace) | `OPPOSITE_GATE` |
+| **Buildings**<br>`buildings`{#compoundlayout-buildings} | The other buildings. They stand in rows along the wall and face the courtyard. One whose zone ends below 1 stands further into the yard. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Count**<br>`count`{#compoundlayout-count} | How many other buildings it has. It has more where the least numbers of the entries add up to more. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 64 | `6` |
+| **Spacing**<br>`spacing`{#compoundlayout-spacing} | How many free blocks are kept between buildings. | Whole number, 0 to 16 | `1` |
+| **Center**<br>`center`{#compoundlayout-center} | One of these stands in the middle of the courtyard, like a well or a tree. Empty leaves it open. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Cloister**<br>`cloister`{#compoundlayout-cloister} | A garden with a covered walk that the buildings gather around. Unset sets them along the wall. | [Cloister](#compoundcloister) | Not set |
+| **Ward**<br>`ward`{#compoundlayout-ward} | A second wall around the main building, for large castles. Unset has none. | [Inner wall](#compoundward) | Not set |
+| **Ground**<br>`ground`{#compoundlayout-ground} | What it does to the land inside the wall. | `FOLLOW`, `SMOOTH` or `LEVEL`, see [what they do](#values-siteground) | `SMOOTH` |
+| **Max slope**<br>`maxSlope`{#compoundlayout-maxSlope} | How steep the land may be, in blocks up per block along. Where it is steeper, or a cliff cuts through it, the compound moves aside, or is not placed. | Number, 0 to 2 | `0.5` |
+| **Clearance**<br>`clearance`{#compoundlayout-clearance} | Trees that reach lower than this many blocks above the yard are cleared. Lower values leave ruins overgrown. | Whole number, 0 to 64 | `64` |
+| **Floor**<br>`floor`{#compoundlayout-floor} | Paves the courtyard. The paving thins out toward the wall, and more so where the site is decayed. Unset keeps the biome's surface. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Path**<br>`path`{#compoundlayout-path} | What the paths from the gate to every door are made of, and the road outside the gate. Unset lays none. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Path width**<br>`pathWidth`{#compoundlayout-pathWidth} | How wide the paths are. | Whole number, 1 to 15 | `3` |
+| **Road**<br>`road`{#compoundlayout-road} | How far the road runs on outside the gate before it fades out, in blocks. | Whole number, 0 to 96 | `24` |
+
+## Cloister {#compoundcloister}
+
+A square garden with a covered walk around it, as monasteries have.
+
+Used by [Compound: Cloister](#compoundlayout-cloister).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Garden**<br>`garden`{#compoundcloister-garden} | How wide the garden in the middle is, in blocks. An even width is rounded up. | Whole number, 5 to 41 | `11` |
+| **Walk**<br>`walk`{#compoundcloister-walk} | How wide the covered walk is, in blocks. | Whole number, 2 to 5 | `3` |
+| **Blocks**<br>`blocks`{#compoundcloister-blocks} | What its columns and the low wall between them are made of. Unset takes the material of the compound's wall. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Roof**<br>`roof`{#compoundcloister-roof} | What the roof over the walk is made of. Unset takes spruce planks. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Floor**<br>`floor`{#compoundcloister-floor} | What the walk is paved with. Unset takes the floor of the compound's wall. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+
+## Inner wall {#compoundward}
+
+A second wall inside the first one, around the main building.
+
+Used by [Compound: Ward](#compoundlayout-ward).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Wall**<br>`wall`{#compoundward-wall} | Its wall. | [Defensive wall](#layoutwall) | The defaults of [Defensive wall](#layoutwall) |
+| **Buildings**<br>`buildings`{#compoundward-buildings} | The buildings that share it with the main building. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Count**<br>`count`{#compoundward-count} | How many buildings share it. It has more where the least numbers of the entries add up to more. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 64 | `2` |
+
+## Site {#sitelayout}
+
+Objects in a ring, a grid, along an axis or scattered: stone circles, graveyards, temple courts and camps.
+
+Used by [Layout: Site](#structurelayout-site).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Pattern**<br>`pattern`{#sitelayout-pattern} | How the objects are arranged. | `RING`, `GRID`, `AXIS` or `SCATTER`, see [what they do](#values-sitepattern) | `RING` |
+| **Objects**<br>`objects`{#sitelayout-objects} | The objects that are arranged. Empty leaves the center to stand alone. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Center**<br>`center`{#sitelayout-center} | One of these is what the others are arranged around: it stands in the middle, or at the far end of an `AXIS` or a `GRID`. Empty leaves the middle open. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Count**<br>`count`{#sitelayout-count} | How many objects are arranged. With several rings it is the number in the innermost one, and the outer ones take more. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 256 | `8` |
+| **Rings**<br>`rings`{#sitelayout-rings} | How many rings a `RING` site has. | Whole number, 1 to 8 | `1` |
+| **Radius**<br>`radius`{#sitelayout-radius} | The radius of the innermost ring, or how far `SCATTER` spreads, in blocks. Unset makes it as large as the objects need. | [Number, range or curve](/iris/studio/settings/values#numbers), 2 to 256 | Fitted |
+| **Spacing**<br>`spacing`{#sitelayout-spacing} | How many free blocks are kept between objects. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 64 | `3` |
+| **Facing**<br>`facing`{#sitelayout-facing} | Which way the objects face. The center object always faces the entrance. | `CENTER`, `OUTWARD`, `AXIS` or `RANDOM`, see [what they do](#values-sitefacing) | `CENTER` |
+| **Stray**<br>`stray`{#sitelayout-stray} | How far an object may stand off its spot, in blocks. | Whole number, 0 to 16 | `0` |
+| **Gaps**<br>`gaps`{#sitelayout-gaps} | How many of the spots are left empty, from 0 (none) to 1 (all). | Number, 0 to 0.95 | `0` |
+| **Ground**<br>`ground`{#sitelayout-ground} | What the site does to the land it stands on. | `FOLLOW`, `SMOOTH` or `LEVEL`, see [what they do](#values-siteground) | `FOLLOW` |
+| **Max slope**<br>`maxSlope`{#sitelayout-maxSlope} | How steep the land may be under a site that is not `LEVEL`, in blocks up per block along. Where it is steeper the site moves aside, or is not placed. | Number, 0 to 4 | `0.5` |
+| **Max cut**<br>`maxCut`{#sitelayout-maxCut} | How far a `LEVEL` site may dig into the land or stand over it, in blocks. Where it takes more the site moves aside, or is not placed. | Whole number, 1 to 32 | `5` |
+| **Terraces**<br>`terraces`{#sitelayout-terraces} | How many terraces a `LEVEL` site with the `AXIS` pattern may step down through toward its entrance. | Whole number, 1 to 6 | `1` |
+| **Clearance**<br>`clearance`{#sitelayout-clearance} | Trees that reach lower than this many blocks above the site are cleared. 0 only clears them where objects stand. | Whole number, 0 to 64 | `6` |
+| **Floor**<br>`floor`{#sitelayout-floor} | Paves the whole site. Unset keeps the biome's surface. The paving breaks up where the site is decayed. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Retaining**<br>`retaining`{#sitelayout-retaining} | What holds the edges of ground that was cut or filled. Unset slopes them into the land. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Path**<br>`path`{#sitelayout-path} | What the paths are made of: from the entrance to the middle, down the middle of a `GRID`, along the avenue of an `AXIS` and from every `SCATTER` object to the middle. Unset lays none. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Steps**<br>`steps`{#sitelayout-steps} | What the paths are made of where they climb. Stairs are turned up the slope. Unset keeps the path. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Path width**<br>`pathWidth`{#sitelayout-pathWidth} | How wide the paths and the avenue of an `AXIS` site are. | Whole number, 1 to 15 | `3` |
+| **Fence**<br>`fence`{#sitelayout-fence} | Surrounds the site. Unset leaves it open. | [Fence](#layoutfence) | Not set |
+
+## Dungeon {#dungeonlayout}
+
+Rooms and corridors under the ground: crypts, dungeons and mines. The theme gives their materials by role: wall, floor, ceiling, trim, pillar, steps, door, light and rubble for masonry, frame and path for tunnels. A role the theme leaves out uses the wall, or a block that suits it.
+
+Used by [Layout: Dungeon](#structurelayout-dungeon).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Count**<br>`count`{#dungeonlayout-count} | How many rooms it has, the first and the end room included. | [Number, range or curve](/iris/studio/settings/values#numbers), 2 to 64 | `[9, 13]` |
+| **Levels**<br>`levels`{#dungeonlayout-levels} | How many levels it has, one below the other and joined by stairs. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 6 | `1` |
+| **Branches**<br>`branches`{#dungeonlayout-branches} | How many of the rooms lie on side branches instead of the way from the entrance to the end room. | Number, 0 to 1 | `0.4` |
+| **Loops**<br>`loops`{#dungeonlayout-loops} | How many extra corridors join rooms that are already connected, per room. 0 leaves only one way to every room. | Number, 0 to 1 | `0.25` |
+| **Spacing**<br>`spacing`{#dungeonlayout-spacing} | How long the corridors between rooms are, in blocks. Where rooms are in the way they get longer. | [Number, range or curve](/iris/studio/settings/values#numbers), 4 to 48 | `[8, 14]` |
+| **Depth**<br>`depth`{#dungeonlayout-depth} | How far under the ground at the entrance the floor of the first level is, in blocks. A placement that starts underground uses its own height instead. | [Number, range or curve](/iris/studio/settings/values#numbers), 8 to 64 | `[14, 18]` |
+| **Cover**<br>`cover`{#dungeonlayout-cover} | How much rock is left over every room and corridor, in blocks. | Whole number, 3 to 32 | `4` |
+| **Entrance**<br>`entrance`{#dungeonlayout-entrance} | The way in. | [Entrance of a dungeon](#dungeonentrance) | The defaults of [Entrance of a dungeon](#dungeonentrance) |
+| **Corridor**<br>`corridor`{#dungeonlayout-corridor} | The corridors between the rooms. | [Corridors](#dungeoncorridor) | The defaults of [Corridors](#dungeoncorridor) |
+| **Chambers**<br>`chambers`{#dungeonlayout-chambers} | Rooms built from the theme. Empty builds plain ones, unless rooms are given. | List. Each entry: [room of a dungeon](#dungeonroom) | Empty |
+| **Rooms**<br>`rooms`{#dungeonlayout-rooms} | Saved or procedural rooms used among the generated ones. Their front is where they are entered; a corridor breaks through the middle of a wall. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **End**<br>`end`{#dungeonlayout-end} | One of these is the end room. Empty builds [`endChamber`](#dungeonlayout-endChamber). | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **End chamber**<br>`endChamber`{#dungeonlayout-endChamber} | The end room when no saved or procedural one is given. It has a platform at its far end. | [Room of a dungeon](#dungeonroom) | [Filled in](#dungeonlayout-endChamber-default) |
+| **Contents**<br>`contents`{#dungeonlayout-contents} | What the rooms and corridors hold. | List. Each entry: [contents of a dungeon](#dungeoncontent) | Empty |
+| **Overgrowth**<br>`overgrowth`{#dungeonlayout-overgrowth} | What grows over the rooms and corridors as they decay, such as vines or cobwebs. The layout's decay scales the chances. | List. Each entry: [decoration](/iris/studio/settings/procedural-parts#proceduraldecoration) | Empty |
+| **Lights**<br>`lights`{#dungeonlayout-lights} | How many of the places for a lamp are lit, from 0 (dark) to 1 (all). Decay puts lamps out. | Number, 0 to 1 | `0.5` |
+
+**End chamber** starts as:{#dungeonlayout-endChamber-default}
+
+```json
+"endChamber": {
+  "shape": "HALL",
+  "width": [11, 13],
+  "length": [15, 19],
+  "height": [6, 7]
+}
+```
+
+## Entrance of a dungeon {#dungeonentrance}
+
+The way into a dungeon.
+
+Used by [Dungeon: Entrance](#dungeonlayout-entrance).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Way**<br>`way`{#dungeonentrance-way} | How it is entered. | `STAIRS`, `SHAFT` or `NONE`, see [what they do](#values-dungeonway) | `STAIRS` |
+| **Top**<br>`top`{#dungeonentrance-top} | One of these stands over the stairs or the shaft, like a mausoleum or a mine head. Its middle needs open floor: a shaft goes down there, and stairs go down from there to the back. Empty leaves an opening with a low wall around it. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Cave reach**<br>`caveReach`{#dungeonentrance-caveReach} | How far away a cave may be for the first room to open into it, in blocks. Only used when nothing leads to the surface. | Whole number, 0 to 48 | `24` |
+
+## Corridors {#dungeoncorridor}
+
+The corridors between the rooms of a dungeon.
+
+Used by [Dungeon: Corridor](#dungeonlayout-corridor).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Style**<br>`style`{#dungeoncorridor-style} | How they are built. | `VAULT` or `TUNNEL`, see [what they do](#values-dungeoncorridorstyle) | `VAULT` |
+| **Width**<br>`width`{#dungeoncorridor-width} | How wide they are between their walls, in blocks. | Whole number, 1 to 7 | `3` |
+| **Height**<br>`height`{#dungeoncorridor-height} | How high they are, in blocks. | Whole number, 3 to 9 | `4` |
+| **Supports**<br>`supports`{#dungeoncorridor-supports} | How many blocks apart the ribs of a `VAULT` or the timber frames of a `TUNNEL` stand. 0 builds none. | Whole number, 0 to 32 | `5` |
+| **Doors**<br>`doors`{#dungeoncorridor-doors} | How many of the openings to rooms have a door, from 0 (all are open arches) to 1 (all). | Number, 0 to 1 | `0` |
+| **Rails**<br>`rails`{#dungeoncorridor-rails} | How many of the corridors have rails laid, from 0 (none) to 1 (all). | Number, 0 to 1 | `0` |
+
+## Room of a dungeon {#dungeonroom}
+
+A kind of room a dungeon builds itself, out of the theme's materials.
+
+Used by [Dungeon: Chambers](#dungeonlayout-chambers), [Dungeon: End chamber](#dungeonlayout-endChamber).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Shape**<br>`shape`{#dungeonroom-shape} | Its floor plan. | `RECTANGLE`, `ROUND`, `CROSS` or `HALL`, see [what they do](#values-dungeonroomshape) | `RECTANGLE` |
+| **Weight**<br>`weight`{#dungeonroom-weight} | How often it is chosen compared to the other rooms. | Whole number, 1 to 1000 | `1` |
+| **Min**<br>`min`{#dungeonroom-min} | How many the dungeon has at least, if they fit. | Whole number, 0 to 64 | `0` |
+| **Max**<br>`max`{#dungeonroom-max} | How many the dungeon has at most. 0 sets no limit. | Whole number, 0 to 64 | `0` |
+| **Zone**<br>`zone`{#dungeonroom-zone} | Where in the dungeon it may be, as \[from, to\] from the entrance (0) to the end room (1). | List of numbers, at least 2 | `[0, 1]` |
+| **Width**<br>`width`{#dungeonroom-width} | How wide it is between its walls, in blocks. Doors sit in the middle of a wall, so a size may come out one block larger. | [Number, range or curve](/iris/studio/settings/values#numbers), 5 to 48 | `[7, 11]` |
+| **Length**<br>`length`{#dungeonroom-length} | How long it is from the way in to the far wall, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), 5 to 48 | `[7, 13]` |
+| **Height**<br>`height`{#dungeonroom-height} | How high it is from the floor to the ceiling, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), 3 to 24 | `[4, 6]` |
+| **Rough**<br>`rough`{#dungeonroom-rough} | If true it is hewn out of the rock: its walls are uneven and bare, and timber holds the ceiling. | `true` or `false` | `false` |
+| **Furniture**<br>`furniture`{#dungeonroom-furniture} | What stands in it, the same as in the rooms of a building. | List. Each entry: [furniture](/iris/studio/settings/procedural-buildings#roomfurniture) | Empty |
+
+## Contents of a dungeon {#dungeoncontent}
+
+Something the rooms or corridors of a dungeon hold: chests with loot, spawners, or whole objects such as tombs.
+
+Used by [Dungeon: Contents](#dungeonlayout-contents).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Area**<br>`area`{#dungeoncontent-area} | Which parts of the dungeon it is put in. | `ROOMS`, `END` or `CORRIDORS`, see [what they do](#values-dungeonarea) | `ROOMS` |
+| **Zone**<br>`zone`{#dungeoncontent-zone} | Where in the dungeon it may be, as \[from, to\] from the entrance (0) to the end room (1). | List of numbers, at least 2 | `[0, 1]` |
+| **Furniture**<br>`furniture`{#dungeoncontent-furniture} | Pieces built from single blocks, the same as in the rooms of a building. A count written as a curve runs from the entrance to the end room, so \[\[0, 0\], \[1, 3\]\] puts more toward the end. | List. Each entry: [furniture](/iris/studio/settings/procedural-buildings#roomfurniture) | Empty |
+| **Objects**<br>`objects`{#dungeoncontent-objects} | Objects to choose from, only for rooms. Their front faces the room. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **At**<br>`at`{#dungeoncontent-at} | Where the objects stand: `WALL`, `CORNER`, `FAR_WALL` or `MIDDLE`. | One of [8 values](/iris/studio/settings/procedural-buildings#values-furniturespot) | `WALL` |
+| **Count**<br>`count`{#dungeoncontent-count} | How many objects each room gets. A curve runs from the entrance to the end room, and 0.2 gives every fifth room one. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 64 | `1` |
+
+## Values to choose from {#choices}
+
+### Compound, Outline {#values-compoundoutline}
+
+Used by [Compound: Outline](#compoundlayout-outline).
+
+| Value | What it does |
+|---|---|
+| `RECTANGLE` | Four straight sides with square corners. |
+| `ROUNDED` | Many short sides around a circle or an oval. |
+| `FITTED` | Follows the land: around the top of a hill, or long and narrow along a slope. |
+
+### Contents of a dungeon, Area {#values-dungeonarea}
+
+Used by [Contents of a dungeon: Area](#dungeoncontent-area).
+
+| Value | What it does |
+|---|---|
+| `ROOMS` | Every room the dungeon builds itself, except the end room. |
+| `END` | The end room. |
+| `CORRIDORS` | The corridors. |
+
+### Corridors, Style {#values-dungeoncorridorstyle}
+
+Used by [Corridors: Style](#dungeoncorridor-style).
+
+| Value | What it does |
+|---|---|
+| `VAULT` | Paved and walled, with a vaulted ceiling and ribs. |
+| `TUNNEL` | Dug through the rock with uneven walls, held up by timber. Only where a cave opens beside it is it closed with the theme's wall. |
+
+### Room of a dungeon, Shape {#values-dungeonroomshape}
+
+Used by [Room of a dungeon: Shape](#dungeonroom-shape).
+
+| Value | What it does |
+|---|---|
+| `RECTANGLE` | Straight walls all around. |
+| `ROUND` | A round room. |
+| `CROSS` | Two halls that cross in the middle. |
+| `HALL` | A long hall with a row of pillars down each side. |
+
+### Entrance of a dungeon, Way {#values-dungeonway}
+
+Used by [Entrance of a dungeon: Way](#dungeonentrance-way).
+
+| Value | What it does |
+|---|---|
+| `STAIRS` | Stairs down from the surface. |
+| `SHAFT` | A shaft with a ladder down from the surface. |
+| `NONE` | Nothing shows at the surface. The first room opens into a cave when one is near, and stays sealed otherwise. |
+
+### Compound, Main place {#values-mainplace}
+
+Used by [Compound: Main place](#compoundlayout-mainPlace).
+
+| Value | What it does |
+|---|---|
+| `HIGH_GROUND` | On the highest ground inside the wall that is level enough for it. |
+| `OPPOSITE_GATE` | Against the wall across from the gate. |
+
+### Site, Facing {#values-sitefacing}
+
+Used by [Site: Facing](#sitelayout-facing).
+
+| Value | What it does |
+|---|---|
+| `CENTER` | To the middle of the site, or to the avenue of an `AXIS` site. |
+| `OUTWARD` | Away from the middle of the site, or from the avenue of an `AXIS` site. |
+| `AXIS` | All the same way, to the entrance. |
+| `RANDOM` | Each its own way. |
+
+### Compound, Ground {#values-siteground}
+
+Used by [Compound: Ground](#compoundlayout-ground), [Site: Ground](#sitelayout-ground).
+
+| Value | What it does |
+|---|---|
+| `FOLLOW` | Leaves the land as it is and gives every object its own small level patch. |
+| `SMOOTH` | Evens out bumps and dips, and still follows the slope. |
+| `LEVEL` | Cuts and fills the whole site to one height. |
+
+### Site, Pattern {#values-sitepattern}
+
+Used by [Site: Pattern](#sitelayout-pattern).
+
+| Value | What it does |
+|---|---|
+| `RING` | In a circle, or several circles inside each other. |
+| `GRID` | In rows and columns, on both sides of a path that runs from the entrance to the center object. |
+| `AXIS` | In two rows along an avenue that runs from the entrance to the center object. |
+| `SCATTER` | Loosely around the middle. |
+
+### Defensive wall, Kind {#values-wallkind}
+
+Used by [Defensive wall: Kind](#layoutwall-kind).
+
+| Value | What it does |
+|---|---|
+| `STONE` | Masonry with a walk on top. |
+| `PALISADE` | Pointed timber stakes with a plank walk behind them. |
+
+### Towers, Shape {#values-walltowershape}
+
+Used by [Towers: Shape](#walltowers-shape).
+
+| Value | What it does |
+|---|---|
+| `ROUND` | Round. |
+| `SQUARE` | Square, along the wall. |
+| `NONE` | No towers. |

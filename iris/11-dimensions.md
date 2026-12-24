@@ -2,12 +2,14 @@
 title: "Dimensions"
 description: "Iris documentation: Dimensions"
 published: true
-date: 2026-12-21T19:51:10.289Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 A dimension is the root object of a pack. It sets world height, sea level, the regions that supply biomes, and which generation features are enabled. The file lives at `dimensions/<loadKey>.json`, and every other pack resource hangs off it. Some fields form a permanent contract with the world folder; the rest can change on every save. This page splits those two groups.
+
+[Iris Studio](/iris/studio) writes this file for you while you [design a dimension](/iris/studio/30-wizard-project) step by step. The settings list for [dimensions](/iris/studio/settings/dimensions) has every key with its default and its limits.
 
 ## Decide these before you create a world
 
@@ -235,8 +237,6 @@ Here `temperate` gets the first three quarters of the selection noise range and 
   "landChance": 0.69,
   "regionZoom": 16.15,
   "biomeZoom": 1.0,
-  "coordFractureDistance": 20,
-  "coordFractureZoom": 8,
   "dimensionAngleDeg": 12
 }
 ```
@@ -252,11 +252,9 @@ Tune this group in Studio with a fixed seed. Compare the same coordinates betwee
 | `seaZoom` | double | `1` | Same, for ocean biomes |
 | `continentZoom` | double | `1` | Scales the land/sea mask. Raise it for fewer, larger continents |
 | `biomeZoom` | double | `1` | Global multiplier over every biome selection stream. The quickest way to make all biomes uniformly bigger or smaller |
-| `regionStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS_DOUBLE` | Noise style that shapes region borders. Change it when region edges look too regular or too noisy |
+| `regionStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS_DOUBLE` | Noise style that shapes region borders. Change it when region edges look too regular or too noisy. Give the style a `fracture` to bend the borders; see [generator style](/iris/14-generators-noise#generator-style) |
 | `continentalStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS_DOUBLE` | Noise style for the land/sea mask. This is what coastlines look like |
 | `landBiomeStyle` / `seaBiomeStyle` / `shoreBiomeStyle` / `caveBiomeStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS_DOUBLE` | Per-category biome border shapes. Cellular styles give patchwork borders. Simplex-family styles give organic blobs |
-| `coordFractureDistance` | double | `20` | How far, in blocks, coordinate warping can displace a sample. This produces Iris characteristic swirls. Set to 0 for straight, unwarped borders |
-| `coordFractureZoom` | double | `8` | Frequency of that warping. Lower values warp more rapidly and more violently. The bundled overworld uses `0.15` |
 | `dimensionAngleDeg` | double | `0` | Rotates every input coordinate by this angle. Breaks up axis-aligned artifacts. Pick something off 45 and 90. The bundled overworld uses 69 |
 | `focus` | string | `""` | Forces the whole world to one biome load key, in the **land** role. A sea biome under `focus` generates as land, so sea and shore structure eligibility never runs. Testing only. Remove before packaging |
 | `focusRegion` | string | `""` | Forces the whole world to one region load key. Testing only. Remove before packaging |
@@ -269,7 +267,7 @@ The feature biome owns only its air, water and lava volume. Solid rims, shelves,
 
 ## Hydrology
 
-`hydrology` turns on rivers, streams, ponds and lakes that follow the drainage of the terrain, plus sea inlets on low coasts and pools in carved caves: hollows fill until they spill, every column drains downhill to the sea, the flow gathers into channels sized by their catchment, and the ground is reshaped into beds, shores and banks. `hydrologyPolicy` on the dimension sets the rainfall, pond density, climate-zone exemption, wetness bounds, permissions, fluid, water plants and shore biomes that every region and biome inherits. Hydrology plans are stored per world, keyed by the seed, the whole pack content, the world height, the generator version and the hydrology settings, and rebuilt when any of those changes; chunks generated earlier keep their water.
+`hydrology` turns on rivers, streams, ponds and lakes that follow the drainage of the terrain, plus sea inlets on low coasts and pools in carved caves: hollows fill until they spill, every column drains downhill to the sea, the flow gathers into channels sized by their catchment, and the ground is reshaped into beds, shores and banks. `hydrologyPolicy` on the dimension sets the rainfall, pond density, climate-zone exemption, wetness bounds, permissions, fluid, water plants, shore biomes, cave pools and crevasses that every region and biome inherits. Hydrology plans are stored per world, keyed by the seed, the whole pack content, the world height, the generator version and the hydrology settings, and rebuilt when any of those changes; chunks generated earlier keep their water.
 
 ```json
 {
@@ -328,7 +326,7 @@ Automatically placed biome and region objects never stand on water, shore or dam
 | `fluidPalette` | `IrisMaterialPalette` | `water` | Blocks used for ocean columns and for cave aquifers that allow fluid. Set it to lava for a magma world |
 | `overlayNoise` | `IrisShapedGeneratorStyle[]` | empty | Extra height noise summed on top of the interpolated biome height, everywhere, ignoring biome boundaries. Use it for a global roughness or a world-wide swell that must not follow biome edges |
 | `hydrology` | `IrisHydrology` or `null` | `null` (no hydrology) | Rivers, streams, ponds and lakes that follow the drainage of the terrain, sea inlets and cave pools, with their climate zones, tiers, pond, lake and underground settings, terrain shaping and fluids. See [36 - Hydrology](/iris/36-rivers) |
-| `hydrologyPolicy` | `IrisHydrologyPolicy` or `null` | `null` (rainfall and pond density `1`, climate zones applied with their wetness unbounded, streams and ponds allowed, no shore biomes) | Dimension-wide rainfall, pond density, climate-zone exemption, wetness bounds, stream and pond permissions, water fluid, water plants, and shore biomes. Regions and biomes override the values they set. See [36b - Hydrology Policy](/iris/36b-river-policy) |
+| `hydrologyPolicy` | `IrisHydrologyPolicy` or `null` | `null` (rainfall and pond density `1`, climate zones applied with their wetness unbounded, streams and ponds allowed, no shore biomes) | Dimension-wide rainfall, pond density, climate-zone exemption, wetness bounds, stream and pond permissions, water fluid, water plants, shore biomes, cave pools and crevasses. Regions and biomes override the values they set. See [36b - Hydrology Policy](/iris/36b-river-policy) |
 
 ## Ores and deposits
 
@@ -674,7 +672,6 @@ Path: `packs/overworld/dimensions/overworld.json` under the platform data direct
 | `fluidHeight` | `50` | Sea level at world Y 50, well below the vanilla 63. Biome generator values are measured from here |
 | `landChance` | `0.69` | Land-heavy world |
 | `regionZoom` | `16.15` | Continent-sized climate regions |
-| `coordFractureZoom` | `0.15` | Aggressive coordinate warping. This is where the swirl comes from |
 | `dimensionAngleDeg` | `69` | Off-axis rotation to break up straight borders |
 | `regions` | `frozen`, `hot`, `terralost`, `mushroom`, `forests`, `tundra`, `magnetics`, `temperate`, `estranged`, `tropical`, `swamp`, `prismatics` | Twelve climate regions |
 | `mode` | omitted | Runs `OVERWORLD` by default |

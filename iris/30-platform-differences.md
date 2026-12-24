@@ -2,7 +2,7 @@
 title: "Platform Differences"
 description: "Iris documentation: Platform Differences"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -41,7 +41,7 @@ Both platforms support `iris.json` hotload and Studio pack hotload. Use `/iris r
 | Concern | Bukkit | Modded |
 |---------|--------|--------|
 | Create | `/iris create` creates a new managed `iris:*` world | `/iris create` or `/iris world enable` creates or enables an Iris dimension |
-| Update generation | `/iris dev update-world world=<world> pack=<pack> confirm=true`, then restart | `/iris world update <dimension> <pack>`, then restart |
+| Update generation | `/iris dev update-world world=<world> pack=<pack> confirm=true`, which restarts the server | `/iris world update <dimension> <pack>`, then restart |
 | Replace | `/iris replace` (aliases `override`, `overwrite`) replaces a supported Iris or vanilla dimension after restart. Keeps its seed unless you specify another. Not available on Spigot | Same command, arguments, and targets on dedicated servers. Also accepts any loaded mod dimension created from a level stem and `/iris replace <target> off`. The previous terrain moves to `config/irisworldgen/replacement-recovery-<id>/`. An explicit seed sets only the replaced dimension's Iris terrain. See [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle#replace-on-fabric-forge-and-neoforge) |
 | Load / unload | `/iris load` (alias `import`), `/iris unload` | `/iris world disable` unloads. There is no separate load command |
 | Remove / delete | `/iris remove`, optionally deleting the folder | `/iris world delete` wipes chunk and mantle data |

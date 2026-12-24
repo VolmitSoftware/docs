@@ -2,12 +2,14 @@
 title: "Regions"
 description: "Iris documentation: Regions"
 published: true
-date: 2026-12-23T06:00:00.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 A region selects the biomes and content allowed in part of a dimension. Files live at `regions/<loadKey>.json`. Each region defines land, sea, shore, and cave biome lists, their zoom levels, and the shoreline band width.
+
+The [Geography](/iris/studio/52-geography) view of Iris Studio arranges regions and their biomes next to a map. The settings list for [regions](/iris/studio/settings/regions) has every key with its default and its limits.
 
 ## Region and biome selection
 
@@ -212,6 +214,8 @@ A biome does not declare its own role. The role (`LAND`, `SEA`, `SHORE`, `CAVE`)
 | `fluid` | Fluid profile from `hydrology.fluids` that fills the ponds and lakes whose floor lies here instead of `ponds.fluid`, and every stretch of stream or river whose upstream end lies here instead of its tier's fluid |
 | `decorators` | Plants for the water here, replacing the tier and pond decorator lists; an empty list grows none |
 | `shoreBiomes`, `shoreBiomeWidth` | Biomes placed along the water's edge, and the width of that band in blocks, `0..31`; a list with no width above `0` from the region, its biomes or the dimension places nothing |
+| `cavePools` | Number, size, bed, rim, crust and plants of the pools in the caves here |
+| `crevasses` | Cracks in the cave floors here |
 
 The climate zones, drainage, tiers, pond and lake settings are dimension-owned. See [11 - Dimensions](/iris/11-dimensions#hydrology), [36 - Hydrology](/iris/36-rivers) and [36b - Hydrology Policy](/iris/36b-river-policy).
 

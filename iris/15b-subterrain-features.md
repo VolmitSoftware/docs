@@ -2,7 +2,7 @@
 title: "Authored Subterrain Features"
 description: "Configure bounded faults, cenotes, lava tubes and galleries with underground biomes and retained fluids"
 published: true
-date: 2026-12-23T06:00:00.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-04T12:39:17.121Z
@@ -10,6 +10,8 @@ dateCreated: 2026-10-04T12:39:17.121Z
 Add `subterrainFeatures` to a dimension to place deliberate underground rooms and passages. Each feature has a bounded volume, an absolute Y band, its own biome, solid boundaries and optional retained fluid. In a [Studio workspace](/iris/10-studio-vscode-schemas), use JSON completion to select `family`, `fluid` and the region keys inside `allowedRegions`. Use [named caves](/iris/15-caves-carving) alongside these features for surrounding noise caves.
 
 Compare the built-in layouts with `/iris goto cave sulfur-colonnades` and `/iris goto cave travertine-gardens`. The first has pillars spaced about 12 blocks apart around a lava basin. The second spreads seven basins along a passage. Use `/iris goto cave travertine-columns` for a domed chamber in the same biome with mineral pillars around a single pool. The [carving atlas](/iris/biomes/carving#authored-room-selection) lists the feature IDs.
+
+The [Underground](/iris/studio/36-wizard-underground) step of Iris Studio puts finished rooms of this kind into a dimension. The settings list for [underground features](/iris/studio/settings/subterrain) has every key with its default and its limits.
 
 ## Geometry families
 

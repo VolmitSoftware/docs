@@ -2,12 +2,14 @@
 title: "Biomes"
 description: "Iris documentation: Biomes"
 published: true
-date: 2026-12-23T06:00:00.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 A biome supplies terrain height, materials, decoration, placement and entity spawning. Files live at `biomes/<loadKey>.json`. Regions list root biomes. Roots can nest children, swap themselves out under carvings, and publish custom datapack biomes for colors, tags and mob spawns.
+
+In Iris Studio, [Geography](/iris/studio/52-geography) sets where a biome lies and [Palettes](/iris/studio/53-palettes) sets its blocks, both next to a picture of the result. The settings list for [biomes](/iris/studio/settings/biomes) has every key with its default and its limits.
 
 ## Biome selection and content
 
@@ -238,8 +240,7 @@ That is why a sea biome with `vanillaDerivative: "minecraft:plains"` gets no oce
 | `childStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS_DOUBLE` | Shape of the child patches. Cellular styles give distinct blobs. Simplex gives soft gradients. |
 | `carvingBiome` | string | `""` | Registers the referenced biome as reachable so its custom identity and spawn mappings exist. It does **not** select a cave biome at runtime. Cave pick is region `caveBiomes` or dimension `carving[]`. See [15 - Caves & Carving](/iris/15-caves-carving) |
 | `caveMinDepthBelowSurface` | int 0-256 | `0` | When this biome is used as a cave biome, shallow columns fall back to the surface biome. The cutoff is this many blocks below the terrain surface. Raise it to keep a deep-cave palette out of shallow openings. |
-| `iceCrevasseChance` | decimal 0–1 | `0` | Chance per exposed brittle ice floor block to start a crevasse. Include `minecraft:brittle_ice` in the top floor layer and surround it with ice, packed ice, blue ice or snow blocks. A connected shelf with rock underneath can hide a water pocket 4–6 blocks deep. See [Ice Caves](/iris/biomes/carving/ice-caves). |
-| `hydrologyPolicy` | `IrisHydrologyPolicy` or null | inherit | Adjusts the region and dimension hydrology policy wherever this biome is selected: rainfall, pond density, climate zones and their wetness bounds, stream and pond permissions, fluid, water plants and shore biomes. Unset values inherit from the biome this one grows inside as a child, then from the region and the dimension, and this biome's children inherit the values it sets; an explicitly empty `shoreBiomes` list clears the inherited list. See [36b - Hydrology Policy](/iris/36b-river-policy). |
+| `hydrologyPolicy` | `IrisHydrologyPolicy` or null | inherit | Adjusts the region and dimension hydrology policy wherever this biome is selected: rainfall, pond density, climate zones and their wetness bounds, stream and pond permissions, fluid, water plants, shore biomes, and, for a cave biome, its cave pools and crevasses. Unset values inherit from the biome this one grows inside as a child, then from the region and the dimension, and this biome's children inherit the values it sets; an explicitly empty `shoreBiomes` list clears the inherited list. See [36b - Hydrology Policy](/iris/36b-river-policy). |
 
 ### Height (`generators`)
 
@@ -373,7 +374,7 @@ Custom biomes are installed by datapack compilation. A world usually has to be r
 | `caves` | string list | One named noise profile and any number of [tunnel and cavern designs](/iris/15-caves-carving). |
 | `caveMode` | enum | Use `ADD`, `REPLACE` or `DISABLE` for inherited shapes. Noise selection is independent. |
 | `caveProfile` | `IrisCaveProfile` | Overrides the region cave profile for this biome. |
-| `hydrologyPolicy` | `IrisHydrologyPolicy` or `null` | Final policy layer for rainfall, pond density, climate zones and their wetness bounds, stream and pond permissions, fluid, water plants and shore biomes. Set fields override the selected region and dimension; see [36b - Hydrology Policy](/iris/36b-river-policy). |
+| `hydrologyPolicy` | `IrisHydrologyPolicy` or `null` | Final policy layer for rainfall, pond density, climate zones and their wetness bounds, stream and pond permissions, fluid, water plants, shore biomes, and, for a cave biome, its cave pools and crevasses. Set fields override the selected region and dimension; see [36b - Hydrology Policy](/iris/36b-river-policy). |
 
 The managed Overworld and Underworld mountain roots raise `rainfall` and `pondDensity`, so mountains carry more streams and ponds than the regions around them, and the volcanic biomes set `fluid` to `lava` and `climateZones` to `false`, so their ponds and lakes, and the streams and rivers that start in them, are lava in every climate zone, while a river that only crosses a volcanic biome keeps its own fluid.
 

@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Iris documentation: Commands & Permissions"
 published: true
-date: 2026-12-23T06:00:00.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -333,7 +333,7 @@ See [07 - Pregeneration](/iris/07-pregeneration).
 | `package` | `pkg` | **Modded** | `[pack]` | Zip and package a pack. On Bukkit this node lives under `/iris pack pkg` instead |
 | `version` | | Both | **Bukkit:** `[dimension=default]`. **Modded:** `[pack]` | Pack version |
 | `regions` | | Both | **Bukkit:** `[radius=500]`, player origin. **Modded:** `[radius]`, default 500 | Sample the active generator at chunk centers in a square twice the radius on each side. This includes unexplored terrain and ignores saved chunk counts. Weighted lists report weight, noise band and sampled percentage |
-| `editor` | | **Bukkit** | `[pack=overworld] [stop=false] [apply=false] [pregen=false] [launch=manual]` | Pair one installed authoring pack with the [standalone editor](/iris/10-studio-vscode-schemas#pair-a-local-server). Use the local console or a player with `iris.all`. `pregen=true` allows pausing and cancelling pregeneration. The local console can grant `apply=true` for reviewed changes and request `launch=web` or `launch=desktop` on the host. The default `manual` leaves the editor closed. `stop=true` closes the link |
+| `editor` | | **Bukkit** | `[pack=overworld] [stop=false] [apply=false] [pregen=false] [launch=manual]` | Pair one installed authoring pack with [Iris Studio](/iris/studio/70-connect-server). Use the local console or a player with `iris.all`. `pregen=true` allows pausing and cancelling pregeneration. The local console can grant `apply=true` for reviewed changes and request `launch=web` or `launch=desktop` on the host. The default `manual` leaves the editor closed. `stop=true` closes the link |
 | `ui` | `map`, `render` | Both | Bukkit uses the current Iris world or `world=<name>`. Modded uses the current dimension. | Open or focus the desktop Studio window for this world |
 | `vscode` | `vsc` | Both | **Bukkit:** `[dimension=default]`. **Modded:** `[pack]` | Generate and open the code workspace |
 | `update` | | Both | same pack argument as `vscode` | Regenerate the workspace only |
@@ -408,7 +408,7 @@ Only one player can own the active Jigsaw Studio session. Other players cannot e
 | Command | Aliases | Params | Description |
 |---------|---------|--------|-------------|
 | `validate` | `v` | `[pack]` on both platforms. Empty (or `*` on Bukkit) validates every pack | Validate pack(s) and publish results |
-| `update-world` | | **Bukkit:** `world=<loaded-world> pack=<dimension> confirm=true` (`pack` alias `dimension`, `confirm` alias `c`) | Stage an installed pack for a production Iris world and request a restart. Retains generation history and existing chunks |
+| `update-world` | | **Bukkit:** `world=<loaded-world> pack=<dimension> confirm=true` (`pack` alias `dimension`, `confirm` alias `c`) | Stage an installed pack for a production Iris world and restart the server. Retains generation history and existing chunks |
 | `pkg` | `package` | **Bukkit-only:** `[dimension=default] [obfuscate=false] [minify=true]` (`dimension` alias `dim`, contextual) | Zip and package a validated dimension. The command name is `pkg`; `package` is the alias. On mod loaders the same node lives under `/iris studio package` |
 | `cleanup` | `c` | **Bukkit:** `<pack> [mode=preview]`. **Modded:** `<pack> [apply]` | Preview or quarantine unused resources |
 | `restore` | `r` | same pattern as `cleanup` | Preview or restore the latest quarantine |

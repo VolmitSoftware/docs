@@ -511,7 +511,7 @@
       }
     }
     if (path !== project.path) {
-      if (currentGroup) {
+      if (currentGroup && currentGroup !== title) {
         items.push(element('span', 'breadcrumb-group', currentGroup));
       }
       items.push(element('span', null, title));
@@ -1978,6 +1978,19 @@
     demoObserver.observe(container);
   }
 
+  function mountPictures(content) {
+    for (const picture of content.querySelectorAll('img[src*="/iris-assets/studio/"]')) {
+      if (!picture.closest('a')) {
+        const link = element('a', 'studio-picture');
+        link.href = picture.src;
+        link.target = '_blank';
+        link.rel = 'noopener';
+        picture.replaceWith(link);
+        link.append(picture);
+      }
+    }
+  }
+
   function mountDemos(content) {
     for (const [container, player] of demoPlayers) {
       if (!container.isConnected) {
@@ -1988,7 +2001,7 @@
         demoPlayers.delete(container);
       }
     }
-    for (const container of content.querySelectorAll('.adapt-demo,.gloss-demo,.animus-demo')) {
+    for (const container of content.querySelectorAll('.adapt-demo,.gloss-demo,.animus-demo,.studio-demo')) {
       if (!demoPlayers.has(container)) {
         mountDemo(container);
       }
@@ -2487,6 +2500,7 @@
     mountHeader(app);
     mountCalloutLabels(content);
     mountDemos(content);
+    mountPictures(content);
     if (!catalogSettled) {
       return;
     }

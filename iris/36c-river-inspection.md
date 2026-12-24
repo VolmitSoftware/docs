@@ -2,7 +2,7 @@
 title: "Water Inspection"
 description: "Find rivers, ponds, lakes, sea inlets, grottos, sinking rivers and cave pools with /iris find river, view them in the Studio map, and validate hydrology settings"
 published: true
-date: 2026-12-21T00:48:10.950Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -114,7 +114,8 @@ First it checks the settings it can read without compiling them, and reports eve
 - a `fluid` on a tier, on `ponds`, on `cavePools`, or on the `hydrologyPolicy` of the dimension, a region or a reachable biome that `hydrology.fluids` does not define;
 - a `hydrologyPolicy.fluid` that names a seam profile;
 - a `hydrologyPolicy.rainfall` or `pondDensity` on the dimension, a region or a reachable biome outside `0..16`;
-- a `hydrologyPolicy.wetness` on the dimension, a region or a reachable biome with a bound outside `0..1` or a `min` above its `max`.
+- a `hydrologyPolicy.wetness` on the dimension, a region or a reachable biome with a bound outside `0..1` or a `min` above its `max`;
+- a value of `hydrologyPolicy.cavePools` or `crevasses` on the dimension, a region or a reachable biome outside the limits on [36b - Hydrology Policy](/iris/36b-river-policy#cavepools).
 
 When those pass, it compiles the settings exactly as a starting world does. The compile stops at its first problem, so one compile error is reported per dimension, naming the field; fix it and run the validator again. The compile rejects:
 
@@ -129,7 +130,7 @@ When those pass, it compiles the settings exactly as a starting world does. The 
 - a `materials` palette on a tier or on `ponds` whose `palette` list is missing, misspelled or empty, or a `shoreDepth` below `1`;
 - a duplicated fluid profile name, or a profile with an empty palette;
 - a `seam` that names no profile, a seam profile that names a seam of its own, or a seam profile used as the `fluid` of a tier, of `ponds`, of `cavePools` or of enabled `caveSprings`, or as `cavePools.deepFluid`;
-- sea inlet bounds (`spacing` below `1`, `mouthHalfWidth` outside `2..32` or below `headHalfWidth` max, `headHalfWidth` outside `1..8`, `depth` outside `2..16`, `maximumBankHeight` outside `2..128`, `taper` outside `0.5..4`, `widthVariation` outside `0..0.5`, `meanderWidth` outside `1..16`, `bankBand` outside `4..64`, a floor below the world bottom, a reach above 512 blocks), grotto bounds (`spacing` below `64`, `radius` outside `2..16`, `headroom` outside `3..32`, `mouthWidth` outside `3..24`, `length` max above `384`, `roughness` outside `0..1`, `arms` outside `0..4`, `linkChance` outside `0..1`), sinking river bounds (`length` outside `64..512`, `drop` outside `8..320`, `lowestY` outside `-2032..2031`, `radius` outside `2..16`, `headroom` outside `3..32`, `fallHeight` outside `2..32`, `hallRadius` outside `6..32`, `chance`, `linkChance` or `roughness` outside `0..1`) and, while cave pools are enabled, cave pool bounds (`radius` outside `1..15`, `maxDepth` below `1`, a `freeboard` max at or above `maxDepth`, a `maxArea` above `961`);
+- sea inlet bounds (`spacing` below `1`, `mouthHalfWidth` outside `2..32` or below `headHalfWidth` max, `headHalfWidth` outside `1..8`, `depth` outside `2..16`, `maximumBankHeight` outside `2..128`, `taper` outside `0.5..4`, `widthVariation` outside `0..0.5`, `meanderWidth` outside `1..16`, `bankBand` outside `4..64`, a floor below the world bottom, a reach above 512 blocks), grotto bounds (`spacing` below `64`, `radius` outside `2..16`, `headroom` outside `3..32`, `mouthWidth` outside `3..24`, `length` max above `384`, `roughness` outside `0..1`, `arms` outside `0..4`, `linkChance` outside `0..1`), sinking river bounds (`length` outside `64..512`, `drop` outside `8..320`, `lowestY` outside `-2032..2031`, `radius` outside `2..16`, `headroom` outside `3..32`, `fallHeight` outside `2..32`, `hallRadius` outside `6..32`, `chance`, `linkChance` or `roughness` outside `0..1`) and, while cave pools are enabled, cave pool bounds (`radius` outside `1..22`, `maxDepth` below `1`, a `freeboard` max at or above `maxDepth`, a `maxArea` above `2025`);
 - an `underground.passages` that names no tunnel or cavern shape under `caves/`, or a `biome` of `grottos` or `sinkingRivers` that does not exist;
 - a water `decorators` entry with a `partOf` other than `SEA_FLOOR`, `SEA_SURFACE` or `SHORE_LINE`, a missing, misspelled or empty `palette`, an unknown block, a `forceBlock`, a `chance` outside `0..1`, or `stackMin` and `stackMax` out of order; the validator also resolves every plant block and rejects fluids, floor plants that cannot stand in water, and surface or shore plants that hold water.
 

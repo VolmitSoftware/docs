@@ -279,6 +279,7 @@
 #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) thead th:first-child { z-index: 2; background: var(--volmit-surface-raised); }
 #root .v-application:has(.contents) .contents tr:last-child td { border-bottom: 0; }
 #root .v-application:has(.contents) .contents table thead:has(th:empty):not(:has(th:not(:empty))) { display: none; }
+#root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(thead th:first-child:empty) :where(th, td):first-child { width: 44px; min-width: 0; }
 #root .v-application:has(.contents) .contents :where(code, pre, kbd, samp) { font-family: var(--volmit-mono) !important; font-size: 13px; }
 #root .v-application:has(.contents) .contents :where(h1, h2, h3, h4, h5, h6) code { font-size: .9em; }
 #root .v-application:has(.contents) .contents :not(pre) > code { padding: 2px 5px; border: 1px solid var(--volmit-line); border-radius: var(--volmit-radius-control); background: var(--volmit-surface-raised); color: var(--volmit-ink); box-shadow: none; white-space: break-spaces; }
@@ -486,6 +487,11 @@
 #root .v-application:has(.contents) .plugin-search-empty { margin: 0; padding: 12px; color: var(--volmit-muted); font-size: 13px; }
 
 #root .v-application:has(.contents) .contents :is(.adapt-demo, .wormholes-demo, .gloss-demo, .animus-demo).demo-ready { width: 50%; margin: 20px 0 28px; overflow: hidden; border: 1px solid var(--volmit-line); border-radius: var(--volmit-radius-panel); background: var(--volmit-paper); }
+#root .v-application:has(.contents) .contents .studio-demo.demo-ready { width: 100%; max-width: 1120px; margin: 20px 0 28px; overflow: hidden; border: 1px solid var(--volmit-line); border-radius: var(--volmit-radius-panel); background: var(--volmit-paper); }
+#root .v-application:has(.contents) .studio-demo .demo-panel { aspect-ratio: 16 / 10; }
+#root .v-application:has(.contents) .contents img[src*="/iris-assets/studio/"] { max-width: min(100%, 1120px); border: 1px solid var(--volmit-line); border-radius: var(--volmit-radius-panel); }
+#root .v-application:has(.contents) .contents .studio-picture { display: inline-block; max-width: 100%; cursor: zoom-in; }
+#root .v-application:has(.contents) .contents .studio-picture::after { content: none; }
 #root .v-application:has(.contents) .demo-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 8px; border-bottom: 1px solid var(--volmit-line); background: var(--volmit-surface); }
 #root .v-application:has(.contents) .demo-tabs { display: flex; flex-wrap: wrap; gap: 4px; }
 #root .v-application:has(.contents) .demo-tab { min-height: 44px; padding: 8px 12px; border: 1px solid transparent; border-radius: var(--volmit-radius-control); background: transparent; color: var(--volmit-muted); font-size: 13px; font-weight: 500; cursor: pointer; }
@@ -499,7 +505,7 @@
 #root .v-application:has(.contents) .demo-camera select { min-height: 44px; padding: 8px; border: 1px solid var(--volmit-line); border-radius: var(--volmit-radius-control); background: var(--volmit-surface-raised); color: var(--volmit-ink); font: inherit; }
 #root .v-application:has(.contents) .wormholes-demo .demo-tab { white-space: normal; text-align: left; }
 #root .v-application:has(.contents) :is(.adapt-demo, .wormholes-demo, .gloss-demo, .animus-demo) [hidden] { display: none !important; }
-#root .v-application:has(.contents) :is(.gloss-demo, .animus-demo) > p { margin: 12px 16px; }
+#root .v-application:has(.contents) :is(.gloss-demo, .animus-demo, .studio-demo) > p { margin: 12px 16px; }
 
 @media (max-width: 1400px) {
   #root .v-application:has(.contents) .home-directory { margin-inline: auto; }
@@ -589,6 +595,10 @@
   #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table) :where(th, td) { min-width: 9rem; max-width: 24rem; }
   #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table) :where(th, td):last-child:nth-child(n+3) { min-width: 18rem; }
   #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table) :where(th, td):first-child { position: static; }
+  #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(thead th:first-child:empty) :where(th, td):first-child { min-width: 0; }
+  #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(thead th:first-child:empty) :where(th, td):nth-child(2) { min-width: 6.5rem; }
+  #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(thead th:first-child:empty) :where(th, td):last-child:nth-child(3) { min-width: 0; }
+  #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(tbody td:nth-child(2) img) :where(th, td):nth-child(n) { width: 14rem; min-width: 14rem; }
   #root .v-application:has(.contents) .contents .table-container table.volmit-link-table { display: block; width: 100% !important; min-width: 0 !important; }
   #root .v-application:has(.contents) .contents .volmit-link-table thead { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
   #root .v-application:has(.contents) .contents .volmit-link-table tbody { display: block; }

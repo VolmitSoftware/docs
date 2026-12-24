@@ -8,7 +8,8 @@ test-results/
 blob-report/
 playwright/.auth/
 AGENTS.md
-# Video clips live in Cloudflare R2 (README.md, Video clips)
+# Video clips and the pictures of the Iris Studio guide live in Cloudflare R2 (README.md, Media)
 *.webm
+/iris-assets/studio/
 # Local R2 sync script
 tools/sync-media.mjs

@@ -55,6 +55,14 @@ export async function containedFile(root, relativePath) {
   }
 }
 
+export async function localMedia(source, root) {
+  const local = new Set();
+  for (const [url, file] of source.matchAll(/https:\/\/media\.volmitsoftware\.com\/([^"'\s)]+)/g)) {
+    if (await containedFile(root, file)) local.add(url);
+  }
+  return source.replace(/https:\/\/media\.volmitsoftware\.com(\/[^"'\s)]+)/g, (url, file) => (local.has(url) ? file : url));
+}
+
 async function serveFile(request, response, filename) {
   const size = (await stat(filename)).size;
   const headers = {
@@ -164,7 +172,7 @@ export function createPreviewServer({ root = repositoryRoot, upstreamOrigin = de
     }
     const filename = await containedFile(root, `${pagePath}.md`);
     if (!filename) return finish(response, 404, 'Local documentation page not found.', request.method);
-    const source = await readFile(filename, 'utf8');
+    const source = await localMedia(await readFile(filename, 'utf8'), root);
     const rendered = renderMarkdownPage(source, pagePath);
     const html = applyLocalPage(await shell(), rendered, { plain: url.searchParams.get('plain') === '1' });
     response.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-volmit-preview-source': 'local' });

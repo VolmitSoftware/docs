@@ -2,12 +2,14 @@
 title: "Concepts & Pack Layout"
 description: "Iris documentation: Concepts & Pack Layout"
 published: true
-date: 2026-12-23T06:00:00.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 A pack is a folder of JSON files, binary objects, and images that describes one or more worlds. Edit the authoring folder in Studio, then stage a pack update to apply those changes to new chunks in a production world.
+
+[The words](/iris/studio/01-concepts) in the Iris Studio guide explains the same ideas with pictures. The [settings list](/iris/studio/80-settings) has every key of every file.
 
 ## Pack files
 

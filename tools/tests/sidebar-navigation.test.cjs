@@ -82,6 +82,7 @@ test('sidebar renders subgroup context and keeps browsing state within a project
     assert.ok(sidebar);
     assert.equal(sidebar.querySelector('[aria-current="page"]').textContent, 'Dimensions');
     assert.deepEqual([...sidebar.querySelectorAll('.reference-subgroup-heading')].map((heading) => heading.textContent), [
+      'Start here', 'Build your own dimension', 'The design steps', 'The workspace', 'Views', 'Server and desktop app', 'Reference',
       'Pack structure', 'Terrain', 'Image maps', 'Structures and objects', 'Surfaces and loot'
     ]);
     const start = [...sidebar.querySelectorAll('.reference-section-toggle')].find((toggle) => toggle.textContent === 'Start here');

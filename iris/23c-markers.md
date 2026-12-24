@@ -2,7 +2,7 @@
 title: "Markers"
 description: "Iris documentation: Markers"
 published: true
-date: 2026-10-03T11:32:06.308185+00:00
+date: 2026-12-24T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -12,6 +12,8 @@ A marker is a tag written at a block position. An object placement tags specific
 Spawner and entity fields are on [23b - Entities & Spawners](/iris/23b-entities-spawners). Object placements are [20 - Object Placement](/iris/20-object-placement).
 
 Marker spawning needs `world.markerEntitySpawningSystem` true in `iris.json` (the default). The bundled Overworld pack has no `markers/` folder.
+
+The settings list for [markers](/iris/studio/settings/markers) has every key with its default and its limits.
 
 ## Marker definition (`IrisMarker`)
 
