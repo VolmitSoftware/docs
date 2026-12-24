@@ -2,7 +2,7 @@
 title: "Temperate Ocean Deep — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for temperate/sea/ocean-deep"
 published: true
-date: 2026-10-12T01:13:58.426Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -33,7 +33,7 @@ Derivative `minecraft:deep_ocean`; vanilla derivative `minecraft:deep_ocean`. Pr
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:lava`, `minecraft:glowstone`. Object set: `underworld/basalt/clutter/substat1`, `underworld/basalt/clutter/substat2`, `underworld/basalt/clutter/substat3`, `underworld/basalt/clutter/substat4`, `underworld/basalt/clutter/substat5`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_temperate_sea_ocean_deep_23cd1ad6`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:lava`, `minecraft:glowstone`, `minecraft:air`. Object set: `underworld/basalt/clutter/substat1`, `underworld/basalt/clutter/substat2`, `underworld/basalt/clutter/substat3`, `underworld/basalt/clutter/substat4`, `underworld/basalt/clutter/substat5`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_temperate_sea_ocean_deep_23cd1ad6`.
 
 ## Child and floating variants
 

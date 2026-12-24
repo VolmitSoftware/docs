@@ -2,7 +2,7 @@
 title: "Biome Atlas — Frozen Spruce Plains"
 description: "Iris biome atlas entry for frozen/spruce-plains in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -52,7 +52,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_frozen_spruce_plains_b590ed84`.
 - **Surface:** 0-1 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`; 4-7 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:basalt`.
-- **Content:** 1 object placement rule(s) drawing from 4 object key(s), including `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, `underworld/soul/trees/spruce/mevergreen3`. 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:soul_soil`, `minecraft:air`.
+- **Content:** 1 object placement rule(s) drawing from 4 object key(s), including `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, `underworld/soul/trees/spruce/mevergreen3`. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:air`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -66,8 +66,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `smooth-dunes` (6..20); combined authored contribution `6..20` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:snowy_taiga` identity; surface 0-2 block(s): `minecraft:snow_block`; 1 block(s): `minecraft:grass_block`; 6-28 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 1 object placement rule(s) drawing from 4 object key(s), including `trees/spruce/levergreen1`, `trees/spruce/mevergreen1`, `trees/spruce/mevergreen2`, `trees/spruce/mevergreen3`. 1 decorator rule(s) using `minecraft:snow`, `minecraft:air`.
-- **Underworld:** `minecraft:soul_sand_valley` identity; surface 0-2 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`; 6-28 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`; 1 object placement rule(s) drawing from 4 object key(s), including `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, `underworld/soul/trees/spruce/mevergreen3`. 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:soul_soil`, `minecraft:air`.
+- **Overworld:** `minecraft:snowy_taiga` identity; surface 0-2 block(s): `minecraft:snow_block`; 1 block(s): `minecraft:grass_block`; 6-28 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 1 object placement rule(s) drawing from 4 object key(s), including `trees/spruce/levergreen1`, `trees/spruce/mevergreen1`, `trees/spruce/mevergreen2`, `trees/spruce/mevergreen3`. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:snow`, `minecraft:air`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 0-2 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`; 6-28 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`; 1 object placement rule(s) drawing from 4 object key(s), including `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, `underworld/soul/trees/spruce/mevergreen3`. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:air`.
 
 ### Frozen Spruce Hills (`frozen/spruce-hills-extended`)
 
@@ -76,8 +76,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `smooth-dunes` (50..112); combined authored contribution `50..112` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:snowy_taiga` identity; surface 0-2 block(s): `minecraft:snow_block`; 1 block(s): `minecraft:grass_block`; 6-28 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 1 object placement rule(s) drawing from 4 object key(s), including `trees/spruce/levergreen1`, `trees/spruce/mevergreen1`, `trees/spruce/mevergreen2`, `trees/spruce/mevergreen3`. 1 decorator rule(s) using `minecraft:snow`, `minecraft:air`.
-- **Underworld:** `minecraft:soul_sand_valley` identity; surface 0-2 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`; 6-28 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`; 1 object placement rule(s) drawing from 4 object key(s), including `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, `underworld/soul/trees/spruce/mevergreen3`. 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:soul_soil`, `minecraft:air`.
+- **Overworld:** `minecraft:snowy_taiga` identity; surface 0-2 block(s): `minecraft:snow_block`; 1 block(s): `minecraft:grass_block`; 6-28 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 1 object placement rule(s) drawing from 4 object key(s), including `trees/spruce/levergreen1`, `trees/spruce/mevergreen1`, `trees/spruce/mevergreen2`, `trees/spruce/mevergreen3`. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:snow`, `minecraft:air`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 0-2 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`; 6-28 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`; 1 object placement rule(s) drawing from 4 object key(s), including `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, `underworld/soul/trees/spruce/mevergreen3`. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:air`.
 
 ## Floating variants
 

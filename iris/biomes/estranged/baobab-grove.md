@@ -2,20 +2,20 @@
 title: "Biome Atlas — Baobab Grove"
 description: "Iris biome atlas entry for estranged/baobab-grove in Overworld and Underworld"
 published: true
-date: 2026-12-20T21:00:00.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `estranged/baobab-grove` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
-The Estranged region adds Frostspar in caves through `procedural/crystals/regions/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack and can add crying obsidian at the tips.
+The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack and can add crying obsidian at the tips.
 
 ## Procedural objects
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Both packs** · `estranged/baobab-grove` uses `procedural/trees/estranged/baobab-giant`, `procedural/trees/estranged/baobab-young`.
+- **Both packs** · `estranged/baobab-grove` uses `procedural/trees/estranged/giant-baobab`, `procedural/trees/estranged/young-baobab`.
 
 ## Selection and weighting
 

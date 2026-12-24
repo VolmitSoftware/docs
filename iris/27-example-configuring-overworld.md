@@ -29,11 +29,13 @@ overworld/
   dimensions/overworld.json      # root dimension, load key: overworld
   regions/*.json                 # frozen, hot, temperate, tropical, ...
   biomes/<folder>/*.json         # temperate/, hot/, carving/, vanilla/, ...
-  generators/*.json              # plain, mountain, ocean, flat, ...
+  generators/*.json              # plain, mountain, ocean, rare-hills, ...
   loot/...                       # global-clutter, temperate/food, ...
   objects/...                    # .iob schematics
-  structures/, jigsaw-*, ...
-  snippet/decorator/, snippet/style/
+  procedural/...                 # recipes: trees/, buildings/, ruins/, ...
+  caves/noise/, caves/shapes/    # cave profiles and designs
+  structures/generated/...       # towns, castles, dungeons, ...
+  snippet/<type>/...             # decorator/, object-placer/, biome-palette/, ...
 ```
 
 ## 1. Fork the pack
@@ -75,7 +77,7 @@ Save this complete biome as `packs/my-overworld/biomes/tutorial/meadow.json`:
   "generators": [
     { "generator": "plain", "min": 18, "max": 24 }
   ],
-  "decorators": ["snippet/decorator/wildflowers"]
+  "decorators": ["snippet/decorator/flowers/wildflowers"]
 }
 ```
 
@@ -83,7 +85,7 @@ Every piece of this is chosen so the result is unmistakable in game:
 
 - `generators` reuses the fork's existing `generators/plain.json`, an `IRIS_DOUBLE` composite behind a `BILINEAR_STARCAST_9` interpolator. `min` 18 / `max` 24 instead of the 4-to-10 band the bundled plains uses. Those are offsets from `fluidHeight`, which the overworld sets to 50, so this meadow sits roughly 68 to 74 blocks up against ordinary plains at 54 to 60. The height difference is what makes it visible from a distance.
 - `layers` are **thicknesses**, not Y coordinates: one block of grass over three blocks of dirt, with the dimension rock palette filling everything below.
-- `decorators` uses a snippet reference. Any field whose type is a snippet type accepts the string form `snippet/<type>/<name>`, and the fork already contains `snippet/decorator/wildflowers.json`.
+- `decorators` uses a snippet reference. Any field whose type is a snippet type accepts the string form `snippet/<type>/<name>`, and the fork already contains `snippet/decorator/flowers/wildflowers.json`.
 - `rarity` 1 makes it as common as the region's other biomes so you do not have to search for it later.
 
 Do not copy this file into the original `overworld` folder.
@@ -127,7 +129,7 @@ From `dimensions/overworld.json`:
 
 | Field | Default value | Why it matters when you edit |
 |-------|----------------|------------------------------|
-| `name` / `version` | `"Overworld"` / `4000` | Bump `version` on your fork so pack generations stay distinguishable |
+| `name` / `version` | `"Overworld"` / `4023` | Bump `version` on your fork so pack generations stay distinguishable |
 | `dimensionHeight` | `min` -256, `max` 512 | 768 blocks tall. Contract field. Do not change it on a fork that already has worlds |
 | `logicalHeight` | `512` | Contract field |
 | `fluidHeight` | `50` | World Y of sea level, and the baseline every biome generator band is measured from. Change it and every biome's apparent height moves |
@@ -141,9 +143,9 @@ From `dimensions/overworld.json`:
 | `useMantle` / `carvingEnabled` / `decorate` | `true` | All content passes on |
 | `caves` | `noise/dimension`, `shapes/passages/crossings` | Default noise profile and tunnels |
 | `carving` | one deep-dark band at world Y -250 to -175 | Depth-banded cave biome |
-| `mode` | omitted | Runs `OVERWORLD` |
+| `mode` | `{ "type": "OVERWORLD" }` | Runs every generation feature |
 
-Also present: region/continental/biome noise styles, 11 terrain-band generators, 23 dimension deposits, the `hydrology` block with its `water` and `lava` fluid profiles ([36 - Hydrology](/iris/36-rivers)), and a large body of per-biome tuning. Non-flat terrain generators set `surfaceDetail: 0.5` to halve local surface roughness without touching generator seeds; mirror that into the paired Underworld generators if you fork both.
+Also present: region/continental/biome noise styles, 11 noise ores that form the bedrock and stone bands, 33 dimension deposits, the `hydrology` block with its `water` and `lava` fluid profiles ([36 - Hydrology](/iris/36-rivers)), and a large body of per-biome tuning. Non-flat terrain generators set `surfaceDetail: 0.5` to halve local surface roughness without touching generator seeds; mirror that into the paired Underworld generators if you fork both.
 
 Ore passes set `surfaceReplaceableBlocks` to `minecraft:stone`, so buried and cave-wall candidates keep their full host lists but an exterior terrain-surface candidate cannot replace soil, themed stone, glass, ice, or decorative strata. A biome can widen that with `surfaceOreReplaceableBlocks` — `["minecraft:stone", "minecraft:sand"]` permits sand exposure in that biome only.
 
@@ -158,18 +160,19 @@ Do not invent region or biome keys. List the directories under `regions/` and `b
 - `landBiomes`: 30 keys including `temperate/plains`, `temperate/oak-forest`, `temperate/pale-denmyre`, `mountain/plains`, `vanilla/cherry_grove`
 - `shoreBiomes`: `temperate/shore/beach`, `temperate/shore/oak-beach`, `ocean/shore/beach`
 - `seaBiomes`: `ocean/deep`, `temperate/sea/ocean`, `ocean/warm`, others
-- `caveBiomes`: `carving/rocky-cavebiome`, `carving/drip`, `carving/deep`, others
-- `hydrologyPolicy`: rainfall `1.44`, and the same three beaches listed as shore biomes; no `shoreBiomeWidth` is set, so the band along rivers and ponds is off
+- `caveBiomes`: `carving/rocky-cavebiome`, `carving/moss`, `carving/sulfur`, `carving/drip` and `carving/chalk-gardens`, each with a weight
+- `hydrologyPolicy`: rainfall `1.44`
 - `loot`: mode `FALLBACK`, multiplier `0.5`, tables `temperate/clutter` and `temperate/food`
-- Per-category zooms (`landBiomeZoom` 3.5, `seaBiomeZoom` 6, `shoreBiomeZoom` 0.15, `caveBiomeZoom` 3.3) and its own named noise profile in `caves`
+- Per-category zooms (`landBiomeZoom` 3.5, `seaBiomeZoom` 6, `shoreBiomeZoom` 0.15) and its own named noise profile and tunnel design in `caves`
+- `structures`: 10 placements that scatter camps, towns, castles, crypts, dungeons and ruins
 
 `biomes/temperate/plains.json` is a representative biome:
 
 - `derivative` and `vanillaDerivative` are both `minecraft:plains`
 - `generators` is `[{ "generator": "plain", "min": 4, "max": 10 }]`: 4 to 10 blocks above sea level
-- `layers` is one block of grass over two blocks of dirt. The dimension rock palette fills below
-- `objects` places `clutter/...` keys in `PAINT` mode at fractions of a percent per column
-- `decorators` place flowers with a `TRIOCTAVE_SIMPLEX` variance and a fractured `STATIC` style
+- `layers` is one block of grass over two blocks of dirt, then mixed bands of coarse dirt and stone. The dimension rock palette fills below
+- `objects` lists `snippet/object-placer/...` files that place `clutter/...` and `trees/oak/...` keys, clutter at a chance of 1 percent or less
+- `decorators` mix grass with shared snippets. `snippet/decorator/flowers/meadow-mix-c0-004` varies its flowers with a `TRIOCTAVE_SIMPLEX` style and a `STATIC` fracture
 
 `generators/plain.json` is the height source both that biome and your meadow use: a single `IRIS_DOUBLE` composite layer behind a `BILINEAR_STARCAST_9` interpolator at horizontal scale 12.
 
@@ -205,7 +208,7 @@ Mode `FALLBACK` only supplies tables when the object itself declared none. `ADD`
 
 ### Decorators via snippets
 
-Reuse `snippet/decorator/*` and `snippet/style/*` by string reference as in [24 - Snippets](/iris/24-pack-mods-snippets). Existing examples: `biomes/vanilla/old_growth_birch_forest.json` and the dimension ore `chanceStyle` fields.
+Reuse `snippet/decorator/**` by string reference as in [24 - Snippets](/iris/24-pack-mods-snippets). Existing examples: `biomes/vanilla/old_growth_birch_forest.json` and `biomes/temperate/plains.json`.
 
 ### Entities and spawners
 
@@ -239,7 +242,7 @@ An in-place update cannot change the seed, `dimensionHeight`, `logicalHeight`, `
 | Validate | Bukkit `/iris pack validate pack=my-overworld`. Modded `/iris pack validate my-overworld` |
 | Preview unused-resource cleanup | Bukkit `/iris pack cleanup my-overworld mode=preview`, then `mode=apply`. Modded uses the same `preview`/`apply` literals |
 | Package for distribution | Bukkit `/iris pack package dimension=my-overworld`. Modded `/iris studio package my-overworld` |
-| Version stamp | The dimension `version` field. The bundled pack uses large integers such as `4000` |
+| Version stamp | The dimension `version` field. The bundled pack uses large integers such as `4023` |
 
 ## Cross-links
 

@@ -9,7 +9,7 @@ dateCreated: 2026-10-04T12:39:17.121Z
 ---
 Add `subterrainFeatures` to a dimension to place deliberate underground rooms and passages. Each feature has a bounded volume, an absolute Y band, its own biome, solid boundaries and optional retained fluid. In a [Studio workspace](/iris/10-studio-vscode-schemas), use JSON completion to select `family`, `fluid` and the region keys inside `allowedRegions`. Use [named caves](/iris/15-caves-carving) alongside these features for surrounding noise caves.
 
-Compare the built-in layouts with `/iris goto cave sulfur-colonnades` and `/iris goto cave travertine-gardens`. The first has pillars spaced about 12 blocks apart around a lava basin. The second spreads seven basins along a passage. Use `/iris goto cave travertine-columns` for a domed chamber in the same biome with mineral pillars around a single pool. The [carving atlas](/iris/biomes/carving#authored-room-selection) lists the feature IDs.
+Compare the built-in layouts with `/iris goto cave sulfur-colonnades` and `/iris goto cave travertine-gardens`. The first has pillars spaced about 12 blocks apart around a basin of water in Overworld and lava in Underworld. The second spreads seven basins along a passage. Use `/iris goto cave travertine-columns` for a domed chamber in the same biome with mineral pillars around a single pool. The [carving atlas](/iris/biomes/carving#authored-room-selection) lists the feature IDs.
 
 The [Underground](/iris/studio/36-wizard-underground) step of Iris Studio puts finished rooms of this kind into a dimension. The settings list for [underground features](/iris/studio/settings/subterrain) has every key with its default and its limits.
 
@@ -61,11 +61,11 @@ The shelf has a narrow approach, an open sightline and a dry bank. Use `length` 
 | Layout | Interior |
 |---|---|
 | `STILLWATER` | Follow the low crack to a dry rim. One or two blocks of fluid cover the floor under three to five blocks of air. A single island breaks the long view. |
-| `ICE_FOREST` | Flared trunks surround a clearing. In the hollows, the middle of each support breaks away into two teeth. |
+| `ICE_FOREST` | Flared trunks surround a clearing. In the child, the middle of each support breaks away into two teeth. |
 | `SPLIT_BEDS` | Three gently folded passages stack above one another. Slanting cuts link them, with more pronounced folds in the child. |
-| `HANGING_GARDEN` | Walk on clay beneath moss and ribbons of glow berries. The child has longer, denser curtains. Underworld uses weeping vines over blackstone. |
+| `HANGING_GARDEN` | Walk on clay beneath moss and ribbons of glow berries. The child has longer, denser curtains. Underworld uses weeping vines over netherrack. |
 | `BROKEN_STAIR` | Ledges project from alternating walls at different heights. Gaps at the back lead to narrow bypasses above the deep floor. |
-| `FALLEN_COLUMN` | A sloping broken column connects two banks. Pass underneath in Overworld or cross the basalt span above lava in Underworld. |
+| `FALLEN_COLUMN` | A sloping broken column connects two banks. Pass underneath or cross on top. |
 | `OASIS` | A low sandstone channel opens into a shaded basin. The Overworld child concentrates moss, roots and palms around the water. |
 | `GILLS` | Flared stems support broad caps. The child adds curved ribs between the stems, with shroomlights near their bases. |
 | `GEODE` | Follow the narrow breach into a large spherical shell and a smaller side geode. Amethyst clusters point inward in Overworld. Underworld has a quartz lining and a crying obsidian core. |

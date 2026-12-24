@@ -2,7 +2,7 @@
 title: "Sculk Cathedral - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sculk-cathedral"
 published: true
-date: 2026-12-21T04:15:19.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -14,7 +14,7 @@ dateCreated: 2026-10-04T12:29:38.588Z
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Both packs** · `carving/sculk-cathedral` uses `procedural/formations/carving/sculk-buried-fragments`, `procedural/fungi/carving/sculk-pale-fungi`, `procedural/crystals/carving/sculk-amethyst-clumps`, `procedural/crystals/carving/sculk-hanging-crystals`.
+- **Both packs** · `carving/sculk-cathedral` uses `procedural/formations/carving/sculk-fragments`, `procedural/fungi/carving/pale-fungi`, `procedural/crystals/carving/amethyst-clumps`, `procedural/crystals/carving/hanging-amethyst`.
 
 ## Selection and shape
 
@@ -29,7 +29,7 @@ The feature ID is `sculk-cathedrals`. Room frequency comes from its placement pr
 | Placement spacing | `1280 blocks` |
 | Placement probability | `0.18` |
 | Vault height | `42 blocks` |
-| Radius | `29 blocks` |
+| Radius | `36 blocks` |
 | Continuous pillar spacing | `19` |
 | Roof and floor formation fraction | `0.13` |
 | Shape variation (`shapeWarp`) | `0.67` |
@@ -44,7 +44,7 @@ Floors, roofs and retaining boundaries remain solid. Decorations fit within the 
 
 ## Overworld treatment
 
-Deepslate and tuff dominate the rock, with sculk patches and occasional amethyst. Sculk veins and glow lichen spread across floor and ceiling patches; buds range from small growth to clusters, with occasional sculk sensors on the floor. Irregular amethyst clumps grow from both surfaces among low rock fragments, small pale mushrooms, hanging roots and short berry vines.
+Deepslate and tuff dominate the rock, with sculk patches and occasional amethyst. Sculk veins and glow lichen spread across floor and ceiling patches; buds range from small growth to clusters, with occasional sculk sensors on the floor. Irregular amethyst clumps grow from both surfaces among rock fragments, pale mushrooms, hanging roots and short berry vines.
 
 ## Underworld treatment
 
@@ -54,14 +54,14 @@ Blackstone and basalt carry warped-wart and crying-obsidian patches. Glow lichen
 
 Decorator `chance` controls the scatter rate with `STATIC` and acts as a noise threshold with `SIMPLEX`. A noise threshold is not a percentage of surfaces. Eligible decorators share each surface, and support, clearance and fluid requirements affect placement.
 
-Procedural `chance` is a per-chunk placement roll; `density` is the number of attempts after that roll succeeds. Attempts can fail, so these settings do not guarantee an object count. Rubble is embedded one block into its support. Objects keep their authored sizes in larger rooms; crystal clusters use random shard directions.
+Procedural `chance` is a per-chunk placement roll; `density` is the number of attempts after that roll succeeds. Attempts can fail, so these settings do not guarantee an object count. Rubble is embedded one block into its support. Objects keep their sizes in larger rooms.
 
-| Placement | Kind | Surface | Chance | Density | Authored size |
+| Placement | Type | Surface | Chance | Density | Size in blocks |
 |---|---|---|---:|---:|---|
-| `sculk-buried-fragments` | BOULDER | Floor | `0.85` | `3` | 3–4 blocks high |
-| `sculk-amethyst-clumps` | Random crystal cluster | Floor | `0.8` | `3` | 2–4 shards, 2–4 blocks long |
-| `sculk-hanging-crystals` | Random crystal cluster | Ceiling | `0.75` | `2` | 2–4 shards, 2–4 blocks long |
-| `sculk-pale-fungi` | FUNNEL fungus | Floor | `0.55` | `2` | 1–2-block stem; 1–2-block cap radius |
+| `sculk-fragments` | Rocks | Floor | `0.85` | `3` | 5–9 high, 5–14 wide |
+| `amethyst-clumps` | Crystals | Floor | `0.8` | `3` | 4–7 high, 4–11 wide |
+| `hanging-amethyst` | Crystals | Ceiling | `0.75` | `2` | 5–9 high, 3–8 wide |
+| `pale-fungi` | Mushrooms | Floor | `0.55` | `2` | 3–9 high, 7–13 wide |
 
 ## Ecology
 

@@ -95,6 +95,7 @@ If you have never made a world before, start with [Your first dimension](/iris/s
 - [Entities and loot *Mobs, spawns and treasure*](/iris/studio/61-entities-loot)
 - [Cave explorer *Look inside the ground*](/iris/studio/62-cave-explorer)
 - [Jigsaw *Assemble towns from pieces*](/iris/studio/63-jigsaw)
+- [Generated structures *Houses, villages, castles and dungeons from rules*](/iris/studio/63b-generated-structures)
 - [Pack references *What uses what*](/iris/studio/64-pack-references)
 - [Load views *Estimates of how much a pack places where*](/iris/studio/67-load-views)
 {.links-list}

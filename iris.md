@@ -96,7 +96,7 @@ Use Iris commands to create and remove worlds. For Multiverse commands and suppo
 - [Jigsaw Structures](/iris/21-jigsaw-structures)
 - [Jigsaw Resources](/iris/21b-jigsaw-resources)
 - [Generated Structures](/iris/21c-generated-structures)
-- [Overworld Structures](/iris/46-overworld-structures)
+- [Built-In Pack Structures](/iris/46-overworld-structures)
 - [Native Structures & Datapacks](/iris/22-native-structures-datapacks)
 - [Objects](/iris/19-objects)
 - [Object Placement](/iris/20-object-placement)

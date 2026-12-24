@@ -2,7 +2,7 @@
 title: "Sunken Oasis Hollows — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sand-hollows"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -12,7 +12,7 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
-The `shapes/sand/wind-hollows` shape has 36 × 8 block chambers. Its columns are roughly 18–26 blocks apart and 6–8 blocks thick at the waist. Changes with height let the pillars lean or split.
+The `shapes/sand/wind-hollows` shape has 53 × 13 block chambers. Its columns are roughly 23–34 blocks apart and 8–10 blocks thick at the waist. Changes with height let the pillars lean or split.
 
 ## Last Oasis
 
@@ -28,15 +28,15 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
-| `sand-hollows` | `noise/shared/sand/open-hollows` / `noise/shared/hollows/sand-shallow-y700` | `shapes/sand/wind-hollows` |
+| `sand-hollows` | `noise/shared/sand/open-hollows` | `shapes/sand/wind-hollows` |
 | `sand-hollows-child` | `noise/biomes/carving/sand-hollows-child` | `shapes/sand/dune-windows` |
 
 Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/sand/wind-hollows` | 9–14 × 4 | 36 × 8 | Variable, spacing 18–26 |
-| `shapes/sand/dune-windows` | 4 × 3 | 19 × 8 | — |
+| `shapes/sand/wind-hollows` | 9–14 × 4 | 53 × 13 | Variable, spacing 23–34 |
+| `shapes/sand/dune-windows` | 4 × 3 | 28 × 10 | — |
 
 On Bukkit, use `/iris goto cave shapes/sand/wind-hollows` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -46,8 +46,7 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `hot` | `carving/sand-hollows` | 365 | 3401 |
-| `tropical` | `carving/sand-hollows` | 537 | 3770 |
+| `tropical` | `carving/sand-hollows` | 300 | 2750 |
 
 ## Terrain and generator
 
@@ -59,7 +58,7 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, `minecraft:cut_sandstone`, `minecraft:red_sandstone`, `minecraft:smooth_red_sandstone`, and 1 more. Decorator blocks: `minecraft:dead_bush`, `minecraft:sand`, `minecraft:red_sand`, `minecraft:cactus`, `minecraft:short_grass`, `minecraft:tall_grass`.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, `minecraft:cut_sandstone`, `minecraft:red_sandstone`, `minecraft:smooth_red_sandstone`, and 1 more. Decorator blocks: `minecraft:dead_bush`, `minecraft:cactus`, `minecraft:short_grass`, `minecraft:tall_grass`.
 
 ## Underworld treatment
 
@@ -71,7 +70,7 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/sand-hollows-child` | Child-only | Sunken Oasis Hollows Child; `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, and 4 more | Underworld Sunken Oasis Hollows Child; `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt` |
+| `carving/sand-hollows-child` | Child-only | Sunken Oasis Hollows Child; `minecraft:moss_block`, `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, and 5 more | Underworld Sunken Oasis Hollows Child; `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt` |
 
 ## Inspect it in game
 

@@ -2,7 +2,7 @@
 title: "Rocky Hollows — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/rocky-cavebiome"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -14,9 +14,9 @@ The noise profiles in this family disable standalone cave aquifers. Overworld ca
 
 Use `/iris goto cave stone-river` to visit the [gallery](/iris/15b-subterrain-features) at world Y `-100..-32`. Its `GORGE` layout holds a two-block-deep channel of water in Overworld and lava in Underworld. The dry bank follows bends and changes in channel width. Side passages use `carving/rocky-cavebiome-child`.
 
-The `shapes/stone/scree` shape has 34 × 18 block chambers. Its columns are roughly 14–23 blocks apart and 6–9 blocks thick at the waist. Changes with height let the pillars lean or split.
+The `shapes/stone/scree` shape has 51 × 23 block chambers. Its columns are roughly 18–30 blocks apart and 8–12 blocks thick at the waist. Changes with height let the pillars lean or split.
 
-In Overworld, the `shapes/stone/web-maze` shape has 16 × 11 block chambers. Its columns are roughly 10–15 blocks apart and 3–5 blocks thick at the waist. Changes with height let the pillars lean or split.
+The `shapes/stone/web-maze` shape has 24 × 14 block chambers. Its columns are roughly 13–20 blocks apart and 4–6 blocks thick at the waist. Changes with height let the pillars lean or split.
 
 ## Named caves
 
@@ -25,18 +25,18 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
 | `rocky-cavebiome` | `noise/biomes/carving/rocky-cavebiome` | `shapes/stone/scree` |
-| `rocky-cavebiome-child` | `noise/biomes/carving/rocky-cavebiome-child` | `shapes/stone/rockfall` / `shapes/stone/rockfall`, `shapes/stone/web-maze` |
-| `spider-infestation` | `noise/biomes/carving/spider-infestation` (Overworld) | `shapes/stone/web-maze` (Overworld) |
-| `spider-infestation-child` | `noise/biomes/carving/spider-infestation-child` (Overworld) | `shapes/stone/egg-sacs` (Overworld) |
+| `rocky-cavebiome-child` | `noise/biomes/carving/rocky-cavebiome-child` | `shapes/stone/rockfall` |
+| `spider-infestation` | `noise/biomes/carving/spider-infestation` | `shapes/stone/web-maze` |
+| `spider-infestation-child` | `noise/biomes/carving/spider-infestation-child` | `shapes/stone/egg-sacs` |
 
 Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/stone/scree` | 5–7 × 6 | 34 × 18 | Variable, spacing 14–23 |
-| `shapes/stone/rockfall` | 4 × 4–6 | 21 × 15 | Variable, spacing 12 |
-| `shapes/stone/web-maze` | 3 × 4 / 3 × 3 | 16 × 11 / — | Variable, spacing 10–15 / — |
-| `shapes/stone/egg-sacs` | 3 × 3 (Overworld) | 18 × 16 (Overworld) | — (Overworld) |
+| `shapes/stone/scree` | 5–7 × 6 | 51 × 23 | Variable, spacing 18–30 |
+| `shapes/stone/rockfall` | 4 × 4–6 | 32 × 20 | Variable, spacing 16 |
+| `shapes/stone/web-maze` | 3 × 4 | 24 × 14 | Variable, spacing 13–20 |
+| `shapes/stone/egg-sacs` | 3 × 3 | 27 × 21 | — |
 
 On Bukkit, use `/iris goto cave shapes/stone/scree` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -46,12 +46,14 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `estranged` | `carving/rocky-cavebiome` | 971 | 3686 |
-| `forests` | `carving/rocky-cavebiome` | 242 | 822 |
-| `mushroom` | `carving/rocky-cavebiome` | 191 | 1366 |
-| `temperate` | `carving/rocky-cavebiome` | 971 | 3686 |
+| `estranged` | `carving/rocky-cavebiome` | 900 | 2750 |
+| `forests` | `carving/rocky-cavebiome` | 250 | 1000 |
+| `frozen` | `carving/rocky-cavebiome` | 300 | 1550 |
+| `mushroom` | `carving/rocky-cavebiome` | 150 | 1300 |
+| `temperate` | `carving/rocky-cavebiome` | 900 | 2750 |
+| `tundra` | `carving/rocky-cavebiome` | 300 | 1900 |
 
-The `drowned-galleries` dimension feature also selects this biome at world Y `-120..-28`. Placement uses spacing `1152` and probability `0.18`. The room has radius `29`, height `20`, `shapeWarp` of `0.98` and a formation fraction of `0.08`. Continuous pillars are spaced about 21 blocks apart. The four-block pool has water and stone banks in Overworld, lava and basalt in Underworld.
+The `drowned-galleries` dimension feature also selects this biome at world Y `-120..-28`. Placement uses spacing `1152` and probability `0.18`. The room has radius `34`, height `30`, `shapeWarp` of `0.98` and a formation fraction of `0.08`. Continuous pillars are spaced about 21 blocks apart. The four-block pool has water and stone banks in Overworld, lava and basalt in Underworld.
 
 ## Terrain and generator
 
@@ -75,12 +77,13 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/deep` | Also a direct root; [open its page](/iris/biomes/carving/deep) | Deepened cave; `minecraft:stone`, `minecraft:andesite` | Underworld Deepened cave; `minecraft:basalt` |
+| `carving/deep` | Child-only; [open its page](/iris/biomes/carving/deep) | Deepened cave; `minecraft:stone`, `minecraft:andesite` | Underworld Deepened cave; `minecraft:basalt` |
 | `carving/drip-lite` | Also a direct root; [open its page](/iris/biomes/carving/drip-lite) | Dripstone Cavern Child; `minecraft:dripstone_block` | Underworld Dripstone Cavern Child; `minecraft:basalt` |
 | `carving/chalk-gardens` | Also a direct root; [open its page](/iris/biomes/carving/chalk-gardens) | Chalk Gardens; `minecraft:calcite`, `minecraft:clay`, `minecraft:diorite`, `minecraft:deepslate` | Underworld Chalk Gardens; `minecraft:basalt`, `minecraft:soul_soil`, `minecraft:quartz_block` |
 | `carving/rocky-cavebiome-child` | Child-only | Rocky Hollows Child; `minecraft:andesite`, `minecraft:cobblestone`, `minecraft:stone`, `minecraft:mossy_cobblestone`, `minecraft:deepslate`, and 1 more | Underworld Rocky Hollows Child; `minecraft:basalt`, `minecraft:blackstone` |
+| `carving/spider-infestation` | Child-only | Spider Infestation; `minecraft:calcite`, `minecraft:bone_block`, `minecraft:stone`, `minecraft:tuff` | Underworld Spider Infestation; `minecraft:diorite`, `minecraft:bone_block`, `minecraft:basalt`, `minecraft:blackstone` |
 
-In Overworld, `carving/spider-infestation` branches from the rocky root into a tuff maze. Its child `carving/spider-infestation-child` adds deepslate and opens into pockets. Underworld places the maze directly in `carving/rocky-cavebiome-child`.
+`carving/spider-infestation` branches from the rocky root into a maze of tuff and calcite in Overworld and of basalt and diorite in Underworld. Its child `carving/spider-infestation-child` opens into pockets.
 
 ## Inspect it in game
 

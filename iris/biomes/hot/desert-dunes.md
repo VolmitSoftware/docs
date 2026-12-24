@@ -2,7 +2,7 @@
 title: "Biome Atlas — Hot Desert Dunes"
 description: "Iris biome atlas entry for hot/desert-dunes in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -46,7 +46,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; no custom or scatter identities.
 - **Surface:** 3-10 block(s) at slope 4.5-20: `minecraft:terracotta`; 5 block(s): `minecraft:sand`. Wall palette: none.
-- **Content:** 2 object placement rule(s) drawing from 5 object key(s), including `clutter/desertpost1`, `clutter/desertpost2`, `clutter/desertpost3`, `clutter/sphinx1`, `clutter/brksphinx1`. 4 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:cactus`, `minecraft:cactus_flower`, `minecraft:dead_bush`.
+- **Content:** 2 object placement rule(s) drawing from 5 object key(s), including `clutter/desertpost1`, `clutter/desertpost2`, `clutter/desertpost3`, `clutter/sphinx1`, `clutter/brksphinx1`. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:cactus`, `minecraft:dead_bush`, `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:air`.
 
 ## Underworld treatment
 

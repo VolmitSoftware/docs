@@ -2,7 +2,7 @@
 title: "Mushroom Lake — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for mushroom/sea/lake"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -31,7 +31,7 @@ Derivative `minecraft:mushroom_fields`; vanilla derivative `minecraft:mushroom_f
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:basalt`, `minecraft:gravel`, `minecraft:blackstone`, `minecraft:air`, `minecraft:blackstone_slab`. Decorator blocks: `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`. Object set: `underworld/basalt/trees/mushroom/mushclut1`, `underworld/basalt/trees/mushroom/mushclut2`, `underworld/basalt/trees/mushroom/mushclut3`, `underworld/basalt/trees/mushroom/mushclut4`, `underworld/basalt/trees/mushroom/mushclut5`, `underworld/basalt/trees/mushroom/mushclut6`, `underworld/basalt/trees/mushroom/mushclut7`, `underworld/basalt/trees/mushroom/mushclut8`, and 7 more. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_mushroom_sea_lake_afc4d022`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:basalt`, `minecraft:gravel`, `minecraft:blackstone`, `minecraft:air`, `minecraft:blackstone_slab`. Decorator blocks: `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:air`. Object set: `underworld/basalt/trees/mushroom/mushclut1`, `underworld/basalt/trees/mushroom/mushclut2`, `underworld/basalt/trees/mushroom/mushclut3`, `underworld/basalt/trees/mushroom/mushclut4`, `underworld/basalt/trees/mushroom/mushclut5`, `underworld/basalt/trees/mushroom/mushclut6`, `underworld/basalt/trees/mushroom/mushclut7`, `underworld/basalt/trees/mushroom/mushclut8`, and 7 more. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_mushroom_sea_lake_afc4d022`.
 
 ## Child and floating variants
 

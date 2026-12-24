@@ -2,21 +2,21 @@
 title: "Biome Atlas — Emberbark Woods"
 description: "Iris biome atlas entry for estranged/emberbark-woods in Overworld and Underworld"
 published: true
-date: 2026-12-20T21:00:00.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `estranged/emberbark-woods` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
-The Estranged region adds Frostspar in caves through `procedural/crystals/regions/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack and can add crying obsidian at the tips.
+The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack and can add crying obsidian at the tips.
 
 ## Procedural objects
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Both packs** · `estranged/emberbark-poplar-grove` uses `procedural/trees/estranged/estranged-emberbark-poplar-grove-young`, `procedural/trees/estranged/estranged-emberbark-poplar-grove-mature`, `procedural/trees/estranged/estranged-emberbark-poplar-grove-leaning`, `procedural/trees/estranged/estranged-emberbark-poplar-grove-forked`.
-- **Both packs** · `estranged/emberbark-woods` uses `procedural/trees/estranged/emberbark`, `procedural/trees/estranged/emberbark-tall`.
+- **Both packs** · `estranged/emberbark-poplar-grove` uses `procedural/trees/estranged/young-emberbark-poplar`, `procedural/trees/estranged/emberbark-poplar`, `procedural/trees/estranged/leaning-emberbark-poplar`, `procedural/trees/estranged/forked-emberbark-poplar`.
+- **Both packs** · `estranged/emberbark-woods` uses `procedural/trees/estranged/emberbark`, `procedural/trees/estranged/tall-emberbark`.
 
 ## Selection and weighting
 

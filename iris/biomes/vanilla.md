@@ -2,7 +2,7 @@
 title: "Vanilla Biomes"
 description: "Navigation for the built-in vanilla biomes across Overworld and Underworld"
 published: true
-date: 2026-09-16T03:11:58.172Z
+date: 2026-12-24T16:43:00.000Z
 tags: "iris, biomes, overworld, underworld, vanilla"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -34,8 +34,6 @@ This family has no child-only reachable variants.
 | [Windswept Gravelly Hills](/iris/biomes/vanilla/windswept_gravelly_hills) | `vanilla/windswept_gravelly_hills` | Land | Temperate |
 | [Windswept Savanna](/iris/biomes/vanilla/windswept_savanna) | `vanilla/windswept_savanna` | Land | Hot |
 | [Wooded Badlands](/iris/biomes/vanilla/wooded_badlands) | `vanilla/wooded_badlands` | Land | Hot |
-
-`vanilla/stony_shore` is not selected by either pack. Its material treatment remains listed in [Shorelines](/iris/biomes/shorelines).
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 

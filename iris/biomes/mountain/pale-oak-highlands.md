@@ -2,7 +2,7 @@
 title: "Biome Atlas — Pale Oak Highlands"
 description: "Iris biome atlas entry for mountain/pale-oak-highlands in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -51,7 +51,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_mountain_pale_oak_highlands_887ab35a`.
 - **Surface:** 1 block(s) at slope 0-3.3: `minecraft:nether_wart_block`, `minecraft:basalt`; 2-4 block(s) at slope >= 3.4: `minecraft:blackstone`, `minecraft:quartz_block`; 3-5 block(s) at slope 0-3.3: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`, `minecraft:quartz_block`.
-- **Content:** 1 object placement rule(s) drawing from 12 object key(s), including `underworld/basalt/trees/spruce/vgeneric1`, `underworld/basalt/trees/spruce/vgeneric2`, `underworld/basalt/trees/spruce/vgeneric3`, `underworld/basalt/trees/spruce/vgeneric4`, `underworld/basalt/trees/spruce/vgeneric5`, `underworld/basalt/trees/spruce/vgeneric6`, `underworld/basalt/trees/spruce/vgeneric7`, and 5 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:fire`, `minecraft:air`, `minecraft:nether_sprouts`.
+- **Content:** 2 object placement rule(s) drawing from 15 object key(s), including `underworld/basalt/trees/spruce/vgeneric1`, `underworld/basalt/trees/spruce/vgeneric2`, `underworld/basalt/trees/spruce/vgeneric3`, `underworld/basalt/trees/spruce/vgeneric4`, `underworld/basalt/trees/spruce/vgeneric5`, `underworld/basalt/trees/spruce/vgeneric6`, `underworld/basalt/trees/spruce/vgeneric7`, and 8 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:fire`, `minecraft:air`, `minecraft:nether_sprouts`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

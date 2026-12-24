@@ -2,7 +2,7 @@
 title: "Biome Atlas — Frozen Vander"
 description: "Iris biome atlas entry for frozen/vander in Overworld and Underworld"
 published: true
-date: 2026-12-20T21:00:00.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -15,8 +15,7 @@ Both packs use matching compact crooked spires, drift boulders, shard fans, fros
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Overworld** · `frozen/vander` uses `procedural/formations/frozen/glacial-crooked-spire-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-shard-fan-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-spiral-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-overhang-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-drift`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
-- **Underworld** · `frozen/vander` uses `procedural/formations/frozen/glacial-crooked-spire-magical-soul-spikes-surface`, `procedural/formations/frozen/glacial-shard-fan-magical-soul-spikes-surface`, `procedural/formations/frozen/glacial-spiral-magical-soul-spikes-surface`, `procedural/formations/frozen/glacial-overhang-magical-soul-spikes-surface`, `procedural/formations/frozen/glacial-drift-magical-soul-spikes-surface`, `procedural/crystals/frozen/glacial-frost-bloom-magical-soul-spikes-surface`, `procedural/crystals/frozen/glacial-frost-sprigs-magical-soul-spikes-surface`.
+- **Both packs** · `frozen/vander` uses `procedural/formations/ice/crooked-ice-spire`, `procedural/formations/ice/ice-shard-fan`, `procedural/formations/ice/ice-spiral`, `procedural/formations/ice/ice-overhang`, `procedural/formations/ice/snow-drift`, `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs`.
 
 ## Selection and weighting
 
@@ -59,7 +58,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_frozen_vander_65e30be1`.
 - **Surface:** 1-3 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:basalt`.
-- **Content:** 3 object placement rule(s) drawing from 29 object key(s), including `underworld/soul/trees/mushroom/ice1`, `underworld/soul/trees/mushroom/ice2`, `underworld/soul/trees/mushroom/ice3`, `underworld/soul/trees/mushroom/ice4`, `underworld/soul/trees/mushroom/ice5`, `underworld/soul/trees/mushroom/ice6`, `underworld/soul/trees/mushroom/ice7`, and 22 more. 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:soul_soil`, `minecraft:air`.
+- **Content:** 3 object placement rule(s) drawing from 29 object key(s), including `underworld/soul/trees/mushroom/ice1`, `underworld/soul/trees/mushroom/ice2`, `underworld/soul/trees/mushroom/ice3`, `underworld/soul/trees/mushroom/ice4`, `underworld/soul/trees/mushroom/ice5`, `underworld/soul/trees/mushroom/ice6`, `underworld/soul/trees/mushroom/ice7`, and 22 more. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:air`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

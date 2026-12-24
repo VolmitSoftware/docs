@@ -2,7 +2,7 @@
 title: "Biome Atlas — Frozen Pines"
 description: "Iris biome atlas entry for frozen/pines in Overworld and Underworld"
 published: true
-date: 2026-12-20T21:00:00.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -15,8 +15,7 @@ Both packs use matching compact crooked spires, drift boulders, shard fans, fros
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Overworld** · `frozen/pines` uses `procedural/formations/frozen/glacial-iceberg-magical-ice-surface`, `procedural/formations/frozen/glacial-fissure-magical-ice-surface`, `procedural/formations/frozen/glacial-spiral-magical-ice-surface`, `procedural/formations/frozen/glacial-overhang-magical-ice-surface`, `procedural/formations/frozen/glacial-arch-magical-ice-surface`, `procedural/formations/frozen/glacial-crooked-spire-magical-ice-surface`, `procedural/formations/frozen/glacial-drift`, `procedural/formations/frozen/glacial-shard-fan-magical-ice-surface`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
-- **Underworld** · `frozen/pines` uses `procedural/formations/frozen/glacial-iceberg-magical-soul-surface`, `procedural/formations/frozen/glacial-fissure-magical-soul-surface`, `procedural/formations/frozen/glacial-spiral-magical-soul-surface`, `procedural/formations/frozen/glacial-overhang-magical-soul-surface`, `procedural/formations/frozen/glacial-arch-magical-soul-surface`, `procedural/formations/frozen/glacial-crooked-spire-magical-soul-surface`, `procedural/formations/frozen/glacial-drift-magical-soul-surface`, `procedural/formations/frozen/glacial-shard-fan-magical-soul-surface`, `procedural/crystals/frozen/glacial-frost-bloom-magical-soul-surface`, `procedural/crystals/frozen/glacial-frost-sprigs-magical-soul-surface`.
+- **Both packs** · `frozen/pines` uses `procedural/formations/ice/iceberg`, `procedural/formations/ice/ice-fissure`, `procedural/formations/ice/ice-spiral`, `procedural/formations/ice/ice-overhang`, `procedural/formations/ice/ice-arch`, `procedural/formations/ice/crooked-ice-spire`, `procedural/formations/ice/snow-drift`, `procedural/formations/ice/ice-shard-fan`, `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs`.
 
 ## Selection and weighting
 
@@ -53,13 +52,13 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:snowy_taiga`; native-structure derivative `minecraft:snowy_taiga`; custom identities `winter_mountain_forest1`, `winter_mountain_forest2`, `winter_mountain_forest3`.
 - **Surface:** 0-1 block(s): `minecraft:snow_block`; 1 block(s): `minecraft:grass_block`; 6-18 block(s): `minecraft:dirt`; 2-4 block(s): `minecraft:packed_ice`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 1 object placement rule(s) drawing from 4 object key(s), including `trees/spruce/levergreen1`, `trees/spruce/mevergreen1`, `trees/spruce/mevergreen2`, `trees/spruce/mevergreen3`. 1 decorator rule(s) using `minecraft:snow`, `minecraft:air`.
+- **Content:** 1 object placement rule(s) drawing from 4 object key(s), including `trees/spruce/levergreen1`, `trees/spruce/mevergreen1`, `trees/spruce/mevergreen2`, `trees/spruce/mevergreen3`. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:snow`, `minecraft:air`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_frozen_pines_11ba5ddb`.
 - **Surface:** 0-1 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:basalt`.
-- **Content:** 1 object placement rule(s) drawing from 4 object key(s), including `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, `underworld/soul/trees/spruce/mevergreen3`. 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:soul_soil`, `minecraft:air`.
+- **Content:** 1 object placement rule(s) drawing from 4 object key(s), including `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, `underworld/soul/trees/spruce/mevergreen3`. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:air`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

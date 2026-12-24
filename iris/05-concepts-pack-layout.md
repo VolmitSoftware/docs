@@ -45,7 +45,7 @@ Note `hills/rolling`. Subfolders are yours to organize however you like. They be
 
 | File on disk | Type folder | Key you write in JSON |
 |---|---|---|
-| `caves/shapes/lush/moss-pillars.json` | `caves/` | `shapes/lush/moss-pillars` |
+| `caves/shapes/moss/pillar-forest.json` | `caves/` | `shapes/moss/pillar-forest` |
 | `biomes/plains.json` | `biomes/` | `plains` |
 | `biomes/temperate/plains.json` | `biomes/` | `temperate/plains` |
 | `objects/trees/oak/big.iob` | `procedural/` | `.json` | [Named object recipes](/iris/17-procedural-objects). Keep the folder prefix in placements, for example `procedural/trees/hill-oak` |
@@ -144,7 +144,7 @@ Use these folders and file extensions for pack resources.
 | `caves/` | `.json` | [Named noise profiles, tunnels, chambers and pillars](/iris/15-caves-carving) |
 | `generators/` | `.json` | Reusable noise/height math that biomes point at. Edit here to change terrain shape across many biomes at once |
 | `objects/` | `.iob` | Binary block models saved from the wand or imported from schematics. Referenced by placements, never edited as text |
-| `structures/` | `.json` | Generated structures and jigsaw graphs, including the `minecraft_*` graphs that bridge vanilla structures |
+| `structures/` | `.json` | Generated structures and jigsaw graphs |
 | `jigsaw-pools/` | `.json` | Weighted sets of pieces a jigsaw connector can pick from |
 | `jigsaw-pieces/` | `.json` | One placeable piece: its object, its connectors, its rules |
 | `entities/` | `.json` | Entity definitions with equipment, attributes, and custom data, used by spawners and markers |
@@ -187,11 +187,11 @@ For orientation when reading `packs/overworld/`:
 | `caves/**` | Reusable profiles under `noise/` and geometry under `shapes/` |
 | `generators/**` | Shared terrain generators |
 | `objects/**` | `.iob` trees, structures, clutter, and vanilla imports |
-| `structures/*.json` | Generated structures and jigsaw graphs, including `minecraft_*` bridges |
-| `jigsaw-pieces/**`, `jigsaw-pools/**` | Jigsaw assembly data |
+| `procedural/**` | Recipes for trees, buildings, ruins, rocks, crystals, coral and fungi |
+| `structures/generated/**` | [Generated structures](/iris/46-overworld-structures): camps, towns, castles, crypts, dungeons and ruins |
 | `loot/**` | Container loot tables |
-| `images/*.png` | Noise and map images |
-| `snippet/decorator/**`, `snippet/style/**` | Shared fragments referenced across biomes |
+| `expressions/**` | Math expressions used by cave wall palettes |
+| `snippet/**` | Shared decorators, object placements, palettes, deposits and building parts |
 
 Feature-level detail: [12 - Regions](/iris/12-regions), [13 - Biomes](/iris/13-biomes), [14 - Generators & Noise](/iris/14-generators-noise), [18 - Structures Overview](/iris/18-structures-overview), [19 - Objects](/iris/19-objects), [21 - Jigsaw Structures](/iris/21-jigsaw-structures), [23 - Loot](/iris/23-loot), [23b - Entities & Spawners](/iris/23b-entities-spawners).
 

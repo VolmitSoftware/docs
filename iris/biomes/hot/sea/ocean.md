@@ -2,7 +2,7 @@
 title: "Hot Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for hot/sea/ocean"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -31,7 +31,7 @@ Derivative `minecraft:warm_ocean`; vanilla derivative `minecraft:warm_ocean`. Pr
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:smooth_basalt`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:lava`, `minecraft:glowstone`. Object set: `underworld/basalt/clutter/bomb1`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_hot_sea_ocean_37d323ad`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:smooth_basalt`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:lava`, `minecraft:glowstone`, `minecraft:air`. Object set: `underworld/basalt/clutter/bomb1`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_hot_sea_ocean_37d323ad`.
 
 ## Child and floating variants
 

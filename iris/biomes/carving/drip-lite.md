@@ -2,7 +2,7 @@
 title: "Dripstone Cavern Child — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/drip-lite"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -18,15 +18,15 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
-| `drip-lite` | `noise/shared/stone/veined-caverns` / `noise/shared/caverns/deep-perlin-y700` | `shapes/stone/drip-ledges` |
+| `drip-lite` | `noise/shared/stone/veined-caverns` | `shapes/stone/drip-ledges` |
 | `drip-lite-child` | `noise/biomes/carving/drip-lite-child` | `shapes/stone/soda-straws` |
 
 Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/stone/drip-ledges` | 6–8 × 4 | 32 × 12 | Variable, spacing 18 |
-| `shapes/stone/soda-straws` | 4 × 4 | 17 × 14 | Variable, spacing 8 |
+| `shapes/stone/drip-ledges` | 6–8 × 4 | 48 × 16 | Variable, spacing 23 |
+| `shapes/stone/soda-straws` | 4 × 4 | 26 × 18 | Variable, spacing 10 |
 
 On Bukkit, use `/iris goto cave shapes/stone/drip-ledges` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -36,8 +36,8 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `mushroom` | `carving/drip-lite` | 232 | 1366 |
-| `swamp` | `carving/drip-lite` | 232 | 1366 |
+| `mushroom` | `carving/drip-lite` | 150 | 1300 |
+| `swamp` | `carving/drip-lite` | 150 | 1400 |
 
 ## Terrain and generator
 

@@ -2,7 +2,7 @@
 title: "Temperate Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for temperate/sea/ocean"
 published: true
-date: 2026-12-20T21:00:00.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -14,7 +14,7 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Both packs** · `temperate/sea/ocean` uses `procedural/coral/sea/branch-coral`, `procedural/coral/sea/brain-coral`.
+- **Both packs** · `temperate/sea/ocean` uses `procedural/coral/branch-coral`, `procedural/coral/brain-coral`.
 
 ## Selection role and weight
 
@@ -41,7 +41,7 @@ Derivative `minecraft:lukewarm_ocean`; vanilla derivative `minecraft:ocean`. Pri
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:lava`, `minecraft:glowstone`. Object set: `underworld/basalt/clutter/substat1`, `underworld/basalt/clutter/substat2`, `underworld/basalt/clutter/substat3`, `underworld/basalt/clutter/substat4`, `underworld/basalt/clutter/substat5`, `underworld/basalt/clutter/obelisk1`, `underworld/basalt/clutter/obelisk2`, `underworld/basalt/clutter/obelisk3`, and 4 more. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_temperate_sea_ocean_ffe70e4c`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:lava`, `minecraft:glowstone`, `minecraft:air`. Object set: `underworld/basalt/clutter/substat1`, `underworld/basalt/clutter/substat2`, `underworld/basalt/clutter/substat3`, `underworld/basalt/clutter/substat4`, `underworld/basalt/clutter/substat5`, `underworld/basalt/clutter/obelisk1`, `underworld/basalt/clutter/obelisk2`, `underworld/basalt/clutter/obelisk3`, and 4 more. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_temperate_sea_ocean_ffe70e4c`.
 
 ## Child and floating variants
 

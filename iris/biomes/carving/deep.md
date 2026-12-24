@@ -2,13 +2,13 @@
 title: "Deepened cave — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/deep"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
-`carving/deep` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
+`carving/deep` is a child of [Rocky Cavebiome](/iris/biomes/carving/rocky-cavebiome) in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
@@ -18,30 +18,25 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
-| `deep` | `noise/shared/stone/veined-caverns` / `noise/shared/caverns/deep-perlin-y700` | `shapes/stone/vaults` |
+| `deep` | `noise/shared/stone/veined-caverns` | `shapes/stone/vaults` |
 | `deep-child` | `noise/biomes/carving/deep-child` | `shapes/stone/keyholes` |
 
 Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/stone/vaults` | 5–7 × 5 | 40 × 18 | Continuous, spacing 19 |
-| `shapes/stone/keyholes` | 3 × 7–9 | 16 × 17 | — |
+| `shapes/stone/vaults` | 5–7 × 5 | 57 × 21 | Continuous, spacing 25 |
+| `shapes/stone/keyholes` | 3 × 7–9 | 24 × 22 | — |
 
 On Bukkit, use `/iris goto cave shapes/stone/vaults` to visit this shape. Add `teleport=false` to print coordinates.
 
-## Selection role and weight
+## Selection role
 
-Both packs use the same [regional cave weights](/iris/12-regions). Each weight sets the width of a range in the regional noise selector. Noise values cluster near the middle, so the share of the range differs from the share of caves in a world.
-
-| Region | Cave key | Weight | Total in region |
-|---|---|---:|---:|
-| `estranged` | `carving/deep` | 347 | 3686 |
-| `temperate` | `carving/deep` | 347 | 3686 |
+No region lists `carving/deep`. `carving/rocky-cavebiome` selects it through its `children` in both packs, so it appears wherever that root does. See [cave weights](/iris/12-regions).
 
 ## Terrain and generator
 
-No surface generator band is declared; this root supplies biome treatment to an already selected carved or floating volume.
+No surface generator band is declared; this biome supplies biome treatment to an already selected carved or floating volume.
 
 **Overworld carving.** Enabled local cave profile with declared vertical range `6..700`; sample step `2`; surface clearance `5`; surface breaking `enabled`; aquifers `disabled`; lava `allowed`; a minimum depth below surface of `10`.
 
@@ -57,7 +52,7 @@ Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand
 
 ## Child and floating variants
 
-These variants are reached through the root; they are not additional regional slots unless marked as direct roots.
+These variants are reached through this biome; they are not regional slots.
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|

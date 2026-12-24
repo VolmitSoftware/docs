@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mountain"
 description: "Iris biome atlas entry for frozen/mountains/mountian-alpha in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,13 +44,13 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
 - **Surface:** 3-4 block(s) at slope <= 4: `minecraft:snow_block`, `minecraft:powder_snow`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`.
-- **Content:** No biome-local object, decorator, procedural, deposit, or effect rules.
+- **Content:** 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:icicle`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_frozen_mountains_mountian_alpha_944cd67c`.
 - **Surface:** 3-4 block(s) at slope <= 4: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`.
-- **Content:** 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Content:** 2 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:air`, `minecraft:bone_block`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

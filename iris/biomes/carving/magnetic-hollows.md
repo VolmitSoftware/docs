@@ -2,7 +2,7 @@
 title: "Magnetic Hollows — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/magnetic-hollows"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -31,8 +31,8 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/magnetic/lodestone-rings` | 4–6 × 5 | 31 × 17 | Continuous, thickness 6, spacing 17 |
-| `shapes/magnetic/iron-filings` | 4 × 8 | 17 × 14 | — |
+| `shapes/magnetic/lodestone-rings` | 4–6 × 5 | 46 × 22 | Continuous, thickness 8, spacing 22 |
+| `shapes/magnetic/iron-filings` | 4 × 8 | 26 × 18 | — |
 
 On Bukkit, use `/iris goto cave shapes/magnetic/lodestone-rings` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -62,7 +62,7 @@ Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_delta
 
 ## Child and floating variants
 
-`carving/magnetic-hollows-child` is selected through its parent. Its Overworld walls use `smooth_basalt`, `andesite`, `tuff`, `deepslate`. Underworld walls use `basalt`, `blackstone`, `smooth_basalt`. Both use `procedural/formations/carving/flux-mineral-fissure`.
+`carving/magnetic-hollows-child` is selected through its parent. Its Overworld walls use `smooth_basalt`, `andesite`, `tuff`, `deepslate`. Underworld walls use `basalt`, `blackstone`, `smooth_basalt`. Both use `procedural/formations/carving/flux-fissure`.
 
 ## Inspect it in game
 

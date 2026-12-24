@@ -2,7 +2,7 @@
 title: "Biome Atlas — Pale Pines"
 description: "Iris biome atlas entry for frozen/pale-pines in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,14 +44,14 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:snowy_taiga`; native-structure derivative `minecraft:snowy_taiga`; custom identities `frozen_pale_pines`.
 - **Surface:** 0-1 block(s): `minecraft:snow_block`; 1 block(s): `minecraft:pale_moss_block`, `minecraft:grass_block`; 3-6 block(s): `minecraft:dirt`, `minecraft:calcite`, `minecraft:packed_ice`; 6-18 block(s): `minecraft:stone`, `minecraft:calcite`. Wall palette: `minecraft:stone`, `minecraft:calcite`, `minecraft:packed_ice`.
-- **Content:** 2 object placement rule(s) drawing from 13 object key(s), including `trees/spruce/levergreen1`, `trees/spruce/mevergreen1`, `trees/spruce/mevergreen2`, `trees/spruce/mevergreen3`, `trees/spruce/vgeneric1`, `trees/spruce/vgeneric2`, `trees/spruce/vgeneric3`, and 6 more. 2 decorator rule(s) using `minecraft:snow`, `minecraft:air`, `minecraft:pale_moss_carpet`.
+- **Content:** 2 object placement rule(s) drawing from 13 object key(s), including `trees/spruce/levergreen1`, `trees/spruce/mevergreen1`, `trees/spruce/mevergreen2`, `trees/spruce/mevergreen3`, `trees/spruce/vgeneric1`, `trees/spruce/vgeneric2`, `trees/spruce/vgeneric3`, and 6 more. 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:snow`, `minecraft:air`, `minecraft:pale_moss_carpet`.
 - **Creaking encounters:** Heart-bearing pale oak trees spawn a linked Creaking at night when a player is nearby and monster spawning is enabled. Each `vanilla/trees/pale_oak_creaking` variant contains a natural heart between aligned pale oak logs. Destroying the heart removes its Creaking.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_frozen_pale_pines_3ea25f8c`.
 - **Surface:** 0-1 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:warped_wart_block`, `minecraft:soul_soil`; 3-6 block(s): `minecraft:soul_soil`, `minecraft:basalt`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:basalt`, `minecraft:soul_soil`.
-- **Content:** 1 object placement rule(s) drawing from 10 object key(s), including `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, `underworld/soul/trees/spruce/mevergreen3`, `underworld/soul/trees/spruce/vgeneric1`, `underworld/soul/trees/spruce/vgeneric2`, `underworld/soul/trees/spruce/vgeneric3`, and 3 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:soul_soil`, `minecraft:air`, `minecraft:soul_fire`.
+- **Content:** 2 object placement rule(s) drawing from 13 object key(s), including `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, `underworld/soul/trees/spruce/mevergreen3`, `underworld/soul/trees/spruce/vgeneric1`, `underworld/soul/trees/spruce/vgeneric2`, `underworld/soul/trees/spruce/vgeneric3`, and 6 more. 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:soul_fire`, `minecraft:air`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

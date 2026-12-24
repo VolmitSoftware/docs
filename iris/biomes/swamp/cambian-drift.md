@@ -2,7 +2,7 @@
 title: "Biome Atlas — Swamp Cambian Drift"
 description: "Iris biome atlas entry for swamp/cambian-drift in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -47,13 +47,13 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:dark_forest`; native-structure derivative `minecraft:dark_forest`; custom identities `swamp_cambian_drift`.
 - **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:podzol`, `minecraft:coarse_dirt`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 7 object placement rule(s) drawing from 40 object key(s), including `trees/darkoak/talldrift1`, `trees/darkoak/talldrift2`, `trees/darkoak/talldrift3`, `trees/darkoak/talldrift4`, `trees/darkoak/talldrift5`, `trees/darkoak/talldrift6`, `trees/darkoak/talldrift7`, and 33 more. 3 decorator rule(s) using `minecraft:dead_bush`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:crimson_fungus`, `minecraft:short_grass`.
+- **Content:** 7 object placement rule(s) drawing from 40 object key(s), including `trees/darkoak/talldrift1`, `trees/darkoak/talldrift2`, `trees/darkoak/talldrift3`, `trees/darkoak/talldrift4`, `trees/darkoak/talldrift5`, `trees/darkoak/talldrift6`, `trees/darkoak/talldrift7`, and 33 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:dead_bush`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:crimson_fungus`, `minecraft:short_grass`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_swamp_cambian_drift_2b80960d`.
 - **Surface:** 1 block(s): `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 7 object placement rule(s) drawing from 40 object key(s), including `underworld/warped/trees/darkoak/talldrift1`, `underworld/warped/trees/darkoak/talldrift2`, `underworld/warped/trees/darkoak/talldrift3`, `underworld/warped/trees/darkoak/talldrift4`, `underworld/warped/trees/darkoak/talldrift5`, `underworld/warped/trees/darkoak/talldrift6`, `underworld/warped/trees/darkoak/talldrift7`, and 33 more. 4 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:warped_fungus`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`.
+- **Content:** 7 object placement rule(s) drawing from 40 object key(s), including `underworld/warped/trees/darkoak/talldrift1`, `underworld/warped/trees/darkoak/talldrift2`, `underworld/warped/trees/darkoak/talldrift3`, `underworld/warped/trees/darkoak/talldrift4`, `underworld/warped/trees/darkoak/talldrift5`, `underworld/warped/trees/darkoak/talldrift6`, `underworld/warped/trees/darkoak/talldrift7`, and 33 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:warped_fungus`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:air`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -67,8 +67,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `mountain` (55..95); combined authored contribution `55..95` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:dark_forest` identity; surface 1 block(s): `minecraft:grass_block`, `minecraft:podzol`, `minecraft:coarse_dirt`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 7 object placement rule(s) drawing from 40 object key(s), including `trees/darkoak/talldrift1`, `trees/darkoak/talldrift2`, `trees/darkoak/talldrift3`, `trees/darkoak/talldrift4`, `trees/darkoak/talldrift5`, `trees/darkoak/talldrift6`, `trees/darkoak/talldrift7`, and 33 more. 3 decorator rule(s) using `minecraft:dead_bush`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:crimson_fungus`, `minecraft:short_grass`.
-- **Underworld:** `minecraft:warped_forest` identity; surface 1 block(s): `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 7 object placement rule(s) drawing from 40 object key(s), including `underworld/warped/trees/darkoak/talldrift1`, `underworld/warped/trees/darkoak/talldrift2`, `underworld/warped/trees/darkoak/talldrift3`, `underworld/warped/trees/darkoak/talldrift4`, `underworld/warped/trees/darkoak/talldrift5`, `underworld/warped/trees/darkoak/talldrift6`, `underworld/warped/trees/darkoak/talldrift7`, and 33 more. 4 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:warped_fungus`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`.
+- **Overworld:** `minecraft:dark_forest` identity; surface 1 block(s): `minecraft:grass_block`, `minecraft:podzol`, `minecraft:coarse_dirt`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 7 object placement rule(s) drawing from 40 object key(s), including `trees/darkoak/talldrift1`, `trees/darkoak/talldrift2`, `trees/darkoak/talldrift3`, `trees/darkoak/talldrift4`, `trees/darkoak/talldrift5`, `trees/darkoak/talldrift6`, `trees/darkoak/talldrift7`, and 33 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:dead_bush`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:crimson_fungus`, `minecraft:short_grass`.
+- **Underworld:** `minecraft:warped_forest` identity; surface 1 block(s): `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 7 object placement rule(s) drawing from 40 object key(s), including `underworld/warped/trees/darkoak/talldrift1`, `underworld/warped/trees/darkoak/talldrift2`, `underworld/warped/trees/darkoak/talldrift3`, `underworld/warped/trees/darkoak/talldrift4`, `underworld/warped/trees/darkoak/talldrift5`, `underworld/warped/trees/darkoak/talldrift6`, `underworld/warped/trees/darkoak/talldrift7`, and 33 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:warped_fungus`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:air`.
 
 ## Floating variants
 

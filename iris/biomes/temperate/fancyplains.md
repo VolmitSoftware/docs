@@ -2,7 +2,7 @@
 title: "Biome Atlas — Fancy Plains"
 description: "Iris biome atlas entry for temperate/fancyplains in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -46,13 +46,13 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
 - **Surface:** One grass block where slope is at most 4, then two dirt blocks, 1–3 dirt/coarse-dirt blocks, and 6–18 dirt/stone blocks. The lower layers have no slope gate, so steep columns retain soil when grass is rejected. Wall palette: `minecraft:andesite`, `minecraft:stone`, `minecraft:cobblestone`.
-- **Content:** 1 object placement rule(s) drawing from 13 object key(s), including `trees/oak/oakfancy1`, `trees/oak/oakfancy2ns`, `trees/oak/oakfancy3`, `trees/oak/oakfancy4`, `trees/oak/oakfancy5`, `trees/oak/oakfancy6`, `trees/oak/oakfancy7`, and 6 more. 8 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, and 9 more.
+- **Content:** 1 object placement rule(s) drawing from 13 object key(s), including `trees/oak/oakfancy1`, `trees/oak/oakfancy2ns`, `trees/oak/oakfancy3`, `trees/oak/oakfancy4`, `trees/oak/oakfancy5`, `trees/oak/oakfancy6`, `trees/oak/oakfancy7`, and 6 more. 8 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 10 more.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_fancyplains_71753d3f`.
 - **Surface:** One netherrack block where slope is at most 4, then netherrack layers of 2, 1–3, and 6–18 blocks. These lower layers share Overworld thickness and noise settings without a slope gate. Wall palette: `minecraft:basalt`, `minecraft:netherrack`, `minecraft:blackstone`.
-- **Content:** 1 object placement rule(s) drawing from 13 object key(s), including `underworld/wastes/trees/oak/oakfancy1`, `underworld/wastes/trees/oak/oakfancy2ns`, `underworld/wastes/trees/oak/oakfancy3`, `underworld/wastes/trees/oak/oakfancy4`, `underworld/wastes/trees/oak/oakfancy5`, `underworld/wastes/trees/oak/oakfancy6`, `underworld/wastes/trees/oak/oakfancy7`, and 6 more. 9 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`.
+- **Content:** 1 object placement rule(s) drawing from 13 object key(s), including `underworld/wastes/trees/oak/oakfancy1`, `underworld/wastes/trees/oak/oakfancy2ns`, `underworld/wastes/trees/oak/oakfancy3`, `underworld/wastes/trees/oak/oakfancy4`, `underworld/wastes/trees/oak/oakfancy5`, `underworld/wastes/trees/oak/oakfancy6`, `underworld/wastes/trees/oak/oakfancy7`, and 6 more. 9 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:air`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

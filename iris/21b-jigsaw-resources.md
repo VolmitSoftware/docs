@@ -2,7 +2,7 @@
 title: "Jigsaw Resources"
 description: "Iris documentation: Jigsaw Resources"
 published: true
-date: 2026-12-23T06:00:00.000Z
+date: 2026-12-24T16:42:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -159,7 +159,7 @@ Positions are unsigned object coordinates, so `(0,0,0)` is the object's minimum 
 
 ## Inspect a connection
 
-Run `/iris studio ui` in an Iris world on a server with a desktop display. Choose **Inspect → Jigsaw connections** and select a piece. For example, in Overworld, choose `minecraft_pillager_outpost/piece/minecraft_pillager_outpost_base_plate`. Select the south connector to see the feature plates it can lead to.
+Run `/iris studio ui` in an Iris world on a server with a desktop display. Choose **Inspect → Jigsaw connections** and select a piece. For example, convert the outpost with `/iris jigsaw convert overworld minecraft:pillager_outpost` and choose its base plate. Select the south connector to see the feature plates it can lead to.
 
 The outline shows the piece from above with north at the top. Lighter blue indicates higher blocks. Arrows show horizontal directions. **Up** and **Dn** mark vertical connections. The selected connector is orange. The list gives local X, Y and Z and the target pool.
 

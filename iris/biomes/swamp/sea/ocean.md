@@ -2,7 +2,7 @@
 title: "Swamp Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for swamp/sea/ocean"
 published: true
-date: 2026-10-12T01:13:58.426Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -33,7 +33,7 @@ Derivative `minecraft:swamp`; vanilla derivative `minecraft:ocean`. Primary sea 
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:smooth_basalt`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:lava`, `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:glowstone`. Object set: `underworld/basalt/clutter/lilly`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_swamp_sea_ocean_e2b4540c`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:smooth_basalt`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:lava`, `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:glowstone`, `minecraft:air`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_swamp_sea_ocean_e2b4540c`.
 
 ## Child and floating variants
 

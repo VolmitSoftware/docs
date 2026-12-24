@@ -2,7 +2,7 @@
 title: "Prismatic Caves"
 description: "Paired atlas entry for the 16 direct prismatic cave roots"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -14,9 +14,9 @@ The noise profiles in this family disable standalone cave aquifers. Overworld ca
 
 Amethyst clutter keeps its authored scale in both packs so each bud retains its solid support. Other clutter keeps its configured scale.
 
-The `shapes/prismatic/cobalt-trenches` shape has 23 × 18 block chambers. Its columns are roughly 13–19 blocks apart and 4–6 blocks thick at the waist. Changes with height let the pillars lean or split.
+The `shapes/prismatic/cobalt-trenches` shape has 34 × 23 block chambers. Its columns are roughly 17–25 blocks apart and 5–8 blocks thick at the waist. Changes with height let the pillars lean or split.
 
-The `shapes/prismatic/silver-geodes` shape has 18 × 17 block chambers. Its columns are roughly 11–17 blocks apart and 3–5 blocks thick at the waist. The columns run continuously from floor to ceiling.
+The `shapes/prismatic/silver-geodes` shape has 27 × 22 block chambers. Its columns are roughly 14–22 blocks apart and 4–6 blocks thick at the waist. The columns run continuously from floor to ceiling.
 
 ## Prismatic galleries
 
@@ -84,38 +84,38 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/prismatic/broken-spires` | 4 × 8–10 | 29 × 31 | Variable, thickness 3, spacing 13 |
-| `shapes/prismatic/obsidian-teeth` | 3 × 4–6 | 21 × 14 | Variable, thickness 2, spacing 9 |
-| `shapes/prismatic/cobalt-trenches` | 5 × 12–16 | 23 × 18 | Variable, spacing 13–19 |
-| `shapes/prismatic/lapis-sills` | 7–9 × 3 | 25 × 8 | — |
-| `shapes/prismatic/amber-beds` | 8–12 × 5 | 39 × 13 | Continuous, thickness 6, spacing 22 |
+| `shapes/prismatic/broken-spires` | 4 × 8–10 | 55 × 39 | Variable, thickness 4, spacing 20 |
+| `shapes/prismatic/obsidian-teeth` | 3 × 4–6 | 32 × 18 | Variable, thickness 3, spacing 12 |
+| `shapes/prismatic/cobalt-trenches` | 5 × 12–16 | 34 × 23 | Variable, spacing 17–25 |
+| `shapes/prismatic/lapis-sills` | 7–9 × 3 | 38 × 10 | — |
+| `shapes/prismatic/amber-beds` | 8–12 × 5 | 58 × 17 | Continuous, thickness 8, spacing 29 |
 | `shapes/prismatic/umber-maze` | 4 × 4 | — | — |
-| `shapes/prismatic/prism-flutes` | 4 × 8–12 | 25 × 21 | Continuous, thickness 3, spacing 11 |
-| `shapes/prismatic/turquoise-rings` | 5–7 × 5 | 20 × 12 | Continuous, thickness 4, spacing 10 |
-| `shapes/prismatic/graphite-stacks` | 5–7 × 6 | 31 × 18 | Continuous, thickness 4, spacing 11 |
+| `shapes/prismatic/prism-flutes` | 4 × 8–12 | 38 × 27 | Continuous, thickness 4, spacing 14 |
+| `shapes/prismatic/turquoise-rings` | 5–7 × 5 | 30 × 16 | Continuous, thickness 5, spacing 13 |
+| `shapes/prismatic/graphite-stacks` | 5–7 × 6 | 46 × 23 | Continuous, thickness 5, spacing 14 |
 | `shapes/prismatic/charcoal-faults` | 3 × 11–15 | — | — |
-| `shapes/prismatic/jade-arches` | 7–9 × 7 | 37 × 23 | Continuous, thickness 5, spacing 19 |
-| `shapes/prismatic/jade-roots` | 4 × 4–6 | 19 × 13 | — |
-| `shapes/prismatic/sky-bridges` | 8–10 × 4 | 33 × 17 | Variable, thickness 3, spacing 15 |
-| `shapes/prismatic/sky-shafts` | 3 × 8–10 | 16 × 27 | — |
+| `shapes/prismatic/jade-arches` | 7–9 × 7 | 56 × 30 | Continuous, thickness 6, spacing 25 |
+| `shapes/prismatic/jade-roots` | 4 × 4–6 | 28 × 17 | — |
+| `shapes/prismatic/sky-bridges` | 8–10 × 4 | 50 × 22 | Variable, thickness 4, spacing 20 |
+| `shapes/prismatic/sky-shafts` | 3 × 8–10 | 24 × 35 | — |
 | `shapes/prismatic/silver-folds` | 5–7 × 4 | — | — |
-| `shapes/prismatic/silver-geodes` | 4 × 3 | 18 × 17 | Continuous, spacing 11–17 |
-| `shapes/prismatic/peridot-chutes` | 5 × 9–13 | 21 × 26 | — |
-| `shapes/prismatic/peridot-fins` | 4 × 4–6 | 24 × 15 | Continuous, thickness 2, spacing 9 |
-| `shapes/prismatic/orchid-vaults` | 5–7 × 6 | 35 × 26 | Variable, thickness 4, spacing 16 |
-| `shapes/prismatic/orchid-buds` | 3 × 4 | 17 × 14 | Variable, thickness 2, spacing 9 |
-| `shapes/prismatic/sunstone-veins` | 5 × 5–7 | 26 × 13 | — |
-| `shapes/prismatic/sunstone-vents` | 3 × 6–8 | 17 × 24 | Variable, thickness 2, spacing 10 |
-| `shapes/prismatic/rose-domes` | 5–7 × 4 | 32 × 23 | — |
-| `shapes/prismatic/rose-petals` | 6–8 × 3 | 22 × 10 | Continuous, thickness 3, spacing 11 |
-| `shapes/prismatic/violet-organ` | 4 × 10–14 | 29 × 33 | Continuous, thickness 3, spacing 12 |
-| `shapes/prismatic/violet-chimes` | 3 × 6–8 | 19 × 19 | Variable, thickness 2, spacing 9 |
+| `shapes/prismatic/silver-geodes` | 4 × 3 | 27 × 22 | Continuous, spacing 14–22 |
+| `shapes/prismatic/peridot-chutes` | 5 × 9–13 | 32 × 34 | — |
+| `shapes/prismatic/peridot-fins` | 4 × 4–6 | 36 × 20 | Continuous, thickness 3, spacing 12 |
+| `shapes/prismatic/orchid-vaults` | 5–7 × 6 | 52 × 34 | Variable, thickness 5, spacing 21 |
+| `shapes/prismatic/orchid-buds` | 3 × 4 | 26 × 18 | Variable, thickness 3, spacing 12 |
+| `shapes/prismatic/sunstone-veins` | 5 × 5–7 | 39 × 17 | — |
+| `shapes/prismatic/sunstone-vents` | 3 × 6–8 | 26 × 31 | Variable, thickness 3, spacing 13 |
+| `shapes/prismatic/rose-domes` | 5–7 × 4 | 48 × 30 | — |
+| `shapes/prismatic/rose-petals` | 6–8 × 3 | 33 × 13 | Continuous, thickness 4, spacing 14 |
+| `shapes/prismatic/violet-organ` | 4 × 10–14 | 44 × 43 | Continuous, thickness 4, spacing 16 |
+| `shapes/prismatic/violet-chimes` | 3 × 6–8 | 28 × 25 | Variable, thickness 3, spacing 12 |
 | `shapes/prismatic/garnet-gorges` | 6 × 13–19 | — | — |
-| `shapes/prismatic/garnet-niches` | 4 × 4 | 20 × 13 | Continuous, thickness 3, spacing 12 |
-| `shapes/prismatic/light-wells` | 5 × 7–9 | 26 × 35 | Continuous, thickness 3, spacing 16 |
-| `shapes/prismatic/pearl-strings` | 4 × 4 | 18 × 16 | — |
-| `shapes/prismatic/golden-courts` | 6–8 × 6 | 43 × 17 | Continuous, thickness 4, spacing 18 |
-| `shapes/prismatic/golden-combs` | 4 × 4–6 | 21 × 14 | Continuous, thickness 3, spacing 9 |
+| `shapes/prismatic/garnet-niches` | 4 × 4 | 30 × 17 | Continuous, thickness 4, spacing 16 |
+| `shapes/prismatic/light-wells` | 5 × 7–9 | 39 × 45 | Continuous, thickness 4, spacing 19 |
+| `shapes/prismatic/pearl-strings` | 4 × 4 | 27 × 21 | — |
+| `shapes/prismatic/golden-courts` | 6–8 × 6 | 64 × 22 | Continuous, thickness 5, spacing 23 |
+| `shapes/prismatic/golden-combs` | 4 × 4–6 | 32 × 18 | Continuous, thickness 4, spacing 12 |
 
 On Bukkit, use `/iris goto cave shapes/prismatic/broken-spires` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -123,8 +123,8 @@ On Bukkit, use `/iris goto cave shapes/prismatic/broken-spires` to visit this sh
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Both packs** · `carving/prismatic-light-blue-child` uses `procedural/formations/frozen/glacial-cave-iceberg`, `procedural/formations/frozen/glacial-cave-fissure`, `procedural/formations/frozen/glacial-cave-spiral`, `procedural/formations/frozen/glacial-cave-overhang`, `procedural/formations/frozen/glacial-cave-arch`, `procedural/formations/frozen/glacial-cave-needle`, `procedural/formations/frozen/glacial-cave-shard-fan`, `procedural/formations/frozen/glacial-cave-hanging-needle`.
-- **Both packs** · `carving/prismatic-light-blue` uses `procedural/formations/frozen/glacial-cave-iceberg`, `procedural/formations/frozen/glacial-cave-fissure`, `procedural/formations/frozen/glacial-cave-spiral`, `procedural/formations/frozen/glacial-cave-overhang`, `procedural/formations/frozen/glacial-cave-arch`, `procedural/formations/frozen/glacial-cave-needle`, `procedural/formations/frozen/glacial-cave-shard-fan`, `procedural/formations/frozen/glacial-cave-hanging-needle`.
+- **Both packs** · `carving/prismatic-light-blue-child` uses `procedural/formations/ice/cave-iceberg`, `procedural/formations/ice/cave-ice-fissure`, `procedural/formations/ice/cave-ice-spiral`, `procedural/formations/ice/cave-ice-overhang`, `procedural/formations/ice/cave-ice-arch`, `procedural/formations/ice/ice-needle`, `procedural/formations/ice/cave-ice-shard-fan`, `procedural/formations/ice/hanging-ice-needle`.
+- **Both packs** · `carving/prismatic-light-blue` uses `procedural/formations/ice/cave-iceberg`, `procedural/formations/ice/cave-ice-fissure`, `procedural/formations/ice/cave-ice-spiral`, `procedural/formations/ice/cave-ice-overhang`, `procedural/formations/ice/cave-ice-arch`, `procedural/formations/ice/ice-needle`, `procedural/formations/ice/cave-ice-shard-fan`, `procedural/formations/ice/hanging-ice-needle`.
 
 ## Selection role and weight
 
@@ -132,22 +132,22 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `prismatics` | `carving/prismatic-white` | 976 | 5038 |
-| `prismatics` | `carving/prismatic-orange` | 109 | 5038 |
-| `prismatics` | `carving/prismatic-magenta` | 167 | 5038 |
-| `prismatics` | `carving/prismatic-light-blue` | 231 | 5038 |
-| `prismatics` | `carving/prismatic-yellow` | 229 | 5038 |
-| `prismatics` | `carving/prismatic-lime` | 273 | 5038 |
-| `prismatics` | `carving/prismatic-pink` | 266 | 5038 |
-| `prismatics` | `carving/prismatic-gray` | 268 | 5038 |
-| `prismatics` | `carving/prismatic-light-gray` | 268 | 5038 |
-| `prismatics` | `carving/prismatic-cyan` | 266 | 5038 |
-| `prismatics` | `carving/prismatic-purple` | 273 | 5038 |
-| `prismatics` | `carving/prismatic-blue` | 229 | 5038 |
-| `prismatics` | `carving/prismatic-brown` | 231 | 5038 |
-| `prismatics` | `carving/prismatic-green` | 167 | 5038 |
-| `prismatics` | `carving/prismatic-red` | 109 | 5038 |
-| `prismatics` | `carving/prismatic-black` | 976 | 5038 |
+| `prismatics` | `carving/prismatic-white` | 300 | 3400 |
+| `prismatics` | `carving/prismatic-orange` | 200 | 3400 |
+| `prismatics` | `carving/prismatic-magenta` | 200 | 3400 |
+| `prismatics` | `carving/prismatic-light-blue` | 200 | 3400 |
+| `prismatics` | `carving/prismatic-yellow` | 200 | 3400 |
+| `prismatics` | `carving/prismatic-lime` | 200 | 3400 |
+| `prismatics` | `carving/prismatic-pink` | 200 | 3400 |
+| `prismatics` | `carving/prismatic-gray` | 200 | 3400 |
+| `prismatics` | `carving/prismatic-light-gray` | 200 | 3400 |
+| `prismatics` | `carving/prismatic-cyan` | 200 | 3400 |
+| `prismatics` | `carving/prismatic-purple` | 200 | 3400 |
+| `prismatics` | `carving/prismatic-blue` | 200 | 3400 |
+| `prismatics` | `carving/prismatic-brown` | 200 | 3400 |
+| `prismatics` | `carving/prismatic-green` | 200 | 3400 |
+| `prismatics` | `carving/prismatic-red` | 200 | 3400 |
+| `prismatics` | `carving/prismatic-black` | 300 | 3400 |
 
 ## Shared carving design
 
@@ -178,7 +178,7 @@ No member declares a surface generator band. The selected root paints the cave v
 | `carving/prismatic-white` | `minecraft:calcite`, `minecraft:white_concrete_powder`, `minecraft:diorite`, `minecraft:snow_block`, `minecraft:white_concrete`, `minecraft:smooth_sandstone` | `minecraft:basalt`, `minecraft:polished_basalt`, `minecraft:soul_soil`, `minecraft:smooth_basalt` | `carving/prismatic-white-child` |
 | `carving/prismatic-yellow` | `minecraft:yellow_terracotta`, `minecraft:sandstone`, `minecraft:smooth_sandstone`, `minecraft:yellow_concrete_powder`, `minecraft:yellow_concrete` | `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone` | `carving/prismatic-yellow-child` |
 
-The light-blue root also uses `snippet/procedural-objects/frozen/magical-ice-cave` in Overworld and `snippet/procedural-objects/frozen/magical-soul-cave` in Underworld.
+The light-blue root also uses `snippet/procedural-objects/ice/ice-cave-formations` in both packs.
 
 ## Paired treatment
 

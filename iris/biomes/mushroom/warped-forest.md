@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mushroom Warped Forest"
 description: "Iris biome atlas entry for mushroom/warped-forest in Overworld and Underworld"
 published: true
-date: 2026-10-12T01:13:58.426Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -47,13 +47,13 @@ Overworld mobs follow this biome's native derivative spawn table. See [Mushroom 
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:mushroom_fields`; custom identities `mushroom_warped_forest`.
 - **Surface:** 1 block(s): `minecraft:warped_nylium`; 8-9 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 45-65 block(s): `minecraft:blackstone`. Wall palette: `minecraft:warped_hyphae`.
-- **Content:** 6 object placement rule(s) drawing from 27 object key(s), including `trees/mushroom/mushclut1`, `trees/mushroom/mushclut2`, `trees/mushroom/mushclut3`, `trees/mushroom/mushclut4`, `trees/mushroom/mushclut5`, `trees/mushroom/mushclut6`, `trees/mushroom/mushclut7`, and 20 more. 4 decorator rule(s) using `minecraft:polished_blackstone_button`, `minecraft:warped_button`, `minecraft:warped_fungus`, `minecraft:warped_roots`, `minecraft:twisting_vines_plant`.
+- **Content:** 6 object placement rule(s) drawing from 27 object key(s), including `trees/mushroom/mushclut1`, `trees/mushroom/mushclut2`, `trees/mushroom/mushclut3`, `trees/mushroom/mushclut4`, `trees/mushroom/mushclut5`, `trees/mushroom/mushclut6`, `trees/mushroom/mushclut7`, and 20 more. 4 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:warped_button`, `minecraft:warped_fungus`, `minecraft:warped_roots`, `minecraft:twisting_vines_plant`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_mushroom_warped_forest_4744ac00`.
 - **Surface:** 1 block(s): `minecraft:warped_nylium`; 8-9 block(s): `minecraft:netherrack`; 45-65 block(s): `minecraft:blackstone`. Wall palette: `minecraft:warped_hyphae`.
-- **Content:** 6 object placement rule(s) drawing from 27 object key(s), including `underworld/warped/trees/mushroom/mushclut1`, `underworld/warped/trees/mushroom/mushclut2`, `underworld/warped/trees/mushroom/mushclut3`, `underworld/warped/trees/mushroom/mushclut4`, `underworld/warped/trees/mushroom/mushclut5`, `underworld/warped/trees/mushroom/mushclut6`, `underworld/warped/trees/mushroom/mushclut7`, and 20 more. 5 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:warped_button`, `minecraft:warped_fungus`, `minecraft:warped_roots`, `minecraft:twisting_vines_plant`.
+- **Content:** 6 object placement rule(s) drawing from 27 object key(s), including `underworld/warped/trees/mushroom/mushclut1`, `underworld/warped/trees/mushroom/mushclut2`, `underworld/warped/trees/mushroom/mushclut3`, `underworld/warped/trees/mushroom/mushclut4`, `underworld/warped/trees/mushroom/mushclut5`, `underworld/warped/trees/mushroom/mushclut6`, `underworld/warped/trees/mushroom/mushclut7`, and 20 more. 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:warped_button`, `minecraft:warped_fungus`, `minecraft:warped_roots`, `minecraft:twisting_vines_plant`, `minecraft:air`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -67,8 +67,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `plain-cliffs` (54..95); combined authored contribution `54..95` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:warped_forest` identity; surface 1 block(s): `minecraft:warped_nylium`; 8-9 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 45-65 block(s): `minecraft:blackstone`; 6 object placement rule(s) drawing from 27 object key(s), including `trees/mushroom/mushclut1`, `trees/mushroom/mushclut2`, `trees/mushroom/mushclut3`, `trees/mushroom/mushclut4`, `trees/mushroom/mushclut5`, `trees/mushroom/mushclut6`, `trees/mushroom/mushclut7`, and 20 more. 4 decorator rule(s) using `minecraft:polished_blackstone_button`, `minecraft:warped_button`, `minecraft:warped_fungus`, `minecraft:warped_roots`, `minecraft:twisting_vines_plant`.
-- **Underworld:** `minecraft:warped_forest` identity; surface 1 block(s): `minecraft:warped_nylium`; 8-9 block(s): `minecraft:netherrack`; 45-65 block(s): `minecraft:blackstone`; 6 object placement rule(s) drawing from 27 object key(s), including `underworld/warped/trees/mushroom/mushclut1`, `underworld/warped/trees/mushroom/mushclut2`, `underworld/warped/trees/mushroom/mushclut3`, `underworld/warped/trees/mushroom/mushclut4`, `underworld/warped/trees/mushroom/mushclut5`, `underworld/warped/trees/mushroom/mushclut6`, `underworld/warped/trees/mushroom/mushclut7`, and 20 more. 5 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:warped_button`, `minecraft:warped_fungus`, `minecraft:warped_roots`, `minecraft:twisting_vines_plant`.
+- **Overworld:** `minecraft:warped_forest` identity; surface 1 block(s): `minecraft:warped_nylium`; 8-9 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 45-65 block(s): `minecraft:blackstone`; 6 object placement rule(s) drawing from 27 object key(s), including `trees/mushroom/mushclut1`, `trees/mushroom/mushclut2`, `trees/mushroom/mushclut3`, `trees/mushroom/mushclut4`, `trees/mushroom/mushclut5`, `trees/mushroom/mushclut6`, `trees/mushroom/mushclut7`, and 20 more. 4 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:warped_button`, `minecraft:warped_fungus`, `minecraft:warped_roots`, `minecraft:twisting_vines_plant`.
+- **Underworld:** `minecraft:warped_forest` identity; surface 1 block(s): `minecraft:warped_nylium`; 8-9 block(s): `minecraft:netherrack`; 45-65 block(s): `minecraft:blackstone`; 6 object placement rule(s) drawing from 27 object key(s), including `underworld/warped/trees/mushroom/mushclut1`, `underworld/warped/trees/mushroom/mushclut2`, `underworld/warped/trees/mushroom/mushclut3`, `underworld/warped/trees/mushroom/mushclut4`, `underworld/warped/trees/mushroom/mushclut5`, `underworld/warped/trees/mushroom/mushclut6`, `underworld/warped/trees/mushroom/mushclut7`, and 20 more. 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:warped_button`, `minecraft:warped_fungus`, `minecraft:warped_roots`, `minecraft:twisting_vines_plant`, `minecraft:air`.
 
 ## Floating variants
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas — The Creaks"
 description: "Iris biome atlas entry for swamp/creaks in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,7 +44,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:swamp`; native-structure derivative `minecraft:dark_forest`; custom identities `pale_garden1`, `pale_garden2`, `pale_garden3`, `pale_garden4`, and 2 more.
 - **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:pale_moss_block`; 2-4 block(s): `minecraft:dirt`, `minecraft:pale_moss_block`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 8 object placement rule(s) drawing from 53 object key(s), including `trees/oak/troofed1`, `trees/oak/troofed2`, `trees/oak/troofed3`, `trees/oak/troofed4`, `trees/oak/troofed5`, `trees/oak/troofed6`, `trees/oak/troofed7`, and 46 more. 5 decorator rule(s) using `minecraft:pale_oak_sapling`, `minecraft:closed_eyeblossom`, `minecraft:open_eyeblossom`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:pale_moss_carpet`, `minecraft:crimson_fungus`, `minecraft:dead_bubble_coral_fan`, `minecraft:dead_tube_coral`, and 1 more.
+- **Content:** 8 object placement rule(s) drawing from 53 object key(s), including `trees/oak/troofed1`, `trees/oak/troofed2`, `trees/oak/troofed3`, `trees/oak/troofed4`, `trees/oak/troofed5`, `trees/oak/troofed6`, `trees/oak/troofed7`, and 46 more. 5 decorator rule(s) using `minecraft:pale_oak_sapling`, `minecraft:closed_eyeblossom`, `minecraft:open_eyeblossom`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:pale_moss_carpet`, `minecraft:crimson_fungus`, `minecraft:dead_bubble_coral_fan`, `minecraft:dead_tube_coral`, `minecraft:short_grass`.
 
 ## Underworld treatment
 

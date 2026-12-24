@@ -620,15 +620,16 @@ A starting world runs the same compile, and also checks the `fluid` of every tie
 
 ## Managed packs
 
-Both packs use the same surface drainage settings. Underworld names a single `lava` profile and fills every tier, pond and cave pool with it; Overworld defines `water` and `lava` and fills ordinary surface waters and shallow cave pools with water, with lava in the streams, rivers, ponds and lakes of the volcanic biomes through their policies. Sea inlets carry each dimension's sea fluid.
+Both packs use the same surface drainage settings. Underworld names a single `lava` profile and fills every tier, pond and cave pool with it; Overworld defines `water`, `lava` and `crust`, the obsidian `seam` where lava meets water, and fills ordinary surface waters and shallow cave pools with water, with lava in the streams, rivers, ponds and lakes of the volcanic biomes through their policies. Sea inlets carry each dimension's sea fluid.
 
 | Setting | Managed value |
 |---|---|
 | `climate` | enabled, `SIMPLEX` zones at zoom `24`, dryness `0.5`, transition `0.15`, dry rainfall `0` |
 | `drainage.minHeadKeep` | `0.6` |
-| `stream` tier | catchment `900`, half-width `[0.5, 2.5]`, width factor `1.2`, inset `1`, bank band `8` |
-| `river` tier | catchment `5000`, half-width `[2.5, 9]`, width factor `1.2`, depth ratio `0.45`, inset `2`, bank band `32` |
-| `major` tier | catchment `200000`, half-width `[9, 18]`, width factor `1.2`, depth ratio `0.5`, inset `3`, waterfall drop `8`, bank band `48` |
+| `stream` tier | catchment `900`, half-width `[2, 4]`, width factor `1.2`, inset `1`, bank band `8` |
+| `river` tier | catchment `5000`, half-width `[4, 12]`, width factor `1.2`, depth ratio `0.45`, inset `2`, bank band `32` |
+| `major` tier | catchment `200000`, half-width `[12, 24]`, width factor `1.2`, depth ratio `0.5`, inset `3`, waterfall drop `8`, bank band `48` |
+| all three tiers | `edge` `CONTOUR`, `cascades` off, a shallow bed, winding meanders, valleys, falls, rocks and bars. `river` and `major` add a riverbed. |
 | `ponds.natural` | min area `128`, min depth `1.5` |
 | `ponds.seeded` | density `10`, radius `[6, 22]`, max slope `0.7`, chain spacing `[80, 192]` |
 | `ponds.freeboard` / `dryDrawdown` | `[1, 2]` / `3` |
@@ -637,7 +638,7 @@ Both packs use the same surface drainage settings. Underworld names a single `la
 | `underground.caveSprings` | Overworld tries lava springs at density `0.075` with at least 28 blocks of cover. Underworld leaves wall springs disabled. |
 | `lakes`, `deformation`, `prefetchRings`, `persist` | defaults |
 
-The dimension policies set rainfall `1.2` and pond density `1.5`, and list the temperate beaches as shore biomes without a `shoreBiomeWidth`, so the shore biome band is off. The per-region and per-biome policies are listed on [36b - Hydrology Policy](/iris/36b-river-policy#managed-pack-policies).
+The dimension policies set rainfall `1.2` and pond density `1.5` and no shore biomes. The per-region and per-biome policies are listed on [36b - Hydrology Policy](/iris/36b-river-policy#managed-pack-policies).
 
 Overworld beds use gravel, sand, clay and coarse dirt with weights `4`, `3`, `2` and `1`. Underworld beds use blackstone, basalt, netherrack and soul soil with the same weights. Both use `SIMPLEX` material patches with palette `zoom: 1` and `style.zoom: 0.125`. River and pond floors also have small-scale height variation within their depth limits.
 
@@ -664,7 +665,7 @@ The managed Overworld settings, written explicitly:
       "style": { "style": "SIMPLEX", "zoom": 24 },
       "dryness": 0.5,
       "transition": 0.15,
-      "dryRainfall": 0.0
+      "dryRainfall": 0
     },
     "drainage": {
       "fillEpsilon": 0.001,
@@ -678,18 +679,31 @@ The managed Overworld settings, written explicitly:
       {
         "name": "stream",
         "minCatchment": 900,
-        "halfWidth": [0.5, 2.5],
+        "halfWidth": [2, 4],
         "widthFactor": 1.2,
         "depthRatio": 0.4,
         "inset": 1,
-        "cascades": true,
+        "cascades": false,
         "waterfallMinDrop": 6,
         "bankBand": 8,
         "bankStyle": "SMOOTH",
         "estuary": { "length": 48, "flare": 2.5 },
         "delta": { "channels": 0, "spreadDegrees": 35, "length": 64 },
+        "edge": "CONTOUR",
+        "stepHeight": 1,
+        "coverCuts": true,
+        "cleanShores": true,
+        "widthVariation": 0.25,
+        "bendAsymmetry": 0.6,
+        "bed": { "shape": "SHALLOW", "noise": 0.6 },
+        "meander": { "shape": "WINDING" },
+        "valley": { "enabled": true },
+        "falls": { "enabled": true },
+        "rocks": { "enabled": true },
+        "bars": { "enabled": true },
+        "source": { "growth": 160, "minLength": 64 },
         "fluid": "water",
-        "materials": {"bed": {"style": {"style": "SIMPLEX", "zoom": 0.125}, "zoom": 1, "palette": [{"block": "minecraft:gravel", "weight": 4}, {"block": "minecraft:sand", "weight": 3}, {"block": "minecraft:clay", "weight": 2}, {"block": "minecraft:coarse_dirt", "weight": 1}]}},
+        "materials": {"bed": {"style": {"style": "SIMPLEX", "zoom": 0.125}, "zoom": 1, "palette": [{"block": "minecraft:gravel", "weight": 4}, {"block": "minecraft:sand", "weight": 3}, {"block": "minecraft:clay", "weight": 2}, {"block": "minecraft:coarse_dirt", "weight": 1}]}, "rock": {"style": {"style": "SIMPLEX", "zoom": 0.125}, "palette": [{"block": "minecraft:stone", "weight": 4}, {"block": "minecraft:andesite", "weight": 3}, {"block": "minecraft:mossy_cobblestone", "weight": 1}, {"block": "minecraft:cobblestone", "weight": 2}]}},
         "decorators": [
           {"partOf": "SEA_FLOOR", "chance": 0.18, "style": {"style": "STATIC"}, "palette": [{"block": "minecraft:seagrass"}]},
           {"partOf": "SEA_FLOOR", "chance": 0.035, "style": {"style": "STATIC"}, "palette": [{"block": "minecraft:tall_seagrass", "data": {"half": "lower"}}], "topPalette": [{"block": "minecraft:tall_seagrass", "data": {"half": "upper"}}]},
@@ -699,18 +713,32 @@ The managed Overworld settings, written explicitly:
       {
         "name": "river",
         "minCatchment": 5000,
-        "halfWidth": [2.5, 9],
+        "halfWidth": [4, 12],
         "widthFactor": 1.2,
         "depthRatio": 0.45,
         "inset": 2,
-        "cascades": true,
+        "cascades": false,
         "waterfallMinDrop": 6,
         "bankBand": 32,
         "bankStyle": "SMOOTH",
         "estuary": { "length": 48, "flare": 2.5 },
         "delta": { "channels": 0, "spreadDegrees": 35, "length": 64 },
+        "edge": "CONTOUR",
+        "stepHeight": 1,
+        "coverCuts": true,
+        "cleanShores": true,
+        "widthVariation": 0.25,
+        "bendAsymmetry": 0.6,
+        "bed": { "shape": "SHALLOW", "noise": 0.6 },
+        "meander": { "shape": "WINDING" },
+        "riverbed": { "enabled": true, "water": 0.6 },
+        "valley": { "enabled": true },
+        "falls": { "enabled": true },
+        "rocks": { "enabled": true },
+        "bars": { "enabled": true },
+        "source": { "growth": 160, "minLength": 64 },
         "fluid": "water",
-        "materials": {"bed": {"style": {"style": "SIMPLEX", "zoom": 0.125}, "zoom": 1, "palette": [{"block": "minecraft:gravel", "weight": 4}, {"block": "minecraft:sand", "weight": 3}, {"block": "minecraft:clay", "weight": 2}, {"block": "minecraft:coarse_dirt", "weight": 1}]}},
+        "materials": {"bed": {"style": {"style": "SIMPLEX", "zoom": 0.125}, "zoom": 1, "palette": [{"block": "minecraft:gravel", "weight": 4}, {"block": "minecraft:sand", "weight": 3}, {"block": "minecraft:clay", "weight": 2}, {"block": "minecraft:coarse_dirt", "weight": 1}]}, "rock": {"style": {"style": "SIMPLEX", "zoom": 0.125}, "palette": [{"block": "minecraft:stone", "weight": 4}, {"block": "minecraft:andesite", "weight": 3}, {"block": "minecraft:mossy_cobblestone", "weight": 1}, {"block": "minecraft:cobblestone", "weight": 2}]}},
         "decorators": [
           {"partOf": "SEA_FLOOR", "chance": 0.22, "style": {"style": "STATIC"}, "palette": [{"block": "minecraft:seagrass"}]},
           {"partOf": "SEA_FLOOR", "chance": 0.05, "style": {"style": "STATIC"}, "palette": [{"block": "minecraft:tall_seagrass", "data": {"half": "lower"}}], "topPalette": [{"block": "minecraft:tall_seagrass", "data": {"half": "upper"}}]},
@@ -720,18 +748,32 @@ The managed Overworld settings, written explicitly:
       {
         "name": "major",
         "minCatchment": 200000,
-        "halfWidth": [9, 18],
+        "halfWidth": [12, 24],
         "widthFactor": 1.2,
         "depthRatio": 0.5,
         "inset": 3,
-        "cascades": true,
+        "cascades": false,
         "waterfallMinDrop": 8,
         "bankBand": 48,
         "bankStyle": "SMOOTH",
         "estuary": { "length": 48, "flare": 2.5 },
         "delta": { "channels": 0, "spreadDegrees": 35, "length": 64 },
+        "edge": "CONTOUR",
+        "stepHeight": 1,
+        "coverCuts": true,
+        "cleanShores": true,
+        "widthVariation": 0.25,
+        "bendAsymmetry": 0.6,
+        "bed": { "shape": "SHALLOW", "noise": 0.6 },
+        "meander": { "shape": "WINDING" },
+        "riverbed": { "enabled": true, "water": 0.6 },
+        "valley": { "enabled": true },
+        "falls": { "enabled": true },
+        "rocks": { "enabled": true },
+        "bars": { "enabled": true },
+        "source": { "growth": 160, "minLength": 64 },
         "fluid": "water",
-        "materials": {"bed": {"style": {"style": "SIMPLEX", "zoom": 0.125}, "zoom": 1, "palette": [{"block": "minecraft:gravel", "weight": 4}, {"block": "minecraft:sand", "weight": 3}, {"block": "minecraft:clay", "weight": 2}, {"block": "minecraft:coarse_dirt", "weight": 1}]}},
+        "materials": {"bed": {"style": {"style": "SIMPLEX", "zoom": 0.125}, "zoom": 1, "palette": [{"block": "minecraft:gravel", "weight": 4}, {"block": "minecraft:sand", "weight": 3}, {"block": "minecraft:clay", "weight": 2}, {"block": "minecraft:coarse_dirt", "weight": 1}]}, "rock": {"style": {"style": "SIMPLEX", "zoom": 0.125}, "palette": [{"block": "minecraft:stone", "weight": 4}, {"block": "minecraft:andesite", "weight": 3}, {"block": "minecraft:mossy_cobblestone", "weight": 1}, {"block": "minecraft:cobblestone", "weight": 2}]}},
         "decorators": [
           {"partOf": "SEA_FLOOR", "chance": 0.22, "style": {"style": "STATIC"}, "palette": [{"block": "minecraft:seagrass"}]},
           {"partOf": "SEA_FLOOR", "chance": 0.06, "style": {"style": "STATIC"}, "palette": [{"block": "minecraft:tall_seagrass", "data": {"half": "lower"}}], "topPalette": [{"block": "minecraft:tall_seagrass", "data": {"half": "upper"}}]},
@@ -743,7 +785,7 @@ The managed Overworld settings, written explicitly:
       "natural": { "enabled": true, "keep": 1.0, "minArea": 128, "maxArea": 65536, "minDepth": 1.5 },
       "seeded": {
         "enabled": true,
-        "density": 10.0,
+        "density": 10,
         "radius": [6, 22],
         "depth": [3, 8],
         "maxSlope": 0.7,
@@ -771,9 +813,7 @@ The managed Overworld settings, written explicitly:
       "caveMask": true
     },
     "underground": {
-      "seaInlets": {
-        "enabled": true
-      },
+      "seaInlets": { "enabled": true },
       "cavePools": {
         "enabled": true,
         "density": 0.3,
@@ -788,29 +828,26 @@ The managed Overworld settings, written explicitly:
         "streamChance": 0.38,
         "inletChance": 0.18
       },
-      "caveSprings": {
-        "enabled": true,
-        "density": 0.075,
-        "fluid": "lava",
-        "minDepthBelowSurface": 28
-      }
+      "caveSprings": { "enabled": true, "density": 0.075, "fluid": "lava", "minDepthBelowSurface": 28 },
+      "passages": "shapes/passages/crossings"
     },
     "fluids": [
       { "name": "water", "palette": { "palette": [{ "block": "minecraft:water" }] } },
-      { "name": "lava", "palette": { "palette": [{ "block": "minecraft:lava" }] } }
+      {
+        "name": "lava",
+        "palette": { "palette": [{ "block": "minecraft:lava" }] },
+        "seam": "crust"
+      },
+      { "name": "crust", "palette": { "palette": [{ "block": "minecraft:obsidian" }] } }
     ],
     "prefetchRings": 1,
     "persist": true
   },
-  "hydrologyPolicy": {
-    "rainfall": 1.2,
-    "pondDensity": 1.5,
-    "shoreBiomes": ["temperate/shore/beach", "temperate/shore/oak-beach"]
-  }
+  "hydrologyPolicy": { "rainfall": 1.2, "pondDensity": 1.5 }
 }
 ```
 
-The policy lists shore biomes but sets no `shoreBiomeWidth`, so the band is off; add `"shoreBiomeWidth": 4` to place the beaches along the water.
+The policy sets no shore biomes. Add `"shoreBiomes": ["temperate/shore/beach"]` and `"shoreBiomeWidth": 4` to place a beach along the water.
 
 Related:
 

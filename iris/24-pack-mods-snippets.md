@@ -2,7 +2,7 @@
 title: "Snippets"
 description: "Reuse palettes, decorators, noise styles, and other JSON definitions across an Iris pack."
 published: true
-date: 2026-12-23T06:00:00.000Z
+date: 2026-12-24T16:42:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -79,18 +79,30 @@ The folder is singular `snippet/`, not `snippets/`. Type folder names must match
 
 ### Overworld usage
 
-Dimension ore deposits reference a style snippet:
+The dimension lists its deposits as snippets:
 
 ```json
 {
-  "chanceStyle": "snippet/style/bedrock"
+  "deposits": [
+    "snippet/deposit/stone/granite",
+    "snippet/deposit/stone/andesite"
+  ]
 }
 ```
 
-`snippet/style/bedrock.json`:
+`snippet/deposit/stone/granite.json`:
 
 ```json
-{ "style": "STATIC" }
+{
+  "minHeight": 19,
+  "maxHeight": 390,
+  "minPerChunk": 1,
+  "maxPerChunk": 8,
+  "minSize": 25,
+  "maxSize": 25,
+  "varience": 2,
+  "palette": [{ "block": "minecraft:granite" }]
+}
 ```
 
 Biome decorator lists take snippet strings as array elements, mixed freely with inline objects:
@@ -98,14 +110,14 @@ Biome decorator lists take snippet strings as array elements, mixed freely with 
 ```json
 {
   "decorators": [
-    "snippet/decorator/wildflowers",
-    "snippet/decorator/bush",
+    "snippet/decorator/flowers/wildflowers",
+    "snippet/decorator/shrubs/bush",
     { "chance": 0.01, "palette": [{ "block": "minecraft:sweet_berry_bush" }] }
   ]
 }
 ```
 
-`biomes/temperate/plains.json` in the built-in Overworld uses the same pattern, mixing inline flower and grass decorators with the shared `leaf` and `bush` snippets.
+`biomes/temperate/plains.json` in the built-in Overworld uses the same pattern, mixing inline grass decorators with the shared `flowers/meadow-mix-c0-004`, `plants/leaf-litter` and `shrubs/bush` snippets.
 
 A snippet file can also hold a list. Referenced from inside a list, it stands for all of its entries. Two structures can share one list of houses this way:
 
@@ -120,7 +132,7 @@ Saved as `snippet/layout-piece/village.json`, it is used as `"buildings": ["snip
 
 ## When to use a snippet
 
-Use a snippet when the same value appears in several places and should change in lockstep. The bundled Overworld pack uses them for decorators shared by several climate biomes, noise styles reused by several generators, and the palette that defines pack stone.
+Use a snippet when the same value appears in several places and should change in lockstep. The bundled Overworld pack uses them for decorators, object placements and palettes shared by many biomes, for ore deposits, and for the houses, rooms and fields of its towns.
 
 Inline JSON is simpler for a value used once. Validate the pack after adding or moving snippet files.
 
@@ -187,6 +199,7 @@ Each value is the folder name under `snippet/` and the required prefix for refer
 | `palette` | Material palette |
 | `position-3d` | Position |
 | `potion-effect` | Potion effect |
+| `procedural-drawing` | Building or piece drawn by hand, see [17c - Procedural Buildings](/iris/17c-procedural-buildings#draw-a-building-by-hand) |
 | `procedural-fixture` | Block with loot, a spawner, a sign or a marker, see [17 - Procedural Objects](/iris/17-procedural-objects) |
 | `procedural-furniture` | Piece of furniture, see [17c - Procedural Buildings](/iris/17c-procedural-buildings) |
 | `procedural-material` | Material of a recipe |

@@ -8,7 +8,7 @@ editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-All 1088 names that settings have in the files of a pack. Look a name up with your browser's search (`Ctrl` + `F`, or `Command` + `F` on a Mac), and click the place where you found it.
+All 1089 names that settings have in the files of a pack. Look a name up with your browser's search (`Ctrl` + `F`, or `Command` + `F` on a Mac), and click the place where you found it.
 
 ## A {#letter-a}
 
@@ -80,7 +80,7 @@ All 1088 names that settings have in the files of a pack. Look a name up with yo
 | `battlements`{#key-battlements} | [Roof](/iris/studio/settings/procedural-buildings#partroof-battlements), [Wall](/iris/studio/settings/procedural-buildings#partwall-battlements), [Defensive wall](/iris/studio/settings/structure-layouts#layoutwall-battlements) |
 | `bay`{#key-bay} | [Building](/iris/studio/settings/procedural-buildings#partbuilding-bay) |
 | `beamEnds`{#key-beamEnds} | [Building](/iris/studio/settings/procedural-buildings#partbuilding-beamEnds) |
-| `bed`{#key-bed} | [Cave pools of an area](/iris/studio/settings/water-policy#cavepoolpolicy-bed), [Blocks around water](/iris/studio/settings/water#hydrologymaterials-bed), [River size](/iris/studio/settings/water#hydrologytier-bed) |
+| `bed`{#key-bed} | [Cave pools of an area](/iris/studio/settings/water-policy#cavepoolpolicy-bed), [Blocks around water](/iris/studio/settings/water#hydrologymaterials-bed), [River size](/iris/studio/settings/water#hydrologytier-bed), [Moat](/iris/studio/settings/structure-layouts#wallmoat-bed) |
 | `bedrock`{#key-bedrock} | [Dimensions](/iris/studio/settings/dimensions#bedrock) |
 | `bedWorks`{#key-bedWorks} | [Rules of the dimension](/iris/studio/settings/dimensions#dimensiontypeoptions-bedWorks) |
 | `bend`{#key-bend} | [Stem](/iris/studio/settings/procedural-parts#partstem-bend) |
@@ -403,7 +403,7 @@ All 1088 names that settings have in the files of a pack. Look a name up with yo
 | `floor`{#key-floor} | [Bottom of a crevasse](/iris/studio/settings/water-policy#crevassebottom-floor), [Box](/iris/studio/settings/procedural-buildings#partbox-floor), [Cloister](/iris/studio/settings/structure-layouts#compoundcloister-floor), [Compound](/iris/studio/settings/structure-layouts#compoundlayout-floor), [Defensive wall](/iris/studio/settings/structure-layouts#layoutwall-floor), [Site](/iris/studio/settings/structure-layouts#sitelayout-floor) |
 | `floorGap`{#key-floorGap} | [Band on a cave wall](/iris/studio/settings/surface#wallband-floorGap) |
 | `floorPadding`{#key-floorPadding} | [Ground around a structure](/iris/studio/settings/structure-placement#structureterrain-floorPadding) |
-| `fluid`{#key-fluid} | [Caves](/iris/studio/settings/caves#fluid), [Cave pools](/iris/studio/settings/water-underground#cavepools-fluid), [Cave springs](/iris/studio/settings/water-underground#cavesprings-fluid), [Bottom of a crevasse](/iris/studio/settings/water-policy#crevassebottom-fluid), [Water of an area](/iris/studio/settings/water-policy#hydrologypolicy-fluid), [Ponds](/iris/studio/settings/water#hydrologyponds-fluid), [River size](/iris/studio/settings/water#hydrologytier-fluid), [Underground feature](/iris/studio/settings/subterrain#subterrainfeature-fluid) |
+| `fluid`{#key-fluid} | [Caves](/iris/studio/settings/caves#fluid), [Cave pools](/iris/studio/settings/water-underground#cavepools-fluid), [Cave springs](/iris/studio/settings/water-underground#cavesprings-fluid), [Bottom of a crevasse](/iris/studio/settings/water-policy#crevassebottom-fluid), [Water of an area](/iris/studio/settings/water-policy#hydrologypolicy-fluid), [Ponds](/iris/studio/settings/water#hydrologyponds-fluid), [River size](/iris/studio/settings/water#hydrologytier-fluid), [Underground feature](/iris/studio/settings/subterrain#subterrainfeature-fluid), [Moat](/iris/studio/settings/structure-layouts#wallmoat-fluid) |
 | `fluidBlock`{#key-fluidBlock} | [Floating island](/iris/studio/settings/biomes#floatingchildbiomes-fluidBlock) |
 | `fluidClearance`{#key-fluidClearance} | [3D terrain](/iris/studio/settings/biomes#terrain3d-fluidClearance) |
 | `fluidDepth`{#key-fluidDepth} | [Underground feature](/iris/studio/settings/subterrain#subterrainfeature-fluidDepth) |
@@ -1164,7 +1164,7 @@ All 1088 names that settings have in the files of a pack. Look a name up with yo
 | `warp`{#key-warp} | [Tunnel](/iris/studio/settings/caves#cavetunnel-warp), [Object placement](/iris/studio/settings/object-placement#objectplacement-warp) |
 | `warpStrength`{#key-warpStrength} | [Noise cave](/iris/studio/settings/caves#caveprofile-warpStrength) |
 | `warpStyle`{#key-warpStyle} | [Noise cave](/iris/studio/settings/caves#caveprofile-warpStyle) |
-| `water`{#key-water} | [Dry riverbed](/iris/studio/settings/water#hydrologyriverbed-water), [Moat](/iris/studio/settings/structure-layouts#wallmoat-water) |
+| `water`{#key-water} | [Dry riverbed](/iris/studio/settings/water#hydrologyriverbed-water) |
 | `waterColor`{#key-waterColor} | [Biome of your own](/iris/studio/settings/biomes#biomecustom-waterColor) |
 | `waterfallMinDrop`{#key-waterfallMinDrop} | [River size](/iris/studio/settings/water#hydrologytier-waterfallMinDrop) |
 | `waterFogColor`{#key-waterFogColor} | [Biome of your own](/iris/studio/settings/biomes#biomecustom-waterFogColor) |
@@ -1179,6 +1179,7 @@ All 1088 names that settings have in the files of a pack. Look a name up with yo
 | `wear`{#key-wear} | [Procedural objects](/iris/studio/settings/procedural#wear) |
 | `weather`{#key-weather} | [Spawners](/iris/studio/settings/spawners#weather), [Command](/iris/studio/settings/effects#command-weather) |
 | `weight`{#key-weight} | [Blocks](/iris/studio/settings/blocks#weight), [Mobs of Minecraft](/iris/studio/settings/biomes#biomecustomspawn-weight), [Biome with a weight](/iris/studio/settings/biomes#biomeentry-weight), [Pillar form](/iris/studio/settings/caves#cavepillarform-weight), [Layer of a noise cave](/iris/studio/settings/caves#cavefieldmodule-weight), [Version of a landmark](/iris/studio/settings/image-maps#landmark-variant-weight), [Room](/iris/studio/settings/procedural-buildings#buildingroom-weight), [Alternative](/iris/studio/settings/procedural-parts#proceduralchoice-weight), [Theme](/iris/studio/settings/procedural-parts#proceduraltheme-weight), [Region with a weight](/iris/studio/settings/dimensions#regionentry-weight), [Piece in a pool](/iris/studio/settings/jigsaw-pools#jigsawpieceentry-weight), [Theme of a structure](/iris/studio/settings/structures#jigsawthemeset-weight), [Room of a dungeon](/iris/studio/settings/structure-layouts#dungeonroom-weight), [Objects to choose from](/iris/studio/settings/structure-layouts#layoutpiece-weight), [Field](/iris/studio/settings/structure-layouts#townfield-weight), [Structure of Minecraft at a place of yours](/iris/studio/settings/structure-placement#nativestructure-weight), [Loot in an object](/iris/studio/settings/object-placement#objectloot-weight), [Loot of Minecraft in an object](/iris/studio/settings/object-placement#objectvanillaloot-weight) |
+| `wet`{#key-wet} | [Moat](/iris/studio/settings/structure-layouts#wallmoat-wet) |
 | `wetness`{#key-wetness} | [Water of an area](/iris/studio/settings/water-policy#hydrologypolicy-wetness) |
 | `wetnessThinning`{#key-wetnessThinning} | [Where rain runs](/iris/studio/settings/water#hydrologydrainage-wetnessThinning) |
 | `when`{#key-when} | [Roof](/iris/studio/settings/procedural-buildings#partroof-when), [Furniture](/iris/studio/settings/procedural-buildings#roomfurniture-when), [Decoration](/iris/studio/settings/procedural-parts#proceduraldecoration-when), [Block with contents](/iris/studio/settings/procedural-parts#proceduralfixture-when), [Part](/iris/studio/settings/procedural-parts#proceduralpart-when) |

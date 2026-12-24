@@ -2,7 +2,7 @@
 title: "Polarity Grotto — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/polarity-grotto"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -25,8 +25,8 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/magnetic/pole-pairs` | 4 × 8–12 | 24 × 25 | Variable, spacing 13 |
-| `shapes/magnetic/pole-shadows` | 5–7 × 3 | 22 × 9 | — |
+| `shapes/magnetic/pole-pairs` | 4 × 8–12 | 36 × 32 | Variable, spacing 17 |
+| `shapes/magnetic/pole-shadows` | 5–7 × 3 | 33 × 12 | — |
 
 On Bukkit, use `/iris goto cave shapes/magnetic/pole-pairs` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -52,11 +52,11 @@ Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Pr
 
 ## Underworld treatment
 
-Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:basalt`, `minecraft:blackstone`. Object set: `underworld/warped/clutter/shrub1`, `underworld/warped/clutter/shrub2`, `underworld/warped/clutter/shrub3`, `underworld/warped/clutter/shrub4`, `underworld/warped/clutter/shrub5`, `underworld/warped/clutter/shrub6`, `underworld/warped/clutter/rock1`, `underworld/warped/clutter/rock2`, and 4 more.
+Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:basalt`, `minecraft:blackstone`. Object set: `underworld/warped/clutter/shrub1`, `underworld/warped/clutter/shrub2`, `underworld/warped/clutter/shrub3`, `underworld/warped/clutter/shrub4`, `underworld/warped/clutter/shrub5`, `underworld/warped/clutter/shrub6`, `underworld/warped/clutter/rock1`, `underworld/warped/clutter/rock2`, and 3 more.
 
 ## Child and floating variants
 
-`carving/polarity-grotto-child` is selected through its parent. Its Overworld walls use `deepslate`, `tuff`, `polished_basalt`, `chiseled_deepslate`. Underworld walls use `blackstone`, `soul_soil`, `basalt`, `obsidian`. Both use `procedural/formations/carving/flux-mineral-fissure`.
+`carving/polarity-grotto-child` is selected through its parent. Its Overworld walls use `deepslate`, `tuff`, `polished_basalt`, `chiseled_deepslate`. Underworld walls use `blackstone`, `soul_soil`, `basalt`, `obsidian`. Both use `procedural/formations/carving/flux-fissure`.
 
 ## Inspect it in game
 

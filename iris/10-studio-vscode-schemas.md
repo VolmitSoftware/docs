@@ -178,7 +178,7 @@ Open **3D world** to center the terrain on the pin. In **Inspect → Cave explor
 
 ### Follow pack references
 
-Choose **Inspect → Pack references**. Filter on a folder or key such as `caves/shapes/lush/moss-pillars`. **Used by** lists files that name it. **Uses** lists the resources it names. Each row includes the JSON field and list position. Double-click a row to follow it, then choose **Back** to return.
+Choose **Inspect → Pack references**. Filter on a folder or key such as `caves/shapes/moss/pillar-forest`. **Used by** lists files that name it. **Uses** lists the resources it names. Each row includes the JSON field and list position. Double-click a row to follow it, then choose **Back** to return.
 
 Select **Missing or unreadable** to find files needing attention. A loop shows the path back to the selected resource. Jigsaw pools can intentionally lead back to earlier pieces. Choose **Rescan** to read the current files again.
 
@@ -186,7 +186,7 @@ Select **Missing or unreadable** to find files needing attention. A loop shows t
 
 Choose **Inspect → Cave explorer**. Set X, Y and Z in world coordinates and select **Sample**. Each sample covers a 64-block cube. **Combined carving** runs the pack’s carving stage on temporary terrain. Later decoration, blocks placed by players and the final hydrology pass are outside this preview.
 
-Select a named design such as `caves/shapes/lush/moss-pillars` to isolate its shape on the local terrain. The shape seed offset changes only that isolated shape. Zero uses its normal seed. Gold highlights rock retained by pillars. Purple indicates a request for the dimension palette. Pink indicates a pocket that failed the support check. Pockets reaching outside the available sample can fail this check.
+Select a named design such as `caves/shapes/moss/pillar-forest` to isolate its shape on the local terrain. The shape seed offset changes only that isolated shape. Zero uses its normal seed. Gold highlights rock retained by pillars. Purple indicates a request for the dimension palette. Pink indicates a pocket that failed the support check. Pockets reaching outside the available sample can fail this check.
 
 Use the slider to move through horizontal or vertical slices. Hover to read coordinates and biome keys. **3D cutaway** shows openings up to the selected height. **Turn** changes the viewing direction. **Density** shows the raw field of a selected noise profile, including enabled modules. Inline profiles are listed by the dimension, biome or region that owns them.
 
@@ -226,7 +226,7 @@ The preview uses simplified shapes and a single animation frame. Blocks outside 
 
 Open the Studio map’s Procedural view and select a [named recipe](/iris/17-procedural-objects). Choose a variant to inspect its shape. A preview seed changes the preview without editing the saved recipe. Click a visible block to see the nested part path, material role and matching rule or base material. Attached blocks show the index in `decorations`. Indices start at zero.
 
-Files in `procedural/` have a [schema](#schema-generation) of their own. A placement can select the entire recipe or a numbered variant such as `procedural/trees/estranged/baobab-giant#0`.
+Files in `procedural/` have a [schema](#schema-generation) of their own. A placement can select the entire recipe or a numbered variant such as `procedural/trees/estranged/giant-baobab#0`.
 
 ### Compare objects and structure pieces
 
@@ -318,7 +318,7 @@ Run `/iris studio update dimension=<pack>` on Bukkit or `/iris studio update <pa
 
 ## Edit a cave in Studio
 
-Open `biomes/carving/moss-pillars.json` in the Overworld workspace. Follow its `shapes/lush/moss-pillars` key to `caves/shapes/lush/moss-pillars.json`. Increase `cavern.pillars.spacing` to 32 and save. Generate fresh terrain in that biome to see the larger gaps. Editing a shared design affects every host that lists it. For an independent variant, copy the file to a new key and change just one list.
+Open `biomes/carving/moss/pillar-forest.json` in the Overworld workspace. Follow its `shapes/moss/pillar-forest` key to `caves/shapes/moss/pillar-forest.json`. Increase `cavern.pillars.spacing` to 32 and save. Generate fresh terrain in that biome to see the larger gaps. Editing a shared design affects every host that lists it. For an independent variant, copy the file to a new key and change just one list.
 
 The schema suggests keys in `caves` and accepts a number or a styled range for pillar thickness. See [15 - Caves and Carving](/iris/15-caves-carving).
 

@@ -2,7 +2,7 @@
 title: "Structures Overview"
 description: "Iris documentation: Structures Overview"
 published: true
-date: 2026-12-23T06:00:00.000Z
+date: 2026-12-24T16:42:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -50,7 +50,7 @@ An Iris structure is a file in `structures/`. It sets either `layout` or `startP
 
 ### Generated structures
 
-A `layout` describes a town, a walled compound, a site of arranged objects or a dungeon. Iris finds level ground, lays roads and walls, and places your buildings on plots. For a dungeon it digs rooms and corridors into the rock. The buildings are saved objects or [recipes](/iris/17c-procedural-buildings), so nothing has to be built in the world first. The built-in Overworld uses them for all its towns, castles and dungeons, listed in [46 - Overworld Structures](/iris/46-overworld-structures).
+A `layout` describes a town, a walled compound, a site of arranged objects or a dungeon. Iris finds level ground, lays roads and walls, and places your buildings on plots. For a dungeon it digs rooms and corridors into the rock. The buildings are saved objects or [recipes](/iris/17c-procedural-buildings), so nothing has to be built in the world first. The built-in Overworld and Underworld use them for all their towns, castles and dungeons, listed in [46 - Built-In Pack Structures](/iris/46-overworld-structures).
 
 ```json
 {

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Temperate Birch Denmyre"
 description: "Iris biome atlas entry for temperate/birch-denmyre in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,13 +44,13 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:forest`; native-structure derivative `minecraft:birch_forest`; no custom or scatter identities.
 - **Surface:** 1 block(s): `minecraft:grass_block`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 4 object placement rule(s) drawing from 19 object key(s), including `clutter/bincluster1`, `clutter/camp1`, `trees/acacia/denmyre1`, `trees/acacia/denmyre2`, `trees/acacia/denmyre3`, `trees/acacia/denmyre4`, `trees/acacia/denmyre5`, and 12 more. 6 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:cornflower`, `minecraft:short_grass`, `minecraft:stone_button`, `minecraft:tall_grass`.
+- **Content:** 4 object placement rule(s) drawing from 19 object key(s), including `clutter/bincluster1`, `clutter/camp1`, `trees/acacia/denmyre1`, `trees/acacia/denmyre2`, `trees/acacia/denmyre3`, `trees/acacia/denmyre4`, `trees/acacia/denmyre5`, and 12 more. 6 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:cornflower`, `minecraft:short_grass`, `minecraft:stone_button`, `minecraft:tall_grass`, `minecraft:wildflowers`, `minecraft:bush`, and 1 more.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_birch_denmyre_1b268652`.
 - **Surface:** 1 block(s): `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 4 object placement rule(s) drawing from 19 object key(s), including `underworld/wastes/clutter/bincluster1`, `underworld/wastes/clutter/camp1`, `underworld/wastes/trees/acacia/denmyre1`, `underworld/wastes/trees/acacia/denmyre2`, `underworld/wastes/trees/acacia/denmyre3`, `underworld/wastes/trees/acacia/denmyre4`, `underworld/wastes/trees/acacia/denmyre5`, and 12 more. 7 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:polished_blackstone_button`.
+- **Content:** 4 object placement rule(s) drawing from 19 object key(s), including `underworld/wastes/clutter/bincluster1`, `underworld/wastes/clutter/camp1`, `underworld/wastes/trees/acacia/denmyre1`, `underworld/wastes/trees/acacia/denmyre2`, `underworld/wastes/trees/acacia/denmyre3`, `underworld/wastes/trees/acacia/denmyre4`, `underworld/wastes/trees/acacia/denmyre5`, and 12 more. 7 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:polished_blackstone_button`, `minecraft:air`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

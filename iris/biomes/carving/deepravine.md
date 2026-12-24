@@ -2,7 +2,7 @@
 title: "Deepened Ravine — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/deepravine"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -12,7 +12,7 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
-The `shapes/stone/rift` shape has 23 × 33 block chambers. Its columns are roughly 18–28 blocks apart and 5–9 blocks thick at the waist. Changes with height let the pillars lean or split.
+The `shapes/stone/rift` shape has 34 × 43 block chambers. Its columns are roughly 23–36 blocks apart and 6–12 blocks thick at the waist. Changes with height let the pillars lean or split.
 
 ## Named caves
 
@@ -22,14 +22,14 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
-| `deepravine` | `noise/shared/stone/ravine-chambers` / `noise/shared/ravines/drip-deep-y700` | `shapes/stone/rift` |
+| `deepravine` | `noise/shared/stone/ravine-chambers` | `shapes/stone/rift` |
 | `deepravine-child` | `noise/biomes/carving/deepravine-child` | `shapes/stone/side-faults` |
 
 Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/stone/rift` | 5 × 16–24 | 23 × 33 | Variable, spacing 18–28 |
+| `shapes/stone/rift` | 5 × 16–24 | 34 × 43 | Variable, spacing 23–36 |
 | `shapes/stone/side-faults` | 3 × 12–16 | — | — |
 
 On Bukkit, use `/iris goto cave shapes/stone/rift` to visit this shape. Add `teleport=false` to print coordinates.
@@ -40,7 +40,7 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `terralost` | `carving/deepravine` | 191 | 1366 |
+| `terralost` | `carving/deepravine` | 200 | 1300 |
 
 ## Terrain and generator
 
@@ -56,7 +56,7 @@ Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Prim
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`. Decorator blocks: `minecraft:soul_fire`, `minecraft:basalt`. Object set: `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/stoneclutt6`, `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, `underworld/soul/clutter/stoneclutt3`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, and 4 more. Custom registered biome id: `underworld_carving_deepravine_cd74f011`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`. Decorator blocks: `minecraft:weeping_vines`, `minecraft:basalt`. Object set: `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/stoneclutt6`, `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, `underworld/soul/clutter/stoneclutt3`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, and 4 more. Custom registered biome id: `underworld_carving_deepravine_cd74f011`.
 
 ## Child and floating variants
 

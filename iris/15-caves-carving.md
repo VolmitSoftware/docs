@@ -75,7 +75,7 @@ For fields that take a range, write a number for a fixed value or `{ "min": 4, "
 
 ## Inspect a design
 
-Open [Studio’s cave explorer](/iris/10-studio-vscode-schemas#inspect-underground-shapes). Compare a named shape with **Combined carving** at the same coordinates. For Moss Pillars, compare a vertical slice through a column with the combined view to see where other tunnels pass through the rock.
+Open [Studio’s cave explorer](/iris/10-studio-vscode-schemas#inspect-underground-shapes). Compare a named shape with **Combined carving** at the same coordinates. For `shapes/moss/pillar-forest`, compare a vertical slice through a column with the combined view to see where other tunnels pass through the rock.
 
 A named shape narrows near the edge of the biomes that use it. To carry a passage across a boundary, list the same shape key on both sides.
 
@@ -83,16 +83,16 @@ When several dimension entries share a Y range, the last matching enabled entry 
 
 ## Explore the built-in designs
 
-Use `/iris goto cave forest-of-ice` for a bounded clearing flanked by protected ice columns. Use `/iris goto cave shapes/frozen/ice-caves` for the noise-driven passages around this family. A named cave describes a recurring field, while an [authored gallery](/iris/15b-subterrain-features#design-a-gallery) coordinates several shapes within one room. The [carving atlas](/iris/biomes/carving#authored-room-selection) lists the feature IDs for both packs.
+Use `/iris goto cave forest-of-ice` for a bounded clearing flanked by protected ice columns. Use `/iris goto cave shapes/ice/galleries` for the noise-driven passages around this family. A named cave describes a recurring field, while an [authored gallery](/iris/15b-subterrain-features#design-a-gallery) coordinates several shapes within one room. The [carving atlas](/iris/biomes/carving#authored-room-selection) lists the feature IDs for both packs.
 
-On Bukkit, run `/iris goto cave shapes/frozen/ice-caves` to visit vaulted rooms. Compare `/iris goto cave shapes/frozen/ice-caves-hollows` for low shelves. Use `/iris goto cave ice-caves` for the biome regardless of which design made the opening.
+On Bukkit, run `/iris goto cave shapes/ice/hall` to visit vaulted rooms. Compare `/iris goto cave shapes/ice/needle-thicket` for low rooms with close pillars. Use `/iris goto cave ice` for the biome regardless of which design made the opening.
 
 | Open under `caves/shapes/` | What to look for |
 |---|---|
 | `passages/crossings.json` | Dimension tunnels with variable width and a noise mask for coverage. The Temperate region adds `passages/foothills`. |
-| `lush/moss-pillars.json` | Tunnels through high rooms with flared pillars. Overworld uses water pockets. Underworld uses lava pockets. |
+| `moss/pillar-forest.json` | High rooms with pillars of five different forms, 5 to 13 blocks thick. Overworld uses water pockets. Underworld uses lava pockets. |
 | `stone/dripstone-cathedral.json` | Tall rooms with broken columns. Compare with the continuous pillars in `fungal/cap-halls`. |
-| `frozen/ice-caves.json` | Narrow, tall passages join vaults with closely spaced, flared columns. The Hollows child has lower passages and pillars that vary with height. |
+| `ice/hall.json` | Vaults up to 90 blocks high with pillars 8 to 20 blocks thick. The narrow passages of `ice/galleries` join them. |
 | `frozen/blue-ice.json` | The Ice Spikes surface biome puts ice chambers below it. The chamber names its underground biome explicitly. |
 | `volcanic/magma-tubes.json` | Low passages with lava up to world Y −144. |
 | `deep/echo-halls.json` | The deep dark family replaces inherited shapes above Y −250 with a rolling ceiling near Y −175. |
@@ -100,7 +100,7 @@ On Bukkit, run `/iris goto cave shapes/frozen/ice-caves` to visit vaulted rooms.
 The [biome atlas](/iris/44-biome-catalog) lists each family’s noise and shape keys. Use an Iris world for the full shape set. [Vanilla export](/iris/49-datapack-export) supports noise profiles and stops when a referenced tunnel or cavern requires Iris.
 
 
-The built-in packs include [Sulfur Galleries and Hollows](/iris/biomes/carving/sulfur), a 26.2 cave family based on the dripstone profiles, with sulfur spikes, banded mineral formations and contained pools. The paired Underworld uses the same shapes with lava and Nether ecology.
+The built-in packs include [Sulfur Galleries](/iris/biomes/carving/sulfur), a 26.2 cave family with spring terraces, bubbling pools, chimneys, spikes and cinnabar veins. The paired Underworld uses the same shapes with lava and Nether ecology.
 
 ## Authored rooms and passages
 

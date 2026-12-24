@@ -2,7 +2,7 @@
 title: "Mountain Biomes"
 description: "Navigation for the built-in mountain biomes across Overworld and Underworld"
 published: true
-date: 2026-10-24T00:00:00.000Z
+date: 2026-12-24T16:43:00.000Z
 tags: "iris, biomes, overworld, underworld, mountain"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -24,8 +24,6 @@ This family has **5 child-only reachable variants**. Those variants are document
 | [Mountain](/iris/biomes/mountain/mountain) | `mountain/mountain` | Land | Forests, Tundra |
 | [Pale Oak Highlands](/iris/biomes/mountain/pale-oak-highlands) | `mountain/pale-oak-highlands` | Land | Tundra |
 | [Plains](/iris/biomes/mountain/plains) | `mountain/plains` | Land | Forests, Temperate, Tundra |
-
-`mountain/shore/beach` is not selected by either pack. Its material treatment remains listed in [Shorelines](/iris/biomes/shorelines).
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 

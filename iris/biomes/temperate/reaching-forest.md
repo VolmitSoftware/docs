@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Magic Forest"
 description: "Iris biome atlas entry for temperate/reaching-forest in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,7 +44,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:windswept_hills`; native-structure derivative `minecraft:old_growth_spruce_taiga`; custom identities `tunmagforest`; underground scatter `minecraft:old_growth_pine_taiga`, `minecraft:windswept_hills`.
 - **Surface:** 3-5 block(s) at slope >= 6.9: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 3-5 block(s) at slope >= 5.3: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block(s): `minecraft:grass_block`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 3 object placement rule(s) drawing from 21 object key(s), including `clutter/gravelsplotch1`, `clutter/gravelsplotch2`, `clutter/gravelsplotch3`, `clutter/gravelsplotch4`, `trees/mixed/dotree1`, `trees/mixed/dotree2`, `trees/mixed/dotree3`, and 14 more. 4 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:blue_orchid`, `minecraft:poppy`, `minecraft:sweet_berry_bush`, `minecraft:short_grass`.
+- **Content:** 3 object placement rule(s) drawing from 21 object key(s), including `clutter/gravelsplotch1`, `clutter/gravelsplotch2`, `clutter/gravelsplotch3`, `clutter/gravelsplotch4`, `trees/mixed/dotree1`, `trees/mixed/dotree2`, `trees/mixed/dotree3`, and 14 more. 4 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:blue_orchid`, `minecraft:poppy`, `minecraft:sweet_berry_bush`, `minecraft:short_grass`, `minecraft:bush`, `minecraft:air`.
 
 - **Tree materials:** The shared `trees/mixed/dotree1` through `trees/mixed/dotree10` objects use connected oak, spruce, and dark oak fences.
 
@@ -52,7 +52,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_reaching_forest_6d4bc948`.
 - **Surface:** 3-5 block(s) at slope >= 6.9: `minecraft:netherrack`, `minecraft:basalt`, `minecraft:gravel`; 3-5 block(s) at slope >= 5.3: `minecraft:netherrack`, `minecraft:gravel`; 1 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 3 object placement rule(s) drawing from 21 object key(s), including `underworld/wastes/clutter/gravelsplotch1`, `underworld/wastes/clutter/gravelsplotch2`, `underworld/wastes/clutter/gravelsplotch3`, `underworld/wastes/clutter/gravelsplotch4`, `underworld/wastes/trees/mixed/dotree1`, `underworld/wastes/trees/mixed/dotree2`, `underworld/wastes/trees/mixed/dotree3`, and 14 more. 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:fire`, `minecraft:nether_sprouts`.
+- **Content:** 3 object placement rule(s) drawing from 21 object key(s), including `underworld/wastes/clutter/gravelsplotch1`, `underworld/wastes/clutter/gravelsplotch2`, `underworld/wastes/clutter/gravelsplotch3`, `underworld/wastes/clutter/gravelsplotch4`, `underworld/wastes/trees/mixed/dotree1`, `underworld/wastes/trees/mixed/dotree2`, `underworld/wastes/trees/mixed/dotree3`, and 14 more. 5 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:fire`, `minecraft:nether_sprouts`, `minecraft:air`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 - **Tree materials:** The paired Nether `dotree1` through `dotree10` objects use `minecraft:crimson_fence` and `minecraft:warped_fence` at matching positions. Their connections match Overworld.

@@ -10,7 +10,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 A structure file says how a building or a village is put together, from a start pool of pieces or from the rules of a layout. Biomes, regions and the dimension place it.
 
-Studio edits it in [Jigsaw replay](/iris/studio/63-jigsaw) and [Jigsaw connections](/iris/studio/63-jigsaw). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Structures overview](/iris/18-structures-overview).
+Studio edits it in [Procedural](/iris/studio/56-procedural), [Jigsaw replay](/iris/studio/63-jigsaw) and [Jigsaw connections](/iris/studio/63-jigsaw). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Structures overview](/iris/18-structures-overview).
 
 ## Example {#example}
 

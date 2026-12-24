@@ -2,7 +2,7 @@
 title: "Deep Cold Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for vanilla/deep_cold_ocean"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -31,7 +31,7 @@ Derivative `minecraft:deep_cold_ocean`; vanilla derivative `minecraft:deep_cold_
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`. Decorator blocks: `minecraft:lava`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_vanilla_deep_cold_ocean_5df0adf7`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`. Decorator blocks: `minecraft:lava`, `minecraft:air`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_vanilla_deep_cold_ocean_5df0adf7`.
 
 ## Child and floating variants
 

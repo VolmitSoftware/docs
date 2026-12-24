@@ -2,7 +2,7 @@
 title: "Rich oceans — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for ocean/rich-oceans"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -31,7 +31,7 @@ Derivative `minecraft:deep_ocean`; vanilla derivative `minecraft:deep_ocean`. Pr
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`. Decorator blocks: `minecraft:lava`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_ocean_rich_oceans_e95547ba`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`. Decorator blocks: `minecraft:lava`, `minecraft:air`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_ocean_rich_oceans_e95547ba`.
 
 ## Child and floating variants
 

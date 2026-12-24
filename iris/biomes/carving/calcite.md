@@ -2,7 +2,7 @@
 title: "Calcite Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/calcite"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -20,15 +20,15 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
-| `calcite` | `noise/shared/crystal/geode-caverns` / `noise/shared/caverns/crystal-billow-y620` | `shapes/crystal/marble-shelves` |
+| `calcite` | `noise/shared/crystal/geode-caverns` | `shapes/crystal/marble-shelves` |
 | `calcite-child` | `noise/biomes/carving/calcite-child` | `shapes/crystal/chalk-flutes` |
 
 Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/crystal/marble-shelves` | 8–10 × 4 | 41 × 11 | Continuous, spacing 23 |
-| `shapes/crystal/chalk-flutes` | 3 × 8–10 | 17 × 15 | — |
+| `shapes/crystal/marble-shelves` | 8–10 × 4 | 62 × 14 | Continuous, spacing 30 |
+| `shapes/crystal/chalk-flutes` | 3 × 8–10 | 26 × 20 | — |
 
 On Bukkit, use `/iris goto cave shapes/crystal/marble-shelves` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -38,8 +38,9 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `terralost` | `carving/calcite` | 191 | 1366 |
-| `tundra` | `carving/calcite` | 971 | 3686 |
+| `frozen` | `carving/calcite` | 250 | 1550 |
+| `terralost` | `carving/calcite` | 250 | 1300 |
+| `tundra` | `carving/calcite` | 600 | 1900 |
 
 ## Terrain and generator
 
@@ -51,11 +52,11 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:calcite`, `minecraft:diorite`, `minecraft:tuff`. Decorator blocks: `minecraft:andesite`, `minecraft:calcite`. Object set: `clutter/amethyst-cluster1`, `clutter/amethyst-cluster2`, `clutter/amethyst-cluster3`, `clutter/amethyst-cluster4`, `clutter/amethyst-cluster5`, `clutter/rock1`, `clutter/rock2`, `clutter/rock3`, and 5 more.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:calcite`, `minecraft:diorite`, `minecraft:tuff`. Decorator blocks: `minecraft:calcite`. Object set: `clutter/amethyst-cluster1`, `clutter/amethyst-cluster2`, `clutter/amethyst-cluster3`, `clutter/amethyst-cluster4`, `clutter/amethyst-cluster5`, `clutter/rock1`, `clutter/rock2`, `clutter/rock3`, and 4 more.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:quartz_block`. Decorator blocks: `minecraft:basalt`. Object set: `underworld/soul/clutter/amethyst-cluster1`, `underworld/soul/clutter/amethyst-cluster2`, `underworld/soul/clutter/amethyst-cluster3`, `underworld/soul/clutter/amethyst-cluster4`, `underworld/soul/clutter/amethyst-cluster5`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, `underworld/soul/clutter/rock3`, and 5 more. Custom registered biome id: `underworld_carving_calcite_aee5eee4`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:quartz_block`. Decorator blocks: `minecraft:basalt`. Object set: `underworld/soul/clutter/amethyst-cluster1`, `underworld/soul/clutter/amethyst-cluster2`, `underworld/soul/clutter/amethyst-cluster3`, `underworld/soul/clutter/amethyst-cluster4`, `underworld/soul/clutter/amethyst-cluster5`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, `underworld/soul/clutter/rock3`, and 4 more. Custom registered biome id: `underworld_carving_calcite_aee5eee4`.
 
 ## Child and floating variants
 

@@ -2,7 +2,7 @@
 title: "M cave — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/mountain-caves"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -20,15 +20,15 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
-| `mountain-caves` | `noise/shared/stone/ravine-chambers` / `noise/shared/ravines/drip-deep-y700` | `shapes/stone/high-passes` |
-| `mountain-caves-child` | `noise/shared/stone/warped-ravine-chambers` / `noise/shared/ravines/drip-high-warp-y700` | `shapes/stone/wind-shafts` |
+| `mountain-caves` | `noise/shared/stone/ravine-chambers` | `shapes/stone/high-passes` |
+| `mountain-caves-child` | `noise/shared/stone/warped-ravine-chambers` | `shapes/stone/wind-shafts` |
 
 Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/stone/high-passes` | 7–9 × 7 | 36 × 20 | — |
-| `shapes/stone/wind-shafts` | 4 × 8–12 | 18 × 30 | Variable, spacing 12 |
+| `shapes/stone/high-passes` | 7–9 × 7 | 54 × 26 | — |
+| `shapes/stone/wind-shafts` | 4 × 8–12 | 27 × 39 | Variable, spacing 16 |
 
 On Bukkit, use `/iris goto cave shapes/stone/high-passes` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -38,7 +38,7 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `forests` | `carving/mountain-caves` | 169 | 822 |
+| `forests` | `carving/mountain-caves` | 200 | 1000 |
 
 ## Terrain and generator
 

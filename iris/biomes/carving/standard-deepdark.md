@@ -2,7 +2,7 @@
 title: "Global Deep-Dark Band"
 description: "Paired atlas entry for the dimension-level standard-deepdark carving biome"
 published: true
-date: 2026-12-21T04:15:19.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -33,12 +33,12 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/deep/echo-halls` | 5–7 × 5 | 46 × 22 | Continuous, thickness 7, spacing 24 |
-| `shapes/deep/city-basin` | 7–9 × 5 | 55 × 16 | Continuous, thickness 6, spacing 31 |
-| `shapes/deep/sunken-aisles` | 5 × 8–10 | 29 × 14 | Continuous, thickness 4, spacing 13 |
-| `shapes/deep/sculk-wells` | 4 × 9–13 | 22 × 32 | Variable, thickness 4, spacing 13 |
+| `shapes/deep/echo-halls` | 5–7 × 5 | 74 × 26 | Continuous, thickness 9, spacing 29 |
+| `shapes/deep/city-basin` | 7–9 × 5 | 82 × 21 | Continuous, thickness 8, spacing 40 |
+| `shapes/deep/sunken-aisles` | 5 × 8–10 | 44 × 18 | Continuous, thickness 5, spacing 17 |
+| `shapes/deep/sculk-wells` | 4 × 9–13 | 33 × 42 | Variable, thickness 5, spacing 17 |
 | `shapes/deep/blind-turns` | 3–5 × 5 | — | — |
-| `shapes/deep/whisper-slots` | 3 × 5–7 | 19 × 12 | — |
+| `shapes/deep/whisper-slots` | 3 × 5–7 | 28 × 16 | — |
 
 On Bukkit, use `/iris goto cave shapes/deep/echo-halls` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -63,11 +63,11 @@ The last matching dimension root selects the carving band. Its `children` refer 
 
 ## Overworld treatment
 
-Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Primary cave palette: `minecraft:sculk`, `minecraft:deepslate`. Decorator blocks: `minecraft:sculk_sensor`, `minecraft:sculk_catalyst`, `minecraft:sculk_shrieker`. Object set: `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, `clutter/stoneclutt7`, `clutter/rock1`, and 10 more.
+Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Primary cave palette: `minecraft:sculk`, `minecraft:deepslate`. Decorator blocks: `minecraft:sculk_sensor`, `minecraft:sculk_catalyst`, `minecraft:sculk_shrieker`. Object set: `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, `clutter/stoneclutt7`, `clutter/rock1`, and 9 more.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:warped_wart_block`, `minecraft:basalt`. Decorator blocks: `minecraft:soul_sand`, `minecraft:soul_soil`, `minecraft:crying_obsidian`. Object set: `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, `underworld/soul/clutter/stoneclutt3`, `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/stoneclutt6`, `underworld/soul/clutter/stoneclutt7`, `underworld/soul/clutter/rock1`, and 10 more. Custom registered biome id: `underworld_carving_standard_deepdark_20f9224a`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:warped_wart_block`, `minecraft:basalt`. Decorator blocks: `minecraft:soul_sand`, `minecraft:soul_soil`, `minecraft:crying_obsidian`. Object set: `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, `underworld/soul/clutter/stoneclutt3`, `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/stoneclutt6`, `underworld/soul/clutter/stoneclutt7`, `underworld/soul/clutter/rock1`, and 9 more. Custom registered biome id: `underworld_carving_standard_deepdark_20f9224a`.
 
 ## Child and floating variants
 

@@ -227,20 +227,20 @@ Both hash commands use `center-x` and `center-z` in chunk coordinates. `gen-hash
 | `poi` | **Bukkit:** `<type> [teleport=true]`. **Modded:** `<type>` | Find a supported point of interest |
 | `unregistered` | — | Print structures excluded from goto completion, and the rejection reasons, to console |
 
-`find structure` takes you to the nearest match. For structures placed by the pack it looks within 1,024 chunks of you and answers after two minutes at the latest, with the nearest one found by then or with a message that it found none. For the others it uses Minecraft's own search. The structures of the built-in Overworld are listed in [46 - Overworld Structures](/iris/46-overworld-structures).
+`find structure` takes you to the nearest match. For structures placed by the pack it looks within 1,024 chunks of you and answers after two minutes at the latest, with the nearest one found by then or with a message that it found none. For the others it uses Minecraft's own search. The structures of the built-in Overworld are listed in [46 - Built-In Pack Structures](/iris/46-overworld-structures).
 
 `find river` searches 7,168 blocks around the player, merging the water recorded in generated chunks with the water planned for ungenerated terrain for every type but `cave_pool`, which is found in generated chunks only. Each player has one search at a time, and a new one replaces the running one. A search stops after 30 seconds and reports the nearest water found by then without teleporting. A type the dimension cannot form is answered at once with the setting that turns it off ([36c - Water Inspection](/iris/36c-river-inspection)). An unknown type is rejected with the accepted keys, and a planning failure is reported as an error rather than "not found". On Bukkit, a water teleport stays tied to the world where the search started; changing worlds cancels it. Destination chunks load asynchronously, and the success message appears only after the teleport succeeds. A rejected or failed teleport reports failure.
 
 ---
 
-On Bukkit, use `/iris goto biome ice-spikes` for the surface and `/iris goto cave ice-caves` underground. Press Tab after `cave` for the active pack’s names. A short name can match a biome and a feature. Iris searches those sources together and uses the first usable result. A named shape or noise profile with the same name is available by its full path or with `type=design`.
+On Bukkit, use `/iris goto biome ice-spikes` for the surface and `/iris goto cave ice` underground. Press Tab after `cave` for the active pack’s names. A short name can match a biome and a feature. Iris searches those sources together and uses the first usable result. A named shape or noise profile with the same name is available by its full path or with `type=design`.
 
 | Command | Search |
 |---|---|
 | `/iris goto cave sulfur` | Sulfur caves and authored chambers using that biome |
-| `/iris goto cave ice-caves-hollows type=biome` | The cave environment identified by the biome key |
+| `/iris goto cave frozen-lake type=biome` | The cave environment identified by the biome key |
 | `/iris goto cave stone-river type=feature` | A particular feature ID. A family such as `gallery` also works |
-| `/iris goto cave ice-caves type=design` | The named design. Use a full path such as `shapes/frozen/ice-caves` if the short name is ambiguous |
+| `/iris goto cave ice-forest type=design` | The named design. Use a full path such as `shapes/ice/galleries` if the short name is ambiguous |
 | `/iris goto cave forest-of-ice radius=8192 teleport=false` | Print coordinates within the requested search range |
 
 Radius accepts 0 to 32768 blocks. Feature searches measure distance to the room anchor in three dimensions. Biome and design searches use horizontal distance. Design searches sample the active pack and can skip closer caves. Feature searches honor retained room definitions. A teleport checks for two air blocks above a safe floor and can load the destination chunk. Starting another cave search replaces your previous search. See [Authored Subterrain Features](/iris/15b-subterrain-features).

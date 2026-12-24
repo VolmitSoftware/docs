@@ -2,7 +2,7 @@
 title: "Tundra Lake — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for tundra/sea/lake"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -31,7 +31,7 @@ Derivative `minecraft:stony_peaks`; vanilla derivative `minecraft:windswept_hill
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:basalt`, `minecraft:blackstone`. Decorator blocks: `minecraft:fire`, `minecraft:nether_sprouts`, `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`. Object set: `underworld/basalt/clutter/bincluster1`, `underworld/basalt/trees/acacia/denmyre1`, `underworld/basalt/trees/acacia/denmyre2`, `underworld/basalt/trees/acacia/denmyre3`, `underworld/basalt/trees/acacia/denmyre4`, `underworld/basalt/trees/acacia/denmyre5`, `underworld/basalt/trees/acacia/denmyre6`, `underworld/basalt/trees/acacia/denmyre7`, and 10 more. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_tundra_sea_lake_70d52fcc`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:basalt`, `minecraft:blackstone`. Decorator blocks: `minecraft:fire`, `minecraft:nether_sprouts`, `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:air`. Object set: `underworld/basalt/clutter/bincluster1`, `underworld/basalt/trees/acacia/denmyre1`, `underworld/basalt/trees/acacia/denmyre2`, `underworld/basalt/trees/acacia/denmyre3`, `underworld/basalt/trees/acacia/denmyre4`, `underworld/basalt/trees/acacia/denmyre5`, `underworld/basalt/trees/acacia/denmyre6`, `underworld/basalt/trees/acacia/denmyre7`, and 10 more. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_tundra_sea_lake_70d52fcc`.
 
 ## Child and floating variants
 

@@ -184,7 +184,7 @@ Used by [Defensive wall: Gates](#layoutwall-gates).
 
 ## Moat {#wallmoat}
 
-A ditch all around a wall, with its water at one level. Where the land is too uneven for that there is none.
+A ditch all around a wall, with its fluid at one level. Where the land is too uneven for that there is none.
 
 Used by [Defensive wall: Moat](#layoutwall-moat).
 
@@ -192,7 +192,9 @@ Used by [Defensive wall: Moat](#layoutwall-moat).
 |---|---|---|---|
 | **Width**<br>`width`{#wallmoat-width} | How wide it is, in blocks. | Whole number, 2 to 16 | `5` |
 | **Depth**<br>`depth`{#wallmoat-depth} | How deep it is, in blocks. | Whole number, 1 to 12 | `4` |
-| **Water**<br>`water`{#wallmoat-water} | If true it holds water. If false it is dry. | `true` or `false` | `true` |
+| **Wet**<br>`wet`{#wallmoat-wet} | If true a fluid stands in it. If false it is dry. | `true` or `false` | `true` |
+| **Fluid**<br>`fluid`{#wallmoat-fluid} | What stands in it. Unset takes water. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Bed**<br>`bed`{#wallmoat-bed} | The ground under the fluid. Unset takes gravel, coarse dirt and clay. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
 | **Bridge**<br>`bridge`{#wallmoat-bridge} | What the bridges to the gates are made of. Unset takes spruce planks. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
 
 ## Compound {#compoundlayout}

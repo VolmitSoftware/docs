@@ -74,6 +74,7 @@ Explained on [The workspace](/iris/studio/40-workspace).
 | **Dark** | Light text on a dark screen. |
 | **Dismiss** | Closes the message. |
 | **Dock …** | Brings a view from its own window back into the main window. |
+| **Edit in Pack** | Opens the shown file in **Pack** on its **Design** tab. You change it there. |
 | **End preview link** | Ends the link between the browser and the desktop app. |
 | **Export dimension** | Opens the page with all ways to save the pack. |
 | **History** | Opens the list of versions of the project. |
@@ -117,14 +118,17 @@ Explained on [The workspace](/iris/studio/40-workspace).
 | **Collapse folders** | Closes all folders of the list. |
 | **Copy current settings** | Fills the file with the settings that you had open. |
 | **Create …** | Makes the file and opens it. |
+| **Create structure** | Writes the structure and the recipes of its buildings into the pack and opens it. |
 | **Delete** | Asks before the file is taken out of the pack, and shows what still uses it. |
 | **Delete resource** | Takes the file out of the pack. **Undo** brings it back. |
 | **Duplicate** | Makes a copy of the file under another name. |
 | **Import .iob** | Asks for an object file (`.iob`) on your computer and copies it into the pack. |
 | **Import PNG** | Asks for a PNG on your computer and copies it into the pack. |
+| **Layout templates** | A window that makes a structure from a ready one: a stone circle, a hamlet, a border fort or a crypt. |
 | **My templates** | Shows the parts that you have kept as templates. |
 | **New key** | The new name of the file, without its ending. |
 | **New resource** | Opens the window that adds a file to the pack. You choose its kind and its name. |
+| **New template** | Starts a procedural object or a structure from a ready one, such as a cottage, a hamlet or a crypt. |
 | **Rename** | Gives the file this name and changes it in every file that uses it. |
 | **Required fields only** | Fills in what the file must have and nothing else. |
 | **Resource key** | The name of the file, without its ending. A `/` puts it in a folder. |
@@ -1404,6 +1408,7 @@ Explained on [Jigsaw](/iris/studio/63-jigsaw).
 | **Next rejection** | Jumps to the next step where a piece did not fit. The reason is below the picture. |
 | **Next seed** | Adds one to the assembly seed, which gives another layout of the same structure. |
 | **Open …** | Opens that object of the layout in its own editor. |
+| **Pair desktop preview** | Links the browser with the desktop app on this computer. A layout needs it, because only Iris can build one. |
 | **Place …** | Picks the dimension, region or biome where the structure generates. |
 | **Place below ground** | Also places the structure underground in the dimension of the pack. When it is off, add a placement under **Placement**. |
 | **Place on the surface** | Also places the structure on the ground of the dimension of the pack. When it is off, add a placement under **Placement**. |

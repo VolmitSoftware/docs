@@ -83,7 +83,7 @@ Dimensions can name biomes directly through `focus`, `carving`, `subterrainFeatu
 | `ENCLOSURE` | Same as `SUPERFLAT` | Does not add a Nether-style floor or ceiling; use `OVERWORLD` with `upperDimension` for ceiling terrain |
 | `ISLANDS` | Same as `SUPERFLAT` | For floating islands, use biome `floatingChildBiomes` in `OVERWORLD` mode |
 
-An omitted `mode` runs `OVERWORLD`; the bundled overworld pack omits it. `mode` is a snippet type (`dimension-mode`), so `"mode": "snippet/dimension-mode/overworld"` is also valid.
+An omitted `mode` runs `OVERWORLD`; the bundled overworld pack writes it out. `mode` is a snippet type (`dimension-mode`), so `"mode": "snippet/dimension-mode/overworld"` is also valid.
 
 ## Vertical layout: height, sea level, bedrock
 
@@ -665,7 +665,7 @@ Path: `packs/overworld/dimensions/overworld.json` under the platform data direct
 
 | Field | Overworld value | Why it is interesting |
 |-------|-----------------|-----------------------|
-| `name` / `version` | `"Overworld"` / `4000` | Large version stamp so pack generations are distinguishable |
+| `name` / `version` | `"Overworld"` / `4023` | Large version stamp so pack generations are distinguishable |
 | `environment` | `"NORMAL"` | Overworld base template |
 | `dimensionHeight` | `{ "min": -256, "max": 512 }` | 768 blocks tall, both bounds multiples of 16 |
 | `logicalHeight` | `512` | Below the 768 total, so it is a legal contract |
@@ -674,11 +674,11 @@ Path: `packs/overworld/dimensions/overworld.json` under the platform data direct
 | `regionZoom` | `16.15` | Continent-sized climate regions |
 | `dimensionAngleDeg` | `69` | Off-axis rotation to break up straight borders |
 | `regions` | `frozen`, `hot`, `terralost`, `mushroom`, `forests`, `tundra`, `magnetics`, `temperate`, `estranged`, `tropical`, `swamp`, `prismatics` | Twelve climate regions |
-| `mode` | omitted | Runs `OVERWORLD` by default |
+| `mode` | `{ "type": "OVERWORLD" }` | Runs every generation feature |
 | `preventLeafDecay` | `true` | Custom trees keep their canopies |
 | `caves` | `noise/dimension`, `shapes/passages/crossings` | Default noise and connecting passages |
 | `carving` | one deep-dark band, floor −250, ceiling −175 with up to 26 blocks of variation | Depth-banded cave biome |
-| `ores` / `deposits` / `depositVariants` | 11 / 23 / 0 | Bedrock and stone bands plus Minecraft 26.2 ore shapes. Height providers and biome exceptions are normalized from the vanilla 384-block span into this dimension 768-block span. The 19 subterranean ore passes retain 70% of their configured attempts, while exterior terrain-surface ore may replace exact stone only. Cave walls retain their normal host rules. Host-aware automatic deepslate conversion still applies |
+| `ores` / `deposits` / `depositVariants` | 11 / 33 / 0 | Bedrock and stone bands plus Minecraft 26.2 ore shapes. Height providers and biome exceptions are normalized from the vanilla 384-block span into this dimension 768-block span. The 29 subterranean ore passes retain 70% of their configured attempts, while exterior terrain-surface ore may replace exact stone only. Cave walls retain their normal host rules. Host-aware automatic deepslate conversion still applies |
 | `importedStructures` | adjustments for stronghold, trial chambers, mineshaft, village | Native structures re-fitted to Iris terrain |
 | `structures` | ancient city with `nativeSuppression: REPLACE_SOURCE` | Vanilla placement replaced by an Iris-anchored one |
 

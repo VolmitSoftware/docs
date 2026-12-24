@@ -2,7 +2,7 @@
 title: "Overworld"
 description: "Dimension-wide context for the Iris Overworld biome atlas"
 published: true
-date: 2026-12-23T06:00:00.000Z
+date: 2026-12-24T16:43:00.000Z
 tags: "iris, biomes, overworld"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -20,12 +20,12 @@ Overworld is the normal-environment half of the paired biome atlas. It supplies 
 | Upper dimension / roof | None |
 | Regions | Frozen, Hot, Terralost, Mushroom, Forests, Tundra, Magnetics, Temperate, Estranged, Tropical, Swamp, Prismatics |
 | Dimension carving | `carving/standard-deepdark` from Y `-250..-175` |
-| Dimension ores / deposits | 11 ore definitions and 23 deposit passes |
+| Dimension ores / deposits | 11 ore definitions and 33 deposit passes |
 | Dimension structures | One Ancient City placement with source replacement |
-| Region and biome structures | Towns, castles, ruins, sites and dungeons, see [46 - Overworld Structures](/iris/46-overworld-structures) |
+| Region and biome structures | Towns, castles, ruins, sites and dungeons, see [46 - Built-In Pack Structures](/iris/46-overworld-structures) |
 | External datapacks | None |
 
-All 19 subterranean ore passes retain 70% of their configured clump attempts. Across dimension, region, and Rough Plains biome deposits, ore on exterior terrain surfaces may replace only exact `minecraft:stone`; buried and cave-wall ore retains each pass's broader host rules. Individual surface biomes can override the exterior host list. Underworld ore configuration remains independent.
+All 29 subterranean ore passes retain 70% of their configured clump attempts. Across dimension, region, and Rough Plains biome deposits, ore on exterior terrain surfaces may replace only exact `minecraft:stone`; buried and cave-wall ore retains each pass's broader host rules. Individual surface biomes can override the exterior host list. Underworld ore configuration remains independent.
 
 Both packs disable standalone aquifers in dimension, region, and biome cave profiles. Cave pools on the cave floors, and the rivers, ponds and lakes above the caves, are water in Overworld and lava in Underworld. Deep lava retains its separate controls.
 
@@ -33,7 +33,7 @@ Both packs use `surfaceDetail: 0.5` on nonflat terrain generators to smooth smal
 
 ## 3D terrain
 
-The paired packs configure 197 active biome profiles and 23 explicit protected identities. Mountain and cliff profiles add shelves, undercuts, and fissures. Wetlands, water basins, and loose dunes keep their height-based terrain. Rivers, ponds and lakes come from hydrology, with the same settings in both packs and each dimension's own fluid. Both dimensions use `hydrology.density: 0.5` to retain half the eligible water-feature candidates without changing their configured sizes.
+The paired packs configure 201 active biome profiles and 23 explicit protected identities. Mountain and cliff profiles add shelves, undercuts, and fissures. Wetlands, water basins, and loose dunes keep their height-based terrain. Rivers, ponds and lakes come from hydrology, with the same settings in both packs and each dimension's own fluid. Both dimensions use `hydrology.density: 0.5` to retain half the eligible water-feature candidates without changing their configured sizes.
 
 Every reachable land root and ordinary child has an explicit setting. [Terrain shaping](/iris/biomes/terrain-shaping) lists the profile families and protected identities. The per-biome tables give exact amplitudes, feature scales, crack dimensions, and slope gates.
 

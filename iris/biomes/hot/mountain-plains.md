@@ -2,7 +2,7 @@
 title: "Biome Atlas — Hot Mountain Plains"
 description: "Iris biome atlas entry for hot/mountain-plains in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,13 +44,13 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; no custom or scatter identities.
 - **Surface:** 4-6 block(s): `minecraft:red_sand`; 2-23 block(s): `minecraft:red_sandstone`. Wall palette: `minecraft:gray_terracotta`.
-- **Content:** 2 decorator rule(s) using `minecraft:cactus`, `minecraft:cactus_flower`.
+- **Content:** 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:cactus`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_hot_mountain_plains_ea0bf679`.
 - **Surface:** 4-6 block(s): `minecraft:blackstone`; 2-23 block(s): `minecraft:smooth_basalt`. Wall palette: `minecraft:polished_blackstone`.
-- **Content:** 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:basalt`, `minecraft:crimson_fungus`.
+- **Content:** 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:basalt`, `minecraft:air`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

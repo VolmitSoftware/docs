@@ -2,7 +2,7 @@
 title: "Mushroom Tunnels — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/mushroom"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -33,8 +33,8 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/fungal/cap-halls` | 5–7 × 5 | 39 × 20 | Continuous, thickness 5, spacing 20 |
-| `shapes/fungal/gills` | 3 × 5–7 | 23 × 10 | Continuous, thickness 3, spacing 9 |
+| `shapes/fungal/cap-halls` | 5–7 × 5 | 64 × 22 | Continuous, thickness 6, spacing 26 |
+| `shapes/fungal/gills` | 3 × 5–7 | 34 × 13 | Continuous, thickness 4, spacing 12 |
 
 On Bukkit, use `/iris goto cave shapes/fungal/cap-halls` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -44,7 +44,7 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `mushroom` | `carving/mushroom` | 376 | 1366 |
+| `mushroom` | `carving/mushroom` | 450 | 1300 |
 
 ## Terrain and generator
 

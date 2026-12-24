@@ -21,7 +21,7 @@ The guides cover server operation and pack authoring. Pages `90`–`94` cover th
 | Shape terrain and lay out biomes | [11 - Dimensions](/iris/11-dimensions) → [12 - Regions](/iris/12-regions) → [13 - Biomes](/iris/13-biomes) → [14 - Generators & Noise](/iris/14-generators-noise) → [47 - Volumetric Terrain](/iris/47-volumetric-terrain) |
 | Drive generation from PNG data | [37 - Image Maps](/iris/37-image-maps) → [38 - Image Map Encodings](/iris/38-image-map-encodings) → [43 - Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates) |
 | Browse every active built-in biome | [44 - Biome Catalog](/iris/44-biome-catalog) |
-| Find the towns, castles and dungeons of the built-in Overworld | [46 - Overworld Structures](/iris/46-overworld-structures) |
+| Find the towns, castles and dungeons of the built-in packs | [46 - Built-In Pack Structures](/iris/46-overworld-structures) |
 | Add caves, surface detail, and vegetation | [15 - Caves & Carving](/iris/15-caves-carving) → [16 - Surfaces, Decorators & Deposits](/iris/16-surfaces-decorators-deposits) → [17 - Procedural Objects](/iris/17-procedural-objects) |
 | Place a building or structure | [18 - Structures Overview](/iris/18-structures-overview) → [19 - Objects](/iris/19-objects) → [20 - Object Placement](/iris/20-object-placement) → [21 - Jigsaw Structures](/iris/21-jigsaw-structures) → [21c - Generated Structures](/iris/21c-generated-structures) → [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
 | Control what vanilla still generates | [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) → [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) for structures |
@@ -83,7 +83,7 @@ Use `/iris`, `/ir`, or `/irs`. Most commands require `iris.all`; survival tree f
 | Object placement | Placing objects in biomes and regions | [20 - Object Placement](/iris/20-object-placement) |
 | Jigsaw | Iris multi-piece structures | [21 - Jigsaw Structures](/iris/21-jigsaw-structures) |
 | Generated structures | Towns, walled compounds, dungeons and other sites planned by Iris | [21c - Generated Structures](/iris/21c-generated-structures) |
-| Overworld structures | Every generated structure of the built-in Overworld and where it appears | [46 - Overworld Structures](/iris/46-overworld-structures) |
+| Built-in pack structures | Every generated structure of Overworld and Underworld and where it appears | [46 - Built-In Pack Structures](/iris/46-overworld-structures) |
 | Native structures | Vanilla / datapack structures on Iris | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
 | Vanilla passthrough | Enable, deny, or replace vanilla features, mobs, loot, saplings, and gameplay | [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
 | Mod worldgen | Worldgen catalog, mod ingest, borrowed dimension types, mod-dimension replacement | [48 - Mod Worldgen](/iris/48-mod-worldgen) |

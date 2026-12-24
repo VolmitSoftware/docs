@@ -2,7 +2,7 @@
 title: "Biome Atlas — Glacial"
 description: "Iris biome atlas entry for frozen/mountains/extreem-ice-spikes in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,13 +44,13 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:frozen_peaks`; native-structure derivative `minecraft:frozen_peaks`; no custom or scatter identities.
 - **Surface:** 1 block(s) at slope 0-2.6: `minecraft:blue_ice`, `minecraft:packed_ice`. Wall palette: `minecraft:blue_ice`, `minecraft:packed_ice`.
-- **Content:** No biome-local object, decorator, procedural, deposit, or effect rules.
+- **Content:** 2 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:icicle`, `minecraft:ice_crystal`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_frozen_mountains_extreem_ice_spikes_9d844e62`.
 - **Surface:** 1 block(s) at slope 0-2.6: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`.
-- **Content:** 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Content:** 3 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:air`, `minecraft:bone_block`, `minecraft:soul_fire`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

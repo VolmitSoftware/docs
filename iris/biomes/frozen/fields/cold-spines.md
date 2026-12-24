@@ -2,7 +2,7 @@
 title: "Biome Atlas — Cold Spines"
 description: "Iris biome atlas entry for frozen/fields/cold-spines in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,13 +44,13 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:snowy_plains`; native-structure derivative `minecraft:snowy_plains`; custom identities `winter_mountain_forest1`, `winter_mountain_forest2`, `winter_mountain_forest3`.
 - **Surface:** 1 block(s) at slope 0-3.3: `minecraft:snow_block`; 3 block(s) at slope 0-3: `minecraft:dirt`; 3 block(s) at slope 0-3: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:cyan_terracotta`.
-- **Content:** 4 object placement rule(s) drawing from 24 object key(s), including `clutter/sbush1`, `clutter/sbush2`, `clutter/sbush3`, `trees/spruce/lfrostgeneric1`, `trees/spruce/lfrostgeneric2`, `trees/spruce/lfrostgeneric3`, `trees/spruce/lfrostgeneric4`, and 17 more. 4 decorator rule(s) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, and 6 more.
+- **Content:** 4 object placement rule(s) drawing from 24 object key(s), including `clutter/sbush1`, `clutter/sbush2`, `clutter/sbush3`, `trees/spruce/lfrostgeneric1`, `trees/spruce/lfrostgeneric2`, `trees/spruce/lfrostgeneric3`, `trees/spruce/lfrostgeneric4`, and 17 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 5 more.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_frozen_fields_cold_spines_b4b44f68`.
 - **Surface:** 1 block(s) at slope 0-3.3: `minecraft:soul_soil`; 3 block(s) at slope 0-3: `minecraft:soul_soil`; 3 block(s) at slope 0-3: `minecraft:soul_soil`, `minecraft:basalt`. Wall palette: `minecraft:basalt`, `minecraft:soul_sand`, `minecraft:warped_nylium`.
-- **Content:** 4 object placement rule(s) drawing from 24 object key(s), including `underworld/soul/clutter/sbush1`, `underworld/soul/clutter/sbush2`, `underworld/soul/clutter/sbush3`, `underworld/soul/trees/spruce/lfrostgeneric1`, `underworld/soul/trees/spruce/lfrostgeneric2`, `underworld/soul/trees/spruce/lfrostgeneric3`, `underworld/soul/trees/spruce/lfrostgeneric4`, and 17 more. 5 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:soul_fire`.
+- **Content:** 4 object placement rule(s) drawing from 24 object key(s), including `underworld/soul/clutter/sbush1`, `underworld/soul/clutter/sbush2`, `underworld/soul/clutter/sbush3`, `underworld/soul/trees/spruce/lfrostgeneric1`, `underworld/soul/trees/spruce/lfrostgeneric2`, `underworld/soul/trees/spruce/lfrostgeneric3`, `underworld/soul/trees/spruce/lfrostgeneric4`, and 17 more. 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:soul_fire`, `minecraft:air`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

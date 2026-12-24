@@ -2,7 +2,7 @@
 title: "Frozen Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for frozen/sea/ocean"
 published: true
-date: 2026-12-20T21:00:00.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -16,8 +16,7 @@ Both packs use matching compact crooked spires, drift boulders, shard fans, fros
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Overworld** · `frozen/sea/ocean` uses `procedural/formations/frozen/glacial-crooked-spire-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-shard-fan-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-spiral-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-overhang-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-drift`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
-- **Underworld** · `frozen/sea/ocean` uses `procedural/formations/frozen/glacial-crooked-spire`, `procedural/formations/frozen/glacial-shard-fan`, `procedural/formations/frozen/glacial-spiral`, `procedural/formations/frozen/glacial-overhang`, `procedural/formations/frozen/glacial-drift`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
+- **Both packs** · `frozen/sea/ocean` uses `procedural/formations/ice/crooked-ice-spire`, `procedural/formations/ice/ice-shard-fan`, `procedural/formations/ice/ice-spiral`, `procedural/formations/ice/ice-overhang`, `procedural/formations/ice/snow-drift`, `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs`.
 
 ## Selection role and weight
 
@@ -36,7 +35,7 @@ The terrain generators use `surfaceDetail: 0.5` to smooth small surface variatio
 
 ## Overworld treatment
 
-The Overworld root adds `snippet/procedural-objects/frozen/magical-ice-spikes-surface`; Underworld pairs the same role with `snippet/procedural-objects/frozen/magical-blackstone-spikes-surface`.
+The Overworld root adds `snippet/procedural-objects/ice/ice-spires`; Underworld pairs the same role with `snippet/procedural-objects/ice/blackstone-spires`.
 
 Derivative `minecraft:frozen_ocean`; vanilla derivative `minecraft:frozen_ocean`. Primary sea palette: `minecraft:dirt`, `minecraft:gravel`, `minecraft:stone`, `minecraft:sand`, `minecraft:clay`, `minecraft:ice`, `minecraft:packed_ice`, `minecraft:blue_ice`.
 

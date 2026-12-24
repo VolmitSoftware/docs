@@ -2,7 +2,7 @@
 title: "Amethyst Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/amethyst"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -28,15 +28,15 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
-| `amethyst` | `noise/shared/crystal/geode-caverns` / `noise/shared/caverns/crystal-billow-y620` | `shapes/crystal/geode-galleries` |
+| `amethyst` | `noise/shared/crystal/geode-caverns` | `shapes/crystal/geode-galleries` |
 | `amethyst-child` | `noise/biomes/carving/amethyst-child` | `shapes/crystal/crystal-needles` |
 
 Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/crystal/geode-galleries` | 4 × 4 | 26 × 24 | — |
-| `shapes/crystal/crystal-needles` | 4 × 5 | 20 × 29 | Variable, thickness 2, spacing 11 |
+| `shapes/crystal/geode-galleries` | 4 × 4 | 34–56 × 24 | — |
+| `shapes/crystal/crystal-needles` | 4 × 5 | 30 × 38 | Variable, thickness 3, spacing 14 |
 
 On Bukkit, use `/iris goto cave shapes/crystal/geode-galleries` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -46,7 +46,7 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `terralost` | `carving/amethyst` | 376 | 1366 |
+| `terralost` | `carving/amethyst` | 350 | 1300 |
 
 ## Terrain and generator
 
@@ -58,11 +58,11 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:amethyst_block`, `minecraft:budding_amethyst`, `minecraft:deepslate`. Decorator blocks: `minecraft:amethyst_cluster`, `minecraft:small_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:large_amethyst_bud`. Object set: `clutter/amethyst-cluster1`, `clutter/amethyst-cluster2`, `clutter/amethyst-cluster3`, `clutter/amethyst-cluster4`, `clutter/amethyst-cluster5`, `clutter/rock1`, `clutter/rock2`, `clutter/rock3`, and 5 more.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:amethyst_block`, `minecraft:budding_amethyst`, `minecraft:deepslate`. Decorator blocks: `minecraft:amethyst_cluster`, `minecraft:small_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:large_amethyst_bud`. Object set: `clutter/amethyst-cluster1`, `clutter/amethyst-cluster2`, `clutter/amethyst-cluster3`, `clutter/amethyst-cluster4`, `clutter/amethyst-cluster5`, `clutter/rock1`, `clutter/rock2`, `clutter/rock3`, and 4 more.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone`. Object set: `underworld/soul/clutter/amethyst-cluster1`, `underworld/soul/clutter/amethyst-cluster2`, `underworld/soul/clutter/amethyst-cluster3`, `underworld/soul/clutter/amethyst-cluster4`, `underworld/soul/clutter/amethyst-cluster5`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, `underworld/soul/clutter/rock3`, and 5 more. Custom registered biome id: `underworld_carving_amethyst_c079f51d`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone`. Object set: `underworld/soul/clutter/amethyst-cluster1`, `underworld/soul/clutter/amethyst-cluster2`, `underworld/soul/clutter/amethyst-cluster3`, `underworld/soul/clutter/amethyst-cluster4`, `underworld/soul/clutter/amethyst-cluster5`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, `underworld/soul/clutter/rock3`, and 4 more. Custom registered biome id: `underworld_carving_amethyst_c079f51d`.
 
 ## Child and floating variants
 

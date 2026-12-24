@@ -2,7 +2,7 @@
 title: "Chalk Gardens — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/chalk-gardens"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -20,15 +20,15 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
-| `chalk-gardens` | `noise/shared/stone/veined-caverns` / `noise/shared/caverns/deep-perlin-y700` | `shapes/stone/terraced-gardens` |
+| `chalk-gardens` | `noise/shared/stone/veined-caverns` | `shapes/stone/terraced-gardens` |
 | `chalk-gardens-child` | `noise/biomes/carving/chalk-gardens-child` | `shapes/stone/chalk-courts` |
 
 Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/stone/terraced-gardens` | 6–8 × 4 | 38 × 14 | Continuous, spacing 18 |
-| `shapes/stone/chalk-courts` | 4 × 4–6 | 24 × 12 | Continuous, spacing 13 |
+| `shapes/stone/terraced-gardens` | 6–8 × 4 | 54 × 17 | Continuous, spacing 22 |
+| `shapes/stone/chalk-courts` | 4 × 4–6 | 36 × 16 | Continuous, spacing 17 |
 
 On Bukkit, use `/iris goto cave shapes/stone/terraced-gardens` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -36,7 +36,7 @@ On Bukkit, use `/iris goto cave shapes/stone/terraced-gardens` to visit this sha
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Both packs** · `carving/chalk-gardens` uses `procedural/formations/carving/travertine-weathered-banks`, `procedural/formations/carving/travertine-short-pendants`, `procedural/fungi/carving/travertine-bank-fungi`, `procedural/fungi/carving/travertine-small-fungi`, `procedural/crystals/carving/travertine-calcite-blossoms`.
+- **Both packs** · `carving/chalk-gardens` uses `procedural/formations/carving/travertine-banks`, `procedural/formations/carving/travertine-pendants`, `procedural/fungi/carving/bank-fungi`, `procedural/fungi/carving/small-bank-fungi`, `procedural/crystals/carving/calcite-blossoms`.
 
 ## Selection role and weight
 
@@ -44,9 +44,9 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `estranged` | `carving/chalk-gardens` | 525 | 3686 |
-| `temperate` | `carving/chalk-gardens` | 525 | 3686 |
-| `terralost` | `carving/chalk-gardens` | 376 | 1366 |
+| `estranged` | `carving/chalk-gardens` | 400 | 2750 |
+| `temperate` | `carving/chalk-gardens` | 400 | 2750 |
+| `terralost` | `carving/chalk-gardens` | 300 | 1300 |
 
 ## Terrain and generator
 
@@ -60,13 +60,13 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:calcite`, `minecraft:clay`, `minecraft:diorite`, `minecraft:deepslate`. Decorator blocks: `minecraft:small_dripleaf`, `minecraft:glow_lichen`. Object set: `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/amethyst-cluster4`, `clutter/amethyst-cluster1`, `clutter/amethyst-cluster2`, `clutter/amethyst-cluster3`, `clutter/amethyst-cluster5`.
 
-The root uses the [Travertine Gardens formation palette](/iris/biomes/carving/travertine-gardens): ceiling mineral curtains, moss-capped pinched columns, irregular bank arches and low rounded rocks. In ordinary noise caves, curtains use authored heights of 5–14 blocks, columns and arches 6–12, and rounded rocks 2–4. Authored rooms size the same forms to vault fractions `0.30`, `0.26`, `0.28` and `0.10` respectively. These formations add mineral silhouettes around the existing ground and object treatment.
+The root uses the [Travertine Gardens formations](/iris/biomes/carving/travertine-gardens#decoration-settings): calcite banks 2 to 5 blocks high, hanging calcite pendants, mushrooms and calcite clusters. They keep their size in ordinary noise caves and in authored rooms.
 
 ## Underworld treatment
 
 Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:soul_soil`, `minecraft:quartz_block`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:glowstone`. Object set: `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/amethyst-cluster4`, `underworld/soul/clutter/amethyst-cluster1`, `underworld/soul/clutter/amethyst-cluster2`, `underworld/soul/clutter/amethyst-cluster3`, `underworld/soul/clutter/amethyst-cluster5`. Custom registered biome id: `underworld_carving_chalk_gardens_d73335c3`.
 
-The corresponding root formations use quartz, basalt and soul soil, with warped-nylium caps. Their silhouette, chances, authored height ranges and vault fractions match the Overworld forms.
+The corresponding root formations use quartz and calcite, with warped nylium and warped fungi. Their chances and sizes match the Overworld forms.
 
 ## Child and floating variants
 

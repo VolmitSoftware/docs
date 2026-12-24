@@ -2,7 +2,7 @@
 title: "Course 8: Buildings and Structures"
 description: "Bring in a building of your own, put it at an exact spot and spread stone circles and dungeons over the land"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T19:10:00.000Z
 tags: "iris, iris-studio, course, structures, objects, jigsaw"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -148,7 +148,7 @@ A stone circle needs fairly level ground. It looks for some near its candidate a
 
 ![Finished land: the stone circle at eye level, behind a stream](https://media.volmitsoftware.com/iris-assets/studio/course2/henge-done.webp)
 
-Other structures for a northern coast: `generated/hamlet/north` (a small village), `wild/lost-outposts` (ruins), `generated/castle/north` and `wild/stone-gates`. Give big ones a spacing of `40` or more. People stop looking at something they see every minute.
+Other structures for a northern coast: `generated/hamlet/northern-hamlet` (a small village), `wild/lost-outposts` (ruins), `generated/castle/northern-castle` and `wild/stone-gates`. Give big ones a spacing of `40` or more. People stop looking at something they see every minute.
 
 Minecraft adds structures of its own: mineshafts and trial chambers in the rock, shipwrecks at the coast, and villages. The **Vanilla biome** of each biome decides which ones. The pine forest is a `minecraft:taiga` to Minecraft, so a taiga village may stand in it. [Native structures](/iris/22-native-structures-datapacks) shows how to leave some of them out.
 
@@ -171,7 +171,7 @@ The dungeon belongs to the whole dimension and lies between the heights in **Min
 ## Check your work
 
 - **Objects** lists `landmarks/lookout`, and **Used by** names `biomes/highlands.json`.
-- **Jigsaw replay** lists `generated/henge/north` and `dungeon`. Both have dots on their **Placement** map.
+- **Jigsaw replay** lists `generated/henge/northern-henge` and `dungeon`. Both have dots on their **Placement** map.
 - There is no **Project issues** sign at the top right.
 
 Save a ZIP and rename it to `pine-coast-8.zip`.

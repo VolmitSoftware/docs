@@ -505,14 +505,14 @@ A [ground filter](/iris/20-object-placement#ground-filter) on an island object c
   "layers": [
     { "palette": [{ "block": "minecraft:grass_block" }] },
     { "minHeight": 2, "maxHeight": 2, "palette": [{ "block": "minecraft:dirt" }] },
-    { "minHeight": 1, "maxHeight": 3, "palette": [{ "block": "minecraft:dirt" }, { "block": "minecraft:coarse_dirt" }] },
-    { "minHeight": 6, "maxHeight": 18, "style": { "style": "STATIC" },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    { "minHeight": 6, "maxHeight": 18,
       "palette": [{ "block": "minecraft:dirt" }, { "block": "minecraft:stone" }] }
   ]
 }
 ```
 
-A shallow 4-10 band. Four layers ending in a thick speckled dirt/stone blend so the transition to bedrock rock is not a hard line. A stone/andesite `wall` so cliff faces do not show dirt. The real file also carries `decorators` and `objects`.
+A shallow 4-10 band. Four layers ending in a thick speckled dirt/stone blend so the transition to bedrock rock is not a hard line. The third is a [snippet](/iris/24-pack-mods-snippets): 1 to 3 blocks of dirt and coarse dirt. A stone/andesite `wall` so cliff faces do not show dirt. The real file also carries `decorators`, `objects` and `terrain3D`.
 
 ### Parent with a child and a custom biome — `biomes/temperate/oak-forest.json`
 

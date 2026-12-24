@@ -222,7 +222,7 @@ Find one in an Iris world:
 
 Overworld poplar blocks, red shrubs and shelf mushrooms require Minecraft 26.3 or newer. The Underworld has shroomlights in place of shelf mushrooms, and its golden poplar recipes glow at the top. Underworld canopies don't decay.
 
-Each biome mixes recipes with saved models. The recipes are named after the biome and the form of the tree, such as `procedural/trees/temperate/temperate-golden-poplar-grove-mature`. Forms are `young`, `mature`, `leaning` and `forked`.
+Each biome mixes recipes with saved models. The recipes are named after the color and the form of the tree. `procedural/trees/temperate/golden-poplar` is the mature tree. `young-golden-poplar`, `leaning-golden-poplar` and `forked-golden-poplar` are its other forms.
 
 The Overworld's saved models are `trees/poplar/<form>-<color>`, with the extra form `broken` and the colors `yellow`, `orange` and `red`, and `fallen-1`, `fallen-2`, `stump-1` and `stump-2` for deadwood. Underworld models are `underworld/<palette>/trees/poplar/<name>`, where the palette is `soul`, `wastes` or `warped`.
 

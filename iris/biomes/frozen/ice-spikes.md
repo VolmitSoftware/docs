@@ -2,7 +2,7 @@
 title: "Biome Atlas — Ice Spikes"
 description: "Iris biome atlas entry for frozen/ice-spikes in Overworld and Underworld"
 published: true
-date: 2026-12-21T00:48:10.950Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -21,8 +21,7 @@ Both packs list `shapes/frozen/blue-ice` here. The [named cave](/iris/15-caves-c
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Overworld** · `frozen/ice-spikes` uses `procedural/formations/frozen/glacial-iceberg`, `procedural/formations/frozen/glacial-fissure`, `procedural/formations/frozen/glacial-spiral`, `procedural/formations/frozen/glacial-overhang`, `procedural/formations/frozen/glacial-arch`, `procedural/formations/frozen/glacial-crooked-spire`, `procedural/formations/frozen/glacial-drift`, `procedural/formations/frozen/glacial-shard-fan`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
-- **Underworld** · `frozen/ice-spikes` uses `procedural/formations/frozen/glacial-iceberg-magical-soul-spikes-biome`, `procedural/formations/frozen/glacial-fissure-magical-soul-spikes-biome`, `procedural/formations/frozen/glacial-spiral-magical-soul-spikes-biome`, `procedural/formations/frozen/glacial-overhang-magical-soul-spikes-biome`, `procedural/formations/frozen/glacial-arch-magical-soul-spikes-biome`, `procedural/formations/frozen/glacial-crooked-spire-magical-soul-spikes-biome`, `procedural/formations/frozen/glacial-drift-magical-soul-spikes-biome`, `procedural/formations/frozen/glacial-shard-fan-magical-soul-spikes-biome`, `procedural/crystals/frozen/glacial-frost-bloom-magical-soul-spikes-biome`, `procedural/crystals/frozen/glacial-frost-sprigs-magical-soul-spikes-biome`.
+- **Both packs** · `frozen/ice-spikes` uses `procedural/formations/ice/large-iceberg`, `procedural/formations/ice/large-ice-fissure`, `procedural/formations/ice/large-ice-spiral`, `procedural/formations/ice/large-ice-overhang`, `procedural/formations/ice/large-ice-arch`, `procedural/formations/ice/large-crooked-ice-spire`, `procedural/formations/ice/snow-drift`, `procedural/formations/ice/large-ice-shard-fan`, `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs`.
 
 ## Selection and weighting
 

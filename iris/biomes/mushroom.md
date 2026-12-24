@@ -2,7 +2,7 @@
 title: "Mushroom Biomes"
 description: "Navigation for the built-in mushroom biomes across Overworld and Underworld"
 published: true
-date: 2026-12-20T21:00:00.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biomes, overworld, underworld, mushroom"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -15,7 +15,7 @@ This family has **2 child-only reachable variants**. Those variants are document
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Both packs** · `mushroom` uses `procedural/fungi/regions/red-cap`, `procedural/fungi/regions/brown-table`, `procedural/fungi/regions/spindle-toadstool`.
+- **Both packs** · `mushroom` uses `procedural/fungi/surface/red-cap-mushroom`, `procedural/fungi/surface/brown-table-mushroom`, `procedural/fungi/surface/spindle-toadstool`.
 
 ## Ecology
 

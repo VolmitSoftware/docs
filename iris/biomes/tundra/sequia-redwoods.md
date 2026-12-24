@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Sequoia Redwoods"
 description: "Iris biome atlas entry for tundra/sequia-redwoods in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -45,13 +45,13 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:windswept_hills`; custom identities `tundra_sequoia_redwoods`.
 - **Surface:** 1 block(s): `minecraft:podzol`, `minecraft:coarse_dirt`; 2-4 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:coarse_dirt`.
-- **Content:** 7 object placement rule(s) drawing from 45 object key(s), including `clutter/gravelsplotch1`, `clutter/gravelsplotch2`, `clutter/gravelsplotch3`, `clutter/gravelsplotch4`, `clutter/camp1`, `clutter/bincluster1`, `trees/spruce/sup-pine-1`, and 38 more. 7 decorator rule(s) using `minecraft:stone_button`, `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:fern`, `minecraft:sweet_berry_bush`, `minecraft:orange_tulip`, `minecraft:dead_bush`, and 1 more.
+- **Content:** 7 object placement rule(s) drawing from 45 object key(s), including `clutter/gravelsplotch1`, `clutter/gravelsplotch2`, `clutter/gravelsplotch3`, `clutter/gravelsplotch4`, `clutter/camp1`, `clutter/bincluster1`, `trees/spruce/sup-pine-1`, and 38 more. 7 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:stone_button`, `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:fern`, `minecraft:sweet_berry_bush`, `minecraft:orange_tulip`, `minecraft:dead_bush`, `minecraft:poppy`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_tundra_sequia_redwoods_f7d32b0b`.
 - **Surface:** 1 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:soul_soil`.
-- **Content:** 7 object placement rule(s) drawing from 45 object key(s), including `underworld/soul/clutter/gravelsplotch1`, `underworld/soul/clutter/gravelsplotch2`, `underworld/soul/clutter/gravelsplotch3`, `underworld/soul/clutter/gravelsplotch4`, `underworld/soul/clutter/camp1`, `underworld/soul/clutter/bincluster1`, `underworld/soul/trees/spruce/sup-pine-1`, and 38 more. 8 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`.
+- **Content:** 7 object placement rule(s) drawing from 45 object key(s), including `underworld/soul/clutter/gravelsplotch1`, `underworld/soul/clutter/gravelsplotch2`, `underworld/soul/clutter/gravelsplotch3`, `underworld/soul/clutter/gravelsplotch4`, `underworld/soul/clutter/camp1`, `underworld/soul/clutter/bincluster1`, `underworld/soul/trees/spruce/sup-pine-1`, and 38 more. 8 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:air`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -65,8 +65,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `smooth-dunes` (97..132), `mountain` (8..14); combined authored contribution `105..146` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:taiga` identity; surface 1 block(s): `minecraft:podzol`, `minecraft:coarse_dirt`; 2-4 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 7 object placement rule(s) drawing from 45 object key(s), including `clutter/gravelsplotch1`, `clutter/gravelsplotch2`, `clutter/gravelsplotch3`, `clutter/gravelsplotch4`, `clutter/camp1`, `clutter/bincluster1`, `trees/spruce/sup-pine-1`, and 38 more. 7 decorator rule(s) using `minecraft:stone_button`, `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:fern`, `minecraft:sweet_berry_bush`, `minecraft:orange_tulip`, `minecraft:dead_bush`, and 1 more.
-- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`; 7 object placement rule(s) drawing from 45 object key(s), including `underworld/soul/clutter/gravelsplotch1`, `underworld/soul/clutter/gravelsplotch2`, `underworld/soul/clutter/gravelsplotch3`, `underworld/soul/clutter/gravelsplotch4`, `underworld/soul/clutter/camp1`, `underworld/soul/clutter/bincluster1`, `underworld/soul/trees/spruce/sup-pine-1`, and 38 more. 8 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`.
+- **Overworld:** `minecraft:taiga` identity; surface 1 block(s): `minecraft:podzol`, `minecraft:coarse_dirt`; 2-4 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 7 object placement rule(s) drawing from 45 object key(s), including `clutter/gravelsplotch1`, `clutter/gravelsplotch2`, `clutter/gravelsplotch3`, `clutter/gravelsplotch4`, `clutter/camp1`, `clutter/bincluster1`, `trees/spruce/sup-pine-1`, and 38 more. 7 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:stone_button`, `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:fern`, `minecraft:sweet_berry_bush`, `minecraft:orange_tulip`, `minecraft:dead_bush`, `minecraft:poppy`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`; 7 object placement rule(s) drawing from 45 object key(s), including `underworld/soul/clutter/gravelsplotch1`, `underworld/soul/clutter/gravelsplotch2`, `underworld/soul/clutter/gravelsplotch3`, `underworld/soul/clutter/gravelsplotch4`, `underworld/soul/clutter/camp1`, `underworld/soul/clutter/bincluster1`, `underworld/soul/trees/spruce/sup-pine-1`, and 38 more. 8 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:air`.
 
 ## Floating variants
 

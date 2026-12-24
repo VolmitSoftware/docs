@@ -1,16 +1,28 @@
 ---
-title: "Sulfur Galleries — Cave Biome"
-description: "Sulfur Galleries and Sulfur Hollows, with sulfur pools, banded spires, short mineral drips and native cube ecology"
+title: "Sulfur Galleries - Cave Biome"
+description: "Paired Overworld and Underworld atlas entry for carving/sulfur: five child caves with spring terraces, chimneys, spikes and cinnabar veins"
 published: true
-date: 2026-12-21T04:15:19.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave, sulfur"
 editor: markdown
 dateCreated: 2026-09-03T00:00:00.000Z
 ---
 
-`carving/sulfur` is a regional cave root in the Overworld and Underworld packs, with `carving/sulfur-hollows` as its child. Both require Minecraft 26.2.
+`carving/sulfur` is a direct cave root in the Overworld and Underworld packs. The Estranged, Hot, Temperate and Tropical regions select it. Narrow galleries connect large halls, and five child biomes divide the halls into rooms with their own floor, pillars and decoration.
 
-Overworld permits aquifers in both sulfur noise profiles. The shaped passages allow floor-supported water up to Y `-48` at least 18 blocks below the surface. Deep lava has its own level. Underworld uses lava pools. The dimension-selected mineral chamber has a lava basin in both packs.
+Overworld builds the family from sulfur, cinnabar, tuff and smooth basalt. Underworld keeps the same cave shapes in blackstone, netherrack and basalt with a little gilded blackstone.
+
+Overworld permits aquifers in the noise profile. The gallery shape allows floor-supported water up to world Y `-40` at least 18 blocks below the surface. Deep lava has its own level. Underworld uses lava.
+
+## Children
+
+- `carving/sulfur/spring-terraces` covers the floor with shallow stepped pools.
+- `carving/sulfur/bubbling-flats` spreads pools of up to 900 blocks over a wide, low room. Potent sulfur vents break the floor in Overworld.
+- `carving/sulfur/chimney-field` stands banded spires around small deep pools.
+- `carving/sulfur/spike-thicket` is a low room with pillars 13 blocks apart and spikes on the floor and ceiling.
+- `carving/sulfur/cinnabar-veins` is a tall, narrow room where red rock and shroomlights replace most of the yellow.
+
+Pillars take their own biome: `carving/sulfur/cinnabar` in the veins and `carving/sulfur/crust` elsewhere. These two biomes appear only on pillars.
 
 ## Named caves
 
@@ -18,96 +30,126 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
-| `sulfur` | `noise/biomes/carving/sulfur` | `shapes/volcanic/sulfur-galleries` |
-| `sulfur-hollows` | `noise/biomes/carving/sulfur-hollows` | `shapes/volcanic/sulfur-hollows` |
+| `sulfur` | `noise/biomes/carving/sulfur-hollows` | `shapes/sulfur/galleries`, `shapes/sulfur/hall` |
+| `sulfur/spring-terraces` | `noise/sulfur/shallow` | `shapes/sulfur/spring-terraces`, `shapes/sulfur/hall` |
+| `sulfur/bubbling-flats` | `noise/sulfur/shallow` | `shapes/sulfur/bubbling-flats`, `shapes/sulfur/hall` |
+| `sulfur/chimney-field` | `noise/sulfur/shallow` | `shapes/sulfur/chimney-field`, `shapes/sulfur/hall` |
+| `sulfur/spike-thicket` | `noise/sulfur/shallow` | `shapes/sulfur/spike-thicket`, `shapes/sulfur/hall` |
+| `sulfur/cinnabar-veins` | `noise/sulfur/shallow` | `shapes/sulfur/cinnabar-veins`, `shapes/sulfur/hall` |
 
-Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
+Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Shaped pillars follow a list of forms such as `HOURGLASS` or `ROOTED`.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/volcanic/sulfur-galleries` | 5–7 × 5 | 33 × 15 | Continuous, spacing 16 |
-| `shapes/volcanic/sulfur-hollows` | 4 × 4 | 18 × 12 | Variable, spacing 10 |
+| `shapes/sulfur/galleries` | 3–6 × 4–6 | 32 × 15 | Shaped, thickness 3–6, spacing 17 |
+| `shapes/sulfur/hall` | — | 190 × 82 | Shaped, thickness 7–18, spacing 36 |
+| `shapes/sulfur/spring-terraces` | — | 80 × 34 | Shaped, thickness 5–10, spacing 24 |
+| `shapes/sulfur/bubbling-flats` | — | 96 × 24 | Shaped, thickness 3–7, spacing 24 |
+| `shapes/sulfur/chimney-field` | — | 70 × 34 | Shaped, thickness 4–8, spacing 19 |
+| `shapes/sulfur/spike-thicket` | — | 44 × 24 | Shaped, thickness 2–5, spacing 13 |
+| `shapes/sulfur/cinnabar-veins` | — | 54 × 38 | Shaped, thickness 3–8, spacing 20 |
+
+On Bukkit, use `/iris goto cave shapes/sulfur/galleries` to visit this shape. Add `teleport=false` to print coordinates.
+
+## Authored rooms
+
+| Gallery ID | Layout | Biomes | World Y | Radius × height × length | Overworld blocks | Underworld blocks |
+|---|---|---|---|---|---|---|
+| `sulfur-colonnades` | `CENOTE` | `carving/sulfur/chimney-field` | `-156..-52` | 32 × 36 | `minecraft:sulfur` | `minecraft:smooth_basalt` |
+
+`sulfur-colonnades` has no region restriction. It holds a basin three blocks deep, with water in Overworld and lava in Underworld. Its spacing is `1280`, its probability `0.16` and its `shapeWarp` `0.77`. See [Authored Subterrain Features](/iris/15b-subterrain-features).
+
+## Pools
+
+A child inherits the [cave pool](/iris/36b-river-policy#cavepools) values it does not set. Pool density is the number of candidate sites per chunk. Overworld pools hold water and Underworld pools hold lava.
+
+| Biome under `carving/` | Pool density | Pool area | Depth |
+|---|---:|---|---:|
+| `sulfur` | 0.9 | 16–200 | 3 |
+| `sulfur/spring-terraces` | 8 | 14–260 | 2 |
+| `sulfur/bubbling-flats` | 6 | 40–900 | 3 |
+| `sulfur/chimney-field` | 3 | 10–90 | 4 |
+| `sulfur/cinnabar-veins` | 1 | 16–160 | 4 |
 
 ## Procedural objects
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Both packs** · `carving/sulfur-hollows` uses `procedural/formations/carving/sulfur-hollows-banded-spires`, `procedural/formations/carving/sulfur-hollows-hanging-mineral-drips`.
-- **Both packs** · `carving/sulfur` uses `procedural/formations/carving/sulfur-banded-spires`, `procedural/formations/carving/sulfur-hanging-mineral-drips`.
+- **Both packs** · `carving/sulfur` uses `procedural/formations/carving/sulfur-drips`, `procedural/formations/carving/short-sulfur-spires`.
+- **Both packs** · `carving/sulfur/bubbling-flats` uses `procedural/formations/carving/short-sulfur-spires`.
+- **Both packs** · `carving/sulfur/chimney-field` uses `procedural/formations/carving/banded-sulfur-spires`.
+- **Both packs** · `carving/sulfur/spike-thicket` uses `procedural/formations/carving/banded-sulfur-spires`, `procedural/formations/carving/sulfur-drips`.
+- **Both packs** · `carving/sulfur/cinnabar-veins` uses `procedural/formations/carving/sulfur-drips`.
 
-## Selection and shape
+## Selection role and weight
 
 Both packs use the same [regional cave weights](/iris/12-regions). Each weight sets the width of a range in the regional noise selector. Noise values cluster near the middle, so the share of the range differs from the share of caves in a world.
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `estranged` | `carving/sulfur` | 225 | 3686 |
-| `estranged` | `carving/sulfur-hollows` | 746 | 3686 |
-| `hot` | `carving/sulfur` | 92 | 3401 |
-| `hot` | `carving/sulfur-hollows` | 624 | 3401 |
-| `temperate` | `carving/sulfur` | 225 | 3686 |
-| `temperate` | `carving/sulfur-hollows` | 746 | 3686 |
-| `tropical` | `carving/sulfur` | 230 | 3770 |
-| `tropical` | `carving/sulfur-hollows` | 763 | 3770 | The root has one child selected with Simplex noise at zoom `0.62` and shrink factor `1.3`.
+| `estranged` | `carving/sulfur` | 500 | 2750 |
+| `hot` | `carving/sulfur` | 500 | 2750 |
+| `temperate` | `carving/sulfur` | 500 | 2750 |
+| `tropical` | `carving/sulfur` | 450 | 2750 |
 
-The `sulfur-colonnades` dimension feature also selects this root independently of regional cave slots. It places an irregular chamber within radius `32` and height `36`, inside absolute world Y `-156..-52`, with spacing `1280`, probability `0.16` and `shapeWarp: 0.96`. A three-block lava basin follows uneven mineral banks. Continuous pillars and built-in roof formations are disabled. Yellow terracotta supplies the solid chamber boundary.
+The root selects its children with `snippet/style/cave-rooms`.
 
-Both caves use dripstone-derived profiles with a declared engine-local vertical range `12..620`, sample step `2`, minimum surface depth `18`, surface clearance `12`, and surface breaks disabled. The root retains the larger dripstone profile; the hollows use the companion child profile. Child layout, regional selectors, formation dimensions and pool silhouettes match across both packs.
+## Terrain and generator
+
+No surface generator band is declared; this root supplies biome treatment to an already selected carved volume.
+
+**Overworld carving.** Enabled local cave profile with declared vertical range `12..620`; sample step `2`; surface clearance `12`; surface breaking `disabled`; aquifers `enabled`; lava `allowed`; a minimum depth below surface of `14`.
+
+**Underworld carving.** Enabled local cave profile with declared vertical range `12..620`; sample step `2`; surface clearance `12`; surface breaking `disabled`; aquifers `enabled`; lava `allowed`; a minimum depth below surface of `14`.
+
+The children use `noise/sulfur/shallow`, which has the same density settings from Y `282` upward in engine-local coordinates.
 
 ## Overworld treatment
 
-Sulfur supplies the dominant yellow rock, cinnabar introduces red mineral patches and spire bands, and tuff and smooth basalt break up the palette. The shared `expressions/sulfur-strata.json` cycles sulfur, cinnabar, sulfur and smooth basalt in two-block horizontal bands on the spires. Small banded spires coexist with sparse, short, irregular sulfur drips anchored to the ceiling. Ceiling drips retain their fixed height in both authored rooms and ordinary noise caves. Placement still requires cave support and clearance.
+Derivative `minecraft:sulfur_caves`; vanilla derivative `minecraft:sulfur_caves`. Primary cave palette: `minecraft:sulfur`, `minecraft:cinnabar`, `minecraft:tuff`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:sulfur_spike`, `minecraft:glow_lichen`, `minecraft:ochre_froglight`. Registered biome id: `overworld:sulfur_galleries`.
 
-| Formation | Galleries chance | Galleries authored height | Galleries vault fraction | Hollows chance | Hollows authored height | Hollows vault fraction |
-|---|---:|---|---:|---:|---|---:|
-| Small banded spires | `0.035` | 6–12 blocks | Fixed | `0.015` | 3–6 blocks | Fixed |
-| Hanging mineral drips | `0.11` | 3–6 blocks | Fixed | `0.065` | 3–6 blocks | Fixed |
+Sulfur spikes need sulfur or cinnabar under or above them. The table lists chance and height in blocks.
 
-Each passing formation chance produces one placement attempt.
+| Biome under `carving/` | Floor spikes | Ceiling spikes |
+|---|---|---|
+| `sulfur` | `0.05`, 1–2 | `0.09`, 1–3 |
+| `sulfur/spring-terraces` | `0.015`, 1–2 | `0.12`, 1–3; `0.02`, 4–7 |
+| `sulfur/bubbling-flats` | `0.02`, 1–2 | `0.1`, 1–3 |
+| `sulfur/chimney-field` | `0.03`, 1–2 | `0.05`, 1–3 |
+| `sulfur/spike-thicket` | `0.26`, 1–2; `0.09`, 3–6 | `0.3`, 1–3; `0.12`, 4–7 |
+| `sulfur/cinnabar-veins` | `0.04`, 1–2 | `0.08`, 1–3 |
 
-Native sulfur spikes require sulfur or cinnabar support. Ordinary short spikes use `STATIC` style; secondary taller clusters use `SIMPLEX` at zoom `0.7`. All four decorators use fixed block ranges with `scaleStack: false`. The table lists configured chances and heights; support and available cave space still constrain placement.
-
-| Spike decorator | Style | Galleries chance | Galleries height | Hollows chance | Hollows height |
-|---|---|---|---|---|---|
-| Ordinary floor | `STATIC` | `0.12` | 1–3 | `0.065` | 1–2 |
-| Ordinary ceiling | `STATIC` | `0.17` | 1–4 | `0.10` | 1–3 |
-| Clustered floor | `SIMPLEX`, zoom `0.7` | `0.025` | 4–6 | `0.012` | 3–4 |
-| Clustered ceiling | `SIMPLEX`, zoom `0.7` | `0.04` | 4–7 | `0.02` | 3–5 |
-
-Sparse floor glow lichen provides light. Registered biomes `overworld:sulfur_galleries` and `overworld:sulfur_hollows` tint water yellow-green (`#a6ba42`) with olive underwater fog (`#535d21`) and muted mineral fog (`#777a48`). Native `minecraft:sulfur_caves` supplies the derivative and spawn table.
-
-### Pools and geysers
-
-Three authored objects provide sealed, irregular mineral pools. The ordinary pockets expose five or nine source-water cells in a single shallow layer; the larger geyser bowl has stepped depths of one or two blocks. Each includes a solid floor and rim, sparse sulfur spikes around the edge, and one potent sulfur block under the water.
-
-| Object | Dimensions (width × height × depth) | Source-water cells | Water depth | Use |
-|---|---|---|---|---|
-| `carving/sulfur/pool-1` | 5 × 5 × 5 | 5 | 1 | Tiny irregular pocket |
-| `carving/sulfur/pool-2` | 7 × 5 × 5 | 9 | 1 | Elongated shallow pocket |
-| `carving/sulfur/pool-3` | 11 × 5 × 9 | 55 | 1–2 | Magma-heated geyser bowl |
-
-Ordinary pools roll at `0.78` for three attempts in galleries and `0.94` for four in hollows. Geyser bowls roll at `0.34` for one attempt and `0.52` for two, respectively. Pools anchor to dry cave floors with `bottom: false` and `translate.y: -2`. The rim sits one block below the anchor. Continuous potent sulfur vents on sulfur or cinnabar floors have chances of `0.014` in galleries and `0.026` in hollows.
-
-The ordinary bowls store potent sulfur in its native `wet` state. The magma-backed bowl stores it in `dormant`, which allows the native countdown to begin. Minecraft supplies the gas, nausea and geyser behavior. Underlying source water is contained by the object even when its surrounding cave opens into a larger space.
-
-### Sulfur cubes
-
-Both cave variants inherit the native sulfur-cave spawn table, including sulfur cubes and cave spiders. Natural spawning still obeys Minecraft's mob caps, difficulty, light and placement rules.
-
-Feeding, block absorption, shearing, buckets, splitting and physics are the native Minecraft behaviors.
+Sulfur, cinnabar, potent sulfur and sulfur spikes are Minecraft 26.2 blocks. On earlier versions the dimension's [`blockFallbacks`](/iris/11-dimensions#version-content-fallbacks-blockfallbacks) table uses yellow terracotta and granite for the rock.
 
 ## Underworld treatment
 
-The same cave geometry and spike distributions use sulfur, cinnabar, blackstone and smooth basalt, sparse shroomlights, and sealed source-lava pools. The object keys are `underworld/carving/sulfur/pool-1` through `pool-3`; their dimensions and occupied coordinates match the Overworld objects, with lava replacing every water cell. Potent sulfur becomes magma, so this half has lava hazards rather than water geysers.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:blackstone`, `minecraft:netherrack`, `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:gilded_blackstone`. Decorator blocks: `minecraft:blackstone_wall`, `minecraft:glow_lichen`, `minecraft:shroomlight`. Registered biome id: `underworld:underworld_sulfur_galleries`.
 
-The derivative is `minecraft:basalt_deltas`, retaining native Nether ecology including magma cubes. Custom ids are `underworld:underworld_sulfur_galleries` and `underworld:underworld_sulfur_hollows`, with warm brown fog.
+Blackstone walls replace the sulfur spikes and keep their chances and heights.
 
-## Inspect in game
+## Ecology
 
-Use these commands on a Minecraft 26.2 server:
+Overworld inherits the native `minecraft:sulfur_caves` spawn table, including sulfur cubes and cave spiders. Feeding, block absorption, shearing, buckets, splitting and physics are the native Minecraft behaviors. Underworld inherits `minecraft:basalt_deltas`, including magma cubes. Minecraft controls population limits, light, placement and spawning conditions.
+
+## Child and floating variants
+
+These variants are reached through the root; they are not additional regional slots.
+
+| Key | Reachability | Overworld treatment | Underworld treatment |
+|-----|--------------|---------------------|----------------------|
+| `carving/sulfur/spring-terraces` | Child-only | Spring Terraces; `minecraft:sulfur`, `minecraft:polished_sulfur`, `minecraft:cinnabar` | Underworld Spring Terraces; `minecraft:blackstone`, `minecraft:polished_blackstone`, `minecraft:smooth_basalt`, `minecraft:netherrack` |
+| `carving/sulfur/bubbling-flats` | Child-only | Bubbling Flats; `minecraft:sulfur`, `minecraft:potent_sulfur`, `minecraft:cinnabar`, `minecraft:tuff` | Underworld Bubbling Flats; `minecraft:blackstone`, `minecraft:gilded_blackstone`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt` |
+| `carving/sulfur/chimney-field` | Child-only | Chimney Field; `minecraft:smooth_basalt`, `minecraft:tuff`, `minecraft:sulfur`, `minecraft:blackstone`, `minecraft:cinnabar` | Underworld Chimney Field; `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:blackstone`, `minecraft:gilded_blackstone` |
+| `carving/sulfur/spike-thicket` | Child-only | Spike Thicket; `minecraft:sulfur`, `minecraft:cinnabar`, `minecraft:ochre_froglight` | Underworld Spike Thicket; `minecraft:blackstone`, `minecraft:netherrack`, `minecraft:shroomlight`, `minecraft:gilded_blackstone`, `minecraft:basalt` |
+| `carving/sulfur/cinnabar-veins` | Child-only | Cinnabar Veins; `minecraft:cinnabar`, `minecraft:smooth_basalt`, `minecraft:sulfur`, `minecraft:shroomlight` | Underworld Cinnabar Veins; `minecraft:netherrack`, `minecraft:blackstone`, `minecraft:smooth_basalt`, `minecraft:shroomlight`, `minecraft:gilded_blackstone` |
+
+## Inspect it in game
+
+Run these from a world generated by the relevant pack:
 
 ```none
 /iris goto cave sulfur
+/iris goto cave spike-thicket
 /iris goto cave sulfur-colonnades radius=8192 teleport=false
 /iris what biome
 /iris edit biome carving/sulfur

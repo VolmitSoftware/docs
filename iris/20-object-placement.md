@@ -113,7 +113,7 @@ Minimal entry:
 }
 ```
 
-For a saved model, use the path under `objects/` without `.iob`. For a [named recipe](/iris/17-procedural-objects), keep the `procedural/` prefix and omit `.json`. Both kinds can share a `place` list. For example, `procedural/trees/estranged/baobab-giant#0` selects the first shape. Omitting `#0` allows any variant. Use distinct keys for recipes and binary models.
+For a saved model, use the path under `objects/` without `.iob`. For a [named recipe](/iris/17-procedural-objects), keep the `procedural/` prefix and omit `.json`. Both kinds can share a `place` list. For example, `procedural/trees/estranged/giant-baobab#0` selects the first shape. Omitting `#0` allows any variant. Use distinct keys for recipes and binary models.
 
 Named recipes also work in `proceduralObjects.recipes` for biome and region scatter. A placement that resizes a recipe omits one-block attachments. At the original scale, decorations require an adjacent support after rotation.
 

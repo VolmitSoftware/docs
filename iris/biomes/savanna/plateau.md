@@ -2,7 +2,7 @@
 title: "Biome Atlas — Savanna Plateau"
 description: "Iris biome atlas entry for savanna/plateau in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,13 +44,13 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:savanna_plateau`; native-structure derivative `minecraft:savanna`; custom identities `savanna_plateau`; underground scatter `minecraft:savanna`, `minecraft:desert`; sky scatter `minecraft:desert`, `minecraft:savanna`.
 - **Surface:** 3-5 block(s) at slope >= 6.9: `minecraft:granite`; 3-5 block(s) at slope >= 4.6: `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block(s): `minecraft:grass_block`; 2-4 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 6 object placement rule(s) drawing from 38 object key(s), including `clutter/camp1`, `clutter/bincluster1`, `trees/acacia/savannad1`, `trees/acacia/savannad2`, `trees/acacia/savannad3`, `trees/acacia/savannaf1`, `trees/acacia/savannaf2`, and 31 more. 6 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:dead_bush`, `minecraft:cactus`, `minecraft:cactus_flower`, `minecraft:short_grass`, `minecraft:tall_grass`.
+- **Content:** 6 object placement rule(s) drawing from 38 object key(s), including `clutter/camp1`, `clutter/bincluster1`, `trees/acacia/savannad1`, `trees/acacia/savannad2`, `trees/acacia/savannad3`, `trees/acacia/savannaf1`, `trees/acacia/savannaf2`, and 31 more. 6 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:dead_bush`, `minecraft:cactus`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:air`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_savanna_plateau_f5a10088`.
 - **Surface:** 3-5 block(s) at slope >= 6.9: `minecraft:magma_block`; 3-5 block(s) at slope >= 4.6: `minecraft:netherrack`, `minecraft:gravel`; 1 block(s): `minecraft:netherrack`; 2-4 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 6 object placement rule(s) drawing from 38 object key(s), including `underworld/wastes/clutter/camp1`, `underworld/wastes/clutter/bincluster1`, `underworld/wastes/trees/acacia/savannad1`, `underworld/wastes/trees/acacia/savannad2`, `underworld/wastes/trees/acacia/savannad3`, `underworld/wastes/trees/acacia/savannaf1`, `underworld/wastes/trees/acacia/savannaf2`, and 31 more. 7 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:crimson_stem`, `minecraft:fire`.
+- **Content:** 6 object placement rule(s) drawing from 38 object key(s), including `underworld/wastes/clutter/camp1`, `underworld/wastes/clutter/bincluster1`, `underworld/wastes/trees/acacia/savannad1`, `underworld/wastes/trees/acacia/savannad2`, `underworld/wastes/trees/acacia/savannad3`, `underworld/wastes/trees/acacia/savannaf1`, `underworld/wastes/trees/acacia/savannaf2`, and 31 more. 7 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:crimson_stem`, `minecraft:fire`, `minecraft:air`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

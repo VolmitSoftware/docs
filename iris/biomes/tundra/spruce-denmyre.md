@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Spruce Denmyre"
 description: "Iris biome atlas entry for tundra/spruce-denmyre in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,13 +44,13 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:stony_peaks`; native-structure derivative `minecraft:windswept_hills`; custom identities `tundra_spruce_denmyre`.
 - **Surface:** 1 block(s): `minecraft:grass_block`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 4 object placement rule(s) drawing from 24 object key(s), including `clutter/bincluster1`, `trees/acacia/denmyre1`, `trees/acacia/denmyre2`, `trees/acacia/denmyre3`, `trees/acacia/denmyre4`, `trees/acacia/denmyre5`, `trees/acacia/denmyre6`, and 17 more. 7 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:stone_button`, `minecraft:tall_grass`.
+- **Content:** 4 object placement rule(s) drawing from 24 object key(s), including `clutter/bincluster1`, `trees/acacia/denmyre1`, `trees/acacia/denmyre2`, `trees/acacia/denmyre3`, `trees/acacia/denmyre4`, `trees/acacia/denmyre5`, `trees/acacia/denmyre6`, and 17 more. 7 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:stone_button`, `minecraft:tall_grass`, `minecraft:bush`, and 1 more.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_tundra_spruce_denmyre_ab3d20d1`.
 - **Surface:** 1 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`; 1-3 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:basalt`.
-- **Content:** 4 object placement rule(s) drawing from 24 object key(s), including `underworld/soul/clutter/bincluster1`, `underworld/soul/trees/acacia/denmyre1`, `underworld/soul/trees/acacia/denmyre2`, `underworld/soul/trees/acacia/denmyre3`, `underworld/soul/trees/acacia/denmyre4`, `underworld/soul/trees/acacia/denmyre5`, `underworld/soul/trees/acacia/denmyre6`, and 17 more. 8 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:polished_blackstone_button`, `minecraft:nether_sprouts`.
+- **Content:** 4 object placement rule(s) drawing from 24 object key(s), including `underworld/soul/clutter/bincluster1`, `underworld/soul/trees/acacia/denmyre1`, `underworld/soul/trees/acacia/denmyre2`, `underworld/soul/trees/acacia/denmyre3`, `underworld/soul/trees/acacia/denmyre4`, `underworld/soul/trees/acacia/denmyre5`, `underworld/soul/trees/acacia/denmyre6`, and 17 more. 8 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:polished_blackstone_button`, `minecraft:nether_sprouts`, `minecraft:air`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

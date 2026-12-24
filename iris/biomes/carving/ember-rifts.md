@@ -2,7 +2,7 @@
 title: "Ember Rifts — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/ember-rifts"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -18,15 +18,15 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
-| `ember-rifts` | `noise/shared/volcanic/ember-rifts` / `noise/shared/rifts/ember-volcanic-y520` | `shapes/volcanic/ember-fissures` |
+| `ember-rifts` | `noise/shared/volcanic/ember-rifts` | `shapes/volcanic/ember-fissures` |
 | `ember-rifts-child` | `noise/biomes/carving/ember-rifts-child` | `shapes/volcanic/cinder-vents` |
 
 Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/volcanic/ember-fissures` | 4 × 12–18 | 20 × 26 | — |
-| `shapes/volcanic/cinder-vents` | 3 × 6–8 | 16 × 19 | Variable, spacing 10 |
+| `shapes/volcanic/ember-fissures` | 4 × 12–18 | 30 × 34 | — |
+| `shapes/volcanic/cinder-vents` | 3 × 6–8 | 24 × 25 | Variable, spacing 13 |
 
 On Bukkit, use `/iris goto cave shapes/volcanic/ember-fissures` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -36,7 +36,7 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `hot` | `carving/ember-rifts` | 365 | 3401 |
+| `hot` | `carving/ember-rifts` | 450 | 2750 |
 
 ## Terrain and generator
 
@@ -48,11 +48,11 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Primary cave palette: `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:deepslate`, `minecraft:basalt`. Decorator blocks: `minecraft:glow_lichen`, `minecraft:fire`. Object set: `clutter/lava-cup-1`, `clutter/lava-cup-2`, `clutter/magmaspire1`, `clutter/magmaspire2`, `clutter/magmaspire3`, `clutter/rock1`, `clutter/rock2`, `clutter/rock3`, and 8 more.
+Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Primary cave palette: `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:deepslate`, `minecraft:basalt`. Decorator blocks: `minecraft:glow_lichen`, `minecraft:fire`. Object set: `clutter/lava-cup-1`, `clutter/lava-cup-2`, `clutter/magmaspire1`, `clutter/magmaspire2`, `clutter/magmaspire3`, `clutter/rock1`, `clutter/rock2`, `clutter/rock3`, and 7 more.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:basalt`. Decorator blocks: `minecraft:glowstone`, `minecraft:fire`. Object set: `underworld/soul/clutter/lava-cup-1`, `underworld/soul/clutter/lava-cup-2`, `underworld/soul/clutter/magmaspire1`, `underworld/soul/clutter/magmaspire2`, `underworld/soul/clutter/magmaspire3`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, `underworld/soul/clutter/rock3`, and 8 more. Custom registered biome id: `underworld_carving_ember_rifts_7883a594`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:basalt`. Decorator blocks: `minecraft:glowstone`, `minecraft:fire`. Object set: `underworld/soul/clutter/lava-cup-1`, `underworld/soul/clutter/lava-cup-2`, `underworld/soul/clutter/magmaspire1`, `underworld/soul/clutter/magmaspire2`, `underworld/soul/clutter/magmaspire3`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, `underworld/soul/clutter/rock3`, and 7 more. Custom registered biome id: `underworld_carving_ember_rifts_7883a594`.
 
 ## Child and floating variants
 

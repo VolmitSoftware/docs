@@ -2,7 +2,7 @@
 title: "Biome Atlas — Magnetics Frozen"
 description: "Iris biome atlas entry for magnetics/frozen in Overworld and Underworld"
 published: true
-date: 2026-12-20T21:00:00.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -15,8 +15,7 @@ Both packs use matching compact crooked spires, drift boulders, shard fans, fros
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Overworld** · `magnetics/frozen` uses `procedural/formations/frozen/glacial-crooked-spire-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-shard-fan-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-spiral-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-overhang-magical-ice-spikes-surface`, `procedural/formations/frozen/glacial-drift`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
-- **Underworld** · `magnetics/frozen` uses `procedural/formations/frozen/glacial-crooked-spire`, `procedural/formations/frozen/glacial-shard-fan`, `procedural/formations/frozen/glacial-spiral`, `procedural/formations/frozen/glacial-overhang`, `procedural/formations/frozen/glacial-drift`, `procedural/crystals/frozen/glacial-frost-bloom`, `procedural/crystals/frozen/glacial-frost-sprigs`.
+- **Both packs** · `magnetics/frozen` uses `procedural/formations/ice/crooked-ice-spire`, `procedural/formations/ice/ice-shard-fan`, `procedural/formations/ice/ice-spiral`, `procedural/formations/ice/ice-overhang`, `procedural/formations/ice/snow-drift`, `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs`.
 
 ## Selection and weighting
 
@@ -59,7 +58,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_magnetics_frozen_f3cc3252`.
 - **Surface:** 1 block(s): `minecraft:blackstone`; 1-3 block(s): `minecraft:blackstone`; 3-6 block(s): `minecraft:blackstone`; 6-18 block(s): `minecraft:quartz_block`, `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:quartz_block`.
-- **Content:** 2 object placement rule(s) drawing from 18 object key(s), including `underworld/basalt/trees/sproak/generic1`, `underworld/basalt/trees/sproak/generic2`, `underworld/basalt/trees/sproak/generic3`, `underworld/basalt/trees/sproak/generic4`, `underworld/basalt/trees/sproak/generic5`, `underworld/basalt/trees/sproak/generic6`, `underworld/basalt/trees/sproak/generic7`, and 11 more. 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:blackstone`, `minecraft:air`.
+- **Content:** 2 object placement rule(s) drawing from 18 object key(s), including `underworld/basalt/trees/sproak/generic1`, `underworld/basalt/trees/sproak/generic2`, `underworld/basalt/trees/sproak/generic3`, `underworld/basalt/trees/sproak/generic4`, `underworld/basalt/trees/sproak/generic5`, `underworld/basalt/trees/sproak/generic6`, `underworld/basalt/trees/sproak/generic7`, and 11 more. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:air`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -70,12 +69,12 @@ No ordinary child biomes are declared.
 
 ## Floating variants
 
-- **Overworld: [`frozen/vander`](/iris/biomes/frozen/vander):** rarity `1`, altitude `150..185` blocks above the surface, top mode `NOISE`, maximum thickness `76`, carving biome `carving/ice-child`; decorators inherit and objects inherit.
-- **Overworld: [`frozen/vander`](/iris/biomes/frozen/vander):** rarity `1`, altitude `110..145` blocks above the surface, top mode `NOISE`, maximum thickness `72`, carving biome `carving/glacial-child`; decorators inherit and objects inherit.
-- **Overworld: [`frozen/vander`](/iris/biomes/frozen/vander):** rarity `1`, altitude `220..270` blocks above the surface, top mode `NOISE`, maximum thickness `80`, carving biome `carving/frost-shards-child`; decorators inherit and objects inherit.
-- **Underworld: [`frozen/vander`](/iris/biomes/frozen/vander):** rarity `1`, altitude `150..185` blocks above the surface, top mode `NOISE`, maximum thickness `76`, carving biome `carving/ice-child`; decorators inherit and objects inherit.
-- **Underworld: [`frozen/vander`](/iris/biomes/frozen/vander):** rarity `1`, altitude `110..145` blocks above the surface, top mode `NOISE`, maximum thickness `72`, carving biome `carving/glacial-child`; decorators inherit and objects inherit.
-- **Underworld: [`frozen/vander`](/iris/biomes/frozen/vander):** rarity `1`, altitude `220..270` blocks above the surface, top mode `NOISE`, maximum thickness `80`, carving biome `carving/frost-shards-child`; decorators inherit and objects inherit.
+- **Overworld: [`frozen/vander`](/iris/biomes/frozen/vander):** rarity `1`, altitude `150..185` blocks above the surface, top mode `NOISE`, maximum thickness `76`, carving biome `carving/ice/rime-garden`; decorators inherit and objects inherit.
+- **Overworld: [`frozen/vander`](/iris/biomes/frozen/vander):** rarity `1`, altitude `110..145` blocks above the surface, top mode `NOISE`, maximum thickness `72`, carving biome `carving/ice/needle-thicket`; decorators inherit and objects inherit.
+- **Overworld: [`frozen/vander`](/iris/biomes/frozen/vander):** rarity `1`, altitude `220..270` blocks above the surface, top mode `NOISE`, maximum thickness `80`, carving biome `carving/ice/ice-forest`; decorators inherit and objects inherit.
+- **Underworld: [`frozen/vander`](/iris/biomes/frozen/vander):** rarity `1`, altitude `150..185` blocks above the surface, top mode `NOISE`, maximum thickness `76`, carving biome `carving/ice/rime-garden`; decorators inherit and objects inherit.
+- **Underworld: [`frozen/vander`](/iris/biomes/frozen/vander):** rarity `1`, altitude `110..145` blocks above the surface, top mode `NOISE`, maximum thickness `72`, carving biome `carving/ice/needle-thicket`; decorators inherit and objects inherit.
+- **Underworld: [`frozen/vander`](/iris/biomes/frozen/vander):** rarity `1`, altitude `220..270` blocks above the surface, top mode `NOISE`, maximum thickness `80`, carving biome `carving/ice/ice-forest`; decorators inherit and objects inherit.
 
 ## Inspect in game
 

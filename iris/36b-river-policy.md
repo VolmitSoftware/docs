@@ -160,22 +160,22 @@ The settings list has every field of [cave pools](/iris/studio/settings/water-po
 
 ## Managed pack policies
 
-The Overworld and Underworld packs use the same policies. The dimension sets rainfall `1.2` and pond density `1.5`, and lists the temperate beaches (`temperate/shore/beach`, `temperate/shore/oak-beach`) as shore biomes. Both dimensions set `hydrology.density` to `0.5`, which halves eligible feature frequency after these local policies apply, and turn on `hydrology.climate` with `SIMPLEX` zones at zoom `24`, dryness `0.5`, transition `0.15` and dry rainfall `0`, so the dry zones start no streams or ponds of their own and the policies below apply in full inside the wet zones.
+The Overworld and Underworld packs use the same rainfall and pond policies. The dimension sets rainfall `1.2` and pond density `1.5`. Both dimensions set `hydrology.density` to `0.5`, which halves eligible feature frequency after these local policies apply, and turn on `hydrology.climate` with `SIMPLEX` zones at zoom `24`, dryness `0.5`, transition `0.15` and dry rainfall `0`, so the dry zones start no streams or ponds of their own and the policies below apply in full inside the wet zones.
 
-| Region | `rainfall` | `pondDensity` | `shoreBiomes` |
-|--------|-----------:|--------------:|---------------|
-| `estranged` | `1.28` | inherit | `temperate/shore/beach`, `temperate/shore/oak-beach`, `ocean/shore/beach` |
-| `forests` | `1.35` | inherit | `temperate/shore/beach`, `temperate/shore/oak-beach` |
-| `frozen` | `1.05` | inherit | `frozen/shore/beach` |
-| `hot` | `0.9` | inherit | `hot/shore/beach`, `hot/shore/beach-grass`, `mesa/shore/beach`, `savanna/shore/beach` |
-| `magnetics` | `0.9` | inherit | `temperate/shore/beach`, `ocean/shore/beach` |
-| `mushroom` | `1.69` | `2` | `mushroom/shore/beach` |
-| `prismatics` | `0.92` | inherit | `prismatics/shore` |
-| `swamp` | `1.8` | `2` | `swamp/shore/beach` |
-| `temperate` | `1.44` | inherit | `temperate/shore/beach`, `temperate/shore/oak-beach`, `ocean/shore/beach` |
-| `terralost` | `1.6` | `2` | `tundra/shore/beach` |
-| `tropical` | `1.77` | `2.5` | `tropical/island-beach`, `tropical/beach`, `tropical/beach-bamboo`, `tropical/beach-charred` |
-| `tundra` | `1.21` | inherit | `tundra/shore/beach`, `tundra/shore/beach-stone` |
+| Region | `rainfall` | `pondDensity` |
+|--------|-----------:|--------------:|
+| `estranged` | `1.28` | inherit |
+| `forests` | `1.35` | inherit |
+| `frozen` | `1.05` | inherit |
+| `hot` | `0.9` | inherit |
+| `magnetics` | `0.9` | inherit |
+| `mushroom` | `1.69` | `2` |
+| `prismatics` | `0.92` | inherit |
+| `swamp` | `1.8` | `2` |
+| `temperate` | `1.44` | inherit |
+| `terralost` | `1.6` | `2` |
+| `tropical` | `1.77` | `2.5` |
+| `tundra` | `1.21` | inherit |
 
 | Biome | Policy |
 |-------|--------|
@@ -186,8 +186,9 @@ The Overworld and Underworld packs use the same policies. The dimension sets rai
 | `hot/desert-dunes` | rainfall `0.9` |
 | `ocean/deep`, `prismatics/white` | `streams: BLOCK` |
 | `tropical/volcanic-plains`, `tropical/volcanoes` | rainfall `1.8`, pond density `3`, fluid `lava`, `climateZones: false` |
+| `carving/ice`, `carving/moss`, `carving/sulfur` and most of their children | fluid `water` in Overworld and `lava` in Underworld, own `cavePools`; `carving/ice` and `carving/ice/crevasse-field` add `crevasses` |
 
-Children of these biomes that leave a value unset take it from the biome they grow inside. Pond surfaces inside the climate zones follow the zone wetness, not rainfall, so the regions at rainfall `0.9` and `0.92` keep their ponds full inside the wet zones; their rainfall still thins stream heads and shrinks the catchment that drains off them. The volcanic biomes fill the streams, rivers, ponds and lakes inside them with lava and keep them in every climate zone. No managed policy sets `shoreBiomeWidth`, so the shore biome band is off in both packs and the water runs through each biome's own ground. A fork that sets a width on the dimension gets these beaches along every river, pond and lake.
+Children of these biomes that leave a value unset take it from the biome they grow inside. Pond surfaces inside the climate zones follow the zone wetness, not rainfall, so the regions at rainfall `0.9` and `0.92` keep their ponds full inside the wet zones; their rainfall still thins stream heads and shrinks the catchment that drains off them. The volcanic biomes fill the streams, rivers, ponds and lakes inside them with lava and keep them in every climate zone. No managed policy sets `shoreBiomes` or `shoreBiomeWidth`, so the shore biome band is off in both packs and the water runs through each biome's own ground. A fork that wants beaches along rivers, ponds and lakes sets a width on the dimension and lists shore biomes on its regions.
 
 Related:
 

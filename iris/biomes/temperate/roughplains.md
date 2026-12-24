@@ -2,7 +2,7 @@
 title: "Biome Atlas — Rough Plains"
 description: "Iris biome atlas entry for temperate/roughplains in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,13 +44,13 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
 - **Surface:** One grass block where slope is at most 4, then two dirt blocks, 1–3 dirt/coarse-dirt blocks, and 6–18 dirt/stone blocks. The lower layers have no slope gate, so steep columns retain soil when grass is rejected. Wall palette: `minecraft:andesite`, `minecraft:stone`, `minecraft:cobblestone`.
-- **Content:** 2 object placement rule(s) drawing from 32 object key(s), including `trees/oak/antioch1`, `trees/oak/antioch2`, `trees/oak/antioch4`, `trees/oak/antioch5`, `trees/oak/antioch6`, `trees/oak/antioch7`, `trees/oak/antioch8`, and 25 more. 5 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, and 6 more. Seven above-terrain ore deposit rules mineralize buried and cave-air-facing floating bodies at their authored frequency, while exterior terrain candidates may replace only exact `minecraft:stone` unless this biome's override is configured.
+- **Content:** 2 object placement rule(s) drawing from 32 object key(s), including `trees/oak/antioch1`, `trees/oak/antioch2`, `trees/oak/antioch4`, `trees/oak/antioch5`, `trees/oak/antioch6`, `trees/oak/antioch7`, `trees/oak/antioch8`, and 25 more. 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 7 more. Seven above-terrain ore deposit rules mineralize buried and cave-air-facing floating bodies at their authored frequency, while exterior terrain candidates may replace only exact `minecraft:stone` unless this biome's override is configured.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_roughplains_f02a733d`.
 - **Surface:** One netherrack block where slope is at most 4, then netherrack layers of 2, 1–3, and 6–18 blocks. These lower layers share Overworld thickness and noise settings without a slope gate. Wall palette: `minecraft:basalt`, `minecraft:netherrack`, `minecraft:blackstone`.
-- **Content:** 2 object placement rule(s) drawing from 32 object key(s), including `underworld/wastes/trees/oak/antioch1`, `underworld/wastes/trees/oak/antioch2`, `underworld/wastes/trees/oak/antioch4`, `underworld/wastes/trees/oak/antioch5`, `underworld/wastes/trees/oak/antioch6`, `underworld/wastes/trees/oak/antioch7`, `underworld/wastes/trees/oak/antioch8`, and 25 more. 6 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:crimson_stem`.
+- **Content:** 2 object placement rule(s) drawing from 32 object key(s), including `underworld/wastes/trees/oak/antioch1`, `underworld/wastes/trees/oak/antioch2`, `underworld/wastes/trees/oak/antioch4`, `underworld/wastes/trees/oak/antioch5`, `underworld/wastes/trees/oak/antioch6`, `underworld/wastes/trees/oak/antioch7`, `underworld/wastes/trees/oak/antioch8`, and 25 more. 6 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:crimson_stem`, `minecraft:air`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.

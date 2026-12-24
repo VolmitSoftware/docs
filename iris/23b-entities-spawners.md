@@ -2,7 +2,7 @@
 title: "Entities & Spawners"
 description: "Iris documentation: Entities & Spawners"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T19:10:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -122,6 +122,7 @@ The `mythicmobs` namespace selects Iris's MythicMobs provider, and `JumpingSpide
 | `glowing` | boolean | `false` | Outline visible through blocks |
 | `gravity` | boolean | `true` | Off leaves the mob floating where it spawned |
 | `invulnerable` | boolean | `false` | Only creative-mode players can damage it |
+| `fireproof` | boolean | `false` | Fire, lava and magma blocks do not hurt it |
 | `silent` | boolean | `false` | Suppresses the mob's sounds |
 | `pickupItems` | boolean | `false` | Whether it can pick up dropped gear |
 | `removable` | boolean | `true` | Allows native distance despawning. Set false for a permanent set-piece mob; `keepEntity` and `world.forcePersistEntities` also prevent distance despawning |

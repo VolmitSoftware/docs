@@ -1,8 +1,8 @@
 ---
 title: "Shorelines"
-description: "Paired atlas reference for 17 direct shoreline roots and two unselected shoreline assets"
+description: "Paired atlas reference for 17 direct shoreline roots"
 published: true
-date: 2026-10-24T00:00:00.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, shore"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -24,7 +24,6 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`. Eac
 | `hot/shore/beach` | `hot` (1/4 slots; region rarity 3, weight `1/3`) | `hot` (1/4 slots; region rarity 3, weight `1/3`) | `1` / `1` | `minecraft:sand`, `minecraft:dirt`, `minecraft:smooth_sandstone` / `minecraft:blackstone`, `minecraft:smooth_basalt` |
 | `hot/shore/beach-grass` | `hot` (1/4 slots; region rarity 3, weight `1/3`) | `hot` (1/4 slots; region rarity 3, weight `1/3`) | `1` / `1` | `minecraft:grass_block`, `minecraft:dirt`, `minecraft:smooth_sandstone`, `minecraft:sand` / `minecraft:basalt`, `minecraft:blackstone`, `minecraft:smooth_basalt` |
 | `mesa/shore/beach` | `hot` (1/4 slots; region rarity 3, weight `1/3`) | `hot` (1/4 slots; region rarity 3, weight `1/3`) | `1` / `1` | `minecraft:red_sand`, `minecraft:red_sandstone`, `minecraft:red_sandstone_slab`, `minecraft:air` / `minecraft:blackstone`, `minecraft:smooth_basalt`, `minecraft:blackstone_slab`, `minecraft:air` |
-| `mountain/shore/beach` | Not selected | Not selected | `1` / `1` | `minecraft:stone`, `minecraft:andesite`, `minecraft:stone_slab`, `minecraft:air` / `minecraft:blackstone`, `minecraft:basalt`, `minecraft:polished_blackstone_brick_slab`, `minecraft:air` |
 | `mushroom/shore/beach` | `mushroom` (1/1 slots; region rarity 15, weight `1/15`) | `mushroom` (1/1 slots; region rarity 15, weight `1/15`) | `1` / `1` | `minecraft:stone`, `minecraft:andesite`, `minecraft:dirt`, `minecraft:stone_slab`, `minecraft:andesite_slab`, and 1 more / `minecraft:blackstone`, `minecraft:basalt`, `minecraft:polished_blackstone_brick_slab`, `minecraft:blackstone_slab`, `minecraft:air` |
 | `ocean/shore/beach` | `magnetics` (1/2 slots; region rarity 15, weight `1/15`); `temperate` (1/3 slots; region rarity 1, weight `1/1`) | `magnetics` (1/2 slots; region rarity 15, weight `1/15`); `temperate` (1/3 slots; region rarity 1, weight `1/1`) | `1` / `1` | `minecraft:grass_block`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`, `minecraft:andesite` / `minecraft:basalt`, `minecraft:blackstone` |
 | `prismatics/shore` | `prismatics` (1/1 slots; region rarity 20, weight `1/20`) | `prismatics` (1/1 slots; region rarity 20, weight `1/20`) | `1` / `1` | `minecraft:white_concrete_powder`, `minecraft:orange_concrete_powder`, `minecraft:magenta_concrete_powder`, `minecraft:light_blue_concrete_powder`, `minecraft:yellow_concrete_powder`, and 27 more / `minecraft:quartz_block`, `minecraft:magma_block`, `minecraft:nether_wart_block`, `minecraft:warped_wart_block`, `minecraft:glowstone`, and 8 more |
@@ -38,7 +37,6 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`. Eac
 | `tropical/island-beach` | `tropical` (1/4 slots; region rarity 2, weight `1/2`) | `tropical` (1/4 slots; region rarity 2, weight `1/2`) | `1` / `1` | `minecraft:sand`, `minecraft:dirt`, `minecraft:smooth_sandstone`, `minecraft:sandstone_slab`, `minecraft:smooth_sandstone_slab`, and 1 more / `minecraft:blackstone`, `minecraft:smooth_basalt`, `minecraft:blackstone_slab`, `minecraft:air` |
 | `tundra/shore/beach` | `terralost` (1/1 slots; region rarity 5, weight `1/5`); `tundra` (1/2 slots; region rarity 2, weight `1/2`) | `terralost` (1/1 slots; region rarity 5, weight `1/5`); `tundra` (1/2 slots; region rarity 2, weight `1/2`) | `1` / `1` | `minecraft:sand`, `minecraft:dirt`, `minecraft:sandstone_slab`, `minecraft:smooth_sandstone_slab`, `minecraft:air` / `minecraft:blackstone`, `minecraft:blackstone_slab`, `minecraft:air` |
 | `tundra/shore/beach-stone` | `tundra` (1/2 slots; region rarity 2, weight `1/2`) | `tundra` (1/2 slots; region rarity 2, weight `1/2`) | `1` / `1` | `minecraft:stone`, `minecraft:andesite`, `minecraft:dirt`, `minecraft:stone_slab`, `minecraft:andesite_slab`, and 1 more / `minecraft:blackstone`, `minecraft:basalt`, `minecraft:polished_blackstone_brick_slab`, `minecraft:blackstone_slab`, `minecraft:air` |
-| `vanilla/stony_shore` | Not selected | Not selected | `1` / `1` | `minecraft:white_concrete_powder`, `minecraft:orange_concrete_powder`, `minecraft:magenta_concrete_powder`, `minecraft:light_blue_concrete_powder`, `minecraft:yellow_concrete_powder`, and 27 more / `minecraft:quartz_block`, `minecraft:magma_block`, `minecraft:nether_wart_block`, `minecraft:warped_wart_block`, `minecraft:glowstone`, and 8 more |
 
 ## Shared paired behavior
 
@@ -50,7 +48,7 @@ Both packs keep the same shoreline load keys and broadly the same generator band
 
 This is the pack's snow-and-ice shoreline rather than a recolored sand beach.
 
-**`frozen/shore/beach`: Frozen Beach.** `plain` maps to `-5..1` relative to the dimension fluid height. Overworld uses `minecraft:snow_block`, `minecraft:grass_block`, `minecraft:dirt`, a one-to-seven-block `minecraft:packed_ice` sea layer, and snow slabs; it decorates with `minecraft:snow` and places `snippet/procedural-objects/frozen/magical-ice-surface`. Underworld uses `minecraft:blackstone` and `minecraft:basalt`, replaces the sea layer with blackstone, and uses `snippet/procedural-objects/frozen/magical-blackstone-surface` plus the shared surface-quartz decorator. Both packs share compact spires, drift boulders, shard fans, frost blooms, and sprigs, with matching chances, seeds, and support settings.
+**`frozen/shore/beach`: Frozen Beach.** `plain` maps to `-5..1` relative to the dimension fluid height. Overworld uses `minecraft:snow_block`, `minecraft:grass_block`, `minecraft:dirt`, a one-to-seven-block `minecraft:packed_ice` sea layer, and snow slabs; it decorates with `minecraft:snow` and places `snippet/procedural-objects/ice/ice-formations`. Underworld uses `minecraft:blackstone` and `minecraft:basalt`, replaces the sea layer with blackstone, and uses `snippet/procedural-objects/ice/blackstone-formations` plus the shared surface-quartz decorator. Both packs share compact spires, drift boulders, shard fans, frost blooms, and sprigs, with matching chances, seeds, and support settings.
 
 ### Hot, grassy, mesa and savanna shores
 
@@ -64,11 +62,9 @@ These four share the Hot region but differ in surface mix and vegetation, so the
 
 **`savanna/shore/beach`: Savanna Beach.** `plain` maps to `0..0` relative to the dimension fluid height. Overworld uses `minecraft:grass_block`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`, `minecraft:andesite`, decorates with `minecraft:short_grass`, `minecraft:sugar_cane`, and places `clutter/obelisk1`, `clutter/obelisk2`, `clutter/obelisk3`, `clutter/obelisk4`, and 7 more. Underworld uses `minecraft:basalt`, `minecraft:blackstone`, decorates with `minecraft:fire`, `minecraft:basalt`, and places `underworld/basalt/clutter/obelisk1`, `underworld/basalt/clutter/obelisk2`, `underworld/basalt/clutter/obelisk3`, `underworld/basalt/clutter/obelisk4`, and 7 more.
 
-### Mountain, ocean and temperate shores
+### Ocean and temperate shores
 
-The general-purpose sand shores split into exposed mountain/ocean treatments and two temperate variants; the oak beach carries its own object and vegetation treatment.
-
-**`mountain/shore/beach`: Mountain Beach.** `plain` maps to `0..2` relative to the dimension fluid height. Overworld uses `minecraft:stone`, `minecraft:andesite`, `minecraft:stone_slab`, `minecraft:air`, decorates with none declared, and places `clutter/bincluster1`. Underworld uses `minecraft:blackstone`, `minecraft:basalt`, `minecraft:polished_blackstone_brick_slab`, `minecraft:air`, decorates with none declared, and places `underworld/basalt/clutter/bincluster1`.
+The general-purpose sand shores split into an exposed ocean treatment and two temperate variants; the oak beach carries its own object and vegetation treatment.
 
 **`ocean/shore/beach`: Ocean Beach.** `ocean` maps to `-30..-20` relative to the dimension fluid height. Overworld uses `minecraft:grass_block`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`, `minecraft:andesite`, decorates with `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, and 10 more, and places none declared. Underworld uses `minecraft:basalt`, `minecraft:blackstone`, decorates with `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:basalt`, and places none declared.
 
@@ -106,19 +102,17 @@ All four are direct Tropical slots. Bamboo vegetation, charred black surfaces an
 
 **`tropical/island-beach`: Tropical Island Beach.** `plain` maps to `3..7` relative to the dimension fluid height. Overworld uses `minecraft:sand`, `minecraft:dirt`, `minecraft:smooth_sandstone`, `minecraft:sandstone_slab`, `minecraft:smooth_sandstone_slab`, and 1 more, decorates with `minecraft:jungle_button`, `minecraft:sugar_cane`, and places `trees/jungle/palm1`, `trees/jungle/palm2`, `trees/jungle/palm3`, `trees/jungle/palm4`, and 4 more. Underworld uses `minecraft:blackstone`, `minecraft:smooth_basalt`, `minecraft:blackstone_slab`, `minecraft:air`, decorates with `minecraft:crimson_button`, `minecraft:basalt`, and places `underworld/basalt/trees/jungle/palm1`, `underworld/basalt/trees/jungle/palm2`, `underworld/basalt/trees/jungle/palm3`, `underworld/basalt/trees/jungle/palm4`, and 4 more.
 
-### Tundra and nominal stony shores
+### Tundra shores
 
-The tundra roots distinguish cold sediment from a deliberately stony coast. Despite its key and vanilla derivative, the `vanilla/stony_shore` file is materially prismatic: its Overworld layers span every concrete-powder and concrete color, and its Underworld counterpart uses a broad Nether accent palette.
+The tundra roots distinguish cold sediment from a deliberately stony coast.
 
 **`tundra/shore/beach`: Tundra Beach.** `plain` maps to `-5..1` relative to the dimension fluid height. Overworld uses `minecraft:sand`, `minecraft:dirt`, `minecraft:sandstone_slab`, `minecraft:smooth_sandstone_slab`, `minecraft:air`, decorates with `minecraft:turtle_egg`, `minecraft:stone_button`, `minecraft:air`, `minecraft:sugar_cane`, and places none declared. Underworld uses `minecraft:blackstone`, `minecraft:blackstone_slab`, `minecraft:air`, decorates with `minecraft:magma_block`, `minecraft:polished_blackstone_button`, `minecraft:air`, `minecraft:basalt`, and places none declared.
 
 **`tundra/shore/beach-stone`: Tundra Stone Beach.** `plain` maps to `-5..1` relative to the dimension fluid height. Overworld uses `minecraft:stone`, `minecraft:andesite`, `minecraft:dirt`, `minecraft:stone_slab`, `minecraft:andesite_slab`, and 1 more, decorates with none declared, and places none declared. Underworld uses `minecraft:blackstone`, `minecraft:basalt`, `minecraft:polished_blackstone_brick_slab`, `minecraft:blackstone_slab`, `minecraft:air`, decorates with none declared, and places none declared.
 
-**`vanilla/stony_shore`: Stony Shore.** `plain` maps to `-3..4` relative to the dimension fluid height. Overworld uses `minecraft:white_concrete_powder`, `minecraft:orange_concrete_powder`, `minecraft:magenta_concrete_powder`, `minecraft:light_blue_concrete_powder`, `minecraft:yellow_concrete_powder`, and 27 more, decorates with none declared, and places none declared. Underworld uses `minecraft:quartz_block`, `minecraft:magma_block`, `minecraft:nether_wart_block`, `minecraft:warped_wart_block`, `minecraft:glowstone`, and 8 more, decorates with none declared, and places none declared.
-
 ## Child and floating variants
 
-None of the 19 shoreline assets declares `children` or `floatingChildBiomes`. Seventeen are directly selected; `mountain/shore/beach` and `vanilla/stony_shore` are selected by no region list or hydrology policy.
+None of the 17 shoreline roots declares `children` or `floatingChildBiomes`.
 
 ## Inspect shorelines in game
 
@@ -138,4 +132,4 @@ Shore biomes omit `terrain3D`. Adjacent land profiles reduce deformation near fl
 
 Underworld matches the Estranged shore list and shape settings in Overworld. Both select Sand Beach or Temperate Oak Beach, with shore heights 0.75 to 2.25, shore-height zoom 3.2, and shore-biome zoom 2.5.
 
-Both packs select `temperate/shore/beach`, `temperate/shore/oak-beach`, or `ocean/shore/beach` for Temperate shores, and the Temperate and Estranged `hydrologyPolicy.shoreBiomes` lists name the same three biomes ([36b - Hydrology Policy](/iris/36b-river-policy#shore-biomes)). Underworld retains its Nether palettes.
+Both packs select `temperate/shore/beach`, `temperate/shore/oak-beach`, or `ocean/shore/beach` for Temperate shores. Underworld retains its Nether palettes.

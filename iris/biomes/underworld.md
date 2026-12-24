@@ -2,7 +2,7 @@
 title: "Underworld"
 description: "Dimension-wide context for the Iris Underworld biome atlas"
 published: true
-date: 2026-10-31T00:00:00.000Z
+date: 2026-12-24T16:43:00.000Z
 tags: "iris, biomes, underworld"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -29,7 +29,7 @@ Both packs use `surfaceDetail: 0.5` on nonflat terrain generators to smooth smal
 
 ## 3D terrain
 
-The paired packs configure 197 active biome profiles and 23 explicit protected identities. Mountain and cliff profiles add shelves, undercuts, and fissures. Wetlands, water basins, and loose dunes keep their height-based terrain. Rivers, ponds and lakes come from hydrology, with the same settings in both packs and each dimension's own fluid.
+The paired packs configure 201 active biome profiles and 23 explicit protected identities. Mountain and cliff profiles add shelves, undercuts, and fissures. Wetlands, water basins, and loose dunes keep their height-based terrain. Rivers, ponds and lakes come from hydrology, with the same settings in both packs and each dimension's own fluid.
 
 Every reachable land root and ordinary child has an explicit setting. [Terrain shaping](/iris/biomes/terrain-shaping) lists the profile families and protected identities. The per-biome tables give exact amplitudes, feature scales, crack dimensions, and slope gates.
 
@@ -49,9 +49,9 @@ The twelve regions and the global Deep Dark band remain recognizable at the same
 
 ## Structures and terrain parity
 
-Underworld does not copy Overworld ores, deposits, native structures, palettes, or object assets blindly. Those systems are intentionally independent. Terrain shape, selection geometry, child layout, cave shapes, and floating-island geometry follow Overworld. Procedural shapes, chances, seeds, support settings, and paired object placement controls also match, with Nether materials and assets.
+Underworld does not copy Overworld ores, deposits, native structures, palettes, or object assets blindly. Those systems are intentionally independent. The towns, castles, dungeons and other [generated structures](/iris/46-overworld-structures#in-underworld) share their keys and placements with Overworld and are built of Nether materials. Terrain shape, selection geometry, child layout, cave shapes, and floating-island geometry follow Overworld. Procedural shapes, chances, seeds, support settings, and paired object placement controls also match, with Nether materials and assets.
 
-Frozen surface decorations use compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Soul forms use soul soil and bone. Blackstone forms use blackstone and crying obsidian. Frozen cave rocks and Jungle cave trees use `scale.size: 0.375`. The tree placements in Jungle, Lush, Moss Pillars, and Swamp caves use `density: 2`, as do Mushroom cave fungi placements.
+Frozen surface decorations use compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Soul forms use soul soil and bone. Blackstone forms use blackstone and crying obsidian. The rocks of the [Rime Garden](/iris/biomes/carving/ice) caves use `scale.size: 0.375`. The tree placements in Swamp caves use `density: 2`, as do Mushroom cave fungi placements.
 
 The active biome keys, region display names, selector lists, and rarity weights match Overworld. Estranged uses the same shore heights, shore scale, and shore list. Hydrology geometry and rainfall policies also match. Fluids, bed materials, and aquatic plants retain their dimension-specific settings.
 

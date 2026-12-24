@@ -2,7 +2,7 @@
 title: "Ocean Warm — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for ocean/warm"
 published: true
-date: 2026-12-20T21:00:00.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -14,7 +14,7 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Both packs** · `ocean/warm` uses `procedural/coral/ocean/reef-branch`, `procedural/coral/ocean/reef-brain`, `procedural/coral/ocean/reef-fan`.
+- **Both packs** · `ocean/warm` uses `procedural/coral/large-branch-coral`, `procedural/coral/large-brain-coral`, `procedural/coral/fan-coral`.
 
 ## Selection role and weight
 
@@ -33,13 +33,13 @@ The terrain generators use `surfaceDetail: 0.5` to smooth small surface variatio
 
 ## Overworld treatment
 
-Both packs procedurally construct the `reef-branch`, `reef-brain` and `reef-fan` forms. Overworld builds them from coral blocks with sea-pickle tips; Underworld preserves the geometry with magma blocks and glowstone tips.
+Both packs procedurally construct the `large-branch-coral`, `large-brain-coral` and `fan-coral` forms. Overworld builds them from coral blocks with sea-pickle tips; Underworld preserves the geometry with magma blocks and glowstone tips.
 
 Derivative `minecraft:warm_ocean`; vanilla derivative `minecraft:warm_ocean`. Primary sea palette: `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`. Decorator blocks: `minecraft:kelp_plant`, `minecraft:seagrass`, `minecraft:tall_seagrass`. Object set: `clutter/coralpink1`, `clutter/coralpink2`, `clutter/coralpink3`, `clutter/coralpink4`, `clutter/coralpurp1`, `clutter/coralpurp2`, `clutter/coralpurp3`, `clutter/coralred1`, and 11 more.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`. Decorator blocks: `minecraft:lava`. Object set: `underworld/basalt/clutter/coralpink1`, `underworld/basalt/clutter/coralpink2`, `underworld/basalt/clutter/coralpink3`, `underworld/basalt/clutter/coralpink4`, `underworld/basalt/clutter/coralpurp1`, `underworld/basalt/clutter/coralpurp2`, `underworld/basalt/clutter/coralpurp3`, `underworld/basalt/clutter/coralred1`, and 11 more. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_ocean_warm_11ab4f7c`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`. Decorator blocks: `minecraft:lava`, `minecraft:air`. Object set: `underworld/basalt/clutter/coralpink1`, `underworld/basalt/clutter/coralpink2`, `underworld/basalt/clutter/coralpink3`, `underworld/basalt/clutter/coralpink4`, `underworld/basalt/clutter/coralpurp1`, `underworld/basalt/clutter/coralpurp2`, `underworld/basalt/clutter/coralpurp3`, `underworld/basalt/clutter/coralred1`, and 11 more. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_ocean_warm_11ab4f7c`.
 
 ## Child and floating variants
 

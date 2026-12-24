@@ -2,7 +2,7 @@
 title: "Dripstone Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/drip"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -26,15 +26,15 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
-| `drip` | `noise/shared/stone/ravine-chambers` / `noise/shared/ravines/drip-deep-y700` | `shapes/stone/dripstone-cathedral` |
-| `drip-child` | `noise/shared/stone/warped-ravine-chambers` / `noise/shared/ravines/drip-high-warp-y700` | `shapes/stone/stalactite-thicket` |
+| `drip` | `noise/shared/stone/ravine-chambers` | `shapes/stone/dripstone-cathedral` |
+| `drip-child` | `noise/shared/stone/warped-ravine-chambers` | `shapes/stone/stalactite-thicket` |
 
 Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/stone/dripstone-cathedral` | 5 × 6–8 | 42 × 32 | Variable, thickness 4, spacing 21 |
-| `shapes/stone/stalactite-thicket` | 3 × 5–7 | 25 × 20 | Variable, thickness 4, spacing 10 |
+| `shapes/stone/dripstone-cathedral` | 5 × 6–8 | 72 × 42 | Variable, thickness 5, spacing 17 |
+| `shapes/stone/stalactite-thicket` | 3 × 5–7 | 38 × 26 | Variable, thickness 5, spacing 13 |
 
 On Bukkit, use `/iris goto cave shapes/stone/dripstone-cathedral` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -44,10 +44,10 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `estranged` | `carving/drip` | 525 | 3686 |
-| `swamp` | `carving/drip` | 191 | 1366 |
-| `temperate` | `carving/drip` | 525 | 3686 |
-| `tropical` | `carving/drip` | 537 | 3770 |
+| `estranged` | `carving/drip` | 450 | 2750 |
+| `swamp` | `carving/drip` | 250 | 1400 |
+| `temperate` | `carving/drip` | 450 | 2750 |
+| `tropical` | `carving/drip` | 400 | 2750 |
 
 ## Terrain and generator
 
@@ -61,11 +61,11 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 Pointed dripstone stacks stop at four blocks in the parent and seven in the thicket.
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:tuff`, `minecraft:granite`, `minecraft:dripstone_block`. Decorator blocks: `minecraft:pointed_dripstone`. Object set: `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/rock1`, `clutter/rock2`, and 9 more.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:tuff`, `minecraft:granite`, `minecraft:dripstone_block`. Decorator blocks: `minecraft:pointed_dripstone`. Object set: `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/rock1`, `clutter/rock2`, and 8 more.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:magma_block`. Decorator blocks: `minecraft:basalt`. Object set: `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/stoneclutt6`, `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, `underworld/soul/clutter/stoneclutt3`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, and 9 more. Custom registered biome id: `underworld_carving_drip_2597caf8`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:magma_block`. Decorator blocks: `minecraft:basalt`. Object set: `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/stoneclutt6`, `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, `underworld/soul/clutter/stoneclutt3`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, and 8 more. Custom registered biome id: `underworld_carving_drip_2597caf8`.
 
 ## Child and floating variants
 

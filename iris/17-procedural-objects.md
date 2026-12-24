@@ -2,7 +2,7 @@
 title: "Procedural Objects"
 description: "Write recipes for trees, rocks, crystals, ruins and other objects that Iris builds from parts"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T20:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -17,7 +17,7 @@ Two kinds of recipe have pages of their own:
 - [17c - Procedural Buildings](/iris/17c-procedural-buildings) for houses, towers, rooms and furniture.
 {.links-list}
 
-The [Procedural](/iris/studio/56-procedural) view and the [Object designer](/iris/studio/55-object-designer) of Iris Studio build recipes with a live preview. The settings list for [recipes](/iris/studio/settings/procedural) has every key with its default and its limits.
+The [Procedural](/iris/studio/56-procedural) view and the [Object designer](/iris/studio/55-object-designer) of Iris Studio build recipes with a live preview. [Generated structures](/iris/studio/63b-generated-structures) in its guide goes from one house to a whole village. The settings list for [recipes](/iris/studio/settings/procedural) has every key with its default and its limits.
 
 ## Make your first recipe
 
@@ -97,7 +97,8 @@ Parts are placed in the order you write them, and a later part replaces the bloc
 | `joined` | the parent's setting | `true` adds a block wherever a block of the part would meet another one only at an edge or corner. Thin leaning stems, spirals and small clusters then have no gaps. Leaves, plants, chains and pointed dripstone stay as they are, and so do buildings and placed objects |
 | `chance` | `1` | The chance that the part grows at all, together with its children |
 | `when` | none | A condition for the part, see [Params, choices and themes](#params-choices-and-themes) |
-| `turn` | `0` | Turns a box, wall, roof, steps, building or set of blocks clockwise, in degrees. Its children don't turn with it |
+| `mirror` | `false` | Swaps left and right of a box, wall, roof, steps, building, set of blocks or drawing, before it is turned. Its children stay as they are |
+| `turn` | `0` | Turns a box, wall, roof, steps, building, set of blocks or drawing clockwise, in degrees. Its children don't turn with it |
 | `anchor` | none | Names the spot for whatever places the object. A structure layout leads its path to the spot named `entrance` |
 | `children` | none | The parts that grow from this one |
 
@@ -164,7 +165,7 @@ What a curve runs along depends on the field. Fields such as `taper` and `leanCu
 
 ## Parts
 
-A part has one shape. This is what each looks like, with a recipe for most of them below.
+A part has one shape. This is what most of them look like, with recipes below.
 
 ![Twelve small objects, one for each kind of part: stem, blob, field, colony, branches, cluster, box, wall, roof, steps, blocks and building](/iris-assets/procedural/part-kinds.png)
 
@@ -180,6 +181,7 @@ A part has one shape. This is what each looks like, with a recipe for most of th
 | `box`, `wall`, `roof`, `steps` | Plinths, pyramids, rooms, gates, shrines, ruins |
 | `blocks` | Single blocks where you want them: signposts, benches, stalls |
 | `building` | A whole house or tower, see [17c](/iris/17c-procedural-buildings) |
+| `drawing` | A house or a piece no other shape gives, drawn by hand as a floor plan for every layer, see [17c](/iris/17c-procedural-buildings#draw-a-building-by-hand) |
 | `choose` | One of several parts, drawn for each variant |
 
 ### Stem
@@ -503,7 +505,7 @@ These build with stairs, slabs and fences of their material. What you grow from 
 | `wall` | Default | What it does |
 |--------|---------|--------------|
 | `length`, `height`, `thickness` | `9`, `4`, `1` | Size in blocks |
-| `openings` | none | Gates and windows, each with `count` (1), `width` (1), `height` (2), `sill` (1, or 0 for a doorway), `arched` and `filled` (with the role `window`) |
+| `openings` | none | Gates and windows, each with `count` (1), `width` (1), `height` (2), `sill` (1, or 0 for a doorway), `shape` (`SQUARE`, `ARCHED`, `POINTED` or `ROUND`, as for the [windows of a building](/iris/17c-procedural-buildings#walls-windows-and-doors)) and `filled` (with the role `window`) |
 | `battlements`, `coping` | `false` | Battlements, or a ledge of the role `trim`, on top |
 | `pillars`, `sloped` | none, `false` | Blocks between pillars in front of the wall, and whether they slope back like buttresses |
 | `broken` | `0` | How much of the top has crumbled, from 0 to 1 |
@@ -511,13 +513,18 @@ These build with stairs, slabs and fences of their material. What you grow from 
 | `roof` | Default | What it does |
 |--------|---------|--------------|
 | `width`, `depth` | those of its parent | Size in blocks |
-| `shape` | `GABLE` | `GABLE`, `HIP`, `GAMBREL`, `SHED`, `FLAT`, `CONE` or `DOME` |
-| `round` | `false` | For a round plan. Only a `CONE`, `DOME` or `FLAT` roof can be round |
+| `shape` | `GABLE` | `GABLE`, `HIP`, `GAMBREL`, `MANSARD`, `SHED`, `FLAT`, `CONE`, `DOME`, `WITCH_HAT`, `ONION` or `MUSHROOM`, see the [roofs of a building](/iris/17c-procedural-buildings#roofs) |
+| `round` | `false` | For a round plan. A `GABLE`, `HIP`, `GAMBREL` or `SHED` then becomes a `CONE` |
 | `ridge` | `LONG` | Direction of the ridge: `LONG`, `SIDEWAYS` or `FRONT_TO_BACK` |
 | `pitch` | `1` | Blocks it rises for every block inward, from 0.25 to 4 |
 | `overhang` | `1` | Blocks it reaches past the walls, up to 3 |
 | `flare` | `0` | Width of a flatter strip along the eaves |
 | `parapet`, `battlements` | `1`, `false` | The edge of a `FLAT` roof |
+| `bend`, `tilt`, `sag`, `sweep` | `0` | Leaning tips, crooked ridges and curled eaves |
+| `bulge`, `spots`, `ribs`, `twist` | `2`, `0`, `0`, `0` | Onions and mushrooms, with their spots and stripes |
+| `finial`, `crest`, `lanterns`, `turrets` | one block of `trim` on domes and steep roofs, `false`, `false`, `0` | Posts, railings, lights and small turrets on it |
+
+The last three rows work as they do for the [roofs of a building](/iris/17c-procedural-buildings#roofs), which also says which shape uses what.
 
 | `steps` | Default | What it does |
 |---------|---------|--------------|
@@ -590,7 +597,7 @@ A gate in a town wall takes one `wall` part. Save it as `procedural/sites/town-g
         "length": 21, "height": 7, "thickness": 3,
         "battlements": true,
         "openings": [
-          {"count": 1, "width": 3, "height": 4, "sill": 0, "arched": true},
+          {"count": 1, "width": 3, "height": 4, "sill": 0, "shape": "ARCHED"},
           {"count": 4, "width": 1, "height": 2, "sill": 3, "filled": true}
         ]
       }
@@ -607,7 +614,7 @@ Places single blocks around the spot. Each entry has a position seen from the fr
 |-------|---------|--------------|
 | `right`, `up`, `out` | `0` | Position in blocks. Negative numbers go left, down and back |
 | `role` | the part's role | The material the block is cut from |
-| `form` | `FULL` | `FULL`, `STAIRS`, `SLAB`, `WALL`, `FENCE`, `FENCE_GATE`, `PANE`, `DOOR`, `TRAPDOOR`, `BUTTON` or `PRESSURE_PLATE` |
+| `form` | `FULL` | `FULL`, `WHOLE`, `STAIRS`, `SLAB`, `WALL`, `FENCE`, `FENCE_GATE`, `PANE`, `DOOR`, `TRAPDOOR`, `BUTTON` or `PRESSURE_PLATE`. `WHOLE` gives the full glass block when the material is a glass pane |
 | `turn` | `0` | Degrees it is turned clockwise from facing the front |
 | `upper` | `false` | Puts a slab, stair or trapdoor in the upper half of its spot |
 | `fixture` | none | A block of its own instead, with what it holds. See [Loot, spawners, signs and markers](#loot-spawners-signs-and-markers) |
@@ -772,17 +779,17 @@ Decorations are placed last, against blocks the parts left behind. Vines, lanter
 |------|-------|
 | `ABOVE` | On every block that is open above |
 | `BELOW` | Under every block that is open below |
-| `SIDE` | Against every open side |
+| `SIDE` | Against every open side, but not in the rooms of a building |
 | `TOP` | On the highest block of each column |
 | `BOTTOM` | Under the lowest block of each column |
 | `TIPS` | Past the end of every stem |
-| `GROUND` | On the ground around the object. On a slope each one lies on the ground in its own column |
+| `GROUND` | On the ground around the object. On a slope each one lies on the ground in its own column. The rooms of a building stay free |
 
 Vines, lichen, buds, torches, ladders, wall signs and other blocks that have to be fastened skip a spot where nothing whole holds them, such as the open side of a stair or slab. Lanterns, torches and candles can also stand on a fence, wall or chain, and lanterns can hang from one. Leaves carry only vines, lichen and hanging moss.
 
 ## Loot, spawners, signs and markers
 
-A block can hold something, in two places: as the `fixture` of a `blocks` entry or of furniture, or as a decoration. Fixtures and decorations take the same settings, except that only a fixture can be a sign.
+A block can hold something, in two places: as the `fixture` of a `blocks` entry, of furniture or of a character in a drawing, or as a decoration. Fixtures and decorations take the same settings, except that only a fixture can be a sign.
 
 | Field | What it does |
 |-------|--------------|
@@ -821,7 +828,7 @@ Two settings on the placement add more variety: `rotation` turns each object, an
 
 ## Reuse pieces with snippets
 
-A part, material, theme, room, piece of furniture or fixture that several recipes share can live in a [snippet](/iris/24-pack-mods-snippets). Save the bark once, as `snippet/procedural-material/weathered-bark.json`:
+A part, drawing, material, theme, room, piece of furniture or fixture that several recipes share can live in a [snippet](/iris/24-pack-mods-snippets). Save the bark once, as `snippet/procedural-material/weathered-bark.json`:
 
 ```json
 {
@@ -834,7 +841,7 @@ A part, material, theme, room, piece of furniture or fixture that several recipe
 }
 ```
 
-Then write `"snippet/procedural-material/weathered-bark"` in the place of a material in any recipe. The folders are `procedural-part`, `procedural-material`, `procedural-theme`, `procedural-room`, `procedural-furniture` and `procedural-fixture`.
+Then write `"snippet/procedural-material/weathered-bark"` in the place of a material in any recipe. The folders are `procedural-part`, `procedural-material`, `procedural-theme`, `procedural-room`, `procedural-furniture`, `procedural-fixture` and `procedural-drawing`.
 
 ## Recipe fields
 

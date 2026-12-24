@@ -2,7 +2,7 @@
 title: "Ochre Hollows - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/lava-lamp"
 published: true
-date: 2026-12-21T05:18:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -10,7 +10,7 @@ dateCreated: 2026-10-04T12:29:38.588Z
 
 `carving/lava-lamp` is selected through dimension `subterrainFeatures` beneath the Hot region in both built-in packs. A narrow lava stream runs through a winding passage with uneven banks, changing widths and an irregular roof. Dripstone, mushrooms, mineral clusters and hanging growth decorate the ochre rock.
 
-The `shapes/volcanic/magma-tubes` shape has 27 × 14 block chambers. Its columns are roughly 13–21 blocks apart and 5–7 blocks thick at the waist. Changes with height let the pillars lean or split.
+The `shapes/volcanic/magma-tubes` shape has 40 × 18 block chambers. Its columns are roughly 17–27 blocks apart and 6–9 blocks thick at the waist. Changes with height let the pillars lean or split.
 
 ## Named caves
 
@@ -24,13 +24,13 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/volcanic/magma-tubes` | 6–8 × 6 | 27 × 14 | Variable, spacing 13–21 |
+| `shapes/volcanic/magma-tubes` | 6–8 × 6 | 40 × 18 | Variable, spacing 17–27 |
 
 ## Procedural objects
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Both packs** · `carving/lava-lamp` uses `procedural/formations/carving/ochre-fallen-mineral`, `procedural/formations/carving/ochre-weathered-drips`, `procedural/fungi/carving/ochre-mineral-fungi`, `procedural/crystals/carving/ochre-mineral-flowers`.
+- **Both packs** · `carving/lava-lamp` uses `procedural/formations/carving/ochre-rubble`, `procedural/formations/carving/ochre-drips`, `procedural/fungi/carving/ochre-fungi`, `procedural/crystals/carving/ochre-flowers`.
 
 ## Selection and shape
 
@@ -45,8 +45,8 @@ The feature ID is `lava-lamp-tubes`. Its `allowedRegions: ["hot"]` restriction s
 | Absolute world Y band | `-172..-68` |
 | Placement spacing | `1280 blocks` |
 | Placement probability | `0.2` |
-| Vault height | `21 blocks` |
-| Radius | `15 blocks` |
+| Vault height | `29 blocks` |
+| Radius | `19 blocks` |
 | Continuous pillar spacing | `8` |
 | Roof and floor formation fraction | `0.11` |
 | Shape variation (`shapeWarp`) | `0.84` |
@@ -63,24 +63,24 @@ Floors, roofs and retaining boundaries remain solid. Decorations fit within the 
 
 ## Overworld treatment
 
-Dripstone and muted terracotta form the walls, with orange mineral patches and occasional basalt. The banks carry fallen mineral fragments, small calcite clusters, brown and red mushrooms, dry scrub and glow lichen. Pointed dripstone reaches three blocks from the floor and five from the ceiling; roots, weeping vines and occasional shroomlights hang between the mineral growth. Small funnel mushrooms provide scattered luminous gills.
+Dripstone and muted terracotta form the walls, with orange mineral patches and occasional basalt. The banks carry fallen mineral fragments, small calcite clusters, brown and red mushrooms, dry scrub and glow lichen. Pointed dripstone reaches three blocks from the floor and five from the ceiling; roots, weeping vines and occasional shroomlights hang between the mineral growth. Mushrooms stand four to eight blocks high.
 
 ## Underworld treatment
 
-Smooth basalt and netherrack carry ochre terracotta patches. Quartz clusters and basalt rubble occupy the banks, with crimson roots on nylium and small warped fungi. Hanging roots become weeping vines; the shared dripstone, lichen and lighting rates preserve the scale of the Overworld treatment.
+Smooth basalt and netherrack carry ochre terracotta patches. Quartz clusters and basalt rubble occupy the banks, with crimson roots on nylium and warped mushrooms. Hanging roots become weeping vines; the shared dripstone, lichen and lighting rates preserve the scale of the Overworld treatment.
 
 ## Decoration settings
 
 Decorator `chance` controls the scatter rate with `STATIC` and acts as a noise threshold with `SIMPLEX`. A noise threshold is not a percentage of surfaces. Eligible decorators share each surface, and support, clearance and fluid requirements affect placement.
 
-Procedural `chance` is a per-chunk placement roll; `density` is the number of attempts after that roll succeeds. Attempts can fail, so these settings do not guarantee an object count. Rubble is embedded one block into its support. Objects keep their authored sizes in larger rooms; crystal clusters use random shard directions.
+Procedural `chance` is a per-chunk placement roll; `density` is the number of attempts after that roll succeeds. Attempts can fail, so these settings do not guarantee an object count. Rubble is embedded one block into its support. Objects keep their sizes in larger rooms.
 
-| Placement | Kind | Surface | Chance | Density | Authored size |
+| Placement | Type | Surface | Chance | Density | Size in blocks |
 |---|---|---|---:|---:|---|
-| `ochre-fallen-mineral` | BOULDER | Floor | `0.85` | `3` | 3–4 blocks high |
-| `ochre-weathered-drips` | SPIRE | Ceiling | `0.8` | `2` | 3–5 blocks high |
-| `ochre-mineral-fungi` | FUNNEL fungus | Floor | `0.65` | `2` | 1–2-block stem; 1–2-block cap radius |
-| `ochre-mineral-flowers` | Random crystal cluster | Floor | `0.6` | `2` | 2–4 shards, 2–4 blocks long |
+| `ochre-rubble` | Rocks | Floor | `0.85` | `3` | 3–5 high, 4–12 wide |
+| `ochre-drips` | Hanging spikes | Ceiling | `0.8` | `2` | 4–5 high, 3–8 wide |
+| `ochre-fungi` | Mushrooms | Floor | `0.65` | `2` | 4–8 high, 5–11 wide |
+| `ochre-flowers` | Crystals | Floor | `0.6` | `2` | 2–6 high, 5–15 wide |
 
 ## Ecology
 

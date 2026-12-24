@@ -2,7 +2,7 @@
 title: "Generated Structures"
 description: "Write villages, walled towns, forts, crypts, stone circles and other sites as rules instead of a set of connected pieces"
 published: true
-date: 2026-12-24T03:40:00.000Z
+date: 2026-12-24T20:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-12-23T06:00:00.000Z
@@ -19,6 +19,8 @@ There are four kinds of layout:
 | [`dungeon`](#dungeons) | Rooms and corridors under the ground: crypts, dungeons, mines |
 
 A structure file sets either `layout` or `startPool`. Use a start pool for structures whose parts connect at fixed doorways, see [21 - Jigsaw Structures](/iris/21-jigsaw-structures).
+
+Iris Studio has a form for every setting on this page and a template for each kind. [Generated structures in Studio](/iris/studio/63b-generated-structures) shows the steps.
 
 ## Make a stone circle
 
@@ -90,6 +92,7 @@ Layouts use the same placements as other Iris structures, described under [Natur
 - `spacing` counts chunks from start to start. Leave it well above twice the `maxSizeChunks`.
 - A layout looks for level, dry ground near its start and moves there. If it finds none, it isn't placed at that spot, so use a smaller `spacing` in mountains.
 - Set `allowWater` to `true` to let a layout reach into water, and `underwater` to `true` to let it start there.
+- The biome's plants grow in the yards and up to 10 blocks around a layout, except those that hurt: fire, cacti, sweet berries, wither roses, magma blocks and campfires.
 - When two layouts want the same ground, the one with the larger `maxSizeChunks` stands. Native structures keep their ground, except those that lie at least 8 blocks below it.
 - To keep towns, castles and other large structures from standing side by side, give them all an `apart`. The smaller number of the two counts, and the one with the larger `maxSizeChunks` stands. This also works across placements with different spacing.
 
@@ -138,10 +141,13 @@ Surfaces such as `path`, `floor` and `blocks` are [palettes](/iris/16-surfaces-d
 | `stray` | `0` | Blocks an object may stand off its spot |
 | `gaps` | `0` | The share of the spots that stay empty |
 | `ground` | `FOLLOW` | `FOLLOW` gives every object its own level patch, `SMOOTH` evens out bumps, `LEVEL` flattens the whole site |
+| `maxCut` | `5` | How many blocks a `LEVEL` site may dig into the land or stand over it, up to 32. Where it takes more, the site moves aside |
+| `terraces` | `1` | How many terraces a `LEVEL` site with the `AXIS` pattern may step down through toward its entrance, up to 6 |
 | `maxSlope` | `0.5` | The steepest land it accepts, in blocks up per block along |
 | `clearance` | `6` | Trees whose branches are lower than this above the site are removed |
 | `floor` | none | Paves the whole site |
 | `path`, `pathWidth` | none, `3` | Paths from the entrance to the middle, down a `GRID`, along an `AXIS` or to every `SCATTER` object |
+| `steps` | the path | What the paths are made of where they climb. Stairs are turned uphill |
 | `retaining` | a slope | What holds the edges of ground that was cut or filled |
 | `fence` | none | Surrounds the site |
 
@@ -263,7 +269,7 @@ Main roads leave the square and fade out beyond the last house. Lanes branch off
 | `width`, `depth` | `[9, 15]`, `[8, 13]` | Size in blocks. A garden is as wide as its house |
 | `ground` | the biome's | What the ground is made of |
 | `plants`, `planted` | none, `1` | What grows on it, and how much of it is covered |
-| `furrow`, `furrowSpacing` | none, `4` | What replaces a row here and there, such as water, and the rows between |
+| `furrow`, `furrowSpacing` | none, `4` | What replaces a row here and there, such as water, and the rows between. It ends one block before the edge of the field, and slopes have none |
 | `objects`, `objectSpacing` | none, `2` | Objects in rows, such as orchard trees or a haystack |
 | `fence` | none | A fence, with its gate toward the road or the house |
 
@@ -277,7 +283,7 @@ With a `wall`, the houses and gardens stand inside a wall with towers. Every mai
 {
   "wall": {
     "height": 6,
-    "towers": {"roof": {"palette": [{"block": "minecraft:deepslate_tiles"}]}},
+    "towers": {"roofs": [{"shape": "CONE", "pitch": 1.6}]},
     "gates": {"width": 4},
     "moat": {"width": 5}
   }
@@ -313,7 +319,7 @@ This fort is built of the same houses, in spruce. Save it as `structures/example
       ],
       "wall": {
         "height": 6,
-        "towers": {"shape": "SQUARE", "width": 5, "roof": {"palette": [{"block": "minecraft:deepslate_tiles"}]}}
+        "towers": {"shape": "SQUARE", "width": 5, "roofs": [{"shape": "HIP", "pitch": 1.5}]}
       },
       "path": {"palette": [{"block": "minecraft:gravel"}, {"block": "minecraft:dirt_path"}]}
     }
@@ -355,11 +361,12 @@ Towns and compounds have the same walls. A wall stays level and steps up where t
 | `wall` | Default | What it does |
 |--------|---------|--------------|
 | `kind` | `STONE` | `STONE`, or `PALISADE` for pointed timber |
-| `role` | `rampart` | The theme's material it is built of. Materials named after it with `-trim` and `-floor` replace `trim` and `floor` |
+| `role` | `rampart` | The theme's material it is built of. Materials named after it with `-trim` and `-floor` replace `trim` and `floor`. The built-in packs use `masonry`, so their themes set `masonry-trim` for the foot and arches and `masonry-floor` for the walk and the floors of the towers |
 | `blocks` | stone bricks, or spruce logs | What it is built of when the theme has no such material |
 | `trim`, `floor` | like `blocks` | Its foot and arches, and the walk on top. A palisade has a walk of spruce planks |
 | `height`, `thickness` | `7`, `3` | Height of the walk, and thickness. A wall one block thick has no walk |
-| `battlements`, `overhang` | `true` | Battlements, and whether they stand out over the wall |
+| `battlements` | `SQUARE` | `SQUARE`, `POINTED` (each piece ends in a point), `SPIKED` (each piece carries a spike of the theme's role `finial`) or `NONE` for a plain ledge |
+| `overhang` | `true` | Whether the battlements stand out over the wall |
 | `stairs` | `true` | Stairs up to the walk on the inside |
 | `towers`, `gates` | see below | Its towers and gates |
 | `moat` | none | A ditch with a bridge at every gate. Left out where the land is too steep |
@@ -367,10 +374,31 @@ Towns and compounds have the same walls. A wall stays level and steps up where t
 | `towers` | Default | What it does |
 |----------|---------|--------------|
 | `shape` | `ROUND` | `ROUND`, `SQUARE` or `NONE` |
-| `width`, `rise` | `7`, `5` | Width, and height above the walk. From 4 up they have a room inside |
+| `width` | `7` | Width in blocks, from 3 to 21. An even width is rounded up |
+| `rise` | `5` | Height above the walk, from 0 to 24. From 4 up they have a room inside |
 | `spacing` | `28` | About how many blocks apart they stand along a long wall |
-| `roof` | open | Gives them pointed roofs |
+| `roofs` | open tops | Roofs to choose from, with the shapes and settings of a [building's roofs](/iris/17c-procedural-buildings#roofs). They take the roles `roof`, `trim`, `finial` and `light` of the theme |
 | `objects` | none | Your own towers instead. Their front looks inside |
+
+With a range for `width` or `rise`, every tower draws its own size, and the two beside a gate take the largest. A roof with a `when` is only chosen where its condition holds.
+
+This wall has towers of different heights under tall, bent hats, and iron spikes on its battlements if the theme sets `finial` to `minecraft:iron_bars`:
+
+```json
+{
+  "wall": {
+    "height": 8,
+    "battlements": "SPIKED",
+    "towers": {
+      "width": [5, 9],
+      "rise": [5, 14],
+      "roofs": [
+        {"shape": "WITCH_HAT", "pitch": 2.6, "overhang": 2, "bend": [0, 3], "finial": 2}
+      ]
+    }
+  }
+}
+```
 
 | `gates` | Default | What it does |
 |---------|---------|--------------|
@@ -381,7 +409,9 @@ Towns and compounds have the same walls. A wall stays level and steps up where t
 | `moat` | Default | What it does |
 |--------|---------|--------------|
 | `width`, `depth` | `5`, `4` | Size in blocks |
-| `water` | `true` | Fills it with water, in level stretches with a small dam at every drop. `false` leaves it dry |
+| `wet` | `true` | Fills it. `false` leaves it dry |
+| `fluid` | water | What stands in it, for example lava in the Nether |
+| `bed` | gravel, coarse dirt and clay | The ground under the fluid |
 | `bridge` | spruce planks | What the bridges are made of |
 
 A recipe for a tower or a gate can declare a param named `rampart`. It is set to the height of the walk above the ground, so the walk meets the tower at a floor.
@@ -469,7 +499,7 @@ Place it on the surface like the stone circle. It needs dry, fairly level ground
 | `branches` | `0.4` | The share of the rooms on side branches instead of the way to the end room |
 | `loops` | `0.25` | Extra corridors per room between rooms that are already connected. 0 leaves one way to every room |
 | `entrance` | stairs | The way in |
-| `corridor` | a paved vault | What the corridors look like |
+| `corridors` | paved vaults | The kinds of corridors. Every corridor is one of them |
 | `chambers` | plain rooms | The kinds of rooms Iris builds |
 | `rooms` | none | Your own rooms among them. Their front is where they are entered |
 | `end` | none | Your own end rooms to choose from |
@@ -488,22 +518,173 @@ Place it on the surface like the stone circle. It needs dry, fairly level ground
 
 A dungeon with `NONE` can't be seen from the surface. Set the height of its first level on the placement, with `"anchor": "HEIGHT_BAND"`, `minHeight` and `maxHeight`. When no cave is near, it is sealed.
 
-| `corridor` | Default | What it does |
-|------------|---------|--------------|
-| `style` | `VAULT` | `VAULT` is paved, with a vaulted ceiling. `TUNNEL` is dug through the rock with timber frames, as in a mine |
-| `width`, `height` | `3`, `4` | Size in blocks, up to 7 and 9 |
-| `supports` | `5` | Blocks between the ribs or frames. 0 builds none |
+### Corridors
+
+![A burrow, a canal and a bridge over a chasm, seen from inside](https://media.volmitsoftware.com/iris-assets/structures/corridors.webp)
+
+| `corridors` | Default | What it does |
+|-------------|---------|--------------|
+| `weight` | `1` | How often this kind is chosen compared to the others |
+| `style` | `VAULT` | How they are built, see below |
+| `width`, `height` | `3`, `4` | Size in blocks, up to 7 and 9. With a range, every corridor draws its own |
+| `supports` | `5` | Blocks between the ribs of a `VAULT` or the frames of a `TUNNEL`. 0 builds none |
 | `doors` | `0` | The share of the openings to rooms that have a door |
-| `rails` | `0` | The share of the level corridors that have rails |
+| `rails` | `0` | The share of the level corridors that have rails. Corridors that wander have none |
+| `wander` | `0` | How far they stray from the straight way, from 0 to 1. 1 is up to 5 blocks. `CANAL` and `CHASM` run straight |
+| `fluid` | water in a `CANAL`, none in a `CHASM` | The block in the canal or at the bottom of the chasm, such as `minecraft:lava` |
+
+| Style | Look |
+|-------|------|
+| `VAULT` | Paved and walled, with a vaulted ceiling and ribs |
+| `TUNNEL` | Dug through the rock with timber frames, as in a mine |
+| `BURROW` | A round, uneven hole lined with the walls and floor of the theme. Make it 3 or 4 blocks wide and high with a `wander` of 1, between rooms of the shape `CAVERN` |
+| `CANAL` | A channel down the middle with a walk on both sides and small bridges. At least 3 blocks wide, and best from 5 to 7 |
+| `CHASM` | A bridge with railings over a deep cleft, and a ladder back up from the bottom. Give the dungeon a `spacing` of `[14, 20]` and a `depth` of 26 or more. Where the cleft doesn't fit, the corridor is a plain vault |
+
+### Rooms
+
+![Six kinds of rooms cut open: an octagon, a ring, a cavern, an apse, a labyrinth and a rectangle with pillars and beams](https://media.volmitsoftware.com/iris-assets/structures/room-shapes.webp)
 
 | `chambers` | Default | What it does |
 |------------|---------|--------------|
-| `shape` | `RECTANGLE` | `RECTANGLE`, `ROUND`, `CROSS` or `HALL` (pillars down each side) |
+| `shape` | `RECTANGLE` | The floor plan, see below |
 | `weight`, `min`, `max` | `1`, `0`, no limit | How often it is chosen, and how many there are at least and at most |
 | `zone` | `[0, 1]` | Where it may be, from the entrance (0) to the end room (1) |
-| `width`, `length`, `height` | `[7, 11]`, `[7, 13]`, `[4, 6]` | Size in blocks. `length` runs from the way in to the far wall |
+| `width`, `length`, `height` | `[7, 11]`, `[7, 13]`, `[4, 6]` | Size in blocks, up to 48 wide and long and 24 high. `length` runs from the way in to the far wall |
+| `ceiling` | what suits the room | `FLAT`, `VAULT`, `DOME`, `BEAMS` (timber across) or `ROCK` (uneven). `VAULT` and `DOME` want a height of 7 or more |
+| `pillars` | what suits the room | Blocks between two pillars, up to 16. 0 builds none. When left out, a `HALL` gets two rows and a large room four pillars |
+| `dais` | 1 in the end room, else 0 | Steps the far end is raised by, up to 3. A piece `at` `FAR_WALL` stands on it. No corridor leads out of a raised end |
+| `basin` | none | Sinks the middle of the room for a pool or a pit, see [below](#pools-pits-galleries-and-secret-rooms) |
+| `gallery` | `false` | A walk with a railing halfway up along the walls, with stairs or a ladder to it |
+| `secret` | `0` | The chance that the room is walled up |
 | `rough` | `false` | Hews it out of the rock, with uneven walls and timber under the ceiling |
 | `furniture` | none | What stands in it, as in the [rooms of a building](/iris/17c-procedural-buildings#rooms-and-furniture) |
+
+| Shape | Look |
+|-------|------|
+| `RECTANGLE`, `ROUND`, `OCTAGON` | A plain room, a round one, and one with its corners cut off |
+| `CROSS` | Two halls that cross in the middle |
+| `HALL` | A long hall with pillars down each side |
+| `APSE` | A hall whose far end is a half circle. No corridor leads out of that end |
+| `RING` | A walk around a massive core. Make it 13 blocks wide or more |
+| `CAVERN` | A cave with uneven walls, ground and ceiling, lined with the blocks of the theme |
+| `LABYRINTH` | A maze with one way through and many dead ends. It needs 15 blocks, and from 25 it gets a clearing in the middle. It has no `dais` |
+
+Rooms of your own, in `rooms` and `end`, can have a pit. What the recipe clears below the floor stays open if the recipe also has a block at the bottom of it.
+
+This burrow has round tunnels between caves with roots under the ceiling. Save it as `structures/examples/burrow.json`.
+
+```json
+{
+  "maxSizeChunks": 4,
+  "layout": {
+    "themes": [
+      {
+        "name": "burrow",
+        "materials": [
+          {"role": "wall", "block": "minecraft:rooted_dirt"},
+          {"role": "floor", "block": "minecraft:packed_mud"},
+          {"role": "trim", "block": "minecraft:mud_bricks"},
+          {"role": "light", "block": "minecraft:lantern"}
+        ]
+      }
+    ],
+    "dungeon": {
+      "count": [9, 12],
+      "levels": 2,
+      "spacing": [5, 9],
+      "depth": [13, 16],
+      "loops": 0.4,
+      "entrance": {"way": "SHAFT"},
+      "corridors": [
+        {"style": "BURROW", "width": [3, 4], "height": [3, 4], "wander": 1}
+      ],
+      "chambers": [
+        {"shape": "CAVERN", "width": [9, 13], "length": [9, 13], "height": [4, 6], "weight": 3},
+        {"shape": "CAVERN", "width": [21, 27], "length": [21, 27], "height": [8, 11], "max": 1}
+      ],
+      "endChamber": {"shape": "CAVERN", "width": 25, "length": 25, "height": 10},
+      "contents": [
+        {"furniture": [
+          {"at": "CORNER", "chance": 0.4, "blocks": [
+            {"fixture": {"block": "minecraft:chest", "loot": ["minecraft:chests/simple_dungeon"]}}
+          ]}
+        ]}
+      ],
+      "overgrowth": [
+        {"block": "minecraft:hanging_roots", "at": "BELOW", "chance": 0.3, "pattern": "PATCHES"}
+      ]
+    }
+  }
+}
+```
+
+For a flooded dungeon with canals, and a bridge over a cleft here and there, use these settings in the `dungeon` instead, and raise `maxSizeChunks` to 9:
+
+```json
+{
+  "count": [7, 8],
+  "levels": 1,
+  "spacing": [14, 20],
+  "depth": [26, 30],
+  "corridors": [
+    {"style": "CANAL", "width": [5, 7], "height": 5, "weight": 3},
+    {"style": "CHASM", "width": 3, "height": 5}
+  ],
+  "endChamber": {"shape": "APSE", "width": 15, "length": 23, "height": 10, "ceiling": "VAULT", "pillars": 4, "dais": 2}
+}
+```
+
+### Pools, pits, galleries and secret rooms
+
+![A hall with a gallery and bookshelves on both floors, from above and from the walk, and a flooded hall with pillars and islands](https://media.volmitsoftware.com/iris-assets/structures/gallery-basin.webp)
+
+| `basin` | Default | What it does |
+|---------|---------|--------------|
+| `depth` | `3` | How deep it is, from 1 to 16 blocks |
+| `edge` | `2` | Blocks of floor between it and the walls, from 1 to 4. In a `RING` the basin takes the place of the core instead |
+| `fluid` | dry | The block that fills it up to the floor, such as `minecraft:water` or `minecraft:lava` |
+| `bridge` | `true` | Leads a bridge over it from every door |
+| `islands` | `0` | How much of it is islands level with the floor, from 0 to 1. 1 is about half of it |
+
+A dry basin up to 3 blocks deep has steps all around, like an arena, and needs no bridge. From 4 blocks on it is a pit with a railing, a way down and lamps at the bottom. Furniture `at` `MIDDLE`, `ROWS` or `FLOOR` and objects `at` `MIDDLE` then stand on the bottom. Pillars stand in a pool. In a `CAVERN` a pool is a lake with an uneven shore, which looks best with `bridge` set to `false`. A `LABYRINTH` has no basin.
+
+A `gallery` needs a height of 8 and a room 9 blocks wide. Furniture `at` `WALL` or `HIGH_ON_WALL` stands on the walk too, so a library has shelves on both floors. `CAVERN` and `LABYRINTH` have no gallery.
+
+A `secret` room has a patch of the theme's `rubble` at the end of its corridor, two blocks high, and nothing else shows where to dig. Only a room at the end of a side way can be secret, so keep `branches` at 0.3 or more, and give the room a `min` of 1.
+
+These `chambers` are a flooded hall, a library with a gallery, and one hidden room for the best loot:
+
+```json
+{
+  "branches": 0.4,
+  "chambers": [
+    {
+      "shape": "HALL", "width": 17, "length": 27, "height": 9, "ceiling": "VAULT", "pillars": 4,
+      "basin": {"depth": 3, "edge": 1, "fluid": "minecraft:water", "islands": 0.3}
+    },
+    {
+      "shape": "RECTANGLE", "width": 15, "length": 17, "height": 10, "gallery": true,
+      "furniture": [
+        {"at": "WALL", "row": [2, 4], "count": 16, "blocks": [
+          {"fixture": {"block": "minecraft:bookshelf"}},
+          {"up": 1, "fixture": {"block": "minecraft:bookshelf"}}
+        ]}
+      ]
+    },
+    {
+      "shape": "OCTAGON", "width": 9, "length": 9, "height": 5, "secret": 1, "min": 1, "max": 1,
+      "furniture": [
+        {"at": "MIDDLE", "blocks": [
+          {"fixture": {"block": "minecraft:chest", "loot": ["minecraft:chests/stronghold_library"]}}
+        ]}
+      ]
+    }
+  ]
+}
+```
+
+### Contents and materials
 
 | `contents` | Default | What it does |
 |------------|---------|--------------|
@@ -526,11 +707,14 @@ The theme can set these roles:
 | `pillar` | Pillars | `trim` |
 | `door` | Doors | spruce |
 | `light` | Lamps | lanterns |
-| `rubble` | Fallen stones | cobblestone |
+| `rubble` | Fallen stones, and the wall before a `secret` room | cobblestone |
 | `frame`, `path` | Timber and floor of a `TUNNEL` and of rough rooms | oak logs, gravel |
+| `maze` | Walls of a `LABYRINTH` | `wall` |
+| `rock` | Walls and bottom of a chasm | the rock around it |
+| `boards`, `fence` | Bridges and galleries, and their railings | `door`, `frame` |
 
 ## Share settings
 
 Entries, roads, fields, fences, walls and the parts of a dungeon can live in [snippets](/iris/24-pack-mods-snippets) under `snippet/layout-piece`, `snippet/town-road`, `snippet/town-field`, `snippet/layout-fence`, `snippet/layout-wall`, `snippet/dungeon-entrance`, `snippet/dungeon-corridor`, `snippet/dungeon-room` and `snippet/dungeon-content`. A village and a fort can then share one list of houses.
 
-Related: [17c - Procedural Buildings](/iris/17c-procedural-buildings), [18 - Structures Overview](/iris/18-structures-overview), [21 - Jigsaw Structures](/iris/21-jigsaw-structures), [21b - Jigsaw Resources](/iris/21b-jigsaw-resources), [23 - Loot](/iris/23-loot), [46 - Overworld Structures](/iris/46-overworld-structures).
+Related: [17c - Procedural Buildings](/iris/17c-procedural-buildings), [18 - Structures Overview](/iris/18-structures-overview), [21 - Jigsaw Structures](/iris/21-jigsaw-structures), [21b - Jigsaw Resources](/iris/21b-jigsaw-resources), [23 - Loot](/iris/23-loot), [46 - Built-In Pack Structures](/iris/46-overworld-structures).

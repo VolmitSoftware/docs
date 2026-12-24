@@ -2,7 +2,7 @@
 title: "Travertine Gardens - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/travertine-gardens"
 published: true
-date: 2026-12-21T05:18:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -12,7 +12,7 @@ dateCreated: 2026-10-04T12:29:38.588Z
 
 ## Travertine Columns
 
-Use `/iris goto cave travertine-columns` to visit a second form of this biome. Flared mineral pillars spaced about 11 blocks apart surround a shallow pool. This cenote has a radius of 27 blocks and a vault height of 25. It forms between Y −118 and −40 with water in Overworld and lava in Underworld. The central path stays open.
+Use `/iris goto cave travertine-columns` to visit a second form of this biome. Flared mineral pillars spaced about 11 blocks apart surround a shallow pool. This cenote has a radius of 34 blocks and a vault height of 29. It forms between Y −118 and −40 with water in Overworld and lava in Underworld. The central path stays open.
 
 ## Rimstone Cascade
 
@@ -32,13 +32,13 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/stone/terraced-gardens` | 6–8 × 4 | 38 × 14 | Continuous, thickness 5, spacing 18 |
+| `shapes/stone/terraced-gardens` | 6–8 × 4 | 54 × 17 | Continuous, thickness 6, spacing 22 |
 
 ## Procedural objects
 
 Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
 
-- **Both packs** · `carving/travertine-gardens` uses `procedural/formations/carving/travertine-weathered-banks`, `procedural/formations/carving/travertine-short-pendants`, `procedural/fungi/carving/travertine-bank-fungi`, `procedural/fungi/carving/travertine-small-fungi`, `procedural/crystals/carving/travertine-calcite-blossoms`.
+- **Both packs** · `carving/travertine-gardens` uses `procedural/formations/carving/travertine-banks`, `procedural/formations/carving/travertine-pendants`, `procedural/fungi/carving/bank-fungi`, `procedural/fungi/carving/small-bank-fungi`, `procedural/crystals/carving/calcite-blossoms`.
 
 ## Selection and shape
 
@@ -52,10 +52,10 @@ The cascade uses the feature ID `travertine-gardens`. Room frequency comes from 
 | Absolute world Y band | `-154..-30` |
 | Placement spacing | `712 blocks` |
 | Placement probability | `0.68` |
-| Vault height | `32 blocks` |
-| Radius | `21 blocks` |
+| Vault height | `37 blocks` |
+| Radius | `26 blocks` |
 | Shape variation (`shapeWarp`) | `0.86` |
-| Passage length | `128 blocks` |
+| Passage length | `154 blocks` |
 | Basin count | `7` |
 
 | Treatment | Overworld | Underworld |
@@ -68,25 +68,25 @@ Floors, roofs and retaining boundaries remain solid. Decorations fit within the 
 
 ## Overworld treatment
 
-Calcite, dripstone and clay form the pale mineral banks. Moss carpet, grass, ferns, azaleas, dripleaves and mushrooms occupy patches beside low bank fragments and irregular calcite clusters. Pointed dripstone reaches two blocks from the floor and four from the ceiling. Berry vines hang up to seven blocks among roots, spore blossoms and glow lichen; small bent mushrooms carry scattered luminous gills.
+Calcite, dripstone and clay form the pale mineral banks. Moss carpet, grass, ferns, azaleas, dripleaves and mushrooms occupy patches beside low bank fragments and irregular calcite clusters. Pointed dripstone reaches two blocks from the floor and four from the ceiling. Berry vines hang up to seven blocks among roots, spore blossoms and glow lichen; mushrooms stand seven to ten blocks high.
 
 ## Underworld treatment
 
-Quartz, smooth basalt and soul soil line the coordinate-matched lava basins. Warped roots, sprouts and fungi grow on nylium patches, with small warped-stem mushrooms and quartz clusters. Weeping vines and shroomlights accompany the matching dripstone and glow-lichen decoration.
+Quartz, smooth basalt and soul soil line the coordinate-matched lava basins. Warped roots, sprouts and fungi grow on nylium patches, with warped mushrooms and quartz clusters. Weeping vines and shroomlights accompany the matching dripstone and glow-lichen decoration.
 
 ## Decoration settings
 
 Decorator `chance` controls the scatter rate with `STATIC` and acts as a noise threshold with `SIMPLEX`. A noise threshold is not a percentage of surfaces. Eligible decorators share each surface, and support, clearance and fluid requirements affect placement.
 
-Procedural `chance` is a per-chunk placement roll; `density` is the number of attempts after that roll succeeds. Attempts can fail, so these settings do not guarantee an object count. Rubble is embedded one block into its support. Objects keep their authored sizes in larger rooms; crystal clusters use random shard directions.
+Procedural `chance` is a per-chunk placement roll; `density` is the number of attempts after that roll succeeds. Attempts can fail, so these settings do not guarantee an object count. Rubble is embedded one block into its support. Objects keep their sizes in larger rooms.
 
-| Placement | Kind | Surface | Chance | Density | Authored size |
+| Placement | Type | Surface | Chance | Density | Size in blocks |
 |---|---|---|---:|---:|---|
-| `travertine-weathered-banks` | BOULDER | Floor | `0.85` | `3` | 3–4 blocks high |
-| `travertine-short-pendants` | SPIRE | Ceiling | `0.8` | `2` | 3–4 blocks high |
-| `travertine-bank-fungi` | FLAT fungus | Floor | `0.7` | `2` | 2–4-block stem; 1–2-block cap radius |
-| `travertine-small-fungi` | FUNNEL fungus | Floor | `0.5` | `1` | 1–2-block stem; 1–2-block cap radius |
-| `travertine-calcite-blossoms` | Random crystal cluster | Floor | `0.65` | `2` | 2–4 shards, 2–4 blocks long |
+| `travertine-banks` | Rocks | Floor | `0.85` | `3` | 2–5 high, 7–11 wide |
+| `travertine-pendants` | Hanging spikes | Ceiling | `0.8` | `2` | 3–4 high, 3–6 wide |
+| `bank-fungi` | Mushrooms | Floor | `0.7` | `2` | 7–9 high, 5–17 wide |
+| `small-bank-fungi` | Mushrooms | Floor | `0.5` | `1` | 7–10 high, 5–7 wide |
+| `calcite-blossoms` | Crystals | Floor | `0.65` | `2` | 3–9 high, 5–10 wide |
 
 ## Ecology
 

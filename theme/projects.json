@@ -263,6 +263,10 @@
                 "href": "/iris/studio/63-jigsaw"
               },
               {
+                "title": "Generated structures",
+                "href": "/iris/studio/63b-generated-structures"
+              },
+              {
                 "title": "Pack references",
                 "href": "/iris/studio/64-pack-references"
               },
@@ -468,7 +472,7 @@
                 "href": "/iris/21c-generated-structures"
               },
               {
-                "title": "Overworld Structures",
+                "title": "Built-In Pack Structures",
                 "href": "/iris/46-overworld-structures"
               },
               {

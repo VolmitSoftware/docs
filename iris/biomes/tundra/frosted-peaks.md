@@ -2,7 +2,7 @@
 title: "Biome Atlas — Frosted Peaks"
 description: "Iris biome atlas entry for tundra/frosted-peaks in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -45,13 +45,13 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:old_growth_spruce_taiga`; native-structure derivative `minecraft:old_growth_spruce_taiga`; custom identities `frosted-peaks`.
 - **Surface:** 1 block(s) at slope 0.1-1.65: `minecraft:snow_block`; 2-4 block(s) at slope 3.95-6: `minecraft:diorite`, `minecraft:stone`; 2-4 block(s) at slope >= 2.5: `minecraft:smooth_basalt`, `minecraft:stone`, `minecraft:gray_concrete_powder`, `minecraft:gravel`; 2-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:basalt`.
-- **Content:** 4 decorator rule(s) using `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`.
+- **Content:** 5 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:icicle`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_tundra_frosted_peaks_9714b1d0`.
 - **Surface:** 1 block(s) at slope 0.1-1.65: `minecraft:soul_soil`; 2-4 block(s) at slope 3.95-6: `minecraft:quartz_block`, `minecraft:basalt`; 2-4 block(s) at slope >= 2.5: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:polished_blackstone`, `minecraft:soul_sand`; 2-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:basalt`, `minecraft:soul_sand`.
-- **Content:** 5 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:soul_fire`.
+- **Content:** 6 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:soul_fire`, `minecraft:air`, `minecraft:bone_block`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -65,8 +65,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `mountain` (170..220); combined authored contribution `170..220` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:old_growth_spruce_taiga` identity; surface 1 block(s) at slope 0.1-1.65: `minecraft:snow_block`; 2-4 block(s) at slope 3.95-6: `minecraft:diorite`, `minecraft:stone`; 2-4 block(s) at slope >= 2.5: `minecraft:smooth_basalt`, `minecraft:stone`, `minecraft:gray_concrete_powder`, `minecraft:gravel`; 2-18 block(s): `minecraft:stone`, `minecraft:andesite`; 4 decorator rule(s) using `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`.
-- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block(s) at slope 0.1-1.65: `minecraft:soul_soil`; 2-4 block(s) at slope 3.95-6: `minecraft:quartz_block`, `minecraft:basalt`; 2-4 block(s) at slope >= 2.5: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:polished_blackstone`, `minecraft:soul_sand`; 2-18 block(s): `minecraft:basalt`; 5 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:soul_fire`.
+- **Overworld:** `minecraft:old_growth_spruce_taiga` identity; surface 1 block(s) at slope 0.1-1.65: `minecraft:snow_block`; 2-4 block(s) at slope 3.95-6: `minecraft:diorite`, `minecraft:stone`; 2-4 block(s) at slope >= 2.5: `minecraft:smooth_basalt`, `minecraft:stone`, `minecraft:gray_concrete_powder`, `minecraft:gravel`; 2-18 block(s): `minecraft:stone`, `minecraft:andesite`; 5 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:icicle`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block(s) at slope 0.1-1.65: `minecraft:soul_soil`; 2-4 block(s) at slope 3.95-6: `minecraft:quartz_block`, `minecraft:basalt`; 2-4 block(s) at slope >= 2.5: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:polished_blackstone`, `minecraft:soul_sand`; 2-18 block(s): `minecraft:basalt`; 6 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:soul_fire`, `minecraft:air`, `minecraft:bone_block`.
 
 ## Floating variants
 

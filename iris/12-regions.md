@@ -265,15 +265,17 @@ Path in the bundled pack: `packs/overworld/regions/temperate.json`.
 | `rarity` | `1` | Most common region. The world default character. |
 | `landBiomes` | 30 keys, e.g. `temperate/plains`, `temperate/cherry-blossom-forest`, `vanilla/cherry_grove` | A large list keeps a single region visually varied without needing many regions. |
 | `seaBiomes` | 6 keys, e.g. `ocean/deep`, `temperate/sea/ocean` | Natural below-sea-level biome selection. Rivers and ponds keep the biome they cross unless a `hydrologyPolicy` places shore biomes along them. |
-| `hydrologyPolicy` | rainfall `1.44`, three shore biomes listed | A wetter region than the dimension default. It lists `temperate/shore/beach`, `temperate/shore/oak-beach` and `ocean/shore/beach` as shore biomes; with no `shoreBiomeWidth` set, the band is off. |
+| `hydrologyPolicy` | rainfall `1.44` | A wetter region than the dimension default of `1.2`. |
 | `shoreBiomes` | 3 keys: `temperate/shore/beach`, `temperate/shore/oak-beach`, `ocean/shore/beach` | |
-| `caveBiomes` | 6 keys, e.g. `carving/drip`, `carving/moss-pillars` | |
+| `caveBiomes` | `carving/rocky-cavebiome` (weight `900`), `carving/moss` (`500`), `carving/sulfur` (`500`), `carving/drip` (`450`), `carving/chalk-gardens` (`400`) | Weights give plain rock caves the largest share. |
 | `landBiomeZoom` / `seaBiomeZoom` | `3.5` / `6` | Oceans stay recognisable across long swims. |
-| `shoreBiomeZoom` / `caveBiomeZoom` | `0.15` / `3.3` | Beaches change type often. Caves keep one character for a while. |
+| `shoreBiomeZoom` | `0.15` | Beaches change type often. |
 | `shoreHeightMin` / `Max` / `Zoom` | `1` / `5.2` / `1.14` | Noticeably wide beaches with rapidly varying width. |
-| `deposits`, `loot`, `caves` | present | Iron/coal bands, `FALLBACK` loot mode, an enabled cave profile. |
+| `loot` | mode `FALLBACK`, multiplier `0.5`, tables `temperate/clutter` and `temperate/food` | |
+| `caves` | `noise/shared/shallow/sealed-tunnels`, `shapes/passages/foothills` | One noise profile and one tunnel design. |
+| `structures` | 10 placements, from `generated-sites` to `generated-ruins` | The camps, towns, castles, crypts and dungeons of [46 - Built-In Pack Structures](/iris/46-overworld-structures). |
 
-The file sets no `objects`, `structures`, `ores`, `entitySpawners` or `effects`. All of that lives on the biomes.
+The file sets no `objects`, `entitySpawners`, `effects`, `ores` or `deposits`. Those live on the biomes and the dimension.
 
 Region keys listed by the bundled overworld dimension: `frozen`, `hot`, `terralost`, `mushroom`, `forests`, `tundra`, `magnetics`, `temperate`, `estranged`, `tropical`, `swamp`, `prismatics`.
 

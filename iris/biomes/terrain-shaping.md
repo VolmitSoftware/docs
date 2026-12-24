@@ -2,12 +2,12 @@
 title: "Biome Terrain Shaping"
 description: "Shared 3D terrain profiles and protected terrain in the built-in Iris packs"
 published: true
-date: 2026-10-31T00:00:00.000Z
+date: 2026-12-24T16:43:00.000Z
 tags: "iris, biomes, terrain, overworld, underworld"
 editor: markdown
 dateCreated: 2026-09-08T07:14:15.291Z
 ---
-Overworld and Underworld explicitly configure 220 terrain identities. There are 197 active profiles and 23 protected identities.
+Overworld and Underworld explicitly configure 224 terrain identities. There are 201 active profiles and 23 protected identities.
 These settings cover region-selected land biomes, their ordinary children, and the floating-only Glass Shard child. Each paired atlas entry gives its dimensions and exact density and crack noise styles.
 
 Both packs use `surfaceDetail: 0.5` on nonflat terrain generators to smooth small surface variations.
@@ -20,10 +20,10 @@ Horizontal scale controls feature width. Vertical scale controls how quickly den
 | Profile | Biomes | Default density noise | Intended terrain |
 |---|---:|---|---|
 | Cliff | 15 | `IRIS_HALF` | Pronounced overhangs and narrow cracks through steep cliffs. |
-| Forest | 28 | `PERLIN` | Broad undercuts beneath elevated forests and their taller children, without a separate crack field. |
+| Forest | 30 | `PERLIN` | Broad undercuts beneath elevated forests and their taller children, without a separate crack field. |
 | Fungal | 6 | `NOWHERE` | Rounded shelves beneath fungal forests and their raised variants, without separate cracks. |
 | Glacial | 8 | `SIMPLEX` | Ice and rock shelves with crevasses in cold peaks. |
-| Hills | 43 | `PERLIN` | Broad rock shelves on wooded hills, without separate cracks. |
+| Hills | 45 | `PERLIN` | Broad rock shelves on wooded hills, without separate cracks. |
 | Lowland | 41 | `PERLIN` | Small recesses on dry slopes, without separate cracks. Broad plains retain low relief. |
 | Magnetic | 6 | `HEXAGON` | Ground-level recesses below the independent floating-island system, without separate cracks. |
 | Mesa | 12 | `NOWHERE` | Undercut plateau rims and fractures through layered badlands. |

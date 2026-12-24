@@ -2,7 +2,7 @@
 title: "Red Sandstone Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/red-sandstone"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -18,15 +18,15 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
-| `red-sandstone` | `noise/shared/sand/veined-caverns` / `noise/shared/hollows/sandstone-y700` | `shapes/sand/red-canyons` |
+| `red-sandstone` | `noise/shared/sand/veined-caverns` | `shapes/sand/red-canyons` |
 | `red-sandstone-child` | `noise/biomes/carving/red-sandstone-child` | `shapes/sand/chimney-rock` |
 
 Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/sand/red-canyons` | 5 × 11–15 | 24 × 22 | — |
-| `shapes/sand/chimney-rock` | 3 × 5–7 | 18 × 26 | Variable, spacing 10 |
+| `shapes/sand/red-canyons` | 5 × 11–15 | 36 × 29 | — |
+| `shapes/sand/chimney-rock` | 3 × 5–7 | 27 × 34 | Variable, spacing 13 |
 
 On Bukkit, use `/iris goto cave shapes/sand/red-canyons` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -36,7 +36,7 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `hot` | `carving/red-sandstone` | 413 | 3401 |
+| `hot` | `carving/red-sandstone` | 450 | 2750 |
 
 ## Terrain and generator
 
@@ -48,11 +48,11 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, `minecraft:cut_sandstone`, `minecraft:red_sandstone`, `minecraft:smooth_red_sandstone`, and 1 more. Decorator blocks: `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:dead_bush`. Object set: `clutter/rdesertpost1`, `clutter/rdesertpost2`, `clutter/rdesertpost3`, `clutter/desertpost1`, `clutter/desertpost2`, `clutter/desertpost3`, `clutter/rock1`, and 7 more.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, `minecraft:cut_sandstone`, `minecraft:red_sandstone`, `minecraft:smooth_red_sandstone`, and 1 more. Decorator blocks: `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:dead_bush`. Object set: `clutter/rdesertpost1`, `clutter/rdesertpost2`, `clutter/rdesertpost3`, `clutter/desertpost1`, `clutter/desertpost2`, `clutter/desertpost3`, `clutter/rock1`, `clutter/rock2`, and 5 more.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt`. Decorator blocks: `minecraft:soul_fire`, `minecraft:nether_sprouts`. Object set: `underworld/soul/clutter/rdesertpost1`, `underworld/soul/clutter/rdesertpost2`, `underworld/soul/clutter/rdesertpost3`, `underworld/soul/clutter/desertpost1`, `underworld/soul/clutter/desertpost2`, `underworld/soul/clutter/desertpost3`, `underworld/soul/clutter/rock1`, and 7 more. Custom registered biome id: `underworld_carving_red_sandstone_c93a7819`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt`. Decorator blocks: `minecraft:soul_fire`, `minecraft:nether_sprouts`. Object set: `underworld/soul/clutter/rdesertpost1`, `underworld/soul/clutter/rdesertpost2`, `underworld/soul/clutter/rdesertpost3`, `underworld/soul/clutter/desertpost1`, `underworld/soul/clutter/desertpost2`, `underworld/soul/clutter/desertpost3`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, and 5 more. Custom registered biome id: `underworld_carving_red_sandstone_c93a7819`.
 
 ## Child and floating variants
 

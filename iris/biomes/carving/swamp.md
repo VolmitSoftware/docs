@@ -2,7 +2,7 @@
 title: "Swamp Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/swamp"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -33,8 +33,8 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/wet/sumps` | 6–8 × 4 | 32 × 12 | Continuous, thickness 4, spacing 19 |
-| `shapes/wet/reed-beds` | 4 × 4 | 23 × 10 | Continuous, thickness 2, spacing 10 |
+| `shapes/wet/sumps` | 6–8 × 4 | 47 × 14 | Continuous, thickness 5, spacing 25 |
+| `shapes/wet/reed-beds` | 4 × 4 | 34 × 13 | Continuous, thickness 3, spacing 13 |
 
 On Bukkit, use `/iris goto cave shapes/wet/sumps` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -44,7 +44,7 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `swamp` | `carving/swamp` | 376 | 1366 |
+| `swamp` | `carving/swamp` | 450 | 1400 |
 
 ## Terrain and generator
 
@@ -56,11 +56,11 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:grass_block`, `minecraft:podzol`, `minecraft:dark_oak_wood`, `minecraft:spruce_wood`, `minecraft:rooted_dirt`, `minecraft:coarse_dirt`. Decorator blocks: `minecraft:short_grass`, `minecraft:fern`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`. Object set: `clutter/jungleclutt11`, `clutter/jungleclutt12`, `clutter/jungleclutt13`, `clutter/jungleclutt5`, `trees/darkoak/medgeneric5`, `trees/darkoak/medgeneric6`, `trees/darkoak/medgeneric7`, `trees/darkoak/medgeneric8`, and 13 more.
+Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:grass_block`, `minecraft:podzol`, `minecraft:dark_oak_wood`, `minecraft:spruce_wood`, `minecraft:rooted_dirt`, `minecraft:coarse_dirt`. Decorator blocks: `minecraft:short_grass`, `minecraft:fern`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`. Object set: `clutter/jungleclutt11`, `clutter/jungleclutt12`, `clutter/jungleclutt13`, `clutter/jungleclutt5`, `trees/darkoak/medgeneric5`, `trees/darkoak/medgeneric6`, `trees/darkoak/medgeneric7`, `trees/darkoak/medgeneric8`, and 11 more.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_soil`, `minecraft:warped_hyphae`. Decorator blocks: `minecraft:soul_fire`, `minecraft:warped_fungus`. Object set: `underworld/soul/clutter/jungleclutt11`, `underworld/soul/clutter/jungleclutt12`, `underworld/soul/clutter/jungleclutt13`, `underworld/soul/clutter/jungleclutt5`, `underworld/soul/trees/darkoak/medgeneric5`, `underworld/soul/trees/darkoak/medgeneric6`, `underworld/soul/trees/darkoak/medgeneric7`, `underworld/soul/trees/darkoak/medgeneric8`, and 13 more. Custom registered biome id: `underworld_carving_swamp_6594342d`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_soil`, `minecraft:warped_hyphae`. Decorator blocks: `minecraft:soul_fire`, `minecraft:warped_fungus`. Object set: `underworld/soul/clutter/jungleclutt11`, `underworld/soul/clutter/jungleclutt12`, `underworld/soul/clutter/jungleclutt13`, `underworld/soul/clutter/jungleclutt5`, `underworld/soul/trees/darkoak/medgeneric5`, `underworld/soul/trees/darkoak/medgeneric6`, `underworld/soul/trees/darkoak/medgeneric7`, `underworld/soul/trees/darkoak/medgeneric8`, and 11 more. Custom registered biome id: `underworld_carving_swamp_6594342d`.
 
 ## Child and floating variants
 
@@ -68,9 +68,8 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/lush` | Also a direct root; [open its page](/iris/biomes/carving/lush) | Lush Cavern; `minecraft:moss_block`, `minecraft:clay`, `minecraft:deepslate`, `minecraft:grass_block`, `minecraft:mossy_cobblestone` | Underworld Lush Cavern; `minecraft:warped_wart_block`, `minecraft:netherrack`, `minecraft:warped_nylium`, `minecraft:blackstone` |
-| `carving/moss-pillars` | Also a direct root; [open its page](/iris/biomes/carving/moss-pillars) | Moss Pillars; `minecraft:moss_block`, `minecraft:clay`, `minecraft:deepslate`, `minecraft:mossy_cobblestone` | Underworld Moss Pillars; `minecraft:warped_wart_block`, `minecraft:netherrack`, `minecraft:blackstone` |
-| `carving/swamp-child` | Child-only | Swamp Cavern Child; `minecraft:grass_block`, `minecraft:podzol`, `minecraft:dark_oak_wood`, `minecraft:spruce_wood`, `minecraft:rooted_dirt`, and 2 more | Underworld Swamp Cavern Child; `minecraft:soul_soil`, `minecraft:warped_hyphae`, `minecraft:warped_wart_block` |
+| `carving/moss` | Also a direct root; [open its page](/iris/biomes/carving/moss) | Moss Galleries; `minecraft:moss_block`, `minecraft:rooted_dirt`, `minecraft:stone`, `minecraft:mossy_cobblestone`, `minecraft:tuff`, and 1 more | Underworld Moss Galleries; `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:warped_wart_block`, `minecraft:warped_hyphae`, `minecraft:blackstone`, and 2 more |
+| `carving/swamp-child` | Child-only | Swamp Cavern Child; `minecraft:grass_block`, `minecraft:podzol`, `minecraft:rooted_dirt`, `minecraft:coarse_dirt`, `minecraft:moss_block`, and 2 more | Underworld Swamp Cavern Child; `minecraft:soul_soil`, `minecraft:warped_wart_block`, `minecraft:warped_hyphae` |
 
 ## Inspect it in game
 

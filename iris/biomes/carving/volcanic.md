@@ -2,7 +2,7 @@
 title: "Volcanic Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/volcanic"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -12,7 +12,7 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 Use `/iris goto cave basalt-run` to visit the [gallery](/iris/15b-subterrain-features) at world Y `-162..-101`. Its `GORGE` layout holds a two-block-deep channel of lava in both packs. The dry bank follows bends and changes in channel width. Side passages use `carving/volcanic-child`.
 
-The `shapes/volcanic/magma-tubes` shape has 27 × 14 block chambers. Its columns are roughly 13–21 blocks apart and 5–7 blocks thick at the waist. Changes with height let the pillars lean or split.
+The `shapes/volcanic/magma-tubes` shape has 40 × 18 block chambers. Its columns are roughly 17–27 blocks apart and 6–9 blocks thick at the waist. Changes with height let the pillars lean or split.
 
 ## Named caves
 
@@ -20,15 +20,15 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
-| `volcanic` | `noise/shared/volcanic/ember-rifts` / `noise/shared/rifts/ember-volcanic-y520` | `shapes/volcanic/magma-tubes` |
+| `volcanic` | `noise/shared/volcanic/ember-rifts` | `shapes/volcanic/magma-tubes` |
 | `volcanic-child` | `noise/biomes/carving/volcanic-child` | `shapes/volcanic/basalt-flues` |
 
 Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/volcanic/magma-tubes` | 6–8 × 6 | 27 × 14 | Variable, spacing 13–21 |
-| `shapes/volcanic/basalt-flues` | 4 × 7–9 | 21 × 23 | Continuous, spacing 10 |
+| `shapes/volcanic/magma-tubes` | 6–8 × 6 | 40 × 18 | Variable, spacing 17–27 |
+| `shapes/volcanic/basalt-flues` | 4 × 7–9 | 32 × 30 | Continuous, spacing 13 |
 
 On Bukkit, use `/iris goto cave shapes/volcanic/magma-tubes` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -38,7 +38,7 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `hot` | `carving/volcanic` | 413 | 3401 |
+| `hot` | `carving/volcanic` | 550 | 2750 |
 
 ## Terrain and generator
 
@@ -50,11 +50,11 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:magma_block`. Object set: `clutter/lava-cup-1`, `clutter/lava-cup-2`, `clutter/magmaspire1`, `clutter/magmaspire2`, `clutter/magmaspire3`, `clutter/rock1`, `clutter/rock2`, `clutter/rock3`, and 8 more.
+Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:magma_block`. Object set: `clutter/lava-cup-1`, `clutter/lava-cup-2`, `clutter/magmaspire1`, `clutter/magmaspire2`, `clutter/magmaspire3`, `clutter/rock1`, `clutter/rock2`, `clutter/rock3`, and 7 more.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:magma_block`. Object set: `underworld/basalt/clutter/lava-cup-1`, `underworld/basalt/clutter/lava-cup-2`, `underworld/basalt/clutter/magmaspire1`, `underworld/basalt/clutter/magmaspire2`, `underworld/basalt/clutter/magmaspire3`, `underworld/basalt/clutter/rock1`, `underworld/basalt/clutter/rock2`, `underworld/basalt/clutter/rock3`, and 8 more. Custom registered biome id: `underworld_carving_volcanic_fae0340e`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:magma_block`. Object set: `underworld/basalt/clutter/lava-cup-1`, `underworld/basalt/clutter/lava-cup-2`, `underworld/basalt/clutter/magmaspire1`, `underworld/basalt/clutter/magmaspire2`, `underworld/basalt/clutter/magmaspire3`, `underworld/basalt/clutter/rock1`, `underworld/basalt/clutter/rock2`, `underworld/basalt/clutter/rock3`, and 7 more. Custom registered biome id: `underworld_carving_volcanic_fae0340e`.
 
 ## Child and floating variants
 

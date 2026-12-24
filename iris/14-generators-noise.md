@@ -486,6 +486,7 @@ Dimensions also use generator styles for content placement. Their behavior belon
 
 ```json
 {
+  "surfaceDetail": 0.5,
   "interpolator": { "function": "BILINEAR_STARCAST_9", "horizontalScale": 12 },
   "seed": 7246661,
   "composite": [{
@@ -504,6 +505,7 @@ Dimensions also use generator styles for content placement. Their behavior belon
 
 ```json
 {
+  "surfaceDetail": 0.5,
   "interpolator": { "horizontalScale": 52, "function": "BILINEAR_STARCAST_9" },
   "seed": 53551,
   "composite": [{
@@ -517,6 +519,7 @@ Dimensions also use generator styles for content placement. Their behavior belon
 
 ```json
 {
+  "surfaceDetail": 0.5,
   "interpolator": { "function": "BILINEAR_STARCAST_9", "horizontalScale": 12 },
   "seed": 7246661,
   "composite": [{

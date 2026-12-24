@@ -2,7 +2,7 @@
 title: "Deepslate Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/deepslate"
 published: true
-date: 2026-12-21T05:13:56.000Z
+date: 2026-12-24T16:25:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -24,15 +24,15 @@ Open the [cave designs](/iris/15-caves-carving) under `caves/`. Paired values li
 
 | Biome under `carving/` | Noise profile | Additional shapes |
 |---|---|---|
-| `deepslate` | `noise/shared/stone/veined-caverns` / `noise/shared/caverns/deep-perlin-y700` | `shapes/stone/slate-beds` |
+| `deepslate` | `noise/shared/stone/veined-caverns` | `shapes/stone/slate-beds` |
 | `deepslate-child` | `noise/biomes/carving/deepslate-child` | `shapes/stone/slate-stacks` |
 
 Tunnel width and height, chamber size and height, and approximate pillar spacing are in blocks. Variable pillars can lean or break off.
 
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
-| `shapes/stone/slate-beds` | 10–15 × 4 | 54 × 8 | — |
-| `shapes/stone/slate-stacks` | 4–6 × 7 | 26 × 18 | Continuous, thickness 3, spacing 10 |
+| `shapes/stone/slate-beds` | 10–15 × 4 | 81 × 10 | — |
+| `shapes/stone/slate-stacks` | 4–6 × 7 | 39 × 23 | Continuous, thickness 4, spacing 13 |
 
 On Bukkit, use `/iris goto cave shapes/stone/slate-beds` to visit this shape. Add `teleport=false` to print coordinates.
 
@@ -42,7 +42,7 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `terralost` | `carving/deepslate` | 232 | 1366 |
+| `terralost` | `carving/deepslate` | 200 | 1300 |
 
 ## Terrain and generator
 

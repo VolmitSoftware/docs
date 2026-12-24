@@ -2,7 +2,7 @@
 title: "Biome Atlas — Magnetics Plains"
 description: "Iris biome atlas entry for magnetics/plains in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T16:30:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -62,9 +62,9 @@ No ordinary child biomes are declared.
 ## Floating variants
 
 - **Overworld: [`mushroom/forest`](/iris/biomes/mushroom/forest):** rarity `1`, altitude `115..155` blocks above the surface, top mode `NOISE`, maximum thickness `72`, carving biome `carving/mushroom`; decorators inherit and objects inherit.
-- **Overworld: [`tropical/wilds`](/iris/biomes/tropical/wilds):** rarity `1`, altitude `75..115` blocks above the surface, top mode `NOISE`, maximum thickness `72`, carving biome `carving/lush-child`; decorators inherit and objects inherit.
+- **Overworld: [`tropical/wilds`](/iris/biomes/tropical/wilds):** rarity `1`, altitude `75..115` blocks above the surface, top mode `NOISE`, maximum thickness `72`, carving biome `carving/moss/hanging-garden`; decorators inherit and objects inherit.
 - **Underworld: [`mushroom/forest`](/iris/biomes/mushroom/forest):** rarity `1`, altitude `115..155` blocks above the surface, top mode `NOISE`, maximum thickness `72`, carving biome `carving/mushroom`; decorators inherit and objects inherit.
-- **Underworld: [`tropical/wilds`](/iris/biomes/tropical/wilds):** rarity `1`, altitude `75..115` blocks above the surface, top mode `NOISE`, maximum thickness `72`, carving biome `carving/lush-child`; decorators inherit and objects inherit.
+- **Underworld: [`tropical/wilds`](/iris/biomes/tropical/wilds):** rarity `1`, altitude `75..115` blocks above the surface, top mode `NOISE`, maximum thickness `72`, carving biome `carving/moss/hanging-garden`; decorators inherit and objects inherit.
 
 ## Inspect in game
 

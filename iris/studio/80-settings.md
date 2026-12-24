@@ -34,7 +34,7 @@ Each kind of file has a folder of its own, and a page of its own here. If the wo
 | [`procedural`](/iris/studio/settings/procedural) | A recipe that grows trees, rocks and ruins in many versions | 15 | [Procedural](/iris/studio/56-procedural), [Compare objects](/iris/studio/55-object-designer), [Object designer](/iris/studio/55-object-designer) |
 | [`regions`](/iris/studio/settings/regions) | A part of the world with its own set of biomes | 29 | [Geography](/iris/studio/52-geography), [Hydrology](/iris/studio/60-hydrology) |
 | [`spawners`](/iris/studio/settings/spawners) | Where, when and how often mobs appear | 13 | [Entities and loot](/iris/studio/61-entities-loot) |
-| [`structures`](/iris/studio/settings/structures) | A building or village made of many pieces | 24 | [Jigsaw replay](/iris/studio/63-jigsaw), [Jigsaw connections](/iris/studio/63-jigsaw) |
+| [`structures`](/iris/studio/settings/structures) | A building or village made of many pieces | 24 | [Procedural](/iris/studio/56-procedural), [Jigsaw replay](/iris/studio/63-jigsaw), [Jigsaw connections](/iris/studio/63-jigsaw) |
 
 ## Parts that many files share {#shared}
 
@@ -47,7 +47,7 @@ Some groups of settings appear in many files. A palette of blocks looks the same
 | [Ground, plants and ores](/iris/studio/settings/surface) | Palettes, plants, slopes and ores | 59 |
 | [Placing objects](/iris/studio/settings/object-placement) | Where trees, rocks and houses stand, and how they meet the ground | 113 |
 | [Placing structures](/iris/studio/settings/structure-placement) | Where structures stand, and which ones Minecraft builds itself | 77 |
-| [Generated structures](/iris/studio/settings/structure-layouts) | Towns, castles, stone circles and dungeons made from rules | 168 |
+| [Generated structures](/iris/studio/settings/structure-layouts) | Towns, castles, stone circles and dungeons made from rules | 170 |
 | [Parts of a recipe](/iris/studio/settings/procedural-parts) | Stems, branches, blobs, materials and the other parts of a recipe | 181 |
 | [Buildings in a recipe](/iris/studio/settings/procedural-buildings) | Walls, roofs, rooms and furniture of a recipe | 113 |
 | [Rivers, ponds and lakes](/iris/studio/settings/water) | Rivers, ponds and lakes of a dimension | 147 |
