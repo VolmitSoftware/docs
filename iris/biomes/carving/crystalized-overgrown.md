@@ -38,11 +38,11 @@ Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to
 
 - **Both packs** · `carving/crystalized-overgrown-child` uses `procedural/crystals/carving/crystalized-overgrown-child-canopy-crystal`.
 
-The hanging root overhang in `carving/crystalized-overgrown-child` uses an inline formation with `roomHeightFraction` set to 0.18. Its height adapts to the cave opening.
+- **Both packs** · `carving/crystalized-overgrown-child` uses `procedural/formations/carving/overgrown-root-overhang` for the hanging root overhang.
 
 - **Both packs** · `carving/crystalized-overgrown` uses `procedural/crystals/carving/crystalized-overgrown-canopy-crystal`.
 
-The hanging root overhang in `carving/crystalized-overgrown` uses an inline formation with `roomHeightFraction` set to 0.18. Its height adapts to the cave opening.
+- **Both packs** · `carving/crystalized-overgrown` uses `procedural/formations/carving/overgrown-root-overhang` for the hanging root overhang.
 
 ## Selection role and weight
 

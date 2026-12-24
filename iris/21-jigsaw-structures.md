@@ -2,12 +2,12 @@
 title: "Jigsaw Structures"
 description: "Iris documentation: Jigsaw Structures"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-23T06:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-An Iris jigsaw structure is a set of objects (pieces). The assembler snaps them together through matching connectors until it runs out of depth, space, or candidates. Jigsaw Studio is the Bukkit in-game workflow for authoring those pieces; the resources it saves run on every supported platform.
+An Iris jigsaw structure is a structure with a `startPool`: a set of objects (pieces). The assembler snaps them together through matching connectors until it runs out of depth, space, or candidates. Jigsaw Studio is the Bukkit in-game workflow for authoring those pieces; the resources it saves run on every supported platform. For towns, walled forts and other sites that Iris arranges on the land, set `layout` instead, see [21c - Generated Structures](/iris/21c-generated-structures).
 
 - **Planar** mode is a constrained grid for village-like layouts.
 - **Spatial** mode is freeform for strongholds, towers, and multi-level rooms.

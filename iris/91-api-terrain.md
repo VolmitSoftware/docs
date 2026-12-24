@@ -101,8 +101,6 @@ Each owned cell has `room()` context containing its stable feature instance ID, 
 
 For `SOLID` cells, `material()` reports the feature's structural `solid` fallback. Generated exposed boundaries can use the owning biome's safe floor, ceiling or wall palette; interior solids keep the fallback. Air and fluid materials directly match their planned kinds.
 
-Procedural placement implementations receive room context through `getVariantObject(IrisData data, RNG rng, SubterrainRoom room)`. Cave placement resolves the room before baking a variant; ordinary placements pass null. Implementations use the three-argument contract.
-
 For floor-aligned object placement, use `IrisObject.placeOnFloor(int x, int firstAirY, int z, IObjectPlacer placer, IrisObjectPlacement config, RNG rng, BiConsumer<BlockPosition, NativeBlockState> listener, IrisData data)`, which returns the placement result Y. Supply the first open internal Y above the chosen supporting floor. The object's lowest rotated non-air block aligns to that Y before configured translation and random Y offsets. The supplied placer continues to govern placement guards; the method does not search for a floor. Use an explicit nonnegative Y and a floor placement mode; ceiling-hung and structure-piece placements use `place`.
 
 ```java

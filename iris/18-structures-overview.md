@@ -2,24 +2,25 @@
 title: "Structures Overview"
 description: "Iris documentation: Structures Overview"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-23T06:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Use objects for single builds, jigsaws for multi-piece Iris structures, and native structures for Minecraft or datapack structures.
+Use objects for single builds, generated layouts or jigsaws for Iris structures with many parts, and native structures for Minecraft or datapack structures.
 
 ## The short version
 
 - **One build, repeated.** A rock, a tree, a ruined tower, a bandit camp. Always the same geometry, scattered around. That is an **object**.
-- **A build that is different every time.** A village that grows its own road network, a stronghold with rooms and corridors, a fort whose towers vary. That is an **Iris jigsaw structure**.
+- **A site that Iris plans for you.** A town with roads and fields, a walled fort, a graveyard or a stone circle. You name the buildings and Iris arranges them on the land. That is a **generated structure**.
+- **Pieces that connect at fixed doorways.** A stronghold with rooms and corridors, a tower of stacked floors, a village of hand-built street pieces. That is an **Iris jigsaw structure**.
 - **Something Minecraft already knows how to build.** A vanilla village, a town from a compatible structure datapack, or an ocean monument with its real guardians and loot. That is a **native structure**. Your job is to control it, not rebuild it.
 
 Do not convert between systems as a first move. Objects are not "small jigsaws". A native structure re-imported as objects loses its processors, entities, and spawners.
 
 ## 1. Objects
 
-An object is one `.iob` file and one entry in a biome or region `objects[]` array. The engine rolls a chance per chunk, then attempts that many stamps at random columns. Objects have by far the richest terrain-fitting tools: stilts, terrain vacuuming, surface painting, cave floor and ceiling anchors, snow, block find-and-replace, loot, and entity markers.
+An object is one `.iob` file, or one [recipe](/iris/17-procedural-objects) that Iris builds objects from, and one entry in a biome or region `objects[]` array. The engine rolls a chance per chunk, then attempts that many stamps at random columns. Objects have by far the richest terrain-fitting tools: stilts, terrain vacuuming, surface painting, cave floor and ceiling anchors, snow, block find-and-replace, loot, and entity markers.
 
 Reach for an object when the geometry is fixed and you mostly care about *where* and *how it sits*.
 
@@ -43,9 +44,32 @@ Building and saving the `.iob` is [19 - Objects](/iris/19-objects). Every placem
 
 Objects attach to biomes and regions only. A dimension has no `objects[]`.
 
-## 2. Iris jigsaw structures
+## 2. Iris structures
 
-A jigsaw structure is a set of pieces. Each piece is itself an object. The assembler snaps them together through matching connectors until it runs out of depth, space, or candidate pieces. Villages, forts, and strongholds are the shape of the problem. You author the pieces and the graph in Jigsaw Studio. Saved jigsaw structures generate on every supported platform.
+An Iris structure is a file in `structures/`. It sets either `layout` or `startPool`.
+
+### Generated structures
+
+A `layout` describes a town, a walled compound, a site of arranged objects or a dungeon. Iris finds level ground, lays roads and walls, and places your buildings on plots. For a dungeon it digs rooms and corridors into the rock. The buildings are saved objects or [recipes](/iris/17c-procedural-buildings), so nothing has to be built in the world first. The built-in Overworld uses them for all its towns, castles and dungeons, listed in [46 - Overworld Structures](/iris/46-overworld-structures).
+
+```json
+{
+  "maxSizeChunks": 2,
+  "layout": {
+    "site": {
+      "pattern": "RING",
+      "count": 12,
+      "objects": [{"place": ["procedural/sites/standing-stone"]}]
+    }
+  }
+}
+```
+
+[21c - Generated Structures](/iris/21c-generated-structures) has complete examples and every setting.
+
+### Jigsaw structures
+
+A `startPool` makes the structure a jigsaw. A jigsaw structure is a set of pieces. Each piece is itself an object. The assembler snaps them together through matching connectors until it runs out of depth, space, or candidate pieces. Villages, forts, and strongholds are the shape of the problem. You author the pieces and the graph in Jigsaw Studio. Saved jigsaw structures generate on every supported platform.
 
 Two layout modes:
 
@@ -118,6 +142,8 @@ Ingest, adjustment, disabling, and conversion back into editable Iris resources 
 | Scatter a fixed build across a biome — trees, rocks, ruins, clutter | Object + `objects[]` | [20 - Object Placement](/iris/20-object-placement) |
 | Put pack loot in an object chests | Placement `loot` / `vanillaLoot` | [20 - Object Placement](/iris/20-object-placement) |
 | Spawn mobs from a placed build | Placement `markers[]` plus a `markers/` resource | [20 - Object Placement](/iris/20-object-placement) |
+| Trees, rocks and houses that differ without building each one | Recipe in `procedural/` | [17 - Procedural Objects](/iris/17-procedural-objects) |
+| Town, fort, castle, graveyard, stone circle, crypt or mine | Structure with a `layout` | [21c - Generated Structures](/iris/21c-generated-structures) |
 | Multi-room build that should differ every time | Iris jigsaw structure | [21 - Jigsaw Structures](/iris/21-jigsaw-structures) |
 | Village-style roads, halls, corners, tees, and caps | `PLANAR_JIGSAW` through `/iris jigsaw` | [21 - Jigsaw Structures](/iris/21-jigsaw-structures) |
 | Towers, shafts, stacked rooms, stronghold sprawl | `SPATIAL_JIGSAW` through `/iris jigsaw` | [21 - Jigsaw Structures](/iris/21-jigsaw-structures) |
@@ -138,14 +164,15 @@ Ingest, adjustment, disabling, and conversion back into editable Iris resources 
 | Edit an existing Iris graph you do not own | `/iris jigsaw adopt inspect`, then apply the reviewed plan | [21 - Jigsaw Structures](/iris/21-jigsaw-structures) |
 | Builds stored as vanilla `.nbt` | Include them in a datapack, or import them as objects | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
 
-Packs can use all three systems. Objects handle decoration. Jigsaws handle authored multi-piece content. Native placements with suppression reposition the vanilla keys they need.
+Packs can use all three systems. Objects handle decoration. Generated layouts and jigsaws handle sites with many parts. Native placements with suppression reposition the vanilla keys they need.
 
 ## How the pieces connect
 
 ```
 build in world ──wand──> object (.iob) ──┬── objects[] on a biome/region ──> scattered by chance
-                                         │
-                                         └── jigsaw piece ──> pool ──> structure ──┐
+recipe (procedural/) ────────────────────┤
+                                         ├── layout ─────────────────> structure ──┐
+                                         └── jigsaw piece ──> pool ──> structure ──┤
                                                                                    │
 registered structure (vanilla / datapack / mod)                                    │
         │                                                                          │

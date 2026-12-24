@@ -2,7 +2,7 @@
 title: "Overworld"
 description: "Dimension-wide context for the Iris Overworld biome atlas"
 published: true
-date: 2026-10-26T18:35:44.000Z
+date: 2026-12-23T06:00:00.000Z
 tags: "iris, biomes, overworld"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -22,6 +22,7 @@ Overworld is the normal-environment half of the paired biome atlas. It supplies 
 | Dimension carving | `carving/standard-deepdark` from Y `-250..-175` |
 | Dimension ores / deposits | 11 ore definitions and 23 deposit passes |
 | Dimension structures | One Ancient City placement with source replacement |
+| Region and biome structures | Towns, castles, ruins, sites and dungeons, see [46 - Overworld Structures](/iris/46-overworld-structures) |
 | External datapacks | None |
 
 All 19 subterranean ore passes retain 70% of their configured clump attempts. Across dimension, region, and Rough Plains biome deposits, ore on exterior terrain surfaces may replace only exact `minecraft:stone`; buried and cave-wall ore retains each pass's broader host rules. Individual surface biomes can override the exterior host list. Underworld ore configuration remains independent.

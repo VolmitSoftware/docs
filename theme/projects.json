@@ -183,6 +183,14 @@
                 "href": "/iris/21b-jigsaw-resources"
               },
               {
+                "title": "Generated Structures",
+                "href": "/iris/21c-generated-structures"
+              },
+              {
+                "title": "Overworld Structures",
+                "href": "/iris/46-overworld-structures"
+              },
+              {
                 "title": "Native Structures & Datapacks",
                 "href": "/iris/22-native-structures-datapacks"
               },
@@ -218,6 +226,10 @@
               {
                 "title": "Procedural Trees",
                 "href": "/iris/17b-procedural-trees"
+              },
+              {
+                "title": "Procedural Buildings",
+                "href": "/iris/17c-procedural-buildings"
               },
               {
                 "title": "Loot",

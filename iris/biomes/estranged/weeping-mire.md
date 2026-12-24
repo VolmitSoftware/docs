@@ -50,7 +50,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - `estranged/weeping-mire`: Mire pools and low banks keep their height-based terrain.
 
-The named tree recipes use `heartwood` for ground contact and `crown` for foliage. Roots can extend up to three blocks to meet the terrain.
+The named tree recipes use `heartwood` for ground contact and `crown` for foliage. Roots can extend up to four blocks to meet the terrain.
 
 ## Overworld treatment
 

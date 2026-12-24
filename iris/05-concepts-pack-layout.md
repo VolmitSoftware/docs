@@ -2,7 +2,7 @@
 title: "Concepts & Pack Layout"
 description: "Iris documentation: Concepts & Pack Layout"
 published: true
-date: 2026-12-20T22:57:32.372Z
+date: 2026-12-23T06:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -142,7 +142,7 @@ Use these folders and file extensions for pack resources.
 | `caves/` | `.json` | [Named noise profiles, tunnels, chambers and pillars](/iris/15-caves-carving) |
 | `generators/` | `.json` | Reusable noise/height math that biomes point at. Edit here to change terrain shape across many biomes at once |
 | `objects/` | `.iob` | Binary block models saved from the wand or imported from schematics. Referenced by placements, never edited as text |
-| `structures/` | `.json` | Structure graphs, including the `minecraft_*` graphs that bridge vanilla structures |
+| `structures/` | `.json` | Generated structures and jigsaw graphs, including the `minecraft_*` graphs that bridge vanilla structures |
 | `jigsaw-pools/` | `.json` | Weighted sets of pieces a jigsaw connector can pick from |
 | `jigsaw-pieces/` | `.json` | One placeable piece: its object, its connectors, its rules |
 | `entities/` | `.json` | Entity definitions with equipment, attributes, and custom data, used by spawners and markers |
@@ -185,7 +185,7 @@ For orientation when reading `packs/overworld/`:
 | `caves/**` | Reusable profiles under `noise/` and geometry under `shapes/` |
 | `generators/**` | Shared terrain generators |
 | `objects/**` | `.iob` trees, structures, clutter, and vanilla imports |
-| `structures/*.json` | Structure graphs, including `minecraft_*` bridges |
+| `structures/*.json` | Generated structures and jigsaw graphs, including `minecraft_*` bridges |
 | `jigsaw-pieces/**`, `jigsaw-pools/**` | Jigsaw assembly data |
 | `loot/**` | Container loot tables |
 | `images/*.png` | Noise and map images |

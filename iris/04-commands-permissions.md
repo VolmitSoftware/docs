@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Iris documentation: Commands & Permissions"
 published: true
-date: 2026-12-21T20:56:23.684Z
+date: 2026-12-23T06:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -223,9 +223,11 @@ Both hash commands use `center-x` and `center-z` in chunk coordinates. `gen-hash
 | `region` | **Bukkit:** `<region> [teleport=true]`. **Modded:** `<key>` | Find an Iris region |
 | `object` | **Bukkit:** `<object> [teleport=true]`. **Modded:** `<key>` | Find an object placement (Bukkit may teleport to the object studio first) |
 | `river` | **Bukkit:** `type=<type> [teleport=true]`. **Modded:** `<type>` | Find water. `type` is `stream`, `river`, `major_river`, `cascade`, `waterfall`, `mouth`, `pond`, `lake`, `dam`, `sea_inlet`, `grotto`, `sinking_river` or `cave_pool`; `cave_pool` searches generated chunks only. Modded always teleports. See [36c - Water Inspection](/iris/36c-river-inspection) |
-| `structure` | **Bukkit:** `<structure>`, runs sync. **Modded:** `<key>` | Find a vanilla/datapack/Iris structure |
+| `structure` | **Bukkit:** `<structure>`. **Modded:** `<key>` | Find a vanilla/datapack/Iris structure and teleport to it |
 | `poi` | **Bukkit:** `<type> [teleport=true]`. **Modded:** `<type>` | Find a supported point of interest |
 | `unregistered` | — | Print structures excluded from goto completion, and the rejection reasons, to console |
+
+`find structure` takes you to the nearest match. For structures placed by the pack it looks within 1,024 chunks of you and answers after two minutes at the latest, with the nearest one found by then or with a message that it found none. For the others it uses Minecraft's own search. The structures of the built-in Overworld are listed in [46 - Overworld Structures](/iris/46-overworld-structures).
 
 `find river` searches 7,168 blocks around the player, merging the water recorded in generated chunks with the water planned for ungenerated terrain for every type but `cave_pool`, which is found in generated chunks only. Each player has one search at a time, and a new one replaces the running one. A search stops after 30 seconds and reports the nearest water found by then without teleporting. A type the dimension cannot form is answered at once with the setting that turns it off ([36c - Water Inspection](/iris/36c-river-inspection)). An unknown type is rejected with the accepted keys, and a planning failure is reported as an error rather than "not found". On Bukkit, a water teleport stays tied to the world where the search started; changing worlds cancels it. Destination chunks load asynchronously, and the success message appears only after the teleport succeeds. A rejected or failed teleport reports failure.
 

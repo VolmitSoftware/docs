@@ -2,7 +2,7 @@
 title: "Jigsaw Resources"
 description: "Iris documentation: Jigsaw Resources"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-23T06:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -70,7 +70,8 @@ Runtime matching never trims either side, so whitespace in schema-authored data 
 
 | Field | Default / range | What it does in world |
 |---|---|---|
-| `startPool` | required | Everything grows out of whatever piece this pool produces first |
+| `startPool` | required unless `layout` is set | Everything grows out of whatever piece this pool produces first |
+| `layout` | none | Plans the structure from rules instead of pools, see [21c - Generated Structures](/iris/21c-generated-structures). A structure sets either `startPool` or `layout`. `maxSizeChunks`, `edit`, `loot` and `vanillaSource` also apply to a layout, the other fields are for jigsaws |
 | `maxDepth` | `7`, range `1..30`. Studio `create` writes `4` for a vanilla-compatible spatial project | How many connector hops the assembler may chain outward before it stops adding rooms. Higher values allow larger settlements |
 | `maxSizeChunks` | `8`, range `1..32` | A hard leash: no piece may sit further than this many chunks (times 16 blocks) from the start, no matter how much depth is left |
 | `mode` | Hand-authored schema fallback `SPATIAL_JIGSAW`. Studio `create` default `PLANAR_JIGSAW` | `PLANAR_JIGSAW` forces every piece onto a flat grid with face-center sockets, validates that shape, and only places a piece whose sockets agree with every occupied neighbor cell. `SPATIAL_JIGSAW` lets pieces stack and branch in three dimensions and checks only the connector a piece attaches through |
@@ -214,7 +215,7 @@ Place an Iris jigsaw by adding an `IrisStructurePlacement` object to `structures
 | Height band | `anchor: HEIGHT_BAND` | Deterministic random Y inside the inclusive band |
 | Legacy | `anchor: LEGACY` | `underground=false` resolves to `SURFACE`. `underground=true` resolves to `HEIGHT_BAND` |
 
-`placementId` is the stable authored identity used for distribution. Set it when multiple placements share the same structure, or when you want field and list reordering to leave existing starts where they are. A placement listing several `structures` keys chooses one uniformly. Pool weights control pieces inside the chosen graph, not world-level start frequency.
+`placementId` is the stable authored identity used for distribution. Set it when multiple placements share the same structure, or when you want field and list reordering to leave existing starts where they are. Placements of Iris structures in different biomes and regions may share one id when their distribution, `spacing`, `separation`, `density`, ring settings and `salt` are the same. They then share one grid, so starts keep their distance across borders. Where several of them apply, the biome's placement replaces the region's, and the region's replaces the dimension's. A placement listing several `structures` keys chooses one uniformly. Pool weights control pieces inside the chosen graph, not world-level start frequency.
 
 Only newly generated chunks use a changed placement. `/iris structure place` and the Jigsaw Studio preview place assemblies directly without the natural placement settings.
 

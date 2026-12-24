@@ -2,7 +2,7 @@
 title: "Regions"
 description: "Iris documentation: Regions"
 published: true
-date: 2026-12-21T19:59:31.918Z
+date: 2026-12-23T06:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -235,7 +235,7 @@ Everything here applies anywhere this region is selected, on top of what the bio
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|
 | `objects` | object-placement array | empty | `.iob` placements that should exist across the whole region rather than in one biome. Regional landmarks, scattered wrecks. Use `carvingSupport` to choose surface or cave placement. See [20 - Object Placement](/iris/20-object-placement). |
-| `proceduralObjects` | procedural-object settings | empty | Trees, ruins, formations, coral, fungi and crystals generated from parameters rather than `.iob` files. See [17 - Procedural Objects](/iris/17-procedural-objects). |
+| `proceduralObjects` | procedural-object settings | empty | Placements for trees, rocks, ruins, coral and other objects built from recipes. They go in its `recipes` list. See [17 - Procedural Objects](/iris/17-procedural-objects). |
 | `structures` | structure-placement array | empty | Jigsaw and native structure placements evaluated where this region owns the chunk center. Use this instead of copying a placement onto every biome in the region. See [21 - Jigsaw Structures](/iris/21-jigsaw-structures). |
 | `entitySpawners` | string[] | empty | Keys under `spawners/` that keep replenishing mobs while a player is in this region. See [23b - Entities & Spawners](/iris/23b-entities-spawners). |
 | `effects` | effect array | empty | Client-side ambience (potion effects, sounds, particles) delivered per player by packet. Use for regional mood. No two players see each other effects. |

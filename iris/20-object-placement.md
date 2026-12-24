@@ -2,7 +2,7 @@
 title: "Object Placement"
 description: "Iris documentation: Object Placement"
 published: true
-date: 2026-12-20T21:00:00.000Z
+date: 2026-12-24T02:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -284,7 +284,7 @@ With footprint checking and a `warp` on the placement, Iris checks the columns t
 
 **Datapack export.** An exported datapack checks only the origin column of surface placements. See [49 - Datapack Export](/iris/49-datapack-export#limits).
 
-**Log messages.** Iris writes these warnings to the console when a filter cannot work as written. A warning names the placement by its object list, as `place=<objects>`, or for a procedural object by its family and `name`, such as `coral=<name>`, `tree=<name>`, `fungus=<name>`, `crystal=<name>`, `formation=<name>` or `ruin=<name>`.
+**Log messages.** Iris writes these warnings to the console when a filter cannot work as written. A warning names the placement by its object list, as `place=<objects>`.
 
 | Message | Meaning |
 |---|---|
@@ -323,6 +323,8 @@ A second guard rejects surface-anchored placements that resolve to y <= 1 in a b
 
 `mode` decides how the object Y is chosen and whether the terrain moves to meet it. The default, `CENTER_HEIGHT`, takes a single height sample at the anchor column and uses it for the whole object. Cheap, and fine for anything small or anything on flat ground.
 
+Objects made from a recipe rest on the ground under their own lowest blocks instead of the anchor column. Cluster copies that stand on the ground each get a height of their own, so a ring of crystals or mushrooms follows a slope. Copies that grow into each other stay one piece, and a copy whose spot is under water is left out unless the placement is meant for water.
+
 **Height sampling.** These four modes only change which sample wins.
 
 ```json
@@ -346,7 +348,7 @@ Procedural surface trees retain the selected stilt mode's anchor height and use 
 
 Occluding blocks and full ice or glass blocks can stilt; containers, block entities, stairs, slabs, and dirt paths cannot, and `stiltSettings.exclude` adds more material keys to that list. Grass, mycelium, podzol, and dirt-path bottoms are substituted with dirt so you do not get grass columns, and a `palette` overrides the column material entirely. A column stops as soon as it hits a fluid, so stilts never punch through a lake floor.
 
-`ORGANIC_STILT` and `CEILING_HANG` are for caves. A cave placement in either mode reads the carved cave and moves the object until it touches the floor or roof, at its authored size. Flora seats on its stem or trunk when the bottom layer has one, so a cap rim on a ledge does not hold it up. A placement with no floor or roof in reach, or with only standing fluid under a dry object, is dropped. Under rock and soil bottoms, a gap of up to 8 blocks is closed with rock and a longer drop gets a short ragged root. An ore block in a rock bottom uses the most common rock in that layer. A bottom with no rock leaves its gaps open, so ore, mushroom, log and leaf blocks never repeat. `CEILING_HANG` also flips the object vertically. `organicJitter` and `organicScratch` shape only the roots that cannot reach ground. Outside caves, these modes extend the bottom block toward solid ground.
+`ORGANIC_STILT` and `CEILING_HANG` are for caves. A cave placement in either mode reads the carved cave and moves the object until it touches the floor or roof, at its authored size. Flora seats on its stem or trunk when the bottom layer has one, so a cap rim on a ledge does not hold it up. A placement with no floor or roof in reach, or with only standing fluid under a dry object, is dropped. Under rock and soil bottoms, a gap of up to 8 blocks is closed with rock and a longer drop gets a short ragged root. An ore block in a rock bottom uses the most common rock in that layer. A bottom with no rock leaves its gaps open, so ore, mushroom, log and leaf blocks never repeat. `CEILING_HANG` also flips the object vertically and turns its blocks over: a dripstone tip points down, a bottom slab becomes a top slab, and a standing lantern hangs. Draw objects for it upright, with the base at the bottom. `organicJitter` and `organicScratch` shape only the roots that cannot reach ground. Outside caves, these modes extend the bottom block toward solid ground.
 
 **Terrain shaping.** The vacuum modes bend the terrain instead of extending the object.
 
@@ -377,7 +379,13 @@ They anchor like `CENTER_HEIGHT`. They then raise or carve every column out to a
 { "rotation": { "enabled": true, "yAxis": { "enabled": true, "min": 0, "max": 270, "interval": 90 } } }
 ```
 
-Per axis (`xAxis`, `yAxis`, `zAxis`, each `{enabled, min, max, interval}`): `min == max == 0` means any multiple of `interval`. `min == max` at some other value locks the object to that angle. Anything else picks a multiple of `interval` and clips it into `[min, max]`. In the free case an `interval` below 1 is treated as 1 (one-degree steps). In a clipped range, `interval: 0` also uses one-degree steps; positive fractional intervals retain their authored step size. Non-90-degree angles look bad at block resolution. Turn rotation off with `"rotation": { "enabled": false }`. X and Z rotation are incompatible with `bottom: true`.
+Per axis (`xAxis`, `yAxis`, `zAxis`, each `{enabled, min, max, interval}`): `min == max == 0` means any multiple of `interval`. `min == max` at some other value locks the object to that angle. Anything else picks a multiple of `interval` and clips it into `[min, max]`. In the free case an `interval` below 1 is treated as 1 (one-degree steps). In a clipped range, `interval: 0` also uses one-degree steps; positive fractional intervals retain their authored step size. Non-90-degree angles look bad at block resolution. A [recipe](/iris/17-procedural-objects) with stairs, slabs, buds, vines or other blocks that have a shape or a side only turns by quarters: its angle around Y goes to the nearest multiple of 90, and an X or Z axis that allows any other angle is ignored. Saved models turn by the angle you ask for. Turn rotation off with `"rotation": { "enabled": false }`. X and Z rotation are incompatible with `bottom: true`.
+
+`mirror` flips objects left to right before they are turned. With `"mirror": "RANDOM"`, half of the placements use the mirror image, which doubles the number of shapes without a second file. The front stays in front. Leave it at `NONE` for objects with a sign, a banner pattern or anything else that has to read the right way round. It works for saved models and [recipes](/iris/17-procedural-objects).
+
+```json
+{ "place": ["ruins/chapel"], "mirror": "RANDOM" }
+```
 
 An omitted `scale` inherits the dimension's `allObjectScaleFactor`, which defaults to `1`. An explicit `scale` object replaces that default entirely, including `{ "size": 1 }` or `{}`. Use `{ "size": 1 }` to keep one placement at its saved size when the rest of the pack is scaled.
 
@@ -476,7 +484,7 @@ Iris fills storage chests after generation. Separately, a chest saved into the `
 
 Candidate blocks are shuffled, so which ones get marked varies per placement. `maximumMarkers` (default 8, hard max 16) caps the count. `markers/camp-spawns.json` lists the spawner resources. Its `emptyAbove` (default true) requires two air blocks above the marked block inside the object.
 
-**Saplings.** When a sapling grows, Iris scans the biome `objects[]` for placements whose `trees[]` matches the grown tree type and the sapling square size. It falls back to the region list if the biome had no match. It picks one and stamps it. When the picked object cannot be placed there, the sapling stays and the growth is cancelled. A single placement can serve both natural generation and sapling override. Procedural tree generation (`proceduralObjects`) is a separate system. See [17b - Procedural Trees](/iris/17b-procedural-trees).
+**Saplings.** When a sapling grows, Iris scans the biome `objects[]` for placements whose `trees[]` matches the grown tree type and the sapling square size. It falls back to the region list if the biome had no match. It picks one and stamps it. When the picked object cannot be placed there, the sapling stays and the growth is cancelled. A single placement can serve both natural generation and sapling override. Placements in `proceduralObjects.recipes` are not considered. See [17b - Procedural Trees](/iris/17b-procedural-trees#replace-grown-saplings).
 
 ## 8. Reference
 
@@ -518,6 +526,7 @@ Candidate blocks are shuffled, so which ones get marked varies per placement. `m
 | `translate` | `0,0,0` | Post-rotation offset. `y: -1` is the usual fix for clutter riding on grass |
 | `translate.yRandom` | `0` | Random vertical spread per placement, downward if negative |
 | `rotation` | Y free, 90 degree steps | Random orientation per placement |
+| `mirror` | `NONE` | `RANDOM` flips half of the placements left to right |
 | `rotateTowardsSlope` | `false` | Turns the object to face downhill, in 90 degree steps |
 | `scale` | Dimension factor | An explicit scale overrides `allObjectScaleFactor`. A min/max spread offers `variations` evenly spaced sizes |
 | `bottom` | `false` | On explicit-Y paths (cave, structure, sapling), seats the object bottom-up instead of centered |
@@ -566,7 +575,7 @@ Candidate blocks are shuffled, so which ones get marked varies per placement. `m
 
 | Mode | In-world result |
 |---|---|
-| `CENTER_HEIGHT` | One height sample under the middle carries the whole object. Cheap, and correct on flat ground |
+| `CENTER_HEIGHT` | One height sample under the middle carries the whole object, cheap and correct on flat ground. Recipe objects rest on the ground under their own feet |
 | `MAX_HEIGHT` / `FAST_MAX_HEIGHT` | Nothing gets buried, but the object hangs off the downhill side of cliffs |
 | `MIN_HEIGHT` / `FAST_MIN_HEIGHT` | Nothing overhangs, but slopes swallow the uphill side |
 | `PAINT` | Follows a connected nearby surface, allowing up to four blocks of height change per step and clipping columns beyond cliffs |
@@ -575,7 +584,7 @@ Candidate blocks are shuffled, so which ones get marked varies per placement. `m
 | `CENTER_STILT` | Center seating with legs. The cheapest stilt worth using |
 | `ERODE_STILT` | Legs taper away from the centroid and break up near the tips, like eroded rock |
 | `ORGANIC_STILT` | Object moves down to touch the cave floor. Gaps of up to 8 blocks close with rock, longer drops get a ragged rock root, never ore or flora |
-| `CEILING_HANG` | Object is flipped and moved up to touch the cave roof. Gaps follow the same rock rules as `ORGANIC_STILT` |
+| `CEILING_HANG` | Object is flipped, blocks included, and moved up to touch the cave roof. Gaps follow the same rock rules as `ORGANIC_STILT` |
 | `VACUUM` | Terrain around the object is pulled up or cut down to meet its base, easing back out to radius 12 |
 | `VACUUM_HIGH` | Same, blended out to radius 20 for the smoothest transition |
 | `VACUUM_FAST` | Same at radius 8 with every other column sampled, for bulk use |

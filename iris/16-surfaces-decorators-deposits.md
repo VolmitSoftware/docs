@@ -2,7 +2,7 @@
 title: "Surfaces, Decorators & Deposits"
 description: "Iris documentation: Surfaces, Decorators & Deposits"
 published: true
-date: 2026-12-20T05:32:36.000Z
+date: 2026-12-23T06:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -115,7 +115,7 @@ Surface and locked layers check `slopeCondition` before sampling thickness noise
 
 ### Material palette
 
-Snippet key: `palette`. The general-purpose weighted palette used for rock and fluid on the dimension, tree trunks and leaves, formation strata, ruin weathering, and procedural accents.
+Snippet key: `palette`. The general-purpose weighted palette used for rock and fluid on the dimension, materials of [procedural objects](/iris/17-procedural-objects), and the roads, walls and floors of [generated structures](/iris/21c-generated-structures).
 
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|

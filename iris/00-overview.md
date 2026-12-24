@@ -2,7 +2,7 @@
 title: "Overview"
 description: "Iris documentation: Overview"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-23T06:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -20,8 +20,9 @@ The guides cover server operation and pack authoring. Pages `90`–`94` cover th
 | Shape terrain and lay out biomes | [11 - Dimensions](/iris/11-dimensions) → [12 - Regions](/iris/12-regions) → [13 - Biomes](/iris/13-biomes) → [14 - Generators & Noise](/iris/14-generators-noise) → [47 - Volumetric Terrain](/iris/47-volumetric-terrain) |
 | Drive generation from PNG data | [37 - Image Maps](/iris/37-image-maps) → [38 - Image Map Encodings](/iris/38-image-map-encodings) → [43 - Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates) |
 | Browse every active built-in biome | [44 - Biome Catalog](/iris/44-biome-catalog) |
+| Find the towns, castles and dungeons of the built-in Overworld | [46 - Overworld Structures](/iris/46-overworld-structures) |
 | Add caves, surface detail, and vegetation | [15 - Caves & Carving](/iris/15-caves-carving) → [16 - Surfaces, Decorators & Deposits](/iris/16-surfaces-decorators-deposits) → [17 - Procedural Objects](/iris/17-procedural-objects) |
-| Place a building or structure | [18 - Structures Overview](/iris/18-structures-overview) → [19 - Objects](/iris/19-objects) → [20 - Object Placement](/iris/20-object-placement) → [21 - Jigsaw Structures](/iris/21-jigsaw-structures) → [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
+| Place a building or structure | [18 - Structures Overview](/iris/18-structures-overview) → [19 - Objects](/iris/19-objects) → [20 - Object Placement](/iris/20-object-placement) → [21 - Jigsaw Structures](/iris/21-jigsaw-structures) → [21c - Generated Structures](/iris/21c-generated-structures) → [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
 | Control what vanilla still generates | [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) → [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) for structures |
 | Use mod biomes, features, and dimensions on mod loaders | [48 - Mod Worldgen](/iris/48-mod-worldgen) → [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
 | Deploy a pack to a production server | [25 - Pack Management](/iris/25-pack-management) → [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle) → [07 - Pregeneration](/iris/07-pregeneration) |
@@ -72,12 +73,15 @@ Use `/iris`, `/ir`, or `/irs`. Most commands require `iris.all`; survival tree f
 | Image-map encodings | Grayscale and RGB heights, color legends, tolerance, alpha, and mask composition | [38 - Image Map Encodings](/iris/38-image-map-encodings) |
 | Image-map reference | Complete JSON, axes, transforms, sampling, and `worldBoundary` | [43 - Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates) |
 | Surfaces | Decorators, deposits, palettes | [16 - Surfaces, Decorators & Deposits](/iris/16-surfaces-decorators-deposits) |
-| Procedural decoration | Fungi, coral, crystals, formations, ruins | [17 - Procedural Objects](/iris/17-procedural-objects) |
-| Procedural trees | Trunk, canopy, branches, roots | [17b - Procedural Trees](/iris/17b-procedural-trees) |
-| Structures overview | Objects vs jigsaw vs native | [18 - Structures Overview](/iris/18-structures-overview) |
+| Procedural objects | Recipes for rocks, mushrooms, coral, crystals, ruins and other objects built from parts | [17 - Procedural Objects](/iris/17-procedural-objects) |
+| Procedural trees | Crowns, roots, leaf decay, tree felling, saplings | [17b - Procedural Trees](/iris/17b-procedural-trees) |
+| Procedural buildings | Houses and towers with rooms, furniture, themes and decay | [17c - Procedural Buildings](/iris/17c-procedural-buildings) |
+| Structures overview | Objects, generated layouts, jigsaws and native structures | [18 - Structures Overview](/iris/18-structures-overview) |
 | Objects | Creating and importing `.iob` | [19 - Objects](/iris/19-objects) |
 | Object placement | Placing objects in biomes and regions | [20 - Object Placement](/iris/20-object-placement) |
 | Jigsaw | Iris multi-piece structures | [21 - Jigsaw Structures](/iris/21-jigsaw-structures) |
+| Generated structures | Towns, walled compounds, dungeons and other sites planned by Iris | [21c - Generated Structures](/iris/21c-generated-structures) |
+| Overworld structures | Every generated structure of the built-in Overworld and where it appears | [46 - Overworld Structures](/iris/46-overworld-structures) |
 | Native structures | Vanilla / datapack structures on Iris | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
 | Vanilla passthrough | Enable, deny, or replace vanilla features, mobs, loot, saplings, and gameplay | [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
 | Mod worldgen | Worldgen catalog, mod ingest, borrowed dimension types, mod-dimension replacement | [48 - Mod Worldgen](/iris/48-mod-worldgen) |

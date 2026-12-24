@@ -2,7 +2,7 @@
 title: "Iris"
 description: "Iris world generation engine for Paper, Purpur, Leaf, Folia, Canvas, Spigot, and mod servers"
 published: true
-date: 2026-12-17T00:00:00.000Z
+date: 2026-12-23T06:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -88,6 +88,8 @@ Use Iris commands to create and remove worlds. For Multiverse commands and suppo
 - [Structures Overview](/iris/18-structures-overview)
 - [Jigsaw Structures](/iris/21-jigsaw-structures)
 - [Jigsaw Resources](/iris/21b-jigsaw-resources)
+- [Generated Structures](/iris/21c-generated-structures)
+- [Overworld Structures](/iris/46-overworld-structures)
 - [Native Structures & Datapacks](/iris/22-native-structures-datapacks)
 - [Objects](/iris/19-objects)
 - [Object Placement](/iris/20-object-placement)
@@ -100,6 +102,7 @@ Use Iris commands to create and remove worlds. For Multiverse commands and suppo
 - [Surfaces, Decorators & Deposits](/iris/16-surfaces-decorators-deposits)
 - [Procedural Objects](/iris/17-procedural-objects)
 - [Procedural Trees](/iris/17b-procedural-trees)
+- [Procedural Buildings](/iris/17c-procedural-buildings)
 - [Loot](/iris/23-loot)
 - [Entities & Spawners](/iris/23b-entities-spawners)
 - [Markers](/iris/23c-markers)

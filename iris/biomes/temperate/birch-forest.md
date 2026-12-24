@@ -91,7 +91,7 @@ Its rarity is `3`. In the immediate parent selection it receives `4` of `12` slo
 
 **Underworld:** surface materials are `minecraft:crimson_nylium`, `minecraft:netherrack`, `minecraft:gravel`. Ground cover includes `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:warped_fungus`. Its custom identity is `underworld_temperate_golden_poplar_grove`, with `minecraft:nether_wastes` as both derivatives. It has temperature `2`, humidity `0`, no precipitation, and `minecraft:ash` particles. Spawners are `nether/surface/nether-wastes`, `nether/cave`.
 
-Both files contain their object placements, procedural trees, and decorators directly. Authored living trees mix young, mature, leaning, forked, and broken forms. Four procedural definitions provide young, mature, leaning, and forked forms, each with 16 seeded variants. Shelf mushrooms decorate Overworld trunks. Shroomlights occupy corresponding positions in Underworld.
+Both files contain their object placements, procedural trees, and decorators directly. Authored living trees mix young, mature, leaning, forked, and broken forms. Four procedural definitions provide young, mature, leaning, and forked forms, each with 16 seeded variants. Shelf mushrooms decorate Overworld trunks. Shroomlights occupy corresponding positions on the Underworld's saved models, and its procedural trees glow at the top.
 
 | Placement group | Chance | Density |
 |-----------------|-------:|--------:|

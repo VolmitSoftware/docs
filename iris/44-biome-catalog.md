@@ -2,7 +2,7 @@
 title: "Biome Catalog"
 description: "Paired atlas of the built-in Iris Overworld and Underworld biomes"
 published: true
-date: 2026-12-21T05:18:52.000Z
+date: 2026-12-23T06:00:00.000Z
 tags: "iris, biomes, overworld, underworld"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -73,7 +73,7 @@ Underworld Ice Caves and Underworld Ice Cave Hollows share the Overworld cave ge
 
 Overworld wildlife and hostile mobs follow each biome's native derivative spawn table and Minecraft's spawning rules. The [Swamp](/iris/biomes/swamp#ecology), [Temperate](/iris/biomes/temperate#ecology), [Tropical](/iris/biomes/tropical#ecology), and [Mushroom](/iris/biomes/mushroom#ecology) entries describe these native biome identities.
 
-Procedural trees in the [Estranged woodlands](/iris/biomes/estranged) use compact taproots, buttress roots, or wetland stilt roots. [Spindlewood](/iris/biomes/estranged/spindlewood) uses two-block taproots. [Pallid spindles](/iris/biomes/estranged/pallid-necropolis) use three-block buttress roots with a `1.5`-block flare. Each biome entry lists its root settings, which match between packs while tree materials remain distinct.
+Procedural trees in the [Estranged woodlands](/iris/biomes/estranged) range from giant baobabs on [buttress roots](/iris/17b-procedural-trees#roots) to stiltroots standing in shallow water. Their recipes are in `procedural/trees/estranged/` of each pack. Both packs use the same shapes in different blocks.
 
 ## Read the atlas
 

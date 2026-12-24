@@ -2,7 +2,7 @@
 title: "Authored Subterrain Features"
 description: "Configure bounded faults, cenotes, lava tubes and galleries with underground biomes and retained fluids"
 published: true
-date: 2026-12-21T05:18:52.000Z
+date: 2026-12-23T06:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-04T12:39:17.121Z
@@ -254,7 +254,7 @@ A selected boundary material must be a dry, full, opaque vanilla solid without g
 
 The biome owns the actual air, water and lava volume. Iris coordinate queries and custom ambient spawning use exact block ownership. Minecraft publishes physical biomes in 4×4×4 cells, so a native biome cell at a room boundary can also cover adjacent solid blocks. A point elsewhere in the same X/Z column or Y band does not inherit that feature biome. Solid boundaries retain ordinary biome selection. Higher-priority occupied ownership applies after retained basin solids and formations have been respected. Dry boundary skins do not close another room’s occupied air volume.
 
-Central passages reserve three blocks of clearance above the floor or retained fluid level. Ceiling decoration can hang above that clearance. Procedural cave formations with a resolved `FLOOR` anchor seat their lowest occupied block above the supporting floor after rotation, with configured translation offsets still applied. The feature biome supplies its own floor and ceiling decorators even where the room meets a natural terrain opening. Cave decorations fit within the room’s available floor and ceiling. A floor decorator’s `forceBlock` substrate remains in place when it is a full, opaque, nongravity solid; retaining walls and seals remain protected. Built-in `pillarSpacing` pillars run continuously from floor to ceiling, and `formationFraction` scales rock formations to the local dome or passage height. For additional procedural formations, use `roomHeightFraction` as described in [Procedural Objects](/iris/17-procedural-objects). Ordinary decorator `scaleStack` and `absoluteMaxStack` continue to control stacked decoration in [Surfaces & Decorators](/iris/16-surfaces-decorators-deposits).
+Central passages reserve three blocks of clearance above the floor or retained fluid level. Ceiling decoration can hang above that clearance. Procedural cave formations with a resolved `FLOOR` anchor seat their lowest occupied block above the supporting floor after rotation, with configured translation offsets still applied. The feature biome supplies its own floor and ceiling decorators even where the room meets a natural terrain opening. Cave decorations fit within the room’s available floor and ceiling. A floor decorator’s `forceBlock` substrate remains in place when it is a full, opaque, nongravity solid; retaining walls and seals remain protected. Built-in `pillarSpacing` pillars run continuously from floor to ceiling, and `formationFraction` scales rock formations to the local dome or passage height. Ordinary decorator `scaleStack` and `absoluteMaxStack` continue to control stacked decoration in [Surfaces & Decorators](/iris/16-surfaces-decorators-deposits).
 
 For cave objects, `underwater: true` accepts anchors in actual water or lava belonging to the feature and uses that room's retained fluid head, including rooms above the dimension's surface fluid level. Dry placements require air. Solid boundaries and reserved passages remain protected for both modes.
 

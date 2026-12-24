@@ -621,7 +621,7 @@ The border does not crop, clamp, or repeat an image map — configure the map's 
 | Side | Form |
 |------|------|
 | Key | A base block key, no properties. `minecraft:` is assumed when the namespace is omitted |
-| Value | A full block state, properties included |
+| Value | A full block state, properties included. Properties you leave out are taken from the block it replaces where both have them, so stairs keep their direction and slabs their half |
 
 | Field | Type | Default | What it does and when to change it |
 |-------|------|---------|------------------------------------|

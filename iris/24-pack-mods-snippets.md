@@ -2,7 +2,7 @@
 title: "Snippets"
 description: "Reuse palettes, decorators, noise styles, and other JSON definitions across an Iris pack."
 published: true
-date: 2026-10-13T15:56:40.754Z
+date: 2026-12-23T06:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -107,6 +107,17 @@ Biome decorator lists take snippet strings as array elements, mixed freely with 
 
 `biomes/temperate/plains.json` in the built-in Overworld uses the same pattern, mixing inline flower and grass decorators with the shared `leaf` and `bush` snippets.
 
+A snippet file can also hold a list. Referenced from inside a list, it stands for all of its entries. Two structures can share one list of houses this way:
+
+```json
+[
+  {"place": ["procedural/buildings/cottage"], "weight": 5},
+  {"place": ["procedural/buildings/watchtower"], "max": 1}
+]
+```
+
+Saved as `snippet/layout-piece/village.json`, it is used as `"buildings": ["snippet/layout-piece/village"]`.
+
 ## When to use a snippet
 
 Use a snippet when the same value appears in several places and should change in lockstep. The bundled Overworld pack uses them for decorators shared by several climate biomes, noise styles reused by several generators, and the palette that defines pack stone.
@@ -137,8 +148,6 @@ Each value is the folder name under `snippet/` and the required prefix for refer
 | `color` | Color |
 | `command` | Command |
 | `command-registry` | Command registry |
-| `coral` | Coral |
-| `crystal` | Crystal |
 | `custom-biome` | Biome custom |
 | `custom-biome-particle` | Biome custom particle |
 | `custom-biome-spawn` | Biome custom spawn |
@@ -147,6 +156,10 @@ Each value is the folder name under `snippet/` and the required prefix for refer
 | `deposit-variant` | Deposit variant |
 | `dimension-carving-entry` | Dimension carving entry |
 | `dimension-mode` | Dimension mode |
+| `dungeon-content` | What the rooms or corridors of a dungeon hold, see [21c - Generated Structures](/iris/21c-generated-structures#dungeons) |
+| `dungeon-corridor` | Corridors of a dungeon |
+| `dungeon-entrance` | Way into a dungeon |
+| `dungeon-room` | Kind of room in a dungeon |
 | `duration` | Duration |
 | `effect` | Effect |
 | `enchantment` | Enchantment |
@@ -154,11 +167,12 @@ Each value is the folder name under `snippet/` and the required prefix for refer
 | `expression-function` | Expression function |
 | `expression-load` | Expression load |
 | `floating-child-biome` | Floating child biomes |
-| `formation` | Formation |
-| `fungus` | Fungus |
 | `generator` | Noise layer |
 | `generator-layer` | Biome generator entry |
 | `image-map` | Image map |
+| `layout-fence` | Fence of a generated structure, see [21c - Generated Structures](/iris/21c-generated-structures) |
+| `layout-piece` | Objects a generated structure may place |
+| `layout-wall` | Defensive wall of a generated structure |
 | `loot` | Loot |
 | `loot-registry` | Loot reference |
 | `object-block-replacer` | Object replace |
@@ -173,12 +187,15 @@ Each value is the folder name under `snippet/` and the required prefix for refer
 | `palette` | Material palette |
 | `position-3d` | Position |
 | `potion-effect` | Potion effect |
-| `procedural-objects` | Procedural objects |
-| `procedural-tree` | Procedural tree |
+| `procedural-fixture` | Block with loot, a spawner, a sign or a marker, see [17 - Procedural Objects](/iris/17-procedural-objects) |
+| `procedural-furniture` | Piece of furniture, see [17c - Procedural Buildings](/iris/17c-procedural-buildings) |
+| `procedural-material` | Material of a recipe |
+| `procedural-objects` | Procedural objects of a biome or region |
+| `procedural-part` | Part of a recipe |
+| `procedural-room` | Kind of room in a building |
+| `procedural-theme` | Theme of a recipe or a generated structure |
 | `range` | Range |
 | `rate` | Rate |
-| `ruin` | Ruin |
-| `ruin-decorator` | Ruin decorator |
 | `shaped-style` | Shaped generator style |
 | `slope-clip` | Slope clip |
 | `stilt-settings` | Stilt settings |
@@ -186,15 +203,11 @@ Each value is the folder name under `snippet/` and the required prefix for refer
 | `style-range` | Styled range |
 | `terrain-3d` | Terrain3d — see [47 - Volumetric Terrain](/iris/47-volumetric-terrain) |
 | `time-block` | Time block |
-| `tree` | Tree |
-| `tree-branches` | Tree branches |
-| `tree-canopy` | Tree canopy |
-| `tree-decorator` | Tree decorator |
-| `tree-layer` | Tree layer |
-| `tree-secondary-leaf` | Tree secondary leaf |
+| `town-field` | Field, pen, orchard or garden of a town |
+| `town-road` | Road of a town |
+| `tree` | Sapling replacement, see [17b - Procedural Trees](/iris/17b-procedural-trees#replace-grown-saplings) |
 | `tree-settings` | Tree settings |
 | `tree-size` | Tree size |
-| `tree-sub-branches` | Tree sub branches |
 | `vacuum-settings` | Vacuum settings |
 
 Whole-file resources (dimensions, regions, biomes, generators, loot tables, entities, spawners, markers, objects, and structures) are not snippet types. They already have their own folders and are referenced by key. Only nested field types appear above.
@@ -212,6 +225,7 @@ Related:
 - [12 - Regions](/iris/12-regions)
 - [13 - Biomes](/iris/13-biomes)
 - [14 - Generators & Noise](/iris/14-generators-noise)
+- [17 - Procedural Objects](/iris/17-procedural-objects)
 - [20 - Object Placement](/iris/20-object-placement)
 - [25 - Pack Management](/iris/25-pack-management)
 - [47 - Volumetric Terrain](/iris/47-volumetric-terrain)

@@ -1,215 +1,208 @@
 ---
 title: "Procedural Trees"
-description: "Iris documentation: Procedural Trees"
+description: "Write recipes for living and dead trees, with crowns, roots, leaf decay and tree felling"
 published: true
-date: 2026-12-21T07:25:01.030Z
+date: 2026-12-23T06:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
 ---
-Built-in procedural trees use [named recipes](/iris/17-procedural-objects) in `procedural/trees/`. Biomes and regions select them through `proceduralObjects.recipes`. For example, edit `procedural/trees/estranged/baobab-giant.json` to change the giant baobab in every biome that uses it.
+A tree is a [recipe](/iris/17-procedural-objects) that sets `rootRole`. The role it names is the wood that has to reach the ground. Everything else is made of the same parts as other recipes, and a biome or region places it in the same way.
 
-For named trees, `rootRole` identifies the wood at ground level. Downward branches create visible buttresses. Set `rootExtension` to limit how far Iris fills a gap below the base on sloping ground. Set `canopyRole` to the foliage role so the crown respects nearby trunks.
+## Grow a broadleaf tree
 
-## Inline trees
-
-Use `proceduralObjects.trees` on a biome or region for inline `IrisProceduralTree` definitions. The following fields apply to this format.
-
-The shared placement settings, the fields every procedural family has (`chance`, `density`, `variants`, `seed`, `mode`, `carvingSupport` and the rest), and the other five families are on [17 - Procedural Objects](/iris/17-procedural-objects). Sapling replacement is a different system, also documented there.
-
-Snippet key: `procedural-tree`.
-
-The variant seed controls attachment selection as well as tree shape. Identical tree settings and the same Iris build reproduce the same leaf, trunk, root, and branch-tip accents regardless of which chunk first requests the variant.
-
-## Walkthrough: procedural trees in a biome
-
-Use a validating `OVERWORLD` pack with `useMantle` and `decorate` on. Save this as `biomes/tutorial/tree-test.json`, list `tutorial/tree-test` as a region land biome, and temporarily set the dimension `focus` to the same key.
+The `colony` part grows a trunk and lets branches spread through a crown. Whatever you give it as `part` grows at the tip of every branch, here a clump of leaves. Save this as `procedural/trees/hill-oak.json`.
 
 ```json
 {
-  "name": "Procedural Tree Test",
-  "derivative": "minecraft:plains",
-  "vanillaDerivative": "minecraft:plains",
-  "layers": [
-    { "palette": [{ "block": "minecraft:grass_block" }] }
+  "variants": 12,
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "materials": [
+    {"role": "wood", "block": "minecraft:oak_log"},
+    {"role": "leaves", "block": "minecraft:oak_leaves"}
   ],
-  "generators": [
-    { "generator": "flat", "min": 16, "max": 16 }
-  ],
-  "proceduralObjects": {
-    "trees": [
-      {
-        "name": "tutorial-oak",
-        "chance": 1,
-        "density": 2,
-        "variants": 4,
-        "seed": 9001,
-        "trunk": "minecraft:oak_log",
-        "leaves": "minecraft:oak_leaves",
-        "profile": "OAK",
-        "heightMin": 7,
-        "heightMax": 11,
-        "plausible": true
+  "parts": [
+    {
+      "role": "wood",
+      "colony": {
+        "crown": "ROUND",
+        "radius": [4, 6],
+        "height": [6, 8],
+        "trunk": [3, 5],
+        "hollow": 0.4,
+        "gnarl": 0.2,
+        "part": {
+          "role": "leaves",
+          "mode": "FILL",
+          "blob": {"radius": 2.2, "height": 1.6, "depth": 1.2, "jitter": 0.2}
+        }
       }
-    ]
-  }
+    }
+  ]
 }
 ```
 
-1. Reuse `generators/flat.json` from [26 - Example - Minimal Dimension](/iris/26-example-minimal-dimension). Validate the pack. Open Studio on seed `1337`.
-2. Fly out and generate fresh chunks. Success is two oaks per chunk, drawn from four distinct silhouettes, rooted on the grass, with leaves carrying normal decay distances.
-3. Break a leaf block and watch the canopy. With `plausible: true`, leaves more than six blocks from wood are permanently persistent; everything closer decays normally when you cut the trunk.
-4. Set height, profile, trunk shape, and canopy. Adjust `chance` and `density` for the desired coverage, then remove `focus`.
+- `crown`, `radius` and `height` set the silhouette, and `trunk` how far it is off the ground.
+- `hollow` keeps the middle of the crown free of leaves, so its limbs can be seen from below.
+- `mode: "FILL"` on the leaves keeps them from replacing wood.
+- `variants` sets how many different trees there are. Each has its own trunk, branches and crown.
 
-Variant heights are not random per variant. Iris spreads them evenly across `heightMin..heightMax` and adds up to +/- 30% of one step of jitter, so four variants over `7..11` give roughly 7, 8, 10, 11 rather than four coin flips. Raising `variants` fills in the height range rather than just adding randomness.
+The leaf clump is what makes a crown thick or airy. A `radius` around 2 closes it, a smaller one with more `points` in the colony gives fine foliage. All fields of a colony are on [17 - Procedural Objects](/iris/17-procedural-objects#colony).
 
-## Materials and size
+## Crowns
+
+![Seven oaks with the crowns round, dome, cone, vase, column, umbrella and tiers, and a round one leaning in the wind](/iris-assets/procedural/crowns.png)
+
+| `crown` | Form | Fits |
+|---------|------|------|
+| `ROUND` | A ball, widest in the middle | Oaks, maples, orchard trees |
+| `DOME` | Wide below, round on top | Old oaks, figs, willows with `droop` |
+| `CONE` | Narrows toward the top | Young broadleaf trees, cypresses |
+| `VASE` | Narrow below, spreading toward the top | Elms, cherries |
+| `COLUMN` | The same width all the way up | Poplars |
+| `UMBRELLA` | A flat top on a bare trunk | Acacias, baobabs, stone pines |
+| `TIERS` | Separate layers with gaps between them | Cedars, bonsais |
+
+`profile` replaces these with a curve of your own. `sweep` moves the crown off to one side, as for the last tree in the picture, and `droop` lets the branches hang.
+
+## Grow a conifer
+
+Spruces and pines have one straight trunk with short branches all around it. Use a `stem` with `branches` whose length shrinks toward the top. Save this as `procedural/trees/pine.json`.
+
+```json
+{
+  "variants": 12,
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "materials": [
+    {"role": "wood", "block": "minecraft:spruce_log"},
+    {"role": "leaves", "block": "minecraft:spruce_leaves"}
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {"length": [11, 19], "lean": [0, 3]},
+      "children": [
+        {
+          "branches": {
+            "count": [22, 30],
+            "along": {"from": 0.25, "to": 0.95},
+            "azimuth": "GOLDEN",
+            "pitch": -8,
+            "part": {
+              "stem": {"length": [[0, 5], [1, 1.5]], "droop": 0.15},
+              "children": [
+                {"role": "leaves", "mode": "FILL", "at": 0.7, "blob": {"radius": 1.8, "height": 0.8, "jitter": 0.3}}
+              ]
+            }
+          }
+        },
+        {"role": "leaves", "mode": "FILL", "blob": {"radius": 1.2, "height": 2}}
+      ]
+    }
+  ]
+}
+```
+
+The curve in `length` runs along the trunk: branches are 5 blocks long at the bottom of it and 1.5 at the top. The last part caps the tip with leaves.
+
+For dead trees, leave out the leaves and let `branches` repeat with `depth`, as in the snag on [17 - Procedural Objects](/iris/17-procedural-objects#branches). Fallen trunks and stumps aren't trees. Leave `rootRole` out so they lie on the ground like any other object.
+
+## Roots
+
+With `rootRole` set, the lowest blocks of that role are the roots. When the tree stands on a slope, each root that hangs in the air is extended down to the ground, by up to `rootExtension` blocks (4, from 0 to 16). If one can't reach solid ground within that, the tree isn't placed at that spot. This keeps trees off cliff edges.
+
+`canopyRole` names the leaves. Where they meet the wood of another tree or a structure, the leaves give way.
+
+Visible roots are parts like any other. This fig stands on arched stilt roots, so its trunk starts 4 blocks up. Save it as `procedural/trees/stilt-fig.json`.
+
+```json
+{
+  "variants": 8,
+  "rootRole": "wood",
+  "rootExtension": 6,
+  "canopyRole": "leaves",
+  "materials": [
+    {"role": "wood", "block": "minecraft:mangrove_wood"},
+    {"role": "leaves", "block": "minecraft:mangrove_leaves"}
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "offset": {"y": 4},
+      "colony": {
+        "crown": "DOME",
+        "radius": [5, 7],
+        "height": [5, 6],
+        "trunk": [4, 6],
+        "part": {"role": "leaves", "mode": "FILL", "blob": {"radius": 2.2, "height": 1.2, "jitter": 0.2}}
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [5, 7],
+            "along": {"from": 0, "to": 0.15},
+            "azimuth": "EVEN",
+            "pitch": [20, 35],
+            "part": {
+              "stem": {"length": [6, 8], "bend": 100},
+              "children": [{"stem": {"length": 5, "pitch": -90}}]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {"block": "minecraft:vine", "on": ["leaves"], "at": "SIDE", "length": [1, 3], "chance": 0.08}
+  ]
+}
+```
+
+### Ground contact
+
+Roots are extended for trees that Iris places on the surface. A placement with the `mode` `PAINT` or `FLOATING`, one at a fixed height or in a cave, and trees inside a structure follow their placement alone.
+
+To choose what a tree may stand on, use `groundWhitelist`, `groundBlacklist` and `groundFilterFootprint` on its placement. They are described under [Ground filter](/iris/20-object-placement#ground-filter).
+
+## Leaf decay
+
+With `leafDecay` left at `true`, leaves up to 6 steps from a log behave like those of a vanilla tree: they stay as long as the log does, and decay once it is cut down. Leaves farther away never decay, so wide crowns keep their shape. Set `leafDecay` to `false` to make all leaves permanent.
+
+Logs, wood and stripped logs of every kind count. Around a trunk of any other block, such as bone or mushroom stem, the leaves never decay.
+
+## Tree felling
+
+Players can fell whole trees with an axe when [tree felling](/iris/28-integrations#tree-feller) is on. It works on:
+
+- recipes with `rootRole` set
+- saved models under `objects/trees/`
+- any object in a placement with a `trees` entry, see below
+
+The block a player breaks has to be a log or wood. Trees that are part of a structure can't be felled.
+
+## Replace grown saplings
+
+A sapling can grow into one of your trees. Add `trees` to the object placement in the `objects` list of a biome or region:
+
+| Field of a `trees` entry | What it does |
+|--------------------------|--------------|
+| `treeTypes` | The vanilla trees it replaces, such as `TREE`, `BIRCH` or `REDWOOD` |
+| `sizes` | The sapling squares it applies to, each with `width` and `depth` |
+
+Nothing is replaced until the dimension turns it on in `treeSettings`:
 
 | Field | Default | What it does |
 |-------|---------|--------------|
-| `trunk` | `minecraft:oak_log` | The log block. Ignored entirely when `trunkPalette` is set |
-| `trunkPalette` | unset | Noise-driven palette for the trunk, for streaked or mixed-species wood |
-| `leaves` | `minecraft:oak_leaves` | The leaf block. Ignored when `leavesPalette` is set |
-| `leavesPalette` | unset | Noise-driven leaf palette. Only entries that are genuinely leaves receive decay distances |
-| `plausible` | `true` | See below |
-| `heightMin` / `heightMax` | `8` / `12` | Trunk height range spread across the variant pool. Heights below 2 are clamped up |
-| `trunkWidth` | `1` | Base thickness. 1 is a single column, 2 is a 2x2, 3 a 3x3 |
-| `profile` | `OAK` | Named silhouette driving default crown radii and layer placement |
+| `enabled` | `false` | Turns sapling replacement on |
+| `mode` | `FIRST` | `FIRST` uses the biome's placements and falls back to the region's when the biome has none. `ALL` draws from both |
 
-`IrisTreeProfile`: `OAK`, `BIRCH`, `POPLAR`, `SPRUCE`, `JUNGLE`, `ACACIA`, `DARK_OAK`, `DARK_OAK_FLAT`, `DARK_OAK_FLAT_WIDE`, `CHERRY`, `PALM`, `WILLOW`, `COLUMNAR`, `BUSH`, `MEGA_SPRUCE`.
-
-`POPLAR` provides an upright broadleaf crown. Use `canopy.branches` for separate limbs and leaf clusters, and the lean and fork fields for asymmetric forms. The profile controls shape. `trunk` and `leaves` select materials.
-
-**What `plausible` actually does.** With `true`, leaves within 6 steps of wood get `persistent=false` and their real `distance`, so vanilla decay works exactly as it would on a grown tree; leaves 7 or more steps away, or unreachable entirely, get `persistent=true` and `distance=7` so they never vanish. A support pass also prunes orphaned leaf clumps. With `false`, every leaf is forced `persistent=true, distance=1`, which never decays and reads as built rather than grown.
-
-## Trunk shaping
-
-| Field | Default | What it does |
-|-------|---------|--------------|
-| `trunkShape` | `CONSTANT` | Function mapping normalized height to a trunk width multiplier. `TAPER`-like effects come from `LINEAR` with `shapeEnd` below 1 |
-| `shapeStart` / `shapeEnd` | `1` / `1` | Width multipliers at base and top for `LINEAR` |
-| `shapeSteepness` | `5` | Transition sharpness for `SIGMOID` |
-| `shapeBase` | `2.718281828` | Logarithm base for `LOG` |
-| `shapePeriod` / `shapeAmplitude` | `1` / `0.2` | Wobble frequency and depth for `SINE`, for lumpy or knotted trunks |
-| `shapePeakOffset` / `shapeFloor` | `0.5` / `0.5` | For `PARABOLIC`: where the waist sits (0 base, 1 top) and how thin it gets |
-| `leanAngle` | `0` | Degrees off vertical. Non-zero produces a leaning trunk. Combine with rotation for wind-swept stands |
-| `leanAzimuth` | `0` | Compass direction of the lean |
-| `trunkCurve` | `LINEAR` | How lean accumulates over height. `SIGMOID` bends mostly in the middle. `CONSTANT` shears uniformly |
-| `curveSteepness` | `8` | Sharpness of that bend for `SIGMOID` |
-| `leanAzimuthMode` | `CONSTANT` | Lets the lean *direction* change with height, which is what turns a lean into a spiral or a wander |
-| `azimuthStart` / `azimuthEnd` | `0` / `0` | Endpoints for `LINEAR` azimuth |
-| `azimuthTurns` | `1` | Full rotations over the trunk for `SPIRAL` |
-| `azimuthAmplitude` / `azimuthPeriod` / `azimuthOffset` | `90` / `1` / `0` | Sine azimuth wobble controls, for S-curved trunks |
-| `azimuthScale` | `1` | Noise scale for `NOISE` azimuth |
-| `azimuthWhorlCount` | `5` | Positions per ring for `WHORL` azimuth |
-| `trunkForks` | `1` (1–6) | Splits the trunk into this many limbs above `forkHeight`. Each limb gets its own canopy |
-| `forkHeight` | `0.5` | Normalized height of the split |
-| `forkAngle` | `25` | Degrees each fork leans outward |
-| `secondaryTrunk` | unset | Optional second wood block for a banded trunk. Ignored when `secondaryTrunkPalette` is set |
-| `secondaryTrunkPalette` | unset | Noise palette for that band |
-| `secondaryTrunkStart` / `secondaryTrunkEnd` | `0.5` / `1` | Normalized band bounds |
-| `roots` | `true` | Builds connected roots and extends short gaps to solid ground during surface placement |
-| `rootStyle` | `BUTTRESS` | `TAPROOT` tapers downward. `BUTTRESS` spreads connected roots at varied depths. `STILT` connects lower-trunk legs to the ground |
-| `rootDepth` | `0` | Root depth in blocks. Also bounds additional ground-contact extensions, capped at 16 blocks. Zero scales with tree height |
-| `rootFlare` | `0` | Horizontal reach for buttress and stilt roots. Zero uses a compact radius based on trunk width. Taproots ignore this field |
-
-`IrisTreeFunction`: `CONSTANT`, `LINEAR`, `SIGMOID`, `LOG`, `SINE`, `PARABOLIC`, `EXPONENTIAL`, `SQRT`, `STEP`, `BELL`, `EASE_IN_OUT`.
-
-`IrisTreeAzimuthMode`: `CONSTANT`, `LINEAR`, `SPIRAL`, `SINE`, `NOISE`, `RANDOM`, `GOLDEN_ANGLE`, `ALTERNATING`, `WHORL`, `ZIGZAG`.
-
-## Ground contact
-
-Surface placement anchors the trunk base to the selected terrain height. Roots keep their connections to the trunk and extend short gaps into solid ground. A placement is skipped when a root cannot reach supported terrain within its allowed extension. With `roots: false`, the trunk base must meet solid ground without an extension.
-
-Use `rootDepth: 2` and `rootFlare: 1.5` for compact buttress roots, or choose `TAPROOT` for a narrow spindle base. Larger flares suit swamp trees and broad trunks. Surface trees use these bounded root extensions with stilt placement modes, while the selected mode still determines the tree's anchor height. Explicit-height placement, cave placement, `PAINT`, and `FLOATING` retain their own anchoring rules.
-
-`groundWhitelist`, `groundBlacklist` and `groundFilterFootprint` limit which terrain block the trunk may stand on, or with `groundFilterFootprint: true` the blocks under the whole tree. They are listed with the shared placement fields on [17 - Procedural Objects](/iris/17-procedural-objects#shared-inline-placement-fields) and described under [Ground filter](/iris/20-object-placement#ground-filter).
-
-## Canopy (`IrisTreeCanopy`)
-
-Snippet key: `tree-canopy`. Stacked discs, sized by the profile unless you override them.
-
-Canopy placement preserves existing solid blocks, including neighboring trunks. This applies to all canopy materials, including wart blocks and custom blocks.
-
-| Field | Default | What it does |
-|-------|---------|--------------|
-| `startAngle` | `90` | Elevation of each disc in degrees. Exactly 90 is a flat disc. Below 90 domes downward toward a sphere. Above 90 flares out into an umbrella |
-| `squish` | `1` | Vertical scale of the crown volume. Below 1 flattens it |
-| `mode` | `TRIMMED` | How each disc fills with leaves |
-| `leafDensity` | `0.85` | Fill probability for the `DENSITY` and `NOISE` modes |
-| `crownStretchX` / `crownStretchZ` | `1` / `1` | Elliptical crowns for wind-shaped or asymmetric trees |
-| `layers` | `[]` | Explicit discs. Any entry here replaces the profile-driven layers entirely |
-| `branches` | unset | When set, branches build most of the canopy and only the topmost profile disc is still placed |
-
-`IrisTreeLayer` (snippet `tree-layer`) is `yOffset` (blocks above the trunk base, default `0`) and `radius` (default `2`).
-
-`IrisTreeLeafMode`: `TRIMMED`, `FILLED`, `DENSITY`, `NOISE`, `HOLLOW`, `GRADIENT`, `CLUMPED`, `TATTERED`, `SPARSE`.
-
-## Branches (`IrisTreeBranches`)
-
-Snippet key: `tree-branches`. Adding a `branches` object switches the tree from a stack of leaf discs to real limbs with leaf balls at their tips. That is the difference between a vanilla oak and an old-growth silhouette.
-
-Branch wood takes priority where branches cross leaf clusters within the same tree.
-
-| Field | Default | What it does |
-|-------|---------|--------------|
-| `probabilityFunction` | `TOP_HEAVY` | Where branches spawn along the trunk. `TOP_HEAVY` for a crown, `PERIODIC` for conifer whorls, `BAND` for a single tier |
-| `probabilityConstant` | `0.5` | Chance for `CONSTANT` |
-| `probabilityBase` / `probabilityCrown` | `0` / `1` | Endpoints for `LINEAR` |
-| `probabilitySteepness` / `probabilityMidpoint` | `10` / `0.7` | `SIGMOID` sharpness and where the crown starts |
-| `probabilityExponent` | `2` | `TOP_HEAVY` bias. Higher pushes branches further up |
-| `probabilityMean` / `probabilityStd` | `0.7` / `0.15` | `GAUSSIAN` center and spread, for a single dense tier |
-| `probabilityScale` | `1` | Noise scale for `NOISE` |
-| `probabilityPeriods` | `5` | Number of whorl rings for `PERIODIC` |
-| `lengthFunction` | `LINEAR` | How branch length varies with height. `LINEAR` with a large `lengthCrown` gives the classic wide top |
-| `lengthBase` / `lengthCrown` | `1` / `4` | Endpoints for `LINEAR` |
-| `lengthConstant` / `lengthMax` | `3` / `4` | Value for `CONSTANT`, and the ceiling for `SIGMOID`, `LOG` and `PARABOLIC` |
-| `lengthSteepness` | `5` | `SIGMOID` length sharpness |
-| `azimuthMode` | `RANDOM` | Compass distribution of branches. `GOLDEN_ANGLE` gives even spiral phyllotaxis. `WHORL` gives rings |
-| `azimuth` | `0` | Fixed direction when `azimuthMode` is `CONSTANT` |
-| `elevation` | `0` | Starting angle from horizontal. Positive points up. Negative droops |
-| `sag` | `0` | Catenary droop along the branch. Small values read as weight. Large values give willow arcs |
-| `branchDepth` | `1` (0–6) | Recursion levels. 2 and above produce fractal branching and a much larger block count |
-| `leafStartUp` | `false` | Clamps primary branches so they never droop below horizontal |
-| `clusterRadius` | `2` | Leaf ball radius at each branch tip |
-| `clusterMode` | `TRIMMED` | Fill mode for that ball |
-| `clusterDensity` | `0.85` | Fill probability when `clusterMode` is density- or noise-based |
-| `subBranches` | unset | One extra level of sub-branches from each tip |
-
-`IrisTreeBranchProbability`: `CONSTANT`, `LINEAR`, `SIGMOID`, `TOP_HEAVY`, `GAUSSIAN`, `NOISE`, `BOTTOM_HEAVY`, `PERIODIC`, `BAND`, `INVERSE_GAUSSIAN`, `EXPONENTIAL_DECAY`.
-
-`IrisTreeSubBranches` (snippet `tree-sub-branches`) fields: `count` (`1`), `pitchDelta` (`0`, positive bends up), `yawDelta` (`45`, horizontal fan spread), `lengthScale` (`0.5` of the parent), `sag` (`0`), `clusterRadius` (`1`), `clusterMode` (`TRIMMED`), `clusterDensity` (`0.85`).
-
-## Accents
-
-| Field | Default | What it does |
-|-------|---------|--------------|
-| `secondaryLeaves` | unset | A single accent block scattered through the canopy — blossoms, shroomlight, berries |
-| `weightedSecondaryLeaves` | `[]` | Weighted list of accent blocks (`block` plus `weight`), overriding the single block |
-| `secondaryLeavesPalette` | unset | Noise palette, overriding both of the above |
-| `secondaryLeafFraction` | `0.35` | Share of leaves replaced by the accent. Values near 1 recolour the whole crown |
-| `decorators` | `[]` | `IrisTreeDecorator` entries applied after the tree is built |
-
-## Tree decorator (`IrisTreeDecorator`)
-
-Snippet key: `tree-decorator`.
-
-| Field | Default | What it does |
-|-------|---------|--------------|
-| `target` | `BRANCH_TIP` | Which set of positions is eligible |
-| `block` | required | Block id to place. Ignored when `palette` is set |
-| `palette` | unset | Noise palette, wins over `block` |
-| `chance` | `0.5` | Per eligible position. Use low values for sparse fruit, 1 for full coverage such as snow on the crown |
-| `length` | `1` | Maximum downward strand length for `CANOPY_HANG`. Each column picks 1 to `length` |
-| `axisAware` | `false` | Orients horizontal surface accents away from their supporting block. Use with `TRUNK_SURFACE` for shelf mushrooms |
-
-Targets: `BRANCH_TIP`, `TRUNK_SURFACE`, `CANOPY_TOP`, `CANOPY_BOTTOM`, `TRUNK_BASE`, `LEAF_SURFACE`, `CANOPY_HANG`, `BRANCH_SURFACE`, `TRUNK_TOP`, `GROUND_SCATTER`.
-
-`BRANCH_TIP` accents occupy the first free block outside the terminal leaf cluster in the branch's outward direction, preserving branch wood and leaves; repeated application stops at an existing accent instead of extending a chain.
+[35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) has the steps for a working setup.
 
 ## Poplar biomes
 
-The built-in Overworld and Underworld packs include four naturally selected poplar biome pairs. Each biome defines its authored objects, procedural trees, fallen trunks, stumps, ground cover, climate, and ecology directly.
+The Overworld and Underworld packs have four poplar biomes each, made of the same shapes in different blocks.
 
 | Biome key | Selected within | Overworld foliage | Underworld counterpart |
 |-----------|-----------------|-------------------|------------------------|
@@ -218,57 +211,32 @@ The built-in Overworld and Underworld packs include four naturally selected popl
 | `tundra/russet-poplar-woods` | Taiga | Red and orange | Soul Sand Valley, warped hyphae and warped wart canopies |
 | `estranged/emberbark-poplar-grove` | Emberbark Woods | Orange and red | Warped Forest, warped stems and warped wart canopies |
 
-The paired biomes share terrain, selection settings, object shapes, tree seeds, roots, and rotations. Underworld supplies Nether ground materials, plants, particles, and mobs. Its shroomlights replace shelf mushrooms, and its wart canopies have no leaf-decay properties.
-
-Find a biome in an Iris world:
+Find one in an Iris world:
 
 ```none
 /iris find biome temperate/golden-poplar-grove
 /iris what biome
 ```
 
-Overworld poplar blocks, red shrubs, and shelf mushrooms require Minecraft 26.3 or newer.
+Overworld poplar blocks, red shrubs and shelf mushrooms require Minecraft 26.3 or newer. The Underworld has shroomlights in place of shelf mushrooms, and its golden poplar recipes glow at the top. Underworld canopies don't decay.
 
-The biome files contain placement density and chance settings under `objects` and `proceduralObjects.recipes`. Edit those entries to change the mix of authored and procedural trees. Each biome includes young, mature, leaning, and forked procedural trees, plus authored living trees and deadwood.
+Each biome mixes recipes with saved models. The recipes are named after the biome and the form of the tree, such as `procedural/trees/temperate/temperate-golden-poplar-grove-mature`. Forms are `young`, `mature`, `leaning` and `forked`.
 
-Authored Overworld objects use `trees/poplar/<form>-<color>`. Forms are `young`, `mature`, `leaning`, `forked`, and `broken`. Colors are `yellow`, `orange`, and `red`. Fallen trunks and stumps use `fallen-1`, `fallen-2`, `stump-1`, and `stump-2`. Underworld objects use `underworld/<palette>/trees/poplar/<basename>`, where the palette is `soul`, `wastes`, or `warped`. Color suffixes identify the matching Overworld shape, while each Nether palette supplies its own canopy color.
+The Overworld's saved models are `trees/poplar/<form>-<color>`, with the extra form `broken` and the colors `yellow`, `orange` and `red`, and `fallen-1`, `fallen-2`, `stump-1` and `stump-2` for deadwood. Underworld models are `underworld/<palette>/trees/poplar/<name>`, where the palette is `soul`, `wastes` or `warped`.
 
-See the paired atlas entries for [Golden Poplar Grove](/iris/biomes/temperate/birch-forest#golden-poplar-grove), [Amber Poplar Forest](/iris/biomes/tundra/autumn#amber-poplar-forest), [Russet Poplar Woods](/iris/biomes/tundra/taiga#russet-poplar-woods), and [Emberbark Poplar Grove](/iris/biomes/estranged/emberbark-woods#emberbark-poplar-grove).
+Change the mix with `chance` and `density` in the biome's `objects` and `proceduralObjects.recipes`.
 
-To add shelf mushrooms to a procedural trunk, use this tree decorator:
+See the atlas entries for [Golden Poplar Grove](/iris/biomes/temperate/birch-forest#golden-poplar-grove), [Amber Poplar Forest](/iris/biomes/tundra/autumn#amber-poplar-forest), [Russet Poplar Woods](/iris/biomes/tundra/taiga#russet-poplar-woods) and [Emberbark Poplar Grove](/iris/biomes/estranged/emberbark-woods#emberbark-poplar-grove).
+
+For shelf mushrooms on the trunk of your own tree, add this to the recipe's `decorations`. The mushrooms turn to face away from the wood.
 
 ```json
 {
-  "target": "TRUNK_SURFACE",
   "block": "minecraft:shelf_mushroom[age=1]",
-  "chance": 0.03,
-  "axisAware": true
+  "on": ["wood"],
+  "at": "SIDE",
+  "chance": 0.03
 }
 ```
 
-The mushroom faces away from the adjacent log. Its supporting block sits opposite its `facing` direction. Use trunk surfaces for these mushrooms. Leaf surfaces do not provide the required solid support.
-
-## A complete tree
-
-```json
-{
-  "name": "oak-plains",
-  "chance": 0.35,
-  "density": 2,
-  "variants": 8,
-  "seed": 9001,
-  "trunk": "minecraft:oak_log",
-  "leaves": "minecraft:oak_leaves",
-  "profile": "OAK",
-  "heightMin": 7,
-  "heightMax": 11,
-  "plausible": true,
-  "roots": true,
-  "rootStyle": "BUTTRESS",
-  "canopy": {
-    "mode": "TRIMMED",
-    "startAngle": 88,
-    "squish": 0.9
-  }
-}
-```
+Related: [17 - Procedural Objects](/iris/17-procedural-objects), [20 - Object Placement](/iris/20-object-placement), [28 - Integrations](/iris/28-integrations), [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough).
