@@ -2,7 +2,7 @@
 title: "Multiplexor: Project builds"
 description: "Discover Gradle targets, build isolated source snapshots, and deliver verified artifacts"
 published: true
-date: 2026-10-28T00:00:00.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: servermultiplexor, development, builds
 editor: markdown
 dateCreated: 2026-10-21T00:00:00.000Z
@@ -139,6 +139,8 @@ Register a directory for exported jars, a managed instance, or a consumer's drop
 ./start.sh projects destination fabric-dropins --dropins --platform fabric --mc 26.3
 ./start.sh projects destinations --json
 ```
+
+Add `--machine <name>` to an instance or drop-ins destination to deliver to [another machine](/servermultiplexor/14-machines#send-built-plugins). An offline machine is a warning on the build.
 
 The destination list shows saved names, kinds, paths, platforms, and Minecraft compatibility. Run `projects destination` with an existing name and the complete desired settings to replace that configuration. Remove a saved destination with `projects destination <name> --remove`; this removes configuration only and leaves jars and ownership records at the destination unchanged. `--remove` cannot be combined with destination settings.
 

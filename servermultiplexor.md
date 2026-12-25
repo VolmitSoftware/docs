@@ -2,7 +2,7 @@
 title: Multiplexor
 description: Local and Pterodactyl Minecraft servers, remote profiling, and gameplay tools
 published: true
-date: 2026-10-21T00:00:00.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: servermultiplexor, tools
 editor: markdown
 dateCreated: 2026-09-10T02:40:32.975Z
@@ -28,6 +28,7 @@ Multiplexor manages local Minecraft servers and Pterodactyl fleets from one term
 - [05 - Remote servers *Accounts, Pterodactyl commands, file transfers, and Multiplexor Drive*](/servermultiplexor/05-remote-servers)
 - [06 - Remote profiling *SSH setup, startup captures, runtime attachment, and live JProfiler sessions*](/servermultiplexor/06-remote-profiling)
 - [09 - Proxy networks *Velocity, backend routing, and proxy plugins*](/servermultiplexor/09-proxy-networks)
+- [14 - Machines *Servers on other computers, server copies, and plugin delivery over SSH*](/servermultiplexor/14-machines)
 {.links-list}
 
 ## Gameplay and development

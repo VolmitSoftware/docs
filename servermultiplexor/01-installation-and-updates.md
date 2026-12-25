@@ -2,7 +2,7 @@
 title: "Multiplexor: Installation and updates"
 description: "Requirements, launchers, command syntax, and executable updates"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: servermultiplexor, installation
 editor: markdown
 dateCreated: 2026-09-21T00:00:00.000Z
@@ -22,6 +22,7 @@ For a screenshot walkthrough, start with the [visual guide](/servermultiplexor/0
 | Node.js 22+ and npm | Mineflayer gameplay commands |
 | macOS Keychain | Persistent Pterodactyl credentials; origin-bound environment credentials support CI/non-macOS sessions |
 | rclone and OpenSSH | Multiplexor Drive; macOS mounts use loopback NFS |
+| OpenSSH and SSH keys | [Servers on other computers](/servermultiplexor/14-machines) |
 | SSH access with Docker permissions | [Remote JProfiler profiling](/servermultiplexor/06-remote-profiling) |
 
 ## Download and first launch
@@ -102,6 +103,7 @@ Use `./start.sh <namespace> <action> [args]`, or pass the same arguments directl
 |---|---|
 | `--consumer <profile>` | Override the active consumer for one command |
 | `--root <path>` | Use another workspace |
+| `--machine <name>` | Run the command on [another machine](/servermultiplexor/14-machines) |
 | `--verbose` | Print argument-normalization diagnostics |
 | `help <command>` or `<command> --help` | Show focused command help |
 

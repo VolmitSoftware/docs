@@ -2,7 +2,7 @@
 title: "Multiplexor: Dashboard and wizard"
 description: "Monitor local and remote fleets, select servers, and use guided actions"
 published: true
-date: 2026-10-26T13:55:15.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: servermultiplexor, dashboard
 editor: markdown
 dateCreated: 2026-09-21T00:00:00.000Z
@@ -40,6 +40,8 @@ The selected running server adds CPU/memory charts, facts, and RX/TX charts. A s
 Local metrics refresh every two seconds. macOS uses `nettop` for actual per-Java-process packets and bytes; other platforms leave network metrics unavailable when reliable per-process counters are absent. Remote uses Pterodactyl resource counters at intervals of at least twenty seconds, slowing for larger fleets. Local packet rates use `PPS`; Remote throughput uses `B/s` rather than estimated packets.
 
 The first rate sample is `n/a`. Later samples use measured counter and time differences, rejecting counter resets and restarts. Local and Remote history survives monitor restarts: full-resolution samples last 24 hours, five-minute averages last seven days.
+
+Servers on [other machines](/servermultiplexor/14-machines) share this list, under a heading for each computer.
 
 A failed Local group refresh retains that group’s previous servers and readings while other groups continue refreshing; the header identifies the affected group as **METRICS STALE**. With no successful sample, the label is **METRICS UNAVAILABLE**. A successful empty result clears the fleet. `runtime watch --once` exits nonzero on capture failure.
 
@@ -103,6 +105,8 @@ Wizard forms suspend the monitor and return when complete or cancelled. Esc work
 | Local server card | Lifecycle, console, **BACKUPS**, **RUNTIME**, **UPDATE**, **Addons**, port, isolation, and locks |
 | Group **+ New** / **Create first server** | Platform and Minecraft version selection within that group; Fabric and NeoForge already have their platform selected |
 | Workspace card | Projects, Build & tuning, Pull latest builds, Create many, Start all stopped, Stop all running, Wipe everything, Diagnostics |
+| **Workspace** menu, **Add machine** | [Manage the servers of another computer](/servermultiplexor/14-machines) |
+| Local server card, **Copy to machine** | [Copy a stopped server to another computer](/servermultiplexor/14-machines#copy-a-server-to-another-machine) |
 | Plugin workspace **NETWORKS** (`v` in the card) | [Velocity networks](/servermultiplexor/09-proxy-networks) |
 | Isolated server **Copy drop-ins** | One-time per-artifact copy without subscribing to future syncs |
 | Isolated server **RUNTIME** | [Bot swarms and persistent player sessions](/servermultiplexor/08-swarms-and-sessions) |

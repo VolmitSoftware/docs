@@ -2,13 +2,13 @@
 title: "Local servers"
 description: "Consumers, instances, runtime settings, backups, and workspace checks"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T00:00:00.000Z
 tags: "servermultiplexor"
 editor: markdown
 dateCreated: 2026-09-21T00:00:00.000Z
 ---
 
-Manage local servers within the active consumer. Run commands through `./start.sh` on macOS/Linux or `.\start.ps1` on Windows; omitted instance names generally use the active instance.
+Manage local servers within the active consumer. Run commands through `./start.sh` on macOS/Linux or `.\start.ps1` on Windows; omitted instance names generally use the active instance. Add `--machine <name>` to run a command on [another machine](/servermultiplexor/14-machines).
 
 ## Consumers
 
@@ -28,6 +28,7 @@ Manage local servers within the active consumer. Run commands through `./start.s
 | `instance current` | Print the active instance name. |
 | `instance create <name> [--isolated]` | Create without a jar. `--isolated` excludes shared drop-ins, Iris packs, and plugin ops; Remote Pull also uses isolation. |
 | `instance clone <source> <target>` | Copy an instance verbatim, then re-wire shared links. |
+| `machine copy <server> --to <machine\|local> [--as <name>]` | [Copy a stopped server to another computer](/servermultiplexor/14-machines#copy-a-server-to-another-machine) or back. |
 | `instance activate <name>` | Make this instance the default target. |
 | `instance path [name]` | Print the on-disk path. Active instance if omitted. |
 | `instance open [name]` | Open the instance folder in the host file manager. |
@@ -76,7 +77,7 @@ Installation and startup check the selected Java executable against known Minecr
 | Platform | Runtime and controls |
 |---|---|
 | macOS/Linux | Named `tmux` sessions. `Tab` reaches the server, preserving Paper/Purpur/Folia/Canvas/Leaf JLine/Brigadier completion for commands and player names, including with minimal formatting. |
-| Windows | Native background host in `multiplexor.exe`; no Git Bash, `sh`, `chmod`, or `tmux` dependency. The terminal grid shows live logs. Game-server commands use RCON; Velocity uses authenticated loopback host control. |
+| Windows | Native background host in `multiplexor.exe`; no Git Bash, `sh`, `chmod`, or `tmux` dependency. The terminal grid shows live logs. The host types commands into the server's console over an authenticated loopback connection. |
 
 Windows grid controls: `Tab` selects the next console; left/right switch when input is empty. `Enter` sends the typed command. `Esc` or `Ctrl-C` returns to the dashboard without stopping servers. Without a TTY, console commands print log paths.
 
@@ -95,7 +96,7 @@ Startup keeps an available configured port unless another running instance reser
 |---------|--------------|
 | `runtime watch [--once]` | Open the [live monitor](/servermultiplexor/02-dashboard) with fleet charts, clickable actions, and wizard flows through cards or `n` / `b`; all four consumer groups appear together. `--once` prints one colorless, escape-free frame to stdout without requiring a TTY. |
 | `runtime start [instance] [--no-console]` | Safely sync dropins and start the instance, then open its console unless `--no-console`: tmux on macOS/Linux, a native terminal view on Windows. Locally modified instance jars are preserved with a warning. |
-| `runtime stop [instance] [--graceful\|--force]` | Send `stop` to game servers or `end` to Velocity, allowing up to five seconds before forcing termination. Commands use tmux on macOS/Linux, or RCON/native host control on Windows. `--graceful` is the default; `--force` skips the wait. Restart, delete, and reset use the same five-second stop policy. |
+| `runtime stop [instance] [--graceful\|--force]` | Send `stop` to game servers or `end` to Velocity, repeat it every five seconds, and wait up to 60 seconds for the server to save and exit. After that, macOS and Linux send SIGTERM and kill the server 15 seconds later; Windows kills it at once. `--graceful` waits up to 10 minutes and never kills. `--force` skips the wait. Restart, delete, and reset also wait up to 60 seconds. |
 | `runtime restart [instance] [--no-console]` | Stop and start again, then open its console unless `--no-console`. |
 | `runtime console [instance]` | Start the runtime if needed and open its console: tmux on macOS/Linux, native live logs and command input on Windows. |
 | `runtime consoles` | Open all running consoles in a tmux grid on macOS/Linux or a native terminal grid on Windows. |
