@@ -1,8 +1,8 @@
 ---
 title: "Iris Studio: Objects"
-description: "Import a tree, rock or building, look at it and decide where it stands in the world"
+description: "Find, import and export trees, rocks and buildings, and decide where they stand in the world"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, objects, placement, trees"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -12,12 +12,48 @@ An object is a saved model made of blocks: a tree, a rock, a camp, a whole house
 
 If you want many different trees instead of copies of one, use a [recipe](/iris/studio/56-procedural). Recipes are placed the same way, so this page counts for them too.
 
-Studio has two places for objects:
+## The object grid
 
-- **Views → Objects** shows every object and recipe of the pack as a picture. Press `O` to open it. **Compare** puts [two of them side by side](/iris/studio/55-object-designer#compare-objects), and **Edit in Pack**, or `E`, opens the editor of the one you see.
-- The editor is the tab **Design** of an object in **Pack**. The pack sorts its objects by what they are: **Trees**, **Plants and rocks**, **Objects** and **Building parts**.
+The grid shows every object and recipe of the pack as a picture. Press `O` to open it in **Views → Objects**. In **Pack**, the button **Object grid** at the top of the lists **Trees**, **Plants and rocks**, **Objects**, **Recipes** and **Building parts** opens the same grid with the buttons that change the pack.
+
+![The object grid of a pack with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-grid.webp)
+
+| | Name | What it does |
+|---|---|---|
+| 1 | **Search objects** | Shows the objects whose name or folder has these words |
+| 2 | Folders | The folders of `objects`, then those of the recipes, each with the number of objects in it. **All** shows everything |
+| 3 | **Select** | Marks several objects at once |
+| 4 | **Smaller pictures**, **Larger pictures** | Change the size of the pictures |
+| 5 | **Show in Views** | Opens this folder in **Views → Objects**. There the button is called **Edit in Pack**, or `E`, and leads back |
+| 6 | **Import** | [Adds objects from files](#import-your-own-object) |
+| 7 | An object | Its picture, its name and its size: width, height and depth. Each variant of a recipe has a picture of its own, with its number after the name |
+
+In **Pack**, a click on an object opens [its editor](#the-editor). In **Views**, the object opens beside the grid, with its blocks and [doors](/iris/studio/54b-doors), and **Compare** puts [two of them side by side](/iris/studio/55-object-designer#compare-objects).
+
+In a narrow window, the button **All folders** opens the list of folders, and an open object takes the whole width. **Back to Objects** leads back to the grid.
+
+### Work on several objects
+
+<div class="studio-demo">
+<p><strong>Two obelisks in one placement</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-several-editor.webm" aria-label="Opening a folder in the object grid, selecting two obelisks and placing them together in a biome" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Open the grid in **Pack** and choose a folder.
+2. Click **Select**, then the objects. **All** marks everything the grid shows, and **None** clears the marks.
+3. Click what you want to do with them:
+
+| Button | What it does |
+|---|---|
+| **Export** | [Saves them as files](#export-objects) |
+| **Place** | Asks for a biome or region and adds one placement with all of them. Iris picks one of them for every copy. The placement opens in the settings |
+| **Delete** | Removes them from the pack. The panel first lists the files that use them |
+
+**Done** or `Esc` ends the selection. In **Views**, only **Export** is there.
 
 ## The editor
+
+The editor is the tab **Design** of an object in **Pack**. The pack sorts its objects by what they are: **Trees**, **Plants and rocks**, **Objects** and **Building parts**.
 
 ![The Design tab of a stone obelisk with eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects.webp)
 
@@ -27,12 +63,14 @@ Studio has two places for objects:
 | 2 | Preview | The object. Right-drag turns it, scroll zooms, left-drag moves it |
 | 3 | **X**, **Y** and **Z** sliders | Cut slices off. The one on the right takes the top away, layer by layer |
 | 4 | **Frame selection**, **Surface**, **Fit object**, **Download** | Bring the camera to the part you left visible, take the cuts back, show the whole object, or [save it](/iris/studio/47-download-blocks) as a picture, a schematic or an object |
-| 5 | **Import object**, **Replace object** | Add an object from a file, or swap the blocks of this one and keep its name |
+| 5 | **Import objects**, **Replace object** | Add objects from files, or swap the blocks of this one and keep its name |
 | 6 | **Place object** | Puts the object into a biome or region |
 | 7 | **Used by** | The files that place this object, each with the setting that names it. Click one to open it there |
 | 8 | Block states | Every kind of block in the object and how many there are |
 
 The line under the name gives the size from west to east, bottom to top and north to south. **Tile records** are blocks with contents, such as chests and signs.
+
+**Add door** above the preview marks a doorway of a room, so that Iris can join it to other rooms. [Doors](/iris/studio/54b-doors) shows how.
 
 ## Look inside an object
 
@@ -48,25 +86,53 @@ The line under the name gives the size from west to east, bottom to top and nort
 
 ## Import your own object
 
-You get `.iob` files from friends, from other packs, or from your own server: build something in the game, mark it with the Iris wand and save it. [Objects](/iris/19-objects) explains the wand and how to convert `.schem` files.
+Studio takes three kinds of files:
+
+| File | Where it comes from |
+|---|---|
+| `.schem` | WorldEdit and most sites for schematics |
+| `.nbt` | A structure block in Minecraft, or a datapack |
+| `.iob` | Another Iris pack, or `/iris object save` on [your server](/iris/19-objects) |
 
 <div class="studio-demo">
-<p><strong>Add a camp from a file</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-import-editor.webm" aria-label="Opening the panel for an added object, typing the name Hunter camp and choosing the file" autoplay muted loop playsinline controls preload="metadata"></video>
+<p><strong>Add two camps from files</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-import-editor.webm" aria-label="Choosing two schematic files, importing them into the folder camps and seeing both in the object grid" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Objects** and click **New object**, the plus at the top of the list.
-2. Type `Hunter camp` in **Name**. Studio makes the name of the file from it: `objects/hunter-camp.iob`.
-3. Click **Import object** and choose the file. The object opens at once.
+1. Open **Pack → Objects** and click **New object**, the plus at the top of the list. Choose one or more files. You can also drop files anywhere on the window of Studio.
+2. The panel **Import objects** lists every file with its size and its number of blocks. Beside **Folder**, choose a folder of the pack or type a name for another one.
+3. Click **Import 2 objects**. The grid opens at the folder with both selected, so **Place** is one click away. A single object opens in its editor.
 
-The object is in the pack, and no biome uses it yet. That comes next.
+The name of the file becomes the name of the object: `hunter-camp.schem` in the folder `camps` turns into `objects/camps/hunter-camp.iob`.
+
+![The panel Import objects with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-import-panel.webp)
+
+| | Name | What it does |
+|---|---|---|
+| 1 | Files | Size, number of blocks, and what is wrong with a file that Studio cannot read. The cross takes a file out |
+| 2 | **Folder** | Where the objects go |
+| 3 | **Keep air** | **True**: the air of the build is part of the object, and a structure clears those places, so a room stays free of rock. Placements in biomes and regions leave them as they are. **False**: air is left out, as with `/iris object save`. `.iob` files do not change |
+| 4 | **Not in Minecraft …** | Blocks of mods, or of another version than the one Studio works with. They stay in the object by name |
+| 5 | **Left out** | An object holds blocks only. This list counts the entities of the file, such as mobs and item frames, and its structure blocks |
+
+When a name is taken, **Keep both** gives the added object a number at the end, and **Replace** puts it in the place of the old one. All placements then use the new blocks.
+
+Blocks that Minecraft renamed get their current name, so an older schematic with `minecraft:grass` arrives with `minecraft:short_grass`. Chests, signs and spawners keep their contents. A `.schematic` file from before Minecraft 1.13 has to be opened in WorldEdit and saved again as `.schem`.
+
+## Export objects
+
+1. Open the grid, click **Select** and mark the objects. For a single one, the button **Download** below its preview is quicker.
+2. Click **Export**.
+3. Choose the **Format**: **Schematic** for WorldEdit, **Iris object** for another pack.
+4. Click **Save ZIP**. A single object is saved as one file.
+
+The ZIP keeps the folders of the pack. A recipe is saved once for each marked variant, with its number in the name. In the browser these files end in `-sketch`, because Studio drew them. The [desktop app](/iris/studio/73-desktop-app) saves what Iris builds.
 
 | You want to | Do this |
 |---|---|
+| Work on an object in Minecraft | Export it as a schematic, load it with WorldEdit, change it and save it. Then open the object and click **Replace object**. [Download blocks](/iris/studio/47-download-blocks) has the commands |
 | Swap the blocks of an object that is placed already | Open its tab **Design** and click **Replace object**. The name stays, so all placements show the other model |
-| Send an object to somebody | Click **Download** below the preview and choose **Iris object** |
-| Work on it in Minecraft | Click **Download** and choose **Schematic**. [Download blocks](/iris/studio/47-download-blocks) shows how to load it with WorldEdit and how to bring it back |
-| Rename, copy or delete it | Click the three dots, **Manage resource**, above the preview |
+| Rename, copy or delete one object | Click the three dots, **Manage resource**, above the preview |
 
 ## Place an object in a biome
 
@@ -153,7 +219,7 @@ An object has a flat underside and the land does not. **Placement mode** decides
 | **VACUUM** and the other four | Pulls the land up or cuts it down until it meets the object, with a soft edge around it | Buildings that need a level place |
 | **PAINT** | Each column of the object follows the ground | Paths, patches of flowers, flat decoration |
 | **FLOATING** | Hangs in the air at the height you set and checks nothing | Sky islands, balloons |
-| **STRUCTURE_PIECE** | Used by Minecraft's structures. Leave it alone | |
+| **STRUCTURE_PIECE** | Iris uses it for the buildings of a structure. Leave it alone | |
 
 `FAST_` modes look at fewer spots of the ground, so they are a little less exact. [How does it sit on the terrain?](/iris/20-object-placement#5-how-does-it-sit-on-the-terrain) shows the details of every mode, and the settings for legs (**stiltSettings**) and for bent land (**vacuumSettings**).
 
@@ -322,7 +388,7 @@ A fixed object stands there whatever the land is like. Iris does not look for th
 ## Remove an object
 
 - **From a biome:** open **Design → Geography** of the biome and click **Remove** in the row of the object. The object itself stays in the pack.
-- **From the pack:** open the object, click **Manage resource** (the three dots) and then **Delete**. Look at **Used by** first, and remove the placements there. A placement whose object is missing puts nothing into the world, and [the check](/iris/studio/45-check-export) lists it as an error.
+- **From the pack:** open the object, click **Manage resource** (the three dots) and then **Delete**. For several at once, mark them in [the grid](#work-on-several-objects). Look at **Used by** first, and remove the placements there. A placement whose object is missing puts nothing into the world, and [the check](/iris/studio/45-check-export) lists it as an error.
 
 Changes to a placement show in land that Iris has not made yet. Places where players have been keep what they have, see [Changes on a server](/iris/studio/71-server-changes).
 

@@ -26,13 +26,11 @@ Generators are never embedded in biome JSON. A biome links them:
 { "generators": [{ "generator": "plain", "min": 4, "max": 14 }] }
 ```
 
-## Preview a generator in Studio
+## Preview a generator
 
-Open an Iris world from the pack on a graphical server host. Run `/iris studio ui`, then choose **Generators → Noise** or press `N`. To preview a specific generator, choose `plain`, enter `1337` and click **Apply**.
+Open the pack in [Iris Studio](/iris/studio), choose **Pack → Terrain shapes**, click a generator and then the tab **Design**. The picture follows every change you make. It has land colors, signed colors or plain grays, flat from above or as a relief that you can turn. [Noise](/iris/studio/58-noise) explains each control.
 
-The source list includes pack generators and built-in styles. Select a terrain, signed or grayscale palette and switch between **2D** and **3D**. Drag the 2D preview to pan and scroll to zoom. In 3D, drag to orbit, right-drag to pan and press `R` to reset the camera. The height control changes the displayed terrain scale.
-
-The selected source and its seed control this preview. Use **3D world** to inspect the terrain after the pack combines biome height bands and other generation settings. Accepted Studio hotloads refresh the available pack sources and previews. All Noise views use an active Iris world's generation context, including built-in styles.
+The picture shows the generator alone. To see the land after the biome height bands, open **3D world** (`5`) or **Map** (`M`) in Iris Studio, or look at new chunks in a [studio world](/iris/25-pack-management#studio-worlds).
 
 ## How a noise number becomes a block height
 
@@ -589,4 +587,4 @@ Related:
 - [15 - Caves & Carving](/iris/15-caves-carving)
 - [16 - Surfaces, Decorators & Deposits](/iris/16-surfaces-decorators-deposits)
 - [05 - Concepts & Pack Layout](/iris/05-concepts-pack-layout)
-- [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas)
+- [Iris Studio](/iris/studio)

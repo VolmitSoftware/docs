@@ -2,7 +2,7 @@
 title: "Surfaces, Decorators & Deposits"
 description: "Iris documentation: Surfaces, Decorators & Deposits"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -74,7 +74,7 @@ Start from the flat generator in [26 - Example - Minimal Dimension](/iris/26-exa
 }
 ```
 
-1. Validate the pack and open Studio on seed `1337`.
+1. Validate the pack and open a [studio world](/iris/25-pack-management#studio-worlds) on seed `1337`.
 2. Generate fresh chunks and cut a cross-section. Success is exactly one grass block over three dirt blocks over stone. Dandelions scatter on the grass. Coal clumps appear only in the lower part of the column.
 3. Remove `focus` to return to normal biome selection.
 
@@ -148,18 +148,18 @@ Block entries use the same format in palettes, decorators, deposits, drop filter
 
 | Field | Default | What it does |
 |-------|---------|--------------|
-| `block` | `air` | A block id, or the load key of a file under `blocks/`. Required by the schema |
+| `block` | `air` | A block id, or the load key of a file under `blocks/`. Required |
 | `weight` | `1` (1–1000) | How many times this entry appears in the containing palette pick list. Weight 3 against weight 1 is a 3:1 split |
 | `data` | `{}` | Block-state properties such as `axis`, `waterlogged`, `facing`, `half` |
-| `backup` | `null` | The entry used when `block` does not exist on the running Minecraft version. Works on every platform and counts as a declared fallback, so the content still generates and the substitution is reported. Without one — and with no dimension `blockFallbacks` entry — the biome, decorator, deposit, or placement that owns the palette is excluded on that version |
+| `backup` | `null` | The entry used when `block` does not exist on the running Minecraft version. Works on every platform and counts as a declared fallback, so the content still generates and the substitution is reported. Without one, and with no dimension `blockFallbacks` entry, the biome, decorator, deposit, or placement that owns the palette is excluded on that version |
 | `debug` | `false` | Prints the resolved state to console when general debug logging is on. Use it when a palette silently produces air |
 | `tileData` | `{}` | Block-entity payload, applied only when the resolved state actually has a tile entity |
 
-A `backup` is resolved through the same chain as `block`: live registry, legacy rename table, dimension `blockFallbacks`, then this `backup`. A backup that is itself missing on the running server counts as missing. Content that requires an unavailable palette block is excluded from generation and listed by `/iris pack compat`. See [25 - Pack Management](/iris/25-pack-management) and [11 - Dimensions](/iris/11-dimensions).
+A `backup` is resolved through the same chain as `block`: live registry, the blocks that Minecraft has renamed, dimension `blockFallbacks`, then this `backup`. A backup that is itself missing on the running server counts as missing. Content that requires an unavailable palette block is excluded from generation and listed by `/iris pack compat`. See [25 - Pack Management](/iris/25-pack-management) and [11 - Dimensions](/iris/11-dimensions).
 
 Files under `blocks/<key>.json` use the same shape and act as reusable aliases. Reference one with `"block": "<key>"`. Properties on the referencing entry override properties from the alias. Aliases retain the resolved custom provider ID and inherited properties through each reference. Fractional property values retain their precision. Aliases may chain but must not form cycles.
 
-`tileData` is read from the entry being placed. It does **not** inherit from a referenced alias. Put block-entity data on the referencing entry. For spawners, a legacy `data.entitySpawn` value is converted into `tileData.SpawnData.entity.id` before placement. Invalid tile data, or tile data on a block with no tile entity, produces no payload rather than an error.
+`tileData` is read from the entry being placed. It does **not** inherit from a referenced alias. Put block-entity data on the referencing entry. For a spawner, `"data": { "entitySpawn": "minecraft:zombie" }` is the short form of `tileData.SpawnData.entity.id`. Invalid tile data, or tile data on a block with no tile entity, produces no payload rather than an error.
 
 ### Surface example
 
@@ -329,7 +329,7 @@ For each generator, once per chunk:
 4. Pick a random position in the chunk and sample the center Y using `heightDistribution`.
 5. Apply the placement scope, biome filter, host-block filter and air-exposure rule while stamping the clump.
 
-A block is written only when the target is solid host rock inside the selected placement scope — never air, fluid, or a cavern mark, and never bedrock unless `replaceBedrock` is set. Buried and cave-wall candidates use `replaceableBlocks`; an ore candidate at the terrain top or touching exterior air uses `surfaceReplaceableBlocks` instead, which the surface biome can override through `surfaceOreReplaceableBlocks`. Cave walls keep the normal host rules. `ABOVE_TERRAIN` still requires an existing solid host, so it can mineralize a floating island without creating a floating ore block.
+A block is written only when the target is solid host rock inside the selected placement scope, never air, fluid, or a cavern mark, and never bedrock unless `replaceBedrock` is set. Buried and cave-wall candidates use `replaceableBlocks`; an ore candidate at the terrain top or touching exterior air uses `surfaceReplaceableBlocks` instead, which the surface biome can override through `surfaceOreReplaceableBlocks`. Cave walls keep the normal host rules. `ABOVE_TERRAIN` still requires an existing solid host, so it can mineralize a floating island without creating a floating ore block.
 
 The defaults are `placementScope: TERRAIN`, `heightDistribution: CLIPPED_UNIFORM` and `surfaceClearance: 7`. The center band is clipped to terrain and individual cells stay below their column surface limit. Vanilla-like definitions normally use `UNIFORM` or `TRIANGLE` with clearance `0`. Those sample the authored band before rejecting out-of-world cells. A distribution can taper naturally into the build floor.
 

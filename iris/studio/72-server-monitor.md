@@ -2,7 +2,7 @@
 title: "Iris Studio: Watch a server"
 description: "See what Iris is doing on a connected server and control a running pregeneration"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, server, pregeneration, diagnostics"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -26,7 +26,7 @@ The page asks the server again every three seconds while it is open. The line at
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Pack** | Whether the pack on the server is free. See the next table |
+| 1 | **Pack** | Whether you can apply changes. See the next table |
 | 2 | **Last server validation** | How many errors and warnings Iris found when it last checked the pack, and when that was |
 | 3 | State and progress | **Running**, **Paused** or **Cancelling**, and how much is done |
 | 4 | Speed | Chunks per second. A chunk is a square of 16 by 16 blocks, from the bottom of the world to the top |
@@ -34,22 +34,24 @@ The page asks the server again every three seconds while it is open. The line at
 | 6 | **Pause** | Holds the job. The button then reads **Resume** |
 | 7 | **Cancel pregeneration** | Ends the job. Land that is finished stays in the world |
 
-## Is the pack free?
+## Can I apply now?
 
-Applying changes needs the pack to be free. Three lines under **Pack** tell you:
+The lines under **Pack** tell you what is going on with the pack on the server:
 
-| Line | Free | Not free |
+| Line | What it means | Applying changes |
 |---|---|---|
-| Worlds | **Not in use** | **In use by a running engine**. A world generates directly from this folder. Worlds with a copy of their own do not count |
-| In-game Studio | **In-game Studio closed** | **In-game Studio open**. Somebody has a Studio world open. Close it in the game with `/iris studio close` |
-| Server work | No line | **Server operation in progress**. Iris is making, updating or removing a world or a pack. Wait until it has finished |
+| **Not in use** | No world generates directly from this folder. Worlds with a copy of their own do not count | Works |
+| **In use by a running world** | A world generates directly from this folder | Stop that world first |
+| **No studio world open** | Nobody looks at a pack in a [studio world](/iris/25-pack-management#studio-worlds) | Works |
+| **Studio world open** | Somebody has a studio world open, with this pack or another one | Works. A studio world with this pack [reloads](/iris/studio/71-server-changes#send-your-changes-to-the-server) |
+| **Server operation in progress** | Iris is making, updating or removing a world or a pack. The line is there only as long as that takes | Wait until it has finished |
 
 ## Read the pregeneration
 
 Pregeneration makes the land of a world before players get there. Studio shows the job that is running on the server, whatever world it belongs to. Start it on the server, for example with
 
 ```none
-/iris pregen start radius=2000 world=myworld center=0,0 gui=false
+/iris pregen start radius=2000 world=myworld center=0,0
 ```
 
 [Pregeneration](/iris/07-pregeneration) in the Iris manual explains every option. In Studio you read it like this:

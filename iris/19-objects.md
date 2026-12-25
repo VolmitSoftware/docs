@@ -2,22 +2,22 @@
 title: "Objects"
 description: "Iris documentation: Objects"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-An Iris object is a saved build containing blocks and block-entity data. It is stored as a `.iob` file under a pack's `objects/` folder. Build it in a world, select it with a wand, and save it into the pack.
+An Iris object is a saved build with its blocks and block-entity data. It is stored as a `.iob` file under a pack's `objects/` folder. Build it in a world, select it with a wand, and save it into the pack.
 
-Configure where it generates in [20 - Object Placement](/iris/20-object-placement). To use it as part of a multi-piece structure, see [21 - Jigsaw Structures](/iris/21-jigsaw-structures).
+[20 - Object Placement](/iris/20-object-placement) decides where it generates. [21c - Generated Structures](/iris/21c-generated-structures) are towns, compounds, sites, dungeons and assemblies that Iris lays out itself.
 
 Custom blocks from a content provider keep their qualified provider IDs when saved. CraftEngine furniture entities are not captured by direct previews. See [28 - Integrations](/iris/28-integrations).
 
-The [Objects](/iris/studio/54-objects) view of Iris Studio shows every saved object of a pack in 3D, and its editor places them in biomes. It needs no server.
+The [Objects](/iris/studio/54-objects) view of Iris Studio shows all objects and recipes of a pack in 3D. Studio also [compares two objects](/iris/studio/55-object-designer#compare-objects), places them in biomes, and imports and exports files ([section 5](#5-importing-and-exporting-files)). It needs no server.
 
 ## Capture and save an object
 
-Prerequisites: a writable pack, operator access on a Bukkit-family server, and something built to capture. A Studio world is the shortest path because it hotloads pack edits; ordinary Studio starts in spectator, while Object Studio remains creative for block editing.
+Prerequisites: a writable pack, operator access on a Bukkit-family server, and something built to capture. A [studio world](/iris/25-pack-management#studio-worlds) is the shortest path because it loads pack edits while it runs. It puts you in spectator mode, so switch to creative before you build.
 
 ```none
 /iris studio open <pack> seed=1337
@@ -26,20 +26,10 @@ Prerequisites: a writable pack, operator access on a Bukkit-family server, and s
 
 1. **Select.** Left-click one corner of the build. Right-click the opposite corner. The selection lives on the wand item. Particles outline the box out to 256 blocks from you.
 2. **Tighten.** Run `/iris object x+y`. It walks the selection upward until the slab is empty air. It then backs off one. It pulls the four side faces in until each touches a block. Use `/iris object x&y` instead if the selection also needs to find its own floor. The saved volume is exactly the selection box. Any air you leave in it moves the object origin.
-3. **Save into the pack.** `/iris object save tutorial/lookout`. Inside an Iris world the target pack resolves automatically. Anywhere else pass `dimension=<pack>`. Add `overwrite=true` to replace an existing file. There is no backup. If the build contains chests, signs, banners, or spawners you care about, add `legacy=false` (section 3).
+3. **Save into the pack.** `/iris object save tutorial/lookout`. Inside an Iris world the target pack resolves automatically. Anywhere else pass `dimension=<pack>`. Add `overwrite=true` to replace an existing file. There is no backup.
    Expected result: a chat line naming the pack and the object, and a new file at `<data>/packs/<dimension load key>/objects/tutorial/lookout.iob`.
 4. **Verify it loads.** `/iris object analyze tutorial/lookout` reads the file back and reports width x height x depth, total block count, and the ten most common materials. If those numbers match what you selected, the file is good.
 5. **Verify it pastes.** `/iris object paste tutorial/lookout edit=true` stamps a copy where you are looking and hands you a wand already fitted to it. Walk the copy. Check the orientation. Check that chests still have contents and signs still have text. Fix anything wrong in place. Then re-save the same key with `overwrite=true`. `/iris object undo` removes the pasted copy.
-
-## Inspect objects on the desktop
-
-On a graphical server host, open an Iris world from the pack and run `/iris studio ui`. Choose **Objects** in the Studio view list, then select an object from its folder tree. The preview shows its dimensions, block count, block types and filled volume. Studio uses [vanilla Minecraft textures by default or the local textures you select](/iris/10-studio-vscode-schemas). Its simplified models and textures can differ from what players see in game. Modded blocks share a marker texture.
-
-Drag to orbit, right-drag or middle-drag to pan, and scroll to zoom. Page Up and Page Down move the layer cut so you can inspect the interior. Click a block type in the inspector to see through it; **Show all solid** restores the complete view. `R` resets the camera.
-
-Choose **Procedural** to inspect the procedural placements declared by pack biomes and regions. Change the preview seed, step through variants with `[` and `]`, or use **All variants** (`G`) to compare them. Trying a seed changes the preview; save the desired seed in the pack to use it for generation. Accepted pack hotloads reload the object catalog and selected preview.
-
-For a side-by-side comparison, run `/iris studio ui` in an Iris world, choose **Inspect → Compare objects** and select an object on the left and a procedural entry on the right. Each camera fits its own object. Drag the divider to give either view more space. Use **Details** to compare block counts and dimensions, then change the procedural seed to compare another set of variants. The object files and recipe stay unchanged.
 
 ## 1. What an object is
 
@@ -48,15 +38,15 @@ An object has a bounding box (`w x h x d`). Its origin is the **center** of that
 Stored:
 
 - Every block in the selection except plain `minecraft:air`.
-- Block-entity data, at one of two fidelities. `/iris object save` defaults to `legacy=true`, which writes a reduced record for the block types it has a handler for. A sign keeps its front four lines and color and **loses its back side**. A spawner keeps only the entity type it spawns. A banner keeps its patterns and base color. A container with a vanilla loot table keeps the table key and loot seed. Anything without a matching handler (including a hand-filled chest, a furnace with contents, or a decorated pot) falls through to the full block-entity NBT. Pass `legacy=false` to serialize everything in full. Object studio click-to-save always writes full NBT.
+- Block-entity data in full: the items in a chest, both sides of a sign, the entity and timing of a spawner, the patterns of a banner. A container that has a loot table keeps the table and its seed.
 
 Not stored:
 
 - **Entities.** Armor stands, item frames, paintings, and mobs are dropped on save. Runtime entity spawns come from placement markers instead ([20 - Object Placement](/iris/20-object-placement)).
 - **Biomes.**
-- **Jigsaw blocks, structure blocks, structure voids, and moving-piston placeholders.** These are filtered out when the `.iob` is read. Tile data at an omitted or missing block position is also discarded. Moving-piston placeholders are temporary animation states and cannot function as saved object blocks; ordinary and sticky pistons remain supported. Iris jigsaw connectors are JSON metadata, not blocks ([21 - Jigsaw Structures](/iris/21-jigsaw-structures)).
+- **Jigsaw blocks, structure blocks, structure voids, and moving-piston placeholders.** These are filtered out when the `.iob` is read. Tile data at an omitted or missing block position is also discarded. A moving-piston placeholder exists only while a piston moves. Normal and sticky pistons are saved.
 
-**Clearing space.** Use `void_air` inside an object where placement should remove existing terrain. Plain `minecraft:air` is not saved. `cave_air` is saved but only clears terrain when the object is placed as an Iris jigsaw piece.
+**Clearing space.** Use `void_air` inside an object where placement should remove existing terrain. Plain `minecraft:air` is not saved. `cave_air` is saved, but a placement does not write it.
 
 ### Size limits
 
@@ -81,10 +71,9 @@ Keys resolve within the current pack first. Outside an Iris world, lookups scan 
 
 ### Build surfaces
 
-- **Pack studio** — a world generated from your pack, so you can build against real terrain: `/iris studio open <dimension> [seed=1337]`, closed with `/iris studio close`.
-- **Object studio** — a flat gallery laying out every object in the pack on a grid, with click-to-save editing (section 5): `/iris object studio [dimension=<dim>] [seed=1337]`. Omit `dimension` and it aggregates the objects of every visible pack.
+Build in a world generated from your pack, so you see the object on its real terrain: `/iris studio open <dimension> [seed=1337]`, closed with `/iris studio close`.
 
-Any flat world works too. `/iris object save` only resolves the target pack automatically inside an Iris world. Elsewhere pass `dimension=<pack>`.
+Any flat world works too. `/iris object save` finds the target pack by itself only inside an Iris world. Elsewhere pass `dimension=<pack>`.
 
 ### The wand
 
@@ -116,13 +105,12 @@ Rough-select the base of a build, then run `x+y` to wrap it tightly.
 ## 3. Saving
 
 ```
-/iris object save [dimension=<pack>] <name> [overwrite=false] [legacy=true]
+/iris object save [dimension=<pack>] <name> [overwrite=false]
 ```
 
 - `name` is required and positional. It is the path under `objects/`, and `/` creates subfolders.
 - `dimension` resolves from the Iris world you are standing in. Pass `dimension=<pack>` anywhere else.
 - Without `overwrite=true` (alias `force=true`) an existing file aborts the save. There is no backup. Overwrites replace the file only after the complete object has been written successfully. A failed save leaves the previous file intact.
-- `legacy` defaults to **true**, which writes reduced tile records for signs, spawners, banners, and loot containers (section 1). Pass `legacy=false` when full block-entity fidelity matters, especially for double-sided signs.
 - The saved volume is the **full selection box**. Nothing is shrinkwrapped, so deliberate air padding is preserved, which moves the center.
 
 The file lands at `<data>/packs/<dimension load key>/objects/<name>.iob`.
@@ -137,6 +125,20 @@ The target folder uses the **dimension load key**, not the folder the dimension 
 /iris object x+y
 /iris object save trees/birch/tall_birch_1
 ```
+
+### Doors
+
+An `.iob` file doesn't say where the doorways of a build are. If the object is a room, a corridor or a house for a [generated structure](/iris/21c-generated-structures), list them in `doors/<object key>.json`:
+
+```json
+{
+  "doors": [
+    {"side": "SOUTH", "position": {"x": 4, "y": 1, "z": 12}, "width": 3, "height": 3}
+  ]
+}
+```
+
+Dungeons and assemblies join objects at these doors, and the paths of a town lead to the one in the front. [Object doors](/iris/21c-generated-structures#object-doors) explains the fields and how to count positions. Correct them when you save the object again with another selection.
 
 ## 4. Pasting, editing, and inspecting
 
@@ -157,55 +159,63 @@ Alias `u`. It reverts pastes and `/iris structure place` placements, not blocks 
 Inspection and maintenance:
 
 - `/iris object analyze <object>`: dimensions, block count, and the top ten materials with their most common block-data variant. Read-only, and the fastest check that a file loads at all.
-- `/iris object shrink <object>`: shrinkwraps to the tightest box and **overwrites the file in place with no confirmation**. It re-centers, so any deliberate off-center padding is lost.
+- `/iris object shrink <object>`: shrinkwraps to the tightest box and **overwrites the file in place with no confirmation**. It re-centers, so any deliberate off-center padding is lost. If the object has a [door list](#doors), correct the positions in it.
 - `/iris object plausibilize <target> [dryrun=false] [reach=12]`: tree-specific. It grows organic branch connections through the canopy so leaves survive vanilla decay. Leaf clusters farther than `reach` blocks from wood are pinned persistent instead. `reach=0` grows without a limit. `target` accepts an object key, a folder prefix ending in `/`, or a filesystem path. `dryrun=true` reports and writes nothing.
 - `/iris object dust` (alias `d`): gives Glowstone Dust named "Dust of Revealing". Right-click a block in an Iris world and Iris names the placement that owns it. If saved biome information is still loading, Iris asks you to reveal the block again shortly. The inspection resumes on your next click after the data is ready.
-- `/iris find object <object> [teleport=true]`: `/iris goto object` is the same command under an alias. You have to be standing in an Iris world. In an object studio it teleports to that object grid cell. Otherwise it spirals outward looking for a generated instance, giving up after 120 seconds. `teleport=false` prints the coordinates instead of moving you.
+- `/iris find object <object> [teleport=true]`: `/iris goto object` is the same command under an alias. You have to be standing in an Iris world. It searches outward for a generated instance and gives up after 120 seconds. `teleport=false` prints the coordinates instead of moving you.
 
-## 5. Object studio: click-to-save
+## 5. Importing and exporting files
 
-Inside `/iris object studio`, left- or right-clicking a block in a grid cell writes that cell straight back to its `.iob`. Click-to-save waits for block-entity data to be restored on chunk load, so container contents and other tile data are preserved rather than overwritten with an empty state. Container previews do not trigger a save; it needs a real click or the save command.
+Iris Studio reads and writes object files on your computer. It needs no server.
 
-- Saving preserves the object dimensions and origin, including padding. Block-entity data is always saved in full.
-- Reopening the gallery adjusts its layout to the current object sizes.
-- Clicking an unchanged cell reports no changes. The first click after opening the gallery saves the cell.
-- The save aborts **silently** if any chunk covering the cell is unloaded. If a click seems to do nothing, walk closer and click again.
+### Import into a pack
+
+1. Open the pack in Studio and choose **Import objects**, or drop the files on the window. Studio takes `.iob` files, Sponge and WorldEdit `.schem` files, and Minecraft structure files in `.nbt` format, one by one or as a whole folder.
+2. Choose the folder of the pack in **Folder**.
+3. Choose **Keep both** or **Replace** for names that the pack uses already.
+4. Leave **Keep air** off for scenery. It saves the air blocks of the build in the object, and placements in biomes and regions do not write them.
+5. Click **Import**.
+
+Block entities such as chests, signs and spawners come along. The lowest layer that has blocks becomes the ground row, and the origin is the middle of the build. **Not in Minecraft** lists blocks that your Minecraft version does not have. **Left out** lists blocks that an object cannot hold, such as jigsaw and structure blocks.
+
+### Export from a pack
+
+Select one or more objects in the **Objects** view and choose **Export objects**. **Schematic** writes a `.schem` file for WorldEdit, and **Iris object** writes the `.iob` file. Several objects are saved as one ZIP file that keeps their folders.
+
+[Download blocks](/iris/studio/47-download-blocks) shows how to load a schematic with WorldEdit.
 
 ## 6. Importing existing builds
 
-### 6.1 `.schem` files: `/iris object convert`
+### 6.1 With Iris Studio
 
-1. Drop Sponge `.schem` files into `<data>/convert/` (created on first use).
-2. Run `/iris object convert`.
-3. Each `foo.schem` becomes `foo.iob` **in that same folder**, shrinkwrapped. Move it into a pack yourself. Convert never writes into a pack.
+[Import into a pack](#import-into-a-pack) is the shortest way for `.schem`, `.nbt` and `.iob` files, and it keeps block entities.
 
-What survives and what does not:
+### 6.2 From a world
 
-- **Sponge Schematic v2 and v3 only.** Anything else (MCEdit `.schematic`, `.litematic`, or Sponge v1) is rejected. No WorldEdit or FAWE needed. Iris parses the NBT itself.
-- **Blocks only.** The converter reads the palette and block indices and nothing else. **Block entities, entities, and biomes are all lost**: chests come out empty, signs blank, spawners default.
-- The source `.schem` is **deleted** after a successful conversion. Keep a copy elsewhere.
-- Files outside that folder, or not ending in `.schem`, produce no output at all.
-- Large Bukkit conversions use the same large title and bottom action-bar meter as object saves, without a boss bar.
-
-### 6.2 Keeping block entities: paste, then wand
-
-The converter cannot preserve tile data. Anything with chests, signs, or spawners has to go through the world:
+Use this way for a build that stands in a world, or for a file format that only your world editor reads.
 
 1. Open a build world: `/iris studio open <pack>` or any flat world.
-2. `//schem load <name>` and `//paste` with WorldEdit or FAWE.
+2. For a file, load it with your editor. With WorldEdit or FAWE that is `//schem load <name>` and `//paste`.
 3. Run `/iris object we` to copy the WorldEdit selection, or select the build with an Iris wand.
 4. Hold the Iris wand in your main hand.
 5. Tighten with `/iris object x+y` or `contract`.
 6. `/iris object save <name> [overwrite=true]`.
 
-The wand save reads live blocks, so it captures full block-entity NBT. This is the only import route that preserves it.
+The save reads the live blocks, so it keeps their block entities.
 
-### 6.3 Vanilla `.nbt` templates
+### 6.3 On the server: `/iris object convert`
 
-- `/iris structure import <dimension>`: imports registered structures and their templates into the pack as objects plus jigsaw graphs.
-- `/iris studio importvanilla <dimension> [variants=3] [structures=true]` (aliases `importv`, `iv`) captures vanilla trees, mushrooms, and object features into `objects/vanilla/`. It takes `variants` samples of each. When `structures=true` it also imports vanilla and datapack structures and jigsaws.
+On Bukkit-family servers this command turns a whole folder of schematics into objects.
 
-Details are in [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks).
+1. Drop Sponge `.schem` files into `<data>/convert/` (created on first use).
+2. Run `/iris object convert`.
+3. Each `foo.schem` becomes `foo.iob` **in that same folder**, cut to its tightest box. Move it into a pack yourself.
+
+- It reads Sponge Schematic versions 2 and 3. It rejects MCEdit `.schematic`, `.litematic` and Sponge version 1.
+- It converts **blocks only**. Chests come out empty, signs blank and spawners at their default. Use Studio or a world when you need them.
+- It **deletes** the source `.schem` after a successful conversion. Keep a copy elsewhere.
+- Files outside that folder, or not ending in `.schem`, produce no output at all.
+- Large conversions show the same progress meter as object saves.
 
 ## 7. Origin, rotation, and loot
 
@@ -219,7 +229,7 @@ When a non-solid directional block cannot represent the rotated orientation, rot
 
 **Blocks the running Minecraft does not have.** An object saved on a newer version can hold blocks an older server lacks. Iris excludes an object from generation if its placed result would contain an unavailable block. It stays in the pool when the placement's `edit` rules type-replace the block (a rule with `chance: 1` whose `find` matches it), or when a dimension `blockFallbacks` entry or a per-entry `backup` covers it. The `.iob` file is never rewritten and the object remains usable on a server that has the block. An emptied pool means the placement is skipped. See [20 - Object Placement](/iris/20-object-placement) and [25 - Pack Management](/iris/25-pack-management).
 
-**Applying edits.** Studio reloads saved object changes for newly generated chunks. Existing chunks remain unchanged. Production worlds require a staged pack update and restart; see [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle).
+**Applying edits.** A studio world uses saved object changes in newly generated chunks. Existing chunks remain unchanged. Production worlds require a staged pack update and restart; see [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle).
 
 ## Command reference
 
@@ -227,7 +237,6 @@ All under `/iris object` (alias `/iris o`). On Bukkit, optional parameters are `
 
 | Command | Aliases | Parameters |
 |---|---|---|
-| `studio` | | `dimension=<dim>` (optional), `seed=1337` |
 | `wand` | | |
 | `we` | | Bukkit only |
 | `position1` / `position2` | `p1` / `p2` | `here=true` |
@@ -235,7 +244,7 @@ All under `/iris object` (alias `/iris o`). On Bukkit, optional parameters are `
 | `shift` | | `amount=1` |
 | `contract` | `-` | `amount=1` |
 | `expand` | | `amount=1`, modded only |
-| `save` | | `dimension` (contextual), `<name>`, `overwrite=false` (alias `force`), `legacy=true` |
+| `save` | | `dimension` (contextual), `<name>`, `overwrite=false` (alias `force`) |
 | `paste` | | `<object>`, `edit=false`, `rotate=0`, `scale=dimension` |
 | `undo` | `u` | `amount=1` |
 | `analyze` | | `<object>` |
@@ -244,4 +253,4 @@ All under `/iris object` (alias `/iris o`). On Bukkit, optional parameters are `
 | `convert` | | Bukkit only |
 | `dust` | `d` | |
 
-Related: `/iris studio open <dimension> [seed=]`, `/iris studio close`, `/iris studio importvanilla <dimension> [variants=3] [structures=true]` (aliases `importv`, `iv`), `/iris find object <object> [teleport=true]` (alias `/iris goto object`), `/iris structure import <dimension>`.
+Related: `/iris studio open <dimension> [seed=]`, `/iris studio close`, `/iris find object <object> [teleport=true]` (alias `/iris goto object`).

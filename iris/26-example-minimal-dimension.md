@@ -2,7 +2,7 @@
 title: "Example - Minimal Dimension"
 description: "Iris documentation: Example - Minimal Dimension"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -60,7 +60,7 @@ The Bukkit starter writes the same four resource types below. Modded studio crea
 
 | Field | Why |
 |-------|-----|
-| `name` | Display name used by commands and the studio scoreboard. Marked required in the schema. The file name is what actually identifies the dimension |
+| `name` | Display name used by commands and the studio scoreboard. Required. The file name is what actually identifies the dimension |
 | `regions` | The only mandatory content link. Without at least one loadable region key, no biome can ever be selected |
 | `mode` | `OVERWORLD` is the only mode that registers caves, objects, decoration and deposits. The other three register terrain and biome only. Omitting the field also yields `OVERWORLD`, but writing it out makes the choice visible |
 | `environment` | Picks the vanilla dimension template the generated dimension type is built from: sky, fog and gameplay attributes, not terrain |
@@ -69,10 +69,10 @@ The Bukkit starter writes the same four resource types below. Modded studio crea
 | `fluidHeight` | World Y of sea level: 63, the vanilla value. Biome generator heights are measured from here |
 | `version` | A stamp you control so pack generations are distinguishable. Iris never acts on it |
 
-> `dimensionHeight`, `logicalHeight`, `environment`, `dimensionOptions`, `fullbright`, and the file name form the world contract. Once a world exists on this pack, changing the file-derived type key, the environment, or the effective dimension type means **recreating the world** — Studio hotload refuses the change. Everything else in this guide is safe to iterate on.
+> `dimensionHeight`, `logicalHeight`, `environment`, `dimensionOptions`, `fullbright`, and the file name form the world contract. Once a world exists on this pack, changing the file-derived type key, the environment, or the effective dimension type means **recreating the world**. A studio world refuses such a change until you close and reopen it. Everything else in this guide is safe to iterate on.
 {.is-warning}
 
-Useful while testing, removed before release: `"focus": "starter"` forces a single biome and `"focusRegion": "starter"` forces a single region.
+While you test, `"focus": "starter"` forces a single biome and `"focusRegion": "starter"` forces a single region. Take both out before release.
 
 ## 3. Write the region
 
@@ -132,7 +132,7 @@ The biome supplies two things: a height, from its generator links, and a surface
 | `layers` | Required. The surface stack from the top down. Each layer `minHeight`/`maxHeight` are **thickness in blocks**, not Y coordinates, and default to 1. Everything below the declared layers is filled with the dimension rock palette |
 | `generators` | Links to `generators/<key>.json` with a height band. `min` and `max` are offsets **from `fluidHeight`**, not absolute Y |
 
-With `fluidHeight` 63 and `min` = `max` = 96, every column resolves to 96 above sea level — a flat plateau at world Y 159 with the ocean far below. That is deliberate: it makes the terrain obviously generated rather than accidentally matching vanilla. For plains near sea level use small values instead; the bundled overworld plains biome uses `min` 4 / `max` 10 on generator `plain`.
+With `fluidHeight` 63 and `min` = `max` = 96, every column resolves to 96 above sea level, a flat plateau at world Y 159 with the ocean far below. That is deliberate: it makes the terrain obviously generated rather than accidentally matching vanilla. For plains near sea level use small values instead; the bundled overworld plains biome uses `min` 7 / `max` 23 on generator `plain`.
 
 ## 5. Write the generator
 
@@ -151,7 +151,7 @@ With `fluidHeight` 63 and `min` = `max` = 96, every column resolves to 96 above 
 }
 ```
 
-A generator turns coordinates into a 0-to-1 noise value, which the biome `min`/`max` band maps into a height. `FLAT` returns a constant, and because `min` equals `max` the mapping is constant anyway, so the surface is perfectly level. The interpolator controls how neighboring biomes blend their heights; `NONE` gives hard edges, which keeps this example flat. This file matches the bundled overworld `generators/flat.json` byte for byte.
+A generator turns coordinates into a 0-to-1 noise value, which the biome `min`/`max` band maps into a height. `FLAT` returns a constant, and because `min` equals `max` the mapping is constant anyway, so the surface is perfectly level. The interpolator controls how neighboring biomes blend their heights; `NONE` gives hard edges, which keeps this example flat.
 
 | Field | Why |
 |-------|-----|
@@ -164,16 +164,14 @@ A generator turns coordinates into a 0-to-1 noise value, which the biome `min`/`
 - Bukkit: `/iris pack validate pack=minimal`
 - Modded: `/iris pack validate minimal`
 
-The pack must validate without blocking errors before Studio can open it.
+Expect no blocking errors. With one, Iris does not open a studio world. A missing region or biome means the key in the parent file and the file path under the type folder disagree. Compare them character for character, including the folder prefix. Validation also checks that structure placements fit inside the declared height range, that both dimension-height values satisfy Minecraft's bounds and multiple-of-16 rules, and that `logicalHeight` fits inside the span.
 
-Expect no blocking errors. A missing region or biome means the key in the parent file and the file path under the type folder disagree — compare them character for character, including the folder prefix. Validation also checks that structure placements fit inside the declared height range, that both dimension-height values satisfy Minecraft's bounds and multiple-of-16 rules, and that `logicalHeight` fits inside the span.
-
-## 7. Preview in Studio
+## 7. Look at it in a studio world
 
 1. Open: Bukkit `/iris studio open minimal seed=1337`, modded `/iris studio open minimal 1337`.
 2. Run `/iris what region` and `/iris what biome`.
 
-Expect a uniform grass surface at world Y 159, region `Starter`, and biome `Starter Plains`. Studio reads `packs/minimal/`; save edits there and generate new chunks to see them.
+Expect a uniform grass surface at world Y 159, region `Starter`, and biome `Starter Plains`. The [studio world](/iris/25-pack-management#studio-worlds) reads `packs/minimal/`. Save edits there and generate new chunks to see them.
 
 ## 8. Create the world
 
@@ -208,7 +206,7 @@ Add one thing at a time and re-validate after each, so a broken key is always at
 | Biome derivative | Use the example's `minecraft:plains` rather than `minecraft:the_void` |
 | Dimension height | Minimum and total span must be multiples of 16; `logicalHeight` must not exceed that span |
 
-Inspect edits in new Studio chunks. Close and reopen Studio after changing height or dimension type, and follow any restart prompt. To apply pack edits to an existing production world, use [Pack Management](/iris/25-pack-management).
+Look at edits in new chunks of the studio world. Close and reopen it after changing height or dimension type, and follow any restart prompt. To apply pack edits to an existing production world, use [Pack Management](/iris/25-pack-management).
 
 ## Next steps
 
@@ -222,7 +220,6 @@ Related:
 
 - [05 - Concepts & Pack Layout](/iris/05-concepts-pack-layout)
 - [02 - Getting Started](/iris/02-getting-started)
-- [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas)
 - [11 - Dimensions](/iris/11-dimensions)
 - [12 - Regions](/iris/12-regions)
 - [13 - Biomes](/iris/13-biomes)

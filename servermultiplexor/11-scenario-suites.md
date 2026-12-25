@@ -2,7 +2,7 @@
 title: "Multiplexor: Scenario suites"
 description: "Plugin acceptance modules, fixtures, phases, and coverage"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: servermultiplexor, gameplay
 editor: markdown
 dateCreated: 2026-09-21T00:00:00.000Z
@@ -32,7 +32,7 @@ Paths below are relative to `VolmitSoftware`.
 | Wormholes | `WormholesPlugin/src/test/gameplay/permission-rejections.mjs`, `public-pocket-rescue.mjs` | Denied mutations, invalid selections, rune refund, and public pocket rescue. |
 | Wormholes | `WormholesPlugin/src/test/gameplay/restart-persistence.mjs` | Run once to prepare, restart the same instance, run again to verify persisted IDs/links and crossings. |
 | Wormholes | `WormholesPlugin/src/test/gameplay/persistent-workflow.mjs` | Managed session actor follows declared route/command steps through Overworld/Nether portals and returns home. |
-| Iris | `Iris/adapters/bukkit/plugin/src/test/gameplay/studio-acceptance.mjs` | Studio hotload/recovery, object save/paste/undo, Jigsaw editing, production generation, restart, and vanilla replacement. See phases below. |
+| Iris | `Iris/adapters/bukkit/plugin/src/test/gameplay/studio-acceptance.mjs` | Studio hotload/recovery, object save/paste/undo, production generation, restart, and vanilla replacement. See phases below. |
 | Iris | `Iris/adapters/bukkit/plugin/src/test/gameplay/editor-ownership.mjs` | Editor ownership, ordinary visitors, second-editor rejection, and owner reconnect. |
 | Adapt | `Adapt/src/test/gameplay/all-skills.mjs` | Two-player combat and positive observed XP in all 24 skills. Requires the separate `gameplayFixtureJar` build. |
 | Gloss | `Gloss/src/test/gameplay/public-interaction.mjs` | Pasteable inventory/holographic UI, actual clicks, file hotload, and single action dispatch. Fixtures are under its `fixtures/` directory. |
@@ -53,7 +53,7 @@ PacketEvents closes connected sockets when Gloss is hotloaded. The Bile suite de
 Use a fresh isolated instance with Iris and MultiplexorObserver, local owned `plugins/Iris/packs`, and a disposable vanilla Overworld. Shared pack symlinks are refused. Pass each phase using `--command <phase>` on the same `studio-acceptance.mjs` module:
 
 1. `prepare` (240-second timeout), then restart the server.
-2. `studio:3` (1500 seconds), `object` (240 seconds), `jigsaw` (360 seconds), then `world` (300 seconds).
+2. `studio:3` (1500 seconds), `object` (240 seconds), then `world` (300 seconds).
 3. Restart, then `world-check` (300 seconds).
 4. `replace-stage` (300 seconds), restart, then `replace-check` (300 seconds).
 

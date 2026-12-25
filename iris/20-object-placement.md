@@ -2,18 +2,18 @@
 title: "Object Placement"
 description: "Iris documentation: Object Placement"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-A biome or region `objects[]` entry distributes objects over terrain. If publishing an object into a chunk fails, earlier completed placements in that chunk remain intact. A dimension `staticObjects[]` entry places one saved object at an exact world position with fixed rotation, scale, and block edits. Building the objects themselves is [19 - Objects](/iris/19-objects). Multi-piece assemblies are [21 - Jigsaw Structures](/iris/21-jigsaw-structures).
+A biome or region `objects[]` entry distributes objects over terrain. If publishing an object into a chunk fails, earlier completed placements in that chunk remain intact. A dimension `staticObjects[]` entry places one saved object at an exact world position with fixed rotation, scale, and block edits. Building the objects themselves is [19 - Objects](/iris/19-objects). Towns, compounds, sites, dungeons and assemblies are [21c - Generated Structures](/iris/21c-generated-structures).
 
 The [object editor](/iris/studio/54-objects) of Iris Studio edits placements next to a picture of the result. The settings list for [object placement](/iris/studio/settings/object-placement) has every key with its default and its limits.
 
 ## Static objects at fixed coordinates
 
-Use dimension `staticObjects` for a landmark, spawn building, or other object that must generate at a particular position. Prerequisites: the saved `.iob` file and a Studio or disposable world whose target chunks have not generated.
+Use dimension `staticObjects` for a landmark, spawn building, or other object that must generate at a particular position. Prerequisites: the saved `.iob` file and a [studio world](/iris/25-pack-management#studio-worlds) or a disposable world whose target chunks have not generated.
 
 1. Save the object as, for example, `objects/landmarks/tower.iob`.
 2. Add this entry to `dimensions/<dimension>.json`:
@@ -37,7 +37,7 @@ Use dimension `staticObjects` for a landmark, spawn building, or other object th
 }
 ```
 
-3. Validate with `/iris pack validate pack=<pack>` on Bukkit or `/iris pack validate <pack>` on modded, then open Studio or create a test world.
+3. Validate with `/iris pack validate pack=<pack>` on Bukkit or `/iris pack validate <pack>` on modded, then open a studio world or create a test world.
 4. Visit world coordinates `100 100 -100`. That coordinate is the object's saved origin, usually its center, rather than its bottom or a terrain sample. Check the footprint on both sides of any chunk boundary.
 
 Static objects generate after terrain and decoration, regardless of biome, slope, water, caves, density, or chance, and later native structures cannot overwrite them. Entries apply in array order and the later entry wins where they overlap. Saved air writes air; unsaved space stays unchanged unless `bore` or `smartBore` fills it. **This can replace terrain, including the bedrock layer.**
@@ -58,11 +58,11 @@ Rotation uses fixed degrees on `x`, `y`, and `z`, all zero by default. Negative 
 
 Missing objects and invalid settings are errors. The origin and the full transformed object must fit inside the dimension's build height; an overflowing object is rejected outright rather than placed as a clipped fragment.
 
-These settings affect newly generated chunks only. They do not repair objects players break, paste into existing chunks, or rewrite existing buildings after a reload — test in fresh chunks or a disposable world. See [05 - Concepts & Pack Layout](/iris/05-concepts-pack-layout).
+These settings affect newly generated chunks only. They do not repair objects players break, paste into existing chunks, or rewrite existing buildings after a reload. Test in fresh chunks or a disposable world. See [05 - Concepts & Pack Layout](/iris/05-concepts-pack-layout).
 
 ## Tutorial: get one object into the world
 
-Prerequisites: a saved object such as `objects/tutorial/lookout.iob`, a biome or region the target dimension actually uses, and a Studio or disposable test world. Placements only affect chunks generated after the JSON existed. Every check below needs fresh terrain.
+Prerequisites: a saved object such as `objects/tutorial/lookout.iob`, a biome or region the target dimension actually uses, and a studio world or a disposable test world. Placements only affect chunks generated after the JSON existed. Every check below needs fresh terrain.
 
 Merge this into one focused biome, keeping the biome other fields:
 
@@ -82,7 +82,7 @@ Merge this into one focused biome, keeping the biome other fields:
 
 1. Paste the object by hand first: `/iris object paste tutorial/lookout`. If the geometry or the origin is wrong, fix the object before you touch placement JSON.
 2. Validate the pack: `/iris pack validate pack=<pack>` on Bukkit, `/iris pack validate <pack>` on a modded loader.
-3. Open or hotload Studio and fly into fresh chunks whose center column uses the edited biome. At `chance: 1` you get one in nearly every such chunk.
+3. Open or hotload the studio world and fly into fresh chunks whose center column uses the edited biome. At `chance: 1` you get one in nearly every such chunk.
 4. Confirm ownership: run `/iris find object tutorial/lookout`, or get `/iris object dust` and right-click a placed block. Iris names the placement that owns that block.
 5. Pick the terrain mode that fixes what you see. Use `PAINT` for ground-hugging clutter. Use a stilt mode for support over uneven ground. Use `CEILING_HANG` for cave roofs. Use a `VACUUM` mode to pull the terrain up to a flat base.
 6. Adjust `chance` and `density` to set how often the object appears.
@@ -206,13 +206,13 @@ The default (`0` to `10`) is treated as "no condition" and skips the check entir
 
 Overlapping surface and cave objects on the main terrain use a repeatable placement order for the same pack and seed, including parallel chunk generation. Empty collision lists permit overlaps without making their result depend on which chunk generates first.
 
-**Overrides.** `forcePlace: true` (JSON also accepts `"force"`) skips the usual placement gates. Those gates are the slope check, the carving-anchor check, surface support, the water exclusion, underwater rejection, fluid-height and cave-height checks, `clamp`, the bedrock guard, and the collision lists. A forced placement also ignores river, pond and lake water: it places at any coordinate, even in the middle of a river, and its blocks write through the water, except in the cells of cave pools and grottos ([4. Surface support](#4-surface-support)). It does **not** skip the native-structure veto or the ground filter. An object whose blocks would land inside a vanilla or datapack structure piece is always rejected, forced or not.
+**Overrides.** `forcePlace: true` skips the usual placement gates. Those gates are the slope check, the carving-anchor check, surface support, the water exclusion, underwater rejection, fluid-height and cave-height checks, `clamp`, the bedrock guard, and the collision lists. A forced placement also ignores river, pond and lake water: it places at any coordinate, even in the middle of a river, and its blocks write through the water, except in the cells of cave pools and grottos ([4. Surface support](#4-surface-support)). It does **not** skip the native-structure veto or the ground filter. An object whose blocks would land inside a vanilla or datapack structure piece is always rejected, forced or not.
 
 ### Ground filter
 
 `groundWhitelist` and `groundBlacklist` decide which block an object may rest on. Iris checks the block under the object's origin and drops the attempt when that block is not on the whitelist or is on the blacklist. The filter applies with or without `forcePlace`.
 
-Prerequisites: a working placement from the tutorial above and a Studio or disposable world with fresh chunks.
+Prerequisites: a working placement from the tutorial above and a studio world or a disposable world with fresh chunks.
 
 1. Add the filter to the placement. This flower patch grows on grass and the dirt family, but not on coarse or rooted dirt:
 
@@ -227,7 +227,7 @@ Prerequisites: a working placement from the tutorial above and a Studio or dispo
 }
 ```
 
-2. Validate the pack and hotload Studio.
+2. Validate the pack and hotload the studio world.
 3. Fly into fresh chunks. The patches appear on grass, dirt, podzol and the other blocks in the `#minecraft:dirt` tag, and never on coarse dirt, rooted dirt, stone or sand.
 
 A lily pad cluster that floats on water only:
@@ -301,9 +301,9 @@ With footprint checking and a `warp` on the placement, Iris checks the columns t
 
 Iris refuses surface objects that roof over, bridge, or overhang a carved opening. It takes the object lowest solid non-foliage layer and rasterizes those columns. It dilates the stencil by `surfaceSupportBuffer`. Every column in the result must have `surfaceSupportDepth` blocks of un-carved, surface-solid ground. A failure drops the placement with **no log line at all**. That makes it the usual cause of "my object never appears" near caves, canyon rims, and ravines.
 
-Natural scatter also rejects a surface placement whose support columns intersect the water, shore or dam columns of a river, pond, lake or sea inlet; banks stay open. `underwater`, `onwater` and `forcePlace` placements skip that exclusion and treat river, pond and lake water like the sea: an `underwater` object seats on the floor below the water, an `onwater` object and a forced placement on the water surface, and the anchor checks of [6. Water, snow, and air pockets](#6-water-snow-and-air-pockets) read that water's own surface. The support columns of an `underwater` or `onwater` placement must still sit on flat water: it is skipped when any of them is a dam, cascade or waterfall column, or holds water at a different level than the anchor column. A forced placement has no such limit. `requireSurfaceSupport: false` does not bypass the exclusion, and an explicit-Y call such as `/iris object paste` is not subject to it. Iris structures are judged by the water rules of [21b - Jigsaw Resources](/iris/21b-jigsaw-resources#natural-placement) instead of this exclusion.
+Natural scatter also rejects a surface placement whose support columns intersect the water, shore or dam columns of a river, pond, lake or sea inlet; banks stay open. `underwater`, `onwater` and `forcePlace` placements skip that exclusion and treat river, pond and lake water like the sea: an `underwater` object seats on the floor below the water, an `onwater` object and a forced placement on the water surface, and the anchor checks of [6. Water, snow, and air pockets](#6-water-snow-and-air-pockets) read that water's own surface. The support columns of an `underwater` or `onwater` placement must still sit on flat water: it is skipped when any of them is a dam, cascade or waterfall column, or holds water at a different level than the anchor column. A forced placement has no such limit. `requireSurfaceSupport: false` does not bypass the exclusion, and an explicit-Y call such as `/iris object paste` is not subject to it. Iris structures follow [their own water rules](/iris/18-structures-overview#rivers-and-lakes) instead.
 
-Every generated object, wherever it is anchored, keeps its solid blocks out of river, pond, lake and sea inlet water above the floor unless it sets `underwater`, `onwater` or `forcePlace`: those blocks are left out and the rest of the object is placed, so the canopy of a tree beside a river stops at the water while a raft on the river keeps its deck. Plants and other open blocks never replace the water. A `forcePlace` object is outside this rule: its blocks, open ones and its bore included, write through the water. The rule covers objects that biomes and regions scatter on the surface and in caves, objects on floating islands, and the pieces of Iris structures, which follow their placement's `allowWater` instead ([21b - Jigsaw Resources](/iris/21b-jigsaw-resources#natural-placement)). The cells of cave pools and grottos are the one exception: they stay protected from forced objects and force placed structure pieces. A surface placement leaves holes in those cells and still counts as placed, and a forced cave object that touches one is rejected as a whole. Static objects are not subject to this. Static objects at fixed positions (`staticObjects[]`) write every block whatever water is planned there, and explicit placements such as `/iris object paste` build in the water as authored.
+Every generated object, wherever it is anchored, keeps its solid blocks out of river, pond, lake and sea inlet water above the floor unless it sets `underwater`, `onwater` or `forcePlace`: those blocks are left out and the rest of the object is placed, so the canopy of a tree beside a river stops at the water while a raft on the river keeps its deck. Plants and other open blocks never replace the water. A `forcePlace` object is outside this rule: its blocks, open ones and its bore included, write through the water. The rule covers objects that biomes and regions scatter on the surface and in caves, objects on floating islands, and the buildings of Iris structures, whose placement opens the water with [`allowWater`](/iris/18-structures-overview#rivers-and-lakes) instead. The cells of cave pools and grottos are the one exception: they stay protected from forced objects. A surface placement leaves holes in those cells and still counts as placed, and a forced cave object that touches one is rejected as a whole. Static objects are not subject to this. Static objects at fixed positions (`staticObjects[]`) write every block whatever water is planned there, and explicit placements such as `/iris object paste` build in the water as authored.
 
 Native structures reserve their piece bounds and the surface cut area of `FLATTEN` terrain adjustments. An object intersecting that reserved area is skipped as a whole, including forced placements. This keeps trees from relying on ground that a village or other native structure removes. Objects beneath the cut area remain eligible.
 
@@ -317,7 +317,7 @@ The dimension acts as a floor, not a ceiling. The effective buffer is `max(place
 
 The check is skipped entirely for `forcePlace`, `fromBottom`, `mode: FLOATING`, `mode: STRUCTURE_PIECE`, `underwater`, `onwater`, cave-anchored placements, and `requireSurfaceSupport: false`.
 
-Loosen in this order, stopping as soon as the object appears: `surfaceSupportBuffer: 0`, then `surfaceSupportDepth: 1`, then `requireSurfaceSupport: false`, then `force: true`, and only then the dimension-wide switch.
+Loosen in this order, stopping as soon as the object appears: `surfaceSupportBuffer: 0`, then `surfaceSupportDepth: 1`, then `requireSurfaceSupport: false`, then `forcePlace: true`, and only then the dimension-wide switch.
 
 A second guard rejects surface-anchored placements that resolve to y <= 1 in a bedrock dimension. That one does log, throttled to one line per object and mode every five seconds: `Implausible object placement rejected`.
 
@@ -363,9 +363,9 @@ Occluding blocks and full ice or glass blocks can stilt; containers, block entit
 
 They anchor like `CENTER_HEIGHT`. They then raise or carve every column out to a radius so the surface meets the object lowest placed block. They ease off by `falloff` (1 is a cone, 2 a parabolic bowl, higher stays flat near the object then drops). Raised columns are filled with the biome rock. Lowered columns are cleared to air. Inside the footprint the carve never eats into the object. `VACUUM` uses radius 12, `VACUUM_HIGH` 20, `VACUUM_FAST` 8 with every other column sampled. `VACUUM_ORGANIC` jitters the radius per column for a ragged edge. `VACUUM_WAVY` adds a smooth simplex wave that fades to zero under the object and at the rim.
 
-**Two cases where Iris overrides your `mode`.** An object whose key contains `imports/` (anything brought in by `/iris structure import` or `/iris studio importvanilla`) is forced to `FAST_MIN_STILT` unless you asked for `FLOATING` or `STRUCTURE_PIECE`. And a cave placement left at the default `CENTER_HEIGHT` takes the active cave profile `defaultObjectPlaceMode` instead, if the profile sets one. Write any other mode and it is honored as-is.
+**One case where Iris overrides your `mode`.** A cave placement left at the default `CENTER_HEIGHT` takes the active cave profile `defaultObjectPlaceMode` instead, if the profile sets one. Write any other mode and it is honored as-is.
 
-**Special.** `FLOATING` ignores terrain entirely. Y comes from the rotated object center plus `translate.y` and `translate.yRandom`. The terrain, water, cave-anchor, and surface-support checks are all skipped. Use it for sky islands and anything that must not fall to the ground. `STRUCTURE_PIECE` is reserved for native structures; do not use it in `objects[]`.
+**Special.** `FLOATING` ignores terrain entirely. Y comes from the rotated object center plus `translate.y` and `translate.yRandom`. The terrain, water, cave-anchor, and surface-support checks are all skipped. Use it for sky islands and anything that must not fall to the ground. `STRUCTURE_PIECE` is reserved for structures; do not use it in `objects[]`.
 
 **Fine positioning.** `translate` shifts the object after rotation, so the offsets rotate with it.
 
@@ -391,7 +391,7 @@ Per axis (`xAxis`, `yAxis`, `zAxis`, each `{enabled, min, max, interval}`): `min
 
 An omitted `scale` inherits the dimension's `allObjectScaleFactor`, which defaults to `1`. An explicit `scale` object replaces that default entirely, including `{ "size": 1 }` or `{}`. Use `{ "size": 1 }` to keep one placement at its saved size when the rest of the pack is scaled.
 
-Jigsaw structure pieces are excluded from `allObjectScaleFactor` and retain their authored size.
+`allObjectScaleFactor` does not change the buildings of Iris structures.
 
 ```json
 { "scale": { "size": 1, "minimumScale": 0.75, "maximumScale": 1.25, "variations": 7, "interpolation": "TRILINEAR" } }
@@ -411,7 +411,7 @@ At fractional sizes, each output block takes the material of the source block wi
 { "underwater": true, "waterloggable": true, "isDolphinTarget": true }
 ```
 
-`underwater: true` places on the terrain floor and ignores the fluid surface. It additionally rejects the placement if the resolved Y is at or above the solved head at that X/Z, so it really is an underwater-only switch. Ordinary columns use the dimension fluid height; river, pond and lake columns use their own water surface. Structure placements invert this flag: `underwater: true` **allows** submerged starts, and `false` skips underwater columns. See [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough). `onwater: true` places on the fluid surface instead, for boats and docks, and only where the anchor column holds fluid; a dry anchor column is skipped. `waterloggable: true` waterlogs any placed block that can be waterlogged and lands in actual water. Authored `waterlogged=true` states are cleared in dry space or lava, including ceiling-hung placements. `underwater` implies the same behavior. `isDolphinTarget: true` combined with `underwater` marks placed storage chests as buried-treasure points of interest so dolphins swim players to them.
+`underwater: true` places on the terrain floor and ignores the fluid surface. It additionally rejects the placement if the resolved Y is at or above the solved head at that X/Z, so it really is an underwater-only switch. Ordinary columns use the dimension fluid height; river, pond and lake columns use their own water surface. Structure placements invert this flag: `underwater: true` **allows** submerged starts, and `false` skips underwater columns. See [18 - Structures Overview](/iris/18-structures-overview#natural-placement). `onwater: true` places on the fluid surface instead, for boats and docks, and only where the anchor column holds fluid; a dry anchor column is skipped. `waterloggable: true` waterlogs any placed block that can be waterlogged and lands in actual water. Authored `waterlogged=true` states are cleared in dry space or lava, including ceiling-hung placements. `underwater` implies the same behavior. `isDolphinTarget: true` combined with `underwater` marks placed storage chests as buried-treasure points of interest so dolphins swim players to them.
 
 **Snow.** `snow` caps the snow layer depth dripped over the top of every column the object writes.
 
@@ -438,12 +438,12 @@ The value scales to vanilla eight layers. Each column gets a random count from 0
 ```json
 {
   "edit": [
-    { "find": [{ "block": "minecraft:oak_planks" }], "replace": { "palette": ["minecraft:spruce_planks"] }, "chance": 1, "exact": false }
+    { "find": [{ "block": "minecraft:oak_planks" }], "replace": { "palette": [{ "block": "minecraft:spruce_planks" }] }, "chance": 1, "exact": false }
   ]
 }
 ```
 
-A `chance: 1` rule whose `find` matches a block that does not exist on this Minecraft version also rescues the object from the version content gate, because the block is rewritten before it is ever written to the world. See [11. Content unavailable on this Minecraft version](#10-content-unavailable-on-this-minecraft-version).
+A `chance: 1` rule whose `find` matches a block that does not exist on this Minecraft version also rescues the object from the version content gate, because the block is rewritten before it is ever written to the world. See [10. Content unavailable on this Minecraft version](#10-content-unavailable-on-this-minecraft-version).
 
 `exact: false` matches on material alone. `exact: true` requires a full block-data match. When the replacement resolves to the *same* material as the matched block, Iris merges the two block states. It does not overwrite. Facing and other properties survive. A different material replaces outright and clears saved block-entity data unless the replacement supplies its own. `chance` is rolled once per rule per block.
 
@@ -593,7 +593,7 @@ Candidate blocks are shuffled, so which ones get marked varies per placement. `m
 | `VACUUM_ORGANIC` | Same with a per-column jittered edge, so the bowl reads as natural ground |
 | `VACUUM_WAVY` | Same with a smooth wave rolling across the slope, flat under the object and at the rim |
 | `FLOATING` | Placed in mid-air at an absolute height. Terrain, water, cave, and support checks all skipped |
-| `STRUCTURE_PIECE` | Reserved for native structures; do not use in `objects[]` |
+| `STRUCTURE_PIECE` | Reserved for structures; do not use in `objects[]` |
 
 ## 9. Worked examples
 
@@ -649,7 +649,7 @@ Cave floor clutter:
   "caveAnchorMode": "PROFILE_DEFAULT",
   "translate": { "y": -1 },
   "bottom": true,
-  "force": true,
+  "forcePlace": true,
   "scale": { "size": 0.75 }
 }
 ```
@@ -680,4 +680,4 @@ A `.iob` saved on a newer Minecraft can contain blocks an older server does not 
 | A block only appears on the `find` side of an `edit` rule, or in a `markers[].mark` list | Nothing happens. Both lists only select blocks that already exist in the object; a block that cannot exist matches nothing |
 | Dropping objects empties the `place` pool | The placement is excluded and skipped entirely |
 
-The decision is made once when the pool is first built, and again on Studio hotload. An `edit` rule with `chance` below 1 does not save an object, because the missing block would still be written on the rolls that fail. `exact: true` only saves it when the rule actually matches the saved block state. A dropped object is reported once per missing palette key (`dropped object <key> at <placement> place[<index>]`), so every fallback it would need is visible at once; a kept object produces no finding, and two placements that list the same single object share one report line. The placement itself keeps its position in the owning `objects` list, so the other placements in that biome or region roll their chances exactly as before.
+The decision is made once when the pool is first built, and again when a studio world hotloads. An `edit` rule with `chance` below 1 does not save an object, because the missing block would still be written on the rolls that fail. `exact: true` only saves it when the rule actually matches the saved block state. A dropped object is reported once per missing palette key (`dropped object <key> at <placement> place[<index>]`), so every fallback it would need is visible at once; a kept object produces no finding, and two placements that list the same single object share one report line. The placement itself keeps its position in the owning `objects` list, so the other placements in that biome or region roll their chances exactly as before.

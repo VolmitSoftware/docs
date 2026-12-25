@@ -2,7 +2,7 @@
 title: "Course 11: Play and Improve"
 description: "Take the finished pack to a Minecraft server, walk around in your dimension and keep improving it"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, course, server, paper, singleplayer"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -151,16 +151,15 @@ Iris takes you into the world. You stand in Pine Coast.
 Minecraft makes new land while you move, which can stutter. This command makes the whole land of the map below at once:
 
 ```none
-/iris pregen start radius=512 world=coast center=512,0 gui=false
+/iris pregen start radius=512 world=coast center=512,0
 ```
 
 | Part | What it means |
 |---|---|
 | `radius=512` | How far the land goes from the middle to each side, in blocks |
 | `center=512,0` | The middle, as X and Z |
-| `gui=false` | Without it, Iris opens a window with the progress on the computer the server runs on |
 
-The console ends with a line such as `Pregen finished: generated=4,225 total=4,225 failed=0`. `failed=0` tells you that every chunk came out well. [Pregeneration](/iris/07-pregeneration) explains the other options.
+In the game you see the progress in a bar at the top of the screen. The console ends with a line such as `Pregen finished: generated=4,225 total=4,225 failed=0`. `failed=0` tells you that every chunk came out well. [Pregeneration](/iris/07-pregeneration) explains the other options.
 
 ### Look around
 
@@ -177,13 +176,13 @@ This is the land of `1337` from above, 1,024 by 1,024 blocks, with north at the 
 | | Place | X Y Z |
 |---|---|---|
 | 1 | The fixed lookout, with the chest you filled on its top floor | `568 108 288` |
-| 2 | The stone circle | `424 67 415` |
+| 2 | The stone circle | `390 69 394` |
 | 3 | A meadow at the sea, with patches of flowers and your sheep | `592 70 -46` |
 | 4 | The largest lake of this piece, in the pine forest | `94 76 88` |
 | 5 | A lake in the hills, with a river that runs down to the sea | `969 80 116` |
 | 6 | A scattered lookout in the highlands | `938 200 391` |
 | 7 | The mouth of a cave, high in a mountainside | `858 133 72` |
-| 8 | A room of the dungeon, 30 blocks under the meadow | `380 37 276` |
+| 8 | The way into a crypt | `/iris goto structure old-crypt` takes you to the nearest one |
 
 Type `/tp` and the three numbers to go there at once, for example `/tp 568 108 288`. That `108` is the top floor of the lookout. The `102` you typed in Studio is the middle of the tower. Dive into the sea north of this lookout to see your kelp. The foxes of your spawner come after sunset, and `/time set night` brings the night.
 

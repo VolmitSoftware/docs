@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Iris documentation: Configuration"
 published: true
-date: 2026-12-24T04:27:25.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -74,13 +74,12 @@ Missing groups use their defaults.
 
 | Field | Covers |
 |-------|--------|
-| `general` | Language, logging, colors, datapacks and pack validation |
+| `general` | Language, logging, colors and pack validation |
 | `world` | Entity spawning, effects and pregeneration cache |
-| `gui` | Desktop windows opened on the server machine |
 | `autoConfiguration` | Bukkit server timeout settings |
 | `generator` | World creation defaults and generation transitions |
-| `studio` | Studio world behavior |
-| `performance` | Caches and background maintenance |
+| `studio` | Studio worlds and the link to Iris Studio |
+| `performance` | Caches, memory and background maintenance |
 | `pregen` | Pregeneration scheduling, limits and timeouts |
 | `treeFeller` | Survival tree felling |
 | `betterBoats` | Boats that climb ledges and streams, and jump |
@@ -100,10 +99,8 @@ Missing groups use their defaults.
 | `splashLogoStartup` | `true` | **Restart** | Shows the Iris logo and version at startup |
 | `useConsoleCustomColors` | `true` | Live | Enables gradient and hex colors in console messages |
 | `useCustomColorsIngame` | `true` | Live | Enables gradient and hex colors in player messages |
-| `progressBossBar` | `true` | Live | Shows boss bars for supported jobs, Studio opens and downloads. The search bar clears when a search finishes, fails or is cancelled. Ordinary world creation uses an action bar |
+| `progressBossBar` | `true` | Live | Shows the boss bar of pregeneration on every platform. On Bukkit also those of chunk regeneration, Studio opens, searches and downloads. The search bar clears when a search finishes, fails or is cancelled. Ordinary world creation uses an action bar |
 | `adjustVanillaHeight` | `false` | **Restart** | **Bukkit only.** Applies Iris height to the vanilla Overworld, Nether and End dimension types when generating the datapack |
-| `autoIngestDatapacks` | `true` | **Restart** | **Bukkit only.** Imports configured datapack sources and ZIPs in `plugins/Iris/datapacks/imports/` at startup. Drop-folder imports apply to all Iris dimensions |
-| `autoImportDatapackStructures` | `false` | Live, next import | **Bukkit only.** Copies registered datapack structures into editable pack files. Use `/iris structure import <dimension>` for a manual import |
 | `strictContentKeys` | `false` | Live | Rejects packs with unresolved content keys or invalid block-state properties. Useful while authoring. The JVM property `-Diris.strictContent=true` or `false` overrides this setting |
 | `spinh` | `-20` | Live | Hue adjustment for animated Iris text |
 | `spins` | `7` | Live | Saturation adjustment for animated Iris text |
@@ -125,17 +122,6 @@ These settings control Iris spawning and effects. Vanilla spawning has its own s
 | `markerEntitySpawningSystem` | `true` | Live | Enables mobs placed at pack-defined feature markers |
 | `effectSystem` | `true` | Live | Applies biome and region potion effects, particles and sounds to players |
 | `globalPregenCache` | `false` | Following world-init or chunk-load event | **Bukkit only.** Saves generated-chunk records so pregeneration can skip completed chunks across restarts |
-
-## `gui`
-
-These windows open on the machine running the server. Set `useServerLaunchedGuis` to false on remote or headless hosts.
-
-| Key | Default | Takes effect | Use |
-|-----|---------|--------------|-----|
-| `useServerLaunchedGuis` | `true` | Live | Allows the Studio window and pregeneration viewer to open on the server desktop |
-| `maximumPregenGuiFPS` | `false` | Next window open | Refreshes the local pregeneration preview more frequently |
-| `colorMode` | `true` | Next window open | Starts the Studio Noise view with the terrain palette instead of grayscale |
-| `theme` | `"auto"` | First Studio window after startup; immediately through the theme control | Studio appearance: `auto` follows the system, `light` or `dark` selects that theme. The window theme control saves this setting |
 
 ## `autoConfiguration`
 
@@ -171,6 +157,7 @@ Restart requirements are listed for each key.
 | `objectLoaderCacheSize` | `4096` | **Restart / pack reload** | Cache capacity for objects and images |
 | `mantleCleanupDelay` | `200` | Live | Delay in ticks before loaded-chunk generation data cleanup. Default: 10 seconds |
 | `simdKernels` | `true` | **Restart** | Enables vectorized noise calculations when the JVM starts with `--add-modules=jdk.incubator.vector` |
+| `heapOccupancyTargetPercent` | `0` | **Restart** | Percentage of the Java heap that data in use may fill, from 1 to 100. Iris caches and pregeneration stay below it. `0` follows the garbage collector settings of the JVM |
 
 ### `performance.engineSVC`
 
@@ -179,7 +166,7 @@ Restart requirements are listed for each key.
 | `useVirtualThreads` | `true` | **Restart** | Uses virtual threads for background maintenance |
 | `forceMulticoreWrite` | `false` | Live | Enables parallel generation outside pregeneration and more frequent saving of eligible generation data |
 | `priority` | `5` | **Restart** | Background thread priority, from 1 to 10. Applies only when `useVirtualThreads` is false |
-| `parallelism` | `-1` | **Restart** | Background maintenance worker count. Nonpositive values choose automatically; positive values are limited by available processors |
+| `parallelism` | `-1` | **Restart** | Background maintenance worker count. Nonpositive values choose automatically; positive values are limited to twice the number of processors |
 
 ## `pregen`
 
@@ -189,13 +176,10 @@ Changes apply to the next pregeneration job. See [07 - Pregeneration](/iris/07-p
 |-----|---------|------------|-----|
 | `runtimeSchedulerMode` | `AUTO` | Bukkit | Scheduler selection: `AUTO`, `PAPER_LIKE` or `FOLIA`. Leave `AUTO` for normal use; Folia uses its region scheduler |
 | `paperLikeBackendMode` | `AUTO` | Bukkit, non-Folia | Backend selection: `AUTO`, `TICKET` or `SERVICE`. `AUTO` uses `TICKET`; ignored on Folia |
-| `chunkLoadTimeoutSeconds` | `15` | Both | Bukkit slow-request warning threshold, clamped to 5–120 seconds; slow requests continue waiting. Mod loaders use a 120-second timeout |
+| `chunkLoadTimeoutSeconds` | `15` | Bukkit | Seconds until Iris warns about a slow chunk request, clamped to 5–120. The request continues to wait |
 | `timeoutWarnIntervalMs` | `500` | Bukkit | Minimum interval between slow-request and failed-release warnings. Minimum: 250 ms |
 | `saveIntervalMs` | `30000` | Both | Progress-save interval, clamped to 5000–900000 ms |
-| `maxResidentTectonicPlates` | `96` | Both | Requested target for resident generation regions. Minimum: 16. Iris scales the target with world height, Java heap and visible Linux container memory limits, reserving memory for active generation and server chunks. Regions still in use can temporarily exceed this target |
-| `mantleBackpressureWaitMs` | `25` | Both | How often pregeneration checks whether it can resume after reaching its region limit. Range: 5–1000 ms |
-| `mantleBackpressureTimeoutMs` | `60000` | Both | Warning interval while waiting for the region target or memory headroom. Range: 5000–600000 ms. Pinned regions may exceed the target to finish their work; high heap or container memory usage continues to block new requests until memory is available |
-| `moddedPregenInFlight` | `0` | Modded | Concurrent chunk limit. Positive values are capped at 512; nonpositive values choose automatically. The effective limit also allows at most one request per 256 MiB of the memory budget, with a minimum of one request. Ignored on Bukkit |
+| `moddedPregenInFlight` | `0` | Modded | The most chunks that generate at the same time, up to 512. `0` uses twice the number of processors, at least 16 and at most 48. Iris stays below this limit when that is faster or memory is short |
 
 ## `treeFeller`
 
@@ -243,40 +227,36 @@ Block lists take block IDs and block tags. This example lets boats climb from ic
 
 | Key | Default | Use |
 |-----|---------|-----|
-| `openVSCode` | `true` | Allows `/iris studio vscode` to launch the editor after writing its workspace file. Set false on a headless host |
 | `blendChanges` | `true` | Blends accepted Studio pack edits beside existing chunks on Bukkit. Set false to generate sharp terrain cutoffs. Applies to the next accepted pack edit after settings reload or hotload; existing transitions keep their recorded behavior. Production-world updates are unaffected. Modded Studio generates direct cutoffs |
-| `previewUnregisteredBiomes` | `false` | Allows new custom biomes to use their registered vanilla derivative during Studio hotload. Applies on the next pack edit. See [Preview custom biomes](/iris/10-studio-vscode-schemas#preview-custom-biomes) |
+| `previewUnregisteredBiomes` | `false` | Allows new custom biomes to use their registered vanilla derivative during Studio hotload. Applies on the next pack edit. See [Preview custom biomes](/iris/25-pack-management#preview-custom-biomes) |
 | `entitySpawning` | `true` | Allows mobs in Studio worlds. Natural spawning still requires an eligible player outside spectator mode |
 | `disableTimeAndWeather` | `true` | Freezes the day cycle at noon and disables weather when Studio opens |
 | `autoStartDefaultStudio` | `false` | Opens the default pack's Studio world automatically at startup |
 | `editor.listenAddress` | `127.0.0.1` | IP address the [Iris Studio](/iris/studio/70-connect-server) link listens on. Any address outside this computer needs both TLS files |
 | `editor.port` | `0` | Port for the link. `0` picks a free port each time. Set a fixed port when using `advertisedUrl` |
 | `editor.advertisedUrl` | empty | Public `https://` address that pairing codes carry, without a path. See [Pair a server on another computer](/iris/studio/70-connect-server#a-server-on-another-computer) |
-| `editor.tlsCertificate`, `editor.tlsPrivateKey` | empty | PEM files relative to `plugins/Iris/`. Set both or neither |
+| `editor.tlsCertificate`, `editor.tlsPrivateKey` | empty | PEM files, relative to the folder of `iris.json`. Set both or neither |
 | `editor.trustedProxies` | empty list | Proxy addresses whose forwarded client address counts toward the pairing attempt limit |
 
-See [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas).
+See [Connect a server](/iris/studio/70-connect-server) for the link and [25 - Pack Management](/iris/25-pack-management) for Studio worlds.
 
 ## Bukkit-only: `compat.json`
 
-Use `plugins/Iris/compat.json` to substitute blocks and items unavailable on your server. Iris writes `compat.default.json` alongside it as a reference. Your entries supplement the built-in mappings. Restart after editing; `/iris reload` does not apply this file.
+Use `plugins/Iris/compat.json` to substitute blocks unavailable on your server. Iris writes `compat.default.json` alongside it as a reference. Iris has built-in mappings, and your entries add to them. Restart after editing; `/iris reload` does not apply this file.
 
 ```json
 {
   "blockFilters": [
     { "when": "example:missing_block", "supplement": "minecraft:stone", "exact": false }
-  ],
-  "itemFilters": [
-    { "when": "example:missing_item", "supplement": "minecraft:stick" }
   ]
 }
 ```
 
-| Field | Applies to | Use |
-|-------|------------|-----|
-| `when` | Block and item filters | Unsupported source key to replace |
-| `supplement` | Block and item filters | Supported replacement key |
-| `exact` | Block filters only | Match the full namespace and block-state properties when true; match the bare material name when false |
+| Field | Use |
+|-------|-----|
+| `when` | Unsupported block to replace |
+| `supplement` | Supported replacement block |
+| `exact` | Match the full namespace and block-state properties when true; match the bare material name when false |
 
 Invalid JSON leaves the built-in mappings active. Mod loaders do not use these files.
 
@@ -309,6 +289,6 @@ World-management commands, including `/iris replace`, also update this file. The
 
 - [05 - Concepts & Pack Layout](/iris/05-concepts-pack-layout)
 - [08 - Localization](/iris/08-localization)
-- [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas)
+- [Iris Studio](/iris/studio)
 - [25 - Pack Management](/iris/25-pack-management)
 - [48 - Mod Worldgen](/iris/48-mod-worldgen)

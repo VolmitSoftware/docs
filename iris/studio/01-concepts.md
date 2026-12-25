@@ -2,7 +2,7 @@
 title: "Iris Studio: The words"
 description: "Dimension, region, biome, generator, palette, seed and every other word in Studio, explained with pictures"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, glossary, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -167,15 +167,11 @@ There are two kinds. A saved object is a fixed copy of a build, in a file that e
 
 ### Structure
 
-A structure is made of several objects that belong together: a village, a castle, a crypt. Iris either plans it from rules, with roads, walls and houses, or joins it from pieces like a [jigsaw](#jigsaw).
+A structure is made of several objects that belong together: a village, a castle, a crypt. Its file says which buildings it has, how many of each and what lies between them, such as roads, walls or corridors. Iris makes a plan from these rules for every place, so no two villages are the same.
 
 ![The seven models that Studio's hamlet is made of: well, cottage, farmhouse, barn, pen, windmill and lamp](https://media.volmitsoftware.com/iris-assets/studio/learn/hamlet.webp)
 
 In Studio: the step **Structures**, later **Pack → Castles**, **Towns**, **Dungeons** or **Structures**, and **Views → Structures** (`J`) for the picture. In Iris: [Structures](/iris/18-structures-overview).
-
-### Jigsaw
-
-A jigsaw structure grows from one start piece. Each piece has connectors, which work like the knobs of a puzzle piece: a corridor ends in a connector, and another corridor or a room attaches there. The pieces that may attach come from a pool, a list with [weights](#rarity-and-weight). In Studio: **Pack → Building parts**. In Iris: [Jigsaw structures](/iris/21-jigsaw-structures).
 
 ## Creatures and treasure
 

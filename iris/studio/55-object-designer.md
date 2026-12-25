@@ -2,7 +2,7 @@
 title: "Iris Studio: Recipe editor"
 description: "Design a tree, a rock or a house from parts, and compare two models side by side"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, objects, procedural, designer, compare"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -12,7 +12,7 @@ The recipe editor is the workbench for [recipes](/iris/studio/56-procedural): yo
 
 It is the tab **Design** of a recipe. You find recipes in **Pack** by what they grow: **Trees**, **Plants and rocks**, **Recipes** and **Building parts**. From the picture of a recipe in **Views → Objects**, **Edit in Pack** or `E` leads there.
 
-You work with parts here, not with single blocks. To build something block by block, build it in Minecraft, save it with the [Iris wand](/iris/19-objects#2-building-and-selecting-in-game) and bring it in on the [Objects](/iris/studio/54-objects#import-your-own-object) page.
+You work with parts here, not with single blocks. To build something block by block, build it in Minecraft, save it with WorldEdit or the [Iris wand](/iris/19-objects#2-building-and-selecting-in-game) and [import the file](/iris/studio/54-objects#import-your-own-object).
 
 This page explains the editor. [Recipes](/iris/studio/56-procedural) shows with pictures what each part and each setting looks like.
 
@@ -196,7 +196,7 @@ Every click and every number is one step. `Ctrl` + `Z` takes the last one back, 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/compare-two-editor.webm" aria-label="Two oak models are chosen, the right one is turned, and the sides are swapped" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Press `O` for **Views → Objects**, choose a tree in the list and click **Compare**. The tree is on the left.
+1. Press `O` for **Views → Objects**, click a tree in the grid and then **Compare** below its picture. The tree is on the left.
 2. Click the name on the right and choose a model. The list has every saved object and every recipe of the pack, and the search field narrows it.
 3. Turn and cut each side as you like. They move separately.
 4. Read the table below. **Change** is the number on the right minus the number on the left.
@@ -206,7 +206,7 @@ Every click and every number is one step. `Ctrl` + `Z` takes the last one back, 
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Left model** | Chooses the model on the left. A click in the list does the same |
+| 1 | **Left model** | Chooses the model on the left |
 | 2 | **Swap sides** | Exchanges left and right |
 | 3 | **Right model** | Chooses the model on the right |
 | 4 | **Open Right model** | Opens the editor of the model. Both sides have this button |
@@ -216,4 +216,4 @@ Every click and every number is one step. `Ctrl` + `Z` takes the last one back, 
 
 For a recipe, two arrows below the preview change the variant. **#0** is the first one. Drag the line between the two sides to give one more room, and the line above the table to make the pictures taller.
 
-To compare two versions of the same recipe, copy it before you change it: **Manage resource**, the three dots at the top right of the open recipe, then **Duplicate**. Click **Compare** again to see one model alone.
+To compare two versions of the same recipe, copy it before you change it: **Manage resource**, the three dots at the top right of the open recipe, then **Duplicate**. Click **Compare** again, or another object in the grid, to see one model alone.

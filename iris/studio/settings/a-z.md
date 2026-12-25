@@ -8,7 +8,7 @@ editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-All 1119 names that settings have in the files of a pack. Look a name up with your browser's search (`Ctrl` + `F`, or `Command` + `F` on a Mac), and click the place where you found it.
+All 1090 names that settings have in the files of a pack. Look a name up with your browser's search (`Ctrl` + `F`, or `Command` + `F` on a Mac), and click the place where you found it.
 
 ## A {#letter-a}
 
@@ -45,11 +45,11 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `apart`{#key-apart} | [Layout](/iris/studio/settings/structure-layouts#structurelayout-apart) |
 | `application`{#key-application} | [Use of an image map](/iris/studio/settings/image-maps#imagemapbinding-application) |
 | `applySettingsToCustomMobAnyways`{#key-applySettingsToCustomMobAnyways} | [Entities](/iris/studio/settings/entities#applySettingsToCustomMobAnyways) |
-| `archetype`{#key-archetype} | [Cell of a flat structure](/iris/studio/settings/structures#jigsawworkcell-archetype) |
 | `area`{#key-area} | [Contents of a dungeon](/iris/studio/settings/structure-layouts#dungeoncontent-area) |
 | `args`{#key-args} | [Function](/iris/studio/settings/expressions#expressionfunction-args) |
 | `arms`{#key-arms} | [Sea caves](/iris/studio/settings/water-underground#grottos-arms), [Dry riverbed](/iris/studio/settings/water#hydrologyriverbed-arms) |
 | `armSize`{#key-armSize} | [Dry riverbed](/iris/studio/settings/water#hydrologyriverbed-armSize) |
+| `assembly`{#key-assembly} | [Layout](/iris/studio/settings/structure-layouts#structurelayout-assembly) |
 | `at`{#key-at} | [Furniture](/iris/studio/settings/procedural-buildings#roomfurniture-at), [Decoration](/iris/studio/settings/procedural-parts#proceduraldecoration-at), [Part](/iris/studio/settings/procedural-parts#proceduralpart-at), [Contents of a dungeon](/iris/studio/settings/structure-layouts#dungeoncontent-at) |
 | `attempts`{#key-attempts} | [Landmark](/iris/studio/settings/image-maps#landmark-attempts) |
 | `attic`{#key-attic} | [Building](/iris/studio/settings/procedural-buildings#partbuilding-attic) |
@@ -127,13 +127,14 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `box`{#key-box} | [Part](/iris/studio/settings/procedural-parts#proceduralpart-box) |
 | `boxes`{#key-boxes} | [Windows](/iris/studio/settings/procedural-buildings#buildingwindows-boxes) |
 | `branches`{#key-branches} | [Part](/iris/studio/settings/procedural-parts#proceduralpart-branches), [Dungeon](/iris/studio/settings/structure-layouts#dungeonlayout-branches) |
-| `branchFailurePolicy`{#key-branchFailurePolicy} | [Structures](/iris/studio/settings/structures#branchFailurePolicy) |
+| `branchesDown`{#key-branchesDown} | [Dungeon](/iris/studio/settings/structure-layouts#dungeonlayout-branchesDown) |
 | `breachDepth`{#key-breachDepth} | [Where rain runs](/iris/studio/settings/water#hydrologydrainage-breachDepth) |
 | `bridge`{#key-bridge} | [Basin of a dungeon](/iris/studio/settings/structure-layouts#dungeonbasin-bridge), [Road](/iris/studio/settings/structure-layouts#townroad-bridge), [Moat](/iris/studio/settings/structure-layouts#wallmoat-bridge) |
 | `broken`{#key-broken} | [Wall](/iris/studio/settings/procedural-buildings#partwall-broken) |
 | `building`{#key-building} | [Part](/iris/studio/settings/procedural-parts#proceduralpart-building) |
 | `buildings`{#key-buildings} | [Compound](/iris/studio/settings/structure-layouts#compoundlayout-buildings), [Inner wall](/iris/studio/settings/structure-layouts#compoundward-buildings), [Town](/iris/studio/settings/structure-layouts#townlayout-buildings) |
 | `bulge`{#key-bulge} | [Roof](/iris/studio/settings/procedural-buildings#partroof-bulge) |
+| `buried`{#key-buried} | [Assembly](/iris/studio/settings/structure-layouts#assemblylayout-buried) |
 | `button`{#key-button} | [Cut blocks of a material](/iris/studio/settings/procedural-buildings#materialforms-button) |
 
 ## C {#letter-c}
@@ -142,6 +143,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 |---|---|
 | `cacheSize`{#key-cacheSize} | [Noise style](/iris/studio/settings/noise#generatorstyle-cacheSize) |
 | `canopyRole`{#key-canopyRole} | [Procedural objects](/iris/studio/settings/procedural#canopyRole) |
+| `caps`{#key-caps} | [Assembly](/iris/studio/settings/structure-layouts#assemblylayout-caps), [Dungeon](/iris/studio/settings/structure-layouts#dungeonlayout-caps) |
 | `carveStyle`{#key-carveStyle} | [Floating island](/iris/studio/settings/biomes#floatingchildbiomes-carveStyle) |
 | `carveThreshold`{#key-carveThreshold} | [Floating island](/iris/studio/settings/biomes#floatingchildbiomes-carveThreshold) |
 | `carving`{#key-carving} | [Dimensions](/iris/studio/settings/dimensions#carving), [Floating island](/iris/studio/settings/biomes#floatingchildbiomes-carving) |
@@ -151,10 +153,8 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `carvingSupport`{#key-carvingSupport} | [Object placement](/iris/studio/settings/object-placement#objectplacement-carvingSupport) |
 | `cascades`{#key-cascades} | [River size](/iris/studio/settings/water#hydrologytier-cascades) |
 | `category`{#key-category} | [Biome of your own](/iris/studio/settings/biomes#biomecustom-category) |
-| `caveAnchorAttempts`{#key-caveAnchorAttempts} | [Structure placement](/iris/studio/settings/structure-placement#structureplacement-caveAnchorAttempts) |
 | `caveAnchorMode`{#key-caveAnchorMode} | [Object placement](/iris/studio/settings/object-placement#objectplacement-caveAnchorMode) |
-| `caveAnchorScanStep`{#key-caveAnchorScanStep} | [Structure placement](/iris/studio/settings/structure-placement#structureplacement-caveAnchorScanStep) |
-| `caveBiomes`{#key-caveBiomes} | [Regions](/iris/studio/settings/regions#caveBiomes), [Structure placement](/iris/studio/settings/structure-placement#structureplacement-caveBiomes) |
+| `caveBiomes`{#key-caveBiomes} | [Regions](/iris/studio/settings/regions#caveBiomes) |
 | `caveBiomeStyle`{#key-caveBiomeStyle} | [Dimensions](/iris/studio/settings/dimensions#caveBiomeStyle) |
 | `caveBiomeZoom`{#key-caveBiomeZoom} | [Regions](/iris/studio/settings/regions#caveBiomeZoom) |
 | `caveCeilingLayers`{#key-caveCeilingLayers} | [Biomes](/iris/studio/settings/biomes#caveCeilingLayers) |
@@ -162,7 +162,6 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `caveLavaHeight`{#key-caveLavaHeight} | [Dimensions](/iris/studio/settings/dimensions#caveLavaHeight) |
 | `caveMask`{#key-caveMask} | [Shaping the ground around water](/iris/studio/settings/water#hydrologydeformation-caveMask) |
 | `caveMinDepthBelowSurface`{#key-caveMinDepthBelowSurface} | [Biomes](/iris/studio/settings/biomes#caveMinDepthBelowSurface) |
-| `caveMinimumClearance`{#key-caveMinimumClearance} | [Structure placement](/iris/studio/settings/structure-placement#structureplacement-caveMinimumClearance) |
 | `caveMode`{#key-caveMode} | [Biomes](/iris/studio/settings/biomes#caveMode), [Dimensions](/iris/studio/settings/dimensions#caveMode), [Regions](/iris/studio/settings/regions#caveMode) |
 | `cavePools`{#key-cavePools} | [Water of an area](/iris/studio/settings/water-policy#hydrologypolicy-cavePools), [Water at the coast and below ground](/iris/studio/settings/water-underground#hydrologyunderground-cavePools) |
 | `caveProfile`{#key-caveProfile} | [Biomes](/iris/studio/settings/biomes#caveProfile), [Dimensions](/iris/studio/settings/dimensions#caveProfile), [Regions](/iris/studio/settings/regions#caveProfile) |
@@ -178,14 +177,12 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `cellFractureShuffle`{#key-cellFractureShuffle} | [Generators](/iris/studio/settings/generators#cellFractureShuffle) |
 | `cellFractureZoom`{#key-cellFractureZoom} | [Generators](/iris/studio/settings/generators#cellFractureZoom) |
 | `cellPercentSize`{#key-cellPercentSize} | [Generators](/iris/studio/settings/generators#cellPercentSize) |
-| `cellSize`{#key-cellSize} | [Structures](/iris/studio/settings/structures#cellSize) |
 | `cellularFrequency`{#key-cellularFrequency} | [Noise style](/iris/studio/settings/noise#generatorstyle-cellularFrequency) |
 | `cellularZoom`{#key-cellularZoom} | [Noise style](/iris/studio/settings/noise#generatorstyle-cellularZoom) |
 | `center`{#key-center} | [Compound](/iris/studio/settings/structure-layouts#compoundlayout-center), [Site](/iris/studio/settings/structure-layouts#sitelayout-center), [Town](/iris/studio/settings/structure-layouts#townlayout-center), [World border](/iris/studio/settings/dimensions#worldboundary-center) |
 | `chambers`{#key-chambers} | [Dungeon](/iris/studio/settings/structure-layouts#dungeonlayout-chambers) |
-| `chance`{#key-chance} | [Pillars](/iris/studio/settings/caves#cavepillars-chance), [Decorator](/iris/studio/settings/surface#decorator-chance), [Crevasses](/iris/studio/settings/water-policy#crevasses-chance), [Sinking rivers](/iris/studio/settings/water-underground#sinkingrivers-chance), [Windows](/iris/studio/settings/procedural-buildings#buildingwindows-chance), [Furniture](/iris/studio/settings/procedural-buildings#roomfurniture-chance), [Swap within a material](/iris/studio/settings/procedural-parts#materialrule-chance), [Branches](/iris/studio/settings/procedural-parts#partbranches-chance), [Decoration](/iris/studio/settings/procedural-parts#proceduraldecoration-chance), [Part](/iris/studio/settings/procedural-parts#proceduralpart-chance), [Piece in a pool](/iris/studio/settings/jigsaw-pools#jigsawpieceentry-chance), [Object placement](/iris/studio/settings/object-placement#objectplacement-chance), [Swapped blocks](/iris/studio/settings/object-placement#objectreplace-chance), [Changed value](/iris/studio/settings/loot#attributemodifier-chance), [Effect](/iris/studio/settings/effects#effect-chance), [Enchantment](/iris/studio/settings/loot#enchantment-chance) |
+| `chance`{#key-chance} | [Pillars](/iris/studio/settings/caves#cavepillars-chance), [Decorator](/iris/studio/settings/surface#decorator-chance), [Crevasses](/iris/studio/settings/water-policy#crevasses-chance), [Sinking rivers](/iris/studio/settings/water-underground#sinkingrivers-chance), [Windows](/iris/studio/settings/procedural-buildings#buildingwindows-chance), [Furniture](/iris/studio/settings/procedural-buildings#roomfurniture-chance), [Swap within a material](/iris/studio/settings/procedural-parts#materialrule-chance), [Branches](/iris/studio/settings/procedural-parts#partbranches-chance), [Decoration](/iris/studio/settings/procedural-parts#proceduraldecoration-chance), [Part](/iris/studio/settings/procedural-parts#proceduralpart-chance), [Object placement](/iris/studio/settings/object-placement#objectplacement-chance), [Swapped blocks](/iris/studio/settings/object-placement#objectreplace-chance), [Changed value](/iris/studio/settings/loot#attributemodifier-chance), [Effect](/iris/studio/settings/effects#effect-chance), [Enchantment](/iris/studio/settings/loot#enchantment-chance) |
 | `chanceStyle`{#key-chanceStyle} | [Scattered ore](/iris/studio/settings/surface#oregenerator-chanceStyle), [Object placement](/iris/studio/settings/object-placement#objectplacement-chanceStyle) |
-| `channel`{#key-channel} | [Connector](/iris/studio/settings/jigsaw-pieces#jigsawconnector-channel) |
 | `channels`{#key-channels} | [Delta](/iris/studio/settings/water#hydrologydelta-channels) |
 | `channelSpacing`{#key-channelSpacing} | [Ponds that are dug](/iris/studio/settings/water#pondseeded-channelSpacing) |
 | `chestplate`{#key-chestplate} | [Entities](/iris/studio/settings/entities#chestplate) |
@@ -209,7 +206,6 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `cloister`{#key-cloister} | [Compound](/iris/studio/settings/structure-layouts#compoundlayout-cloister) |
 | `cloudHeight`{#key-cloudHeight} | [Rules of the dimension](/iris/studio/settings/dimensions#dimensiontypeoptions-cloudHeight) |
 | `cluster`{#key-cluster} | [Part](/iris/studio/settings/procedural-parts#proceduralpart-cluster) |
-| `collidable`{#key-collidable} | [Jigsaw pieces](/iris/studio/settings/jigsaw-pieces#collidable) |
 | `colony`{#key-colony} | [Part](/iris/studio/settings/procedural-parts#proceduralpart-colony) |
 | `color`{#key-color} | [Biomes](/iris/studio/settings/biomes#color), [Regions](/iris/studio/settings/regions#color), [Floating island](/iris/studio/settings/biomes#floatingchildbiomes-color) |
 | `colors`{#key-colors} | [Image maps](/iris/studio/settings/image-maps#colors) |
@@ -223,10 +219,8 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `commandRandomAltZ`{#key-commandRandomAltZ} | [Commands at a player](/iris/studio/settings/effects#commandregistry-commandRandomAltZ) |
 | `commandRegistry`{#key-commandRegistry} | [Effect](/iris/studio/settings/effects#effect-commandRegistry) |
 | `commands`{#key-commands} | [Command](/iris/studio/settings/effects#command-commands) |
-| `compatibility`{#key-compatibility} | [Structures](/iris/studio/settings/structures#compatibility) |
 | `composite`{#key-composite} | [Generators](/iris/studio/settings/generators#composite) |
 | `compound`{#key-compound} | [Layout](/iris/studio/settings/structure-layouts#structurelayout-compound) |
-| `connectors`{#key-connectors} | [Jigsaw pieces](/iris/studio/settings/jigsaw-pieces#connectors) |
 | `contents`{#key-contents} | [Dungeon](/iris/studio/settings/structure-layouts#dungeonlayout-contents) |
 | `continentalStyle`{#key-continentalStyle} | [Dimensions](/iris/studio/settings/dimensions#continentalStyle) |
 | `continentZoom`{#key-continentZoom} | [Dimensions](/iris/studio/settings/dimensions#continentZoom) |
@@ -236,8 +230,8 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `coordinateScale`{#key-coordinateScale} | [Rules of the dimension](/iris/studio/settings/dimensions#dimensiontypeoptions-coordinateScale) |
 | `coping`{#key-coping} | [Wall](/iris/studio/settings/procedural-buildings#partwall-coping) |
 | `corridors`{#key-corridors} | [Dungeon](/iris/studio/settings/structure-layouts#dungeonlayout-corridors) |
-| `count`{#key-count} | [Furniture](/iris/studio/settings/procedural-buildings#roomfurniture-count), [Openings in a wall](/iris/studio/settings/procedural-buildings#wallgaps-count), [Branches](/iris/studio/settings/procedural-parts#partbranches-count), [Cluster](/iris/studio/settings/procedural-parts#partcluster-count), [Compound](/iris/studio/settings/structure-layouts#compoundlayout-count), [Inner wall](/iris/studio/settings/structure-layouts#compoundward-count), [Contents of a dungeon](/iris/studio/settings/structure-layouts#dungeoncontent-count), [Dungeon](/iris/studio/settings/structure-layouts#dungeonlayout-count), [Site](/iris/studio/settings/structure-layouts#sitelayout-count), [Town](/iris/studio/settings/structure-layouts#townlayout-count) |
-| `cover`{#key-cover} | [Dungeon](/iris/studio/settings/structure-layouts#dungeonlayout-cover) |
+| `count`{#key-count} | [Furniture](/iris/studio/settings/procedural-buildings#roomfurniture-count), [Openings in a wall](/iris/studio/settings/procedural-buildings#wallgaps-count), [Branches](/iris/studio/settings/procedural-parts#partbranches-count), [Cluster](/iris/studio/settings/procedural-parts#partcluster-count), [Assembly](/iris/studio/settings/structure-layouts#assemblylayout-count), [Compound](/iris/studio/settings/structure-layouts#compoundlayout-count), [Inner wall](/iris/studio/settings/structure-layouts#compoundward-count), [Contents of a dungeon](/iris/studio/settings/structure-layouts#dungeoncontent-count), [Dungeon](/iris/studio/settings/structure-layouts#dungeonlayout-count), [Site](/iris/studio/settings/structure-layouts#sitelayout-count), [Town](/iris/studio/settings/structure-layouts#townlayout-count) |
+| `cover`{#key-cover} | [Assembly](/iris/studio/settings/structure-layouts#assemblylayout-cover), [Dungeon](/iris/studio/settings/structure-layouts#dungeonlayout-cover) |
 | `coverage`{#key-coverage} | [Cavern](/iris/studio/settings/caves#cavecavern-coverage), [Tunnel](/iris/studio/settings/caves#cavetunnel-coverage) |
 | `coverCuts`{#key-coverCuts} | [River size](/iris/studio/settings/water#hydrologytier-coverCuts) |
 | `crackDepth`{#key-crackDepth} | [3D terrain](/iris/studio/settings/biomes#terrain3d-crackDepth) |
@@ -271,8 +265,6 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `damageBuffer`{#key-damageBuffer} | [World border](/iris/studio/settings/dimensions#worldboundary-damageBuffer) |
 | `dams`{#key-dams} | [Ponds](/iris/studio/settings/water#hydrologyponds-dams) |
 | `data`{#key-data} | [Blocks](/iris/studio/settings/blocks#data) |
-| `datapackImports`{#key-datapackImports} | [Dimensions](/iris/studio/settings/dimensions#datapackImports) |
-| `datapackOverrides`{#key-datapackOverrides} | [Structures of Minecraft](/iris/studio/settings/structure-placement#importedstructurecontrol-datapackOverrides) |
 | `days`{#key-days} | [Stretch of time](/iris/studio/settings/values#duration-days) |
 | `debug`{#key-debug} | [Blocks](/iris/studio/settings/blocks#debug) |
 | `debugChunkCrossSections`{#key-debugChunkCrossSections} | [Dimensions](/iris/studio/settings/dimensions#debugChunkCrossSections) |
@@ -294,12 +286,12 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `densityThreshold`{#key-densityThreshold} | [Noise cave](/iris/studio/settings/caves#caveprofile-densityThreshold) |
 | `deposits`{#key-deposits} | [Biomes](/iris/studio/settings/biomes#deposits), [Dimensions](/iris/studio/settings/dimensions#deposits), [Regions](/iris/studio/settings/regions#deposits) |
 | `depositVariants`{#key-depositVariants} | [Biomes](/iris/studio/settings/biomes#depositVariants), [Dimensions](/iris/studio/settings/dimensions#depositVariants), [Regions](/iris/studio/settings/regions#depositVariants) |
-| `depth`{#key-depth} | [Caves](/iris/studio/settings/caves#depth), [Square of saplings](/iris/studio/settings/object-placement#treesize-depth), [Bottom of a crevasse](/iris/studio/settings/water-policy#crevassebottom-depth), [Crevasses](/iris/studio/settings/water-policy#crevasses-depth), [Ponds that are dug](/iris/studio/settings/water#pondseeded-depth), [Sea inlets](/iris/studio/settings/water-underground#seainlets-depth), [Box](/iris/studio/settings/procedural-buildings#partbox-depth), [Building](/iris/studio/settings/procedural-buildings#partbuilding-depth), [Roof](/iris/studio/settings/procedural-buildings#partroof-depth), [Blob](/iris/studio/settings/procedural-parts#partblob-depth), [Branches](/iris/studio/settings/procedural-parts#partbranches-depth), [Cell of a flat structure](/iris/studio/settings/structures#jigsawworkcell-depth), [Basin of a dungeon](/iris/studio/settings/structure-layouts#dungeonbasin-depth), [Dungeon](/iris/studio/settings/structure-layouts#dungeonlayout-depth), [Field](/iris/studio/settings/structure-layouts#townfield-depth), [Moat](/iris/studio/settings/structure-layouts#wallmoat-depth) |
+| `depth`{#key-depth} | [Caves](/iris/studio/settings/caves#depth), [Square of saplings](/iris/studio/settings/object-placement#treesize-depth), [Bottom of a crevasse](/iris/studio/settings/water-policy#crevassebottom-depth), [Crevasses](/iris/studio/settings/water-policy#crevasses-depth), [Ponds that are dug](/iris/studio/settings/water#pondseeded-depth), [Sea inlets](/iris/studio/settings/water-underground#seainlets-depth), [Box](/iris/studio/settings/procedural-buildings#partbox-depth), [Building](/iris/studio/settings/procedural-buildings#partbuilding-depth), [Roof](/iris/studio/settings/procedural-buildings#partroof-depth), [Blob](/iris/studio/settings/procedural-parts#partblob-depth), [Branches](/iris/studio/settings/procedural-parts#partbranches-depth), [Assembly](/iris/studio/settings/structure-layouts#assemblylayout-depth), [Basin of a dungeon](/iris/studio/settings/structure-layouts#dungeonbasin-depth), [Dungeon](/iris/studio/settings/structure-layouts#dungeonlayout-depth), [Field](/iris/studio/settings/structure-layouts#townfield-depth), [Moat](/iris/studio/settings/structure-layouts#wallmoat-depth) |
 | `depthRatio`{#key-depthRatio} | [River size](/iris/studio/settings/water#hydrologytier-depthRatio) |
 | `derivative`{#key-derivative} | [Biomes](/iris/studio/settings/biomes#derivative) |
 | `detailDensityStyle`{#key-detailDensityStyle} | [Noise cave](/iris/studio/settings/caves#caveprofile-detailDensityStyle) |
 | `detailWeight`{#key-detailWeight} | [Noise cave](/iris/studio/settings/caves#caveprofile-detailWeight) |
-| `dimensionAngleDeg`{#key-dimensionAngleDeg} | [Dimensions](/iris/studio/settings/dimensions#dimensionAngleDeg) |
+| `dig`{#key-dig} | [Assembly](/iris/studio/settings/structure-layouts#assemblylayout-dig) |
 | `dimensionHeight`{#key-dimensionHeight} | [Dimensions](/iris/studio/settings/dimensions#dimensionHeight) |
 | `dimensionOptions`{#key-dimensionOptions} | [Dimensions](/iris/studio/settings/dimensions#dimensionOptions) |
 | `dimensionPaddingBottom`{#key-dimensionPaddingBottom} | [Changes to a structure of Minecraft](/iris/studio/settings/structure-placement#jigsawconfiguration-dimensionPaddingBottom) |
@@ -307,16 +299,15 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `dimensions`{#key-dimensions} | [Stacked dimensions](/iris/studio/settings/dimensions#dimensionstack-dimensions) |
 | `dimensionStack`{#key-dimensionStack} | [Dimensions](/iris/studio/settings/dimensions#dimensionStack) |
 | `dip`{#key-dip} | [Rock from noise](/iris/studio/settings/procedural-parts#partfield-dip) |
-| `direction`{#key-direction} | [Connector](/iris/studio/settings/jigsaw-pieces#jigsawconnector-direction) |
 | `disabled`{#key-disabled} | [Features to leave out of a biome](/iris/studio/settings/structure-placement#importedfeaturebiomerule-disabled), [Features of Minecraft](/iris/studio/settings/structure-placement#importedfeaturecontrol-disabled), [Structures of Minecraft](/iris/studio/settings/structure-placement#importedstructurecontrol-disabled) |
 | `disabledComponents`{#key-disabledComponents} | [Dimensions](/iris/studio/settings/dimensions#disabledComponents) |
 | `disabledExact`{#key-disabledExact} | [Features to leave out of a biome](/iris/studio/settings/structure-placement#importedfeaturebiomerule-disabledExact), [Features of Minecraft](/iris/studio/settings/structure-placement#importedfeaturecontrol-disabledExact), [Structures of Minecraft](/iris/studio/settings/structure-placement#importedstructurecontrol-disabledExact) |
 | `disabledSteps`{#key-disabledSteps} | [Features of Minecraft](/iris/studio/settings/structure-placement#importedfeaturecontrol-disabledSteps) |
 | `discardChanceOnAirExposure`{#key-discardChanceOnAirExposure} | [Deposit](/iris/studio/settings/surface#depositgenerator-discardChanceOnAirExposure) |
-| `displayName`{#key-displayName} | [Jigsaw pieces](/iris/studio/settings/jigsaw-pieces#displayName), [Cell of a flat structure](/iris/studio/settings/structures#jigsawworkcell-displayName), [Item](/iris/studio/settings/loot#loot-entry-displayName) |
+| `displayName`{#key-displayName} | [Item](/iris/studio/settings/loot#loot-entry-displayName) |
 | `distribution`{#key-distribution} | [Structure placement](/iris/studio/settings/structure-placement#structureplacement-distribution) |
 | `door`{#key-door} | [Cut blocks of a material](/iris/studio/settings/procedural-buildings#materialforms-door) |
-| `doors`{#key-doors} | [Building](/iris/studio/settings/procedural-buildings#partbuilding-doors), [Corridors](/iris/studio/settings/structure-layouts#dungeoncorridor-doors) |
+| `doors`{#key-doors} | [Doors](/iris/studio/settings/doors#doors), [Building](/iris/studio/settings/procedural-buildings#partbuilding-doors), [Corridors](/iris/studio/settings/structure-layouts#dungeoncorridor-doors) |
 | `dormers`{#key-dormers} | [Building](/iris/studio/settings/procedural-buildings#partbuilding-dormers) |
 | `downfallType`{#key-downfallType} | [Biome of your own](/iris/studio/settings/biomes#biomecustom-downfallType) |
 | `drainage`{#key-drainage} | [Water of the dimension](/iris/studio/settings/water#hydrology-drainage) |
@@ -341,9 +332,8 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `edgeTaperWidth`{#key-edgeTaperWidth} | [Floating island](/iris/studio/settings/biomes#floatingchildbiomes-edgeTaperWidth) |
 | `edit`{#key-edit} | [Structures](/iris/studio/settings/structures#edit), [Object placement](/iris/studio/settings/object-placement#objectplacement-edit), [Object at a fixed place](/iris/studio/settings/object-placement#staticobject-edit) |
 | `effects`{#key-effects} | [Biomes](/iris/studio/settings/biomes#effects), [Regions](/iris/studio/settings/regions#effects) |
-| `empty`{#key-empty} | [Piece in a pool](/iris/studio/settings/jigsaw-pools#jigsawpieceentry-empty) |
 | `emptyAbove`{#key-emptyAbove} | [Markers](/iris/studio/settings/markers#emptyAbove) |
-| `enabled`{#key-enabled} | [Noise cave](/iris/studio/settings/caves#caveprofile-enabled), [Trees from saplings](/iris/studio/settings/dimensions#treesettings-enabled), [Cave pools](/iris/studio/settings/water-underground#cavepools-enabled), [Cave springs](/iris/studio/settings/water-underground#cavesprings-enabled), [Sea caves](/iris/studio/settings/water-underground#grottos-enabled), [Water of the dimension](/iris/studio/settings/water#hydrology-enabled), [Gravel bars](/iris/studio/settings/water#hydrologybars-enabled), [Wet and dry zones](/iris/studio/settings/water#hydrologyclimate-enabled), [Broken waterfalls](/iris/studio/settings/water#hydrologyfalls-enabled), [Lakes](/iris/studio/settings/water#hydrologylakes-enabled), [Dry riverbed](/iris/studio/settings/water#hydrologyriverbed-enabled), [Rocks in the water](/iris/studio/settings/water#hydrologyrocks-enabled), [River valley](/iris/studio/settings/water#hydrologyvalley-enabled), [Dams](/iris/studio/settings/water#ponddams-enabled), [Ponds in hollows](/iris/studio/settings/water#pondnatural-enabled), [Ponds that are dug](/iris/studio/settings/water#pondseeded-enabled), [Sea inlets](/iris/studio/settings/water-underground#seainlets-enabled), [Sinking rivers](/iris/studio/settings/water-underground#sinkingrivers-enabled), [Noise layer](/iris/studio/settings/generators#noisegenerator-enabled), [Underground feature](/iris/studio/settings/subterrain#subterrainfeature-enabled), [Cave biome for a height](/iris/studio/settings/dimensions#dimensioncarvingentry-enabled), [3D terrain](/iris/studio/settings/biomes#terrain3d-enabled), [Cell of a flat structure](/iris/studio/settings/structures#jigsawworkcell-enabled), [Features of Minecraft](/iris/studio/settings/structure-placement#importedfeaturecontrol-enabled), [Turning around an axis](/iris/studio/settings/object-placement#axisrotationclamp-enabled), [Rotation](/iris/studio/settings/object-placement#objectrotation-enabled) |
+| `enabled`{#key-enabled} | [Noise cave](/iris/studio/settings/caves#caveprofile-enabled), [Trees from saplings](/iris/studio/settings/dimensions#treesettings-enabled), [Cave pools](/iris/studio/settings/water-underground#cavepools-enabled), [Cave springs](/iris/studio/settings/water-underground#cavesprings-enabled), [Sea caves](/iris/studio/settings/water-underground#grottos-enabled), [Water of the dimension](/iris/studio/settings/water#hydrology-enabled), [Gravel bars](/iris/studio/settings/water#hydrologybars-enabled), [Wet and dry zones](/iris/studio/settings/water#hydrologyclimate-enabled), [Broken waterfalls](/iris/studio/settings/water#hydrologyfalls-enabled), [Lakes](/iris/studio/settings/water#hydrologylakes-enabled), [Dry riverbed](/iris/studio/settings/water#hydrologyriverbed-enabled), [Rocks in the water](/iris/studio/settings/water#hydrologyrocks-enabled), [River valley](/iris/studio/settings/water#hydrologyvalley-enabled), [Dams](/iris/studio/settings/water#ponddams-enabled), [Ponds in hollows](/iris/studio/settings/water#pondnatural-enabled), [Ponds that are dug](/iris/studio/settings/water#pondseeded-enabled), [Sea inlets](/iris/studio/settings/water-underground#seainlets-enabled), [Sinking rivers](/iris/studio/settings/water-underground#sinkingrivers-enabled), [Noise layer](/iris/studio/settings/generators#noisegenerator-enabled), [Underground feature](/iris/studio/settings/subterrain#subterrainfeature-enabled), [Cave biome for a height](/iris/studio/settings/dimensions#dimensioncarvingentry-enabled), [3D terrain](/iris/studio/settings/biomes#terrain3d-enabled), [Features of Minecraft](/iris/studio/settings/structure-placement#importedfeaturecontrol-enabled), [Turning around an axis](/iris/studio/settings/object-placement#axisrotationclamp-enabled), [Rotation](/iris/studio/settings/object-placement#objectrotation-enabled) |
 | `encasePalette`{#key-encasePalette} | [Ground around a structure](/iris/studio/settings/structure-placement#structureterrain-encasePalette) |
 | `enchantment`{#key-enchantment} | [Enchantment](/iris/studio/settings/loot#enchantment-enchantment) |
 | `enchantments`{#key-enchantments} | [Item](/iris/studio/settings/loot#loot-entry-enchantments) |
@@ -380,7 +370,6 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `facets`{#key-facets} | [Rock from noise](/iris/studio/settings/procedural-parts#partfield-facets) |
 | `facing`{#key-facing} | [Cluster](/iris/studio/settings/procedural-parts#partcluster-facing), [Colony](/iris/studio/settings/procedural-parts#partcolony-facing), [Rock from noise](/iris/studio/settings/procedural-parts#partfield-facing), [Object as a part](/iris/studio/settings/procedural-parts#partobject-facing), [Stem](/iris/studio/settings/procedural-parts#partstem-facing), [Site](/iris/studio/settings/structure-layouts#sitelayout-facing) |
 | `fade`{#key-fade} | [Caves](/iris/studio/settings/caves#fade) |
-| `fallback`{#key-fallback} | [Jigsaw pools](/iris/studio/settings/jigsaw-pools#fallback) |
 | `fallbackTarget`{#key-fallbackTarget} | [Image maps](/iris/studio/settings/image-maps#fallbackTarget) |
 | `fallbackValue`{#key-fallbackValue} | [Image maps](/iris/studio/settings/image-maps#fallbackValue) |
 | `fallHeight`{#key-fallHeight} | [Sinking rivers](/iris/studio/settings/water-underground#sinkingrivers-fallHeight) |
@@ -397,7 +386,6 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `filled`{#key-filled} | [Openings in a wall](/iris/studio/settings/procedural-buildings#wallgaps-filled) |
 | `fillEpsilon`{#key-fillEpsilon} | [Where rain runs](/iris/studio/settings/water#hydrologydrainage-fillEpsilon) |
 | `filter`{#key-filter} | [Loot in an object](/iris/studio/settings/object-placement#objectloot-filter), [Loot of Minecraft in an object](/iris/studio/settings/object-placement#objectvanillaloot-filter) |
-| `finalState`{#key-finalState} | [Connector](/iris/studio/settings/jigsaw-pieces#jigsawconnector-finalState) |
 | `find`{#key-find} | [Biomes to swap](/iris/studio/settings/mods#modbiomereplacer-find), [Noise styles to swap](/iris/studio/settings/mods#modnoisestylereplacer-find), [Objects to swap](/iris/studio/settings/mods#modobjectreplacer-find), [Regions to swap](/iris/studio/settings/mods#modregionreplacer-find), [Swapped blocks](/iris/studio/settings/object-placement#objectreplace-find) |
 | `finial`{#key-finial} | [Roof](/iris/studio/settings/procedural-buildings#partroof-finial) |
 | `fireproof`{#key-fireproof} | [Entities](/iris/studio/settings/entities#fireproof) |
@@ -492,7 +480,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `headRelief`{#key-headRelief} | [Where rain runs](/iris/studio/settings/water#hydrologydrainage-headRelief) |
 | `headroom`{#key-headroom} | [Decorator](/iris/studio/settings/surface#decorator-headroom), [Sea caves](/iris/studio/settings/water-underground#grottos-headroom), [Sinking rivers](/iris/studio/settings/water-underground#sinkingrivers-headroom), [Object placement](/iris/studio/settings/object-placement#objectplacement-headroom) |
 | `hearth`{#key-hearth} | [Room](/iris/studio/settings/procedural-buildings#buildingroom-hearth) |
-| `height`{#key-height} | [Cavern](/iris/studio/settings/caves#cavecavern-height), [Tunnel](/iris/studio/settings/caves#cavetunnel-height), [Windows](/iris/studio/settings/procedural-buildings#buildingwindows-height), [Layer of a drawing](/iris/studio/settings/procedural-buildings#drawinglayer-height), [Box](/iris/studio/settings/procedural-buildings#partbox-height), [Steps](/iris/studio/settings/procedural-buildings#partsteps-height), [Wall](/iris/studio/settings/procedural-buildings#partwall-height), [Openings in a wall](/iris/studio/settings/procedural-buildings#wallgaps-height), [Swap within a material](/iris/studio/settings/procedural-parts#materialrule-height), [Blob](/iris/studio/settings/procedural-parts#partblob-height), [Colony](/iris/studio/settings/procedural-parts#partcolony-height), [Rock from noise](/iris/studio/settings/procedural-parts#partfield-height), [Underground feature](/iris/studio/settings/subterrain#subterrainfeature-height), [Cell of a flat structure](/iris/studio/settings/structures#jigsawworkcell-height), [Corridors](/iris/studio/settings/structure-layouts#dungeoncorridor-height), [Room of a dungeon](/iris/studio/settings/structure-layouts#dungeonroom-height), [Fence](/iris/studio/settings/structure-layouts#layoutfence-height), [Defensive wall](/iris/studio/settings/structure-layouts#layoutwall-height) |
+| `height`{#key-height} | [Cavern](/iris/studio/settings/caves#cavecavern-height), [Tunnel](/iris/studio/settings/caves#cavetunnel-height), [Windows](/iris/studio/settings/procedural-buildings#buildingwindows-height), [Layer of a drawing](/iris/studio/settings/procedural-buildings#drawinglayer-height), [Box](/iris/studio/settings/procedural-buildings#partbox-height), [Steps](/iris/studio/settings/procedural-buildings#partsteps-height), [Wall](/iris/studio/settings/procedural-buildings#partwall-height), [Openings in a wall](/iris/studio/settings/procedural-buildings#wallgaps-height), [Swap within a material](/iris/studio/settings/procedural-parts#materialrule-height), [Blob](/iris/studio/settings/procedural-parts#partblob-height), [Colony](/iris/studio/settings/procedural-parts#partcolony-height), [Rock from noise](/iris/studio/settings/procedural-parts#partfield-height), [Underground feature](/iris/studio/settings/subterrain#subterrainfeature-height), [Corridors](/iris/studio/settings/structure-layouts#dungeoncorridor-height), [Room of a dungeon](/iris/studio/settings/structure-layouts#dungeonroom-height), [Fence](/iris/studio/settings/structure-layouts#layoutfence-height), [Defensive wall](/iris/studio/settings/structure-layouts#layoutwall-height), [Door of an object](/iris/studio/settings/structure-layouts#objectdoor-height) |
 | `heightDistribution`{#key-heightDistribution} | [Deposit](/iris/studio/settings/surface#depositgenerator-heightDistribution) |
 | `heightmap`{#key-heightmap} | [Object placement](/iris/studio/settings/object-placement#objectplacement-heightmap) |
 | `heightVariance`{#key-heightVariance} | [Decorator](/iris/studio/settings/surface#decorator-heightVariance) |
@@ -547,7 +535,6 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `jigsaw`{#key-jigsaw} | [Structure of Minecraft at a place of yours](/iris/studio/settings/structure-placement#nativestructure-jigsaw) |
 | `jitter`{#key-jitter} | [Blob](/iris/studio/settings/procedural-parts#partblob-jitter), [Stem](/iris/studio/settings/procedural-parts#partstem-jitter) |
 | `joined`{#key-joined} | [Procedural objects](/iris/studio/settings/procedural#joined), [Part](/iris/studio/settings/procedural-parts#proceduralpart-joined) |
-| `joint`{#key-joint} | [Connector](/iris/studio/settings/jigsaw-pieces#jigsawconnector-joint) |
 
 ## K {#letter-k}
 
@@ -555,8 +542,8 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 |---|---|
 | `keep`{#key-keep} | [Ponds in hollows](/iris/studio/settings/water#pondnatural-keep), [Wear](/iris/studio/settings/procedural-parts#proceduralwear-keep) |
 | `keepEntity`{#key-keepEntity} | [Entities](/iris/studio/settings/entities#keepEntity) |
-| `key`{#key-key} | [Use of an image map](/iris/studio/settings/image-maps#imagemapbinding-key), [Theme of a structure](/iris/studio/settings/structures#jigsawthemeset-key) |
-| `kind`{#key-kind} | [Defensive wall](/iris/studio/settings/structure-layouts#layoutwall-kind) |
+| `key`{#key-key} | [Use of an image map](/iris/studio/settings/image-maps#imagemapbinding-key) |
+| `kind`{#key-kind} | [Defensive wall](/iris/studio/settings/structure-layouts#layoutwall-kind), [Door of an object](/iris/studio/settings/structure-layouts#objectdoor-kind) |
 
 ## L {#letter-l}
 
@@ -615,7 +602,6 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `main`{#key-main} | [Compound](/iris/studio/settings/structure-layouts#compoundlayout-main) |
 | `mainHand`{#key-mainHand} | [Entities](/iris/studio/settings/entities#mainHand) |
 | `mainPlace`{#key-mainPlace} | [Compound](/iris/studio/settings/structure-layouts#compoundlayout-mainPlace) |
-| `mandatoryFallback`{#key-mandatoryFallback} | [Jigsaw pools](/iris/studio/settings/jigsaw-pools#mandatoryFallback) |
 | `map`{#key-map} | [Use of an image map](/iris/studio/settings/image-maps#imagemapbinding-map), [Mask](/iris/studio/settings/image-maps#imagemapmask-map) |
 | `mark`{#key-mark} | [Markers in an object](/iris/studio/settings/object-placement#objectmarker-mark) |
 | `marker`{#key-marker} | [Decoration](/iris/studio/settings/procedural-parts#proceduraldecoration-marker), [Block with contents](/iris/studio/settings/procedural-parts#proceduralfixture-marker), [Markers in an object](/iris/studio/settings/object-placement#objectmarker-marker) |
@@ -629,7 +615,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `maxArea`{#key-maxArea} | [Cave pools of an area](/iris/studio/settings/water-policy#cavepoolpolicy-maxArea), [Cave pools](/iris/studio/settings/water-underground#cavepools-maxArea), [Lakes](/iris/studio/settings/water#hydrologylakes-maxArea), [Ponds in hollows](/iris/studio/settings/water#pondnatural-maxArea) |
 | `maxCount`{#key-maxCount} | [Mobs of Minecraft](/iris/studio/settings/biomes#biomecustomspawn-maxCount) |
 | `maxCut`{#key-maxCut} | [Site](/iris/studio/settings/structure-layouts#sitelayout-maxCut) |
-| `maxDepth`{#key-maxDepth} | [Structures](/iris/studio/settings/structures#maxDepth), [Cave pools of an area](/iris/studio/settings/water-policy#cavepoolpolicy-maxDepth), [Cave pools](/iris/studio/settings/water-underground#cavepools-maxDepth), [Shore of a pond](/iris/studio/settings/water#pondshore-maxDepth), [Check of the ground](/iris/studio/settings/image-maps#landmark-probe-maxDepth), [Changes to a structure of Minecraft](/iris/studio/settings/structure-placement#jigsawconfiguration-maxDepth), [Foundation](/iris/studio/settings/structure-placement#structurestiltsettings-maxDepth) |
+| `maxDepth`{#key-maxDepth} | [Cave pools of an area](/iris/studio/settings/water-policy#cavepoolpolicy-maxDepth), [Cave pools](/iris/studio/settings/water-underground#cavepools-maxDepth), [Shore of a pond](/iris/studio/settings/water#pondshore-maxDepth), [Check of the ground](/iris/studio/settings/image-maps#landmark-probe-maxDepth), [Changes to a structure of Minecraft](/iris/studio/settings/structure-placement#jigsawconfiguration-maxDepth), [Foundation](/iris/studio/settings/structure-placement#structurestiltsettings-maxDepth) |
 | `maxDistanceHorizontal`{#key-maxDistanceHorizontal} | [Changes to a structure of Minecraft](/iris/studio/settings/structure-placement#jigsawconfiguration-maxDistanceHorizontal) |
 | `maxDistanceVertical`{#key-maxDistanceVertical} | [Changes to a structure of Minecraft](/iris/studio/settings/structure-placement#jigsawconfiguration-maxDistanceVertical) |
 | `maxDurability`{#key-maxDurability} | [Item](/iris/studio/settings/loot#loot-entry-maxDurability) |
@@ -638,10 +624,8 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `maxHeight`{#key-maxHeight} | [Layer of the ground](/iris/studio/settings/biomes#biomepalettelayer-maxHeight), [Pillar form](/iris/studio/settings/caves#cavepillarform-maxHeight), [Deposit](/iris/studio/settings/surface#depositgenerator-maxHeight), [Swapped ores](/iris/studio/settings/surface#depositvariant-maxHeight), [Structure placement](/iris/studio/settings/structure-placement#structureplacement-maxHeight) |
 | `maxHeightAboveSurface`{#key-maxHeightAboveSurface} | [Floating island](/iris/studio/settings/biomes#floatingchildbiomes-maxHeightAboveSurface) |
 | `maximumBankHeight`{#key-maximumBankHeight} | [Sea inlets](/iris/studio/settings/water-underground#seainlets-maximumBankHeight) |
-| `maximumDepth`{#key-maximumDepth} | [Rules of a piece](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-maximumDepth) |
 | `maximumHeight`{#key-maximumHeight} | [Image maps](/iris/studio/settings/image-maps#maximumHeight), [Heights of an object](/iris/studio/settings/object-placement#objectlimit-maximumHeight) |
 | `maximumMarkers`{#key-maximumMarkers} | [Markers in an object](/iris/studio/settings/object-placement#objectmarker-maximumMarkers) |
-| `maximumPlacements`{#key-maximumPlacements} | [Rules of a piece](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-maximumPlacements) |
 | `maximumRate`{#key-maximumRate} | [Spawners](/iris/studio/settings/spawners#maximumRate) |
 | `maximumRatePerChunk`{#key-maximumRatePerChunk} | [Spawners](/iris/studio/settings/spawners#maximumRatePerChunk) |
 | `maximumScale`{#key-maximumScale} | [Size of an object](/iris/studio/settings/object-placement#objectscale-maximumScale) |
@@ -682,9 +666,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `minHeadKeep`{#key-minHeadKeep} | [Where rain runs](/iris/studio/settings/water#hydrologydrainage-minHeadKeep) |
 | `minHeight`{#key-minHeight} | [Layer of the ground](/iris/studio/settings/biomes#biomepalettelayer-minHeight), [Pillar form](/iris/studio/settings/caves#cavepillarform-minHeight), [Deposit](/iris/studio/settings/surface#depositgenerator-minHeight), [Swapped ores](/iris/studio/settings/surface#depositvariant-minHeight), [Structure placement](/iris/studio/settings/structure-placement#structureplacement-minHeight) |
 | `minHeightAboveSurface`{#key-minHeightAboveSurface} | [Floating island](/iris/studio/settings/biomes#floatingchildbiomes-minHeightAboveSurface) |
-| `minimumDepth`{#key-minimumDepth} | [Rules of a piece](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-minimumDepth) |
 | `minimumHeight`{#key-minimumHeight} | [Image maps](/iris/studio/settings/image-maps#minimumHeight), [Heights of an object](/iris/studio/settings/object-placement#objectlimit-minimumHeight) |
-| `minimumPlacements`{#key-minimumPlacements} | [Rules of a piece](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-minimumPlacements) |
 | `minimumScale`{#key-minimumScale} | [Size of an object](/iris/studio/settings/object-placement#objectscale-minimumScale) |
 | `minimumSlope`{#key-minimumSlope} | [Slope](/iris/studio/settings/surface#slopeclip-minimumSlope), [3D terrain](/iris/studio/settings/biomes#terrain3d-minimumSlope) |
 | `minLength`{#key-minLength} | [Source of a river](/iris/studio/settings/water#hydrologysource-minLength) |
@@ -702,7 +684,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `mirrorZ`{#key-mirrorZ} | [Image maps](/iris/studio/settings/image-maps#mirrorZ) |
 | `mixedWindows`{#key-mixedWindows} | [Building](/iris/studio/settings/procedural-buildings#partbuilding-mixedWindows) |
 | `moat`{#key-moat} | [Defensive wall](/iris/studio/settings/structure-layouts#layoutwall-moat) |
-| `mode`{#key-mode} | [Dimensions](/iris/studio/settings/dimensions#dimensions-mode), [Structures](/iris/studio/settings/structures#structures-mode), [Trees from saplings](/iris/studio/settings/dimensions#treesettings-mode), [Part](/iris/studio/settings/procedural-parts#proceduralpart-mode), [Object placement](/iris/studio/settings/object-placement#objectplacement-mode), [Ground around a structure](/iris/studio/settings/structure-placement#structureterrain-mode), [Loot tables of an area](/iris/studio/settings/loot#lootreference-mode) |
+| `mode`{#key-mode} | [Dimensions](/iris/studio/settings/dimensions#dimensions-mode), [Trees from saplings](/iris/studio/settings/dimensions#treesettings-mode), [Part](/iris/studio/settings/procedural-parts#proceduralpart-mode), [Object placement](/iris/studio/settings/object-placement#objectplacement-mode), [Ground around a structure](/iris/studio/settings/structure-placement#structureterrain-mode), [Loot tables of an area](/iris/studio/settings/loot#lootreference-mode) |
 | `modules`{#key-modules} | [Noise cave](/iris/studio/settings/caves#caveprofile-modules) |
 | `monsterSpawnBlockLightLimit`{#key-monsterSpawnBlockLightLimit} | [Rules of the dimension](/iris/studio/settings/dimensions#dimensiontypeoptions-monsterSpawnBlockLightLimit) |
 | `most`{#key-most} | [Room](/iris/studio/settings/procedural-buildings#buildingroom-most) |
@@ -715,7 +697,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 
 | Setting | Where it is |
 |---|---|
-| `name`{#key-name} | [Biomes](/iris/studio/settings/biomes#biomes-name), [Dimensions](/iris/studio/settings/dimensions#dimensions-name), [Loot](/iris/studio/settings/loot#loot-name), [Mods](/iris/studio/settings/mods#mods-name), [Regions](/iris/studio/settings/regions#regions-name), [Fluid](/iris/studio/settings/water#fluidprofile-name), [River size](/iris/studio/settings/water#hydrologytier-name), [Function](/iris/studio/settings/expressions#expressionfunction-name), [Variable](/iris/studio/settings/expressions#expressionload-name), [Room](/iris/studio/settings/procedural-buildings#buildingroom-name), [Param](/iris/studio/settings/procedural-parts#proceduralparam-name), [Theme](/iris/studio/settings/procedural-parts#proceduraltheme-name), [Connector](/iris/studio/settings/jigsaw-pieces#jigsawconnector-name), [Loot in an object](/iris/studio/settings/object-placement#objectloot-name), [Loot of Minecraft in an object](/iris/studio/settings/object-placement#objectvanillaloot-name), [Changed value](/iris/studio/settings/loot#attributemodifier-name) |
+| `name`{#key-name} | [Biomes](/iris/studio/settings/biomes#biomes-name), [Dimensions](/iris/studio/settings/dimensions#dimensions-name), [Loot](/iris/studio/settings/loot#loot-name), [Mods](/iris/studio/settings/mods#mods-name), [Regions](/iris/studio/settings/regions#regions-name), [Fluid](/iris/studio/settings/water#fluidprofile-name), [River size](/iris/studio/settings/water#hydrologytier-name), [Function](/iris/studio/settings/expressions#expressionfunction-name), [Variable](/iris/studio/settings/expressions#expressionload-name), [Room](/iris/studio/settings/procedural-buildings#buildingroom-name), [Param](/iris/studio/settings/procedural-parts#proceduralparam-name), [Theme](/iris/studio/settings/procedural-parts#proceduraltheme-name), [Loot in an object](/iris/studio/settings/object-placement#objectloot-name), [Loot of Minecraft in an object](/iris/studio/settings/object-placement#objectvanillaloot-name), [Changed value](/iris/studio/settings/loot#attributemodifier-name) |
 | `nativeStructures`{#key-nativeStructures} | [Structure placement](/iris/studio/settings/structure-placement#structureplacement-nativeStructures) |
 | `nativeSuppression`{#key-nativeSuppression} | [Structure placement](/iris/studio/settings/structure-placement#structureplacement-nativeSuppression) |
 | `natural`{#key-natural} | [Ponds](/iris/studio/settings/water#hydrologyponds-natural), [Rules of the dimension](/iris/studio/settings/dimensions#dimensiontypeoptions-natural) |
@@ -726,7 +708,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 
 | Setting | Where it is |
 |---|---|
-| `object`{#key-object} | [Jigsaw pieces](/iris/studio/settings/jigsaw-pieces#object), [Part](/iris/studio/settings/procedural-parts#proceduralpart-object), [Object at a fixed place](/iris/studio/settings/object-placement#staticobject-object) |
+| `object`{#key-object} | [Part](/iris/studio/settings/procedural-parts#proceduralpart-object), [Object at a fixed place](/iris/studio/settings/object-placement#staticobject-object) |
 | `objectMinDepthBelowSurface`{#key-objectMinDepthBelowSurface} | [Noise cave](/iris/studio/settings/caves#caveprofile-objectMinDepthBelowSurface) |
 | `objectReplacers`{#key-objectReplacers} | [Mods](/iris/studio/settings/mods#objectReplacers) |
 | `objects`{#key-objects} | [Biomes](/iris/studio/settings/biomes#objects), [Regions](/iris/studio/settings/regions#objects), [Version of a landmark](/iris/studio/settings/image-maps#landmark-variant-objects), [Contents of a dungeon](/iris/studio/settings/structure-layouts#dungeoncontent-objects), [Site](/iris/studio/settings/structure-layouts#sitelayout-objects), [Field](/iris/studio/settings/structure-layouts#townfield-objects), [Gates](/iris/studio/settings/structure-layouts#wallgates-objects), [Towers](/iris/studio/settings/structure-layouts#walltowers-objects) |
@@ -792,7 +774,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `particleOffset`{#key-particleOffset} | [Effect](/iris/studio/settings/effects#effect-particleOffset) |
 | `partOf`{#key-partOf} | [Decorator](/iris/studio/settings/surface#decorator-partOf) |
 | `parts`{#key-parts} | [Procedural objects](/iris/studio/settings/procedural#parts) |
-| `passages`{#key-passages} | [Water at the coast and below ground](/iris/studio/settings/water-underground#hydrologyunderground-passages) |
+| `passages`{#key-passages} | [Water at the coast and below ground](/iris/studio/settings/water-underground#hydrologyunderground-passages), [Dungeon](/iris/studio/settings/structure-layouts#dungeonlayout-passages) |
 | `passengers`{#key-passengers} | [Entities](/iris/studio/settings/entities#passengers) |
 | `path`{#key-path} | [Compound](/iris/studio/settings/structure-layouts#compoundlayout-path), [Site](/iris/studio/settings/structure-layouts#sitelayout-path) |
 | `pathWidth`{#key-pathWidth} | [Compound](/iris/studio/settings/structure-layouts#compoundlayout-pathWidth), [Site](/iris/studio/settings/structure-layouts#sitelayout-pathWidth) |
@@ -802,28 +784,23 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `persist`{#key-persist} | [Water of the dimension](/iris/studio/settings/water#hydrology-persist) |
 | `pickerStyle`{#key-pickerStyle} | [Floating island](/iris/studio/settings/biomes#floatingchildbiomes-pickerStyle) |
 | `pickupItems`{#key-pickupItems} | [Entities](/iris/studio/settings/entities#pickupItems) |
-| `piece`{#key-piece} | [Piece in a pool](/iris/studio/settings/jigsaw-pools#jigsawpieceentry-piece) |
-| `pieces`{#key-pieces} | [Jigsaw pools](/iris/studio/settings/jigsaw-pools#pieces) |
+| `pieces`{#key-pieces} | [Assembly](/iris/studio/settings/structure-layouts#assemblylayout-pieces) |
 | `piglinSafe`{#key-piglinSafe} | [Rules of the dimension](/iris/studio/settings/dimensions#dimensiontypeoptions-piglinSafe) |
 | `pillars`{#key-pillars} | [Cavern](/iris/studio/settings/caves#cavecavern-pillars), [Wall](/iris/studio/settings/procedural-buildings#partwall-pillars), [Room of a dungeon](/iris/studio/settings/structure-layouts#dungeonroom-pillars) |
 | `pillarSpacing`{#key-pillarSpacing} | [Underground feature](/iris/studio/settings/subterrain#subterrainfeature-pillarSpacing) |
 | `pitch`{#key-pitch} | [Roof](/iris/studio/settings/procedural-buildings#partroof-pitch), [Branches](/iris/studio/settings/procedural-parts#partbranches-pitch), [Colony](/iris/studio/settings/procedural-parts#partcolony-pitch), [Stem](/iris/studio/settings/procedural-parts#partstem-pitch) |
 | `place`{#key-place} | [Object as a part](/iris/studio/settings/procedural-parts#partobject-place), [Objects to add to a biome](/iris/studio/settings/mods#modobjectplacementbiomeinjector-place), [Objects to add to a region](/iris/studio/settings/mods#modobjectplacementregioninjector-place), [Objects to choose from](/iris/studio/settings/structure-layouts#layoutpiece-place), [Object placement](/iris/studio/settings/object-placement#objectplacement-place) |
 | `placementId`{#key-placementId} | [Structure placement](/iris/studio/settings/structure-placement#structureplacement-placementId) |
-| `placementPriority`{#key-placementPriority} | [Connector](/iris/studio/settings/jigsaw-pieces#jigsawconnector-placementPriority) |
 | `placementScope`{#key-placementScope} | [Deposit](/iris/studio/settings/surface#depositgenerator-placementScope) |
-| `placeMode`{#key-placeMode} | [Structures](/iris/studio/settings/structures#placeMode) |
 | `plain`{#key-plain} | [River valley](/iris/studio/settings/water#hydrologyvalley-plain) |
 | `plainPerWidth`{#key-plainPerWidth} | [River valley](/iris/studio/settings/water#hydrologyvalley-plainPerWidth) |
-| `planarWorkcells`{#key-planarWorkcells} | [Structures](/iris/studio/settings/structures#planarWorkcells) |
 | `planted`{#key-planted} | [Field](/iris/studio/settings/structure-layouts#townfield-planted) |
 | `plants`{#key-plants} | [Field](/iris/studio/settings/structure-layouts#townfield-plants) |
 | `points`{#key-points} | [Colony](/iris/studio/settings/procedural-parts#partcolony-points) |
 | `pondDensity`{#key-pondDensity} | [Water of an area](/iris/studio/settings/water-policy#hydrologypolicy-pondDensity) |
 | `ponds`{#key-ponds} | [Water of the dimension](/iris/studio/settings/water#hydrology-ponds), [Water of an area](/iris/studio/settings/water-policy#hydrologypolicy-ponds) |
-| `pool`{#key-pool} | [Connector](/iris/studio/settings/jigsaw-pieces#jigsawconnector-pool) |
 | `porch`{#key-porch} | [Front door](/iris/studio/settings/procedural-buildings#buildingdoor-porch) |
-| `position`{#key-position} | [Connector](/iris/studio/settings/jigsaw-pieces#jigsawconnector-position), [Object at a fixed place](/iris/studio/settings/object-placement#staticobject-position) |
+| `position`{#key-position} | [Door of an object](/iris/studio/settings/structure-layouts#objectdoor-position), [Object at a fixed place](/iris/studio/settings/object-placement#staticobject-position) |
 | `postProcessing`{#key-postProcessing} | [Dimensions](/iris/studio/settings/dimensions#postProcessing) |
 | `postProcessingSlabs`{#key-postProcessingSlabs} | [Dimensions](/iris/studio/settings/dimensions#postProcessingSlabs) |
 | `postProcessingWalls`{#key-postProcessingWalls} | [Dimensions](/iris/studio/settings/dimensions#postProcessingWalls) |
@@ -886,7 +863,6 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `replaceTypeOnly`{#key-replaceTypeOnly} | [Noise styles to swap](/iris/studio/settings/mods#modnoisestylereplacer-replaceTypeOnly) |
 | `replaceVanillaDrops`{#key-replaceVanillaDrops} | [Block drops](/iris/studio/settings/loot#blockdrops-replaceVanillaDrops) |
 | `requireAllContent`{#key-requireAllContent} | [Dimensions](/iris/studio/settings/dimensions#requireAllContent) |
-| `requireCaps`{#key-requireCaps} | [Structures](/iris/studio/settings/structures#requireCaps) |
 | `requireObjectSurfaceSupport`{#key-requireObjectSurfaceSupport} | [Dimensions](/iris/studio/settings/dimensions#requireObjectSurfaceSupport) |
 | `requireSurfaceSupport`{#key-requireSurfaceSupport} | [Object placement](/iris/studio/settings/object-placement#objectplacement-requireSurfaceSupport) |
 | `respawnAnchorWorks`{#key-respawnAnchorWorks} | [Rules of the dimension](/iris/studio/settings/dimensions#dimensiontypeoptions-respawnAnchorWorks) |
@@ -915,7 +891,6 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `roomSize`{#key-roomSize} | [Building](/iris/studio/settings/procedural-buildings#partbuilding-roomSize) |
 | `rootExtension`{#key-rootExtension} | [Procedural objects](/iris/studio/settings/procedural#rootExtension) |
 | `rootRole`{#key-rootRole} | [Procedural objects](/iris/studio/settings/procedural#rootRole) |
-| `rotatable`{#key-rotatable} | [Jigsaw pieces](/iris/studio/settings/jigsaw-pieces#rotatable) |
 | `rotateTowardsSlope`{#key-rotateTowardsSlope} | [Object placement](/iris/studio/settings/object-placement#objectplacement-rotateTowardsSlope) |
 | `rotation`{#key-rotation} | [Image maps](/iris/studio/settings/image-maps#rotation), [Object placement](/iris/studio/settings/object-placement#objectplacement-rotation), [Object at a fixed place](/iris/studio/settings/object-placement#staticobject-rotation) |
 | `rotations`{#key-rotations} | [Landmark](/iris/studio/settings/image-maps#landmark-rotations) |
@@ -926,7 +901,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `row`{#key-row} | [Furniture](/iris/studio/settings/procedural-buildings#roomfurniture-row) |
 | `rows`{#key-rows} | [Layer of a drawing](/iris/studio/settings/procedural-buildings#drawinglayer-rows), [Cluster](/iris/studio/settings/procedural-parts#partcluster-rows) |
 | `rubble`{#key-rubble} | [Wear](/iris/studio/settings/procedural-parts#proceduralwear-rubble) |
-| `rules`{#key-rules} | [Jigsaw pieces](/iris/studio/settings/jigsaw-pieces#rules), [Material](/iris/studio/settings/procedural-parts#proceduralmaterial-rules) |
+| `rules`{#key-rules} | [Material](/iris/studio/settings/procedural-parts#proceduralmaterial-rules) |
 | `run`{#key-run} | [Broken waterfalls](/iris/studio/settings/water#hydrologyfalls-run) |
 
 ## S {#letter-s}
@@ -953,7 +928,6 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `section`{#key-section} | [Blob](/iris/studio/settings/procedural-parts#partblob-section), [Stem](/iris/studio/settings/procedural-parts#partstem-section) |
 | `seed`{#key-seed} | [Caves](/iris/studio/settings/caves#seed), [Generators](/iris/studio/settings/generators#seed), [Procedural objects](/iris/studio/settings/procedural#seed), [Noise style](/iris/studio/settings/noise#generatorstyle-seed), [Noise layer](/iris/studio/settings/generators#noisegenerator-seed), [3D terrain](/iris/studio/settings/biomes#terrain3d-seed), [Object at a fixed place](/iris/studio/settings/object-placement#staticobject-seed) |
 | `seeded`{#key-seeded} | [Ponds](/iris/studio/settings/water#hydrologyponds-seeded) |
-| `selectionPriority`{#key-selectionPriority} | [Connector](/iris/studio/settings/jigsaw-pieces#jigsawconnector-selectionPriority) |
 | `separation`{#key-separation} | [Object placement](/iris/studio/settings/object-placement#objectplacement-separation), [Structure placement](/iris/studio/settings/structure-placement#structureplacement-separation) |
 | `setback`{#key-setback} | [Town](/iris/studio/settings/structure-layouts#townlayout-setback) |
 | `settings`{#key-settings} | [Terrain from another plugin](/iris/studio/settings/dimensions#terraintransform-settings) |
@@ -973,6 +947,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `shoreHeightZoom`{#key-shoreHeightZoom} | [Regions](/iris/studio/settings/regions#shoreHeightZoom) |
 | `shoreMinimumWidth`{#key-shoreMinimumWidth} | [Regions](/iris/studio/settings/regions#shoreMinimumWidth) |
 | `shutters`{#key-shutters} | [Windows](/iris/studio/settings/procedural-buildings#buildingwindows-shutters) |
+| `side`{#key-side} | [Door of an object](/iris/studio/settings/structure-layouts#objectdoor-side) |
 | `sign`{#key-sign} | [Block with contents](/iris/studio/settings/procedural-parts#proceduralfixture-sign) |
 | `silent`{#key-silent} | [Entities](/iris/studio/settings/entities#silent) |
 | `sill`{#key-sill} | [Openings in a wall](/iris/studio/settings/procedural-buildings#wallgaps-sill) |
@@ -1010,7 +985,6 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `sourceOrigin`{#key-sourceOrigin} | [Image maps](/iris/studio/settings/image-maps#sourceOrigin) |
 | `spacer`{#key-spacer} | [Stacked dimensions](/iris/studio/settings/dimensions#dimensionstack-spacer) |
 | `spacing`{#key-spacing} | [Pillars](/iris/studio/settings/caves#cavepillars-spacing), [Tunnel](/iris/studio/settings/caves#cavetunnel-spacing), [Sea caves](/iris/studio/settings/water-underground#grottos-spacing), [Sea inlets](/iris/studio/settings/water-underground#seainlets-spacing), [Landmark](/iris/studio/settings/image-maps#landmark-spacing), [Cluster](/iris/studio/settings/procedural-parts#partcluster-spacing), [Colony](/iris/studio/settings/procedural-parts#partcolony-spacing), [Underground feature](/iris/studio/settings/subterrain#subterrainfeature-spacing), [Compound](/iris/studio/settings/structure-layouts#compoundlayout-spacing), [Dungeon](/iris/studio/settings/structure-layouts#dungeonlayout-spacing), [Site](/iris/studio/settings/structure-layouts#sitelayout-spacing), [Town](/iris/studio/settings/structure-layouts#townlayout-spacing), [Towers](/iris/studio/settings/structure-layouts#walltowers-spacing), [Structure placement](/iris/studio/settings/structure-placement#structureplacement-spacing), [Foundation](/iris/studio/settings/structure-placement#structurestiltsettings-spacing) |
-| `spatialWorkcellDisplayName`{#key-spatialWorkcellDisplayName} | [Structures](/iris/studio/settings/structures#spatialWorkcellDisplayName) |
 | `spawnChance`{#key-spawnChance} | [Deposit](/iris/studio/settings/surface#depositgenerator-spawnChance) |
 | `spawnEffect`{#key-spawnEffect} | [Entities](/iris/studio/settings/entities#spawnEffect) |
 | `spawnEffectRiseOutOfGround`{#key-spawnEffectRiseOutOfGround} | [Entities](/iris/studio/settings/entities#spawnEffectRiseOutOfGround) |
@@ -1027,9 +1001,10 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `stackMax`{#key-stackMax} | [Decorator](/iris/studio/settings/surface#decorator-stackMax) |
 | `stackMin`{#key-stackMin} | [Decorator](/iris/studio/settings/surface#decorator-stackMin) |
 | `stairs`{#key-stairs} | [Cut blocks of a material](/iris/studio/settings/procedural-buildings#materialforms-stairs), [Defensive wall](/iris/studio/settings/structure-layouts#layoutwall-stairs) |
+| `start`{#key-start} | [Assembly](/iris/studio/settings/structure-layouts#assemblylayout-start) |
 | `startHour`{#key-startHour} | [Hours of the day](/iris/studio/settings/values#timeblock-startHour) |
 | `startJigsawName`{#key-startJigsawName} | [Changes to a structure of Minecraft](/iris/studio/settings/structure-placement#jigsawconfiguration-startJigsawName) |
-| `startPool`{#key-startPool} | [Structures](/iris/studio/settings/structures#startPool), [Changes to a structure of Minecraft](/iris/studio/settings/structure-placement#jigsawconfiguration-startPool) |
+| `startPool`{#key-startPool} | [Changes to a structure of Minecraft](/iris/studio/settings/structure-placement#jigsawconfiguration-startPool) |
 | `staticObjects`{#key-staticObjects} | [Dimensions](/iris/studio/settings/dimensions#staticObjects) |
 | `staticValue`{#key-staticValue} | [Variable](/iris/studio/settings/expressions#expressionload-staticValue) |
 | `steepSlope`{#key-steepSlope} | [Bends](/iris/studio/settings/water#hydrologymeander-steepSlope) |
@@ -1049,7 +1024,6 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `structure`{#key-structure} | [Structure of Minecraft at a place of yours](/iris/studio/settings/structure-placement#nativestructure-structure) |
 | `structures`{#key-structures} | [Biomes](/iris/studio/settings/biomes#structures), [Dimensions](/iris/studio/settings/dimensions#structures), [Regions](/iris/studio/settings/regions#structures), [Structure placement](/iris/studio/settings/structure-placement#structureplacement-structures) |
 | `structureSet`{#key-structureSet} | [How often Minecraft builds a structure](/iris/studio/settings/structure-placement#structuresetfrequencyoverride-structureSet) |
-| `studioMode`{#key-studioMode} | [Dimensions](/iris/studio/settings/dimensions#studioMode) |
 | `style`{#key-style} | [Layer of the ground](/iris/studio/settings/biomes#biomepalettelayer-style), [Cavern](/iris/studio/settings/caves#cavecavern-style), [Pillars](/iris/studio/settings/caves#cavepillars-style), [Share of tunnels](/iris/studio/settings/caves#cavetunnelcoverage-style), [Number that varies](/iris/studio/settings/caves#cavevalue-style), [Layer of a noise cave](/iris/studio/settings/caves#cavefieldmodule-style), [Decorator](/iris/studio/settings/surface#decorator-style), [Wet and dry zones](/iris/studio/settings/water#hydrologyclimate-style), [Noise style](/iris/studio/settings/noise#generatorstyle-style), [Noise layer](/iris/studio/settings/generators#noisegenerator-style), [Range with noise](/iris/studio/settings/noise#styledrange-style), [Gap between stacked dimensions](/iris/studio/settings/dimensions#dimensionstackblend-style), [Palette of blocks](/iris/studio/settings/surface#materialpalette-style), [Corridors](/iris/studio/settings/structure-layouts#dungeoncorridor-style) |
 | `styleReplacers`{#key-styleReplacers} | [Mods](/iris/studio/settings/mods#styleReplacers) |
 | `styleValue`{#key-styleValue} | [Function](/iris/studio/settings/expressions#expressionfunction-styleValue), [Variable](/iris/studio/settings/expressions#expressionload-styleValue) |
@@ -1083,10 +1057,8 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `tags`{#key-tags} | [Biome of your own](/iris/studio/settings/biomes#biomecustom-tags) |
 | `takes`{#key-takes} | [Decoration](/iris/studio/settings/procedural-parts#proceduraldecoration-takes), [Material](/iris/studio/settings/procedural-parts#proceduralmaterial-takes) |
 | `taper`{#key-taper} | [Shore of a pond](/iris/studio/settings/water#pondshore-taper), [Sea inlets](/iris/studio/settings/water-underground#seainlets-taper), [Box](/iris/studio/settings/procedural-buildings#partbox-taper), [Building](/iris/studio/settings/procedural-buildings#partbuilding-taper), [Colony](/iris/studio/settings/procedural-parts#partcolony-taper), [Stem](/iris/studio/settings/procedural-parts#partstem-taper) |
-| `targetName`{#key-targetName} | [Connector](/iris/studio/settings/jigsaw-pieces#jigsawconnector-targetName) |
 | `targetY`{#key-targetY} | [Check of the ground](/iris/studio/settings/image-maps#landmark-probe-targetY) |
 | `temperature`{#key-temperature} | [Biome of your own](/iris/studio/settings/biomes#biomecustom-temperature) |
-| `terminal`{#key-terminal} | [Rules of a piece](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-terminal) |
 | `terraceCount`{#key-terraceCount} | [Underground feature](/iris/studio/settings/subterrain#subterrainfeature-terraceCount) |
 | `terraces`{#key-terraces} | [Cavern](/iris/studio/settings/caves#cavecavern-terraces), [Rock from noise](/iris/studio/settings/procedural-parts#partfield-terraces), [Site](/iris/studio/settings/structure-layouts#sitelayout-terraces) |
 | `terrain`{#key-terrain} | [Adjusted structure of Minecraft](/iris/studio/settings/structure-placement#vanillastructureadjustment-terrain), [Structure placement](/iris/studio/settings/structure-placement#structureplacement-terrain) |
@@ -1094,8 +1066,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `terrainSamplingStep`{#key-terrainSamplingStep} | [Dimensions](/iris/studio/settings/dimensions#terrainSamplingStep) |
 | `terrainTransform`{#key-terrainTransform} | [Dimensions](/iris/studio/settings/dimensions#terrainTransform) |
 | `theme`{#key-theme} | [Condition](/iris/studio/settings/procedural-parts#proceduralcondition-theme) |
-| `themes`{#key-themes} | [Jigsaw pieces](/iris/studio/settings/jigsaw-pieces#themes), [Procedural objects](/iris/studio/settings/procedural#themes), [Layout](/iris/studio/settings/structure-layouts#structurelayout-themes) |
-| `themeSets`{#key-themeSets} | [Structures](/iris/studio/settings/structures#themeSets) |
+| `themes`{#key-themes} | [Procedural objects](/iris/studio/settings/procedural#themes), [Layout](/iris/studio/settings/structure-layouts#structurelayout-themes) |
 | `thickness`{#key-thickness} | [Pillar form](/iris/studio/settings/caves#cavepillarform-thickness), [Pillars](/iris/studio/settings/caves#cavepillars-thickness), [Wall](/iris/studio/settings/procedural-buildings#partwall-thickness), [Defensive wall](/iris/studio/settings/structure-layouts#layoutwall-thickness) |
 | `threshold`{#key-threshold} | [Image maps](/iris/studio/settings/image-maps#threshold), [Layer of a noise cave](/iris/studio/settings/caves#cavefieldmodule-threshold), [Scattered ore](/iris/studio/settings/surface#oregenerator-threshold), [Mask](/iris/studio/settings/image-maps#imagemapmask-threshold) |
 | `thresholdBias`{#key-thresholdBias} | [Noise cave](/iris/studio/settings/caves#caveprofile-thresholdBias) |
@@ -1104,7 +1075,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `tilt`{#key-tilt} | [Roof](/iris/studio/settings/procedural-buildings#partroof-tilt), [Cluster](/iris/studio/settings/procedural-parts#partcluster-tilt) |
 | `timeBlock`{#key-timeBlock} | [Spawners](/iris/studio/settings/spawners#timeBlock), [Command](/iris/studio/settings/effects#command-timeBlock) |
 | `to`{#key-to} | [Band on a cave wall](/iris/studio/settings/surface#wallband-to), [Stretch of a part](/iris/studio/settings/procedural-parts#proceduralspan-to) |
-| `top`{#key-top} | [Connector](/iris/studio/settings/jigsaw-pieces#jigsawconnector-top), [Entrance of a dungeon](/iris/studio/settings/structure-layouts#dungeonentrance-top) |
+| `top`{#key-top} | [Entrance of a dungeon](/iris/studio/settings/structure-layouts#dungeonentrance-top) |
 | `topObjectMode`{#key-topObjectMode} | [Floating island](/iris/studio/settings/biomes#floatingchildbiomes-topObjectMode) |
 | `topObjectOverrides`{#key-topObjectOverrides} | [Floating island](/iris/studio/settings/biomes#floatingchildbiomes-topObjectOverrides) |
 | `topPalette`{#key-topPalette} | [Decorator](/iris/studio/settings/surface#decorator-topPalette) |
@@ -1137,7 +1108,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `ultrawarm`{#key-ultrawarm} | [Rules of the dimension](/iris/studio/settings/dimensions#dimensiontypeoptions-ultrawarm) |
 | `unbreakable`{#key-unbreakable} | [Item](/iris/studio/settings/loot#loot-entry-unbreakable) |
 | `undercut`{#key-undercut} | [Rock from noise](/iris/studio/settings/procedural-parts#partfield-undercut) |
-| `underground`{#key-underground} | [Water of the dimension](/iris/studio/settings/water#hydrology-underground), [Structure placement](/iris/studio/settings/structure-placement#structureplacement-underground) |
+| `underground`{#key-underground} | [Water of the dimension](/iris/studio/settings/water#hydrology-underground) |
 | `undergroundYShift`{#key-undergroundYShift} | [Structures of Minecraft](/iris/studio/settings/structure-placement#importedstructurecontrol-undergroundYShift) |
 | `underwater`{#key-underwater} | [Object placement](/iris/studio/settings/object-placement#objectplacement-underwater), [Structure placement](/iris/studio/settings/structure-placement#structureplacement-underwater) |
 | `unknownColor`{#key-unknownColor} | [Image maps](/iris/studio/settings/image-maps#unknownColor) |
@@ -1208,7 +1179,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `way`{#key-way} | [Entrance of a dungeon](/iris/studio/settings/structure-layouts#dungeonentrance-way) |
 | `wear`{#key-wear} | [Procedural objects](/iris/studio/settings/procedural#wear) |
 | `weather`{#key-weather} | [Spawners](/iris/studio/settings/spawners#weather), [Command](/iris/studio/settings/effects#command-weather) |
-| `weight`{#key-weight} | [Blocks](/iris/studio/settings/blocks#weight), [Mobs of Minecraft](/iris/studio/settings/biomes#biomecustomspawn-weight), [Biome with a weight](/iris/studio/settings/biomes#biomeentry-weight), [Pillar form](/iris/studio/settings/caves#cavepillarform-weight), [Layer of a noise cave](/iris/studio/settings/caves#cavefieldmodule-weight), [Version of a landmark](/iris/studio/settings/image-maps#landmark-variant-weight), [Room](/iris/studio/settings/procedural-buildings#buildingroom-weight), [Alternative](/iris/studio/settings/procedural-parts#proceduralchoice-weight), [Theme](/iris/studio/settings/procedural-parts#proceduraltheme-weight), [Region with a weight](/iris/studio/settings/dimensions#regionentry-weight), [Piece in a pool](/iris/studio/settings/jigsaw-pools#jigsawpieceentry-weight), [Theme of a structure](/iris/studio/settings/structures#jigsawthemeset-weight), [Corridors](/iris/studio/settings/structure-layouts#dungeoncorridor-weight), [Room of a dungeon](/iris/studio/settings/structure-layouts#dungeonroom-weight), [Objects to choose from](/iris/studio/settings/structure-layouts#layoutpiece-weight), [Field](/iris/studio/settings/structure-layouts#townfield-weight), [Structure of Minecraft at a place of yours](/iris/studio/settings/structure-placement#nativestructure-weight), [Loot in an object](/iris/studio/settings/object-placement#objectloot-weight), [Loot of Minecraft in an object](/iris/studio/settings/object-placement#objectvanillaloot-weight) |
+| `weight`{#key-weight} | [Blocks](/iris/studio/settings/blocks#weight), [Mobs of Minecraft](/iris/studio/settings/biomes#biomecustomspawn-weight), [Biome with a weight](/iris/studio/settings/biomes#biomeentry-weight), [Pillar form](/iris/studio/settings/caves#cavepillarform-weight), [Layer of a noise cave](/iris/studio/settings/caves#cavefieldmodule-weight), [Version of a landmark](/iris/studio/settings/image-maps#landmark-variant-weight), [Room](/iris/studio/settings/procedural-buildings#buildingroom-weight), [Alternative](/iris/studio/settings/procedural-parts#proceduralchoice-weight), [Theme](/iris/studio/settings/procedural-parts#proceduraltheme-weight), [Region with a weight](/iris/studio/settings/dimensions#regionentry-weight), [Corridors](/iris/studio/settings/structure-layouts#dungeoncorridor-weight), [Room of a dungeon](/iris/studio/settings/structure-layouts#dungeonroom-weight), [Objects to choose from](/iris/studio/settings/structure-layouts#layoutpiece-weight), [Field](/iris/studio/settings/structure-layouts#townfield-weight), [Structure of Minecraft at a place of yours](/iris/studio/settings/structure-placement#nativestructure-weight), [Loot in an object](/iris/studio/settings/object-placement#objectloot-weight), [Loot of Minecraft in an object](/iris/studio/settings/object-placement#objectvanillaloot-weight) |
 | `wet`{#key-wet} | [Moat](/iris/studio/settings/structure-layouts#wallmoat-wet) |
 | `wetness`{#key-wetness} | [Water of an area](/iris/studio/settings/water-policy#hydrologypolicy-wetness) |
 | `wetnessThinning`{#key-wetnessThinning} | [Where rain runs](/iris/studio/settings/water#hydrologydrainage-wetnessThinning) |
@@ -1216,7 +1187,7 @@ All 1119 names that settings have in the files of a pack. Look a name up with yo
 | `whitelist`{#key-whitelist} | [Decorator](/iris/studio/settings/surface#decorator-whitelist) |
 | `whole`{#key-whole} | [Param](/iris/studio/settings/procedural-parts#proceduralparam-whole) |
 | `whorl`{#key-whorl} | [Branches](/iris/studio/settings/procedural-parts#partbranches-whorl) |
-| `width`{#key-width} | [Tunnel](/iris/studio/settings/caves#cavetunnel-width), [Square of saplings](/iris/studio/settings/object-placement#treesize-width), [Crevasses](/iris/studio/settings/water-policy#crevasses-width), [Chimney](/iris/studio/settings/procedural-buildings#buildingchimney-width), [Front door](/iris/studio/settings/procedural-buildings#buildingdoor-width), [Windows](/iris/studio/settings/procedural-buildings#buildingwindows-width), [Box](/iris/studio/settings/procedural-buildings#partbox-width), [Building](/iris/studio/settings/procedural-buildings#partbuilding-width), [Roof](/iris/studio/settings/procedural-buildings#partroof-width), [Steps](/iris/studio/settings/procedural-buildings#partsteps-width), [Openings in a wall](/iris/studio/settings/procedural-buildings#wallgaps-width), [Cell of a flat structure](/iris/studio/settings/structures#jigsawworkcell-width), [Corridors](/iris/studio/settings/structure-layouts#dungeoncorridor-width), [Room of a dungeon](/iris/studio/settings/structure-layouts#dungeonroom-width), [Field](/iris/studio/settings/structure-layouts#townfield-width), [Road](/iris/studio/settings/structure-layouts#townroad-width), [Gates](/iris/studio/settings/structure-layouts#wallgates-width), [Moat](/iris/studio/settings/structure-layouts#wallmoat-width), [Towers](/iris/studio/settings/structure-layouts#walltowers-width) |
+| `width`{#key-width} | [Tunnel](/iris/studio/settings/caves#cavetunnel-width), [Square of saplings](/iris/studio/settings/object-placement#treesize-width), [Crevasses](/iris/studio/settings/water-policy#crevasses-width), [Chimney](/iris/studio/settings/procedural-buildings#buildingchimney-width), [Front door](/iris/studio/settings/procedural-buildings#buildingdoor-width), [Windows](/iris/studio/settings/procedural-buildings#buildingwindows-width), [Box](/iris/studio/settings/procedural-buildings#partbox-width), [Building](/iris/studio/settings/procedural-buildings#partbuilding-width), [Roof](/iris/studio/settings/procedural-buildings#partroof-width), [Steps](/iris/studio/settings/procedural-buildings#partsteps-width), [Openings in a wall](/iris/studio/settings/procedural-buildings#wallgaps-width), [Corridors](/iris/studio/settings/structure-layouts#dungeoncorridor-width), [Room of a dungeon](/iris/studio/settings/structure-layouts#dungeonroom-width), [Door of an object](/iris/studio/settings/structure-layouts#objectdoor-width), [Field](/iris/studio/settings/structure-layouts#townfield-width), [Road](/iris/studio/settings/structure-layouts#townroad-width), [Gates](/iris/studio/settings/structure-layouts#wallgates-width), [Moat](/iris/studio/settings/structure-layouts#wallmoat-width), [Towers](/iris/studio/settings/structure-layouts#walltowers-width) |
 | `widthFactor`{#key-widthFactor} | [River size](/iris/studio/settings/water#hydrologytier-widthFactor) |
 | `widthVariation`{#key-widthVariation} | [River size](/iris/studio/settings/water#hydrologytier-widthVariation), [Sea inlets](/iris/studio/settings/water-underground#seainlets-widthVariation) |
 | `windows`{#key-windows} | [Building](/iris/studio/settings/procedural-buildings#partbuilding-windows) |

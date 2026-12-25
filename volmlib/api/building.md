@@ -2,7 +2,7 @@
 title: "Workspace builds"
 description: "Parallel plugin builds, test workers, local dependencies, and build logs"
 published: true
-date: 2026-12-21T07:28:57.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "volmlib, development, builds, testing"
 editor: markdown
 dateCreated: 2026-09-03T03:00:00.000Z
@@ -117,7 +117,7 @@ Set `intermediate = true` only on an archive consumed by a separately audited fi
 `packedPayloadOnlyPrefixes` defaults to an empty list. Configure resource directories needed only after plugin bootstrap to keep their complete contents in the compressed runtime without duplicating them in the outer jar:
 
 ```groovy
-packedPayloadOnlyPrefixes = ['linux/x64/org/lwjgl/', 'iris-language-guides/']
+packedPayloadOnlyPrefixes = ['iris-language-guides/', 'iris/datapack/']
 ```
 
 Prefixes are relative archive paths with at least one directory, without empty, `.` or `..` path segments. A prefix ending in `/` selects a directory; a prefix ending in a partial file name, such as `META-INF/iris/generation-kernels/abi-`, selects only the files in that directory whose names start with it. Directories under `META-INF/` are allowed. Prefixes that reach files directly under `META-INF/`, prefixes under `META-INF/volmit/` or `META-INF/services/` in any letter case, and prefixes matching classes, required artifact entries, native-provider manifests, or license or notice files are rejected. Plugin descriptors, the jar manifest, and service registrations remain in the outer jar. Runtime classloader resource lookup exposes payload resources after bootstrap. If the ordinary jar is selected, every resource remains in that jar. Prefixes are declared build inputs, so changing them rebuilds the selected distribution.

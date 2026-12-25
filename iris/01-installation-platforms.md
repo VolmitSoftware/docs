@@ -25,7 +25,7 @@ Read this before [02 - Getting Started](/iris/02-getting-started). If Iris is al
 | Fabric Loader | 0.20.1+. The 26.4.1 jar uses Fabric API 0.170.0+26.4.1 |
 | Forge | 52.x for 1.21.1; 64.x for 26.1.2; 65.x for 26.2; 66.x for 26.3; 68.x for 26.4.1 (built against 26.4.1-68.0.1) |
 | NeoForge | 21.1.x for 1.21.1; 26.1.2.x for 26.1.2; 26.2.0.x for 26.2; 26.3.0.65-beta or newer for 26.3; 26.4.1.4-beta or newer for 26.4.1 |
-| Network | Outbound HTTP or HTTPS for pack downloads, external datapack downloads and fresh Bukkit library and native noise downloads. Retain `plugins/Iris/cache/libraries/`, `plugins/Iris/cache/natives/` and the server's `libraries/` folder for offline restarts; upgrades may require new downloads. Mod jars include their required libraries and native noise kernels |
+| Network | Outbound HTTP or HTTPS for pack downloads and fresh Bukkit library and native noise downloads. Retain `plugins/Iris/cache/libraries/` and `plugins/Iris/cache/natives/` for offline restarts; upgrades may require new downloads. Mod jars include their required libraries and native noise kernels |
 
 Before you replace an existing installation:
 
@@ -69,7 +69,7 @@ Create a world with [02 - Getting Started](/iris/02-getting-started).
 
 Players cannot join until startup validation completes. Complete the required console prompts and restart before creating worlds or opening Studio. Danger Mode blocks player login and Iris world and Studio operations until you correct the reported issue and fully restart.
 
-Changed external datapacks may cause Iris to restart the server during startup. On plain Spigot or CraftBukkit, start the server again when Iris requests a restart. A pack with blocking validation errors cannot be opened, while other valid packs remain available.
+When the custom biomes or dimension types of your packs have changed, Iris can restart the server during startup. On plain Spigot or CraftBukkit, start the server again when Iris requests a restart. A pack with blocking validation errors cannot be opened, while other valid packs remain available.
 
 ### Java agent option
 
@@ -96,7 +96,7 @@ Grant these permissions as needed; both default to operators:
 
 | Permission | Grants |
 |---|---|
-| `iris.all` | The entire `/iris` command tree — worlds, studio, pregen, packs, developer tools |
+| `iris.all` | The entire `/iris` command tree: worlds, studio, pregen, packs and developer tools |
 | `iris.treefeller` | Survival tree felling with an axe. Nothing else |
 
 `iris.all` grants access to the command tree; it cannot be limited with subcommand nodes such as `iris.all.pregen`. Some tools have additional requirements listed in [04 - Commands & Permissions](/iris/04-commands-permissions).
@@ -113,7 +113,7 @@ Folia supports `/iris create` without restarting for ordinary world creation. In
 
 ### Installing the first pack
 
-Use `/iris download pack=overworld`, `/iris download pack=underworld`, or `/iris download link=https://host/path/pack.zip`. The two pack names resolve to the newest stable release. A custom link must use HTTP or HTTPS and end in `.zip`; when the archive contains multiple dimensions, the shortest dimension key becomes the install folder. A successful command leaves the server running and tells you to restart before using the pack. The built-in pair has no external datapack imports, so that one restart is enough.
+Use `/iris download pack=overworld`, `/iris download pack=underworld`, or `/iris download link=https://host/path/pack.zip`. The two pack names resolve to the newest stable release. A custom link must use HTTP or HTTPS and end in `.zip`; when the archive contains multiple dimensions, the shortest dimension key becomes the install folder. A successful command leaves the server running and tells you to restart before using the pack.
 
 Create your first world with [02 - Getting Started](/iris/02-getting-started).
 
@@ -124,7 +124,7 @@ Download a stable mod release from [Iris releases](https://github.com/VolmitSoft
 1. Drop the matching mod jar into `mods/`.
 2. Start the dedicated server, or a client if you want singleplayer.
 3. Required libraries for creating and reopening Iris worlds are included in the mod jar; no separate library mods are needed. Do not add the Bukkit plugin jar.
-4. Install a pack with `/iris download`. Put any external datapacks required by a custom pack in the save's `datapacks/` directory, then restart before opening the world. `/iris datapack ingest` is Bukkit-only. The built-in Overworld and Underworld need no external datapacks.
+4. Install a pack with `/iris download`, then restart before opening the world. Put datapacks from other authors into the save's `datapacks/` directory before that restart.
 
 ### Youer
 
@@ -141,7 +141,7 @@ Resolve blocking pack-validation errors before creating a world.
 
 ### Restart once after installing a pack
 
-Restart after installing the Iris pack and its required external datapacks, before creating or loading a world. This applies the pack's height range, custom biomes and datapack structures.
+Restart after installing an Iris pack or a datapack, before creating or loading a world. This applies the pack's height range and custom biomes, and the structures of the datapack.
 
 ### Singleplayer on a modded client
 
@@ -162,12 +162,11 @@ To remove Iris and everything it created, see [Uninstalling Iris](/iris/06b-unin
 | Path | What lives there |
 |---|---|
 | `plugins/Iris/iris.json` | Shared settings; see [03 - Configuration](/iris/03-configuration) |
-| `plugins/Iris/packs/<key>/` | Installed packs. This is the live tree the Studio reads and edits |
-| `plugins/Iris/datapacks/` | External datapacks. Put ZIPs for automatic import in `imports/` |
-| `plugins/Iris/exports/datapacks/` | Worldgen datapacks written by `/iris datapack export`. See [49 - Datapack Export](/iris/49-datapack-export) |
+| `plugins/Iris/packs/<key>/` | Installed packs. Studio worlds and a linked [Iris Studio](/iris/studio/70-connect-server) read this folder |
 | `plugins/Iris/languages/<locale>.toml` | Installed translations and custom languages. See [08 - Localization](/iris/08-localization) |
 | `plugins/Iris/languages/.upstream/` | Pristine repository copies and check state Iris uses to merge translation updates; managed by Iris, not for editing |
 | `<level-root>/datapacks/iris/` | The aggregate worldgen datapack Iris compiles from your installed packs. Iris owns this. Do not hand-edit it |
+| `<level-root>/datapacks/` | Datapacks from other authors. See [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#add-a-structure-datapack) |
 | `<level-root>/dimensions/<namespace>/<name>/` | Storage for a managed Iris world on Paper-family servers. Namespace is `iris` for worlds Iris creates |
 | `<world-container>/<level-name>_iris_<name>/dimensions/iris/<name>/` | Storage for a managed `iris:<name>` world on plain Spigot/CraftBukkit |
 | `<dimension-root>/iris/generation/` | Saved world-generation data; include it in world backups |
@@ -186,10 +185,9 @@ Paths are relative to the game instance's `config/` directory.
 | `config/irisworldgen/generated/datapack/iris/` | Generated datapack; do not edit it by hand |
 | `config/irisworldgen/modded.json` | Mod-side config: default pack, primary-world routing, main-world override, dimension replacements |
 | `config/irisworldgen/catalog/worldgen-catalog.json` | Worldgen catalog of the loaded mods, captured at each server start. See [48 - Mod Worldgen](/iris/48-mod-worldgen) |
-| `config/irisworldgen/exports/datapacks/` | Worldgen datapacks written by `/iris datapack export`. See [49 - Datapack Export](/iris/49-datapack-export) |
-| `config/iris/` | Engine data directory — `iris.json` and per-world engine state |
+| `config/iris/` | Engine data directory: `iris.json` and per-world engine state |
 | `config/iris/languages/` | Installed translations and custom languages; `.upstream/` inside holds the managed repository copies. See [08 - Localization](/iris/08-localization) |
-| `<save>/datapacks/` | Save-local external datapacks declared by custom Iris packs. The built-in Overworld and Underworld packs need none |
+| `<save>/datapacks/` | Datapacks from other authors, for this save |
 
 Two different roots, and mixing them up is a common mistake. Packs, the generated datapack, and mod config live under `config/irisworldgen/`. The shared engine's own data lives under `config/iris/`.
 
@@ -217,14 +215,13 @@ These settings are in `iris.json`:
 |---|---|---|
 | `generator.defaultWorldType` | `overworld` | Default pack for Bukkit world creation when `type` is omitted |
 | `general.language` | `en_US` | Server-side message locale. See [08 - Localization](/iris/08-localization) |
-| `studio.openVSCode` | `true` | Set false on a headless box so `/iris studio vscode` writes the workspace file without trying to launch an editor |
 | `studio.autoStartDefaultStudio` | `false` | Leave off for production. Turning it on opens a studio world at boot, which is only useful on a dedicated authoring server |
 
 Full key list: [03 - Configuration](/iris/03-configuration).
 
 ## Native runtime dependencies
 
-Fresh Bukkit installations download required libraries from dependency repositories, including JitPack. Allow outbound HTTPS and write access to `plugins/Iris/cache/libraries/`. The native noise library for your platform comes from GitHub (`raw.githubusercontent.com` or `api.github.com`) into `plugins/Iris/cache/natives/`. When that download fails, startup logs the file's address, checksum and destination so you can place it by hand; until then Iris uses Java sampling. The server itself downloads the LWJGL graphics libraries that the Studio 3D views use from Maven Central into its `libraries/` folder.
+Fresh Bukkit installations download required libraries from dependency repositories, including JitPack. Allow outbound HTTPS and write access to `plugins/Iris/cache/libraries/`. The native noise library for your platform comes from GitHub (`raw.githubusercontent.com` or `api.github.com`) into `plugins/Iris/cache/natives/`. When that download fails, startup logs the file's address, checksum and destination so you can place it by hand; until then Iris uses Java sampling.
 
 Keep both caches for subsequent offline starts. Changing Iris or Minecraft versions may require another download. Do not install dependency jars as separate plugins. Fabric, Forge and NeoForge jars include their required libraries for offline startup.
 
@@ -238,7 +235,7 @@ On Bukkit, use `/iris download pack=overworld`, `/iris download pack=underworld`
 /iris download pack=overworld overwrite=true
 ```
 
-For mod-loader syntax, see [04 - Commands & Permissions](/iris/04-commands-permissions). Restart after installing a pack and its required external datapacks. A download changes the authoring pack, not an existing world's generation; see [25 - Pack Management](/iris/25-pack-management).
+For mod-loader syntax, see [04 - Commands & Permissions](/iris/04-commands-permissions). Restart after installing a pack. A download changes the authoring pack, not an existing world's generation; see [25 - Pack Management](/iris/25-pack-management).
 
 ## Running a pack authored on a newer Minecraft
 

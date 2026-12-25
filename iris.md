@@ -2,14 +2,14 @@
 title: "Iris"
 description: "Iris world generation engine for Paper, Purpur, Leaf, Folia, Canvas, Spigot, and mod servers"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 
-Iris replaces vanilla world generation. You write dimensions, regions, biomes, objects, and
-jigsaw structures as JSON data packs. Iris assembles them when it generates a chunk.
+Iris replaces vanilla world generation. You write dimensions, regions, biomes,
+objects and structures as JSON packs. Iris assembles them when it generates a chunk.
 
 <div class="project-summary">
 
@@ -55,7 +55,6 @@ Use Iris commands to create and remove worlds. For Multiverse commands and suppo
 - [Pregeneration](/iris/07-pregeneration)
 - [Localization](/iris/08-localization)
 - [PlaceholderAPI](/iris/09-placeholderapi)
-- [Studio & VSCode Schemas](/iris/10-studio-vscode-schemas)
 {.links-list}
 
 ## Authoring a pack
@@ -93,8 +92,6 @@ Use Iris commands to create and remove worlds. For Multiverse commands and suppo
 ### Structures and objects
 
 - [Structures Overview](/iris/18-structures-overview)
-- [Jigsaw Structures](/iris/21-jigsaw-structures)
-- [Jigsaw Resources](/iris/21b-jigsaw-resources)
 - [Generated Structures](/iris/21c-generated-structures)
 - [Built-In Pack Structures](/iris/46-overworld-structures)
 - [Native Structures & Datapacks](/iris/22-native-structures-datapacks)

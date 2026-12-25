@@ -2,7 +2,7 @@
 title: "Iris Studio: Change settings"
 description: "How the settings list works and how to use every kind of control in it"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, settings, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -310,4 +310,4 @@ A pack is made of text files in the JSON format. **Source** shows you the text o
 
 ![The text of a biome file](https://media.volmitsoftware.com/iris-assets/studio/workspace/source.webp)
 
-You can read, select and copy it there, but not type into it. That way a missing comma can never break a file. If you want to edit the text itself, export the project, change the file with a text editor and open the folder or the ZIP again. [Projects and templates](/iris/studio/44-projects-templates#open-a-pack) shows how.
+You can read, select and copy it there, but not type into it. That way a missing comma can never break a file. To edit the text itself, use a [linked folder](/iris/studio/73b-linked-folder#edit-the-files-in-vscode-or-zed) in the desktop app: Studio and your text editor then work on the same files. In the browser, export the project, change the file and open the ZIP again.

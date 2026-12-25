@@ -2,7 +2,7 @@
 title: "Biomes"
 description: "Iris documentation: Biomes"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -97,12 +97,12 @@ Prerequisites: a validating dimension, a region it lists, and `generators/flat.j
 `min` equal to `max` gives a dead-flat surface at 96 blocks above `fluidHeight`.
 
 2. Add `"tutorial/meadow"` to that region `landBiomes`.
-3. Set `"focus": "tutorial/meadow"` on the dimension. Validate. Open Studio on seed `1337`.
+3. Set `"focus": "tutorial/meadow"` on the dimension. Validate. Open a [studio world](/iris/25-pack-management#studio-worlds) on seed `1337`.
 4. Fly into new chunks and run `/iris what biome`.
 
 Success: the load key is `tutorial/meadow`. The surface is grass over 2-4 dirt over stone. The terrain is perfectly flat. There are no unresolved generator warnings.
 
-5. Remove `focus`. Reopen Studio. Travel until the biome turns up naturally. Only then add decorators, objects and children.
+5. Remove `focus`. Reopen the studio world. Travel until the biome turns up naturally. Only then add decorators, objects and children.
 
 While `focus` is set, the focused biome is forced into the land role for the whole world. Sea and shore correction never runs. A sea biome under `focus` will render as if it were land.
 
@@ -145,7 +145,7 @@ Observable result: level shelves 7 to 29 blocks above water, with occasional hil
 { "terrain3D": "snippet/terrain-3d/cliff" }
 ```
 
-The resulting highest solid block becomes the natural height used by hydrology and ordinary surface placement. Additional exposed floors receive biome surface layers and decorators, overhang undersides use `caveCeilingLayers` or dimension rock, and trees, objects and structures keep their existing placement rules. Inspect a side cut in fresh Studio chunks when tuning — a top-down height preview cannot show covered ledges.
+The resulting highest solid block becomes the natural height used by hydrology and ordinary surface placement. Additional exposed floors receive biome surface layers and decorators, overhang undersides use `caveCeilingLayers` or dimension rock, and trees, objects and structures keep their existing placement rules. Look at a side cut in [3D world](/iris/studio/51-world-3d) or in fresh chunks of a studio world, because a height map from above cannot show covered ledges.
 
 Field ranges and fade rules are in [47 - Volumetric Terrain](/iris/47-volumetric-terrain). Bundled profiles and each biome's numbers are in [Terrain shaping](/iris/biomes/terrain-shaping).
 
@@ -198,7 +198,7 @@ Raise the child `rarity` to shrink its share. Raise `childShrinkFactor` to break
 |-------|------|---------|--------------|
 | `name` | string | `"Subterranean Land"` | Display name in tooling and `/iris what biome`. Required, minimum 2 characters. It is mixed into the biome's own noise seed. If you rename it, scatter and custom-biome selection patterns shift. |
 | `rarity` | int 1-512 | `1` | Divides this biome's share in a region list made entirely of keys. `4` gives a quarter the area of a `1`. Also used, on a different scale, when this biome competes with its own children (see "Children"). |
-| `color` | string | `null` | Hex color for the studio map. Set it when debugging biome distribution visually. |
+| `color` | string | `null` | Hex color for the biome on the maps of Iris Studio. |
 
 ### Minecraft derivatives
 
@@ -301,9 +301,9 @@ Slabs and walls only appear when the dimension has `postProcessing`, `postProces
 
 The JSON key really is `customDerivitives`. The misspelling is baked into the engine field. `customDerivatives` is silently ignored.
 
-Type: `IrisBiomeCustom`, available as the `custom-biome` snippet. Iris compiles these into a datapack. F3 shows `iris:<dimensionLoadKey>/<id>`, using the authored biome ID in lowercase. For example, `id: "mist"` in the `overworld` dimension appears as `iris:overworld/mist`. When distinct definitions share an ID, additional variants use numbered namespaces such as `iris_2:overworld/mist`. These client names apply to existing and newly generated chunks after restarting the server and reconnecting. Use server registry keys, rather than the F3 label, with vanilla registry commands.
+Type: `IrisBiomeCustom`, available as the `custom-biome` snippet. Iris compiles these into a datapack. F3 shows `iris:<dimensionLoadKey>/<id>`, using the authored biome ID in lowercase. For example, `id: "mist"` in the `overworld` dimension appears as `iris:overworld/mist`. When distinct definitions share an ID, additional variants use numbered namespaces such as `iris_2:overworld/mist`. Players see these names after the server has restarted and they have joined again. Use server registry keys, rather than the F3 label, with vanilla registry commands.
 
-To test a custom biome before restarting, see [Preview custom biomes](/iris/10-studio-vscode-schemas#preview-custom-biomes). Studio can keep an existing registered definition or use a vanilla preview for a new biome when enabled.
+To test a custom biome before restarting, see [Preview custom biomes](/iris/25-pack-management#preview-custom-biomes). A studio world can show a vanilla biome in place of one that is not registered yet.
 
 When a biome has any custom derivative, that custom biome becomes the visible biome for the column. `derivative` / `biomeScatter` / `biomeSkyScatter` stop driving what players see. `vanillaDerivative` still drives structure eligibility and tag inheritance. With several entries, `biomeStyle` picks between them per position.
 
@@ -358,7 +358,7 @@ Custom biomes are installed by datapack compilation. A world usually has to be r
 | `decorators` | `IrisDecorator[]` | Grass, flowers, cactus, kelp and similar surface scatter, bucketed by `partOf` (surface, ceiling, shore line, sea surface, sea floor). See [16 - Surfaces, Decorators & Deposits](/iris/16-surfaces-decorators-deposits). |
 | `objects` | `IrisObjectPlacement[]` | `.iob` placements. Split at runtime into surface and carving sets by each placement `carvingSupport`. See [20 - Object Placement](/iris/20-object-placement). |
 | `proceduralObjects` | `IrisProceduralObjects` | Placements for trees, rocks, ruins, coral and other objects built from recipes. They go in its `recipes` list. See [17 - Procedural Objects](/iris/17-procedural-objects). |
-| `structures` | `IrisStructurePlacement[]` | Jigsaw and native placements evaluated where this biome owns the chunk center. |
+| `structures` | `IrisStructurePlacement[]` | Placements of Iris and native structures, evaluated where this biome owns the chunk center. See [18 - Structures Overview](/iris/18-structures-overview#natural-placement). |
 | `floatingChildBiomes` | `IrisFloatingChildBiomes[]` | Floating islands above this biome columns, drawn using another biome materials. See below. |
 | `mergeFloatingChildBiomes` | boolean | When true every floating entry samples independently and islands can overlap. When false (default) one entry is chosen per column. |
 | `deposits` | `IrisDepositGenerator[]` | Blob deposits added on top of regional and dimension deposits. |
@@ -376,9 +376,9 @@ Custom biomes are installed by datapack compilation. A world usually has to be r
 | `caveProfile` | `IrisCaveProfile` | Overrides the region cave profile for this biome. |
 | `hydrologyPolicy` | `IrisHydrologyPolicy` or `null` | Final policy layer for rainfall, pond density, climate zones and their wetness bounds, stream and pond permissions, fluid, water plants, shore biomes, and, for a cave biome, its cave pools and crevasses. Set fields override the selected region and dimension; see [36b - Hydrology Policy](/iris/36b-river-policy). |
 
-The managed Overworld and Underworld mountain roots raise `rainfall` and `pondDensity`, so mountains carry more streams and ponds than the regions around them, and the volcanic biomes set `fluid` to `lava` and `climateZones` to `false`, so their ponds and lakes, and the streams and rivers that start in them, are lava in every climate zone, while a river that only crosses a volcanic biome keeps its own fluid.
+The mountain biomes of Overworld and Underworld raise `rainfall` and `pondDensity`, so mountains carry more streams and ponds than the regions around them, and the volcanic biomes set `fluid` to `lava` and `climateZones` to `false`, so their ponds and lakes, and the streams and rivers that start in them, are lava in every climate zone, while a river that only crosses a volcanic biome keeps its own fluid.
 
-Placements are gathered per chunk from the biome at the chunk center, the cave biome at the same point, the region and the dimension. A surface biome contributes all of its `structures[]`. The cave biome contributes only placements whose resolved anchor is `CAVE_FLOOR`, `CAVE_CEILING`, `CAVE_CENTER` or `CAVE_ANY`. Surface and height-band placements written into cave-biome files are ignored. A placement own `caveBiomes` list is an additional allowlist rechecked at each candidate anchor. See [15 - Caves & Carving](/iris/15-caves-carving) and [21 - Jigsaw Structures](/iris/21-jigsaw-structures).
+Placements are gathered per chunk from the biome at the chunk center, the cave biome at the same point, the region and the dimension. A cave biome adds objects and decorators, but no structures. Put the structures for a cave biome on its region or on the dimension, with `anchor: HEIGHT_BAND`.
 
 ## When a biome uses content this version does not have
 
@@ -386,7 +386,7 @@ A pack authored on a newer Minecraft can name blocks, entities, and vanilla biom
 
 | What is missing | Effect on the biome |
 |-----------------|---------------------|
-| A block in `layers`, `slab`/`wall` palettes, a decorator palette, a deposit, or any other block field on the biome | The biome is excluded. It does not generate on that version and is removed from every region land, sea, shore, and cave pool that listed it, and from `children`, `floatingChildBiomes`, carving entries, `hydrologyPolicy.shoreBiomes`, and structure-placement biome lists. A dimension `subterrainFeatures` entry that names it as `biome` is dropped; one that names it as `childBiome` uses its `biome` instead |
+| A block in `layers`, `slab`/`wall` palettes, a decorator palette, a deposit, or any other block field on the biome | The biome is excluded. It does not generate on that version and is removed from every region land, sea, shore, and cave pool that listed it, and from `children`, `floatingChildBiomes`, carving entries, and `hydrologyPolicy.shoreBiomes`. A dimension `subterrainFeatures` entry that names it as `biome` is dropped; one that names it as `childBiome` uses its `biome` instead |
 | `derivative` | The biome is excluded, exactly as for a block. `derivative` has no fallback of its own |
 | `vanillaDerivative` | The entry is dropped. Structure eligibility falls back to `derivative` and the biome keeps generating |
 | A `biomeScatter` or `biomeSkyScatter` entry | That entry is dropped from the list. Remaining entries still disperse; an emptied list falls through to `biomeScatter`, then to `derivative` |
@@ -405,7 +405,7 @@ Island selection, shape, and altitude use the current world's seed and parent bi
 
 `floatingChildBiomes` builds islands in the air above columns owned by this biome. Each entry names a target biome whose generators, layers, derivative, decorators and objects supply the island look; the entry's own fields control size, shape, altitude, rarity and internal water. With `mergeFloatingChildBiomes: false` (the default), `pickerStyle` and `rarity` choose one entry per column. With it true, every entry samples independently and islands may intersect. With `bottomPaletteMode: "DEPTH"`, a target biome with `lockLayers: true` aligns its bands by source height, including across islands of different thickness and internal air gaps. `MIRROR_TOP` and `CUSTOM` retain their top/underside palette selection.
 
-A floating target does not need to be listed in a region. Iris registers every biome generation can reach — through region roots, carving biomes, `children`, carving replacements, and floating targets — for spawns, placements, structures and lookups.
+A floating target does not need to be listed in a region. Iris registers every biome that generation can reach for spawns, placements, structures and lookups. That covers region roots, carving biomes, `children`, carving replacements and floating targets.
 
 ### Target, footprint and altitude
 
@@ -465,7 +465,7 @@ A floating target does not need to be listed in a region. Iris registers every b
 | `topObjectOverrides` | `[]` | Consumed according to `topObjectMode`. |
 | `bottomObjectMode` | `INHERIT_ONLY` | `INHERIT_ONLY` places nothing on the underside. `MERGE` and `REPLACE` behave identically because there is no inherited bottom set. |
 | `bottomObjectOverrides` | `[]` | Placements flipped 180 degrees around X and set flush against the lowest solid face. Directional blocks (stairs, doors, slabs) will not survive the flip. Use logs, leaves, stone, ice or glass. |
-| `color` | `null` | Studio visualization color. |
+| `color` | `null` | Color on the maps of Iris Studio. |
 
 A [ground filter](/iris/20-object-placement#ground-filter) on an island object checks the island's own blocks: the top block for top objects, including `extraObjects`, and the underside block for `bottomObjectOverrides`. `floatingObjects` have no ground and ignore it.
 
@@ -490,7 +490,7 @@ A [ground filter](/iris/20-object-placement#ground-filter) on an island object c
 
 ## Overworld samples
 
-### Land biome — `biomes/temperate/plains.json`
+### Land biome: `biomes/temperate/plains.json`
 
 ```json
 {
@@ -514,7 +514,7 @@ A [ground filter](/iris/20-object-placement#ground-filter) on an island object c
 
 A shallow band 7 to 23 blocks above the water. Four layers ending in a thick speckled dirt/stone blend so the transition to bedrock rock is not a hard line. The third is a [snippet](/iris/24-pack-mods-snippets): 1 to 3 blocks of dirt and coarse dirt. A stone/andesite `wall` so cliff faces do not show dirt. The real file also carries `decorators`, `objects` and `terrain3D`.
 
-### Parent with a child and a custom biome — `biomes/temperate/oak-forest.json`
+### Parent with a child and a custom biome: `biomes/temperate/oak-forest.json`
 
 ```json
 {
@@ -558,7 +558,7 @@ Needs `generators/flat.json` to exist. Everything else in the file has a working
 3. Add one `generators` link. Make sure the referenced generator file exists.
 4. Define `layers` from the top down: surface, subsoil, then a blend into stone.
 5. Add the key to exactly one region role first: land, sea, shore or cave.
-6. Set the dimension `focus` to the key. Validate. Open Studio. Confirm surface blocks, terrain Y and the relationship to the water line.
+6. Set the dimension `focus` to the key. Validate. Open a studio world. Confirm surface blocks, terrain Y and the relationship to the water line.
 7. Add `wall` if the biome makes cliffs. Then add decorators. Then add objects. One group at a time.
 8. For variants, create the child file and list it in the parent `children`. Never list it in a region.
 9. For colors, tags or mob spawns, add `customDerivitives` with a unique `id` and `category`. Then reopen the world so the datapack installs.

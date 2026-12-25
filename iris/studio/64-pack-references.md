@@ -2,7 +2,7 @@
 title: "Iris Studio: Uses"
 description: "See which file of a pack uses which, find missing files and check what a change will touch"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, references, pack, missing files"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -72,13 +72,8 @@ An unused entry is often a forgotten step. If you made a biome and it never appe
 
 ## Loops
 
-A loop is a chain of links that leads back to its beginning. A loop between the parts of a structure is allowed and useful: a [pool](/iris/studio/63-jigsaw#change-what-is-drawn) names a corridor, and the corridor names the same pool. The corridor then continues until the structure reaches its greatest depth.
+A loop is a chain of links that leads back to its beginning. Two biomes may do this: a forest lists the birch forest as a child, and the birch forest lists the forest. Iris follows children four times at most, so the chain ends. With weights in one of the lists such a loop is an error, and Iris does not load the pack. [Children](/iris/13-biomes#children) shows both kinds of lists.
 
-Two kinds are errors, because they have no end:
+A block of your own is different. When it is based on another block and that one on the first, Iris finds no real block at the end. **Project issues** then says that the file **creates a circular block reference**.
 
-| Loop | Where you see it |
-|---|---|
-| A block of your own is based on another one, and that one on the first | **Project issues** says that the file **creates a circular block reference** |
-| A jigsaw pool has a fallback, and the chain of fallbacks leads back to the pool | The tab **Matches** of a [piece](/iris/studio/63-jigsaw#connect-two-pieces) says **Fallback loop at …** |
-
-To end a loop, click the setting named in the message and choose another file.
+To repair it, click the message and choose another base block.

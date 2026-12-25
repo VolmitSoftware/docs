@@ -21,20 +21,19 @@ Each kind of file has a folder of its own, and a page of its own here. If the wo
 | [`biomes`](/iris/studio/settings/biomes) | One kind of landscape: ground, height, plants, objects | 133 | [Materials](/iris/studio/53-palettes) |
 | [`blocks`](/iris/studio/settings/blocks) | A block with a name of your own | 6 | [Settings](/iris/studio/41-edit-settings) |
 | [`caves`](/iris/studio/settings/caves) | A cave design: tunnels, caverns, or a cave made of noise | 96 | [Caves](/iris/studio/62-cave-explorer) |
-| [`dimensions`](/iris/studio/settings/dimensions) | The world itself: size, water level, regions, caves, rivers | 129 | [Materials](/iris/studio/53-palettes) |
+| [`dimensions`](/iris/studio/settings/dimensions) | The world itself: size, water level, regions, caves, rivers | 126 | [Materials](/iris/studio/53-palettes) |
+| [`doors`](/iris/studio/settings/doors) | The doorways of an object, where structures join it to others | 1 | [Settings](/iris/studio/41-edit-settings) |
 | [`entities`](/iris/studio/settings/entities) | A mob with its name, equipment and abilities | 33 | [Settings](/iris/studio/41-edit-settings) |
 | [`expressions`](/iris/studio/settings/expressions) | A formula that works like a noise style | 12 | [Noise atlas](/iris/studio/68-noise-atlas) |
 | [`generators`](/iris/studio/settings/generators) | The noise that makes hills, plains and sea floors | 32 | [Noise atlas](/iris/studio/68-noise-atlas) |
 | [`image-maps`](/iris/studio/settings/image-maps) | A picture that decides heights, biomes or regions | 56 | [Image maps](/iris/studio/59-image-maps) |
-| [`jigsaw-pieces`](/iris/studio/settings/jigsaw-pieces) | One building block of a structure, with its connectors | 23 | [Structures](/iris/studio/63-jigsaw) |
-| [`jigsaw-pools`](/iris/studio/settings/jigsaw-pools) | A list of pieces to choose from while a structure is built | 7 | [Structures](/iris/studio/63-jigsaw) |
 | [`loot`](/iris/studio/settings/loot) | What chests and mobs hold | 41 | [Settings](/iris/studio/41-edit-settings) |
 | [`markers`](/iris/studio/settings/markers) | Spots inside objects where mobs can spawn | 4 | [Settings](/iris/studio/41-edit-settings) |
 | [`mods`](/iris/studio/settings/mods) | A list of changes to the rest of a pack | 30 | [Settings](/iris/studio/41-edit-settings) |
 | [`procedural`](/iris/studio/settings/procedural) | A recipe that grows trees, rocks and ruins in many versions | 15 | [Objects](/iris/studio/54-objects) |
 | [`regions`](/iris/studio/settings/regions) | A part of the world with its own set of biomes | 29 | [Settings](/iris/studio/41-edit-settings) |
 | [`spawners`](/iris/studio/settings/spawners) | Where, when and how often mobs appear | 13 | [Settings](/iris/studio/41-edit-settings) |
-| [`structures`](/iris/studio/settings/structures) | A building or village made of many pieces | 24 | [Structures](/iris/studio/63-jigsaw) |
+| [`structures`](/iris/studio/settings/structures) | A village, a castle, a dungeon or a group of objects, built from rules | 5 | [Structures](/iris/studio/63-structures) |
 
 ## Parts that many files share {#shared}
 
@@ -46,8 +45,8 @@ Some groups of settings appear in many files. A palette of blocks looks the same
 | [Noise and blending](/iris/studio/settings/noise) | Noise styles, ranges with noise, and how heights are blended | 20 |
 | [Ground, plants and ores](/iris/studio/settings/surface) | Palettes, plants, slopes and ores | 59 |
 | [Placing objects](/iris/studio/settings/object-placement) | Where trees, rocks and houses stand, and how they meet the ground | 113 |
-| [Placing structures](/iris/studio/settings/structure-placement) | Where structures stand, and which ones Minecraft builds itself | 77 |
-| [Generated structures](/iris/studio/settings/structure-layouts) | Towns, castles, stone circles and dungeons made from rules | 184 |
+| [Placing structures](/iris/studio/settings/structure-placement) | Where structures stand, and which ones Minecraft builds itself | 71 |
+| [Generated structures](/iris/studio/settings/structure-layouts) | Towns, castles, stone circles, dungeons and buildings of your own pieces, made from rules | 201 |
 | [Parts of a recipe](/iris/studio/settings/procedural-parts) | Stems, branches, blobs, materials and the other parts of a recipe | 183 |
 | [Buildings in a recipe](/iris/studio/settings/procedural-buildings) | Walls, roofs, rooms and furniture of a recipe | 155 |
 | [Rivers, ponds and lakes](/iris/studio/settings/water) | Rivers, ponds and lakes of a dimension | 147 |

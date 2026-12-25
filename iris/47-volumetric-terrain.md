@@ -2,7 +2,7 @@
 title: "Volumetric Terrain"
 description: "Iris documentation: Volumetric Terrain"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-08T12:00:00.000Z
@@ -84,9 +84,9 @@ The field accepts an inline object or a snippet path:
 }
 ```
 
-The file is `<pack>/snippet/terrain-3d/cliff.json` and contains the profile object at the top level. Subfolders are allowed; the path in the reference is everything after `snippet/terrain-3d/`. The `densityStyle` and `crackStyle` fields inside it can themselves be `snippet/style/<key>` references, nesting further through `fracture`. Studio completions list available snippet files. See [24 - Snippets](/iris/24-pack-mods-snippets).
+The file is `<pack>/snippet/terrain-3d/cliff.json` and contains the profile object at the top level. Subfolders are allowed; the path in the reference is everything after `snippet/terrain-3d/`. The `densityStyle` and `crackStyle` fields inside it can themselves be `snippet/style/<key>` references, nesting further through `fracture`. Iris Studio lists the snippet files of the pack. See [24 - Snippets](/iris/24-pack-mods-snippets).
 
-The modded `/iris studio package` export copies the entire `snippet/` tree so terrain profiles and the style snippets they reference survive; Bukkit `/iris pack package` includes their contents directly in the exported JSON.
+Every export of [Iris Studio](/iris/studio/45-check-export) contains the whole `snippet/` folder, with the terrain profiles and the style snippets they reference.
 
 ## Interaction with other settings
 

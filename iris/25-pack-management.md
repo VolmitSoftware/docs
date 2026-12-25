@@ -2,20 +2,20 @@
 title: "Pack Management"
 description: "Iris documentation: Pack Management"
 published: true
-date: 2026-12-25T03:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Download, validate, clean, package, or update an Iris pack.
+Test, validate, download and update an Iris pack. You edit packs in [Iris Studio](/iris/studio) or in any text editor, and look at them in the game in a [studio world](#studio-worlds).
 
 ## Pack copies
 
 Keep these three copies separate:
 
-- **The authoring copy**, at `packs/<key>/`. What Studio edits and what `/iris create` copies from.
-- **Generation snapshots**, at `<world>/iris/generation/epochs/<epoch>/pack/`. Immutable. Ordinary Bukkit Studio picks up authoring edits automatically; a production world needs an explicit update.
-- **The export**, at `exports/<key>.iris`. A ZIP containing the dimension and its required resources, for distribution.
+- **The authoring copy**, at `packs/<key>/`. This is the copy you edit and the one `/iris create` copies from.
+- **Generation snapshots**, at `<world>/iris/generation/epochs/<epoch>/pack/`. Never edit them. A production world only changes its pack when you run a world update.
+- **The export**, a `<key>.iris` file that you build in [Iris Studio](/iris/studio/45-check-export#compile-an-iris-file). It is a ZIP with every folder of the pack, for distribution.
 
 For generation snapshots, `<world>` is the dimension directory. For example, a CraftBukkit world named `world_iris_moon` with the key `iris:moon` stores its snapshots under `world_iris_moon/dimensions/iris/moon/iris/generation/`. Back up the whole world folder to keep the dimension, its history and the level data together.
 
@@ -23,17 +23,17 @@ Validate the authoring pack before creating or updating a world. Editing that pa
 
 ## Remove an authoring pack
 
-There is no whole-pack removal command. Close Studio and wait for downloads to finish, then remove `packs/<key>/` from the platform's data folder. Existing production worlds keep their saved generation snapshots; removing the authoring copy prevents new worlds and Studio sessions from using it. To delete a world and its terrain, use the separate [world removal commands](/iris/06-worlds-lifecycle#load-unload-and-remove).
+No command deletes a whole pack. Close the studio world, wait for downloads to finish, then delete `packs/<key>/` from the platform's data folder. Existing production worlds keep their saved generation snapshots. Without the authoring copy you cannot create worlds or open studio worlds from that pack. To delete a world and its terrain, use the separate [world removal commands](/iris/06-worlds-lifecycle#load-unload-and-remove).
 
-## Walkthrough: take a pack from workspace to release
+## Take a pack from workspace to release
 
-Run this after the pack works in Studio and before you create or update a production world.
+Do this after the pack works in a studio world and before you create or update a production world.
 
-**1. Place the authoring tree.** `packs/<key>/` must contain at least one `dimensions/*.json`. On Bukkit that is the plugin data folder `packs/`. On Fabric/Forge/NeoForge it is `config/irisworldgen/packs/`.
+**1. Place the authoring tree.** `packs/<key>/` must contain at least one `dimensions/*.json`. On Bukkit that is the plugin data folder `packs/`. On Fabric, Forge and NeoForge it is `config/irisworldgen/packs/`.
 
 **2. Validate and read the result.**
 
-```
+```none
 # Bukkit
 /iris pack validate pack=<key>
 /iris pack status pack=<key>
@@ -43,47 +43,157 @@ Run this after the pack works in Studio and before you create or update a produc
 /iris pack status <key>
 ```
 
-`validate` re-runs every check and publishes the result only while the pack contents and validation context still match. Download replacement, cleanup, and restore invalidate earlier validation; edits that preserve file timestamps still require current validation. `status` prints the last published result, which can be stale after an edit. Continue only when the pack reports loadable with zero blocking errors. Warnings are informational, but read them — unresolved content keys become blocking the moment strict content mode is on. If the console names content unavailable on this Minecraft version, run `/iris pack compat` and decide whether to accept the loss or declare a fallback before you release.
+`validate` runs every check again. `status` prints the last result, which can be stale after an edit. Continue only when the pack is loadable with zero blocking errors. Read the warnings too: unresolved content keys become blocking when strict content mode is on. If the console names content that this Minecraft version does not have, run `/iris pack compat` and decide whether to accept the loss or declare a fallback before you release.
 
 For unknown JSON fields, check the file, line and suggested spelling. Iris groups repeated reads of the same field across pack copies. A compatibility report groups affected resources by registry and key. Use `/iris pack compat pack=overworld` on Bukkit or `/iris pack compat overworld` on modded servers for the full list. In chat, select a suggested command to review it before sending.
 
-**3. Preview cleanup without writing anything.**
+**3. Build the file you share.** Open the pack in [Iris Studio](/iris/studio/45-check-export). **Save ZIP** gives people a pack they can edit further. **Compile .iris** in the desktop app checks the pack and puts it into one `.iris` file. Both take every file of the pack, and **Remove unused files** leaves out the ones that no dimension uses. Keep a ZIP of the full project beside the `.iris` file.
 
-```
-# Bukkit
-/iris pack cleanup <key> mode=preview
+**4. Update an existing world.** Back up the complete world, including generation history, then [stage a production world update](#stage-a-production-world-update).
 
-# Modded
-/iris pack cleanup <key>
-```
+## Studio worlds
 
-Preview is the default on both platforms and touches nothing. Read every candidate. Cleanup finds resources with no inbound reference, which includes resources you load dynamically or reference from something it does not scan. If a candidate is intentional, stop here and leave cleanup unapplied.
+A studio world is a temporary world for looking at a pack while you edit it. Iris applies every saved edit to the chunks you visit next. Existing chunks keep their terrain, and Iris deletes the world when you close it.
 
-**4. Apply cleanup only if the preview was clean.**
+Edit the files in Iris Studio and [connect it to the server](/iris/studio/70-connect-server), or save them in `packs/<key>/` with any text editor. A project export from [Iris Studio](/iris/studio) can include the project files for VSCode and Zed, which give you field names, descriptions and checks while you type.
 
-```
-# Bukkit
-/iris pack cleanup <key> mode=apply
+You need operator access on Bukkit or gamemaster access on a mod loader. Keep the server console visible, because validation errors appear there.
 
-# Modded
-/iris pack cleanup <key> apply
-```
+### Create a pack
 
-Files move into `<pack>/.iris-trash/<timestamp>/` rather than being deleted. Validate again after cleanup. If cleanup took something you needed, `/iris pack restore <key> mode=apply` (Bukkit) or `/iris pack restore <key> apply` (modded) moves the most recent quarantine dump back.
+`/iris studio create name=mypack` on Bukkit writes a small pack:
 
-**5. Package the closure.**
-
-```
-# Bukkit
-/iris pack package dimension=<key>
-
-# Modded
-/iris studio package <key>
+```none
+packs/mypack/
+  dimensions/mypack.json
+  regions/starter.json
+  biomes/starter.json
+  generators/flat.json
 ```
 
-Success is `exports/<key>.iris` plus a completion message. The authoring pack and existing worlds are unchanged. Packaging requires a pack with zero blocking validation errors.
+The starter region uses the one `starter` biome for land, sea and shore. The biome is flat ground at Y 96 with one layer of grass blocks. [26 - Example - Minimal Dimension](/iris/26-example-minimal-dimension) shows all four files.
 
-**6. Update an existing world.** Back up the complete world, including generation history, then use [Stage a production world update](#stage-a-production-world-update).
+A template copies an installed pack instead: `/iris studio create name=mypack template=overworld`. The template must be installed and loadable. Iris does not download it for you.
+
+Project names are lowercase and may contain `a-z`, `0-9`, `_` and `-`, up to 64 characters. If the folder already exists, Iris changes nothing. Without a name, the pack is called `studio`, then `studio2`, `studio3` and so on.
+
+On Fabric, Forge and NeoForge, `create` always copies a template: `/iris studio create mypack` uses the pack `example`, and `/iris studio create mypack overworld` uses another one.
+
+### Edit and test
+
+1. **Open the pack.** `/iris studio open mypack seed=1337` on Bukkit, `/iris studio open mypack 1337` on mod loaders.
+   You arrive in spectator mode near `0,0`. Keep the same seed so that you can compare the same place after each edit. You hear a quiet chime while Iris opens the world, a bell when you enter and a low bass note if opening fails. `general.commandSounds: false` turns command sounds off.
+2. **Make one change**, for example the display `name` in `packs/mypack/biomes/starter.json`. Save once.
+3. **Wait for the hotload result** before you save again. Spigot and Paper show `Engine Hotloaded` on the action bar and play a note. CraftBukkit shows it in chat and can take several seconds. If Iris rejects the edit, the previous version stays active.
+4. **Look at fresh terrain.** Fly to chunks beyond the transition band and run `/iris what biome`.
+5. **Validate.** `/iris pack validate pack=mypack` on Bukkit, `/iris pack validate mypack` on mod loaders. There must be no blocking errors.
+6. **Close.** `/iris studio close` unloads and deletes the temporary world.
+
+On a modded server, wait for the shutdown to finish before you start the server again. If a hotload cannot stop, you cannot open a studio world until the next start.
+
+### Opening requirements
+
+- Complete any requested restart and fix blocking validation errors first. If a pack adds or changes dimension types, custom biomes or biome tags, follow the restart prompt and run `open` again. Edits to objects and structures need no restart.
+- A pack that uses blocks from a custom block plugin waits for that plugin for up to 120 seconds after the server starts. Iris then validates the pack again and continues opening. After a timeout, check the startup log of that plugin, run `/iris pack validate`, then open the studio world again.
+- On Bukkit, `force=true` opens a pack whose only problem is a pending registry restart. It does not skip validation errors.
+- After a server restart, `open` creates a fresh studio world from the saved pack.
+
+### Studio settings
+
+These settings are in `iris.json` under `studio`:
+
+| Key | Default | Meaning |
+|-----|---------|---------|
+| `blendChanges` | `true` | Blends accepted pack edits beside existing chunks in Bukkit studio worlds. Set `false` to see sharp borders from the next accepted edit on. Production worlds ignore this setting, and modded studio worlds always have sharp borders |
+| `previewUnregisteredBiomes` | `false` | Lets a new custom biome use its vanilla derivative during a hotload. Applies on the next pack edit. See [Preview custom biomes](#preview-custom-biomes) |
+| `entitySpawning` | `true` | Turns Iris ambient spawning on in studio worlds. Production worlds ignore this setting |
+| `disableTimeAndWeather` | `true` | Stops weather and the day cycle in studio worlds and sets noon where the server allows it. Night and storm spawners stay quiet until you set `false` or test in a production world |
+| `autoStartDefaultStudio` | `false` | Opens a studio world for the default pack at startup |
+
+`studio.editor` holds the address settings for [the connection to Iris Studio](/iris/studio/70-connect-server).
+
+## Hotload rules
+
+- Edit the server's authoring folder, `plugins/Iris/packs/<pack>` on Bukkit. Iris does not watch another checkout or the pack copy of another server. Normal editor saves, file replacements and FTP uploads count as edits. Iris ignores temporary files and `.iris` files.
+- Iris applies JSON, IOB and PNG edits as soon as the studio world has finished opening. It groups related saves and skips files whose contents did not change.
+- `/iris studio hotload` (or `refresh`) reloads the open pack without a file edit and reads every file again. Wait for `Studio hotloaded.` before you inspect new terrain. On Bukkit the command works from the console too. On modded servers it reloads the studio world of the player who runs it.
+- Iris checks a copy of the edit and starts a generator with it before switching. If that fails, the current generator keeps running. Correct the file and save again. A newer valid save replaces an edit that is still waiting.
+- Height, environment, dimension key, generated dimension type and coordinate scale cannot hotload. Close and reopen the studio world after changing them. Changed registry definitions can also need a server restart. See [11 - Dimensions](/iris/11-dimensions).
+- Existing chunks keep their terrain, biome names, spawns and effects. On Bukkit, changes blend across `generator.generationTransitionWidthBlocks`, so inspect new chunks beyond that band. Fabric, Forge and NeoForge show a sharp border.
+- Edits to `allObjectScaleFactor` on the dimension hotload. New object placements use the new factor. Objects that already stand keep their size, and an explicit scale on a placement overrides the factor. Structures ignore it.
+
+> On Paper-family servers, `/tp` into new studio terrain waits for the destination chunks to load.
+{.is-info}
+
+## Preview custom biomes
+
+When you change a custom biome that Minecraft has already loaded, the studio world keeps using the loaded definition. For example, a new tree placement can take effect while the old grass color remains visible. The restart notice names the affected biomes. Restoring the original definition clears its notice on the next accepted edit.
+
+To preview a biome that Minecraft has not loaded yet:
+
+1. In the `studio` section of `iris.json`, set `"previewUnregisteredBiomes": true`. Run `/iris reload` or wait for the settings change to take effect.
+2. Give the biome a registered `vanillaDerivative`, such as `"minecraft:badlands"`, and save the pack. Without the setting, or with a missing or invalid derivative, the biome blocks the edit.
+3. Check the substitution in the console or run `/iris studio hotload`. For example, `overworld:ash → minecraft:badlands` means that Minecraft uses the badlands definition for the preview. Look at layout and terrain now, and at final colors, sounds and registered spawns after a restart. On modded servers, `/iris studio status` lists pending definitions.
+4. Restart the server. Iris writes the definitions into its startup datapack and checks what Minecraft loaded. An entry stays pending if its contents are missing or different. Open the studio world again for fresh terrain.
+
+This setting only affects studio worlds. On Bukkit, `/iris what biome` can show the biome that Iris recorded for the current chunk.
+
+## Regenerate nearby chunks
+
+> Regeneration replaces builds, changes biomes and removes non-player entities. The command works in studio worlds and in regular Iris worlds. Back up any world you want to keep.
+{.is-warning}
+
+Stand in the target chunk and wait for the pack edit to finish loading. Run `/iris studio regen radius=0` on Bukkit or `/iris studio regen 0` on Fabric, Forge and NeoForge to rebuild just that chunk. A radius of 1 includes its eight neighbors. Radius is measured in chunks along each axis, from 0 to 64. Without a radius, the command rebuilds an 11 by 11 square, which is radius 5.
+
+Iris rebuilds existing chunks with the active pack and reports skipped chunks separately. Unexplored ground stays unexplored. In a world with generation history, each rebuilt chunk uses the current pack for inspection, spawns and effects. Chunks outside the selection keep their recorded version.
+
+One job can run in a world at a time. To stop it, run `/iris studio regen-stop` in that world. A write already underway can finish. Completed chunks stay changed and waiting chunks keep their contents. If the studio world accepts a new pack during a run, Iris starts the full selection again with that pack. Stopping cancels this too.
+
+Bukkit `/iris developer regen` and modded `/iris regen` do the same job. Their default radius is 5 on Bukkit and 0 on modded servers.
+
+## Studio commands
+
+The root is `/iris studio`, with the aliases `std` and `s`. Permissions and the full command tree are in [04 - Commands & Permissions](/iris/04-commands-permissions).
+
+### Bukkit
+
+| Subcommand | Aliases | What it does |
+|------------|---------|--------------|
+| `open <dimension> [seed=1337] [force=false]` | `o` | Closes any open studio world and opens the pack |
+| `close` | `x` | Closes the active studio world |
+| `hotload` | `refresh` | Reloads the active pack and reports the result |
+| `regen [radius=5]` | `rg` | Rebuilds existing chunks around you with the active pack |
+| `regen-stop` | | Stops regeneration in your current world |
+| `create [name=studio] [template=<dimension>]` | `+` | Creates a pack under `packs/<name>` |
+| `editor [pack=overworld]` | | Makes a code that [connects Iris Studio](/iris/studio/70-connect-server) to the pack |
+| `version [dimension=default]` | | Prints the dimension's `version` field |
+| `scoreboard` | `board`, `sidebar`, `sb` | Toggles a sidebar with the region and biome under you, including cave and flooded biomes. Works in a studio world |
+| `regions [radius=500]` | | Samples the regions around you and lists the weight, the share of the noise range and the sampled share of each. Works in any Iris world |
+| `loot [fast=false] [add=true]` | | Opens a virtual chest with the loot tables for the block under you |
+| `spawn <entity> [location]` | `summon` | Spawns an entity of the pack |
+| `tpstudio` | `stp` | Teleports you to the entry point of the studio world |
+| `objects` | `find-objects` | Writes a report of object placements in nearby chunks |
+| `profile [dimension=default]` | | Measures the noise generators of a pack and writes a report |
+
+### Fabric, Forge and NeoForge
+
+Arguments are positional.
+
+| Subcommand | Aliases | What it does |
+|------------|---------|--------------|
+| `open <pack> [seed]` | `o` | Opens the pack as a studio world. The default seed is `1337` |
+| `close` | `x` | Closes the active studio world |
+| `hotload` | `refresh` | Reloads the pack of your studio world |
+| `regen [radius]` | `rg` | Rebuilds existing chunks around you. The default radius is 5 |
+| `regen-stop` | | Stops regeneration in your current world |
+| `create [name] [template]` | `+` | Copies a template pack. The defaults are `studio` and `example` |
+| `editor [options]` | | Makes a code that [connects Iris Studio](/iris/studio/70-connect-server) to a pack |
+| `version [pack]` | | Prints the dimension's `version` field |
+| `regions [radius]` | | Samples the regions around you, from 8 to 1000 blocks. The default is 500 |
+| `status` | | Shows the open studio world and pending definitions |
+| `tpstudio` | `stp` | Teleports you to the entry point of the studio world |
+
+`loot`, `profile`, `spawn` and `objects` need Bukkit. On a mod loader they only say so.
 
 ## Pack workspace
 
@@ -113,11 +223,11 @@ Success is `exports/<key>.iris` plus a completion message. The authoring pack an
 | `overworld` | `https://github.com/IrisDimensions/overworld/releases/latest/download/overworld.zip` |
 | `underworld` | `https://github.com/IrisDimensions/underworld/releases/latest/download/underworld.zip` |
 
-There is no listing lookup, repository-name lookup, branch selector, or implicit download from world and Studio commands. A GitHub branch archive works through `link=https://github.com/<owner>/<repository>/archive/refs/heads/<branch>.zip`. For a direct ZIP with multiple dimensions, Iris uses the shortest dimension key, then alphabetical order, as the destination folder.
+World and studio commands never download a pack for you. A GitHub branch archive works through `link=https://github.com/<owner>/<repository>/archive/refs/heads/<branch>.zip`. For a direct ZIP with multiple dimensions, Iris uses the shortest dimension key, then alphabetical order, as the destination folder.
 
 ### Update an installed pack
 
-Close Studio before replacing its authoring pack.
+Close the studio world before replacing its authoring pack.
 
 ```none
 /iris download pack=overworld overwrite=true
@@ -125,7 +235,7 @@ Close Studio before replacing its authoring pack.
 /iris download link=https://packs.example.test/custom.zip overwrite=true
 ```
 
-Run one command at a time and wait for completion — the download slot never queues a second request. Iris requires a complete ZIP archive, validates the new pack before replacement, and prints the retained backup path; a failed publication restores the previous directory. Replacement uses the complete downloaded pack, so **local edits survive only in the backup.**
+Run one command at a time and wait until it has finished. Iris does not queue a second download. It needs a complete ZIP archive, validates the new pack before replacing the old one, and prints the path of the backup. If the replacement fails, Iris puts the old folder back. The download replaces the whole pack, so **your own edits survive only in the backup.**
 
 After the download completes, validate with `/iris pack validate pack=<key>` on Bukkit or `/iris pack validate <key>` on modded. Existing production worlds keep their current pack until you stage a world update and restart as described below. Read [Existing worlds](#existing-worlds) before you do that.
 
@@ -148,7 +258,7 @@ Modded checks run when a local or dedicated server starts, not when a client mer
 
 ### Replacing the vanilla dimensions
 
-The built-in Overworld and Underworld declare no external datapack imports. On the Paper family and on dedicated Fabric, Forge, and NeoForge servers (plain Spigot supports managed `/iris create` but not exact-slot `/iris replace`):
+This works on the Paper family and on dedicated Fabric, Forge, and NeoForge servers. Plain Spigot supports `/iris create`, but not `/iris replace`.
 
 ```none
 /iris download pack=overworld
@@ -162,9 +272,9 @@ Restart after downloading the packs, then:
 /iris replace minecraft:the_nether type=underworld seed=-987654321
 ```
 
-Restart once more after both replacements report staged. Omit `seed=` to keep that slot's existing saved seed. Custom packs that declare `datapackImports` must first complete the workflow in [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks); all referenced structures must be available before replacement.
+Restart once more after both replacements report staged. Omit `seed=` to keep that slot's existing saved seed.
 
-On Fabric, Forge, and NeoForge the built-in packs need no external datapacks. For a custom pack that declares `datapackImports`, `/iris datapack ingest` cannot install those dependencies — put compatible archives in the target save's `datapacks/` directory before the Iris pack loads, then restart with every input already present.
+The Overworld and the Underworld need no datapacks. If a custom pack places structures from a datapack, install that datapack first and restart. See [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#add-a-structure-datapack).
 
 ## Validate
 
@@ -175,7 +285,7 @@ On Fabric, Forge, and NeoForge the built-in packs need no external datapacks. Fo
 | Bukkit | `/iris pack status [pack=<key>]` (alias `s`) |
 | Modded | `/iris pack status [<pack>]` (alias `s`) |
 
-Omitting the pack validates every visible pack and reports how many are broken. `status` reads the published result instead of re-running anything. A pack is loadable when it has zero blocking errors; `status` prints the blocking count and up to ten warnings plus a "more" count.
+Omitting the pack validates every visible pack and reports how many are broken. `status` prints the last result and runs no check. A pack is loadable when it has zero blocking errors; `status` prints the blocking count and up to ten warnings plus a "more" count.
 
 ### What blocks a pack
 
@@ -190,8 +300,10 @@ Omitting the pack validates every visible pack and reports how many are broken. 
 | Hydrology (`hydrology` and `hydrologyPolicy`): the full settings compile, as a starting world runs it (tiers and their catchments, ranges, areas, bank bands, material palettes, fluid profiles, sea inlet and cave pool bounds, and the `fluid` of every tier, of `ponds` and of `cavePools`), plus whole-number ranges and every `hydrologyPolicy.fluid` | Blocking. See [36 - Hydrology](/iris/36-rivers#validation) |
 | Object surface support | Blocking |
 | `rotation` / `translate` / `scale` on surfaces that do not support them | Blocking |
-| Structure graph. Dimension, region and biome placements need exactly one non-empty backend; native placements allow only an omitted, null or `LEGACY` anchor | Errors blocking, warnings advisory |
-| Native structure replacement envelopes | Blocking |
+| Structures. Every structure file needs a `layout` with exactly one of `town`, `compound`, `site`, `dungeon` and `assembly`. A placement on a dimension, region or biome needs either `structures` or `nativeStructures`, and an `anchor` of `SURFACE` or `HEIGHT_BAND`. A structure in `nativeStructures` must be registered on the server | Blocking. See [18 - Structures Overview](/iris/18-structures-overview#natural-placement) |
+| Object doors. A file in `doors/` needs an object with the same key. Every door lies inside the box of the object, has whole numbers for its position, and doesn't overlap another door | Blocking. See [21c - Generated Structures](/iris/21c-generated-structures#object-doors) |
+| Assemblies, and the `passages` and `caps` of dungeons. Every piece needs a saved object with doors, and a passage needs two. The start and every `min` must fit within `maxSizeChunks`, `count`, their `zone` and the doors that lead to them, and `max` must leave enough pieces for the `count` | Blocking. See [21c - Generated Structures](/iris/21c-generated-structures#assemblies) |
+| `nativeSuppression: REPLACE_SOURCE` outside a dimension, or for an Iris structure without a valid `vanillaSource` | Blocking |
 | Spawner entries pointing at entities that exist, across `spawns` and `initialSpawns` | Blocking |
 | Custom biome spawn category resolution | Blocking |
 | Content keys and block properties | Blocking when `general.strictContentKeys` is on or `-Diris.strictContent` is set, otherwise warnings. Palette-sourced findings stay advisory either way |
@@ -209,13 +321,13 @@ Compatibility checks include content supplied by installed mods. Use `/iris pack
 | `dropped` | One entry or reference is removed and its container keeps generating. A dropped biome scatter entry falls back to the derivative, a dropped loot entry leaves the rest of the table intact |
 | `substituted` | A declared fallback replaced the missing key and the content still generates |
 
-Exclusion cascades. A container that referenced an excluded unit drops the reference, and if that empties a required pool the container is excluded in turn: an object placement with no placeable object left, a jigsaw pool with no pieces left, a structure whose start pool is excluded, a spawner with no spawns left, a loot table with no entries left, a region whose declared land, sea, or shore pool has no compatible biomes left. Sea and shore pools that were omitted remain optional for land-only regions. **If the cascade reaches the dimension the pack is unusable on that version** — a blocking validation error, and world and studio creation are refused.
+Exclusion cascades. A container that referenced an excluded unit drops the reference, and if that empties a required pool the container is excluded in turn: an object placement with no placeable object left, a structure whose layout has no usable object left, a spawner with no spawns left, a loot table with no entries left, a region whose declared land, sea, or shore pool has no compatible biomes left. Sea and shore pools that were omitted remain optional for land-only regions. **If the cascade reaches the dimension, the pack is unusable on that version.** Validation blocks it, and Iris refuses to create a world or a studio world from it.
 
 Lists that only select blocks which already exist are never gated: `edit[].find` and `markers[].mark` on an object placement, loot `filter` lists, `blockDrops[].blocks`, and decorator whitelists and blacklists. A missing key in one of those matches nothing and is not reported.
 
 ### Reading the report
 
-The pack validation line carries the summary, and each pack with findings prints one block, grouped by key and capped at three subjects per key with a `+N more` tail:
+The validation line gives the summary. Each pack with findings then prints one block, grouped by key, with up to three resources per key and `+N more` for the rest.
 
 Report entries identify the affected resource and JSON field. Substitutions name the replacement block. An `(incomplete: …)` result means compatibility could not be fully checked; validate again after startup.
 
@@ -242,52 +354,9 @@ A fallback that is itself missing on the running server counts as missing and is
 
 ## Check a resource before changing it
 
-In [Desktop Studio](/iris/10-studio-vscode-schemas), use **Inspect → Pack references** to look up a file by folder and key. The list follows declared pack resource fields, including weighted entries and references to snippets. Follow a snippet’s users to see which biomes share it. Scripts, dynamically constructed names and external assets may have additional consumers. An empty list alone cannot establish that a file is safe to delete.
+In Iris Studio, open the entry and click its tab [Uses](/iris/studio/64-pack-references). **Used by** lists every setting that names it, and **Uses** lists what it needs. An empty **Used by** list means that no other file of the pack names the entry. A server script or another plugin can still use it.
 
-## Cleanup (unused resources)
-
-| Command | Mode | Behavior |
-|---------|------|-----------|
-| Bukkit `/iris pack cleanup <pack> [mode=preview]` (alias `c`) | `preview` (default) | List candidates. No writes |
-| | `apply` | Move candidates to quarantine |
-| Modded `/iris pack cleanup <pack> [apply]` (alias `c`) | no literal (default) | Preview |
-| | `apply` | Move candidates to quarantine |
-
-Folders scanned for unreferenced JSON: `biomes`, `regions`, `entities`, `spawners`, `loot`, `generators`, `expressions`, `markers`, `blocks`, `mods`.
-
-Applying re-scans from scratch rather than trusting an earlier preview, so a preview you ran an hour ago cannot quarantine something you have since started using. Quarantined files land under `<pack>/.iris-trash/<yyyyMMdd-HHmmss-SSS>/`. A failed apply rolls back what it can and reports any paths still quarantined so you can restore them by hand.
-
-## Restore
-
-| Command | Mode | Behavior |
-|---------|------|-----------|
-| Bukkit `/iris pack restore <pack> [mode=preview]` (alias `r`) | `preview` (default) | List the files in the most recent quarantine dump, plus any destination conflicts |
-| | `apply` | Move them back |
-| Modded `/iris pack restore <pack> [apply]` (alias `r`) | no literal (default) | Preview |
-| | `apply` | Move them back |
-
-Restore operates on the **latest** dump only. It refuses the whole operation when any destination path already exists and reports the conflict list instead of merging. Resolve those by hand first. With no quarantine dump present, nothing is restored and nothing is reported as an error.
-
-## Package (export)
-
-| Command | Syntax |
-|---------|--------|
-| Bukkit | `/iris pack package [dimension=default] [obfuscate=false] [minify=true]` (method alias `pkg`) |
-| Modded | `/iris studio package [<pack>]` (alias `pkg`) |
-
-| Param | Default | What it does |
-|-------|---------|--------------|
-| `dimension` | contextual, else `default` | The dimension to package, including its referenced resources |
-| `obfuscate` | `false` | Rename every object to a random UUID in the export and rewrite placement references to match. Bukkit only |
-| `minify` | `true` | Write JSON with no indentation. Bukkit only. The modded packager always minifies |
-
-Output is `exports/<dimensionKey>.iris`, under the plugin data folder on Bukkit and under `config/irisworldgen/exports/` on modded. A blocking validation error leaves staging and the prior archive untouched. Neither the authoring pack nor an existing world is modified.
-
-**Written to the export:** `dimensions/`, `regions/`, `biomes/`, `generators/`, `expressions/`, `blocks/` (all block definitions in the pack, not just referenced ones), `loot/`, `entities/`, `objects/`, `spawners/`, `markers/`, `image-maps/`, referenced `images/` PNGs, the structure closure, and `package.json` (content hash, timestamp, dimension `version`). The ambient-spawning graph is exported in full — object placements on regions as well as biomes are followed, and spawner entities are collected from both `spawns` and `initialSpawns`.
-
-The export contains only the resource folders listed above.
-
-Bukkit exports include snippet contents directly in the JSON. Modded exports include the `snippet/` JSON tree and keep snippet references. Validate the unpacked tree before you publish an `.iris` artifact.
+Unused files do no harm. When you [export the pack](/iris/studio/45-check-export#export), Iris Studio can leave them out.
 
 ## Stage a production world update
 
@@ -296,7 +365,7 @@ Bukkit exports include snippet contents directly in the JSON. Modded exports inc
 | Bukkit | `/iris pack update-world world=<world> pack=<dimension> confirm=true` |
 | Fabric / Forge / NeoForge | `/iris world update <dimension> <pack-or-pack:dimension>` |
 
-On Bukkit, `/iris developer update-world` and `/iris dev update-world` also run this operation. `pack` accepts alias `dimension`, and `confirm` accepts `c`. Select a loaded production Iris world; Studio worlds use their authoring workflow instead.
+On Bukkit, `/iris developer update-world` and `/iris dev update-world` also run this operation. `pack` accepts alias `dimension`, and `confirm` accepts `c`. Select a loaded production Iris world. A studio world always uses the authoring copy.
 
 | Param | Default | What it does |
 |-------|---------|--------------|
@@ -311,7 +380,7 @@ Iris validates and stages the selected pack, and the running world keeps its cur
 
 Updates must preserve the world seed, physical heights, environment, dimension type, and coordinate scale. Generation mode, fluid baseline, terrain content, and upper-terrain settings can change within that layout. New custom registry definitions can require a server restart.
 
-Selecting an older pack affects future terrain. **It does not undo saved blocks or recreate existing entities.** Keep the complete `iris/generation` directory. Existing chunks use their historical biome definitions for inspection, ambient spawns and effects. To rebuild a selected area with the active pack, see [Regenerate nearby chunks](/iris/10-studio-vscode-schemas#regenerate-nearby-chunks). This replaces builds and removes non-player entities in the affected chunks.
+Selecting an older pack affects future terrain. **It does not undo saved blocks or recreate existing entities.** Keep the complete `iris/generation` directory. Existing chunks use their historical biome definitions for inspection, ambient spawns and effects. To rebuild a selected area with the active pack, see [Regenerate nearby chunks](#regenerate-nearby-chunks). This replaces builds and removes non-player entities in the affected chunks.
 
 ### Existing worlds
 
@@ -319,20 +388,19 @@ A production world has its own copy of the pack, separate from the packs folder.
 
 After an update, existing chunks keep their blocks and new chunks follow the updated pack, which can have other heights and other biome borders at the same place. Iris bends the ground together across the transition band, but a plain can still end at a mountain, and a biome can stop at the edge. Start a new world if the land must match everywhere.
 
-Ordinary Bukkit Studio applies compatible authoring edits while the world is open, without a production update command. See [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas).
+A [studio world](#studio-worlds) needs no update command. It takes edits from the authoring copy while it is open.
 
 ## Related operations
 
 | Task | Where |
 |------|-------|
-| Create a studio project from a template | `/iris studio create` — [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas) |
-| Open VSCode with generated schemas | `/iris studio vscode` — [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas) |
-| Import vanilla objects and structures into a pack | `/iris studio importvanilla` — [19 - Objects](/iris/19-objects) |
-| Structure import and conversion | `/iris structure …` — [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
-| Strict content key enforcement | `settings.general.strictContentKeys` — [03 - Configuration](/iris/03-configuration) |
-| List content unavailable on this Minecraft version | `/iris pack compat` — [Version content compatibility](#version-content-compatibility) |
-| Datapack bootstrap and install | `/iris datapack` — [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
-| Compile a pack into a vanilla worldgen datapack | `/iris datapack export` — [49 - Datapack Export](/iris/49-datapack-export) |
+| Edit a pack with maps, 3D views and forms | [Iris Studio](/iris/studio) |
+| Look at a pack in the game while you edit it | [Studio worlds](#studio-worlds) |
+| Bring your own builds into a pack | [19 - Objects](/iris/19-objects) |
+| Use vanilla structures and structure datapacks | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
+| Stop a pack from loading when a content key is unknown | `general.strictContentKeys` in [03 - Configuration](/iris/03-configuration) |
+| List content that this Minecraft version does not have | `/iris pack compat`, see [Version content compatibility](#version-content-compatibility) |
+| Turn a pack into a datapack for Minecraft without Iris | [49 - Datapack Export](/iris/49-datapack-export) |
 
 See also:
 
@@ -340,7 +408,5 @@ See also:
 - [04 - Commands & Permissions](/iris/04-commands-permissions)
 - [05 - Concepts & Pack Layout](/iris/05-concepts-pack-layout)
 - [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle)
-- [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas)
 - [24 - Snippets](/iris/24-pack-mods-snippets)
 - [27 - Example - Configuring Overworld](/iris/27-example-configuring-overworld)
-- [49 - Datapack Export](/iris/49-datapack-export)

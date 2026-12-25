@@ -2,7 +2,7 @@
 title: "Regions"
 description: "Iris documentation: Regions"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -42,9 +42,7 @@ In this example, Iris targets a quarter of land picks and two thirds of shore pi
 
 Iris automatically samples each region’s land, sea, shore and cave selection noise. It uses the distribution of those samples to divide the list by inverse rarity or weight. With seven equally rare biomes and a `SIMPLEX` style, each entry targets about one seventh of the picks over a large area, including the first and last entries. Vanilla datapack exports target the same shares.
 
-Local results vary. A flat field always picks one entry, and a field with few distinct values can leave entries out. [Child biomes](/iris/13-biomes#children) and image maps can replace the initial pick. Use the Studio biome chart to see what the current view samples.
-
-Existing chunks stay as generated. After upgrading, biome borders in new chunks can shift where they meet explored terrain.
+Local results vary. A flat field always picks one entry, and a field with few distinct values can leave entries out. [Child biomes](/iris/13-biomes#children) and image maps can replace the initial pick. The [maps](/iris/studio/50-maps) of Iris Studio show the share of every biome in view.
 
 ### The shore band
 
@@ -112,12 +110,12 @@ Replace `starter` with the exact load key of your existing biome. List only root
 
 2. Add `"tutorial"` to the dimension `regions` array.
 3. Set `"focusRegion": "tutorial"` on the dimension. This selects that region for every column while you edit.
-4. Validate the pack. Then open Studio on seed `1337` (`/iris studio open <pack> seed=1337` on Bukkit or `/iris studio open <pack> 1337` on mod loaders).
+4. Validate the pack. Then open a studio world on seed `1337` (`/iris studio open <pack> seed=1337` on Bukkit or `/iris studio open <pack> 1337` on mod loaders).
 5. Fly into freshly generated chunks and run `/iris what region`.
 
 Success: it reports `tutorial` everywhere. `/iris what biome` reports `starter`. Validation logs no unresolved keys.
 
-6. Remove `focusRegion`. Reopen Studio. Travel until `tutorial` shows up on its own. Now add sea and shore biomes together, then cave biomes. Validate after each group.
+6. Remove `focusRegion`. Reopen the studio world. Travel until `tutorial` shows up on its own. Now add sea and shore biomes together, then cave biomes. Validate after each group.
 
 ## Walkthrough: make biomes bigger in one region only
 
@@ -152,7 +150,7 @@ For steep coastlines, set `shoreMinimumWidth` or adjust the terrain slope in the
 
 ## Land-only dimensions
 
-`seaBiomes` and `shoreBiomes` are optional in the schema. Leave them empty for a region whose terrain stays above `fluidHeight`: every biome in the region uses positive generator `min` values, and the dimension `landChance` keeps the continental noise on land. A column in such a region that still reaches the shore band or the water line keeps its land biome. When a declared land, sea, or shore pool loses every candidate to version content exclusions, the region is excluded from the dimension. Declare compatible alternatives or block fallbacks to keep that region available on older targets.
+`seaBiomes` and `shoreBiomes` are optional. Leave them empty for a region whose terrain stays above `fluidHeight`: every biome in the region uses positive generator `min` values, and the dimension `landChance` keeps the continental noise on land. A column in such a region that still reaches the shore band or the water line keeps its land biome. When a declared land, sea, or shore pool loses every candidate to version content exclusions, the region is excluded from the dimension. Declare compatible alternatives or block fallbacks to keep that region available on older targets.
 
 ```json
 {
@@ -181,9 +179,9 @@ For steep coastlines, set `shoreMinimumWidth` or adjust the terrain slope in the
 
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|
-| `name` | string | `"A Region"` | Display name shown by `/iris what region` and the studio map. Renaming can change the shore-height pattern. Required, minimum 2 characters. |
+| `name` | string | `"A Region"` | Display name shown by `/iris what region` and the maps of Iris Studio. Renaming can change the shore-height pattern. Required, minimum 2 characters. |
 | `rarity` | int 1-128 | `1` | Controls relative selection weight. `2` gives half the weight of `1`; `8` gives an eighth. Raise it for a region you want as an occasional surprise. Leave it at `1` for the backbone of the world. |
-| `color` | string | `null` | Hex color (`#9BEE61`) used by the Regions view in `/iris studio ui`. Set it when you are visually debugging region distribution. Without it Iris derives a color from the land biomes vanilla derivatives. |
+| `color` | string | `null` | Hex color (`#9BEE61`) for the region on the maps of Iris Studio. Without it the color comes from the `derivative` of the land biomes. |
 
 ### Biome lists
 
@@ -192,9 +190,9 @@ For steep coastlines, set `shoreMinimumWidth` or adjust the terrain slope in the
 | `landBiomes` | keys or weighted biomes | Yes | Candidates for columns whose height ends up above the shore band. This is the list that defines the character of the region. |
 | `seaBiomes` | keys or weighted biomes | No | Candidates for columns below the water line. When empty, those columns keep their land biome. See [Land-only dimensions](#land-only-dimensions). |
 | `shoreBiomes` | keys or weighted biomes | No | Candidates for the vertical band around the water line. Usually beaches and stony shores. Land biomes with a negative summed generator `min` never take a shore biome; see [Land biomes below the water line](#land-biomes-below-the-water-line). |
-| `caveBiomes` | keys or weighted biomes | No | Candidates for the biome used underground for layers, decorators and cave-anchored structures. Omitted or empty lists use the surface biome for biome queries and saved generation history, unless a dimension carving band selects another biome. |
+| `caveBiomes` | keys or weighted biomes | No | Candidates for the biome used underground for layers and decorators. Omitted or empty lists use the surface biome for biome queries and saved generation history, unless a dimension carving band selects another biome. |
 
-Packs without caves, including superflat packs, can omit `caveBiomes`. This fallback does not enable cave generation or add entries to the cave decoration and structure pools.
+Packs without caves, including superflat packs, can omit `caveBiomes`. This fallback does not enable cave generation or add entries to the cave decoration.
 
 List root parents only. Child biomes are declared on their parent via `children` (see [13 - Biomes](/iris/13-biomes)). If you list a child here, it competes as a root as well and breaks the nesting you intended. Keys are load keys relative to `biomes/`. `temperate/plains` means `biomes/temperate/plains.json`.
 
@@ -240,7 +238,7 @@ Everything here applies anywhere this region is selected, on top of what the bio
 |-------|------|---------|--------------|
 | `objects` | object-placement array | empty | `.iob` placements that should exist across the whole region rather than in one biome. Regional landmarks, scattered wrecks. Use `carvingSupport` to choose surface or cave placement. See [20 - Object Placement](/iris/20-object-placement). |
 | `proceduralObjects` | procedural-object settings | empty | Placements for trees, rocks, ruins, coral and other objects built from recipes. They go in its `recipes` list. See [17 - Procedural Objects](/iris/17-procedural-objects). |
-| `structures` | structure-placement array | empty | Jigsaw and native structure placements evaluated where this region owns the chunk center. Use this instead of copying a placement onto every biome in the region. See [21 - Jigsaw Structures](/iris/21-jigsaw-structures). |
+| `structures` | structure-placement array | empty | Placements of Iris and native structures, evaluated where this region owns the chunk center. Use this instead of copying a placement onto every biome in the region. See [18 - Structures Overview](/iris/18-structures-overview#natural-placement). |
 | `entitySpawners` | string[] | empty | Keys under `spawners/` that keep replenishing mobs while a player is in this region. See [23b - Entities & Spawners](/iris/23b-entities-spawners). |
 | `effects` | effect array | empty | Client-side ambience (potion effects, sounds, particles) delivered per player by packet. Use for regional mood. No two players see each other effects. |
 | `loot` | loot settings | empty | Loot tables that apply to containers generated in this region. |
@@ -281,7 +279,7 @@ Region keys listed by the bundled overworld dimension: `frozen`, `hot`, `terralo
 
 ## Placement rules
 
-Region objects obey each placement's `carvingSupport`; cave-only placements do not appear on the surface. Structure placements from the dimension, region, surface biome, and cave biome can all apply to a chunk. The region and biome choices use the chunk center; cave biomes contribute only structures with cave anchors.
+Region objects obey each placement's `carvingSupport`; cave-only placements do not appear on the surface. Structure placements from the dimension, the region and the surface biome can all apply to a chunk. The region and the biome are those at the chunk center.
 
 Region changes affect newly generated chunks. Use fresh terrain when comparing rarity, zoom, or content settings.
 

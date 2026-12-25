@@ -2,7 +2,7 @@
 title: "Iris Studio: Keyboard and mouse"
 description: "Every key and every mouse movement that Iris Studio understands"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, shortcuts, keyboard, mouse"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -38,7 +38,7 @@ On a Mac, use `Command` wherever this page says `Ctrl`. Both work.
 | `Ctrl` + `S` | Opens **Export dimension**. Your draft saves itself, so this is the way to a file on your computer |
 | `Ctrl` + `E` | Opens the settings of the dimension |
 | `Ctrl` + `F` | Opens **Find nested settings** when something is open under **Pack** |
-| `E` | **Edit in Pack**: opens the thing you see in a view |
+| `E` | **Edit in Pack**: opens the thing you see in a view, or the grid of objects |
 | `V` | **Show in Views**: shows the thing that is open under **Pack** |
 | `/` | Opens the list of shortcuts |
 | `Esc` | Closes what is on top. See [Escape](#escape) |
@@ -190,5 +190,7 @@ This is for the [tree of blocks](/iris/studio/69-noise-designer) on the tab **De
 2. The block picker
 3. The sidebar menu in a narrow window
 4. One level of the open entry under **Settings**
-5. A highlight on the map
-6. A generation that is running
+5. A selection in the [grid of objects](/iris/studio/54-objects#work-on-several-objects), or the choice of a place for a [door](/iris/studio/54b-doors)
+6. The open object or noise in **Views**, back to the list
+7. A highlight or a chosen place on the map
+8. A generation that is running

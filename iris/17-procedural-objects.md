@@ -2,7 +2,7 @@
 title: "Procedural Objects"
 description: "Write recipes for trees, rocks, crystals, ruins and other objects that Iris builds from parts"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -76,7 +76,7 @@ Now place it in a biome, in the `objects` list or under `proceduralObjects.recip
 
 Two attempts in 40% of the chunks put down one of the six boulders each. To always get the same one, add its number: `procedural/rocks/mossy-boulder#2` is the third boulder, since counting starts at 0.
 
-A placement can mix recipes and saved models in one `place` list. Regions, structure pieces and other recipes use the same keys.
+A placement can mix recipes and saved models in one `place` list. Regions, structures and other recipes use the same keys.
 
 ## How a recipe grows
 
@@ -861,7 +861,7 @@ Then write `"snippet/procedural-material/weathered-bark"` in the place of a mate
 | `sink` | `0` | The share of the height that goes into the ground, from 0 to 1 |
 | `rootRole`, `canopyRole`, `rootExtension` | none, none, `4` | How a tree meets the ground, see [Roots](/iris/17b-procedural-trees#roots) |
 
-Limits for one variant: 16,384 parts with all copies, 256 copies in one `branches` or `cluster`, 24 levels of nesting, and 256 blocks from the middle in any direction. Pack validation reports a recipe that doesn't load, with the part that is wrong. `/iris pack validate` also warns about recipes with loose blocks: blocks that hold on only by an edge or corner, or touch nothing. The warning names the variants. Only this command looks for them, as it has to draw every recipe; server starts, downloads, new worlds, packaging and Studio saves skip it.
+Limits for one variant: 16,384 parts with all copies, 256 copies in one `branches` or `cluster`, 24 levels of nesting, and 256 blocks from the middle in any direction. Pack validation reports a recipe that doesn't load, with the part that is wrong. `/iris pack validate` also warns about recipes with loose blocks: blocks that hold on only by an edge or corner, or touch nothing. The warning names the variants. Only this command looks for them, as it has to draw every recipe; server starts, downloads, new worlds and hotloads skip it.
 
 ## Which parts make what
 

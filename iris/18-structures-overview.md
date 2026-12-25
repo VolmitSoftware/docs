@@ -2,29 +2,26 @@
 title: "Structures Overview"
 description: "Iris documentation: Structures Overview"
 published: true
-date: 2026-12-24T16:42:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Use objects for single builds, generated layouts or jigsaws for Iris structures with many parts, and native structures for Minecraft or datapack structures.
+Iris can place three kinds of builds: objects for single builds, Iris structures for sites with many parts, and native structures from Minecraft, a datapack or a mod.
 
-## The short version
+## Which one to use
 
-- **One build, repeated.** A rock, a tree, a ruined tower, a bandit camp. Always the same geometry, scattered around. That is an **object**.
-- **A site that Iris plans for you.** A town with roads and fields, a walled fort, a graveyard or a stone circle. You name the buildings and Iris arranges them on the land. That is a **generated structure**.
-- **Pieces that connect at fixed doorways.** A stronghold with rooms and corridors, a tower of stacked floors, a village of hand-built street pieces. That is an **Iris jigsaw structure**.
-- **Something Minecraft already knows how to build.** A vanilla village, a town from a compatible structure datapack, or an ocean monument with its real guardians and loot. That is a **native structure**. Your job is to control it, not rebuild it.
+- **One build, repeated.** A rock, a tree, a ruined tower, a bandit camp. That is an **object**.
+- **A site with many parts.** A town with roads and fields, a walled fort, a graveyard, a stone circle, a crypt under the ground, a monastery joined from your own rooms. You name the buildings and Iris arranges them on the land. That is an **Iris structure**.
+- **Something Minecraft already knows how to build.** A vanilla village, a town from a structure datapack, an ocean monument with its guardians and loot. That is a **native structure**. You decide where it stands and how it meets the ground.
 
-Do not convert between systems as a first move. Objects are not "small jigsaws". A native structure re-imported as objects loses its processors, entities, and spawners.
+## Objects
 
-## 1. Objects
+An object is one `.iob` file, or one [recipe](/iris/17-procedural-objects) that Iris builds objects from. An entry in the `objects[]` list of a biome or region places it. Iris rolls a chance per chunk, then tries that many places at random. Objects have the most tools for fitting terrain: stilts, terrain that rises to meet the build, painted ground, cave floors and ceilings, snow, block replacement, loot and entity markers.
 
-An object is one `.iob` file, or one [recipe](/iris/17-procedural-objects) that Iris builds objects from, and one entry in a biome or region `objects[]` array. The engine rolls a chance per chunk, then attempts that many stamps at random columns. Objects have by far the richest terrain-fitting tools: stilts, terrain vacuuming, surface painting, cave floor and ceiling anchors, snow, block find-and-replace, loot, and entity markers.
+Use an object when the build stays the same and you mostly care about where it stands and how it sits.
 
-Reach for an object when the geometry is fixed and you mostly care about *where* and *how it sits*.
-
-Example: scatter one boulder through a biome, seated one block into the ground:
+This entry scatters boulders through a biome, one block deep in the ground:
 
 ```json
 {
@@ -40,17 +37,13 @@ Example: scatter one boulder through a biome, seated one block into the ground:
 }
 ```
 
-Building and saving the `.iob` is [19 - Objects](/iris/19-objects). Every placement field is [20 - Object Placement](/iris/20-object-placement).
+[19 - Objects](/iris/19-objects) shows how to build and save an `.iob`. [20 - Object Placement](/iris/20-object-placement) has every placement field.
 
-Objects attach to biomes and regions only. A dimension has no `objects[]`.
+Objects belong to biomes and regions. A dimension has no `objects[]`.
 
-## 2. Iris structures
+## Iris structures
 
-An Iris structure is a file in `structures/`. It sets either `layout` or `startPool`.
-
-### Generated structures
-
-A `layout` describes a town, a walled compound, a site of arranged objects or a dungeon. Iris finds level ground, lays roads and walls, and places your buildings on plots. For a dungeon it digs rooms and corridors into the rock. The buildings are saved objects or [recipes](/iris/17c-procedural-buildings), so nothing has to be built in the world first. The built-in Overworld and Underworld use them for all their towns, castles and dungeons, listed in [46 - Built-In Pack Structures](/iris/46-overworld-structures).
+An Iris structure is a file in `structures/` with a `layout`. The layout describes a town, a walled compound, a site of arranged objects, a dungeon or an assembly. Iris finds level ground, lays roads and walls, and places your buildings on plots. For a dungeon it digs rooms and corridors into the rock. An assembly joins saved halls, stairs and rooms at their [doors](/iris/21c-generated-structures#object-doors), above or under the ground. The buildings are saved objects or [recipes](/iris/17c-procedural-buildings). The built-in Overworld and Underworld use layouts for all their towns, castles and dungeons, listed in [46 - Built-In Pack Structures](/iris/46-overworld-structures).
 
 ```json
 {
@@ -65,56 +58,26 @@ A `layout` describes a town, a walled compound, a site of arranged objects or a 
 }
 ```
 
-[21c - Generated Structures](/iris/21c-generated-structures) has complete examples and every setting.
+| Field of `structures/<key>.json` | Default | What it does |
+|---|---|---|
+| `layout` | required | The rules the structure is built from. It holds one of `town`, `compound`, `site`, `dungeon` or `assembly` |
+| `maxSizeChunks` | `8` | How far the structure may reach from its start, in chunks, from 1 to 32 |
+| `loot` | none | Loot tables for the containers in the structure |
+| `edit` | none | Block replacements for every object of the structure, with the same fields as [`edit` on an object placement](/iris/20-object-placement) |
+| `vanillaSource` | none | The vanilla or datapack structure that this one [stands in for](/iris/22-native-structures-datapacks#replace-a-vanilla-structure) |
 
-### Jigsaw structures
+[21c - Generated Structures](/iris/21c-generated-structures) has complete examples and every layout setting. Iris Studio has a [form for them](/iris/studio/63b-generated-structures).
 
-A `startPool` makes the structure a jigsaw. A jigsaw structure is a set of pieces. Each piece is itself an object. The assembler snaps them together through matching connectors until it runs out of depth, space, or candidate pieces. Villages, forts, and strongholds are the shape of the problem. You author the pieces and the graph in Jigsaw Studio. Saved jigsaw structures generate on every supported platform.
+## Native structures
 
-Two layout modes:
+Native means anything in the structure registry of the running server: vanilla, a datapack or a mod. Minecraft builds it with its own blocks, entities, spawners and loot tables. Iris decides whether it generates, where, and how it meets the terrain.
 
-- `PLANAR_JIGSAW` constrains pieces to a grid. That is what you want for roads, halls, and courtyards. Iris classifies every piece by which of its north/east/south/west sides carry connectors. That gives six rotation-independent archetypes: blank, end, straight, corner, tee, and cross. Each archetype gets its own workcell with its own width, height, depth, and enabled flag. They do not have to match each other. They do not have to be square.
-- `SPATIAL_JIGSAW` is freeform in all three axes, for towers, shafts, stacked rooms, and stronghold-style sprawl. It uses one shared workcell.
+- Leave it alone and fix how it sits, with `importedStructures.adjustments`.
+- Turn a structure or a whole family off, with `importedStructures.disabled` or `importedStructures.disabledExact`.
+- Make it rarer or more common, with `importedStructures.frequencyOverrides`.
+- Choose its positions yourself. List it under `nativeStructures` in a placement.
 
-Separately from the mode, a structure declares a compatibility contract. `IRIS_EXTENDED` (the default) gets the full Iris feature set. `VANILLA_PORTABLE` restricts the project so `/iris jigsaw export` can emit it as a real Minecraft 26.2 datapack. The exporter is strict. It rejects the project outright rather than quietly dropping anything it cannot represent.
-
-Example: create a planar project and place the finished structure from a region:
-
-```none
-/iris jigsaw create dimension=<pack> key=forts/border mode=planar width=15 height=15 depth=15
-```
-
-```json
-{
-  "structures": [
-    {
-      "structures": ["forts/border"],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 48,
-      "separation": 16
-    }
-  ]
-}
-```
-
-The whole workflow is [21 - Jigsaw Structures](/iris/21-jigsaw-structures).
-
-`/iris jigsaw` is Bukkit-only and player-only. Fabric, Forge, and NeoForge generate saved jigsaw structures perfectly well. They just have no authoring commands. Author on a Bukkit server and deploy the pack.
-
-## 3. Native structures
-
-Native means anything in Minecraft live structure registry: vanilla, a datapack, or a mod. Minecraft builds it, so you get full fidelity: processors, entities, spawners, and real loot tables. Iris job is to decide whether it generates, where, and how it meets Iris terrain.
-
-Keep a structure native when only its terrain fit or placement needs changing. Convert it to an Iris graph only when its block geometry or graph topology must be edited; conversion creates a separate, potentially lossy copy rather than modifying the registered source.
-
-Four things you can do:
-
-- Leave it generating natively and fix how it sits, with `importedStructures.adjustments` (y shift, stilts, encasing, Y bands).
-- Turn a structure or a whole family off, with `importedStructures.disabled` (prefix and family matching) or `importedStructures.disabledExact` (one key, leaving its variants alone).
-- Ingest a datapack into one dimension with `datapackImports`, so its structures generate in that Iris world.
-- Take positioning away from Minecraft entirely. List registered keys in a placement `nativeStructures` and let Iris choose the start points on its own grid. Add `nativeSuppression: "REPLACE_SOURCE"` on a dimension-level placement to stop the original from also generating on its own.
-
-Example: stop vanilla villages generating on their own, then place the plains variant yourself on an Iris grid, in the dimension file:
+This dimension turns vanilla villages off and places plains villages on a grid of its own:
 
 ```json
 {
@@ -133,69 +96,153 @@ Example: stop vanilla villages generating on their own, then place the plains va
 }
 ```
 
-Ingest, adjustment, disabling, and conversion back into editable Iris resources are all in [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks).
+[22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) covers all of this, and how to add structures from a datapack.
 
 ## Quick reference
 
 | Goal | Use | Guide |
 |---|---|---|
-| Scatter a fixed build across a biome — trees, rocks, ruins, clutter | Object + `objects[]` | [20 - Object Placement](/iris/20-object-placement) |
-| Put pack loot in an object chests | Placement `loot` / `vanillaLoot` | [20 - Object Placement](/iris/20-object-placement) |
-| Spawn mobs from a placed build | Placement `markers[]` plus a `markers/` resource | [20 - Object Placement](/iris/20-object-placement) |
+| Scatter trees, rocks, ruins or clutter across a biome | Object and `objects[]` | [20 - Object Placement](/iris/20-object-placement) |
+| Put pack loot in the chests of an object | Placement `loot` or `vanillaLoot` | [20 - Object Placement](/iris/20-object-placement) |
+| Spawn mobs from a placed build | Placement `markers[]` and a `markers/` file | [20 - Object Placement](/iris/20-object-placement) |
 | Trees, rocks and houses that differ without building each one | Recipe in `procedural/` | [17 - Procedural Objects](/iris/17-procedural-objects) |
 | Town, fort, castle, graveyard, stone circle, crypt or mine | Structure with a `layout` | [21c - Generated Structures](/iris/21c-generated-structures) |
-| Multi-room build that should differ every time | Iris jigsaw structure | [21 - Jigsaw Structures](/iris/21-jigsaw-structures) |
-| Village-style roads, halls, corners, tees, and caps | `PLANAR_JIGSAW` through `/iris jigsaw` | [21 - Jigsaw Structures](/iris/21-jigsaw-structures) |
-| Towers, shafts, stacked rooms, stronghold sprawl | `SPATIAL_JIGSAW` through `/iris jigsaw` | [21 - Jigsaw Structures](/iris/21-jigsaw-structures) |
-| One authored graph that must also work as a vanilla 26.2 datapack | `compatibility: VANILLA_PORTABLE`, then `/iris jigsaw export` | [21 - Jigsaw Structures](/iris/21-jigsaw-structures) |
-| A vanilla structure sits badly in Iris terrain | `importedStructures.adjustments` | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
-| Remove vanilla villages or another whole family | `importedStructures.disabled` | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
-| Remove one key without touching its variants | `importedStructures.disabledExact` | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
-| Disable every vanilla structure, then allow one in a chosen biome | Deny `minecraft:`, then add a biome-level `nativeStructures` placement | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
-| Import vanilla ores, geodes, or snow without vanilla trees | `importedFeatures.enabled` plus `steps` / `disabledSteps` | [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
-| Stop vanilla mobs or merge custom spawn tables | `vanillaDerivative` plus `customDerivitives.spawns` | [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
-| Keep vanilla chest loot, replace it, or fill only empty chests | Native tables vs `FALLBACK` vs `vanillaLoot` | [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
-| Make grown saplings become pack trees | `treeSettings.enabled` plus object `trees[]` | [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
-| Make a datapack structures generate natively | `datapackImports` plus ingest | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
-| Keep a datapack buildings but choose the locations | Disable the namespace, then a `nativeStructures` placement | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
-| Replace a vanilla structure with Iris-positioned starts | Dimension placement with `nativeSuppression: REPLACE_SOURCE` | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
-| Edit one registered vanilla or datapack jigsaw's geometry or graph | `/iris jigsaw convert`, then edit the separate Iris copy | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
-| Bulk-import registered structures and templates | `/iris structure import`, then inspect the copies | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
-| Edit an existing Iris graph you do not own | `/iris jigsaw adopt inspect`, then apply the reviewed plan | [21 - Jigsaw Structures](/iris/21-jigsaw-structures) |
-| Builds stored as vanilla `.nbt` | Include them in a datapack, or import them as objects | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
+| Halls and rooms built by hand, joined differently at every site | Doors in `doors/` and an `assembly` layout | [21c - Generated Structures](/iris/21c-generated-structures#assemblies) |
+| A vanilla structure sits badly in Iris terrain | `importedStructures.adjustments` | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#adjust-a-structure) |
+| Remove vanilla villages or another whole family | `importedStructures.disabled` | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#turn-structures-off) |
+| Remove one structure and keep its variants | `importedStructures.disabledExact` | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#turn-structures-off) |
+| Allow one vanilla structure in one biome only | Disable `minecraft:`, then a `nativeStructures` placement on the biome | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#allow-one-structure-in-one-biome) |
+| Add structures from a datapack | The `datapacks` folder of the main world | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#add-a-structure-datapack) |
+| Choose the positions of a vanilla or datapack structure | `nativeStructures` placement with `nativeSuppression: REPLACE_SOURCE` | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#place-a-native-structure-yourself) |
+| Use a build saved as `.nbt` or `.schem` | Import it in Iris Studio as an object | [19 - Objects](/iris/19-objects) |
+| Import vanilla ores, geodes or snow without vanilla trees | `importedFeatures.enabled` with `steps` or `disabledSteps` | [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
+| Stop vanilla mobs or merge custom spawn tables | `vanillaDerivative` and `customDerivitives.spawns` | [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
+| Keep vanilla chest loot, replace it, or fill only empty chests | Native tables, `FALLBACK` or `vanillaLoot` | [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
+| Make grown saplings become pack trees | `treeSettings.enabled` and object `trees[]` | [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
 
-Packs can use all three systems. Objects handle decoration. Generated layouts and jigsaws handle sites with many parts. Native placements with suppression reposition the vanilla keys they need.
+A pack can use all three kinds side by side.
 
-## How the pieces connect
+## How the parts connect
 
-```
-build in world ──wand──> object (.iob) ──┬── objects[] on a biome/region ──> scattered by chance
-recipe (procedural/) ────────────────────┤
-                                         ├── layout ─────────────────> structure ──┐
-                                         └── jigsaw piece ──> pool ──> structure ──┤
+```none
+build in world ──wand──> object (.iob) ──┬── objects[] on a biome or region ──> scattered by chance
+recipe (procedural/) ────────────────────┘
+                                         └── layout ──> structures/<key>.json ─────┐
                                                                                    │
-registered structure (vanilla / datapack / mod)                                    │
+registered structure (vanilla, datapack, mod)                                      │
         │                                                                          │
-        ├── generates natively, shaped by importedStructures                       │
-        └── listed in a placement's nativeStructures ──────────┐                   │
+        ├── generates by itself, shaped by importedStructures                      │
+        └── listed in nativeStructures of a placement ─────────┐                   │
                                                                ▼                   ▼
-                                              structures[] on a dimension / region / biome
+                                              structures[] on a dimension, region or biome
 ```
 
-An Iris structure and a native structure both arrive through the same `structures[]` array. The difference is whether the entry names Iris assembly resources (`structures`) or registry keys (`nativeStructures`).
+## Natural placement
 
-## Rules that apply to all three
+The `structures[]` list on a dimension, a region or a biome says where structures start. Iris and native structures use the same list and mostly the same fields.
 
-**Keys are relative paths.** Every pack resource is keyed by its path under its own folder, without the extension. `objects/trees/oak/big1.iob` is the object `trees/oak/big1`. `jigsaw-pools/fort/starts.json` is the pool `fort/starts`.
+```json
+{
+  "structures": [
+    {
+      "structures": ["towns/harbour"],
+      "placementId": "harbour-towns",
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 32,
+      "separation": 8,
+      "salt": 90417,
+      "anchor": "SURFACE",
+      "minHeight": 60,
+      "maxHeight": 180
+    }
+  ]
+}
+```
 
-**Only new chunks change.** Editing a placement or a structure control never rewrites terrain that already generated. Every check you run has to happen in chunks generated after the edit.
+| Field | Default | What it does |
+|---|---|---|
+| `structures` | none | Iris structures to choose from. Iris picks one at random, each equally often |
+| `nativeStructures` | none | Registered structures to choose from, see [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#place-a-native-structure-yourself). A placement has either `structures` or `nativeStructures` |
+| `placementId` | none | A name for the placement, see [below](#one-grid-for-several-biomes) |
+| `distribution` | `RANDOM_SPREAD` | How starts are spread, see the next table |
+| `anchor` | `SURFACE` | `SURFACE` starts on the ground. `HEIGHT_BAND` starts underground at a random height between `minHeight` and `maxHeight` |
+| `minHeight`, `maxHeight` | `-2032`, `2032` | World Y. With `SURFACE`, the ground must lie between them. With `HEIGHT_BAND`, the structure starts between them |
+| `terrain` | `SOURCE` | How the ground is prepared, see [below](#terrain-around-a-structure) |
+| `stilt` | none | Columns of blocks under the structure, see [below](#stilts) |
+| `underwater` | `false` | `false` skips a start that lies under water. `true` allows it |
+| `allowWater` | `false` | `true` lets the structure cover and fill river, stream, pond and lake water, see [below](#rivers-and-lakes) |
+| `nativeSuppression` | `NONE` | `REPLACE_SOURCE` stops the vanilla or datapack original. Only on a dimension, see [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#replace-a-vanilla-structure) |
 
-**Production worlds run from a frozen pack copy.** Editing `packs/<pack>` changes nothing until an operator stages an activation and restarts; existing structures and chunks keep the pack they were generated with. Studio worlds read the live pack and hotload JSON and `.iob` edits into newly generated chunks. See [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle).
+Iris looks up the biome and region at the center of the start chunk.
 
-**Placement scope is explicit.** `structures[]` can sit on a dimension, a region, or a biome. Scope is sampled at the center of the start chunk. Cave-biome entries only participate when the placement resolved anchor is `CAVE_FLOOR`, `CAVE_CEILING`, `CAVE_CENTER`, or `CAVE_ANY`. An optional `caveBiomes` allowlist is rechecked at the anchor Iris actually picked. See [15 - Caves & Carving](/iris/15-caves-carving).
+> `underwater` means something else on an object placement. There, `true` places the object only on the sea floor.
+{.is-info}
 
-**Objects never write into native structure pieces.** If any block of an object placement would land inside a live native structure volume, the whole placement is dropped. `forcePlace: true` does not override this. This restriction does not apply to pieces of an Iris jigsaw structure.
+### Distributions
 
-**Command shape.** On Bukkit, Director optional parameters are always `key=value`. Use `/iris structure verify overworld radius=200`. Never use a bare trailing number. The modded loaders use brigadier literals instead.
+| `distribution` | Fields and defaults | Result |
+|---|---|---|
+| `RANDOM_SPREAD` | `spacing` 32, `separation` 8, `salt` 165745296 | One try per grid cell of `spacing` chunks. Starts keep at least `separation` chunks between them. `separation` must be smaller than `spacing`, and `spacing` goes up to 4096 |
+| `DENSITY` | `density` 0.02 | A chance from 0 to 1 for every chunk |
+| `CONCENTRIC_RINGS` | `ringCount` 128, `ringDistance` 32, `ringSpread` 3 | Rings around the world center, like vanilla strongholds: `ringCount` starts in all, `ringSpread` on each ring, `ringDistance` chunks from ring to ring |
 
-**Validate before release.** `/iris pack validate` covers every pack; check one with `pack=<pack>` on Bukkit or `/iris pack validate <pack>` on a modded loader. It compiles the jigsaw graph, checks native-replacement placements, and runs object surface-support, loot, spawner, and block-property checks.
+Give placements with the same `spacing` a different `salt`. Otherwise their structures land in the same chunks.
+
+### One grid for several biomes
+
+Without a `placementId`, Iris derives the identity of a placement from its settings. Two placements with the same settings and structures then collide, and the pack does not load. Give each its own `placementId`.
+
+Placements of Iris structures in different biomes and regions may share one `placementId`. They then share one grid, so their starts keep their distance across borders. A biome's placement replaces the one of its region, and the region's replaces the one of the dimension. Shared placements need the same distribution, `spacing`, `separation`, `density`, ring settings and `salt`. One file cannot use an id twice.
+
+### Terrain around a structure
+
+A layout prepares its own ground. The `mode` in `terrain` adds one of these to an Iris structure:
+
+| `mode` | What it does |
+|---|---|
+| `SOURCE`, `PRESERVE` | Nothing |
+| `BORE` | Clears the space of the structure and a margin around it |
+| `FORCE_CARVE` | Carves a cavern around the structure. `shape` is `BOX`, `ROUNDED` or `ERODED` |
+
+`horizontalPadding`, `ceilingPadding` and `floorPadding` set the margin in blocks. Native structures have more modes, listed with all fields in [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#terrain-modes).
+
+### Stilts
+
+`stilt` puts columns of blocks under the lowest blocks of a structure. They go down through air and water until they reach the ground.
+
+| Field | Default | What it does |
+|---|---|---|
+| `maxDepth` | `64` | The longest column in blocks, up to 4064 |
+| `palette` | cobblestone | A [material palette](/iris/16-surfaces-decorators-deposits#material-palette) for the columns |
+| `spacing` | `1` | One column every so many blocks, up to 64. `1` fills the whole footprint |
+| `supportNonOccluding` | `false` | `true` also starts columns under slabs, fences and other partial blocks. Iris structures only |
+
+### Rivers and lakes
+
+With `allowWater: false`, the parts of a layout keep out of rivers, streams, ponds and lakes. A native structure on the surface is skipped when more than a tenth of its area is such water. The sea, river mouths, shores and banks do not count.
+
+Set `allowWater: true` for something that belongs on the water, such as a bridge or a water mill. If it may also start in the water, set `underwater: true` as well.
+
+## Structure commands
+
+| Command | What it does |
+|---|---|
+| `/iris goto structure <key>` | Teleports you to the nearest one. If there is none, it says why, for example which biome the structure needs |
+| `/iris structure place <dimension> <key>` | Builds an Iris structure where you stand. On mod loaders, leave out the dimension |
+| `/iris structure info <dimension> <key>` | Plans an Iris structure and reports its parts and size, or why it does not fit. On mod loaders, leave out the dimension |
+| `/iris structure list <dimension>` | Writes every structure of the server and the pack to `.iris/structure-index.json` in the pack folder and prints the path. On mod loaders, leave out the dimension |
+| `/iris structure verify <dimension> [radius=48]` | Searches for each structure within so many chunks, up to 1000, and prints what it finds to the console. On mod loaders, `/iris structure verify` counts the structures of the dimension by status, and `/iris structure verify <key>` checks one |
+
+On mod loaders, run these inside the Iris dimension.
+
+## Rules for every kind
+
+**Keys are paths.** The key of a file is its path under its own folder, without the extension. `objects/trees/oak/big1.iob` is the object `trees/oak/big1`. A file in `doors/` has the key of the object whose doorways it lists.
+
+**Only new chunks change.** Changed placements and controls apply to chunks generated after the edit.
+
+**Production worlds use their own copy of the pack.** Edits in `packs/<pack>` reach them through a [world update](/iris/25-pack-management#stage-a-production-world-update). [Studio worlds](/iris/25-pack-management#studio-worlds) use your edits right away.
+
+**Native structures come before objects.** If any block of an object would land inside a native structure, Iris drops the whole object, even with `forcePlace: true`. An Iris structure on the surface works the other way round: it removes the trees and objects that stand in its way.
+
+**Validate before release.** `/iris pack validate` checks layouts, object doors, placements, native structure keys, object surface support, loot, spawners and block properties.

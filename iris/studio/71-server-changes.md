@@ -2,7 +2,7 @@
 title: "Iris Studio: Changes on a server"
 description: "Send your changes to a server, take over changes from it and go back to an older pack"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, server, apply, backup"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -18,7 +18,7 @@ Writing needs a code with the right **Apply enabled**. Make it in the server con
 iris studio editor pack=pine-coast apply=true
 ```
 
-Before you apply, close the in-game Studio on the server if it is open. The page [Monitor](/iris/studio/72-server-monitor) tells you whether the pack is free.
+A [studio world](/iris/25-pack-management#studio-worlds) that is open on the server may stay open. It reloads after you apply, so you can stand in it and watch. Only a world that generates directly from the pack folder has to be stopped first. The page [Monitor](/iris/studio/72-server-monitor) tells you whether there is one.
 
 <div class="studio-demo">
 <p><strong>Apply a change</strong></p>
@@ -48,7 +48,17 @@ Iris does the rest in this order:
 3. It moves the old pack to `plugins/Iris/packs/.backups` and puts the checked copy in its place.
 4. It reads the pack again. Studio compares the result with your draft and shows **Iris verified**, the new revision and the name of the backup folder.
 
-Studio sends up to 12 MiB of changed files at once. For more, [save a ZIP](/iris/studio/45-check-export) and copy it to the server. The file of the dimension itself can be changed but not deleted.
+While a studio world is open, step 3 is different. Iris first copies the old pack to `.backups` and then replaces only the files that changed. If one of them cannot be written, it puts all of them back. After that the studio world reloads, and the land you visit next has your changes.
+
+Studio sends up to 12 MiB of changed files at once, and says **Changes exceed 12 MiB. Export a ZIP.** when there are more. Then [save a ZIP](/iris/studio/45-check-export) and copy it to the server. The file of the dimension itself can be changed but not deleted.
+
+### When the studio world does not reload
+
+The message after applying ends with **Studio world reloaded.** or **Studio world not reloaded.** In the second case your files are on the server, and the studio world still shows the pack from before.
+
+The page **Server changes** then has a list with the reasons under **Studio world not reloaded**. A reason that names a file has a row below it. Click the row, and Studio opens the setting. Fix it and apply again.
+
+A studio world that is open cannot take over some settings, such as [`dimensionHeight`](/iris/studio/settings/dimensions#dimensionHeight). Close it with `/iris studio close` and open it again. [Hotload rules](/iris/25-pack-management#hotload-rules) lists them.
 
 ### When you can apply
 
@@ -56,8 +66,9 @@ Studio sends up to 12 MiB of changed files at once. For more, [save a ZIP](/iris
 |---|---|---|
 | No **Review Apply** on the page | The connection is **Read only**, or your draft has no changes | Read-only: make a code with `apply=true` in the console. No changes: there is nothing to send |
 | **Review Apply** is gray | Iris and Studio have different versions, or **Check for updates** found another state on the server | Install the same version of both, or take over the changes from the server first |
-| **Fix the highlighted fields and project errors before applying.** | A field holds a value that is not allowed, or a file names something that does not exist | Fix the entries in the list. [Project issues](/iris/studio/45-check-export) explains them |
-| **Close in-game Studio and any active engine using this pack before applying.** | A world on the server generates directly from this folder, or the in-game Studio is open | Close it and apply again |
+| **Fix the project errors before applying.** | A field holds a value that is not allowed, or a file names something that does not exist | Fix the entries in the list. [Project issues](/iris/studio/45-check-export) explains them |
+| **A running world uses this pack, or the link ended. Stop the world or connect with a new code.** | A world on the server generates directly from this folder, or the connection is over | Look at [Monitor](/iris/studio/72-server-monitor). Stop the world, or connect again if the page does not answer |
+| **No Apply grant. Connect with a new code from the console.** | The code was made without `apply=true` | Make another one in the console |
 | **Iris rejected the changes. Check the resources and validation report.** | The check of the second copy found an error, so nothing was written | Open the pack in the [desktop app](/iris/studio/73-desktop-app#check-and-build-with-iris) and run **Validate with Iris**. Its report names the file |
 | **Apply could not be confirmed. Check for updates before retrying.** | The answer of the server did not arrive or the pack changed in between | Click **Check for updates**. If the server already has your values, it was applied |
 
@@ -66,6 +77,7 @@ Studio sends up to 12 MiB of changed files at once. For more, [save a ZIP](/iris
 Applying changes the pack in `plugins/Iris/packs`. Iris uses that folder when it makes a new world.
 
 - **Worlds that run already** keep their own copy of the pack. Nothing in them changes, neither the land that exists nor the land that is still to come.
+- **An open studio world** reloads. Chunks that exist keep their terrain, and the chunks you visit next use the new pack.
 - **A new world** that you create after applying uses the new pack.
 - To give an existing world the new pack, run `/iris pack update-world world=myworld pack=pine-coast confirm=true` on the server. Read [Update a world's pack](/iris/06-worlds-lifecycle#update-a-worlds-pack) first. It explains what happens at the border between old and new land.
 
@@ -112,7 +124,7 @@ If you keep all your files, the button reads **Keep local versions**. Click it a
 
 **You want the pack as it was before an apply.** Every apply keeps the pack it replaced on the server:
 
-1. Stop everything that uses the pack: the in-game Studio and worlds that generate directly from the folder.
+1. Close the studio world with `/iris studio close`, and stop worlds that generate directly from the folder.
 2. In `plugins/Iris/packs`, rename the folder of your pack, for example to `pine-coast-old`.
 3. Open `plugins/Iris/packs/.backups`. The folders there have the name of the pack and a long number, such as `pine-coast-40c57a2b-…`. The message after applying names the right one, so keep it if you think that you may want to go back.
 4. Copy that folder to `plugins/Iris/packs` and rename the copy to `pine-coast`.

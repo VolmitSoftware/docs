@@ -160,7 +160,7 @@ errors = []
 
 overworld_dimension = load_json(options[:overworld].join("dimensions", "overworld.json"))
 underworld_dimension = load_json(options[:underworld].join("dimensions", "underworld.json"))
-dimension_fields = %w[dimensionHeight logicalHeight fluidHeight regions regionStyle regionZoom continentalStyle continentZoom coordFractureZoom dimensionAngleDeg landChance landBiomeStyle seaBiomeStyle shoreBiomeStyle caveBiomeStyle carvingEnabled carving upperDimension upperDimensionGap upperDimensionCarving]
+dimension_fields = %w[dimensionHeight logicalHeight fluidHeight regions regionStyle regionZoom continentalStyle continentZoom coordFractureZoom landChance landBiomeStyle seaBiomeStyle shoreBiomeStyle caveBiomeStyle carvingEnabled carving upperDimension upperDimensionGap upperDimensionCarving]
 dimension_fields.each do |field|
   left, right = [overworld_dimension, underworld_dimension].map { |dimension| dimension[field] == "" ? nil : dimension[field] }
   check_geometry(errors, "dimension/#{field}", left, right)

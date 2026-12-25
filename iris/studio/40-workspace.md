@@ -2,7 +2,7 @@
 title: "Iris Studio: The workspace"
 description: "How Views, Pack, Iris, the tabs and the panels of a project fit together"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, workspace, pack, tabs"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -39,7 +39,7 @@ You can drag the line between two areas to make one of them wider. In a narrow w
 | 7 | **Borders** | Draws a line where one biome or region ends and the next begins |
 | 8 | **Water** | Shows water over the biome colors |
 | 9 | **Overview** | Says whether the project is healthy, and starts new things |
-| 10 | **History** | Shows [earlier versions](/iris/studio/43-search-history#look-at-an-older-version) |
+| 10 | **History** | Shows [earlier versions](/iris/studio/43-search-history#look-at-an-older-version). The desktop app has **Linked folder** beside it, which keeps the project and a [folder on your computer](/iris/studio/73b-linked-folder) the same |
 
 Buttons 3 to 8 are there while you look at the map, and **Water** belongs to its layer **Biomes** only. [Maps](/iris/studio/50-maps) explains them.
 
@@ -109,7 +109,8 @@ A pack is a folder of files. Studio sorts them by what they are for, so you do n
 | **Caves** | Cave systems | `caves` |
 | **Trees**, **Plants and rocks**, **Objects**, **Recipes** | Small things that stand in the land. A saved object is always the same, a recipe builds a new one each time | `objects`, `procedural` |
 | **Castles**, **Dungeons**, **Towns**, **Structures** | Large places that Iris puts together from many parts | `structures` |
-| **Building parts** | The houses, rooms and pieces these places are made of | `objects`, `procedural`, `jigsaw-pieces`, `jigsaw-pools` |
+| **Building parts** | The houses, towers and other models these places are made of. Studio puts an object or a recipe here when structures use it | `objects`, `procedural` |
+| **Doors** | The [doorways](/iris/studio/54b-doors) of saved rooms and houses, which Iris joins to others | `doors` |
 | **Creatures**, **Spawns** | Animals and monsters, and where and when they appear | `entities`, `spawners` |
 | **Loot** | What chests and creatures give | `loot` |
 | **Markers** | Named places inside a build, for example where a creature stands | `markers` |
@@ -134,8 +135,10 @@ Studio shows names, not files. A biome in the file `biomes/hot/beach.json` is ca
 | 2 | **New** and the kind, for example **New biome** | Adds one of this kind |
 | 3 | **Search** and the kind | Searches in this list only |
 | 4 | **By name**, **By use** | Sorts by name, or puts first what most other things use. With **By use**, every line shows how many places use it |
-| 5 | **All** | Limits the list to one type. It is there where a kind has several, such as pools and pieces |
+| 5 | **All** | Limits the list to one type. It is there where a kind has several, such as objects and recipes |
 | 6 | An entry | Its picture and its name. Click it to open it |
+
+The lists of trees, plants, objects, recipes and building parts have one more button beside **New**: **Object grid** shows [all of them as pictures](/iris/studio/54-objects#the-object-grid).
 
 ## Add something
 
@@ -155,7 +158,7 @@ Studio shows names, not files. A biome in the file `biomes/hot/beach.json` is ca
 
 | | Name | What it does |
 |---|---|---|
-| 1 | The type | Only for kinds with several: **Recipe** or **Object** for a tree, **Piece** or **Pool** for a building part, **Image map** or **Image**. A shared setting has the field **Setting** instead, which lists [everything you can share](/iris/studio/41-edit-settings#snippets) |
+| 1 | The type | Only for kinds with several: **Recipe** or **Object** for a tree, **Image map** or **Image**. A shared setting has the field **Setting** instead, which lists [everything you can share](/iris/studio/41-edit-settings#snippets) |
 | 2 | **Name** | What you call it. Capital letters and spaces are fine |
 | 3 | **Start with** | What it begins with. **Starter settings** works right away, **Required fields only** fills in what Iris cannot do without. Caves, recipes, noise designs, terrain shapes and buildings offer templates here |
 | 4 | **Create** | Makes it and opens it |
@@ -163,7 +166,7 @@ Studio shows names, not files. A biome in the file `biomes/hot/beach.json` is ca
 
 A dimension needs a region, a region needs a biome, and a biome needs a terrain shape. If the pack has none yet, Studio makes it too and says so, for example **Also creates the terrain shape Terrain**.
 
-Objects and images are not made of settings, so they come from a file on your computer. The button reads **Import object** or **Import image** there.
+Objects and images are not made of settings, so they come from files on your computer. **Object** and **Plant or rock** ask for the files at once and then open [Import objects](/iris/studio/54-objects#import-your-own-object). For a tree of the type **Object** and for an image, the button in the panel does it. Doors are not in **New**: you [set them on the object](/iris/studio/54b-doors#set-a-door).
 
 ## Open an entry
 
@@ -296,7 +299,7 @@ While Studio works on something, it shows what that is, how long it has taken an
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Draft saved** | Your work is stored on this device. While Studio is writing it reads **Saving draft…** |
+| 1 | **Draft saved** | Your work is stored on this device. While Studio is writing it reads **Saving draft…**. With a linked folder it reads **Saved** and **Saving…** |
 | 2 | The position | The middle of the map, in blocks. It is only there while you look at a map |
 | 3 | **Export dimension** | [Checks the pack and saves it](/iris/studio/45-check-export#export) |
 | 4 | **Shortcuts** | Lists the [keys](/iris/studio/46-shortcuts) |
@@ -306,6 +309,7 @@ More buttons can appear in this line:
 | Button | When it is there |
 |---|---|
 | **Unsaved** | Studio could not store your work. Click it and see [Recover a draft](/iris/studio/43-search-history#recover-a-draft) |
+| **Folder not saved**, **… conflicts** and others | The [linked folder](/iris/studio/73b-linked-folder#is-everything-saved) needs you |
 | **Agent access (MCP)** | Always, in the desktop app. It lets [other programs](/iris/studio/74-mcp) work on your project |
 | **Textures offline** | Studio could not load the pictures of the blocks. Click it, then **Retry** |
 

@@ -2,7 +2,7 @@
 title: "Integrations"
 description: "Iris documentation: Integrations"
 published: true
-date: 2026-12-24T04:27:25.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -91,7 +91,7 @@ Install the provider and its dependencies before loading the Iris pack, and wait
 
 The explicit format is `<plugin-id-lowercase>:<native-namespace>/<native-key>`, and the native key can contain more slashes. A matching explicit form takes precedence.
 
-A native ID resolves only when one active provider claims that exact block. If two providers claim it, Iris logs the qualified alternatives and leaves the native ID unresolved — use an explicit ID to select the intended provider. An explicit ID for an unavailable provider does not route to another plugin. Installed blocks and their qualified forms appear in Studio schema completion.
+A native ID resolves only when one active provider claims that exact block. If two providers claim it, Iris logs the qualified alternatives and leaves the native ID unresolved. Use an explicit ID to select the intended provider. An explicit ID for an unavailable provider does not route to another plugin. When [Iris Studio is connected](/iris/studio/70-connect-server) to the server, its block list has the installed blocks and their qualified forms.
 
 Block properties use the palette entry's `data` object or a state suffix, `namespace:key[property=value]`. Only properties supported by that provider have meaning: ItemsAdder and Oraxen blocks expose none and reject nonempty property maps, CraftEngine exposes its block and furniture properties, Nexo exposes its furniture properties. Malformed suffixes and duplicate properties fail resolution.
 
@@ -117,7 +117,7 @@ Use CraftEngine 26.8.2. Use the named key from CraftEngine's content configurati
 }
 ```
 
-Unknown properties and invalid values fail resolution instead of silently using the default state, and Studio schemas list installed blocks and their allowed properties. Wand saves, including imported WorldEdit selections, store CraftEngine's named block ID and complete properties. Object rotation updates standard orientation properties such as `axis` and `facing`. CraftEngine block paste, object previews and undo also work in vanilla worlds with CraftEngine installed.
+Unknown properties and invalid values fail resolution instead of silently using the default state. Wand saves, including imported WorldEdit selections, store CraftEngine's named block ID and complete properties. Object rotation updates standard orientation properties such as `axis` and `facing`. CraftEngine block paste, object previews and undo also work in vanilla worlds with CraftEngine installed.
 
 Use furniture IDs in generated palettes or objects with `variant`, `yaw`, `pitch`, `randomYaw`, and `randomPitch`. Angles must be finite, at least zero, and below 360 degrees. Random angles depend on the world seed and placement coordinates, and an omitted variant selects the first variant in sorted order. Furniture appears after chunk generation; furniture entities are not captured by the wand or spawned by direct paste and previews.
 

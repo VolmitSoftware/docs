@@ -1,14 +1,14 @@
 ---
 title: "Iris Studio: Generated structures"
-description: "Make houses with rooms and furniture, then villages, castles, stone circles and dungeons that Iris arranges by your rules, and place them in the world"
+description: "Make houses with rooms and furniture, then villages, castles, stone circles, dungeons and vaults that Iris arranges by your rules, and place them in the world"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, structures, buildings, villages, castles, dungeons"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A generated structure is a list of rules. You name the buildings, how many there are and what lies between them, and Iris plans a new village, castle or dungeon at every spot. You need no pieces and no connectors, as a [jigsaw structure](/iris/studio/63-jigsaw) does.
+A generated structure is a list of rules. You name the buildings, how many there are and what lies between them, and Iris plans a new village, castle or dungeon at every spot. [Structures](/iris/studio/63-structures) shows how to look at such a plan and where structures stand.
 
 | Kind | What Iris makes |
 |---|---|
@@ -16,13 +16,15 @@ A generated structure is a list of rules. You name the buildings, how many there
 | **Compound** | Buildings inside a wall with towers and a gate: a fort, a castle, a monastery |
 | **Site** | Objects in a ring, in a grid, along an avenue or scattered: a stone circle, a graveyard, a camp |
 | **Dungeon** | Rooms and corridors below the ground, on one or more floors: a crypt, a prison, a mine |
+| **Assembly** | Rooms you built yourself, joined door to door, on the ground, below it or both |
 
 Everything on this page happens in **Pack**. The structure and each of its buildings are files of their own:
 
 | What | Where **Pack** lists it | What it holds |
 |---|---|---|
 | The village, the castle, the dungeon | **Towns**, **Castles**, **Dungeons** and **Structures** | Which buildings, how many, roads, walls, themes |
-| A house, a tower, a well, a standing stone | **Recipes** | Size, walls, roof, rooms, furniture |
+| A house, a tower, a well, a standing stone | **Recipes**, and **Building parts** as soon as a structure uses it | Size, walls, roof, rooms, furniture |
+| The doorways of a saved room | **Doors** | Where [other rooms join](/iris/studio/54b-doors) |
 | A room, a theme, a field, a wall that several files share | **Shared settings** | One part of a structure or a recipe |
 
 ## Make a house
@@ -169,30 +171,35 @@ A click on a picture opens the recipe of that building.
 | **Hamlet** | **Town** | 8 to 12 cottages and a tower along two or three roads, with a well, lamps and wheat fields |
 | **Border fort** | **Castle** | A tower, three to five spruce houses and a well inside a stone wall |
 | **Crypt** | **Dungeon** | 6 to 8 rooms below the ground, with chests, pots and a skeleton spawner in the last room |
+| **Sunken vaults** | **Structure** | 9 to 13 halls, crossings, stairs and cells far below the ground, with one treasure room |
+| **Cloister** | **Structure** | A gatehouse with 7 to 11 covered walks, corners, cells and a chapel around it |
+| **Keep over crypts** | **Structure** | A house or a tower on the surface with vaults below its cellar |
+
+The last three are [assemblies](#assemblies). They bring their pieces as saved objects with doors.
 
 ### Start without a template
 
 ![The kinds of files in the panel New resource](https://media.volmitsoftware.com/iris-assets/studio/structures/kinds.webp)
 
-1. Click **New** and choose **Town**, **Castle** or **Dungeon**. For a stone circle, a graveyard or a camp, choose **Structure**.
+1. Click **New** and choose **Town**, **Castle** or **Dungeon**. For a stone circle, a graveyard or a camp, choose **Structure**. For an assembly, choose **Structure** and then **Assembly** under **Start with**.
 2. Type a name and click **Create**. The structure starts with a house or another object of your project, so Iris can plan it at once.
-3. In the **Design** tab, open **Buildings**, **Main** or **Center** and choose your own object under **Place**. A dungeon needs none, because Iris builds its rooms from the theme.
+3. In the **Design** tab, open **Buildings**, **Main** or **Center** and choose your own object under **Place**. A dungeon needs none, because Iris builds its rooms from the theme. An assembly starts with an object of your pack that has [doors](/iris/studio/54b-doors), so set those first.
 
-The row at the top of the **Structure** tab shows the kind: **Town**, **Compound** for a castle, **Site** or **Dungeon**. **Start pool** stands for a [jigsaw structure](/iris/studio/63-jigsaw).
+The row at the top of the **Structure** tab shows the kind: **Town**, **Compound** for a castle, **Site**, **Dungeon** or **Assembly**.
 
-> A click on another kind in that row replaces the settings of the current one. **Undo** at the top right brings them back.
+> A click on another kind in that row replaces the settings of the current one. Only **Themes**, **Decay** and **Blocks to next site** stay. **Undo** at the top right brings them back.
 {.is-warning}
 
 ### Choose what stands in it
 
-**Buildings**, **Main**, **Center**, **Furniture** and **Objects** are lists of the same form:
+**Buildings**, **Main**, **Center**, **Furniture**, **Objects**, **Rooms**, **Passages**, **Pieces** and **Caps** are lists of the same form:
 
 | Name | What it does | Default |
 |---|---|---|
 | **Place** | The recipes and objects to choose from. Several in one entry share its weight and limits | |
 | **Weight** | How often this entry is chosen compared to the others. 5 beside 1 gives five cottages to one tower | 1 |
 | **Min**, **Max** | How many there are at least, if they fit, and at most. 0 under **Max** sets no limit | 0 |
-| **Zone** | Where it may stand, from the middle (0) to the edge (1). `0` and `0.3` keeps shops at the square, `0.5` and `1` puts a watchtower outside | 0 and 1 |
+| **Zone** | Where it may stand, from the middle (0) to the edge (1). `0` and `0.3` keeps shops at the square, `0.5` and `1` puts a watchtower outside. In a dungeon and an assembly it runs from the way in to the last room | 0 and 1 |
 | **Sink** | How many of its lowest layers go into the ground. Imported houses often need 1 | 0 |
 
 The fronts of all objects face south. The template buildings already do.
@@ -254,11 +261,34 @@ A walled town is larger. Raise **Radius in chunks** by two or three when you add
 | **Entrance** | `STAIRS`, `SHAFT` or `NONE`, and an object of yours over the way in, such as a mausoleum |
 | **Corridors** | The kinds of corridors, such as a paved vault, a mine tunnel or an earthen burrow, with their width, height, doors and rails |
 | **Chambers** | The kinds of rooms Iris builds, with their shape, size, ceiling, pillars and furniture. **Basin** gives a room a pool or a pit, **Gallery** a walk along its walls, and **Secret** hides it behind a wall |
-| **Rooms**, **End**, **End chamber** | Rooms you built yourself, and the last room |
+| **Rooms**, **End**, **End chamber** | Rooms you built yourself, and the last room. A room with [doors](/iris/studio/54b-doors) is entered through any of them |
+| **Passages** | Your own corridors, bends and stairs between the rooms, each with two doors or more |
+| **Caps** | Pieces that close the doors nothing goes on from, such as a bricked-up arch |
 | **Contents** | Chests, spawners and objects, for the rooms, the corridors or the last room |
 | **Overgrowth**, **Lights** | Cobwebs and vines, and the share of the lamps that burn |
 
 **Count** in **Contents** can be a curve from the entrance to the last room. Click the pencil beside it and choose **Curve** to put more chests at the far end.
+
+### Assemblies
+
+![The Design tab of the sunken vaults with their pieces, the sketch of the whole and the settings](https://media.volmitsoftware.com/iris-assets/studio/structures/assembly.webp)
+
+An assembly starts with one object and joins others to its doors, then to theirs. All of them are saved objects with [doors](/iris/studio/54b-doors). [Your own pieces](/iris/studio/63c-own-pieces) shows how to build them.
+
+| Name | What it does | Default |
+|---|---|---|
+| **Start** | The first piece is one of these | |
+| **Pieces** | What goes on from the doors. **Min** is binding here: a spot without room for it stays empty | |
+| **Caps** | What closes the doors nothing goes on from. Without one, Iris walls them up | |
+| **Count** | How many pieces, with the start and without the caps | 6 to 10, up to 64 |
+| **Buried** | **True** puts the pieces below the ground. A piece with a **Sink** still stands on it, like the house of **Keep over crypts** | **False** |
+| **Depth** | How many blocks the floor of a buried start lies below the ground | 14 to 18, from 4 to 64 |
+| **Cover** | How much ground stays above every buried piece | 3, from 1 to 32 |
+| **Dig** | **True** clears the whole box of every piece. **False** clears its rooms only | **False** |
+
+On the surface, the front door of the start stays open as the way in. Buried vaults have none, so give them a start that stands on the ground, or let players find them.
+
+Themes and **Decay** do not change saved objects. Use **Block replacements** to swap their blocks. [Assemblies](/iris/21c-generated-structures#assemblies) in the Iris manual has the three templates as text, and the rules for the land they stand on.
 
 ### Settings of every kind
 
@@ -281,13 +311,9 @@ Villagers, guards and monsters come with the buildings. Give a room a piece of f
 
 ## See the whole plan
 
-The browser draws a picture of every object a structure names, and of the walls, rooms and corridors that Iris builds for it. The slider **Decay** above the pictures shows the objects older, and the file stays as it is.
+The browser draws a picture of every object a structure names, and of the walls, rooms and corridors that Iris builds for it. For an assembly it also joins the pieces to one picture, **Assembly**. The slider **Decay** above the pictures shows the objects older, and the file stays as it is.
 
-The plan itself comes from Iris, so it needs the [desktop app](/iris/studio/73-desktop-app). Open the project there, or [link your browser to the app](/iris/studio/73-desktop-app#share-the-preview-with-the-browser). The structure then appears as a whole, in **Pack** and under **Views → Structures**:
-
-- **Footprint** shows it from above, **Textured model** in blocks.
-- **Outside** and **Level 1**, **Level 2** and so on show the floors of a dungeon.
-- The plus beside **Assembly seed** plans another one from the same rules.
+The [desktop app](/iris/studio/73-desktop-app) shows the plan itself in the same place, in blocks or from above, and plans it again after every change. [Go through the plan](/iris/studio/63-structures#go-through-the-plan) explains its buttons.
 
 ## Place it in the world
 
@@ -301,7 +327,7 @@ The plan itself comes from Iris, so it needs the [desktop app](/iris/studio/73-d
 3. Type `16` under **Spacing in chunks**. The dots on the map are the places Iris tries.
 4. Click **View in 3D** to look at the land around a dot.
 
-**Spacing in chunks** must be more than twice the **Radius in chunks**, or two of them want the same ground. [Place it in the world](/iris/studio/63-jigsaw#place-it-in-the-world) explains the other settings.
+**Spacing in chunks** must be more than twice the **Radius in chunks**, or two of them want the same ground. [Settings of a placement](/iris/studio/63-structures#settings-of-a-placement) explains the others.
 
 Not every dot becomes a village. Iris looks for dry and fairly level ground near the dot, and skips the place if it finds none. In mountains, use a smaller spacing.
 
@@ -320,7 +346,7 @@ The Standard Overworld has finished towns, castles, dungeons and more. They are 
 1. Create a project from **Standard Overworld** and open **Pack**.
 2. Search for `plains-town` and open the structure. Its **Design** tab shows all buildings of the town.
 3. Change what you like. To keep the original, click **Duplicate resource** at the top first.
-4. Click a picture to change that building. **Used by** above its preview counts the files that use it, because the change reaches all of them.
+4. Click a picture to change that building. **Used by** above its preview counts the structures that use it, because the change reaches all of them.
 
 [Built-In Pack Structures](/iris/46-overworld-structures) lists all of them with the regions they stand in.
 
@@ -332,6 +358,7 @@ The Standard Overworld has finished towns, castles, dungeons and more. They are 
 | **needs objects or a center** | A site has nothing to arrange | Add an entry to **Objects** or **Center** |
 | No dots on the map | The region or biome is not in this part of the world | Scroll on the map to see more of the world, or make **Spacing in chunks** smaller |
 | `/iris goto structure` finds none | No spot nearby had level, dry ground and enough room | Smaller spacing, a smaller **Count**, or a flatter biome |
+| An assembly is small, or there is none | Pieces do not fit at the doors, or one has no doors | Look at [what did not fit](/iris/studio/63-structures#what-did-not-fit) in the desktop app, or click [**Validate with Iris**](/iris/studio/45-check-export#validate-with-iris) there |
 | Buildings are missing | The land or the radius had no room for all of them | Raise **Radius in chunks**, or lower **Count** |
 
 The first two are errors. You cannot export until they are gone, because Iris refuses such a pack.

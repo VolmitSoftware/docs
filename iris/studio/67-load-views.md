@@ -2,7 +2,7 @@
 title: "Iris Studio: Load layers"
 description: "Read the map layers Object load, Decorator load and Layer load and find the biome that asks for the most work"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, load, objects, decorators, layers"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -83,7 +83,7 @@ Iris does this work once, when a piece of the world is made. Land that exists al
 | **Decorator load** | It rolls once for each column of blocks. A chunk has 256 columns | More entries. Each one is another 256 rolls per chunk, also if its chance is small |
 | **Layer load** | It goes through the layers in each column and chooses a block for each position | More layers, and thicker ones |
 
-The three layers leave out [caves](/iris/studio/62-cave-explorer), [rivers and lakes](/iris/studio/60-hydrology), [structures](/iris/studio/63-jigsaw) and [noise](/iris/studio/58-noise). These cost time too.
+The three layers leave out [caves](/iris/studio/62-cave-explorer), [rivers and lakes](/iris/studio/60-hydrology), [structures](/iris/studio/63-structures) and [noise](/iris/studio/58-noise). These cost time too.
 
 Afterwards, plants and trees also cost a little on each player's computer, because there is more to draw.
 

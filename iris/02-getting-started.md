@@ -2,16 +2,16 @@
 title: "Getting Started"
 description: "Iris documentation: Getting Started"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Create an Iris world, pregenerate its spawn area, and open Studio for pack editing.
+Create an Iris world, pregenerate its spawn area, and open a pack for editing.
 
 Command syntax differs between the plugin and the mods. Each step gives both forms.
 
-Full command trees and permissions: [04 - Commands & Permissions](/iris/04-commands-permissions). World lifecycle detail: [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle). Studio detail: [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas).
+Full command trees and permissions: [04 - Commands & Permissions](/iris/04-commands-permissions). World lifecycle detail: [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle). Pack editing: [Iris Studio](/iris/studio).
 
 ## Prerequisites
 
@@ -19,7 +19,6 @@ Full command trees and permissions: [04 - Commands & Permissions](/iris/04-comma
 - A Java 25 server or mod instance running
 - Operator access on Bukkit (the `iris.all` permission), or permission level 2 / gamemaster on modded for anything that mutates state
 - The managed `overworld` and `underworld` packs present, or your own pack installed under the platform's packs directory
-- Any external datapacks declared by a custom pack installed through the platform-specific workflow. The built-in Overworld and Underworld packs declare none
 
 ## Command syntax
 
@@ -31,7 +30,7 @@ On Bukkit, use `key=value` for optional and contextual parameters. Required para
 
 Parameters marked contextual, like `world` on pregen, normally come from where you stand. They also never take a positional. Name them with `key=` when you need to override them.
 
-On Fabric, Forge, and NeoForge, arguments are positional and pregen options are literal flags.
+On Fabric, Forge, and NeoForge, arguments are positional and pregen options are literal flags. `download`, `replace` and `studio editor` also take `key=value`.
 
 | Platform | Required args | Optional args | Example |
 |---|---|---|---|
@@ -84,7 +83,7 @@ Stage each replacement, then restart once to apply them. Replacing `minecraft:ov
 
 #### Install the bundled Overworld and Nether pair
 
-On a Paper-family server with early plugin bootstrap, the built-in `overworld` and `underworld` packs can replace the two canonical vanilla slots. Plain Spigot cannot use this exact-slot path. The built-in pair declares no external datapacks:
+On a Paper-family server with early plugin bootstrap, the built-in `overworld` and `underworld` packs can replace the two canonical vanilla slots. Plain Spigot cannot use this exact-slot path:
 
 ```none
 /iris download pack=overworld
@@ -116,7 +115,7 @@ Alias `c`. You cannot pass `seed` without also passing `pack`.
 
 The `pack:dimension` form has to be **quoted** (for example, `"custom_pack:dimensions/sky"`) because Brigadier's unquoted string type does not accept a colon. Use a bare pack such as `overworld` when its dimension key matches its name.
 
-If the pack is not installed, create refuses without downloading anything. Install `overworld` or `underworld` with the matching `pack=` download command, or install another pack with `link=<zip-url>`. Modded `/iris datapack ingest` does not install datapacks, so place any external datapacks declared by a custom pack in this save's `datapacks/` directory yourself. Restart with the Iris pack and all of its declared imports present, then run create. The built-in Overworld and Underworld need no external archives.
+If the pack is not installed, create refuses without downloading anything. Install `overworld` or `underworld` with the matching `pack=` download command, or install another pack with `link=<zip-url>`. Restart, then run create.
 
 ```none
 /iris create myworld overworld 1337
@@ -131,7 +130,7 @@ Confirm with `/iris world status`, which lists each loaded Iris level with its p
 ## 2. Load a world (plugin only)
 
 ```none
-/iris load <world>
+/iris loadWorld <world>
 ```
 
 Alias `import`. It requires the managed dimension directory to already exist on disk, then registers the world with the server.
@@ -180,29 +179,28 @@ A 352-block radius at `0,0` covers chunks -22 through 22 on both axes: **45 × 4
 ### Plugin
 
 ```none
-/iris pregen start radius=<radius> [world=…] [center=x,z|me] [gui=true|false] [serial=true|false]
+/iris pregen start radius=<radius> [world=…] [center=x,z|me] [serial=true|false]
 ```
 
 | Parameter | Aliases | Default | What it does |
 |---|---|---|---|
 | `radius` | `size` | required | Radius in blocks. Must be greater than 0. Completion emits `radius=`. A bare positional radius is also accepted |
-| `world` | — | your current world | Target world. Contextual, so it must be keyed when you override it — typically when running from console |
+| `world` | — | your current world | Target world. Contextual, so it must be keyed when you override it, for example from the console |
 | `center` | `middle` | `0,0` | Center point. `me` uses the running player's position |
-| `gui` | — | `true` | Open the pregen progress window. Set false on a headless server |
 | `serial` | — | `false` | Generate one chunk at a time. Requires a Paper-compatible server |
 
 ```none
-/iris pregen start radius=352 world=myworld center=0,0 gui=false
+/iris pregen start radius=352 world=myworld center=0,0
 ```
 
-Immediately run `/iris pregen status`. It should report a 2,025-chunk job that advances without a growing failure count.
+A player who runs the command sees the progress in a boss bar. `/iris pregen status` also works from the console. It should report a 2,025-chunk job that advances without a growing failure count.
 
 Control it with `/iris pregen stop` (alias `x`), `/iris pregen pause`, and `/iris pregen status`. **`resume` is an alias of `pause`, and `pause` is a toggle**. There is no distinct resume command. Running either one on a paused job resumes it and on a running job pauses it.
 
 ### Mod
 
 ```none
-/iris pregen start <radius> [dimension] [at <x> <z>] [gui] [sync] [nocache]
+/iris pregen start <radius> [dimension] [at <x> <z>] [sync] [nocache]
 ```
 
 | Piece | What it does |
@@ -210,43 +208,45 @@ Control it with `/iris pregen stop` (alias `x`), `/iris pregen pause`, and `/iri
 | `radius` | Blocks, 1–100000 |
 | `dimension` | Optional target level. Defaults to the dimension you are in |
 | `at x z` | Optional center. Defaults to 0, 0 |
-| `gui` | Ask for the progress map window on the server display. Silently ignored when no GUI can be launched |
 | `sync` | Synchronous chunk writes |
 | `nocache` | Disable the resumable checkpoint cache. Caching is on by default, which is what lets a stopped job pick up where it left off |
 
-The three flags are combinable in any order and each may appear once, but **`at <x> <z>` must come before any flag.** `/iris pregen start 100 gui at 0 0` is a syntax error. `/iris pregen start 100 at 0 0 gui` is fine.
+The two flags work in any order and each may appear once, but **`at <x> <z>` must come before any flag.** `/iris pregen start 100 sync at 0 0` is a syntax error. `/iris pregen start 100 at 0 0 sync` is fine.
 
 ```none
 /iris pregen start 352 irisworldgen:myworld at 0 0 sync
 ```
 
-Run `/iris pregen status` right away and confirm the target dimension, total, and generated count. Stop before retrying with different flags. As on Bukkit, `pause` and `resume` are the same toggle. Progress shows in the client mod HUD when present, otherwise a boss bar or the console.
+Run `/iris pregen status` right away and confirm the target dimension, total, and generated count. Stop before retrying with different flags. As on Bukkit, `pause` and `resume` are the same toggle. The player who started the job sees a boss bar, or the HUD of the Iris client mod when it is installed.
 
-## 5. Open a Studio
+## 5. Edit a pack
 
-Studio worlds are transient: they are discarded when you close them and any leftovers are purged at startup. Saving JSON and object edits in the pack folder updates newly generated Studio chunks. Production worlds require the [pack update workflow](/iris/25-pack-management).
+Packs are edited in [Iris Studio](/iris/studio), an editor that runs in your browser or as a desktop app. [Your first dimension](/iris/studio/10-first-dimension) starts there without a server. To open a pack that is installed on your server, [connect Iris Studio to it](/iris/studio/70-connect-server):
+
+```none
+/iris studio editor pack=overworld
+```
+
+To see your changes in the game, open the pack in a Studio world. This is a temporary world: Iris discards it when you close it and removes leftovers at startup. When a file in the pack folder is saved, newly generated chunks use the change. Production worlds need the [pack update workflow](/iris/25-pack-management).
 
 ### Plugin
 
 ```none
 /iris studio create [name=…] [template=…]
 /iris studio open <dimension> [seed=…]
-/iris studio vscode [dimension=…]
 /iris studio close
 ```
 
 | Command | Aliases | Notes |
 |---|---|---|
-| `create` | `+` | Both parameters are optional, so **neither takes a positional value** — use `name=mypack`. With no template it scaffolds a minimal starter pack (`dimensions/`, `regions/`, `biomes/`, `generators/` with one of each). With a template it copies an installed pack |
-| `open` | `o` | Opens a temporary studio world for a pack. `dimension` is required and positional. `seed` is optional (alias `s`) and defaults to `1337` |
-| `vscode` | `vsc` | Writes and opens a `.code-workspace` with live registry schemas. `dimension` is optional, so keyed only, and defaults to `default` |
-| `close` | `x` | Discards the studio world |
+| `create` | `+` | Both parameters are optional, so neither takes a positional value. Use `name=mypack`. Without a template you get a minimal starter pack with one file each in `dimensions/`, `regions/`, `biomes/` and `generators/`. A template copies an installed pack |
+| `open` | `o` | `dimension` is required and positional. `seed` (alias `s`) defaults to `1337` |
+| `close` | `x` | Discards the Studio world |
 
-The studio group itself has aliases `std` and `s`. Default create name is `studio`. If a project by that name already exists, Iris picks the next free name rather than failing.
+The group has the aliases `std` and `s`. The default name for `create` is `studio`. If a project by that name already exists, Iris picks the next free name.
 
 ```none
 /iris studio open overworld seed=1337
-/iris studio vscode dimension=overworld
 ```
 
 ### Mod
@@ -254,29 +254,20 @@ The studio group itself has aliases `std` and `s`. Default create name is `studi
 ```none
 /iris studio create [name] [template]
 /iris studio open <pack> [seed]
-/iris studio vscode [pack]
-/iris studio update [pack]
 /iris studio close
 ```
 
 | Command | Aliases | Notes |
 |---|---|---|
-| `create` | `+` | Name defaults to `studio`, template defaults to **`example`**. This differs from the plugin, where omitting the template scaffolds a starter pack instead. The template pack must already be installed |
-| `open` | `o` | Pack is required. Seed defaults to `1337` |
-| `vscode` | `vsc` | Writes the workspace and opens it |
-| `update` | — | Regenerates the workspace schemas without opening anything |
-| `close` | `x` | Discards the studio world |
-
-Group aliases are `std` and `s`.
+| `create` | `+` | The name defaults to `studio` and the template to `example`. The template pack must be installed |
+| `open` | `o` | The pack is required. The seed defaults to `1337` |
+| `close` | `x` | Discards the Studio world |
 
 ```none
 /iris studio open overworld 1337
-/iris studio vscode overworld
 ```
 
-A number of Bukkit studio and content tools refuse on modded. They print an explanatory message rather than half-working. The list is `importvanilla` (`importv`, `iv`), `loot`, `profile`, `spawn`/`summon`, `objects`/`find-objects`, the object `we`, `studio`, and `convert` subcommands. Structure `import`/`import-all`/`reimport` and datapack `ingest`/`pull`/`remove` also refuse. Do authoring work on a Bukkit server and copy the pack folder across. External datapacks are separate: install each compatible archive directly in the target modded save's `datapacks/` directory before loading the Iris world.
-
-Edit the pack files under `packs/overworld/`. Save a valid change and enter new chunks to see it. Close Studio with `/iris studio close`.
+`studio loot`, `profile`, `spawn` and `objects` and `object we` and `convert` work on Bukkit only. On a mod loader they print a message.
 
 ## Quick reference
 
@@ -285,7 +276,7 @@ Edit the pack files under `packs/overworld/`. Save a valid change and enter new 
 ```none
 /iris create name=myworld type=overworld seed=1337
 /iris tp myworld
-/iris pregen start radius=352 world=myworld center=0,0 gui=false
+/iris pregen start radius=352 world=myworld center=0,0
 /iris pregen status
 /iris studio open overworld seed=1337
 /iris studio close

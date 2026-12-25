@@ -2,7 +2,7 @@
 title: "Iris Studio: Pregeneration"
 description: "Generate a square of chunks as a trial in the desktop app, and prepare a whole world on a server"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, pregeneration, chunks, desktop"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -67,7 +67,7 @@ To look at a whole region of 1,024 chunks, use the [3D world](/iris/studio/51-wo
 A real pregeneration runs on the server, in a world that exists. First [put your pack on the server and make a world](/iris/studio/21-course-play). Then run this in the console or in the game:
 
 ```none
-/iris pregen start radius=2000 world=myworld center=0,0 gui=false
+/iris pregen start radius=2000 world=myworld center=0,0
 ```
 
 | Option | Default | What it does |
@@ -75,7 +75,6 @@ A real pregeneration runs on the server, in a world that exists. First [put your
 | `radius` | you must set it | How far to go from the center, in blocks, not in chunks |
 | `world` | the world you are in | The world to fill. The console needs it |
 | `center` | `0,0` | The middle, as block X and Z |
-| `gui` | `true` | Opens a progress window on the computer of the server. `false` leaves it closed |
 
 The area is a square. Its size in chunks grows quickly:
 

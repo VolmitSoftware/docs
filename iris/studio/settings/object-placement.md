@@ -2,7 +2,7 @@
 title: "Settings: Placing objects"
 description: "Where trees, rocks and houses stand, and how they meet the ground"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, object-placement"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -324,7 +324,7 @@ Used by [Object as a part: Mirror](/iris/studio/settings/procedural-parts#partob
 
 ### Place mode {#values-objectplacemode}
 
-Used by [Structures: Place mode](/iris/studio/settings/structures#placeMode), [Noise cave: Default object place mode](/iris/studio/settings/caves#caveprofile-defaultObjectPlaceMode), [Object placement: Mode](#objectplacement-mode).
+Used by [Noise cave: Default object place mode](/iris/studio/settings/caves#caveprofile-defaultObjectPlaceMode), [Object placement: Mode](#objectplacement-mode).
 
 | Value | What it does |
 |---|---|
@@ -348,4 +348,4 @@ Used by [Structures: Place mode](/iris/studio/settings/structures#placeMode), [N
 | `VACUUM_WAVY` | Like `VACUUM`, with gentle waves in the slope. `waveAmplitude` and `waveScale` in `vacuumSettings` change them. |
 | `PAINT` | Pushes every column of the object down to the ground, as if it melted over the hills. |
 | `FLOATING` | Places the object in the air. The y and `yRandom` of translate alone decide how high. |
-| `STRUCTURE_PIECE` | Used by Iris itself for the pieces of Minecraft's structures. Do not pick it for objects. |
+| `STRUCTURE_PIECE` | Used by Iris itself for the buildings of a structure. Do not pick it for objects. |

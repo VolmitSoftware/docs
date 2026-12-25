@@ -2,7 +2,7 @@
 title: "Iris Studio: Check and export"
 description: "What every message means, how to fix it, and all the ways to take your pack with you"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, export, issues, zip, datapack"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -72,6 +72,7 @@ If you deleted the entry by mistake, **Undo** is quicker.
 | **Creates a circular block reference to …** | A block of your pack is based on itself, maybe through another one | Open one of them and choose a normal block |
 | **minPicked exceeds maxPicked** and similar | The smallest number is above the largest | Swap them or change one |
 | **logicalHeight must be between 0 and …**, **dimensionHeight needs a range …** | The height of the world, its logical height and the sea level do not fit together | Click the message, then **Edit build limits** |
+| **Is not an object that Iris can load** | The `.iob` file of a placed object has an old format or holds something else | Click the message, then replace the object with a schematic or with a build you save with [`/iris object save`](/iris/19-objects) |
 | **… is not a tunnel or cavern.** | An underground river needs a cave that is a tunnel or a cavern | Choose another cave |
 | A message about `hydrology` or `hydrologyPolicy` | Rivers, lakes or cave water have a value that cannot work. The message says what to set, for example **Choose at least one block for …** | Click it. [Water](/iris/studio/60-hydrology) explains the settings |
 | A message about `imageMaps` | A picture that shapes the land is missing or has the wrong type | Click it. See [Image maps](/iris/studio/59-image-maps) |
@@ -107,7 +108,7 @@ There can be more groups. Click one to see what is in it.
 |---|---|
 | **Block compatibility** | Blocks and states that are not in the block catalog |
 | **Unlisted keys** | Entries with settings that Iris does not know |
-| **Unused** | Everything that the dimension does not use. It does no harm, and it is in the ZIP |
+| **Unused** | Only in **Overview**. Everything that the dimension does not use. It does no harm. The export can [leave it out](#leave-out-unused-files) |
 
 If you ignored warnings, **Manage ignored warnings** brings you to them.
 
@@ -132,7 +133,25 @@ A ZIP is also the best backup. **Open ZIP** on the start page turns it into a pr
 | **Compile .iris** | One compiled file | No | Yes |
 | **Minecraft datapack** | A world for Minecraft without Iris | No | Yes |
 
-**Export pack folder** makes a folder with the name of your dimension at the place you choose. There must not be a folder of that name yet.
+**Export pack folder** makes a folder with the name of your dimension at the place you choose. There must not be a folder of that name yet. To keep a folder up to date while you work, [link it](/iris/studio/73b-linked-folder) instead.
+
+Two switches below the buttons change what **Save ZIP**, **Export pack folder** and **Git handoff** write. Both start on **False**.
+
+| Name | What it adds or leaves out |
+|---|---|
+| **VSCode and Zed files** | Adds project files for these two text editors, so that they suggest settings and values while you [edit the JSON files](/iris/studio/73b-linked-folder#edit-the-files-in-vscode-or-zed). A server ignores them |
+| **Remove unused files** | Leaves out [files that the pack does not use](#leave-out-unused-files) |
+
+### Leave out unused files
+
+A pack collects things over time: a tree you tried and took out again, or the loot table of a chest that is gone. **Remove unused files** leaves them out of the export. Your project keeps them.
+
+1. Click **Export dimension** and set **Remove unused files** to **True**.
+2. The button beside it says how many files that are and how large they are together. Click it to see the list. **Show … more** loads the rest.
+3. Click a file in the list to open it, if you are not sure about it.
+4. Click **Save ZIP**.
+
+Studio looks for unused biomes, regions, terrain shapes, noise designs, objects, structures, loot tables, creatures, spawners, markers and blocks of the pack. A file counts as used when a dimension names it, or another file that is used itself. Files in all other folders stay, together with everything they name, because Iris can find those without a name. If a plugin or a command on your server uses an object by its name, leave the switch off.
 
 ## Git handoff
 
@@ -170,14 +189,18 @@ Iris loads the pack the way a server does and reports what it finds. This is the
 
 ### Compile an .iris file
 
-An `.iris` file is the pack in one file, with only what the dimension uses.
+An `.iris` file is the pack in one compiled file.
 
 | Name | What it does |
 |---|---|
 | **Minify JSON** | Leaves out spaces and line breaks, which makes the file smaller. Switch it off if you want to read the files inside later |
+| **Hide object names** | Gives every object in the file a random name, so nobody can read from the file what an object is. The project, the ZIP and the datapack keep the names |
+| **Remove unused files** | Leaves out [files that the pack does not use](#leave-out-unused-files). It is the same switch as on the export page |
 | **Build and review** | Builds the file, opens it again as a check and shows the report |
 
-In the report, the button **Save**, followed by the name of the file, puts it on your disk. Keep the ZIP as well. It has every file of your project, and an `.iris` file does not.
+With **Hide object names**, commands and plugins on a server cannot find an object of this file by its real name, and the report shows the random names. **Validate with Iris** shows the real ones.
+
+In the report, the button **Save**, followed by the name of the file, puts it on your disk. Keep the ZIP as well: it is the copy that you can unpack and edit in any program.
 
 ### Minecraft datapack
 
@@ -189,5 +212,6 @@ A datapack changes the world of Minecraft without a plugin. Your dimension then 
 | **World type** | **Overworld** puts your land into the normal world. **Dimension** adds a world of its own that you reach by its name. **Preset** adds a choice to the world types when a player creates a world |
 | **Namespace** | The first part of all names in the datapack. Small letters, digits, `_` and `-` |
 | **Include objects** | Also takes your trees and builds along |
+| **Remove unused files** | The same switch as on the export page. A datapack holds only what its world uses in either case |
 
-Minecraft can do less than Iris. Some things look different, and others cannot be exported at all, such as caverns and tunnels that you designed. The report lists them before you save. [Datapack export](/iris/49-datapack-export) has the details.
+Minecraft can do less than Iris. Some things look different, and others are left out, such as caverns and tunnels that you designed. **Different from Iris** in the panel lists them [for your pack](/iris/studio/73-desktop-app#different-from-iris) before you build. [Datapack export](/iris/49-datapack-export) has the details.

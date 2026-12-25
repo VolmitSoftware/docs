@@ -2,7 +2,7 @@
 title: "Dimensions"
 description: "Iris documentation: Dimensions"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -13,7 +13,7 @@ A dimension is the root object of a pack. It sets world height, sea level, the r
 
 ## Decide these before you create a world
 
-Choose the dimension key, height, environment, dimension options or borrowed dimension type, and lighting before creating a world. Close and reopen Studio after changing these fields.
+Choose the dimension key, height, environment, dimension options or borrowed dimension type, and lighting before creating a world. Close and reopen the studio world after changing these fields.
 
 > On a production world the generated type is stored in Minecraft's registry. **Changing the contract means recreating the world.**
 {.is-warning}
@@ -28,7 +28,7 @@ Choose the dimension key, height, environment, dimension options or borrowed dim
 | `fullbright` | Forces the generated type's effective ambient light to `1.0` |
 | `borrowedDimensionType` | Modded only. Uses an already registered dimension type instead of a generated one |
 
-Everything else reloads live in Studio and applies to newly generated chunks: regions, zooms, noise styles, image-map resources and bindings, palettes, ores, deposits, caves, structures, decoration, loot, and `worldBoundary`. Iterate on those freely. Already generated chunks keep the content they were built with. A boundary reload updates the native border without regenerating terrain.
+Everything else reloads in an open studio world and applies to newly generated chunks: regions, zooms, noise styles, image-map resources and bindings, palettes, ores, deposits, caves, structures, decoration, loot, and `worldBoundary`. Iterate on those freely. Already generated chunks keep the content they were built with. A boundary reload updates the native border without regenerating terrain.
 
 ## External terrain transforms
 
@@ -115,7 +115,7 @@ Minecraft imposes hard rules on the generated dimension type. Iris fails when th
 - `logicalHeight` must be a whole number between 0 and the total height.
 - An explicit `dimensionHeight` must be a range object or a resolvable range snippet; `null`, missing snippets, and malformed or non-finite endpoints are invalid.
 
-`/iris pack validate` reports all three as blocking errors before world creation or Studio open.
+`/iris pack validate` reports all three as blocking errors before Iris creates a world or opens a studio world.
 
 | Field | Type | Default | What it does and when to change it |
 |-------|------|---------|------------------------------------|
@@ -210,7 +210,7 @@ On Fabric, Forge, and NeoForge, `borrowedDimensionType` makes the world use a di
 | Floor | `dimensionHeight.min` must equal the type's `min_y` |
 | Ceiling | `dimensionHeight.max` must not exceed the type's top, `min_y + height` |
 | Platform | Bukkit-family servers reject the field during pack validation |
-| Contract | Pick it once per world. Close and reopen Studio after changing it |
+| Contract | Pick it once per world. Close and reopen the studio world after changing it |
 
 A height mismatch refuses generation when the world loads, before any chunk is written. The worldgen catalog lists each type's `minY` and `height`. `/iris datapack install` writes no dimension-type override for a dimension that borrows a type, and such dimensions are not offered as World Types on the singleplayer Create New World screen. To generate a mod's existing dimension from a borrowing pack, run `/iris replace` on it; see [48 - Mod Worldgen](/iris/48-mod-worldgen#replace-a-mod-dimension).
 
@@ -236,12 +236,11 @@ Here `temperate` gets the first three quarters of the selection noise range and 
   "regions": ["temperate", "frozen", "tropical"],
   "landChance": 0.69,
   "regionZoom": 16.15,
-  "biomeZoom": 1.0,
-  "dimensionAngleDeg": 12
+  "biomeZoom": 1.0
 }
 ```
 
-Tune this group in Studio with a fixed seed. Compare the same coordinates between reloads. Every field here is safe to hotload.
+Tune this group in a [studio world](/iris/25-pack-management#studio-worlds) with a fixed seed, or on the [maps](/iris/studio/50-maps) of Iris Studio. Compare the same coordinates between reloads. Every field here is safe to hotload.
 
 | Field | Type | Default | What it does and when to change it |
 |-------|------|---------|------------------------------------|
@@ -255,9 +254,8 @@ Tune this group in Studio with a fixed seed. Compare the same coordinates betwee
 | `regionStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS` | Noise style that shapes region borders. Change it when region edges look too regular or too noisy. Give the style a `fracture` to bend the borders; see [generator style](/iris/14-generators-noise#generator-style) |
 | `continentalStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS` | Noise style for the land/sea mask. This is what coastlines look like |
 | `landBiomeStyle` / `seaBiomeStyle` / `shoreBiomeStyle` / `caveBiomeStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS` | Per-category biome border shapes. Cellular styles give patchwork borders. Simplex-family styles give organic blobs |
-| `dimensionAngleDeg` | double | `0` | Rotates every input coordinate by this angle. Breaks up axis-aligned artifacts. Pick something off 45 and 90. The bundled overworld uses 69 |
-| `focus` | string | `""` | Forces the whole world to one biome load key, in the **land** role. A sea biome under `focus` generates as land, so sea and shore structure eligibility never runs. Testing only. Remove before packaging |
-| `focusRegion` | string | `""` | Forces the whole world to one region load key. Testing only. Remove before packaging |
+| `focus` | string | `""` | Forces the whole world to one biome load key, in the **land** role. A sea biome under `focus` generates as land, so sea and shore structure eligibility never runs. Testing only. Remove it before you publish the pack |
+| `focusRegion` | string | `""` | Forces the whole world to one region load key. Testing only. Remove it before you publish the pack |
 
 ## Authored underground features
 
@@ -400,7 +398,7 @@ Set `carvingEnabled: false` to disable cave carving throughout the dimension.
 | `carvingCeilingVariation` | integer | `0` | Maximum displacement in blocks of the highest enabled carving band’s ceiling, from 0 to 128. Seeded noise shapes the boundary. Zero preserves the exact Y range. |
 | `varyCaveWalls` | boolean | `false` | Blend noise profiles across neighbouring child biomes inside a carving band. Vary the edges of noise caves, tunnels and caverns with height. |
 | `carving` | `IrisDimensionCarvingEntry[]` | empty | Cave-biome overrides keyed to absolute world-Y bands. Each has a stable `id`, a `biome`, a `worldYRange`, optional `children`, `childStyle`, `childShrinkFactor`, and `childRecursionDepth`. Use it for depth-banded cave themes such as a deep dark layer |
-| `useMantle` | boolean | `true` | When false, disables caves, objects, jigsaw structures, features, entities and deferred block updates. Terrain and decoration still run |
+| `useMantle` | boolean | `true` | When false, disables caves, objects, Iris structures, features, entities and deferred block updates. Terrain and decoration still run |
 | `disabledComponents` | mantle flag strings | empty | Disables selected features: `OBJECT` for objects, `JIGSAW` for Iris structures, `CARVED` for caves, `RIVER_HYDROLOGY` for the falling water of waterfalls and cascades and cave pools, and `FLOATING_OBJECT` for floating-biome objects |
 
 ## Objects, decoration, and post-processing
@@ -442,7 +440,7 @@ These fields control decoration, terrain smoothing and object placement. All of 
 
 An explicit placement `scale` overrides this default, including an explicit size of `1`. Iris uses the local scale as written; it does not multiply it by the dimension factor. Omitted scales inherit the dimension factor. Changes affect new placements and newly generated chunks; existing objects retain their size.
 
-Jigsaw structures are excluded. Their pieces, connectors, and assembly dimensions retain their authored size regardless of `allObjectScaleFactor`.
+The factor does not change Iris structures.
 
 ## Static objects
 
@@ -463,11 +461,11 @@ Jigsaw structures are excluded. Their pieces, connectors, and assembly dimension
 
 The position is the saved object's origin, usually its center, in absolute world X/Y/Z. Placements bypass random-object restrictions and span chunk boundaries, later entries overwrite earlier ones, and the full transformed object must fit within the build height. `edit` changes materials and states for this copy; `bore` clears its bounding box, `smartBore` clears enclosed interiors, and `seed` fixes randomized edits. Changes apply to newly generated chunks only. Full field reference in [20 - Object Placement](/iris/20-object-placement).
 
-## Structures and datapacks
+## Structures
 
-Dimension-level `structures` entries are Iris placements considered everywhere in the dimension. They are independent of any biome or region placement. `importedStructures` and `importedFeatures` control what vanilla, mod, and ingested-datapack content is allowed to generate on top of Iris terrain.
+Dimension-level `structures` entries are Iris placements considered everywhere in the dimension. They are independent of any biome or region placement. `importedStructures` and `importedFeatures` control which structures and features of Minecraft, mods and datapacks generate on Iris terrain.
 
-`anchor` is what makes a placement vertical contract explicit. `LEGACY` resolves from the placement's `underground` boolean: `false` selects `SURFACE` and `true` selects `HEIGHT_BAND`. The named anchors do not depend on it. Cave anchors place editable `structures` inside caves. They are unavailable for `nativeStructures`.
+`anchor` sets the height of a placement: `SURFACE` puts it on the ground, and `HEIGHT_BAND` puts its start between `minHeight` and `maxHeight`.
 
 ```json
 {
@@ -476,13 +474,13 @@ Dimension-level `structures` entries are Iris placements considered everywhere i
       "placementId": "ancient-city-native",
       "nativeStructures": [{ "structure": "minecraft:ancient_city" }],
       "nativeSuppression": "REPLACE_SOURCE",
+      "anchor": "HEIGHT_BAND",
       "minHeight": -220,
       "maxHeight": -220
     }
   ],
   "importedStructures": {
-    "datapackOverrides": true,
-    "disabled": [],
+    "disabled": ["minecraft:igloo"],
     "adjustments": [
       { "match": ["minecraft:mineshaft"], "preserveSourceY": true }
     ]
@@ -492,12 +490,11 @@ Dimension-level `structures` entries are Iris placements considered everywhere i
 
 | Field | Type | Default | What it does and when to change it |
 |-------|------|---------|------------------------------------|
-| `structures` | `IrisStructurePlacement[]` | empty | Iris structure placements at dimension scope. Use this for content that must exist regardless of biome, such as a global stronghold analogue or a native structure you are re-anchoring |
-| `importedStructures` | `IrisImportedStructureControl` | default | Allow/deny and Y-adjustment rules for every registered native structure. Every registered structure generates by default. Deny families with `disabled`, one complete key with `disabledExact`. `adjustments` can shift, band, encase, or stilt a structure into Iris terrain. Recipes in [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
+| `structures` | `IrisStructurePlacement[]` | empty | Iris structure placements at dimension scope. Use this for content that must exist regardless of biome, such as one castle type for the whole world or a native structure at a height you choose |
+| `importedStructures` | `IrisImportedStructureControl` | default | Allow/deny and Y-adjustment rules for every registered native structure. Every registered structure generates by default. Deny families with `disabled`, one complete key with `disabledExact`. `frequencyOverrides` changes how often a structure set appears. `adjustments` can shift, band, encase, or stilt a structure into Iris terrain. Recipes in [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
 | `importedFeatures` | `IrisImportedFeatureControl` | disabled | Off by default. Setting `enabled` true runs the vanilla placed-feature decoration pass (ores, trees, plants, springs, geodes, snow layers) over Iris terrain. Filter by `disabled` families, `disabledExact` keys, per-biome `biomeRules`, `steps`, and `disabledSteps`. Carvers are never imported. Recipe in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
-| `datapackImports` | string[] | empty | External Modrinth, direct HTTP(S), or absolute local `file:` ZIP URLs this dimension owns. Their structure sets and definitions generate and locate only in dimensions that declare the same source. Bukkit also enables every ZIP under `plugins/Iris/datapacks/imports/` for every Iris dimension. Replacing native generation still requires a placement with `nativeSuppression: REPLACE_SOURCE`. Declaring the source alone never disables anything |
 
-Anchor values for editable placements: `LEGACY`, `SURFACE`, `HEIGHT_BAND`, `CAVE_FLOOR`, `CAVE_CEILING`, `CAVE_CENTER`, `CAVE_ANY`. Details in [18 - Structures Overview](/iris/18-structures-overview), [21 - Jigsaw Structures](/iris/21-jigsaw-structures), and [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks).
+The fields of a placement are in [18 - Structures Overview](/iris/18-structures-overview#natural-placement). [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) covers vanilla and datapack structures.
 
 ## Upper dimension (inverted ceiling terrain)
 
@@ -601,7 +598,7 @@ Use `landmarks` on the host dimension to place image maps and objects together a
 
 `size` is the full diameter, not a radius. Omitting `worldBoundary` leaves the world's current native border unchanged, including operator changes or a boundary set by an earlier pack revision.
 
-The border does not crop, clamp, or repeat an image map — configure the map's `outOfBounds` rule separately. Limits and extent calculations are in [43 - Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates).
+The border does not crop, clamp, or repeat an image map. Set the map's `outOfBounds` rule separately. Limits and extent calculations are in [43 - Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates).
 
 ## Version content fallbacks (`blockFallbacks`)
 
@@ -625,17 +622,16 @@ The border does not crop, clamp, or repeat an image map — configure the map's 
 |-------|------|---------|------------------------------------|
 | `blockFallbacks` | `Map<String, String>` | empty | Substitute for a block key the running server does not have. Add an entry for every newer-version block the pack relies on that has a sensible older stand-in |
 
-Resolution order for any block key in the pack is: the live registry, then the legacy rename table (`minecraft:grass` to `minecraft:short_grass` and friends, applied silently), then `blockFallbacks`, then the per-entry `backup` on the block definition itself. A fallback is reported as a substitution in the startup listing so you can see it is being used. A fallback whose own value is missing on this server counts as missing.
+Resolution order for any block key in the pack is: the live registry, then the blocks that Minecraft has renamed (`minecraft:grass` becomes `minecraft:short_grass`, without a message), then `blockFallbacks`, then the per-entry `backup` on the block definition itself. A fallback is reported as a substitution in the startup listing so you can see it is being used. A fallback whose own value is missing on this server counts as missing.
 
 Without a fallback, the biome, decorator, deposit, object, or placement that composes the missing block does not generate on that version. See [25 - Pack Management](/iris/25-pack-management) for the gate, the startup listing, and `/iris pack compat`.
 
-## Studio preview fields
+## Fields for looking into the terrain
 
-Use these fields to inspect terrain and objects in Studio. `studioMode` is applied only by the Bukkit chunk generator. On Fabric, Forge and NeoForge the field is ignored.
+These fields cut the terrain open so that you can look at it in a studio world. Remove them before you publish the pack.
 
 | Field | Type | Default | What it does and when to change it |
 |-------|------|---------|------------------------------------|
-| `studioMode` | `StudioMode` | `NORMAL` | Selects a preview layout. `BIOME_BUFFET_1x1`, `_3x3`, `_5x5`, `_9x9`, `_18x18`, `_36x36` lay supported pack biomes out by load key in cells of that many chunks. `OBJECT_BUFFET` lays out objects. `REGION_BUFFET` behaves like `NORMAL`. Remove before packaging |
 | `debugChunkCrossSections` | boolean | `false` | Deletes whole chunks on a grid so you can walk up and read the terrain column like a diagram |
 | `debugCrossSectionsMod` | int | `3` | The X/Z modulus that decides which chunks get cut, 2 to 16. Larger values cut fewer chunks |
 | `explodeBiomePalettes` | boolean | `false` | Inserts air gaps between palette layers so you can count and identify them visually |
@@ -672,33 +668,32 @@ Path: `packs/overworld/dimensions/overworld.json` under the platform data direct
 | `fluidHeight` | `50` | Sea level at world Y 50, well below the vanilla 63. Biome generator values are measured from here |
 | `landChance` | `0.69` | Land-heavy world |
 | `regionZoom` | `16.15` | Continent-sized climate regions |
-| `dimensionAngleDeg` | `69` | Off-axis rotation to break up straight borders |
 | `regions` | `frozen`, `hot`, `terralost`, `mushroom`, `forests`, `tundra`, `magnetics`, `temperate`, `estranged`, `tropical`, `swamp`, `prismatics` | Twelve climate regions |
 | `mode` | `{ "type": "OVERWORLD" }` | Runs every generation feature |
 | `preventLeafDecay` | `true` | Custom trees keep their canopies |
 | `caves` | `noise/dimension`, `shapes/passages/crossings` | Default noise and connecting passages |
-| `carving` | one deep-dark band, floor −250, ceiling −175 with up to 26 blocks of variation | Depth-banded cave biome |
+| `carving` | one Deep Dark band from Y −250 to −175 with three nested child areas, and up to 26 blocks of variation at the ceiling | Cave biomes for one depth |
 | `ores` / `deposits` / `depositVariants` | 11 / 33 / 0 | Bedrock and stone bands plus Minecraft 26.2 ore shapes. Height providers and biome exceptions are normalized from the vanilla 384-block span into this dimension 768-block span. The 29 subterranean ore passes retain 70% of their configured attempts, while exterior terrain-surface ore may replace exact stone only. Cave walls retain their normal host rules. Host-aware automatic deepslate conversion still applies |
-| `importedStructures` | adjustments for stronghold, trial chambers, mineshaft, village | Native structures re-fitted to Iris terrain |
-| `structures` | ancient city with `nativeSuppression: REPLACE_SOURCE` | Vanilla placement replaced by an Iris-anchored one |
+| `importedStructures` | adjustments for strongholds, trial chambers, mineshafts, villages and the other surface structures | Native structures fitted to Iris terrain |
+| `structures` | ancient city with `anchor: HEIGHT_BAND` and `nativeSuppression: REPLACE_SOURCE` | Iris places the city instead of Minecraft |
 
 ## Build a dimension, step by step
 
 1. Create the pack. `/iris studio create name=mypack` on Bukkit writes a four-file starter skeleton. `/iris studio create mypack` on a mod loader copies the `example` template instead. Either way you get a loadable pack to edit.
 2. Open `dimensions/mypack.json`. Set the contract fields deliberately: `dimensionHeight`, `logicalHeight`, `environment`, `dimensionOptions`, and `fullbright`. Set terrain fields such as `fluidHeight` and `mode.type` for the world you want. Check the multiple-of-16 rules now, not after the world exists.
 3. Make sure every key in `regions` has a file under `regions/`. That region must have at least one land biome with at least one generator ([12 - Regions](/iris/12-regions), [13 - Biomes](/iris/13-biomes)).
-4. Validate. Use `/iris pack validate pack=mypack` on Bukkit. Use `/iris pack validate mypack` on modded. Fix blocking errors before you open Studio. Studio refuses to open a pack whose validation is not loadable.
-5. Open Studio on a fixed seed. Use `/iris studio open mypack seed=1337` on Bukkit. Use `/iris studio open mypack 1337` on modded.
+4. Validate. Use `/iris pack validate pack=mypack` on Bukkit. Use `/iris pack validate mypack` on modded. Fix blocking errors first. Iris does not open a studio world for a pack that cannot load.
+5. Open a studio world on a fixed seed. Use `/iris studio open mypack seed=1337` on Bukkit. Use `/iris studio open mypack 1337` on modded.
 6. Walk into fresh chunks and check the baseline. Confirm solid terrain and the build floor where you put it. Confirm fluid at the right Y. Confirm the expected biome from `/iris what biome`. Confirm no unresolved-key errors in the console. Fix this before you touch noise.
-7. Isolate while you tune. Set `"focusRegion": "starter"` or `"focus": "starter"`. Save. Generate a new area. Remove both before packaging.
+7. Isolate while you tune. Set `"focusRegion": "starter"` or `"focus": "starter"`. Save. Generate a new area. Remove both before you publish the pack.
 8. Tune land/sea and zoom. Then add subsystems one at a time: caves, then ores and deposits, then objects, then structures. Validate after each new resource edge so a broken key is attributable.
-9. Close and reopen Studio after you edit `dimensionHeight`, `logicalHeight`, `environment`, `dimensionOptions`, `fullbright`, or the dimension file name in a way that changes the effective contract. Hotload rejects those changes by design.
-10. Create the production world only after Studio is clean: `/iris create name=mypack-test type=mypack seed=1337`. Recreate the world rather than edit its height contract later.
+9. Close and reopen the studio world after you edit `dimensionHeight`, `logicalHeight`, `environment`, `dimensionOptions`, `fullbright`, or the dimension file name in a way that changes the effective contract. Hotload rejects those changes by design.
+10. Create the production world only after the studio world shows no errors: `/iris create name=mypack-test type=mypack seed=1337`. Recreate the world rather than edit its height contract later.
 
 Related:
 
 - [05 - Concepts & Pack Layout](/iris/05-concepts-pack-layout)
-- [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas)
+- [25 - Pack Management](/iris/25-pack-management#studio-worlds)
 - [12 - Regions](/iris/12-regions)
 - [14 - Generators & Noise](/iris/14-generators-noise)
 - [15 - Caves & Carving](/iris/15-caves-carving)

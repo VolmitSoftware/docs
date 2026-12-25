@@ -2,7 +2,7 @@
 title: "Iris Studio: Desktop app"
 description: "See the finished land instead of a sketch, let Iris check and build your pack, and lend Iris to the browser"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, desktop, engine, datapack"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 The desktop app is Studio with Iris built in. The browser draws the ground, the biomes and the coasts as Iris makes them, and sketches the rest. The app runs the whole generator on your computer, so you see the land that a server would make, with ores, structures and the exact course of every river. You need no server and no Java for it.
 
-[Open Studio](/iris/studio/02-open-studio#as-an-app) has the downloads and the first start on macOS, Windows and Linux. Everything else in this guide works the same in the app and in the browser.
+[Open Studio](/iris/studio/02-open-studio#as-an-app) has the downloads and the first start on macOS, Windows and Linux. The app can also keep a project and a [folder on your computer](/iris/studio/73b-linked-folder) the same, for example to edit the files in VSCode. Everything else in this guide works the same in the app and in the browser.
 
 ## See the finished land
 
@@ -87,16 +87,16 @@ The page **Export dimension** has a group that the browser does not have: **Buil
 |---|---|---|
 | 1 | **Export pack folder** | The pack as a folder at a place you choose. You can copy it straight into `plugins/Iris/packs` on a server |
 | 2 | **Validate with Iris** | A report and no file |
-| 3 | **Compile .iris** | One small file with everything the dimension uses |
+| 3 | **Compile .iris** | The pack in one small file |
 | 4 | **Minecraft datapack** | A ZIP that brings your land to Minecraft without Iris |
 
-[Check and export](/iris/studio/45-check-export#export) compares all kinds of export.
+The two switches above **Build with Iris** apply to the ZIP and the folder. [Check and export](/iris/studio/45-check-export#export) explains them and compares all kinds of export.
 
 ### Build a datapack
 
 A datapack is a file that Minecraft itself can load, so your land also works in a single-player world.
 
-![The Minecraft datapack panel with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/datapack.webp)
+![The Minecraft datapack panel with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/datapack.webp)
 
 | | Name | Start with | What changes |
 |---|---|---|---|
@@ -104,9 +104,21 @@ A datapack is a file that Minecraft itself can load, so your land also works in 
 | 2 | **World type** | **Overworld** | **Overworld** replaces the normal land of a new world. **Dimension** adds a second world beside it. **Preset** adds a world type that you choose when you create a world |
 | 3 | **Namespace** | `iris_export` | The first part of all names in the datapack. Change it if you want to load two datapacks from Studio at the same time |
 | 4 | **Include objects** | **True** | **False** leaves out trees and other builds |
-| 5 | **Build and review** | | Builds the file and opens the report. This can take a minute or more |
+| 5 | **Remove unused files** | **False** | Leaves out [files that the pack does not use](/iris/studio/45-check-export#leave-out-unused-files). A datapack holds only what its world uses in either case |
+| 6 | **Different from Iris** | | What will not be the same in Minecraft, [see below](#different-from-iris) |
+| 7 | **Build and review** | | Builds the file and opens the report. This can take a minute or more. The bottom bar counts the time and has **Cancel** |
 
 To use the file, put the ZIP into the folder `datapacks` of a world before that world starts for the first time. [Datapack export](/iris/49-datapack-export) goes through it step by step.
+
+### Different from Iris
+
+Minecraft cannot do everything that Iris does. A few seconds after you open the panel, it lists what will be different for your pack, sorted by topic such as **Terrain**, **Caves**, **Rivers** or **Structures**. Change an option, and Studio checks again.
+
+Every line is one difference, for example **Tunnels and caverns are left out, noise caves stay**. When Iris says more about a line, it ends with a button such as **3 files**, or **3 files  ·  8 messages** when a file has several. Click it to see each file with its messages below. Click a file to open it. **Show … more** loads the rest of a long list. Messages without a file, for example about a structure of Minecraft, are in the same list.
+
+You do not have to fix these lines. Read them once, so that you know what will look different. If one of them matters to you, change it in a copy of the project, or use the pack with Iris on a server.
+
+Objects and loot are checked during the build, so their lines appear only in the report. If the check itself fails, the panel shows the reason. **Check again** repeats it.
 
 ### Read the report
 
@@ -114,13 +126,11 @@ To use the file, put the ZIP into the folder `datapacks` of a world before that 
 
 | Line | Meaning |
 |---|---|
-| **blocking errors** | Iris could not build the file. The title says **Build stopped**, and there is nothing to save. The messages name the file and the setting |
-| **validation warnings** | The pack works, and something in it looks wrong to Iris |
-| **exporter messages** | Only for datapacks. Things that Minecraft cannot do the way Iris does them, for example water above sea level, sea caves and rivers that join. They are normal. Read them once, so that you know what will look different |
+| **errors** | Iris could not build the file. The title says **Build stopped**, and there is nothing to save. The messages in red name the file and the setting |
+| **warnings** | The pack works, and something in it looks wrong to Iris |
+| **Different from Iris** | Only for datapacks. The [same list](#different-from-iris) as in the panel, together with the objects and the loot |
 
-The buttons at the bottom stay in place while you scroll. The blue one saves the datapack, **Save report** keeps the list as a file, and **Close** takes you back to the export page. **Show more messages** at the end of the list loads the rest.
-
-Tunnels and caverns from the folder `caves` of your pack cannot become part of a datapack. The report then says **Build stopped** and names the file. Use such a pack with Iris on a server, or save a copy of the project, remove these caves from it and build the datapack from the copy.
+The buttons at the bottom stay in place while you scroll. The blue one saves the datapack, **Save report** keeps the list as a file, and **Close** takes you back to the export page. **Show more messages** loads the rest of a long list.
 
 ## Share the preview with the browser
 
@@ -165,15 +175,15 @@ Studio saves while you work. The app has one folder for everything:
 | System | Folder |
 |---|---|
 | macOS | `~/Library/Containers/com.volmitsoftware.irisStudioDesktop/Data/Library/Application Support/com.volmitsoftware.irisStudioDesktop` |
-| Windows | `%APPDATA%\volmitsoftware\iris_studio_desktop` |
-| Linux | `~/.local/share/iris_studio_desktop` |
+| Windows | `%APPDATA%\com.volmitsoftware\Iris Studio` |
+| Linux | `~/.local/share/com.volmitsoftware.iris_studio_desktop` |
 
 | Inside it | What it holds |
 |---|---|
 | `drafts` | Your projects with their history, one folder each |
 | `textures` | The pictures of Minecraft's blocks. You may delete this folder while the app is closed, and Studio loads them again |
 
-The files in `drafts` are in a format of Studio's own, so do not edit them. To keep a copy of a project or to give it to somebody, use **Save ZIP** or **Export pack folder**.
+The files in `drafts` are in a format of Studio's own, so do not edit them. To keep a copy of a project or to give it to somebody, use **Save ZIP** or **Export pack folder**. To work on the files of a pack with other programs, use a [linked folder](/iris/studio/73b-linked-folder).
 
 The app and the browser do not see each other's projects. [Move a project](/iris/studio/02-open-studio#move-a-project-to-another-computer) with a ZIP.
 
@@ -187,6 +197,8 @@ The app and the browser do not see each other's projects. [Move a project](/iris
 
 The first region takes longest, because Iris reads the whole pack before it starts. The line at the bottom counts while it works.
 
-Iris stops after five minutes, and Studio shows **Iris took longer than five minutes. Try a smaller view or inspect the pack.** A single chunk in [Iris checks](/iris/studio/66-iris-checks) is the smallest view there is. An error names the file it comes from, and **Undo** takes back your last change.
+A map or a region stops after five minutes, and Studio shows **Iris took longer than five minutes. Try a smaller view or inspect the pack.** A single chunk in [Iris checks](/iris/studio/66-iris-checks) is the smallest view there is. An error names the file it comes from, and **Undo** takes back your last change.
+
+Validating, compiling and building a datapack have no time limit. **Cancel** in the bottom bar stops them.
 
 The app can also make a [trial of many chunks](/iris/studio/65-pregeneration) and open a project to an [assistant](/iris/studio/74-mcp).

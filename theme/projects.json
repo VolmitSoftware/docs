@@ -260,6 +260,10 @@
                 "href": "/iris/studio/54-objects"
               },
               {
+                "title": "Doors",
+                "href": "/iris/studio/54b-doors"
+              },
+              {
                 "title": "Recipe editor",
                 "href": "/iris/studio/55-object-designer"
               },
@@ -269,11 +273,15 @@
               },
               {
                 "title": "Structures",
-                "href": "/iris/studio/63-jigsaw"
+                "href": "/iris/studio/63-structures"
               },
               {
                 "title": "Generated structures",
                 "href": "/iris/studio/63b-generated-structures"
+              },
+              {
+                "title": "Structures from your own pieces",
+                "href": "/iris/studio/63c-own-pieces"
               },
               {
                 "title": "Creatures and loot",
@@ -319,6 +327,10 @@
               {
                 "title": "Desktop app",
                 "href": "/iris/studio/73-desktop-app"
+              },
+              {
+                "title": "Linked folder",
+                "href": "/iris/studio/73b-linked-folder"
               },
               {
                 "title": "MCP",
@@ -370,10 +382,6 @@
               {
                 "title": "PlaceholderAPI",
                 "href": "/iris/09-placeholderapi"
-              },
-              {
-                "title": "Studio & VSCode Schemas",
-                "href": "/iris/10-studio-vscode-schemas"
               }
             ]
           }
@@ -475,14 +483,6 @@
               {
                 "title": "Structures Overview",
                 "href": "/iris/18-structures-overview"
-              },
-              {
-                "title": "Jigsaw Structures",
-                "href": "/iris/21-jigsaw-structures"
-              },
-              {
-                "title": "Jigsaw Resources",
-                "href": "/iris/21b-jigsaw-resources"
               },
               {
                 "title": "Generated Structures",
@@ -2143,6 +2143,10 @@
               {
                 "title": "09 - Proxy networks",
                 "href": "/servermultiplexor/09-proxy-networks"
+              },
+              {
+                "title": "14 - Machines",
+                "href": "/servermultiplexor/14-machines"
               }
             ]
           }

@@ -1,19 +1,19 @@
 ---
 title: "Image Maps"
-description: "Drive Iris generation from PNG data: the resource model, accepted source images, and the Image Map Studio workflow"
+description: "Drive Iris generation from PNG data: the resource model, accepted source images, and where to edit them"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-24T00:00:00.000Z
 ---
 Image maps let a pack author supply spatial generation data as pixels. Set the map type, height or color rules, coordinates, sampling, and masks in the pack configuration.
 
-- **This page** — the model, what PNG files Iris accepts, and the Studio workflow.
-- [38 - Image Map Encodings](/iris/38-image-map-encodings) — how each map type decodes its pixels.
-- [43 - Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates) — every field, the coordinate contract, and `worldBoundary`.
+- **This page**: the model and the PNG files Iris accepts.
+- [38 - Image Map Encodings](/iris/38-image-map-encodings): how each map type decodes its pixels.
+- [43 - Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates): every field, the coordinate contract, and `worldBoundary`.
 
-The [image map editor](/iris/studio/59-image-maps) of Iris Studio does the same without a server. The settings list for [image maps](/iris/studio/settings/image-maps) has every key with its default and its limits.
+The [image map editor](/iris/studio/59-image-maps) of Iris Studio writes all of these files for you and shows the result. The settings list for [image maps](/iris/studio/settings/image-maps) has every key with its default and its limits.
 
 ## Resource model
 
@@ -60,7 +60,7 @@ Definitions are reusable: two dimensions may bind the same image-map resource to
 | `MASK` | Makes the binding available to other bindings as a named mask |
 | `CUSTOM` | Exposes the compiled map by binding key without assigning a built-in generation role |
 
-Each binding names the image-map resource in `map`; the binding `key` is the stable name shown in Studio previews and used by mask references and custom lookups.
+Each binding names the image-map resource in `map`; the binding `key` is the stable name used by mask references and custom lookups.
 
 ## Place a coastal landmark
 
@@ -121,7 +121,7 @@ Add this list to the dimension. With sea level at Y 63, the back probe requires 
 }
 ```
 
-Run `/iris pack validate pack=coast` with your pack key in place of `coast`. Open the Studio world and hover over a landmark on the biome or region map. Hold Shift to see its origin and rotation. Check the roots in the world. The saved object origin sits at world Y 76 and turns with the cliff. A cell can stay empty if no location passes the probes or a neighboring landmark wins the space.
+Run `/iris pack validate pack=coast` with your pack key in place of `coast`. Then look for a coast with the landmark in a [studio world](/iris/25-pack-management#studio-worlds), or in **3D world** in the [desktop app](/iris/studio/73-desktop-app) of Iris Studio. Check the roots: the saved object origin sits at world Y 76 and turns with the cliff. A cell can stay empty if no location passes the probes or a neighboring landmark wins the space.
 
 Add `BIOME`, `REGION` or `SURFACE_BLOCK` bindings to the same variant to rotate those maps with the cliff. Reference the same mask on each layer that should fade or switch back to the surrounding terrain. See [Landmark fields](/iris/43-image-map-config-coordinates#landmark-fields).
 
@@ -139,7 +139,7 @@ packs/example/images/maps/height.png
 }
 ```
 
-JPEG, WebP, TIFF, BMP, and other formats are not image-map inputs. Convert them to PNG before import — renaming another format to `.png` does not convert it and fails validation.
+JPEG, WebP, TIFF, BMP, and other formats are not image-map inputs. Convert them to PNG before import. Renaming another format to `.png` does not convert it and fails validation.
 
 ### Size limits
 
@@ -173,63 +173,27 @@ Indexed palette PNGs and layouts outside this matrix are rejected rather than si
 - Metadata and embedded color profiles do not alter decoded numbers.
 - Alpha is a separate normalized channel. It is ignored, used as a mask, treated as fallback, or rejected according to the map's `alpha` setting.
 
-> An image editor that performs color-profile conversion, dithering, palette quantization, antialiasing, or lossy export can change data pixels even when the picture looks the same. **Export data maps with all of those disabled**, and do not resize an encoded heightmap with ordinary color-image filters — use `blocksPerPixel` and `sampling` instead.
+> An image editor that performs color-profile conversion, dithering, palette quantization, antialiasing, or lossy export can change data pixels even when the picture looks the same. **Export data maps with all of those disabled**, and do not resize an encoded heightmap with ordinary color-image filters. Use `blocksPerPixel` and `sampling` instead.
 {.is-warning}
 
-## Image Map Studio
+## Edit image maps in Iris Studio
 
-The **Image maps** view in desktop Studio writes canonical PNG assets, `image-maps` resources, and dimension bindings as one project update.
+[Iris Studio](/iris/studio/59-image-maps) imports the PNG, writes the image map and binds it to a dimension. Open **Pack → Image maps**, choose a map and click the tab **Design**. Two pictures show the map while you change it:
 
-Use a graphical server host with `gui.useServerLaunchedGuis` enabled and an active Iris world. Run `/iris studio ui` and select **Image maps**. On Bukkit, `world=<world>` selects the Iris world explicitly. Exports use that world's active pack. For authoring, open a Studio world from the pack you want to edit. On a headless server, edit the JSON described in [Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates).
-
-1. Import the PNG to a key under `images/`.
-2. Inspect its dimensions, bit depth, channels, and alpha data.
-3. Choose the map type, dimension binding key, and application.
-4. Set `origin`, `sourceOrigin`, `blocksPerPixel`, rotation, mirroring, sampling, and out-of-bounds behavior.
-5. Configure the height range, color legend, or mask threshold for the selected type.
-6. Add any named mask bindings and set their composition order.
-7. Preview the interpreted heights, resource keys, or mask weights.
-8. Resolve the reported invalid pixels, ambiguous colors, and uncovered coordinates.
-9. Export the PNG, image-map resource, and dimension binding to the authoring pack.
-10. Switch to **Biomes**, **Height** or **3D world** in the same Studio window, and generate fresh chunks to view the result. Reopen Studio for a fresh world if you need to replace previously generated terrain.
-
-Export requires valid image maps and pack references. A failed export leaves the previous project intact.
-
-### Preview modes
-
-| Map type | Interpreted preview |
+| Picture | What it shows |
 |---|---|
-| Grayscale or RGB height | Minecraft Y palette, hover Y, and an exact clipped-source-pixel count |
-| Color map | Resolved biome, region, or block colors; unknown pixels are counted and ambiguous matches block preview |
-| Binary mask | Threshold footprint, falloff, and configured smoothing |
-| Grayscale or alpha mask | Continuous zero-through-one weight; composed threshold and falloff are visible on the target preview |
+| **Source pixels** | The PNG as it is. Click a pixel to read its color and value |
+| **World sampling** | The map in the world, after scale, rotation, sampling and masks. Click a place to read its height, target or weight |
 
-Previews show the map's effect on generation. Biome, region, and surface-block targets use the mapped value at a final mask weight of at least `0.5` and normal generation below it. Terrain-height masks blend from normal terrain at weight `0` to the mapped height at weight `1`.
+- For a color map, Studio counts the pixels without a legend entry and the pixels that match more than one color.
+- **Chunks**, **Regions grid** and **World boundary** draw chunk lines, region file lines and the world border over the map.
+- **Replace image** puts another PNG in place of the open one. The image map, its legend and its bindings stay.
 
-### Match an image to the map
+**Views → Image maps** (`I`) shows the maps of a pack without changing anything. To see the land they make, open **3D world** in the [desktop app](/iris/studio/73-desktop-app).
 
-In **Image maps** under `/iris studio ui`, load the source PNG and preview its settings. Hover over the interpreted terrain to read world X and Z and the corresponding source pixel. Outside the original image, the readout says **outside source** even when a boundary rule supplies a value.
+## Write the files by hand
 
-Double-click the PNG or the interpreted terrain to pin a world block. The gold marker shows that block on both previews when it falls inside the image. Select **Locate** to see it on the biome map. The terrain readout uses the active pack, so a draft image can differ until you export and reload it. The marker follows the selected block when you change scale, origin, rotation or mirroring.
-
-### Grid and coverage overlays
-
-- Source pixel grid shows authored cells when the source view is zoomed far enough; the interpreted view shows the transformed coverage perimeter.
-- Block coordinates show the world X/Z under the pointer.
-- Chunk grid follows 16x16 Minecraft chunk boundaries.
-- Region grid follows 32x32 chunks, or 512x512 blocks.
-- Boundary overlay uses the dimension's native world-border center and full diameter.
-- Coverage shading distinguishes valid source samples from coordinates handled by `FALLBACK`, `CLAMP`, `REPEAT`, `MIRROR`, or `ERROR`.
-
-Studio warns when the image covers only part of the configured boundary, extends far beyond it, is substantially smaller than it, or is offset unexpectedly. A source whose sampling footprint exactly reaches every boundary edge is a fit and does not warn. **A warning does not replace the configured out-of-bounds rule.**
-
-### Presets and Replace Image
-
-A **preset** saves reusable type, transform, decoding, legend, alpha, sampling, out-of-bounds, and mask settings. Save one after the transform and decoding are accepted, then apply it to another compatible PNG. A preset never turns a source into an implicitly different type.
-
-**Replace Image** changes the source asset while retaining the image-map resource, dimension binding, legend, masks, and preset association. The replacement must match the retained type, bit depth, dimensions, legend, and alpha settings. The previous source and configuration stay active after a failed replacement.
-
-### Exported pack shape
+An image map consists of three files in the pack:
 
 ```none
 images/maps/terrain.png
@@ -237,6 +201,4 @@ image-maps/terrain.json
 dimensions/example.json
 ```
 
-Pack archives include referenced PNG files and image-map resources. Validate the pack before packaging it.
-
-See [Studio & VSCode Schemas](/iris/10-studio-vscode-schemas) for opening, saving, and closing a Studio session.
+Add the PNG and the image map, then the binding in the dimension. Run `/iris pack validate` and open the pack in a [studio world](/iris/25-pack-management#studio-worlds). Saved edits apply to new chunks. [43 - Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates) lists every field.

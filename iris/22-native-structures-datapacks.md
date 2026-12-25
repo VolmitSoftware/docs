@@ -1,394 +1,121 @@
 ---
 title: "Native Structures & Datapacks"
-description: "Iris documentation: Native Structures & Datapacks"
+description: "Use vanilla structures and structure datapacks in an Iris world"
 published: true
-date: 2026-11-04T01:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Use native structures for vanilla or datapack structures. Convert one only when you need to edit it as an Iris object or jigsaw. See [Objects](/iris/19-objects), [Object Placement](/iris/20-object-placement), [Jigsaw Structures](/iris/21-jigsaw-structures), and [Vanilla Passthrough](/iris/35-vanilla-passthrough).
+A native structure is any structure in the registry of the running server: from Minecraft, a datapack or a mod. Its key has a namespace, such as `minecraft:village_plains`. Minecraft builds it, with its own blocks, entities, spawners and loot. Iris fits it to the terrain, and your pack decides whether it generates and where.
 
-Terminology:
+For structures that Iris builds from your own objects, see [21c - Generated Structures](/iris/21c-generated-structures). Ores, geodes, snow, vanilla mobs and saplings are in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough).
 
-- **registered / native structure** — anything in Minecraft's live structure registry (vanilla, mod, or datapack). Keys are namespaced: `minecraft:village_plains`, `towns_and_towers:village_ocean`.
-- **Iris structure** — an editable `structures/<key>.json` inside a pack.
-
-Command listings are Bukkit/Paper. Modded loaders expose a reduced set.
-
-## Pick a task
-
-These tasks are separate workflows. None of them requires the others.
-
-| Goal | Go to |
+| Goal | Section |
 |---|---|
-| A vanilla structure generates but sits badly in Iris terrain | Task 1 |
-| Add a third-party structure datapack to one Iris dimension | Task 2 |
-| Stop a structure or a whole namespace from generating | Task 3 |
-| Allow selected vanilla or datapack structures and choose where they go yourself | Task 4 |
-| Edit a registered structure's blocks or graph inside Iris | Task 5 |
-| Import vanilla ores, geodes, or snow, or control mobs, loot, and saplings | [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
-| Turn an Iris pack into a worldgen datapack that runs without Iris | [49 - Datapack Export](/iris/49-datapack-export) |
+| A vanilla structure sits badly in the terrain | [Adjust a structure](#adjust-a-structure) |
+| Stop a structure or a whole family | [Turn structures off](#turn-structures-off) |
+| Make structures rarer or more common | [Change how often structures appear](#change-how-often-structures-appear) |
+| Choose the places yourself | [Place a native structure yourself](#place-a-native-structure-yourself) |
+| Add structures from a datapack | [Add a structure datapack](#add-a-structure-datapack) |
 
-Every task below changes newly generated chunks only. Nothing rewrites existing terrain or existing starts.
+Changes apply to chunks generated afterwards. Terrain and structures that already exist stay as they are.
 
-The world’s Generate Structures setting controls all native structure generation, including native structures requested by Iris pack placements. On dedicated servers, `generate-structures=false` in `server.properties` disables these structures. Iris terrain, objects, editable Iris jigsaw structures, and enabled imported features continue generating. Enable native structures for the world before using the native placement workflows below.
+## What happens without settings
 
-## Task 1: Make a vanilla structure fit Iris terrain
+Every registered structure generates in an Iris world the way Minecraft spreads it. Iris prepares the ground under it, keeps trees out of it, and skips a structure on the surface when more than a tenth of its area is river, stream, pond or lake water.
 
-Native placement stays in charge of where and how often.
-You only adjust how the structure meets the ground.
+The Generate Structures option of the world turns all native structures on or off, including those that your pack places. On a dedicated server this is `generate-structures` in `server.properties`. Iris structures and objects generate either way.
 
-When multiple starts of the same native structure overlap a chunk, Iris applies them in origin-chunk coordinate order. With the same seed, pack, Iris build, and server version, saving and resuming chunk generation retains that placement order and its seeded block choices.
+### Biomes
 
-Native structure blocks, terrain cuts, foundations, and tree clearing replace generated custom content at the affected positions. Object chest contents apply only to surviving containers. `FLATTEN` also removes generated furniture immediately above terrain it cuts away.
+Minecraft allows a structure only in certain biomes. For this test, each Iris biome answers with a vanilla biome:
 
-Prerequisite: the structure appears in `/iris structure list <dimension>`.
-
-1. Find the registered key with `/iris structure list <dimension>`.
-2. Run `/iris structure verify <dimension> radius=48` and confirm the key reports `[native-eligible]`, not `[disabled]` or `[unreachable]`.
-3. Merge one narrow `importedStructures.adjustments` entry into the declaring dimension. Start with one exact key and one operation such as `yShift`, `preserveSourceY`, or a terrain mode. This example changes only plains villages:
-
-   ```json
-   {
-     "importedStructures": {
-       "adjustments": [
-         {
-           "match": ["minecraft:village_plains"],
-           "terrain": { "mode": "FLATTEN", "flattenRange": 64, "horizontalPadding": 24 }
-         }
-       ]
-     }
-   }
-   ```
-
-4. Validate the pack, reopen Studio or stage a test-world activation, then restart and generate new chunks.
-5. Locate the key and inspect several starts.
-
-**Success:** newly generated starts keep their native blocks, entities, processors, and loot, and the requested terrain operation is visible. Existing chunks are unchanged.
-
-Field details are in 1.5.
-
-## Task 2: Install a third-party datapack
-
-This Bukkit-family workflow keeps each datapack installed in Minecraft's global registry. Iris then scopes the managed structure sets to the dimensions that declare the source. The built-in `overworld` and `underworld` packs declare no external datapack imports; this workflow is for custom packs that opt into them.
-
-Prerequisites: a Bukkit-family server and the Iris dimension pack that will use the datapack.
-
-1. Add a Modrinth, direct archive, or absolute local `file:` URL to `datapackImports` in the declaring dimension only. Pin a Modrinth version URL when the pack requires an exact release:
-
-   ```json
-   {
-     "datapackImports": [
-       "https://modrinth.com/datapack/<project>/version/<version>",
-       "file:///srv/minecraft/local-datapacks/custom-structures.zip"
-     ]
-   }
-   ```
-
-   A file URL must point to a regular ZIP file on the server host. Use `file:///C:/minecraft/local-datapacks/custom-structures.zip` on Windows. Relative paths, `file://host/...` authorities, directories, symbolic links, query strings, and fragments are rejected.
-
-   To enable a local datapack for every Iris dimension without editing JSON, place its ZIP directly under `plugins/Iris/datapacks/imports/`. Iris creates that folder automatically, scans only its top level, and ignores non-ZIP files, nested directories, hidden files, and symbolic links. Its managed structures remain excluded from vanilla-world generation and locate state.
-
-2. Choose a datapack that supports the server's Minecraft version.
-3. Validate the pack, then run:
-
-   ```text
-   /iris datapack ingest restart=true
-   ```
-
-   With `general.autoIngestDatapacks=true`, startup performs the equivalent installation automatically. A newly installed or repaired source still requires the ensuing clean restart before its registry keys are live.
-
-4. After the full restart, run `/iris datapack list`, then `/iris structure list <declaring-dimension>` and pick one registered structure key from that source.
-5. Run `/iris structure verify <declaring-dimension> radius=48`. If the key is `[unreachable]`, set a compatible `vanillaDerivative` on an Iris biome before generating new chunks (see 1.2).
-6. Open the Iris world that uses this dimension. Use `/iris goto structure <key>` to find the structure in new terrain.
-
-Dimension-owned sources apply only to dimensions that declare them. Drop-folder sources apply to every Iris dimension. Neither source changes vanilla-world generation.
-
-To remove an optional source and return to vanilla placement, delete its URL from every `datapackImports` list or remove its ZIP from `plugins/Iris/datapacks/imports/`. Remove source-specific entries under `importedStructures`, such as namespace or vanilla-family disables and adjustments. Remove every `nativeStructures` placement that references the source. Validate the pack and stage a world activation.
-If you also want the managed files removed from disk, get the source ID from `/iris datapack list` and run `/iris datapack remove <id>` after deleting the URL or drop-folder ZIP. Restart before verifying the restored policy. Only newly generated chunks change.
-Existing starts remain.
-
-## Task 3: Turn a structure off
-
-1. Get the exact key from `/iris structure list <dimension>`.
-2. Add it to `importedStructures.disabled` (family match) or `importedStructures.disabledExact` (that key only) in the declaring dimension:
-
-   ```json
-   {
-     "importedStructures": {
-       "disabled": ["minecraft:village", "minecraft:pillager_outpost"],
-       "disabledExact": ["minecraft:ruined_portal"]
-     }
-   }
-   ```
-
-3. Validate the pack, stage a world activation or open a fresh world, and restart.
-4. Run `/iris structure verify <dimension> radius=48`.
-
-**Success:** the key reports `[disabled]`, and `/iris goto structure <key>` answers that it is disabled by this dimension's `importedStructures` settings. New chunks no longer contain it.
-Old chunks keep whatever already generated.
-
-Use a trailing colon for a namespace disable, such as `"nova_structures:"`. Neither deny list blocks an explicit `nativeStructures` placement.
-
-## Task 4: Place registered structures only where Iris says
-
-Use this when a vanilla or datapack building should exist but its own structure sets should not decide where. Explicit `nativeStructures` placements bypass both `importedStructures` deny lists and the registered structure's normal biome eligibility. For a datapack source, complete Task 2 first so its key is registered.
-
-### Allow one vanilla structure in one chosen biome
-
-This example disables every vanilla structure at dimension scope, then allows native witch huts only from one Iris surface biome.
-
-1. Add the namespace deny to the dimension JSON:
-
-   ```json
-   {
-     "importedStructures": {
-       "disabled": ["minecraft:"]
-     }
-   }
-   ```
-
-2. Merge this placement into the existing `structures` array in the chosen `biomes/<biome>.json` file:
-
-   ```json
-   {
-     "structures": [
-       {
-         "placementId": "witch-hut",
-         "nativeStructures": [
-           { "structure": "minecraft:swamp_hut" }
-         ],
-         "distribution": "RANDOM_SPREAD",
-         "spacing": 32,
-         "separation": 8,
-         "salt": 928341,
-         "anchor": "SURFACE",
-         "underwater": false
-       }
-     ]
-   }
-   ```
-
-3. Validate the pack, stage a world activation or open a fresh world, and restart. Run `/iris structure verify <dimension> radius=48`; `minecraft:swamp_hut` must report `[iris-planned]` even though the `minecraft:` namespace is disabled.
-
-The placement is eligible when the selected start chunk's center belongs to that Iris biome. It bypasses the witch hut's normal swamp-biome restriction and retains the native generator and structure identity. A hut can extend across the biome boundary after its start qualifies. Smaller `spacing` values make attempts more frequent. Do not put `nativeSuppression: "REPLACE_SOURCE"` on this biome entry: replacement suppression is valid only at dimension scope, and the namespace deny already stops natural vanilla starts.
-
-If the dimension should retain other vanilla structures, deny only `minecraft:swamp_hut` through `disabledExact` instead of denying `minecraft:`.
-
-### Place an ingested datapack structure
-
-1. Confirm the keys with `/iris structure list <dimension>`.
-2. Merge this into that dimension. The `disabled` entry kills the datapack's own generation.
-The placement puts the building back on an Iris grid:
-
-   ```json
-   {
-     "datapackImports": [
-       "https://modrinth.com/datapack/dungeons-and-taverns"
-     ],
-     "importedStructures": {
-       "disabled": ["nova_structures:"]
-     },
-     "structures": [
-       {
-         "placementId": "tutorial-native-tavern",
-         "nativeStructures": [
-           { "structure": "nova_structures:tavern_oak", "weight": 1 }
-         ],
-         "distribution": "RANDOM_SPREAD",
-         "spacing": 24,
-         "separation": 6,
-         "salt": 776215551
-       }
-     ]
-   }
-   ```
-
-3. Validate the pack: `/iris pack validate pack=<dimension>`.
-4. Open a fresh test world, or stage a world activation and restart.
-5. Run `/iris structure verify <dimension> radius=48`. The tavern must report `[iris-planned]`, not `[disabled]`, because an explicit placement bypasses the deny list.
-6. Run `/iris goto structure nova_structures:tavern_oak`, generate the planned chunk, and inspect its native processors, entities, spawners, and loot.
-7. Generate several more grid cells.
-
-**Success:** the structure appears at Iris-planned starts with full native fidelity and nowhere else.
-
-If validation cannot resolve the key, the datapack is not live in the registry for that dimension. Go back to Task 2. Finish the restart and scope check. If verify reports `[iris-not-found]`, raise the radius or lower the spacing for the test. Existing natural starts stay in old chunks after the namespace is disabled.
-
-Field details are in section 3.
-
-## Task 5: Convert a registered structure for editing
-
-Conversion is deliberately less faithful than Minecraft's native runtime, so use it only when block geometry or graph topology has to change. `nativeStructures` keeps native processors, entities, spawners, loot, and placement behavior.
-Conversion does not.
-
-1. Confirm the registered source generates natively first.
-2. Back up the target pack. For one registered jigsaw graph, run:
-
-   ```text
-   /iris jigsaw convert <dimension> <namespace:path> target=auto seed=1337
-   ```
-
-   An Ancient City example is:
-
-   ```text
-   /iris jigsaw convert overworld minecraft:ancient_city target=minecraft_ancient_city_edit seed=1337
-   ```
-
-   Use a fresh target if `structures/minecraft_ancient_city.json` already exists; `target=auto` never overwrites it. `/iris jigsaw open overworld minecraft_ancient_city` opens that existing Iris key instead of the live registered structure. If the existing graph has no editable ownership manifest, use `adopt inspect` and `adopt apply` rather than converting over it.
-
-3. Conversion follows the registered start pool and the reachable template-pool closure. It writes a new add-only owned Iris graph. It reports the imported piece and pool counts plus the fidelity-warning count. It then opens Jigsaw Studio. `target=auto` turns `minecraft:village_plains` into `minecraft_village_plains`.
-Pass `target=<iris-path>` for a deliberate key.
-4. Load each variant from the Studio control chest or triple-sneak menu and inspect its real blocks and Mojang marker fields. Once a workcell finishes loading and hydrating, block and container changes autosave.
-**Save Now** only forces an immediate flush. Review the automatic seed-`1337` evaluation and the permanent read-only block preview before accepting the fidelity.
-5. For a non-jigsaw template or a bulk pass, use `/iris structure import <dimension>` instead (section 5). Review every per-structure result: successful bundles can sit alongside failures.
-6. To generate the edited copy naturally, add its Iris target to a dimension-level `structures` placement and set `nativeSuppression: "REPLACE_SOURCE"`. The converted graph records `vanillaSource`, which tells Iris which registered source to suppress. Validate the complete graph before release because replacement has no native fallback.
-
-**Success:** the owned copy reopens with `/iris jigsaw open <dimension> <target>` and its preview matches the native original closely enough for your purpose.
-
-`/iris jigsaw convert` accepts only a live registered jigsaw structure and refuses an occupied target. Both it and `/iris structure import` record source provenance and fidelity losses.
-
-### What conversion changes about pools
-
-A native list pool entry becomes one weighted choice: Iris keeps its first physical template and outer connectors and omits later colocated children with a `LIST_ELEMENTS` warning. Every start-pool member stays a physical piece even with no connectors, and an all-air template with a connector stays a non-collidable scaffold.
-
-Some pool members cannot be represented and are recorded as named fidelity losses in the conversion report:
-
-| Warning | What happened |
-|---|---|
-| `connectorless_all_air_member_normalized_empty` | A lone all-air connectorless member with no fallback or a self-fallback became an explicit empty entry |
-| `connectorless_all_air_mixed_member_omitted` | The same member in a mixed no/self-fallback pool was omitted, because an empty entry could cut off later candidates |
-| `connectorless_non_air_member_omitted` | An unattachable connectorless member in a no/self-fallback non-start pool was dropped |
-
-Each of those changes the pool's selection weights. Converted graphs use `branchFailurePolicy: TERMINATE_BRANCH`, so exhausting ordinary candidates ends only that optional branch.
-
-Native placement settings beyond start pool, maximum depth, and maximum distance may not survive conversion. Feature pool elements, alternate palettes, processors, entities, and other native-only behavior may also be lost.
-
-## 1. Vanilla structures in Iris worlds
-
-### 1.1 Default: everything generates
-
-Every registered structure generates through its own native placement unless its key is disabled or a dimension-level Iris placement replaces its source. Changes affect newly generated chunks only.
-
-On Fabric, Forge, and NeoForge, strongholds use the selected Iris pack's biome mapping in both the main world and additional Iris dimensions. Keep structure generation enabled when creating these worlds.
-
-### 1.2 Biome mapping for structure filters
-
-Vanilla tests biomes against structure biome filters. Iris answers per Iris biome:
-
-| Field on biome | Default | Purpose |
+| Field on the biome | Default | Purpose |
 |---|---|---|
-| `derivative` | `minecraft:the_void` | Vanilla biome this Iris biome reports generally. |
-| `vanillaDerivative` | unset | Optional override for structure selection, spawn tables, imported features, and biome tags. Wins when set. |
+| `derivative` | `minecraft:the_void` | The vanilla biome this Iris biome stands for |
+| `vanillaDerivative` | none | A different answer for structures, spawn tables, imported features and biome tags |
 
-Refinements: a sea-role biome whose derivative is not ocean- or river-like resolves to `minecraft:the_void`, and a shore-role biome falls back to `minecraft:beach`. **Non-`minecraft:` namespaces pass through**. Point `vanillaDerivative` at a datapack or mod biome key that exists in the live registry.
+In the sea and on the shore, a `minecraft:` biome that doesn't belong there gets another answer. A sea biome answers with `minecraft:the_void` unless its biome is an ocean or a river, and a shore biome with `minecraft:beach` unless its biome is a beach or a shore. Biomes of datapacks and mods answer as written.
 
-A datapack structure whose filter lists only its own biomes never generates until an Iris biome reports one of those keys through `vanillaDerivative`. `/iris structure verify` reports `[unreachable] <key> needs <biomes>`.
+Some datapacks and mods build only in biomes of their own. Then point the `vanillaDerivative` of an Iris biome at that biome:
 
 ```json
 {
   "derivative": "minecraft:plains",
-  "vanillaDerivative": "towns_and_towers:some_custom_biome"
+  "vanillaDerivative": "example:flower_plains"
 }
 ```
 
-### 1.3 `importedStructures` (dimension)
+`/iris structure verify <dimension>` marks a structure that no biome of the dimension allows as `[unreachable]` and names the biomes it needs.
 
-| Field | Default | Meaning |
-|---|---|---|
-| `disabled` | `[]` | Structure keys and prefixes to deny. |
-| `disabledExact` | `[]` | Complete structure keys to deny without matching related variants. |
-| `undergroundYShift` | `0` (-512..512) | Vertical offset for underground-step structures only. Surface structures never use it. |
-| `datapackOverrides` | `true` | Whether ingested datapacks may replace `minecraft:`-namespaced structure content (2.7). |
-| `frequencyOverrides` | `[]` | Exact structure-set placement-density multipliers (1.4). |
-| `adjustments` | `[]` | Per-structure adjustments for structures still generating natively (1.5). |
+## Adjust a structure
 
-#### Prefix matching
-
-Used by `disabled` and `adjustments[].match`. Both sides are trimmed and lowercased, the key must start with the pattern, and then:
-
-- Equal length → match.
-- Pattern ends with `:`, `/`, or `_` → match (so `"nova_structures:"` disables a namespace).
-- Otherwise the next character after the pattern must be `/` or `_`.
-
-`"minecraft:village"` matches every village variant. `"nova_structures"` without the trailing colon does **not** match the namespace.
-
-`disabledExact` trims and lowercases each complete key and then compares for equality only. `"minecraft:ruined_portal"` there disables the Overworld variant while leaving `"minecraft:ruined_portal_nether"` enabled. Use `disabled` when the whole family should go.
-
-### 1.4 `frequencyOverrides[]`
-
-Use this to make a registered native structure set more or less common without converting its structures into explicit Iris placements. Each entry is `{ "structureSet": "namespace:path", "multiplier": 0.01..16 }`. `structureSet` is an exact registered **structure-set key**, not a structure key, and the last normalized duplicate wins. Bukkit/Paper, Fabric, Forge, and NeoForge apply the same dimension-scoped contract to newly generated chunks.
+Entries in `importedStructures.adjustments` of the dimension change how a structure meets the ground. Minecraft still decides where it stands.
 
 ```json
 {
   "importedStructures": {
-    "frequencyOverrides": [
-      { "structureSet": "minecraft:nether_complexes", "multiplier": 1.1 },
-      { "structureSet": "minecraft:ruined_portals", "multiplier": 1.1 },
-      { "structureSet": "minecraft:nether_fossils", "multiplier": 1.1 }
+    "adjustments": [
+      {
+        "match": ["minecraft:village"],
+        "terrain": { "mode": "FLATTEN", "flattenRange": 64, "horizontalPadding": 24 }
+      },
+      { "match": ["minecraft:trial_chambers"], "yShift": -64 },
+      { "match": ["minecraft:mineshaft"], "preserveSourceY": true }
     ]
   }
 }
 ```
 
-Iris keeps the registered set entries, weights, biome eligibility, placement algorithm, and salt. It also keeps exclusion zones, structure start and Y logic, processors, entities, mobs, loot, and the native locate path. For random-spread placement it first scales Minecraft's placement probability up to `1`, then derives the nearest integer spacing with `round(oldSpacing / sqrt(remainingMultiplier))`, never below `separation + 1`.
-
-Integer rounding means the realized change can land slightly under or over the request. At `1.1`, Nether complexes move from spacing `27` to `26` (about `7.8%` denser). Ruined portals move from `40` to `38` (about `10.8%` denser). Nether fossils stay at `2/1` because no smaller legal spacing exists.
-
-Concentric-ring sets can scale only their placement probability, so a ring placement already at probability `1` cannot get denser this way. Minecraft or modded custom placement types outside the affected override and exclusion-zone graph are untouched. An exact override that would require copying an unsupported placement fails world binding. So does an exclusion dependency on an overridden set. Iris does not silently leave stale exclusion behavior. Existing chunks and existing starts are never rewritten.
-
-### 1.5 `adjustments[]`
-
-Each entry (`match` selects targets by the same prefix rule):
-
-| Field | Default | Meaning |
+| Field | Default | What it does |
 |---|---|---|
-| `match` | `[]` | Keys and prefixes. Empty matches nothing. |
-| `yShift` | `0` (-512..512) | Vertical offset. Stacks across matches. Clamped to build bounds. |
-| `yBand` | unset | Absolute world-Y band `{min, max}`: the structure midpoint lands in the band, deterministic per start chunk. |
-| `preserveSourceY` | `false` | Skip Iris burial repositioning and keep the vanilla Y. `undergroundYShift` and `yShift` still apply on top. |
-| `stilt` | unset | Foundation columns: `maxDepth` (default 64), `palette` (default cobblestone), `spacing`. (`supportNonOccluding` applies to Iris-assembled structures.) |
-| `terrain` | unset (= `SOURCE`) | Terrain-integration override. |
+| `match` | none | [Keys and families](#match-keys-and-families) the entry applies to |
+| `yShift` | `0` | Moves the structure up or down by up to 512 blocks |
+| `yBand` | none | `{ "min": -120, "max": -20 }` puts the middle of the structure at a height between the two values |
+| `preserveSourceY` | `false` | Keeps the height Minecraft chose. Otherwise Iris moves underground structures below the lowest ground above them |
+| `stilt` | none | Columns of blocks under the structure, see [Stilts](/iris/18-structures-overview#stilts) |
+| `terrain` | `SOURCE` | How the ground is prepared, see the next section |
 
-Iris object placements are rejected as a complete unit before any write when their transformed solid blocks intersect a native piece volume. That includes dimensions with a negative minimum Y. Native-feature vegetation that was not placed through Iris still uses bounded piece-local clearing as a fallback.
+If several entries match, their `yShift` values add up. For `stilt`, `terrain` and `yBand` the last match counts, so put families first and single structures after them. `preserveSourceY` beats `yBand`, and `yBand` beats `yShift`.
 
-**Merge:** `yShift` adds.
-`preserveSourceY` is OR-ed.
-`stilt`, `terrain`, and `yBand` are last-match-wins. Put the broad prefix first and the specific overrides after.
+Ocean monuments and desert and jungle pyramids find their height from the sea or the ground around them. They use only `yShift`.
 
-**Vertical precedence:**
+`importedStructures.undergroundYShift` moves all underground structures of the dimension, by up to 512 blocks up or down.
 
-```
-preserveSourceY  >  yBand  >  burial (underground steps)  >  plain yShift
-```
+### Terrain modes
 
-Among the vertical placement controls, three structures honor only `yShift`. `minecraft:monument` aligns 24 below sea level. `minecraft:desert_pyramid` sits one block above the lowest surface Y of its footprint. `minecraft:jungle_pyramid` sits one block above the average surface Y.
-
-#### Terrain modes
-
-| Mode | Behavior |
+| `mode` | What it does to the ground |
 |---|---|
-| `SOURCE` (default) | Replay the registered terrain adaptation, including vanilla BURY/ENCAPSULATE fill. Automatic top-surface fitting runs only for `SURFACE_STRUCTURES`. It uses real processed foundation columns and jigsaw junctions, seats ordinary gaps exactly, caps each upward or downward correction at 6 blocks, and blends that correction through a fixed 12-block quadratic skirt. Template air, roofs, and non-solid decoration do not become foundation anchors. Underground steps such as Ancient Cities do not reshape the top surface through `BEARD_BOX`. |
-| `PRESERVE` | Disable terrain integration. |
-| `BORE` | Clear the padded piece volume (box) before placement. River, stream, pond, lake and sea inlet water columns stay uncut from two blocks below their floor upward, and so does the ground within two blocks of the water up to its surface. |
-| `FORCE_CARVE` | Clear the padded envelope using `shape`: `BOX`, `ROUNDED`, or `ERODED`. Water columns and the two blocks of bank beside them stay uncut as with `BORE`. |
-| `VACUUM` | Explicit raise-only fitting to processed structure ground planes with a fixed 12-block falloff. It never lowers ground. |
-| `FLATTEN` | Cut high ground and fill low ground around exposed native structure foundations, including 3D terrain. `flattenRange` bounds vertical cut, fill, and foundation support; `horizontalPadding` is the blend distance. Buried and submerged pieces keep their terrain. Dry ground outside a structure footprint never ends below the dimension `fluidHeight`. |
-| `ENCASE` | Fill the padded volume with solid blocks before placement (air and liquid only). The structure then carves its own interiors. `encasePalette` is optional. Defaults are stone/deepslate in the Overworld, netherrack in the Nether, end stone in the End. |
+| `SOURCE` | What the structure asks for in Minecraft. Surface structures also get their ground raised or lowered by up to 6 blocks, with a slope of 12 blocks around it |
+| `PRESERVE` | Nothing |
+| `FLATTEN` | Cuts hills and fills hollows under structures that stand on the surface. `flattenRange` is the largest cut or fill, `horizontalPadding` the width of the slope around it |
+| `VACUUM` | Raises low ground up to the structure, with a slope of 12 blocks. It never lowers ground |
+| `BORE` | Clears the box around each part of the structure |
+| `FORCE_CARVE` | Carves a cavern around the structure in the chosen `shape` |
+| `ENCASE` | Fills the air and liquid around the structure with solid blocks, before the structure cuts its rooms into them |
 
-Padding: `horizontalPadding` (0..128), `ceilingPadding` (0..128), `floorPadding` (0..64, where 0 preserves the floor). ERODED adds `erosionStrength` (default 0.8), `erosionFrequency` (0.07), `lobeFrequency`, and `lobeStrength` (0.85).
+| Field of `terrain` | Default | Range | Used by |
+|---|---|---|---|
+| `mode` | `SOURCE` | the table above | |
+| `horizontalPadding` | `0` | 0 to 128 | `BORE`, `FORCE_CARVE`, `ENCASE` as clearance, `FLATTEN` as slope |
+| `ceilingPadding` | `0` | 0 to 128 | `BORE`, `FORCE_CARVE`, `ENCASE` |
+| `floorPadding` | `0` | 0 to 64 | `BORE`, `FORCE_CARVE`, `ENCASE`. `0` keeps the floor |
+| `flattenRange` | `64` | 0 to 128 | `FLATTEN` |
+| `shape` | `BOX` | `BOX`, `ROUNDED`, `ERODED` | `FORCE_CARVE` |
+| `erosionStrength` | `0.8` | 0 to 1 | `ERODED`. How rough the walls are |
+| `erosionFrequency` | `0.07` | up to 1 | `ERODED`. Larger values make smaller dents |
+| `lobeStrength` | `0.85` | 0 to 1 | `ERODED`. How far large bulges reach into the padding |
+| `lobeFrequency` | `0` | 0 to 1 | `ERODED`. The size of the bulges. `0` takes it from `erosionFrequency` |
+| `encasePalette` | by dimension | [material palette](/iris/16-surfaces-decorators-deposits#material-palette) | `ENCASE`. Without it, stone and deepslate in the Overworld, netherrack in the Nether, end stone in the End |
 
-For `FLATTEN`, `flattenRange` defaults to `64` and accepts `0..128` blocks. `horizontalPadding` controls its horizontal blend instead of clearance. This mode follows each structure’s foundation and path anchors; it does not move native pieces onto a single village-wide elevation. Outside a structure footprint, it never cuts dry ground below the dimension `fluidHeight`, so the fitted surface stays at least flush with the sea surface. Inside a footprint, a cut can reach below the sea surface, and that part fills with the sea fluid. In ordinary worlds, projected village paths use the fitted terrain heightmaps before placement. Foundation support fills open space directly beneath the fitted surface, stops at solid terrain or fluids, and leaves caves beneath that terrain intact. Support beneath projected solid path columns uses the same `flattenRange` limit.
+`FLATTEN` follows each part of the structure instead of making one level for the whole village. Outside the structure, it never cuts dry ground below the `fluidHeight` of the dimension. A cut below that height fills with the sea fluid. A stream beside a cut goes down with it by up to 16 blocks, while the sea and wide rivers keep their level. Trees and objects that stand in the cut disappear.
 
-Fitted ground takes the biome's own layers from its new height: the surface block, then soil, then the normal rock and ore bands. When terrain fitting raises low ground beside water, the fill climbs one block per column from the water surface outside the structure's footprint, so the blend meets the water as a slope. When terrain fitting lowers ground, it clears contiguous decorations above the old surface, including solid clutter such as slabs. A hydrology stream beside a cut goes down with it: bed and water drop together, and the stream holds the lowered level, in a channel where needed, until its own head falls below that level. Water joined to the sea and rivers about 15 blocks wide or more stay at their level, and a stream feeding them stops at that level. A stream also stops at a 16-block drop, and at the level it needs to rejoin itself within 64 blocks of the blend. Wherever a stream stops above the cut, the two blocks of bank beside it keep the water's level, and the ground beyond them slopes down to the cut one block per column for up to 10 columns. A cut beneath any other water or lava fills with the fluid above it. Other cut cells at or below the dimension `fluidHeight` fill with the sea fluid instead of air. The sea fluid is the first water or lava block of the dimension `fluidPalette`. A dimension whose `fluidHeight` is at or below its minimum Y, or whose `fluidPalette` holds no water or lava, has no sea surface for terrain fitting. Iris objects that intersect the reserved `FLATTEN` surface cut area are skipped before placement, including trees whose bases would lose support. Other trees follow the structure vegetation rules.
+`BORE` and `FORCE_CARVE` leave rivers, streams, ponds and lakes alone, with two blocks of bank and bed around the water.
 
-Dimension stacks supply the original layer surface to native height queries, so igloos, swamp huts, and terrain-matching village paths can retain their original projected elevations after `FLATTEN`.
+### Examples
 
-The built-in Overworld enables `FLATTEN` with range `64` and blend `24` for villages, outposts, mansions, desert and jungle pyramids, igloos, swamp huts, beached shipwrecks, and exposed ruined portals. A beached shipwreck keeps the surrounding shore flush with the sea, and any part of its footprint cut below the sea surface floods with water. Underworld applies the same settings to exposed bastions and ruined portals, and their cuts below its lava sea surface fill with lava. Underground structures, submerged pieces, Nether fortresses, and Nether fossils keep their native placement.
-
-#### Examples
-
-Stronghold pushed into a deep band and encased:
+Strongholds in a deep band, inside a shell of bricks:
 
 ```json
 {
@@ -400,329 +127,269 @@ Stronghold pushed into a deep band and encased:
     "ceilingPadding": 4,
     "floorPadding": 4,
     "encasePalette": {
-      "zoom": 1,
       "palette": [
         { "block": "minecraft:stone_bricks", "weight": 6 },
         { "block": "minecraft:mossy_stone_bricks", "weight": 2 },
-        { "block": "minecraft:cracked_stone_bricks", "weight": 2 },
-        { "block": "minecraft:cobblestone", "weight": 1 }
+        { "block": "minecraft:cracked_stone_bricks", "weight": 2 }
       ]
     }
   }
 }
 ```
 
-Shift trial chambers, preserve mineshaft Y, stilt villages:
+A whole datapack raised to the ground, except for two structures that belong in the water:
 
 ```json
 [
-{ "match": ["minecraft:trial_chambers"], "yShift": -64 },
-{ "match": ["minecraft:mineshaft"], "preserveSourceY": true },
-{
-  "match": ["minecraft:village"],
-  "stilt": { "maxDepth": 2, "palette": { "palette": [ { "block": "minecraft:dirt" } ] } }
-}
+  { "match": ["example:"], "terrain": { "mode": "VACUUM" } },
+  {
+    "match": ["example:village_ocean", "example:wreckage_ocean"],
+    "terrain": { "mode": "PRESERVE" }
+  }
 ]
 ```
 
-Broad then specific (last-match-wins):
-
-```json
-[
-{ "match": ["towns_and_towers:"], "terrain": { "mode": "VACUUM" } },
-{
-  "match": [
-    "towns_and_towers:mimic_desert",
-    "towns_and_towers:pillager_outpost_ocean",
-    "towns_and_towers:village_ocean",
-    "towns_and_towers:wreckage_ocean"
-  ],
-  "terrain": { "mode": "PRESERVE" }
-}
-]
-```
-
-## 2. Datapack structures
-
-### 2.1 `datapackImports`
-
-A dimension-file list of datapack sources Iris downloads and installs:
+## Turn structures off
 
 ```json
 {
-"datapackImports": [
-  "https://modrinth.com/datapack/towns-and-towers",
-  "https://modrinth.com/datapack/dungeons-and-taverns"
-]
+  "importedStructures": {
+    "disabled": ["minecraft:village", "minecraft:pillager_outpost", "example:"],
+    "disabledExact": ["minecraft:ruined_portal"]
+  }
 }
 ```
 
-A `datapackImports` URL enables its structures only in the dimensions that declare it. Other Iris worlds and vanilla worlds neither generate nor locate those structures. Declare the same URL in multiple dimensions to share its structures. If multiple imported datapacks define the same key, declare all of those sources in each dimension that uses it.
+`disabled` turns off keys and families. `disabledExact` turns off this one key and keeps related ones such as `minecraft:ruined_portal_nether`. Both work for this dimension only.
 
-Accepted URL forms:
+Neither list stops a structure that your pack [places itself](#place-a-native-structure-yourself).
 
-- **Modrinth project page** — latest datapack version for the server's Minecraft version.
-- **Pinned Modrinth version** — any `.../version/<token>` URL.
-- **Direct HTTP or HTTPS URL** — direct ZIP download.
-- **Absolute local file URL** — a `file:///.../pack.zip` on the server host.
+### Match keys and families
 
-Remote and local ZIP files must be no larger than 256 MiB.
+`disabled` and `match` compare the start of a key:
 
-### 2.2 Where files land, and when ingest runs
+| Entry | Matches |
+|---|---|
+| `minecraft:village` | `minecraft:village` and everything that continues with `_` or `/`, such as `minecraft:village_plains` |
+| `example:` | Every structure of the namespace `example` |
+| `example` | Nothing. A namespace needs the colon |
 
-Installed datapacks are stored at `<level root>/datapacks/<id>/`. Iris leaves unmanaged datapacks untouched, and the id `iris` is reserved. Put local ZIPs in `plugins/Iris/datapacks/imports/`.
+## Change how often structures appear
 
-A newly installed or repaired datapack requires a clean server restart before its structures become available.
-
-For a custom pack with imports on Bukkit, the default `general.autoIngestDatapacks=true` path takes two startup passes after the pack is installed. The first boot discovers and installs the declared sources, then leaves admission restart-required. The ensuing clean restart is what makes those keys live. `/iris datapack ingest restart=true` is the explicit path when automatic ingest is disabled.
-
-Run `/iris datapack ingest` to check for updates. Local ZIP changes are detected automatically during startup.
-
-### 2.3 Modded installation
-
-On Fabric, Forge, and NeoForge, install every external datapack declared by a custom pack directly in the target save's `datapacks/` directory, then restart with both the datapacks and Iris pack present. `/iris datapack ingest` and the Bukkit import folder do not install them on these platforms. The built-in Overworld and Underworld need no external datapacks.
-
-### 2.4 Manual commands
-
-```
-/iris datapack ingest [restart=false]    (alias: pull)
-/iris datapack list                      (alias: ls)
-/iris datapack remove <id>               (alias: rm)
-```
-
-On Bukkit, `ingest` downloads each distinct URL declared by any loaded dimension while keeping the per-dimension ownership relationship used by generation and locate state. `restart` defaults to false, and Iris tells you a restart is required. `remove` refuses unmanaged datapacks. Also delete the URL, or a later startup ingest reinstalls it. Scope changes do not delete installed datapacks, previously generated chunks, or existing structures.
-
-### 2.5 Usage patterns
-
-**(a) Natural generation.** Import, restart. Check with `/iris structure list <dimension>` (which writes `<pack>/.iris/structure-index.json`) and `/iris structure verify <dimension>` (`[native-eligible]` versus `[unreachable]`). Fix unreachable biomes with `vanillaDerivative`, or use (c).
-
-**(b) Replace vanilla.** Disable the vanilla families and let the datapack replacements keep generating:
+Minecraft spreads structures in sets. `frequencyOverrides` changes how dense a set is:
 
 ```json
 {
-"importedStructures": {
-  "datapackOverrides": true,
-  "disabled": [
-    "minecraft:village",
-    "minecraft:pillager_outpost",
-    "nova_structures:"
-  ],
-  "adjustments": [
-    { "match": ["towns_and_towers:"], "terrain": { "mode": "VACUUM" } },
-    { "match": ["towns_and_towers:mimic_desert", "towns_and_towers:pillager_outpost_ocean",
-                 "towns_and_towers:village_ocean", "towns_and_towers:wreckage_ocean"],
-      "terrain": { "mode": "PRESERVE" } }
+  "importedStructures": {
+    "frequencyOverrides": [
+      { "structureSet": "minecraft:nether_complexes", "multiplier": 1.1 },
+      { "structureSet": "minecraft:ruined_portals", "multiplier": 0.5 }
+    ]
+  }
+}
+```
+
+`structureSet` is the key of a structure set, not of a structure: villages are `minecraft:villages`. The file from `/iris structure list <dimension>` names them all. `multiplier` goes from 0.01 to 16. `1` is the normal amount, `2` about twice as many.
+
+Minecraft counts the distance between structures in whole chunks, so the result can be a little more or less than you asked for. Structures in rings, such as strongholds, can become rarer but not more common.
+
+## Place a native structure yourself
+
+A placement with `nativeStructures` puts structures on a grid of your own. It goes into the `structures[]` list of a dimension, a region or a biome. The structure ignores its vanilla biomes there and keeps everything else, including loot and mobs.
+
+```json
+{
+  "structures": [
+    {
+      "nativeStructures": [
+        { "structure": "minecraft:village_plains", "weight": 3 },
+        { "structure": "minecraft:village_taiga", "weight": 1 }
+      ],
+      "placementId": "villages",
+      "nativeSuppression": "REPLACE_SOURCE",
+      "spacing": 40,
+      "separation": 12,
+      "salt": 5120,
+      "terrain": { "mode": "FLATTEN", "horizontalPadding": 24 }
+    }
   ]
 }
-}
 ```
 
-**(c) Manual placement only.** Disable the datapack namespace, then place specific keys with `nativeStructures`; see 3.2:
-
-```json
-{
-"structures": [
-  {
-    "placementId": "dnt-taverns-temperate",
-    "nativeStructures": [
-      { "structure": "nova_structures:tavern_oak",    "weight": 4 },
-      { "structure": "nova_structures:tavern_birch",  "weight": 3 },
-      { "structure": "nova_structures:tavern_cherry", "weight": 2 },
-      { "structure": "nova_structures:shrine_tower",  "weight": 1 }
-    ],
-    "distribution": "RANDOM_SPREAD",
-    "spacing": 24,
-    "separation": 6,
-    "salt": 776215551
-  }
-]
-}
-```
-
-### 2.6 `datapackOverrides`
-
-When `false`, Iris strips `data/minecraft/worldgen/structure_set|structure|template_pool/` and `data/minecraft/structure/` from every installed copy. This resolves **globally**: one dimension setting it `false` strips for all. Non-`minecraft:` content is unaffected, so disable those keys explicitly.
-
-## 3. Placing specific native structures (`nativeStructures`)
-
-`structures[]` on a dimension, region, or biome hosts two backends, and each placement uses exactly one:
-
-- `structures: ["<iris key>"]`: Iris assemblies ([21 - Jigsaw Structures](/iris/21-jigsaw-structures)).
-- `nativeStructures: [{ structure, weight, jigsaw }]`: registered structures run through Minecraft's own machinery at Iris-chosen points, with full native fidelity.
-
-### 3.1 Entry fields
-
-| Field | Default | Meaning |
+| Field of an entry | Default | What it does |
 |---|---|---|
-| `structure` | required | Registered structure key. Must exist live. |
-| `weight` | `1` (min 1) | Weighted selection among the sources in this placement. |
-| `jigsaw` | unset | Overrides for registered **jigsaw** structures only. Fields include `startPool`, `startJigsawName`, `maxDepth` (0..20), `maxDistanceHorizontal` (1..128), and `maxDistanceVertical` (1..4064). Also `useExpansionHack`, `projectStartToHeightmap` (`SOURCE`/`NONE`/heightmap types), `dimensionPaddingBottom` and `dimensionPaddingTop`, and `liquidSettings`. Null or unset values preserve the registered definition. |
+| `structure` | required | The key. The structure must be registered on the server, or the pack does not load |
+| `weight` | `1` | How often this entry is picked compared to the others |
+| `jigsaw` | none | [Changes to a jigsaw structure](#jigsaw-settings) |
 
-Placement grid fields (`distribution`, `spacing`/`separation`/`salt`, `density`, rings, heights, `underground`, `underwater`, `allowWater`, `placementId`) match the **Natural placement** section of [21 - Jigsaw Structures](/iris/21-jigsaw-structures). The native backend supports **every** terrain mode including `VACUUM` and `ENCASE`, plus `stilt` (including `spacing`).
+Spacing, height, water and stilts work as for Iris structures and are described in [Natural placement](/iris/18-structures-overview#natural-placement). With `anchor: SURFACE` the structure starts on the ground. With `anchor: HEIGHT_BAND` it starts underground, at a height between `minHeight` and `maxHeight`. Native structures support every [terrain mode](#terrain-modes).
 
-A surface native placement is skipped when more than 10% of the columns its assembled pieces cover are river, stream, pond or lake water: channel, pond, cascade, waterfall and sea inlet columns of [36 - Rivers](/iris/36-rivers). Minecraft assembles the pieces first, so pieces that reach a river beyond the start chunk count. The sea, river mouths, shores and banks do not count, and `underground` placements have no such limit. `allowWater: true` lifts the limit, while a start column in the water also needs `underwater: true`. Structures Minecraft places by its own structure sets, such as ocean monuments and shipwrecks, follow the same limit unless they generate underground, so they do not land in a river.
+`importedStructures.adjustments` do not apply to a structure from a placement. Set `terrain` and `stilt` on the placement.
 
-Scoping matches Iris placements. Validation requires the structure's effective assembly span to stay inside Minecraft's 128-block (8-chunk) structure reference range.
+### Allow one structure in one biome
 
-External datapacks can produce content warnings for unresolved `minecraft:grass` forms, invalid block properties, empty third-party pools, stale replacement identifiers, or stale block-attached-entity `block_pos` values. Iris reports those inputs and uses Minecraft's safe fallback where one exists rather than rewriting third-party source bytes.
-
-### 3.2 `disabled` and `disabledExact` never block an explicit placement
-
-The placement injector generates planned starts without consulting either deny list, and it bypasses the structure's own biome filter. Both "disable the namespace, re-place explicitly" and "deny an exact key, replace it explicitly" are supported.
-
-### 3.3 `nativeSuppression: REPLACE_SOURCE`
-
-- **Dimension-level placements only** — anywhere else it is a blocking pack error.
-- With `nativeStructures`: suppresses that key's natural generation so it exists only where the placement puts it.
-- With Iris `structures`: suppresses each referenced structure's `vanillaSource`. Pack validation demands the graph guarantee output, because there is no native fallback. When an Iris-backend `REPLACE_SOURCE` fails at runtime, the chunk still generates: failed pieces are skipped with one warning per structure and cause, and if the whole structure fails the area has no structure at all, because the vanilla source stays suppressed. A placement skipped by the 10% water limit or the `underwater` start check of [21b - Jigsaw Resources](/iris/21b-jigsaw-resources#natural-placement) leaves the source suppressed with nothing in its place. A force placed Iris structure is skipped by neither. Native placements have no force placement, so the limit always applies to them unless they set `allowWater`. Native-backend unusable starts are recorded invalid and skipped silently, and the source stays suppressed.
-
-Example: ancient cities replaced by Iris-positioned native starts:
+Turn the vanilla structures off in the dimension:
 
 ```json
 {
-  "nativeStructures": [ { "structure": "minecraft:ancient_city" } ],
-  "placementId": "ancient-city-native",
-  "nativeSuppression": "REPLACE_SOURCE",
-  "underground": true,
-  "minHeight": -220,
-  "maxHeight": -220,
-  "distribution": "RANDOM_SPREAD",
-  "spacing": 64,
-  "separation": 5,
-  "salt": 42069,
-  "terrain": {
-    "mode": "FORCE_CARVE",
-    "horizontalPadding": 14,
-    "ceilingPadding": 12,
-    "shape": "ERODED",
-    "erosionStrength": 1.0,
-    "erosionFrequency": 0.05
-  },
-  "stilt": {
-    "maxDepth": 768,
-    "palette": {
-      "palette": [
-        { "block": "minecraft:deepslate_bricks", "weight": 6 },
-        { "block": "minecraft:cracked_deepslate_bricks", "weight": 1 },
-        { "block": "minecraft:deepslate_tiles", "weight": 2 },
-        { "block": "minecraft:cracked_deepslate_tiles", "weight": 1 }
-      ]
+  "importedStructures": {
+    "disabled": ["minecraft:"]
+  }
+}
+```
+
+Then place the one you want in `biomes/<biome>.json`:
+
+```json
+{
+  "structures": [
+    {
+      "nativeStructures": [{ "structure": "minecraft:swamp_hut" }],
+      "placementId": "witch-hut",
+      "spacing": 32,
+      "separation": 8,
+      "salt": 928341
     }
-  }
+  ]
 }
 ```
 
-### 3.4 Tool reporting
+A hut starts where the center of the chunk lies in this biome. Part of it can reach over the border. If the dimension should keep its other vanilla structures, put only `minecraft:swamp_hut` into `disabledExact`.
 
-| Configuration | `/iris structure verify` | `/iris goto structure <key>` |
+### Replace a vanilla structure
+
+`nativeSuppression: REPLACE_SOURCE` turns the original off, so that a structure exists only where your placement puts it. It works on a dimension only. On a region or biome it blocks the pack.
+
+- With `nativeStructures`, it turns off the vanilla placement of the same keys.
+- With `structures`, it turns off the structure that each Iris structure names in its `vanillaSource`.
+
+Where the placement finds no room, for example in a river, nothing stands in its place.
+
+This places ancient cities on a grid of their own, deep down in a carved cavern:
+
+```json
+{
+  "structures": [
+    {
+      "nativeStructures": [{ "structure": "minecraft:ancient_city" }],
+      "placementId": "ancient-city-native",
+      "nativeSuppression": "REPLACE_SOURCE",
+      "anchor": "HEIGHT_BAND",
+      "minHeight": -220,
+      "maxHeight": -220,
+      "spacing": 64,
+      "separation": 5,
+      "salt": 42069,
+      "terrain": {
+        "mode": "FORCE_CARVE",
+        "horizontalPadding": 14,
+        "ceilingPadding": 12,
+        "shape": "ERODED",
+        "erosionStrength": 1.0,
+        "erosionFrequency": 0.05
+      },
+      "stilt": {
+        "maxDepth": 768,
+        "palette": {
+          "palette": [
+            { "block": "minecraft:deepslate_bricks", "weight": 6 },
+            { "block": "minecraft:deepslate_tiles", "weight": 2 }
+          ]
+        }
+      }
+    }
+  ]
+}
+```
+
+### Jigsaw settings
+
+Minecraft assembles villages, bastions, trial chambers and many datapack structures from pieces. Such a structure has the type `minecraft:jigsaw`, and `jigsaw` on the entry changes how it grows:
+
+```json
+{
+  "structure": "minecraft:village_plains",
+  "jigsaw": { "maxDepth": 4, "maxDistanceHorizontal": 80 }
+}
+```
+
+| Field | Range | What it does |
 |---|---|---|
-| Registered, not disabled, not placed | `[native-eligible]` or `[unreachable] ... needs <biomes>` | Vanilla locate |
-| Placed via `nativeStructures` (even if also disabled) | `[iris-planned] <key> @ x,y,z` or `[iris-not-found]` | Iris grid search |
-| Disabled, not placed | `[disabled]` | "disabled by this dimension's importedStructures settings" |
+| `startPool` | a template pool | The pool the first piece comes from |
+| `startJigsawName` | a name or `NONE` | The connector the first piece starts at. `NONE` removes the condition |
+| `maxDepth` | 0 to 20 | How many pieces may follow each other |
+| `maxDistanceHorizontal` | 1 to 128 | How far it may reach to the sides, in blocks |
+| `maxDistanceVertical` | 1 to 4064 | How far it may reach up and down, in blocks |
+| `useExpansionHack` | `true`, `false` | Whether pieces make room for what grows out of them, as in vanilla villages |
+| `projectStartToHeightmap` | `SOURCE`, `NONE`, `WORLD_SURFACE_WG`, `WORLD_SURFACE`, `OCEAN_FLOOR_WG`, `OCEAN_FLOOR`, `MOTION_BLOCKING`, `MOTION_BLOCKING_NO_LEAVES` | The ground the start stands on |
+| `dimensionPaddingBottom`, `dimensionPaddingTop` | from 0 | Blocks to keep free above the bottom and below the top of the world |
+| `liquidSettings` | `SOURCE`, `APPLY_WATERLOGGING`, `IGNORE_WATERLOGGING` | Whether its blocks fill with the water around them |
 
-A key that is both disabled and placed reports as Iris-placed.
+A field you leave out keeps the value of the structure, and so does `SOURCE`. The start piece and the horizontal distance together must stay within 128 blocks. For structures of another type, `jigsaw` blocks the pack.
 
-Treasure maps from native loot tables use positions inside verified structures. Buried-treasure maps mark the chest position. When a search reaches its limit without a verified destination, the chest opens and its remaining loot generates. The loot table determines whether to retain or discard a map with no destination.
+## Add a structure datapack
 
-On Paper, Iris structure searches honor `StructuresLocateEvent`. Plugins can cancel a search, supply its result, or change its targets, radius, and unexplored-only setting.
+Iris uses the datapacks that Minecraft loads. You install one the normal way:
 
-## 4. Minecraft structure-block system
+1. Choose a datapack made for the Minecraft version of your server.
+2. Put its ZIP into the `datapacks` folder of the main world, for example `world/datapacks/`. The main world is the one that `level-name` in `server.properties` names. In singleplayer, it is the save.
+3. Restart the server. Minecraft reads structures only when it starts.
+4. Run `/iris structure list <dimension>` and find the keys of the datapack in the file it writes.
+5. Run `/iris structure verify <dimension>`, or `/iris structure verify <key>` on a mod loader. If no biome allows the structure, give an Iris biome a matching [`vanillaDerivative`](#biomes) or [place the structure yourself](#place-a-native-structure-yourself).
+6. Go to new terrain and run `/iris goto structure <key>`.
 
-Structure blocks save and load `.nbt` templates.
-Jigsaw blocks wire pools together. Iris Jigsaw Studio is the documented in-game workflow for editable Iris graphs. Reach for external vanilla Structure Block and datapack references only when authoring raw `.nbt` assets outside Iris.
+A datapack reaches every world of the server, vanilla worlds and Iris worlds alike. To keep it out of an Iris dimension, add its namespace to `importedStructures.disabled` there. If a datapack replaces vanilla structures, such as `minecraft:village_plains`, that applies to all worlds too.
 
-How an authored `.nbt` reaches an Iris world:
+The most common setup keeps the buildings of the datapack and chooses the places in the pack:
 
-**(a) Through a datapack (native generation).** Put it under `data/<ns>/structure/`. Add `worldgen/template_pool`, `worldgen/structure`, and `worldgen/structure_set`. Zip it, host it or publish to Modrinth, and add the URL to `datapackImports`. Then run `/iris datapack ingest restart=true`. From there use natural generation, `adjustments`, or `nativeStructures`.
-
-**(b) Import into Iris resources.** `/iris structure import <dimension>` (section 5). The template pass enumerates **registered** templates only. Loose saves in `<world>/generated/` are not enumerated, so package them into a datapack first.
-
-Template-import fidelity is lossy by design: first palette only.
-Structure voids and structure blocks dropped.
-Jigsaw blocks resolved to `final_state` (the graph is rebuilt by the separate jigsaw pass).
-Entities not converted.
-Block entities captured.
-
-## 5. Importing native structures into Iris resources
-
-You do not need import just to place something. `nativeStructures` places any registered key with full fidelity. Import only when you need Iris object, pool, or piece resources. Manual imports are editable transaction-owned copies.
-Automatic datapack imports stay managed by ingest and must be cloned before Jigsaw Studio will edit them.
-
-### 5.1 `/iris structure import <dimension>`
-
-The command writes these editable resources:
-
-1. **Jigsaw structures** become editable pools, pieces, and objects. Connector states and priorities are retained.
-2. **Template import**: registered `.nbt` templates become `objects/<name>.iob` plus a single-piece `jigsaw-pieces/<name>.json`.
-3. **Template groups**: fixed multi-template structures (shipwrecks, ruined portals, ocean ruins, nether fossils) become one Iris structure each, with every variant in the pool.
-4. **Other structures** are captured only when no matching template or jigsaw conversion exists.
-The standalone `/iris structure capture <dimension>` command stays unfiltered. Structures spanning more than **48 blocks** on any axis are skipped, so strongholds, mansions, and monuments stay native-only.
-
-Naming: `minecraft:village_plains` becomes `minecraft_village_plains`. Generated structures carry `vanillaSource` for locate and `REPLACE_SOURCE`.
-
-`/iris studio importvanilla <dimension> [variants=3] [structures=true]` also imports vanilla trees and features as objects, plus the structure passes when `structures=true`.
-
-### 5.2 Ownership, manual editing, and `unowned_resource`
-
-Imports use per-bundle ownership manifests under `<pack>/.iris/structure-manifests/`. A failure looks like:
-
-```
-Import conflict for '<name>': <path> is unowned_resource. Existing authored files were preserved.
+```json
+{
+  "importedStructures": {
+    "disabled": ["example:"]
+  },
+  "structures": [
+    {
+      "nativeStructures": [
+        { "structure": "example:tavern_oak", "weight": 2 },
+        { "structure": "example:tavern_birch" }
+      ],
+      "placementId": "taverns",
+      "spacing": 24,
+      "separation": 6,
+      "salt": 776215551
+    }
+  ]
+}
 ```
 
-`unowned_resource` means the target already contains an authored file. `modified_resource` means an imported file has since been edited. Rename the target, restore the original imported file, or leave the key native.
+> A pack that names a structure of a datapack does not load without that datapack. Tell the people you share your pack with which datapack it needs. Before you delete a datapack, take its keys out of `nativeStructures`.
+{.is-warning}
 
-A successfully converted or manually imported jigsaw opens directly with `/iris jigsaw open <dimension> <key>` because its ownership manifest is editable. A pre-existing Iris graph with no manifest uses the `adopt inspect` then `adopt apply` workflow in [21 - Jigsaw Structures](/iris/21-jigsaw-structures).
-No import command is needed for that case.
+To remove a datapack, delete it from the folder and restart. Structures that already stand remain.
 
-### 5.3 Automatic datapack import
+### Use your own .nbt files
 
-`general.autoImportDatapackStructures` (default **false**) converts each ingested datapack's structures into pack resources on ingest. Those bundles carry `MANAGED_DATAPACK` provenance: ingest refresh owns them, and removing the source URL may clean them. Jigsaw Studio therefore shows their variants as read-only and refuses an in-place ownership claim. Inspect and apply a private clone before editing:
+Minecraft's structure blocks save builds as `.nbt` files. You can use them in two ways:
 
-```none
-/iris jigsaw adopt inspect <dimension> <managed-iris-key> target=<editable-key> strategy=clone
-/iris jigsaw adopt apply <plan-uuid>
-```
+- Import the file as an object in [Iris Studio](/iris/studio/54-objects). Then place it with `objects[]`, or use it as a building in a [layout](/iris/21c-generated-structures).
+- Put it into a datapack under `data/<namespace>/structure/`, with a template pool, a structure and a structure set. Minecraft then builds it with its entities and processors.
 
-`inspect` reports whether the clone is safe. `apply` creates and opens the editable copy without changing the managed source. Keep a pack backup because adoption has no rollback command.
+## Check the result
 
-Automatic import is off by default because native generation and `nativeStructures` do not need editable copies. Removing a URL from `datapackImports` can remove its managed imports, but an adopted clone remains independent.
+On Bukkit, `/iris structure verify <dimension> radius=48` checks every structure in a loaded world of that dimension. The radius is in chunks around you, or around the world spawn from the console. You get one line for each structure:
 
-## Structure diagnostics
+| Tag | Meaning |
+|---|---|
+| `[iris-planned]` | Your pack places it. The line has the coordinates of one |
+| `[iris-not-found]` | Your pack places it, but none is within the radius. Use a larger radius or a smaller `spacing` |
+| `[iris-search-limit]` | Iris stopped the search before it found one |
+| `[native-eligible]` | Minecraft places it |
+| `[unreachable]` | No biome of the dimension allows it. The line names the biomes it needs |
+| `[disabled]` | `importedStructures` turns it off |
+| `[error]` | The search failed. The line gives the reason |
 
-```
-/iris structure list <dimension>            # write + print key index
-/iris structure verify <dimension> [radius=48]   # eligibility + placement (alias: locateall)
-/iris structure info <dimension> <structure>     # Iris: compile + sample assembly
-/iris structure place <dimension> <structure>    # Iris: stamp at feet (player)
-/iris goto structure <key>                  # locate + teleport
-/iris goto unregistered                     # excluded keys + reasons
-```
+On mod loaders, run `/iris structure verify` inside the Iris dimension. It prints how many structures are placed, disabled or unreachable. With a key behind it, it checks that structure alone.
 
-`structure place` resolves the graph and edit resources from the named dimension pack, then stamps the assembled pieces into the player's current world. The pack's Studio and generation engine do not need to stay open for this explicit placement.
+`/iris goto structure <key>` brings you to one or says why there is none. `/iris goto unregistered` prints the structures that this world leaves out to the console, with the reason for each. The other commands are in [Structure commands](/iris/18-structures-overview#structure-commands).
 
-`verify` tags: `[iris-planned]`, `[iris-not-found]`, `[iris-search-limit]`, `[disabled]`, `[unreachable]`, `[native-eligible]`, `[error]`. Placements are checked first, so a disabled-but-placed key shows as `[iris-planned]`.
-
-## Command reference
-
-| Command | Aliases | Parameters |
-|---|---|---|
-| `/iris datapack ingest` | `pull` | `restart=false`. Bukkit only, modded stub |
-| `/iris datapack list` | `ls` | |
-| `/iris datapack remove <id>` | `rm` | |
-| `/iris datapack export <dimension>` | | `version= mode=overworld namespace=iris_export output= format=zip objects=true replace=false`. Same keyed options on both platforms. See [49 - Datapack Export](/iris/49-datapack-export) |
-| `/iris structure list <dimension>` | `ls` | |
-| `/iris structure import <dimension>` | `import-all`, `reimport`, `imp`, `all` | |
-| `/iris structure capture <dimension>` | `cap` | |
-| `/iris structure verify <dimension>` | `locateall` | `radius=48` (1..1000 chunks) |
-| `/iris structure info <dimension> <structure>` | | |
-| `/iris structure place <dimension> <structure>` | `p` | player only |
-| `/iris jigsaw convert <dimension> <source>` | `import`, `import-vanilla` | `target=auto seed=1337`. Bukkit player only. Source is a registered jigsaw key |
-| `/iris jigsaw adopt inspect <dimension> <source>` | | `target=auto strategy=auto`. Bukkit player only. Source is an existing Iris graph |
-| `/iris jigsaw adopt apply <planId>` | | Bukkit player only. No active or opening Jigsaw Studio |
-| `/iris goto structure <key>` | `/iris find structure` | |
-| `/iris goto unregistered` | | |
-| `/iris developer update-world` | | `world=<w> pack=<dim> confirm=true` — all keyed |
-| `/iris world update` | | `<dimension> <pack>` — modded only |
-
-Related dimension fields: `datapackImports`, `importedStructures`, `structures[]`. Settings in `plugins/Iris/iris.json`: `general.autoIngestDatapacks` (default true), `general.autoImportDatapackStructures` (default false).
+Treasure maps lead to structures that exist in the Iris world. If a search finds none, the chest holds an empty map instead, along with its other loot.

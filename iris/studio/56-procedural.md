@@ -2,7 +2,7 @@
 title: "Iris Studio: Trees, rocks and buildings from recipes"
 description: "Grow trees, rocks, mushrooms, ruins and houses from recipes, with a picture of what each setting changes"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, objects, procedural, trees, buildings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -99,7 +99,7 @@ Below the buttons are the settings of the whole recipe.
 
 Everything about the placement, from chance to steep ground and water, is on [Objects](/iris/studio/54-objects#place-an-object-in-a-biome). The **Placement** tab also lists where the recipe is used, and how many blocks of each kind the variant has. Click a block to highlight it in the preview.
 
-A recipe can also go into a region, into the pieces of a [structure](/iris/studio/63-jigsaw), and into other recipes as an **Object** part.
+A recipe can also go into a region, into the lists of a [structure](/iris/studio/63b-generated-structures#choose-what-stands-in-it), and into other recipes as an **Object** part.
 
 ## How a recipe is built
 

@@ -2,7 +2,7 @@
 title: "Example - Configuring Overworld"
 description: "Iris documentation: Example - Configuring Overworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -18,9 +18,9 @@ Prerequisites: the `overworld` pack installed and validating, operator access on
 | Paper / Purpur / Leaf / Folia / Canvas / Spigot | `plugins/Iris/packs/overworld/` |
 | Fabric / Forge / NeoForge | `config/irisworldgen/packs/overworld/` |
 
-A world created from a pack stores its first immutable epoch under `<dimensionRoot>/iris/generation/` and generates from that, never from the global `packs/` tree. Later updates add epochs instead of replacing them. Studio worlds run directly off `packs/<key>/`, which is why Studio is where authoring happens.
+A world created from a pack stores its first immutable epoch under `<dimensionRoot>/iris/generation/` and generates from that, never from the global `packs/` tree. Later updates add epochs instead of replacing them. A [studio world](/iris/25-pack-management#studio-worlds) runs directly off `packs/<key>/`, so use one while you edit.
 
-Iris does not download packs at startup. `/iris download pack=overworld` installs the latest stable Overworld release ZIP into `packs/`; restart afterwards before you open Studio or create a world.
+Iris does not download packs at startup. `/iris download pack=overworld` installs the latest stable Overworld release ZIP into `packs/`; restart afterwards before you open a studio world or create a world.
 
 The pack shape:
 
@@ -50,7 +50,7 @@ Pack creation is asynchronous and may report that a restart is required before t
 
 Forking copies the whole tree under a new pack key so upstream Overworld updates cannot clobber your work, and a mistake is one folder deletion away from being undone. Create your worlds from the fork, not from `overworld`.
 
-Expect a `my-overworld` folder next to `overworld` with the same structure, a loadable validation result, and a Studio world identical to the bundled overworld.
+Expect a `my-overworld` folder next to `overworld` with the same structure, a loadable validation result, and a studio world identical to the bundled overworld.
 
 ## 2. Add the biome file
 
@@ -81,7 +81,7 @@ Save this complete biome as `packs/my-overworld/biomes/tutorial/meadow.json`:
 }
 ```
 
-Every piece of this is chosen so the result is unmistakable in game:
+Each setting makes the biome easy to spot in the game:
 
 - `generators` reuses the fork's existing `generators/plain.json`: wide level shelves from the `PLATEAU` style, blended into the neighbors by a `ROUND` interpolator. The band is `min` 34 and `max` 40, where the bundled plains use 7 to 23. Both numbers count from `fluidHeight`, which the overworld sets to 50, so this meadow lies between Y 84 and 90 and ordinary plains between Y 57 and 73. The height difference makes it visible from a distance.
 - `layers` are **thicknesses**, not Y coordinates: one block of grass over three blocks of dirt, with the dimension rock palette filling everything below.
@@ -90,7 +90,7 @@ Every piece of this is chosen so the result is unmistakable in game:
 
 Do not copy this file into the original `overworld` folder.
 
-With the workspace open, the editor should autocomplete `generator` values against the fork's real generator keys and flag a typo in `derivative` immediately. If it does not, run `/iris studio update dimension=my-overworld` ([10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas)).
+You can also open the fork in [Iris Studio](/iris/studio), which lists the generators of the pack and marks a wrong key at once.
 
 ## 3. Attach it and focus on it
 
@@ -105,23 +105,23 @@ Append `"tutorial/meadow"` to `landBiomes` in `regions/temperate.json`. Then mer
 
 These are field excerpts. Merge them into the existing files; do not replace either file with the fragment. Validate again after both edits.
 
-**A biome file that no region lists never generates, and nothing warns you about it.** `regions/temperate.json` already carries 30 land biomes, so a new one would be rare enough to be annoying to find — the two focus fields force the entire world to that region and biome so you can confirm the biome is correct before worrying about selection frequency.
+**A biome file that no region lists never generates, and nothing warns you about it.** `regions/temperate.json` already carries 30 land biomes, so a new one is hard to find by flying around. The two focus fields force the entire world to that region and biome, so you can check the biome first and its frequency later.
 
 ## 4. Preview the biome
 
-Generate untouched Studio chunks and run `/iris what region` and `/iris what biome`. Expect region `Temperate`, biome `Tutorial Meadow`, a grass-over-dirt surface, terrain visibly higher than the surrounding bundled plains, wildflower decoration, and no missing-key errors.
+Generate untouched chunks in the studio world and run `/iris what region` and `/iris what biome`. Expect region `Temperate`, biome `Tutorial Meadow`, a grass-over-dirt surface, terrain visibly higher than the surrounding bundled plains, wildflower decoration, and no missing-key errors.
 
 ## 5. Create a world
 
 1. Remove `focus` and `focusRegion` from the dimension.
-2. Close Studio.
+2. Close the studio world with `/iris studio close`.
 3. Create: Bukkit `/iris create name=overworld-test type=my-overworld seed=1337`, modded `/iris create overworld-test my-overworld 1337`.
 4. Teleport: Bukkit `/iris tp overworld-test`, modded `/iris tp irisworldgen:overworld-test`.
 5. Locate the biome with `/iris find biome tutorial/meadow`.
 
-## 6. Package the pack
+## 6. Share the pack
 
-Export with Bukkit `/iris pack package dimension=my-overworld` or modded `/iris studio package my-overworld`. The `.iris` export can be distributed while the authoring files remain in `packs/my-overworld/`.
+Open the pack in [Iris Studio](/iris/studio/45-check-export). **Save ZIP** gives people a pack they can edit further, and **Compile .iris** in the desktop app makes one `.iris` file. **Remove unused files** leaves out the files that no dimension uses.
 
 ## What the bundled dimension actually sets
 
@@ -136,20 +136,19 @@ From `dimensions/overworld.json`:
 | `environment` | `NORMAL` | Contract field |
 | `landChance` | `0.69` | Land-heavy world |
 | `regionZoom` | `16.15` | Continent-sized climate regions |
-| `dimensionAngleDeg` | `69` | Off-axis rotation that hides grid artifacts |
 | `regions` | `frozen`, `hot`, `terralost`, `mushroom`, `forests`, `tundra`, `magnetics`, `temperate`, `estranged`, `tropical`, `swamp`, `prismatics` | The twelve climate regions your biome must be attached to one of |
 | `loot` | mode `FALLBACK`, tables `["global-clutter"]` | Fallback only. Objects that declare their own loot keep it |
 | `preventLeafDecay` | `true` | Custom trees keep their canopies |
 | `useMantle` / `carvingEnabled` / `decorate` | `true` | All content passes on |
 | `caves` | `noise/dimension`, `shapes/passages/crossings` | Default noise profile and tunnels |
-| `carving` | one deep-dark band at world Y -250 to -175 | Depth-banded cave biome |
+| `carving` | one Deep Dark band at world Y -250 to -175 with nested child areas | Cave biomes for one depth |
 | `mode` | `{ "type": "OVERWORLD" }` | Runs every generation feature |
 
 Also present: region/continental/biome noise styles, 11 noise ores that form the bedrock and stone bands, 33 dimension deposits, the `hydrology` block with its `water` and `lava` fluid profiles ([36 - Hydrology](/iris/36-rivers)), and a large body of per-biome tuning. The generators of flat and gentle land set `surfaceDetail: 0`, which removes bumps of one or two blocks; mirror a change of it into the paired Underworld generators if you fork both.
 
-Ore passes set `surfaceReplaceableBlocks` to `minecraft:stone`, so buried and cave-wall candidates keep their full host lists but an exterior terrain-surface candidate cannot replace soil, themed stone, glass, ice, or decorative strata. A biome can widen that with `surfaceOreReplaceableBlocks` — `["minecraft:stone", "minecraft:sand"]` permits sand exposure in that biome only.
+Ore passes set `surfaceReplaceableBlocks` to `minecraft:stone`, so buried and cave-wall candidates keep their full host lists but an exterior terrain-surface candidate cannot replace soil, themed stone, glass, ice, or decorative strata. A biome can widen that with `surfaceOreReplaceableBlocks`: `["minecraft:stone", "minecraft:sand"]` permits sand exposure in that biome only.
 
-The managed Underworld mirrors the Overworld's terrain and cave shapes at the same seed with Nether-safe palettes, derivatives and object keys, and its own ore table. Per-biome content, including the procedural frozen and magnetic formation pools, is listed in [44 - Biome Catalog](/iris/44-biome-catalog) and the per-biome pages under `/iris/biomes`.
+The Underworld pack mirrors the Overworld's terrain and cave shapes at the same seed with Nether-safe palettes, derivatives and object keys, and its own ore table. Per-biome content, including the frozen and magnetic formations, is listed in [44 - Biome Catalog](/iris/44-biome-catalog) and the per-biome pages under `/iris/biomes`.
 
 Do not invent region or biome keys. List the directories under `regions/` and `biomes/` and use what is actually there.
 
@@ -228,20 +227,19 @@ On Fabric, Forge, and NeoForge use `/iris world update <dimension> my-overworld`
 
 | Goal | Approach |
 |------|----------|
-| Live design iteration | Studio open on `packs/` |
+| Try out edits | A studio world of the pack in `packs/` |
 | Deploy pack changes into an existing survival world | Back up, then `update-world … confirm=true` |
 | One generation era with no historical transition | New world from the updated pack |
 | Experimental or partial changes | Fork the pack with `studio create` |
 
 An in-place update cannot change the seed, `dimensionHeight`, `logicalHeight`, `environment`, coordinate scale, dimension type, or dimension file key. Iris rejects a candidate that changes that world contract.
 
-## Validation and packaging
+## Validation and export
 
-| Task | Command |
+| Task | How |
 |------|---------|
 | Validate | Bukkit `/iris pack validate pack=my-overworld`. Modded `/iris pack validate my-overworld` |
-| Preview unused-resource cleanup | Bukkit `/iris pack cleanup my-overworld mode=preview`, then `mode=apply`. Modded uses the same `preview`/`apply` literals |
-| Package for distribution | Bukkit `/iris pack package dimension=my-overworld`. Modded `/iris studio package my-overworld` |
+| Save the pack as a ZIP or an `.iris` file | [Iris Studio](/iris/studio/45-check-export) |
 | Version stamp | The dimension `version` field. The bundled pack uses large integers such as `4023` |
 
 ## Cross-links
@@ -249,13 +247,12 @@ An in-place update cannot change the seed, `dimensionHeight`, `logicalHeight`, `
 - Minimal greenfield pack: [26 - Example - Minimal Dimension](/iris/26-example-minimal-dimension)
 - Dimension field reference: [11 - Dimensions](/iris/11-dimensions)
 - Commands and permissions: [04 - Commands & Permissions](/iris/04-commands-permissions)
-- Download, validate, package: [25 - Pack Management](/iris/25-pack-management)
+- Studio worlds, download, validate, update: [25 - Pack Management](/iris/25-pack-management)
 
 Related:
 
 - [05 - Concepts & Pack Layout](/iris/05-concepts-pack-layout)
 - [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle)
-- [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas)
 - [11 - Dimensions](/iris/11-dimensions)
 - [12 - Regions](/iris/12-regions)
 - [13 - Biomes](/iris/13-biomes)

@@ -2,7 +2,7 @@
 title: "Iris Studio: Screen tour"
 description: "Every part of the screen in Iris Studio: the start page, the design steps and the workspace"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -18,7 +18,7 @@ Most buttons in the bars have a picture and no text. Rest the pointer on one and
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Project** | **Create dimension** starts the design steps from nothing. **Open folder** opens a pack folder from your computer. **Open ZIP** opens a pack as a ZIP or a compiled `.iris` file. **Connect to server** gets a pack from a [running server](/iris/studio/70-connect-server) |
+| 1 | **Project** | **Create dimension** starts the design steps from nothing. **Open folder** opens a pack folder from your computer, and in the app it stays [linked](/iris/studio/73b-linked-folder). **Open ZIP** opens a pack as a ZIP or a compiled `.iris` file. **Connect to server** gets a pack from a [running server](/iris/studio/70-connect-server) |
 | 2 | **Library** | **My templates** keeps designs you want to use again, and has parts of Iris's own packs to copy from. **Browse blocks** shows every block |
 | 3 | **Recent projects** | Your projects on this computer, with the time of the last change. Click one to go on with it. The button beside it is **Duplicate** and makes a copy. Projects with the same name get a number, such as **amber-hills (2)** |
 | 4 | **Start from a template** | Thirteen beginnings, from an empty field to a whole overworld. Click one to see it on the right |
@@ -103,7 +103,7 @@ Drag the edge of the sidebar or of a side panel to change its width.
 | 3 | The project | The identifier of the open dimension |
 | 4 | Map buttons | Only on the map: **Refresh**, **Reset zoom**, **Grid**, **Shading**, **Borders** and, on the layer **Biomes**, **Water**. [Maps](/iris/studio/50-maps) explains them |
 | 5 | **Overview** | Says whether the pack is ready to export, and has buttons for the most common next steps |
-| 6 | **History** | Earlier states of the project. You can compare them and go back |
+| 6 | **History** | Earlier states of the project. You can compare them and go back. In the app, **Linked folder** is beside it and connects the project with a [folder on your computer](/iris/studio/73b-linked-folder) |
 | 7 | **Project issues** | Appears only when there is something to look at. A yellow triangle is a hint, a red sign is a mistake that must be fixed before you export. [Check and export](/iris/studio/45-check-export) explains the list |
 | 8 | **Search everywhere** | Finds everything in the pack by its name, and settings and actions too. `Ctrl` + `K` opens it too (`Command` + `K` on a Mac) |
 | 9 | **Undo** and **Redo** | One change back, or forward again. `Ctrl` + `Z` and `Ctrl` + `Y` |
@@ -123,8 +123,8 @@ The small letter or number on the right is the key that opens the view.
 | **Shapes** | **Noise atlas** (`N`) | Every pattern that Iris can draw, and the terrain shapes of your pack. [Noise atlas](/iris/studio/68-noise-atlas) |
 | | **Image maps** (`I`) | The pictures that shape land. [Image maps](/iris/studio/59-image-maps) |
 | **Blocks** | **Materials** (`P`) | The blocks that a biome is made of, from the grass down. [Materials](/iris/studio/53-palettes) |
-| | **Objects** (`O`) | Trees, rocks and other models, and the recipes that grow them. [Objects](/iris/studio/54-objects) |
-| **Buildings** | **Structures** (`J`) | Castles, towns, dungeons and the parts they are made of. [Structures](/iris/studio/63-jigsaw) |
+| | **Objects** (`O`) | A grid with trees, rocks and other models, and the recipes that grow them. [Objects](/iris/studio/54-objects) |
+| **Buildings** | **Structures** (`J`) | Castles, towns, dungeons and stone circles, and where they may stand. [Structures](/iris/studio/63-structures) |
 
 Most views have a list with pictures on their left, where you choose what to look at. In a narrow window that list is behind the button **Choose from** in the header.
 
@@ -141,7 +141,7 @@ The header above the picture is the same everywhere. **Edit in Pack** opens the 
 | **World** | **Dimension**, **Regions**, **Biomes** |
 | **Land** | **Terrain shapes**, **Noise designs**, **Image maps**, **Water**, **Caves** |
 | **Nature** | **Trees**, **Plants and rocks**, **Objects**, **Recipes** |
-| **Buildings** | **Castles**, **Dungeons**, **Towns**, **Structures**, **Building parts** |
+| **Buildings** | **Castles**, **Dungeons**, **Towns**, **Structures**, **Building parts**, **Doors** |
 | **Life** | **Creatures**, **Spawns**, **Loot**, **Markers** |
 | **Shared** | **Shared settings**, **Blocks**, **Mods** |
 
@@ -185,7 +185,7 @@ From left to right: **Zoom in**, **Zoom out**, **Position** and **Legend**. **Po
 |---|---|---|
 | 1 | The project | Its identifier and the number of files |
 | 2 | Under the pointer | On a map: the biome and the [coordinates](/iris/studio/01-concepts#block-coordinates) you point at. While Studio works on something, the progress and **Cancel** appear here |
-| 3 | **Draft saved** | Your last change is stored on this computer. It reads **Saving draft…** for a moment after each change |
+| 3 | **Draft saved** | Your last change is stored on this computer. It reads **Saving draft…** for a moment after each change. With a linked folder it reads **Saved** and **Saving…** |
 | 4 | The center | The coordinates in the middle of the map |
 | 5 | **Export dimension** | Checks the pack and saves it as a ZIP. `Ctrl` + `S` opens it too |
 | 6 | **Shortcuts** | The list of all keys. `/` opens it too |
@@ -196,6 +196,7 @@ More buttons appear here when they are needed:
 |---|---|
 | **Unsaved** | Your browser or disk refused to store the project. Click it to try again or to save a ZIP |
 | **Textures offline** | The block pictures could not be loaded. Click it to try again |
+| **Folder not saved**, **… conflicts** and others | The [linked folder](/iris/studio/73b-linked-folder#is-everything-saved) needs you |
 | **Agent access (MCP)** | Only in the app. Lets [other programs](/iris/studio/74-mcp) edit the project |
 
 ## Panels and messages

@@ -2,12 +2,12 @@
 title: "Concepts & Pack Layout"
 description: "Iris documentation: Concepts & Pack Layout"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-A pack is a folder of JSON files, binary objects, and images that describes one or more worlds. Edit the authoring folder in Studio, then stage a pack update to apply those changes to new chunks in a production world.
+A pack is a folder of JSON files, binary objects, and images that describes one or more worlds. Edit the authoring folder and test it in a [studio world](/iris/25-pack-management#studio-worlds), then stage a pack update to apply those changes to new chunks in a production world.
 
 [The words](/iris/studio/01-concepts) in the Iris Studio guide explains the same ideas with pictures. The [settings list](/iris/studio/80-settings) has every key of every file.
 
@@ -48,11 +48,11 @@ Note `hills/rolling`. Subfolders are yours to organize however you like. They be
 | `caves/shapes/moss/pillar-forest.json` | `caves/` | `shapes/moss/pillar-forest` |
 | `biomes/plains.json` | `biomes/` | `plains` |
 | `biomes/temperate/plains.json` | `biomes/` | `temperate/plains` |
-| `objects/trees/oak/big.iob` | `procedural/` | `.json` | [Named object recipes](/iris/17-procedural-objects). Keep the folder prefix in placements, for example `procedural/trees/hill-oak` |
-| `objects/` | `trees/oak/big` |
+| `objects/trees/oak/big.iob` | `objects/` | `trees/oak/big` |
+| `structures/ruins/keep.json` | `structures/` | `ruins/keep` |
 | `snippet/style/soft.json` | (snippets, see below) | `snippet/style/soft` |
 
-There is no namespace and no type prefix. You never write `biomes/plains` or `iris:plains`. The field you fill in already knows it wants a biome, so it searches `biomes/` for you. Cross-references everywhere (region biome lists, object placements, spawner entity ids, structure piece pools) use exactly these keys.
+There is no namespace and no type prefix. [Object recipes](/iris/17-procedural-objects) are the one exception: placements name them with their folder, as in `procedural/trees/hill-oak`. You never write `biomes/plains` or `iris:plains`. The field you fill in already knows it wants a biome, so it searches `biomes/` for you. Cross-references everywhere (region biome lists, object placements, spawner entity ids, structure placements) use exactly these keys.
 
 ### Filenames
 
@@ -66,23 +66,23 @@ The dimension selected during world creation connects the pack resources:
 dimension  ->  regions  ->  biomes  ->  generators   (terrain height/noise)
                                     ->  objects      (.iob models)
                                     ->  decorators   (surface clutter)
-                                    ->  structures   (jigsaw / native)
+                                    ->  structures   (Iris / native)
                                     ->  spawners     -> entities
                                     ->  loot
 ```
 
-- **Dimension** — the root. Sets world height, environment, seed behavior, and which regions exist. One dimension equals one world type.
-- **Region** — a spatial zone. Regions decide which biomes can appear where, and can carry their own objects and structures that span biome edges.
-- **Biome** — the workhorse. Block layers, surface treatment, decorations, object placements, structures, and mob spawns.
-- **Generator** — noise and height math. Biomes reference generators to get terrain shape. Several biomes can share one.
-- **Object** — a `.iob` block model with its own placement rules.
-- **Structure / jigsaw pool / jigsaw piece** — multi-piece assemblies, either Iris-native or bridged to vanilla structures.
+- **Dimension**: the root. It sets world height, environment, seed behavior, and which regions exist. One dimension equals one world type.
+- **Region**: an area of the map. Regions decide which biomes can appear where, and can carry their own objects and structures that span biome edges.
+- **Biome**: block layers, surface treatment, decorations, object placements, structures, and mob spawns.
+- **Generator**: noise and height math. Biomes reference generators to get terrain shape. Several biomes can share one.
+- **Object**: a `.iob` block model.
+- **Structure**: a town, a compound, a site, a dungeon or an assembly that Iris lays out. Placements can also name vanilla and datapack structures.
 
 A resource must be referenced by the selected dimension, directly or through its regions and biomes, to generate.
 
 ## Snippets
 
-A snippet is a JSON fragment you write once and reference from many places. Fields that support snippets accept an inline object or a string pointing at a snippet file. Studio schemas show which fields support them.
+A snippet is a JSON fragment you write once and reference from many places. Fields that support snippets accept an inline object or a string pointing at a snippet file. Iris Studio offers [**Extract snippet**](/iris/studio/41-edit-settings#snippets) at those fields.
 
 ```json
 "style": "snippet/style/soft-hills"
@@ -97,27 +97,26 @@ resolves to `<packRoot>/snippet/style/soft-hills.json`.
 | Re-rooting | If the string starts with `snippet/` but not `snippet/<thisType>/`, Iris strips `snippet/` and re-roots the remainder under this field's own type. So `snippet/decorator/foo` on a style field becomes `snippet/style/decorator/foo`, not an error |
 | On-disk path | `<packRoot>/snippet/<type>/<name>.json`, resolved from the pack root, not from the type folder |
 | Subfolders | Allowed. `<name>` may contain `/` |
-| Schema | Studio writes `.iris/schema/snippet/<type>-schema.json` so the editor offers completions for `snippet/<type>/…` |
 
 The bundled overworld uses `snippet/decorator/*` and `snippet/style/*`.
 
 ## Authoring and production worlds
 
-Edit the source pack under `packs/<key>/`. Studio applies valid edits to new chunks. Production worlds use their saved pack until you stage an update and restart.
+Edit the source pack under `packs/<key>/`. A studio world applies valid edits to new chunks. Production worlds use their saved pack until you stage an update and restart.
 
 Include the complete `iris/generation` directory in world backups. Do not edit its saved pack files.
 
 | Mode | Generation source | How changes apply |
 |---|---|---|
-| Ordinary Bukkit Studio | Saved world-local pack copies | Watches authoring JSON, IOB, and PNG files. Accepted edits activate for new chunks with a boundary transition |
-| Modded Studio | Live authoring pack | Uses the modded Studio hotload path |
-| Production | Saved world-local pack copies | Explicit update staging and restart |
+| Studio world on Bukkit | Saved world-local pack copies | Watches authoring JSON, IOB, and PNG files. Accepted edits activate for new chunks with a boundary transition |
+| Studio world on mod loaders | Live authoring pack | Watches the same files. New chunks use accepted edits, with a sharp border |
+| Production world | Saved world-local pack copies | Explicit update staging and restart |
 
-Invalid Studio edits leave the current pack active.
+An invalid edit leaves the current pack active in a studio world.
 
 Existing chunks keep their saved terrain. New chunks use the updated pack, with a transition beside existing terrain.
 
-See [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas) for the edit loop and [25 - Pack Management](/iris/25-pack-management) for production updates. Physical height, dimension type, and coordinate-scale changes require a new world. Generation modes, fluid baselines, and upper-terrain content can change within that fixed layout.
+[25 - Pack Management](/iris/25-pack-management) shows the edit loop in a [studio world](/iris/25-pack-management#studio-worlds) and [production updates](/iris/25-pack-management#stage-a-production-world-update). Physical height, dimension type, and coordinate-scale changes require a new world. Generation modes, fluid baselines, and upper-terrain content can change within that fixed layout.
 
 ## Where packs live
 
@@ -126,11 +125,10 @@ See [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas) for the edit 
 | Packs you author and download into | `plugins/Iris/packs/<key>/` | `config/irisworldgen/packs/<key>/` |
 | Platform data dir (`iris.json`, languages, caches) | `plugins/Iris/` | `config/iris/` |
 | A world's generation snapshots | `<dimensionRoot>/iris/generation/epochs/<epoch>/pack/` | same, under the modded world root |
-| Studio schemas | `<packRoot>/.iris/schema/` | same |
 
 On mod loaders the pack root and the platform data dir are two different folders. Packs go under `config/irisworldgen/`. Everything else goes under `config/iris/`. If you are hand-placing a pack on a modded server, `config/irisworldgen/packs/` is the one that matters.
 
-Folders whose names start with `.` are skipped when Iris lists packs, which is why `.iris/` inside a pack is invisible to the listing. Listing follows symbolic links, but installing a pack into a world uses a stricter check that refuses a symlinked root, any symlink in the tree, and any non-regular file. It also skips hidden subtrees.
+Iris skips folders whose names start with `.` when it lists packs. Listing follows symbolic links, but installing a pack into a world uses a stricter check that refuses a symlinked root, any symlink in the tree, and any non-regular file. It also skips hidden subtrees.
 
 ## Registrant folders
 
@@ -138,23 +136,23 @@ Use these folders and file extensions for pack resources.
 
 | Folder | Extension | What lives here and when you touch it |
 |---|---|---|
-| `dimensions/` | `.json` | World roots. Height, environment, region list, imports. **Required** — a pack with none is not loadable |
+| `dimensions/` | `.json` | World roots. Height, environment, region list, vanilla content. **Required**: a pack without one does not load |
 | `regions/` | `.json` | Which biomes appear in which climate zone, plus region-wide objects and structures |
 | `biomes/` | `.json` | Where most authoring time goes: layers, surface, decorators, objects, structures, spawns |
 | `caves/` | `.json` | [Named noise profiles, tunnels, chambers and pillars](/iris/15-caves-carving) |
 | `generators/` | `.json` | Reusable noise/height math that biomes point at. Edit here to change terrain shape across many biomes at once |
 | `objects/` | `.iob` | Binary block models saved from the wand or imported from schematics. Referenced by placements, never edited as text |
-| `structures/` | `.json` | Generated structures and jigsaw graphs |
-| `jigsaw-pools/` | `.json` | Weighted sets of pieces a jigsaw connector can pick from |
-| `jigsaw-pieces/` | `.json` | One placeable piece: its object, its connectors, its rules |
+| `procedural/` | `.json` | [Named object recipes](/iris/17-procedural-objects) for trees, rocks, buildings and other shapes |
+| `doors/` | `.json` | [Doorways of saved objects](/iris/21c-generated-structures#object-doors). Each file has the key of its object: `doors/keep/hall.json` for `objects/keep/hall.iob` |
+| `structures/` | `.json` | [Towns, compounds, sites, dungeons and assemblies](/iris/18-structures-overview#iris-structures) |
 | `entities/` | `.json` | Entity definitions with equipment, attributes, and custom data, used by spawners and markers |
-| `spawners/` | `.json` | When and where entities spawn — time, block, biome, and rate rules |
+| `spawners/` | `.json` | When and where entities spawn: time, block, biome and rate rules |
 | `markers/` | `.json` | Named points Iris records during generation so spawners and other systems can find them later |
 | `loot/` | `.json` | Iris loot tables applied to generated containers |
 | `blocks/` | `.json` | Named custom block states you can reference instead of repeating long block data strings |
 | `expressions/` | `.json` | Math expressions callable from generators and placement rules |
-| `images/` | `.png` | PNG maps sampled as noise or as direct biome/height input |
-| `matter/` | `.mat` | Reserved; does not affect generation |
+| `images/` | `.png` | PNG files that image maps and noise styles read |
+| `image-maps/` | `.json` | [Image maps](/iris/37-image-maps): how a PNG becomes height, biomes or a mask |
 | `mods/` | `.json` | Does not affect generation. Use [snippets](/iris/24-pack-mods-snippets) for reusable definitions |
 
 ## What makes a pack loadable
@@ -173,8 +171,6 @@ Downloaded pack keys must match `[a-z0-9_-]+`. The check applies both to a calle
 
 An archive installed through `link=` has no expected key. Iris uses its shortest dimension key, then alphabetical order, as the install folder name while preserving every dimension in the pack. The built-in `overworld` and `underworld` downloads carry their exact expected key. That key picks the folder name. The whole pack is validated before publication.
 
-After adding resources, refresh Studio completions with `/iris studio update dimension=<pack>` on Bukkit or `/iris studio update <pack>` on modded.
-
 ## The bundled overworld pack
 
 For orientation when reading `packs/overworld/`:
@@ -183,16 +179,16 @@ For orientation when reading `packs/overworld/`:
 |---|---|
 | `dimensions/overworld.json` | The single root dimension |
 | `regions/*.json` | Climate zones that partition the biome set |
-| `biomes/**` | Nested biome sets — temperate, hot, frozen, ocean, and so on |
+| `biomes/**` | Nested biome sets: temperate, hot, frozen, ocean and more |
 | `caves/**` | Reusable profiles under `noise/` and geometry under `shapes/` |
 | `generators/**` | Shared terrain generators |
-| `objects/**` | `.iob` trees, structures, clutter, and vanilla imports |
+| `objects/**` | `.iob` trees, structures and clutter |
 | `procedural/**` | Recipes for trees, buildings, ruins, rocks, crystals, coral and fungi |
 | `structures/generated/**` | [Generated structures](/iris/46-overworld-structures): camps, towns, castles, crypts, dungeons and ruins |
 | `loot/**` | Container loot tables |
 | `expressions/**` | Math expressions used by cave wall palettes |
 | `snippet/**` | Shared decorators, object placements, palettes, deposits and building parts |
 
-Feature-level detail: [12 - Regions](/iris/12-regions), [13 - Biomes](/iris/13-biomes), [14 - Generators & Noise](/iris/14-generators-noise), [18 - Structures Overview](/iris/18-structures-overview), [19 - Objects](/iris/19-objects), [21 - Jigsaw Structures](/iris/21-jigsaw-structures), [23 - Loot](/iris/23-loot), [23b - Entities & Spawners](/iris/23b-entities-spawners).
+Feature-level detail: [12 - Regions](/iris/12-regions), [13 - Biomes](/iris/13-biomes), [14 - Generators & Noise](/iris/14-generators-noise), [18 - Structures Overview](/iris/18-structures-overview), [19 - Objects](/iris/19-objects), [21c - Generated Structures](/iris/21c-generated-structures), [23 - Loot](/iris/23-loot), [23b - Entities & Spawners](/iris/23b-entities-spawners).
 
-See also: [00 - Overview](/iris/00-overview), [01 - Installation & Platforms](/iris/01-installation-platforms), [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas), [11 - Dimensions](/iris/11-dimensions), [24 - Snippets](/iris/24-pack-mods-snippets), [25 - Pack Management](/iris/25-pack-management).
+See also: [00 - Overview](/iris/00-overview), [01 - Installation & Platforms](/iris/01-installation-platforms), [11 - Dimensions](/iris/11-dimensions), [24 - Snippets](/iris/24-pack-mods-snippets), [25 - Pack Management](/iris/25-pack-management).

@@ -2,7 +2,7 @@
 title: "Settings: Numbers, ranges and positions"
 description: "Small values that many files share"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, values"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -40,7 +40,7 @@ A **Curve** has one of these shapes. `from` is its value at the start and `to` t
 
 A point or a shift in blocks.
 
-Used by [Structures: Cell size](/iris/studio/settings/structures#cellSize), [Connector: Position](/iris/studio/settings/jigsaw-pieces#jigsawconnector-position), [Object at a fixed place: Position](/iris/studio/settings/object-placement#staticobject-position).
+Used by [Door of an object: Position](/iris/studio/settings/structure-layouts#objectdoor-position), [Object at a fixed place: Position](/iris/studio/settings/object-placement#staticobject-position).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
@@ -101,19 +101,6 @@ Used by [Spawners: Time block](/iris/studio/settings/spawners#timeBlock), [Comma
 | **End hour**<br>`endHour`{#timeblock-endHour} | The hour at which it ends, from 0 to 24. The same number in both fields means all day, and -1 in both means never. | Number | `0` |
 
 ## Values to choose from {#choices}
-
-### Connector, Direction {#values-direction}
-
-Used by [Connector: Direction](/iris/studio/settings/jigsaw-pieces#jigsawconnector-direction), [Connector: Top](/iris/studio/settings/jigsaw-pieces#jigsawconnector-top).
-
-| Value | What it does |
-|---|---|
-| `UP_POSITIVE_Y` | Up. |
-| `DOWN_NEGATIVE_Y` | Down. |
-| `NORTH_NEGATIVE_Z` | North. |
-| `SOUTH_POSITIVE_Z` | South. |
-| `EAST_POSITIVE_X` | East. |
-| `WEST_NEGATIVE_X` | West. |
 
 ### Floating island, Top object mode {#values-overridemode}
 

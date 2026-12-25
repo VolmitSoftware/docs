@@ -1,18 +1,18 @@
 ---
 title: "Water Inspection"
-description: "Find rivers, ponds, lakes, sea inlets, grottos, sinking rivers and cave pools with /iris find river, view them in the Studio map, and validate hydrology settings"
+description: "Find rivers, ponds, lakes, sea inlets, grottos, sinking rivers and cave pools with /iris find river, see them on the map of Iris Studio, and validate hydrology settings"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
 ---
-Use `/iris find river` to reach the water of an Iris world, the Studio map's **Rivers** view to see it from above, and `/iris pack validate` to check the settings before a world is created. The settings are on [36 - Hydrology](/iris/36-rivers) and the per-area policy on [36b - Hydrology Policy](/iris/36b-river-policy).
+Use `/iris find river` to reach the water of an Iris world, the layer **Rivers** in Iris Studio to see it from above, and `/iris pack validate` to check the settings before a world is created. The settings are on [36 - Hydrology](/iris/36-rivers) and the per-area policy on [36b - Hydrology Policy](/iris/36b-river-policy).
 
 ## Workflow
 
 1. Edit `hydrology` or a `hydrologyPolicy`, then run `/iris pack validate`.
-2. Open the pack in Studio and switch the map (`/iris studio ui`) to **Rivers**. Zoom in to 16 blocks per pixel or closer to see the water.
+2. Open the pack in [Iris Studio](/iris/studio), press `M` for the map and choose [**Rivers**](/iris/studio/50-maps#rivers).
 3. Walk the water: `/iris find river pond`, `/iris find river waterfall`, `/iris find river sea_inlet`.
 
 ## Feature types
@@ -43,7 +43,7 @@ The search covers 7,168 blocks around the player. For every type except `cave_po
 
 | Platform | Command | Arguments |
 |----------|---------|-----------|
-| Plugin (Paper, Purpur, Leaf, Folia, Canvas, Spigot) | `/iris find river type=<type> [teleport=true]`, alias `/iris goto river` | `type` is one of the eleven types above, tab-completed. `teleport=false` prints the position instead of teleporting. Player only |
+| Plugin (Paper, Purpur, Leaf, Folia, Canvas, Spigot) | `/iris find river type=<type> [teleport=true]`, alias `/iris goto river` | `type` is one of the types above, tab-completed. `teleport=false` prints the position instead of teleporting. Player only |
 | Fabric, Forge, NeoForge | `/iris find river <type>` or `/iris goto river <type>` | Same types, suggested. Always teleports, landing two blocks above the water. Player only |
 
 ```none
@@ -78,20 +78,11 @@ When the dimension cannot form the requested type, the command answers at once, 
 | `sinking_river` | `hydrology.underground.sinkingRivers.enabled` is `false` |
 | `cave_pool` | `hydrology.underground.cavePools.enabled` is `false` |
 
-## Studio map
+## On the map of Iris Studio
 
-Use shaded terrain to inspect the slope where a riverbank meets the surrounding ground. The map uses fractional bank heights for shading, so a smooth slope can span several columns at the same block height.
+The [map](/iris/studio/50-maps#rivers) shows the planned water of your pack without a server. The layer **Rivers** draws it on dark land, and **Water features** lists each kind of water with its color and its share. Click a kind to fade the rest. **View in 3D** opens the same square as terrain, where you can look at the banks and falls from the side.
 
-The Studio map (`/iris studio ui`) has a **Rivers** view in the World group. Its legend lists what the map draws: waterfall, cascade, mouth, major river, river, stream, sea inlet, grotto, sinking river, pond, lake, dam and cave pool, with the color used for each feature. Where several surface features share a pixel, the strongest one is drawn, in that order; cave pools are drawn beneath them.
-
-- At 2 blocks per pixel or closer, the map draws the planned water of each chunk, including the dam rings of dammed ponds and sea inlets. While chunk detail is preparing, cached water plans remain visible.
-- Between 2 and 16 blocks per pixel, the map draws the channel center lines, pond outlines, lake outlines, sea inlets, grottos and sinking rivers from the plans that are already in memory. Dam rings are not drawn at these zooms.
-- Beyond 16 blocks per pixel the map draws no water.
-- Cave pools are drawn only where generated chunks recorded them, at every zoom that draws water. At 4 blocks per pixel or closer, pools that chunks record later are added to tiles already on screen. Beyond 4 blocks per pixel, they appear after **Refresh** (`R`) redraws the map.
-
-Previews refresh as water plans become available. Resizing, panning, and zooming retain cached coverage while additional detail loads. Completed river coverage stays visible while a different zoom level prepares its water detail. The **3D world** terrain preview also refreshes as hydrology plans finish. Disabled hydrology leaves the water overlay empty.
-
-The **Biomes** view shows base biome colors. Its **Water** toggle is enabled by default and overlays the same hydrology, including recorded cave pools; press `W` to switch it off or on. The inspector's **Noise** and **Both** displays keep their selection visualizations clear of the water overlay.
+The layer **Biomes** shows the same water over the biomes.
 
 ## Validation
 
@@ -134,7 +125,7 @@ When those pass, it compiles the settings exactly as a starting world does. The 
 - an `underground.passages` that names no tunnel or cavern shape under `caves/`, or a `biome` of `grottos` or `sinkingRivers` that does not exist;
 - a water `decorators` entry with a `partOf` other than `SEA_FLOOR`, `SEA_SURFACE` or `SHORE_LINE`, a missing, misspelled or empty `palette`, an unknown block, a `forceBlock`, a `chance` outside `0..1`, or `stackMin` and `stackMax` out of order; the validator also resolves every plant block and rejects fluids, floor plants that cannot stand in water, and surface or shore plants that hold water.
 
-Settings that pass the validator also pass when the world starts. Settings that fail the compile, or name an undefined `fluid` on a tier, on `ponds` or on `cavePools`, make the engine refuse to start with the same message. An undefined or seam-profile `hydrologyPolicy.fluid` on the dimension, a region or any biome the dimension reaches also stops the engine at start. **Fix validation errors before creating a world, opening Studio, or packaging the pack.**
+Settings that pass the validator also pass when the world starts. Settings that fail the compile, or name an undefined `fluid` on a tier, on `ponds` or on `cavePools`, make the engine refuse to start with the same message. An undefined or seam-profile `hydrologyPolicy.fluid` on the dimension, a region or any biome the dimension reaches also stops the engine at start. **Fix validation errors before you create a world or share the pack.**
 
 The validator also reports warnings, which do not block the pack:
 
@@ -142,5 +133,5 @@ The validator also reports warnings, which do not block the pack:
 - a tier written in `tiers` that leaves out `halfWidth`, or `bankBand` with edge `LINE`, so it takes the stream default `[0.5, 2]` or `0` whatever its size;
 - a tier that enables a `riverbed`, `valley`, `bars`, `rocks` or `falls` while its `edge` is `LINE`, so that part is ignored;
 - `useMantle: false`, or `RIVER_HYDROLOGY` in `disabledComponents`, while hydrology is enabled, so the falling water at waterfalls and cascades, grottos, sinking rivers and cave pools are not generated;
-- a `hydrologyPolicy.shoreBiomes` list on the dimension, a region or a biome that no `shoreBiomeWidth` above `0` applies to, so none of its shore biomes are placed. The warning names the policy that lists them.
+- a `hydrologyPolicy.shoreBiomes` list on the dimension, a region or a biome that no `shoreBiomeWidth` above `0` applies to, so none of its shore biomes are placed. The warning names the policy that lists them;
 - a fluid profile that is not plain water and has no `seam`, when its rivers can meet the sea or another river fluid, so the two fluids lie side by side. A river takes a profile from the `fluid` of a tier, or from a `hydrologyPolicy.fluid` on the dimension, a region or a land or sea biome; cave pools and `ponds.fluid` do not count. The sea counts when `fluidHeight` lies above the bottom of the dimension and `fluidPalette` holds different blocks, and another river fluid counts when it holds different blocks and has no `seam` of its own. The check reads the settings alone, so it also warns about a river that the terrain keeps from the sea. The warning names the profile, what it can meet, and the tier or policy each river comes from.

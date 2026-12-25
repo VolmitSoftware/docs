@@ -2,7 +2,7 @@
 title: "Shorelines"
 description: "Paired atlas reference for 17 direct shoreline roots"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, biome-atlas, shore"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -121,7 +121,6 @@ Use any key from the table:
 ```none
 /iris find biome tropical/beach-charred
 /iris what biome
-/iris edit biome tropical/beach-charred
 ```
 
 `what biome` shows the shoreline root at the current position.

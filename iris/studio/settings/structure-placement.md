@@ -2,7 +2,7 @@
 title: "Settings: Placing structures"
 description: "Where structures stand, and which ones Minecraft builds itself"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, structure-placement"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -32,18 +32,13 @@ Used by [Biomes: Structures](/iris/studio/settings/biomes#structures), [Dimensio
 | **Ring count**<br>`ringCount`{#structureplacement-ringCount} | For `CONCENTRIC_RINGS`: how many of them there are in all rings together. | Whole number, 1 or more | `128` |
 | **Ring distance**<br>`ringDistance`{#structureplacement-ringDistance} | For `CONCENTRIC_RINGS`: how far the rings are apart, in chunks. | Whole number, 1 or more | `32` |
 | **Ring spread**<br>`ringSpread`{#structureplacement-ringSpread} | For `CONCENTRIC_RINGS`: how many of them stand on a ring before the next one begins. | Whole number, 1 or more | `3` |
-| **Min height**<br>`minHeight`{#structureplacement-minHeight} | The lowest world height. With the anchor `SURFACE` it limits how low the ground can be. With `HEIGHT_BAND` and in caves the structure is not placed below it. | Whole number | `-2032` |
-| **Max height**<br>`maxHeight`{#structureplacement-maxHeight} | The highest world height. With the anchor `SURFACE` it limits how high the ground can be. With `HEIGHT_BAND` and in caves the structure is not placed above it. | Whole number | `2032` |
-| **Underground**<br>`underground`{#structureplacement-underground} | Only counts with the anchor `LEGACY`: true picks a height between [`minHeight`](#structureplacement-minHeight) and [`maxHeight`](#structureplacement-maxHeight), false stands the structure on the ground. | `true` or `false` | `false` |
-| **Anchor**<br>`anchor`{#structureplacement-anchor} | What the structure stands on: the surface, a fixed height, or a place in a cave. `LEGACY` goes by underground. A structure with a layout needs `SURFACE` or `HEIGHT_BAND`. | One of [7 values](#values-structureanchormode) | `LEGACY` |
-| **Cave biomes**<br>`caveBiomes`{#structureplacement-caveBiomes} | For the anchors in caves: the cave biomes in which it can stand. With an empty list it can stand in all of them. The start of a name is enough. | List. Each entry: name of a file in [`biomes`](/iris/studio/settings/biomes) | Empty |
-| **Cave anchor attempts**<br>`caveAnchorAttempts`{#structureplacement-caveAnchorAttempts} | For the anchors in caves: how many spots of the chunk are tried before the structure is left out. | Whole number, 1 to 64 | `8` |
-| **Cave anchor scan step**<br>`caveAnchorScanStep`{#structureplacement-caveAnchorScanStep} | For the anchors in caves: how many blocks the search for a floor or a ceiling goes up at a time. 1 finds every spot, a larger number is faster. | Whole number, 1 to 16 | `1` |
-| **Cave minimum clearance**<br>`caveMinimumClearance`{#structureplacement-caveMinimumClearance} | For the anchors in caves: how many blocks of open space the spot needs from floor to ceiling. | Whole number, 1 to 64 | `3` |
+| **Min height**<br>`minHeight`{#structureplacement-minHeight} | The lowest world height. With the anchor `SURFACE` it limits how low the ground can be. With `HEIGHT_BAND` the structure does not start below it. | Whole number | `-2032` |
+| **Max height**<br>`maxHeight`{#structureplacement-maxHeight} | The highest world height. With the anchor `SURFACE` it limits how high the ground can be. With `HEIGHT_BAND` the structure does not start above it. | Whole number | `2032` |
+| **Anchor**<br>`anchor`{#structureplacement-anchor} | Whether the structure stands on the ground or starts below it. | `SURFACE` or `HEIGHT_BAND`, see [what they do](#values-structureanchormode) | `SURFACE` |
 | **Terrain**<br>`terrain`{#structureplacement-terrain} | How the ground around the structure changes. Structures of this pack can use `SOURCE`, `PRESERVE`, `BORE` and `FORCE_CARVE`, those from [`nativeStructures`](#structureplacement-nativeStructures) every mode. | [Ground around a structure](#structureterrain) | The defaults of [Ground around a structure](#structureterrain) |
 | **Stilt**<br>`stilt`{#structureplacement-stilt} | Supports below the structure. They go down through air and water to solid ground, up to their `maxDepth`. | [Foundation](#structurestiltsettings) | Not set |
-| **Underwater**<br>`underwater`{#structureplacement-underwater} | Whether the structure can start under water. A single piece that is always placed, see `placeMode` of the structure, ignores it. | `true` or `false` | `false` |
-| **Allow water**<br>`allowWater`{#structureplacement-allowWater} | Whether a structure on the surface may cover rivers, ponds and lakes. When it is off, the structure is left out where more than a tenth of its ground is water, and its blocks stay out of the water. A single piece that is always placed, see `placeMode` of the structure, ignores it. | `true` or `false` | `false` |
+| **Underwater**<br>`underwater`{#structureplacement-underwater} | Whether the structure can start under water. | `true` or `false` | `false` |
+| **Allow water**<br>`allowWater`{#structureplacement-allowWater} | Whether a structure on the surface may cover rivers, ponds and lakes. When it is off, the objects of a layout keep out of the water, and a structure of Minecraft is left out where more than a tenth of its ground is water. | `true` or `false` | `false` |
 
 ## Structure of Minecraft at a place of yours {#nativestructure}
 
@@ -147,7 +142,6 @@ Used by [Dimensions: Imported structures](/iris/studio/settings/dimensions#impor
 | **Disabled**<br>`disabled`{#importedstructurecontrol-disabled} | Structures that are left out. The start of a name counts for all names that begin with it: `minecraft:village` leaves out every kind of village. | List. Each entry: [minecraft structure](/iris/studio/80-settings#worldgen-structure), or the start of one | Empty |
 | **Disabled exact**<br>`disabledExact`{#importedstructurecontrol-disabledExact} | Structures that are left out by their exact names: `minecraft:ruined_portal` leaves `minecraft:ruined_portal_nether` in. | List. Each entry: [minecraft structure](/iris/studio/80-settings#worldgen-structure) | Empty |
 | **Underground Y shift**<br>`undergroundYShift`{#importedstructurecontrol-undergroundYShift} | Moves Minecraft's structures below the ground up or down, in blocks: strongholds, trial chambers, mineshafts and ancient cities. A negative number moves them down, for example -64 when the sea stands at 0. Villages and other structures on the surface stay where they are. | Whole number, -512 to 512 | `0` |
-| **Datapack overrides**<br>`datapackOverrides`{#importedstructurecontrol-datapackOverrides} | Whether datapacks can change Minecraft's own structures. Off keeps the originals. If one dimension switches it off, it is off for all loaded packs. Structures that a datapack or a mod adds under its own name are not affected. | `true` or `false` | `true` |
 | **Frequency overrides**<br>`frequencyOverrides`{#importedstructurecontrol-frequencyOverrides} | How often whole sets of Minecraft's structures appear. The last entry for a set counts. Only chunks that are generated from then on change. | List. Each entry: [how often Minecraft builds a structure](#structuresetfrequencyoverride) | Empty |
 | **Adjustments**<br>`adjustments`{#importedstructurecontrol-adjustments} | Changes to single structures of Minecraft, mods and datapacks: another height, supports below them, or how they meet the ground. When several entries fit a structure, their `yShift` adds up, and for stilt, terrain and `yBand` the last entry counts. | List. Each entry: [adjusted structure of Minecraft](#vanillastructureadjustment) | Empty |
 
@@ -230,13 +224,8 @@ Used by [Structure placement: Anchor](#structureplacement-anchor).
 
 | Value | What it does |
 |---|---|
-| `LEGACY` | Follows the setting underground. |
 | `SURFACE` | Stands on the ground. `minHeight` and `maxHeight` limit how low and high the ground can be. |
-| `HEIGHT_BAND` | Picks a height between `minHeight` and `maxHeight`, also inside rock. |
-| `CAVE_FLOOR` | Stands on the floor of a cave. |
-| `CAVE_CEILING` | Hangs from the ceiling of a cave. |
-| `CAVE_CENTER` | Floats in a cave, away from its floor and ceiling. |
-| `CAVE_ANY` | Anywhere in a cave. |
+| `HEIGHT_BAND` | Starts under the ground, at a height between `minHeight` and `maxHeight`. |
 
 ### Structure placement, Distribution {#values-structuredistribution}
 

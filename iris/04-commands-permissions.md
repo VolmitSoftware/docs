@@ -2,12 +2,12 @@
 title: "Commands & Permissions"
 description: "Iris documentation: Commands & Permissions"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Iris uses `/iris` (aliases `/ir`, `/irs`) on every platform. Bukkit optional arguments use `key=value`. Fabric, Forge, and NeoForge use positional arguments and literal flags. Platform gaps are marked **Bukkit-only** or **modded-only**.
+Iris uses `/iris` (aliases `/ir`, `/irs`) on every platform. Bukkit optional arguments use `key=value`. Most commands on Fabric, Forge, and NeoForge use positional arguments and literal flags. Platform gaps are marked **Bukkit-only** or **modded-only**.
 
 See [30 - Platform Differences](/iris/30-platform-differences) for the platform matrix. See [03 - Configuration](/iris/03-configuration) for what `/iris reload` re-reads.
 
@@ -42,22 +42,24 @@ If the pack is missing, Iris identifies the exact supported download form (`pack
 Radius is in **blocks** and measured from the center, so `352` covers a 704x704 block square.
 
 ```
-/iris pregen start radius=352 world=tutorial center=0,0 gui=false          # Bukkit
+/iris pregen start radius=352 world=tutorial center=0,0             # Bukkit
 /iris pregen start 352 irisworldgen:tutorial at 0 0                 # modded
 ```
 
-On Bukkit, `world` resolves from the sender's current world when omitted and is hidden from the in-game usage line, but `world=` still works. Use it from console. `center=me` uses your own position. On modded, `at` must come after the dimension, never before it. The flags `gui`, `sync`, `nocache` are literals in any order. The resumable checkpoint cache is on unless you pass `nocache`.
+On Bukkit, `world` resolves from the sender's current world when omitted and is hidden from the in-game usage line, but `world=` still works. Use it from console. `center=me` uses your own position. On modded, `at` must come after the dimension, never before it. The flags `sync` and `nocache` are literals in any order. The resumable checkpoint cache is on unless you pass `nocache`.
 
-Confirm ordinary chunk pregeneration with `/iris pregen status`. A running job prints the target world, generated and total chunks, percent, chunks/s, ETA, elapsed time, the generation method, and a failure count. No output line for failures means nothing has failed. `/iris pregen pause` toggles. `/iris pregen stop` finishes in-flight work before cancelling. Only one job runs server-wide. Detail: [07 - Pregeneration](/iris/07-pregeneration).
+The player who starts the job sees its progress in a boss bar. From the console or as another player, use `/iris pregen status`. A running job prints the target world, generated and total chunks, percent, chunks/s, ETA, elapsed time, the generation method, and a failure count. No output line for failures means nothing has failed. `/iris pregen pause` toggles. `/iris pregen stop` finishes in-flight work before cancelling. Only one job runs server-wide. Detail: [07 - Pregeneration](/iris/07-pregeneration).
 
-### Open a studio for pack authoring
+### Open a Studio world for a pack
 
 ```
 /iris studio open overworld seed=1337        # Bukkit
 /iris studio open overworld 1337             # modded
 ```
 
-A temporary Studio world opens and you enter it in spectator mode. Saving pack files updates Studio. `/iris studio close` (alias `x`) discards the world. `/iris studio vscode` prepares the VSCode workspace and opens it unless `studio.openVSCode` is false. Object Studio and Jigsaw Studio use creative mode. See [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas).
+A temporary Studio world opens and you enter it in spectator mode. Saving pack files updates the world. `/iris studio close` (alias `x`) discards it.
+
+Edit the pack itself in [Iris Studio](/iris/studio). `/iris studio editor` links Iris Studio to the server on every platform. See [Connect a server](/iris/studio/70-connect-server).
 
 ### Check a pack before you rely on it
 
@@ -85,8 +87,8 @@ An empty result means the whole pack generates on this version. Detail: [25 - Pa
 |---|---|---|---|
 | Replace the exact vanilla Overworld and Nether with the bundled pair | **Paper-family, not Spigot:** download `overworld`, then `underworld`. Restart once so their registry data loads, stage both replacements, and restart once more | Same sequence on a dedicated server | [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle) |
 | Generate an existing mod dimension with an Iris pack | Not available | `/iris replace examplemod:skylands type=skylands`, then restart | [48 - Mod Worldgen](/iris/48-mod-worldgen#replace-a-mod-dimension) |
-| Create an in-game jigsaw project | `/iris jigsaw create overworld village/demo` | Not available. Author on Bukkit and copy the saved pack | [21 - Jigsaw Structures](/iris/21-jigsaw-structures) |
-| Inspect an Iris jigsaw graph | `/iris structure info overworld <structure>` | `/iris structure info <structure>` while in its Iris dimension | [21 - Jigsaw Structures](/iris/21-jigsaw-structures) |
+| See the size and piece count of a structure in your pack | `/iris structure info overworld <structure>` | `/iris structure info <structure>` while in its Iris dimension | [21c - Generated Structures](/iris/21c-generated-structures) |
+| Link Iris Studio to the server | `/iris studio editor pack=overworld` | `/iris studio editor pack=overworld` | [Connect a server](/iris/studio/70-connect-server) |
 | Remove a disposable Iris world | Evacuate players, `/iris unloadWorld <world>`, then `/iris remove <world>` | `/iris world delete <dimension>` | [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle) |
 
 ## Syntax
@@ -94,17 +96,17 @@ An empty result means the whole pack generates on this version. Detail: [25 - Pa
 ### Bukkit
 
 - Root: `/iris`, `/ir`, or `/irs`. See the reference tables for exact subcommand names.
-- Tab completion and help render every configurable value as its canonical `key=value`, including required values and contextual overrides. Required values also accept their bare positional form. Optional and contextual values do not. `/iris pregen start 500 true` is a parse error. Write `/iris pregen start radius=500 gui=true`.
+- Tab completion and help render every configurable value as its canonical `key=value`, including required values and contextual overrides. Required values also accept their bare positional form. Optional and contextual values do not. `/iris pregen start 500 true` is a parse error. Write `/iris pregen start radius=500 serial=true`.
 - A blank default means the parameter is required.
-- Names and aliases match case-insensitively. For invalid arguments, the usage line shows parameter names and fixed choices. For example, `/iris pack cleanup pack=overworld mode=preview` accepts `preview` or `apply` for `mode`.
+- Names and aliases match case-insensitively. For invalid arguments, the usage line shows parameter names and fixed choices.
 - **Contextual** parameters (world, dimension, pack, location, generator, template on many nodes) default to the sender's current world or look target. Help and tab completion show which values you can override with `key=value`.
 
 ### Modded
 
 - Same root and aliases.
-- Arguments are ordered literals and typed arguments. A few commands, such as `download`, `replace`, and `ingest mods`, also take `key=value` options. `datapack export` takes the same `key=value` options as on Bukkit.
+- Arguments are ordered literals and typed arguments. `download`, `replace`, `ingest mods` and `studio editor` also take `key=value` options.
 - `/iris` and `/iris help [section]` open command help.
-- Flags are literals where used (pregen `gui`, `sync`, `nocache`. Download `force`).
+- Flags are literals where used, such as `sync` and `nocache` of `pregen start`.
 
 ## Permissions
 
@@ -126,8 +128,8 @@ An empty result means the whole pack generates on this version. Detail: [25 - Pa
 
 | Gate | Level | Applies to |
 |------|-----------------|------------|
-| Gamemaster | `Commands.LEVEL_GAMEMASTERS` (2) | Everything that mutates: create/world, studio, object tools, pregen, download, debug, reload, `language update`, evacuate, teleport, seed, edit, find/goto, structure, datapack, pack, accesslist. Also `catalog` and `ingest` |
-| Read-only | `Commands.LEVEL_ALL` (0) | `help`, `version`, `info` (seed field omitted unless gamemaster), `worlds`, `height`, `metrics`, and the entire `what` subtree |
+| Gamemaster | `Commands.LEVEL_GAMEMASTERS` (2) | Everything that mutates: create/world, studio, object tools, pregen, download, debug, reload, `language update`, evacuate, teleport, seed, find/goto, structure, datapack, pack, accesslist. Also `what`, `catalog` and `ingest` |
+| Read-only | `Commands.LEVEL_ALL` (0) | `help`, `version`, `info` (seed field omitted unless gamemaster), `worlds`, `height` and `metrics` |
 
 Anyone can open `/iris` help. Commands that change state require gamemaster level 2.
 
@@ -146,6 +148,7 @@ Use the Bukkit command names shown below.
 | `debug dump` | | **Bukkit-only** | `[upload=true]` | Save a support report. Use `/iris debug dump upload=false` to keep it local. Requires `iris.debugdump` |
 | `metrics` | `measure` | Both | — | Show generation timings for the current Iris world. Bukkit also shows the world name and its most recent loaded chunk count |
 | `debug version` | | **Bukkit-only** | — | Print `Iris v<version>`; `/iris version` is hidden from help |
+| `debug toggle` | `debug` (modded) | Both | — | Turn `general.debug` on or off and save it |
 | `version` | | **Modded-only** | — | Print Iris/platform/Minecraft version and engine count |
 | `info` | | **Modded** | `[dimension]` (substring filter) | List Iris dimensions, one row each: dimension key, pack, seed, height range, and total generated chunks. Seed only for gamemasters |
 | `create` | `c` | Both | **Bukkit:** `<name=…> [type=<installed-pack-or-dimension>] [seed=1337]` (`name` alias `world-name`. `type` aliases `dimension`,`pack`. Omitting `type` uses `generator.defaultWorldType`). **Modded:** `<name> [pack=overworld] [seed=1337]` | Create an absent Iris world/dimension. Bukkit creation is confined to `iris:*` and remains supported on Spigot |
@@ -166,21 +169,19 @@ Use the Bukkit command names shown below.
 | `dust` | `d` | **Modded** root (+ `object`) | — | Give reveal dust |
 | `find` | `goto` | Both | see Find | Locate biome/region/object/structure/POI or a river, pond or lake |
 | `what` | | Both | see What | Inspect context |
-| `edit` | | Both | see Edit | Open pack JSON in the desktop editor |
 | `pregen` | `pregenerate` | Both | see Pregen | Pregeneration control |
 | `developer regen` | `dev regen`, `developer rg` | **Bukkit** | `[radius=5]`, chunk radius `0..64` | Same operation as `studio regen` |
 | `regen` | `rg` | **Modded** | `[radius=0]`, chunk radius `0..64` | Same operation as `studio regen`. Defaults to the current chunk |
 | `object` | `o` | Both | see Object | Object tools |
-| `studio` | `std`, `s` | Both | see Studio | Studio / pack authoring |
-| `jigsaw` | `jig`, `jgs` | **Bukkit** | see Jigsaw | Planar and spatial Jigsaw Studio |
-| `pack` | `pk` | Both | see Pack | Validate/package/cleanup/restore/status/compat |
-| `structure` | `struct`, `str` | Both | see Structure | Structure index/import/place |
-| `datapack` | `datapacks`, `dp` | Both | see Datapack | Datapack helpers |
+| `studio` | `std`, `s` | Both | see Studio | Studio worlds and the link to Iris Studio |
+| `pack` | `pk` | Both | see Pack | Validate a pack and read its reports |
+| `structure` | `struct`, `str` | Both | see Structure | List, inspect, place and verify structures |
+| `datapack` | `datapacks`, `dp` | **Modded** | see Datapack | Check or install the dimension types of Iris dimensions |
 | `world` | `w` | **Modded** | see World | Runtime dimension enable/disable |
 
 Only one pack download can run at a time. Wait for it to finish before starting another. Progress appears in chat or the console.
 
-The supported exact bundled-pair sequence is `/iris download pack=overworld`, wait for success, then `/iris download pack=underworld` and wait again. The built-in packs declare no external datapack imports. Restart once so Minecraft loads their dimension types and custom biomes. Then run `/iris replace minecraft:overworld type=overworld seed=<overworld-seed>` and `/iris replace minecraft:the_nether type=underworld seed=<nether-seed>`. Restart once more to apply both replacements. Omit either seed argument when that slot should retain its existing saved seed. Custom packs that declare `datapackImports` must complete the installation and registry-loading workflow in [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) before staging.
+The supported exact bundled-pair sequence is `/iris download pack=overworld`, wait for success, then `/iris download pack=underworld` and wait again. Restart once so Minecraft loads their dimension types and custom biomes. Then run `/iris replace minecraft:overworld type=overworld seed=<overworld-seed>` and `/iris replace minecraft:the_nether type=underworld seed=<nether-seed>`. Restart once more to apply both replacements. Omit either seed argument when that slot should retain its existing saved seed.
 
 ---
 
@@ -205,7 +206,13 @@ Multiple distinct slots may be staged with independent seeds before one restart.
 | Command | Other spellings | Purpose |
 |---|---|---|
 | `engine-status` | `enginestatus` | Show engine and cache statistics, the total loaded chunks across Iris worlds and each world’s count from the same sample |
-| `pack-benchmark` | `packbenchmark` | Measure pack generation speed |
+| `update-world` | | Same operation as [`/iris pack update-world`](#pack-iris-pack-pk) |
+| `pack-benchmark` | `packbenchmark` | Measure pack generation speed. Takes `dimension=overworld` (alias `pack`) and `radius=2048` in regions |
+| `regen` | `rg` | Same operation as `/iris studio regen` |
+| `delete-chunk` | `dc` | Player only. Delete the blocks of nearby chunks in an Iris world. `radius=0` is the current chunk |
+| `upgrade` | | Install the dimension datapack for another Minecraft version before you update the server. `version=latest` |
+| `mantle` | | Read a mantle dump from `plugins/Iris/dump`. Takes `name` |
+| `network` | `ip` | Print the network addresses of the server to the console |
 | `gen-hash` | `genhash` | Hash generated chunks in a fixed area |
 | `golden-hash` | `goldenhash`, `gold` | Capture or verify a reference hash. Use a disposable world because this can delete the mantle |
 | `mca` | | Pass the folder containing `region` to count saved chunks. For example, use `/iris developer mca world=world/dimensions/minecraft/overworld` on Paper 26.4.1. Iris reports an error if a region index is invalid |
@@ -221,7 +228,7 @@ Both hash commands use `center-x` and `center-z` in chunk coordinates. `gen-hash
 | `biome` | **Bukkit:** `<biome> [teleport=true]`. **Modded:** `<key>` | Find a surface biome. Bukkit also accepts exact underground keys for existing commands |
 | `cave` | **Bukkit** `<name> [teleport=true] [type=auto] [radius=32768]` | Find an underground biome, feature, family or named design |
 | `region` | **Bukkit:** `<region> [teleport=true]`. **Modded:** `<key>` | Find an Iris region |
-| `object` | **Bukkit:** `<object> [teleport=true]`. **Modded:** `<key>` | Find an object placement (Bukkit may teleport to the object studio first) |
+| `object` | **Bukkit:** `<object> [teleport=true]`. **Modded:** `<key>` | Find a place where the pack puts an object |
 | `river` | **Bukkit:** `type=<type> [teleport=true]`. **Modded:** `<type>` | Find water. `type` is `stream`, `river`, `major_river`, `cascade`, `waterfall`, `mouth`, `pond`, `lake`, `dam`, `sea_inlet`, `grotto`, `sinking_river` or `cave_pool`; `cave_pool` searches generated chunks only. Modded always teleports. See [36c - Water Inspection](/iris/36c-river-inspection) |
 | `structure` | **Bukkit:** `<structure>`. **Modded:** `<key>` | Find a vanilla/datapack/Iris structure and teleport to it |
 | `poi` | **Bukkit:** `<type> [teleport=true]`. **Modded:** `<type>` | Find a supported point of interest |
@@ -247,7 +254,7 @@ Radius accepts 0 to 32768 blocks. Feature searches measure distance to the room 
 
 ## What: `/iris what`
 
-**Bukkit origin:** player only, and there is no bare or `here` form. On modded the whole subtree is `LEVEL_ALL`, so any player can use it.
+**Bukkit origin:** player only, and there is no bare or `here` form. **Modded:** gamemaster gate.
 
 | Command | Platforms | Params | Description |
 |---------|-----------|--------|-------------|
@@ -262,30 +269,16 @@ Biome and region inspection reports the definitions used when that location was 
 
 ---
 
-## Edit: `/iris edit`
-
-**Bukkit origin:** player. Opens pack JSON in the desktop editor. The same tree is also mounted at `/iris studio edit …` on Bukkit.
-
-Stand in the active Studio world and run `/iris edit biome`, `/iris edit region`, or `/iris edit dimension` to select the resource at your position. Iris prints the selected key even when the server has no desktop. Use `/iris edit biome biome=starter` to choose a different biome in the project.
-
-| Command | Aliases | Params | Description |
-|---------|---------|--------|-------------|
-| `biome` | `b` | **Bukkit:** `[biome=<key>]`. **Modded:** `[key]` | Open biome JSON (modded: omit the key for the current biome) |
-| `region` | `r` | **Bukkit:** `[region=<key>]`. **Modded:** `[key]` | Open region JSON |
-| `dimension` | `d` | **Bukkit:** `[dimension=<key>]`. **Modded:** — | Open dimension JSON (modded: current pack) |
-
----
-
 ## Pregen: `/iris pregen` (`pregenerate`)
 
 | Command | Aliases | Params | Description |
 |---------|---------|--------|-------------|
-| `start` | | **Bukkit:** `<radius=…> [world=…] [center=0,0] [gui=true] [serial=false]` (`radius` alias `size`, `center` alias `middle`, `me` for the player position. `world` is a contextual keyed override). **Modded:** `<radius> [dimension] [at <x> <z>] [gui] [sync] [nocache]`, radius `1..100000` | Start pregen. Radius is in **blocks**, and every `center ± radius` edge must remain within ±29,999,984. The resumable checkpoint cache is on by default on modded unless `nocache` |
+| `start` | | **Bukkit:** `<radius=…> [world=…] [center=0,0] [serial=false]` (`radius` alias `size`, `center` alias `middle`, `me` for the player position. `world` is a contextual keyed override). **Modded:** `<radius> [dimension] [at <x> <z>] [sync] [nocache]`, radius `1..100000` | Start pregen. Radius is in **blocks**, and every `center ± radius` edge must remain within ±29,999,984. The resumable checkpoint cache is on by default on modded unless `nocache` |
 | `stop` | `x` | — | Stop the active pregen after in-flight work closes |
 | `pause` | `resume` | — | Toggle pause/resume |
 | `status` | | — | Progress, chunks/s, ETA, elapsed, method, failures |
 
-**Bukkit:** `serial=true` requires a Paper-compatible server (strict serial chunk generation) and is rejected elsewhere. **Modded:** `sync` is the serial-like flag. `gui` requests the platform's available pregeneration status UI.
+**Bukkit:** `serial=true` requires a Paper-compatible server (strict serial chunk generation) and is rejected elsewhere. **Modded:** `sync` is the serial-like flag.
 
 See [07 - Pregeneration](/iris/07-pregeneration).
 
@@ -299,7 +292,7 @@ See [07 - Pregeneration](/iris/07-pregeneration).
 |---------|---------|-----------|--------|-------------|
 | `wand` | | Both | — | Give the Iris object wand |
 | `dust` | `d` | Both | — | Give reveal dust |
-| `save` | | Both | **Bukkit:** `<name> [overwrite=false] [legacy=true]` (`overwrite` alias `force`. A contextual `dimension` is resolved from your world, or passed as `dimension=`). **Modded:** `[overwrite] <name>` | Save the wand selection as `.iob`. Bukkit shows scan/write progress as a large title plus labeled bottom action-bar meter, never a boss bar |
+| `save` | | Both | **Bukkit:** `<name> [overwrite=false]` (`overwrite` alias `force`. A contextual `dimension` is resolved from your world, or passed as `dimension=`). **Modded:** `[overwrite] <name>` | Save the wand selection as `.iob`. Bukkit shows scan/write progress as a large title plus labeled bottom action-bar meter, never a boss bar |
 | `paste` | | Both | **Bukkit:** `<object> [edit=false] [rotate=0] [scale=dimension]`. **Modded:** `[at x y z] [rotate degrees] <key>` | Paste an object |
 | `expand` | | **Modded** | `[amount=1]`, range `1..256` | Expand the selection along your look direction |
 | `contract` | `-` | Both | `[amount=1]` | Contract the selection along your look direction |
@@ -312,9 +305,8 @@ See [07 - Pregeneration](/iris/07-pregeneration).
 | `shrink` | | Both | `<object>` | Shrink the object to its minimum bounds |
 | `plausibilize` | | Both | **Bukkit:** `<target> [dryrun=false] [reach=12]`. `target` accepts a key or a `prefix/`. **Modded:** greedy `<args>` parsed as `key [dryrun] [reach]`, same defaults | Grow branches so leaves survive vanilla decay |
 | `undo` | `u` | Both | `[amount=1]` | Undo pastes |
-| `we` | | **Bukkit**. Stub on modded | — | Wand plus import of the WorldEdit selection |
-| `studio` | | **Bukkit**. Stub on modded | `[dimension] [seed=1337]` | Object studio grid world |
-| `convert` | | **Bukkit**. Stub on modded | — | Convert `convert/` folder `.schem` to `.iob` |
+| `we` | | **Bukkit** | — | Wand plus import of the WorldEdit selection |
+| `convert` | | **Bukkit** | — | Convert the `.schem` files in the `convert/` folder to `.iob` |
 
 ---
 
@@ -322,84 +314,36 @@ See [07 - Pregeneration](/iris/07-pregeneration).
 
 | Command | Aliases | Platforms | Params | Description |
 |---------|---------|-----------|--------|-------------|
-| `open` | `o` | Both | **Bukkit:** `<dimension> [seed=1337] [force=false]` (`dimension` alias `dim`, `seed` alias `s`, `force` alias `f`). **Modded:** `<pack> [seed]` | Open a temporary studio dimension. Bukkit refuses while a downloaded pack still requires a registry restart. `force=true` deliberately attempts the currently loaded registry state without installing datapacks or restarting, but never bypasses broken-pack validation. The session owner can replace an active Jigsaw Studio after it saves and finishes pending edits |
-| `close` | `x` | Both | — | Close the studio and discard the world. Bukkit requires `/iris jigsaw close` for an active Jigsaw Studio |
+| `open` | `o` | Both | **Bukkit:** `<dimension> [seed=1337] [force=false]` (`dimension` alias `dim`, `seed` alias `s`, `force` alias `f`). **Modded:** `<pack> [seed]` | Open a temporary studio dimension. Bukkit refuses while a downloaded pack still requires a registry restart. `force=true` deliberately attempts the currently loaded registry state without installing datapacks or restarting, but never bypasses broken-pack validation |
+| `close` | `x` | Both | — | Close the studio and discard the world |
 | `hotload` | `refresh` | Both | — | Read the open Studio pack again and report completion, failure or pending biome registrations. Accepted changes apply to new terrain |
 | `regen` | `rg` | Both | **Bukkit** `[radius=5]`. **Modded** `[radius]` defaults to 5. Range 0–64 chunks | Player only. Rebuild existing chunks in a square in the current Iris world. **Replaces builds and removes non-player entities**, including outside Studio |
 | `regen-stop` | | Both | — | Player only. Stop the current world's job after any write in progress. Completed changes remain |
 | `tpstudio` | `stp` | Both | — | Teleport into the open Studio |
 | `status` | | **Modded** | — | Show open Studio dimensions, packs and pending biome registrations |
 | `create` | `+` | Both | **Bukkit:** `[name=studio] [template]`. **Modded:** `[name] [template=example]` | Create a pack project |
-| `package` | `pkg` | **Modded** | `[pack]` | Zip and package a pack. On Bukkit this node lives under `/iris pack pkg` instead |
 | `version` | | Both | **Bukkit:** `[dimension=default]`. **Modded:** `[pack]` | Pack version |
 | `regions` | | Both | **Bukkit:** `[radius=500]`, player origin. **Modded:** `[radius]`, default 500 | Sample the active generator at chunk centers in a square twice the radius on each side. This includes unexplored terrain and ignores saved chunk counts. Weighted lists report weight, noise band and sampled percentage |
-| `editor` | | **Bukkit** | `[pack=overworld] [stop=false] [apply=false] [pregen=false] [launch=manual]` | Pair one installed authoring pack with [Iris Studio](/iris/studio/70-connect-server). Use the local console or a player with `iris.all`. `pregen=true` allows pausing and cancelling pregeneration. The local console can grant `apply=true` for reviewed changes and request `launch=web` or `launch=desktop` on the host. The default `manual` leaves the editor closed. `stop=true` closes the link |
-| `ui` | `map`, `render` | Both | Bukkit uses the current Iris world or `world=<name>`. Modded uses the current dimension. | Open or focus the desktop Studio window for this world |
-| `vscode` | `vsc` | Both | **Bukkit:** `[dimension=default]`. **Modded:** `[pack]` | Generate and open the code workspace |
-| `update` | | Both | same pack argument as `vscode` | Regenerate the workspace only |
-| `importvanilla` | `importv`, `iv` | **Bukkit**. Stub on modded | `<dimension> [variants=3] [structures=true]` | Import vanilla trees/objects/structures into a pack |
+| `editor` | | Both | `[pack=overworld] [stop=false] [apply=false] [pregen=false] [launch=manual]` | Link one installed pack to [Iris Studio](/iris/studio/70-connect-server) |
 | `scoreboard` | `board`, `sidebar`, `sb` | **Bukkit** | — | Toggle the studio debug scoreboard; supported clients hide the numeric score column |
-| `loot` | | **Bukkit**. Stub on modded | `[fast=false] [add=true]` | Simulate chest loot in a GUI |
-| `spawn` | `summon` | **Bukkit**. Stub on modded | `<entity> <location>` (`location` is contextual) | Spawn an Iris entity |
-| `objects` | `find-objects` | **Bukkit**. Stub on modded | — | IGenData chunk report for nearby chunks |
+| `loot` | | **Bukkit** | `[fast=false] [add=true]` | Show the loot a chest at your position would hold |
+| `spawn` | `summon` | **Bukkit** | `<entity> <location>` (`location` is contextual) | Spawn an Iris entity |
+| `objects` | `find-objects` | **Bukkit** | — | Report the objects in nearby chunks |
+| `profile` | | **Bukkit** | `[dimension=default]`, player origin | Time noise styles, interpolators and the generators and biomes of a pack. Writes `plugins/Iris/profile.txt` |
 
-Use `/iris studio ui` or `/iris std ui` on a graphical server host with `gui.useServerLaunchedGuis` enabled. Choose maps, generators, inspectors and pregeneration in the sidebar. The direct shortcuts `noise` (`nmap`) with optional generator and seed, and `imagemap` (`imap`) open their respective views.
+### Link Iris Studio: `/iris studio editor`
 
-See [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas).
+The command prints a private code that you enter in Iris Studio. A player needs `iris.all` on Bukkit or gamemaster level 2 on the mod loaders. Players get the code in chat, where a click copies it. The console gets the path of a `.pair` file in the Iris folder. The code expires after ten minutes. A server has one link at a time, and pairing again closes the previous one.
 
----
+| Option | Effect |
+|---|---|
+| `pack` | The installed pack that Studio opens |
+| `pregen=true` | Studio may pause and cancel pregeneration |
+| `apply=true` | Studio may write reviewed changes to a pack that no running world uses. Console only |
+| `launch=web`, `launch=desktop` | Open Iris Studio on the computer that runs the server. Console only |
+| `stop=true` | Close the link |
 
-## Jigsaw: `/iris jigsaw` (`jig`, `jgs`)
-
-**Bukkit-only. Player origin.** This opens a transient Jigsaw Studio through the same single active Studio lifecycle. Saved Iris jigsaw resources run through the shared core on every platform, but Fabric/Forge/NeoForge do not register this authoring command tree.
-
-`open` accepts an Iris structure key such as `minecraft_ancient_city`. `convert` accepts a live namespaced registry key such as `minecraft:ancient_city` and writes a separate add-only Iris graph. Existing unowned or managed Iris graphs go through `adopt inspect` and `adopt apply`. Opening requires a pack with no blocking validation errors.
-
-| Command | Params | Description |
-|---|---|---|
-| `create` | `<dimension> <key> [mode=planar] [compatibility=iris] [width=15] [height=15] [depth=15] [seed=1337]` | Create and open a new project. `key` aliases `structure` and `name`. `mode` completes `planar`/`spatial`, compatibility completes `iris`/`vanilla`. Planar X/Z `3..128`, spatial X/Z `1..128`, Y `1..192`, volume `<=2,097,152` |
-| `convert` | `<dimension> <source> [target=auto] [seed=1337]` | Add-only conversion of one live namespaced vanilla/datapack jigsaw into an owned Iris graph, then open it. The source uses `namespace:path`; the target is an unused Iris path. Aliases `import`, `import-vanilla` |
-| `adopt inspect` | `<dimension> <source> [target=auto] [strategy=auto]` | Inspect an existing project and return an `IN_PLACE`, `CLONE_REQUIRED`, or `BLOCKED` adoption plan. Strategy completes `auto`, `in-place`, `clone` |
-| `adopt apply` | `<planId>` | Apply your unexpired adoption plan and open the target at seed `1337`. An active or opening Jigsaw Studio is rejected |
-| `open` | `<dimension> <key> [seed=1337]` | Open an existing Iris graph in compact workcells. Use the key from `structures/<key>.json`. Aliases `edit`, `reopen`. Existing Iris structure keys tab-complete. The session owner can reopen the project after pending edits are saved |
-| `close` | `[discard=false]` | Close Studio. Refuse active autosave/load/graph work or a pending dirty capture unless deliberately discarded |
-| `status` | — | Show project/workcell state and the current automatic seed-`1337` evaluation, theme, piece count, and diagnostic |
-| `menu` | — | Open the six-row controls also opened by the generated chest or three sneaks within 1.5 seconds |
-| `select` | — | Select the workcell containing the player |
-| `goto` | `<bay>` | Select and teleport above a stable workcell ID. Alias `teleport` |
-| `particles` | `<visible>` | Toggle player-local workcell-bound, connector, and temporary assembly-preview particle trails |
-| `save` | `[bay=selected]` | Flush the selected dirty workcell's automatic capture now. Normal block and container updates already autosave |
-| `connector channel` | `<channel\|none>` | Look at a visible saved marker in the active owned workcell within 8 blocks and set or clear its Iris-only channel |
-| `bounds` | `<width> <height> <depth>` | Set the selected workcell capacity without resizing any variant object. Every existing variant must fit, and the compact Studio layout regenerates in place. Aliases `cell`, `resize` |
-| `workcell capacity` | `<width> <height> <depth>` | Explicit nested form of `bounds` (group alias `cell`). Planar capacities are per canonical archetype and spatial capacity is the shared envelope for its one-row variant cells |
-| `workcell label` | `<displayName>` | Set the selected planar or spatial workcell's author label. Quote spaces. Solver identity remains canonical |
-| `workcell label-reset` | — | Reset the selected workcell to its canonical solver label. Alias `reset-label` |
-| `pool create` | `<poolKey> [fallbackPoolKey=none]` | Atomically create an empty owned pool, optionally using an existing owned direct fallback |
-| `piece create` | `<poolKey> <pieceKey> [weight=1]` | Create and load an owned variant. Planar derives connectors from the contextual canonical workcell |
-| `piece add` | `<poolKey> <pieceKey> [weight=1]` | Re-add and load an existing piece/object already owned by this project |
-| `piece remove` | `<poolKey>` | Remove the active variant from a pool without deleting its owned resources |
-| `piece rotatable` | `<rotatable>` | Persist cardinal rotation for the active variant. Portable sessions reject `false` |
-| `piece expand` | — | Resize the active planar or spatial owned variant exactly to workcell capacity. Planar canonical sockets move to the new faces |
-| `variant weight` | `<poolKey> <weight>` | Set the active variant's positive weight in an owned pool |
-| `variant resize` | `<width> <height> <depth>` | Resize only the active owned variant within its workcell capacity. Safe shrink rejects cropped content and the active cell reloads in place |
-| `variant label` | `<displayName>` | Set the active variant's author label. Quote spaces |
-| `variant label-reset` | — | Reset the active variant to its resource-key fallback. Alias `reset-label` |
-| `variant duplicate` | — | Copy the active variant's object, metadata, and exact pool memberships into one new variant in this workcell |
-| `variant duplicate-family` | `[themeKey=next]` | Atomically clone every enabled workcell's active owned variant into one coherent Iris family and load the whole family. Alias `family` |
-| `rules limits` | `<maxDepth> <maxSizeChunks>` | Set depth `1..30` and radius `1..32` (group alias `rule`). `VANILLA_PORTABLE` is restricted to `<=20` and `<=8` |
-| `rules fallback` | `<poolKey> <fallbackPoolKey>` | Set or clear one owned pool's direct fallback after compiling the complete graph. Pass `none` to clear. Unlike `pool create`, this argument is required |
-| `preview goto` | — | Teleport above the permanent seed-`1337` block preview. Alias `teleport` |
-| `preview assemble` | `[seed=1337]` | Compute a deterministic read-only assembly at the player. Report its complete piece count. Show in-range bounds as purple particle boxes for 10 seconds within the shared particle budget. Places no blocks |
-| `export` | `[namespace=iris] [output=jigsaw-export] [format=zip] [replace=false]` | Start a background strict Minecraft 26.2 vanilla datapack export as one direct artifact under the Studio packs `exports/` folder |
-| `delete` | `[confirm=false]` | With `confirm=true`, close Studio and delete the complete owned project after checking its references. Alias `remove` |
-
-There is no Jigsaw Studio undo command, adoption rollback command, or mod-loader authoring command. **Undo Last Autosave** in Workcell Settings restores the newest of five previous saved graph iterations retained in one `.iris/jigsaw-history/key-<sha256>.json` file. **Reset Connector Blocks** restores the selected workcell's saved connector blocks and clears jigsaw markers that were never saved, without replacing its other edited blocks. The Toolbox **Connector Tool** places, moves, and removes connectors directly, and the floor under each workcell maps its saved connectors.
-
-Planar Studio always has six independently capacitated/enabled canonical workcells. Spatial Studio places every variant in a dedicated one-row cell. A new project seeds seven 15×15×15 variants with 0 through 6 cumulative face-center connectors. All cells retain one clear block of separation and use physical white-concrete edge cages with player-local particle trails inside them. Jigsaw Studio spawns no display entities for workcell bounds. Every variant retains its own exact dimensions and optional display label. Workcell and variant rename tools are renamed in an anvil, right-clicked to apply, and sneak-right-clicked to reset. A catalog may contain at most 512 variants. Natural creature spawning is disabled in the transient Studio world.
-
-The seed-`1337` assembly is evaluated automatically and rendered as a permanent protected block preview. Spatial previews form an elevated connected assembly. `preview assemble` remains the separate temporary arbitrary-seed particle diagnostic. See [21 - Jigsaw Structures](/iris/21-jigsaw-structures) for GUI/toolbox controls, whole-assembly theme chances, independent pool-entry chances, rules/caps, markers, ownership, placement, and export.
-
-Only one player can own the active Jigsaw Studio session. Other players cannot edit its workcells or preview. Block and inventory edits autosave after two seconds without changes; duplication waits for pending saves. Use the toolbox items provided by Studio.
+See [Connect a server](/iris/studio/70-connect-server).
 
 ---
 
@@ -409,15 +353,12 @@ Only one player can own the active Jigsaw Studio session. Other players cannot e
 |---------|---------|--------|-------------|
 | `validate` | `v` | `[pack]` on both platforms. Empty (or `*` on Bukkit) validates every pack | Validate pack(s) and publish results |
 | `update-world` | | **Bukkit:** `world=<loaded-world> pack=<dimension> confirm=true` (`pack` alias `dimension`, `confirm` alias `c`) | Stage an installed pack for a production Iris world and restart the server. Retains generation history and existing chunks |
-| `pkg` | `package` | **Bukkit-only:** `[dimension=default] [obfuscate=false] [minify=true]` (`dimension` alias `dim`, contextual) | Zip and package a validated dimension. The command name is `pkg`; `package` is the alias. On mod loaders the same node lives under `/iris studio package` |
-| `cleanup` | `c` | **Bukkit:** `<pack> [mode=preview]`. **Modded:** `<pack> [apply]` | Preview or quarantine unused resources |
-| `restore` | `r` | same pattern as `cleanup` | Preview or restore the latest quarantine |
 | `status` | `s` | `[pack]` on both platforms. Empty (or `*` on Bukkit) reports every pack | Startup-published validation status, including persisted unchanged results |
 | `compat` | `cp` | `[pack]` on both platforms. Empty (or `*` on Bukkit) reports every pack | List pack content that does not exist on the running Minecraft version, and what the gate did about it. Reads the published validation report and does not reload the pack |
 
-Every `/iris pack` subcommand shares one permission gate: `iris.all` on Bukkit, gamemaster level 2 on the mod loaders. `compat` is no exception.
+Every `/iris pack` subcommand shares one permission gate: `iris.all` on Bukkit, gamemaster level 2 on the mod loaders.
 
-See [25 - Pack Management](/iris/25-pack-management).
+To pack a dimension into one file, export it from Iris Studio. See [Check and export](/iris/studio/45-check-export) and [25 - Pack Management](/iris/25-pack-management).
 
 ---
 
@@ -428,28 +369,22 @@ Bukkit `dimension` parameters all carry the alias `dim`.
 | Command | Aliases | Platforms | Params | Description |
 |---------|---------|-----------|--------|-------------|
 | `list` | `ls` | Both | **Bukkit:** `<dimension>`. **Modded:** current engine pack | Write `structure-index.json` |
-| `info` | | Both | **Bukkit:** `<dimension> <structure>`. **Modded:** `<key>` | Resolve jigsaw graph bounds |
+| `info` | | Both | **Bukkit:** `<dimension> <structure>`. **Modded:** `<key>` | Show how many pieces a structure has and how large it is |
 | `place` | `p` | Both | **Bukkit:** `<dimension> <structure>`, player origin. **Modded:** `<key>` | Assemble and place at the player. Bukkit reports the exact changed-block count and rejects air-only or already-identical no-op results |
-| `import` | `import-all`, `reimport`, `imp`, `all` | **Bukkit**. Stub on modded | `<dimension>` | Import all vanilla/datapack structures as editable Iris resources (overwrites) |
-| `capture` | `cap` | **Bukkit**. Stub on modded | `<dimension>` | Capture code-only structures via a scratch world |
 | `verify` | `locateall` | Both | **Bukkit:** `<dimension> [radius=48]`, clamped to `1..1000`. **Modded:** `[key]` | Native/Iris structure reachability report |
 
-See [18 - Structures Overview](/iris/18-structures-overview), [21 - Jigsaw Structures](/iris/21-jigsaw-structures), [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks).
+See [18 - Structures Overview](/iris/18-structures-overview), [21c - Generated Structures](/iris/21c-generated-structures) and [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks).
 
 ---
 
-## Datapack: `/iris datapack` (`datapacks`, `dp`)
+## Datapack (modded-only group): `/iris datapack` (`datapacks`, `dp`)
 
-| Command | Aliases | Platforms | Params | Description |
-|---------|---------|-----------|--------|-------------|
-| `ingest` | `pull` | **Bukkit**. Stub on modded | `[restart=false]` | Install or update dimension-owned HTTP(S)/`file:` sources and ZIPs discovered under `plugins/Iris/datapacks/imports/`. Modded operators install compatible archives in the save's `datapacks/` directory manually |
-| `list` | `ls` | Both | — | **Bukkit:** configured imports plus installed. **Modded:** configured/installed world datapacks |
-| `remove` | `rm` | **Bukkit**. Stub on modded | `<id>` | Remove an installed datapack by id |
-| `status` | | **Modded** | — | Check Iris dimension-type overrides against pack heights |
-| `install` | | **Modded** | — | Install the dimension-type override datapack for loaded Iris dimensions |
-| `export` | | Both | `<dimension> [version=] [mode=overworld] [namespace=iris_export] [output=] [format=zip] [objects=true] [replace=false]` | Compile a pack dimension into a vanilla worldgen datapack for Minecraft 26.3 or later. Runs in the background |
+| Command | Params | Description |
+|---------|--------|-------------|
+| `status` | — | Check the dimension types of Iris dimensions against the heights of their packs |
+| `install` | — | Install the datapack with the dimension types of the loaded Iris dimensions |
 
-`export` uses `key=value` options on both Bukkit and mod loaders. See [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) and [49 - Datapack Export](/iris/49-datapack-export).
+Datapacks from other authors go into the `datapacks` folder of the main world and load after a restart. See [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks).
 
 ---
 
@@ -491,13 +426,10 @@ Bukkit uses root `create` / `loadWorld` / `unloadWorld` / `remove` / `evacuate` 
 | Worldgen catalog and mod ingest | — | `catalog`, `ingest mods` |
 | Seed print | — | `/iris seed` |
 | Object expand | — | `/iris object expand` |
-| Object WE / studio / convert | yes | help stubs only |
-| Studio loot/spawn/objects/scoreboard/importvanilla | yes | stubs or messages |
-| Jigsaw Studio create/edit/autosave/export commands and GUI | yes | no. Copy a Bukkit-authored Iris pack |
-| Structure import/capture | yes | messages (run on Bukkit, copy the pack) |
-| Managed datapack HTTP(S), `file:`, and drop-folder ingest/remove | yes | messages |
+| `object we` and `object convert` | yes | — |
+| `studio loot`, `spawn`, `objects`, `profile` and `scoreboard` | yes | — |
 | Datapack status/install (dimension types) | — | yes |
-| Pregen flags | `serial`, `gui`, center string | `sync`, `gui`, `nocache`, `at x z` |
+| Pregen flags | `serial`, center string | `sync`, `nocache`, `at x z` |
 | `pack validate` / `status` with no pack | validates/reports all packs | validates/reports all packs |
 | Tree feller permission | `iris.treefeller` | `irisworldgen:treefeller` on Fabric 26.x; `irisworldgen.treefeller` on Fabric 1.21.1, Forge, and NeoForge |
 
@@ -509,13 +441,12 @@ Bukkit uses root `create` / `loadWorld` / `unloadWorld` / `remove` / `evacuate` 
 - [02 - Getting Started](/iris/02-getting-started)
 - [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle)
 - [07 - Pregeneration](/iris/07-pregeneration)
-- [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas)
-- [21 - Jigsaw Structures](/iris/21-jigsaw-structures)
+- [Iris Studio](/iris/studio)
+- [21c - Generated Structures](/iris/21c-generated-structures)
 - [25 - Pack Management](/iris/25-pack-management)
 - [28 - Integrations](/iris/28-integrations)
 - [30 - Platform Differences](/iris/30-platform-differences)
 - [48 - Mod Worldgen](/iris/48-mod-worldgen)
-- [49 - Datapack Export](/iris/49-datapack-export)
 
 ## Shared update checks
 

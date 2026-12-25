@@ -2,7 +2,7 @@
 title: "Iris Studio"
 description: "Design Minecraft dimensions for Iris in your browser or in a desktop app"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -100,11 +100,13 @@ The side **Pack** changes things. Each page shows the editor and the view that b
 - [Materials *The blocks of the ground*](/iris/studio/53-palettes)
 - [Water *Rivers, lakes and coasts in detail*](/iris/studio/60-hydrology)
 - [Caves *Look inside the ground and shape it*](/iris/studio/62-cave-explorer)
-- [Objects *Trees, rocks and other models*](/iris/studio/54-objects)
+- [Objects *Find, import and export trees, rocks and other models*](/iris/studio/54-objects)
+- [Doors *Say where rooms and buildings join*](/iris/studio/54b-doors)
 - [Recipe editor *Build a model from parts*](/iris/studio/55-object-designer)
 - [Recipes *Trees, rocks and buildings that vary*](/iris/studio/56-procedural)
-- [Structures *Assemble villages from pieces*](/iris/studio/63-jigsaw)
-- [Generated structures *Houses, villages, castles and dungeons from rules*](/iris/studio/63b-generated-structures)
+- [Structures *Look at a plan and choose where it stands*](/iris/studio/63-structures)
+- [Generated structures *Make houses, villages, castles and dungeons*](/iris/studio/63b-generated-structures)
+- [Structures from your own pieces *Build parts in Minecraft and let Iris combine them*](/iris/studio/63c-own-pieces)
 - [Creatures and loot *Mobs, spawns and treasure*](/iris/studio/61-entities-loot)
 - [Image maps *Use a picture as a map*](/iris/studio/59-image-maps)
 - [Blocks and mods *Every block, and blocks from mods*](/iris/studio/57-blocks-mods)
@@ -119,6 +121,7 @@ The side **Pack** changes things. Each page shows the editor and the view that b
 - [Server changes *Compare and apply*](/iris/studio/71-server-changes)
 - [Server monitor *Watch the server from Studio*](/iris/studio/72-server-monitor)
 - [Desktop app *What the app adds*](/iris/studio/73-desktop-app)
+- [Linked folder *Edit the files in VSCode, Zed or another program*](/iris/studio/73b-linked-folder)
 - [MCP *Let other programs edit a project*](/iris/studio/74-mcp)
 {.links-list}
 

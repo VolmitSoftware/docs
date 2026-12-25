@@ -1,6 +1,6 @@
 ---
 title: "Settings: Generated structures"
-description: "Towns, castles, stone circles and dungeons made from rules"
+description: "Towns, castles, stone circles, dungeons and buildings of your own pieces, made from rules"
 published: true
 date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, structure-layouts"
@@ -8,13 +8,27 @@ editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A layout builds a structure from rules instead of a list of pieces: a town along streets, a castle inside a wall, stones in a ring, or a dungeon. It is part of a structure file.
+A layout holds the rules of a structure: a town along streets, a castle inside a wall, stones in a ring, rooms and corridors under the ground, or your own objects joined door to door. It is part of a [structure file](/iris/studio/settings/structures).
 
 How it works in the world is on [Generated Structures](/iris/21c-generated-structures).
 
+## Door of an object {#objectdoor}
+
+A doorway of a saved object.
+
+Used by [Doors: Doors](/iris/studio/settings/doors#doors).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Side**<br>`side`{#objectdoor-side} | The side of the object it leads out of. | `NORTH`, `EAST`, `SOUTH` or `WEST`, see [what they do](#values-doorside) | **Required.** Starts as `SOUTH` |
+| **Position**<br>`position`{#objectdoor-position} | The lowest block of the doorway, at its western end, or its northern end on the east and west sides. Counted from the object's lowest north-western corner, which is 0, 0, 0. | [Position](/iris/studio/settings/values#position) | **Required.** Starts as The defaults of [Position](/iris/studio/settings/values#position) |
+| **Width**<br>`width`{#objectdoor-width} | How many blocks wide the doorway is. | Whole number, 1 to 32 | `1` |
+| **Height**<br>`height`{#objectdoor-height} | How many blocks high the doorway is. | Whole number, 1 to 32 | `2` |
+| **Kind**<br>`kind`{#objectdoor-kind} | Doors join when they are of the same kind and size, so another name keeps halls and sewers apart. | Text | `door` |
+
 ## Layout {#structurelayout}
 
-A structure that is generated from rules instead of a start pool. Set exactly one of town, compound, site and dungeon.
+The rules that a structure is built from. Set exactly one of town, compound, site, dungeon and assembly.
 
 Used by [Structures: Layout](/iris/studio/settings/structures#layout).
 
@@ -27,6 +41,7 @@ Used by [Structures: Layout](/iris/studio/settings/structures#layout).
 | **Compound**<br>`compound`{#structurelayout-compound} | Buildings inside a curtain wall with towers and a gate. | [Compound](#compoundlayout) | Not set |
 | **Site**<br>`site`{#structurelayout-site} | Objects in a ring, a grid, along an axis or scattered. | [Site](#sitelayout) | Not set |
 | **Dungeon**<br>`dungeon`{#structurelayout-dungeon} | Rooms and corridors under the ground. | [Dungeon](#dungeonlayout) | Not set |
+| **Assembly**<br>`assembly`{#structurelayout-assembly} | Saved objects joined door to door, on the surface or under it. | [Assembly](#assemblylayout) | Not set |
 
 ## Town {#townlayout}
 
@@ -67,9 +82,9 @@ Used on the page [Generated structures](/iris/studio/settings/structure-layouts)
 | **Place**<br>`place`{#layoutpiece-place} | The procedural objects or saved objects to choose from. Their front faces south. | List. Each entry: name of an object in `objects`, or of a [recipe](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
 | **Weight**<br>`weight`{#layoutpiece-weight} | How often this entry is chosen compared to the others. | Whole number, 1 to 1000 | `1` |
 | **Sink**<br>`sink`{#layoutpiece-sink} | How many of its lowest layers go into the ground. Saved houses often keep their floor in the lowest layer, which needs 1. | Whole number, 0 to 16 | `0` |
-| **Min**<br>`min`{#layoutpiece-min} | How many the site has at least, if they fit. | Whole number, 0 to 256 | `0` |
+| **Min**<br>`min`{#layoutpiece-min} | How many the site has at least, if they fit. An assembly is not placed without them. | Whole number, 0 to 256 | `0` |
 | **Max**<br>`max`{#layoutpiece-max} | How many the site has at most. 0 sets no limit. | Whole number, 0 to 256 | `0` |
-| **Zone**<br>`zone`{#layoutpiece-zone} | Where in the site it may stand, as \[from, to\] from the middle (0) to the edge (1). In a dungeon it runs from the entrance (0) to the end room (1). | List of numbers, at least 2 | `[0, 1]` |
+| **Zone**<br>`zone`{#layoutpiece-zone} | Where in the site it may stand, as \[from, to\] from the middle (0) to the edge (1). In a dungeon it runs from the entrance (0) to the end room (1), in an assembly from the start (0) to the last piece (1). | List of numbers, at least 2 | `[0, 1]` |
 
 ## Road {#townroad}
 
@@ -290,16 +305,19 @@ Used by [Layout: Dungeon](#structurelayout-dungeon).
 | **Count**<br>`count`{#dungeonlayout-count} | How many rooms it has, the first and the end room included. | [Number, range or curve](/iris/studio/settings/values#numbers), 2 to 64 | `[9, 13]` |
 | **Levels**<br>`levels`{#dungeonlayout-levels} | How many levels it has, one below the other and joined by stairs. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 6 | `1` |
 | **Branches**<br>`branches`{#dungeonlayout-branches} | How many of the rooms lie on side branches instead of the way from the entrance to the end room. | Number, 0 to 1 | `0.4` |
+| **Branches down**<br>`branchesDown`{#dungeonlayout-branchesDown} | How many of the side branches lead down to the level below instead of staying on their own. On the lowest level they stay. | Number, 0 to 1 | `0` |
 | **Loops**<br>`loops`{#dungeonlayout-loops} | How many extra corridors join rooms that are already connected, per room. 0 leaves only one way to every room. | Number, 0 to 1 | `0.25` |
 | **Spacing**<br>`spacing`{#dungeonlayout-spacing} | How long the corridors between rooms are, in blocks. Where rooms are in the way they get longer. | [Number, range or curve](/iris/studio/settings/values#numbers), 4 to 48 | `[8, 14]` |
 | **Depth**<br>`depth`{#dungeonlayout-depth} | How far under the ground at the entrance the floor of the first level is, in blocks. A placement that starts underground uses its own height instead. | [Number, range or curve](/iris/studio/settings/values#numbers), 8 to 64 | `[14, 18]` |
 | **Cover**<br>`cover`{#dungeonlayout-cover} | How much rock is left over every room and corridor, in blocks. | Whole number, 3 to 32 | `4` |
 | **Entrance**<br>`entrance`{#dungeonlayout-entrance} | The way in. | [Entrance of a dungeon](#dungeonentrance) | The defaults of [Entrance of a dungeon](#dungeonentrance) |
 | **Corridors**<br>`corridors`{#dungeonlayout-corridors} | The kinds of corridors between the rooms. Every corridor is one of them. Empty builds vaulted ones. | List. Each entry: [corridors](#dungeoncorridor) | Empty |
+| **Passages**<br>`passages`{#dungeonlayout-passages} | Saved corridors and stairs that lead from room to room, joined door to door. Each needs two or more doors, and rooms without doors of their own take any. Where none fits a corridor is dug, as for the way in and for loops. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
 | **Chambers**<br>`chambers`{#dungeonlayout-chambers} | Rooms built from the theme. Empty builds plain ones, unless rooms are given. | List. Each entry: [room of a dungeon](#dungeonroom) | Empty |
-| **Rooms**<br>`rooms`{#dungeonlayout-rooms} | Saved or procedural rooms used among the generated ones. Their front is where they are entered; a corridor breaks through the middle of a wall. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Rooms**<br>`rooms`{#dungeonlayout-rooms} | Saved or procedural rooms used among the generated ones. Their front is where they are entered; a corridor breaks through the middle of a wall. Saved rooms with doors are entered through any of those, and the rest of their walls stays closed. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
 | **End**<br>`end`{#dungeonlayout-end} | One of these is the end room. Empty builds [`endChamber`](#dungeonlayout-endChamber). | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
 | **End chamber**<br>`endChamber`{#dungeonlayout-endChamber} | The end room when no saved or procedural one is given. It has a platform at its far end. | [Room of a dungeon](#dungeonroom) | [Filled in](#dungeonlayout-endChamber-default) |
+| **Caps**<br>`caps`{#dungeonlayout-caps} | Saved objects with a door that close the doors of rooms and passages nothing goes on from. Empty fills those doors, as does a door none of them fits. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
 | **Contents**<br>`contents`{#dungeonlayout-contents} | What the rooms and corridors hold. | List. Each entry: [contents of a dungeon](#dungeoncontent) | Empty |
 | **Overgrowth**<br>`overgrowth`{#dungeonlayout-overgrowth} | What grows over the rooms and corridors as they decay, such as vines or cobwebs. The layout's decay scales the chances. | List. Each entry: [decoration](/iris/studio/settings/procedural-parts#proceduraldecoration) | Empty |
 | **Lights**<br>`lights`{#dungeonlayout-lights} | How many of the places for a lamp are lit, from 0 (dark) to 1 (all). Decay puts lamps out. | Number, 0 to 1 | `0.5` |
@@ -399,6 +417,23 @@ Used by [Dungeon: Contents](#dungeonlayout-contents).
 | **At**<br>`at`{#dungeoncontent-at} | Where the objects stand: `WALL`, `CORNER`, `FAR_WALL` or `MIDDLE`. | One of [8 values](/iris/studio/settings/procedural-buildings#values-furniturespot) | `WALL` |
 | **Count**<br>`count`{#dungeoncontent-count} | How many objects each room gets. A curve runs from the entrance to the end room, and 0.2 gives every fifth room one. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 64 | `1` |
 
+## Assembly {#assemblylayout}
+
+Saved objects joined door to door: halls, stairs and rooms built by hand. Two of them join where their doors are of the same kind and size. The doors of an object are listed in the doors folder of the pack.
+
+Used by [Layout: Assembly](#structurelayout-assembly).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Start**<br>`start`{#assemblylayout-start} | One of these is the first piece, and the others go on from its doors. On the surface the door in its front stays open as the way in. | List. Each entry: [objects to choose from](#layoutpiece) | **Required** |
+| **Pieces**<br>`pieces`{#assemblylayout-pieces} | The pieces that go on from the doors of those that stand already. A site that has no room for the min of one of them is not placed. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Caps**<br>`caps`{#assemblylayout-caps} | Pieces with a door that close the doors nothing goes on from. Empty fills those doors with blocks of the object, as does a door none of them fits. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Count**<br>`count`{#assemblylayout-count} | How many pieces it has, the start included and the caps left out. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 64 | `[6, 10]` |
+| **Buried**<br>`buried`{#assemblylayout-buried} | Whether the pieces lie under the ground. Those with a sink still stand on the surface, so a start with a cellar leads down to the others. | `true` or `false` | `false` |
+| **Depth**<br>`depth`{#assemblylayout-depth} | How far under the ground the floor of a buried start is, in blocks. It lies deeper where cover asks for more. A placement that starts underground uses its own height instead. | [Number, range or curve](/iris/studio/settings/values#numbers), 4 to 64 | `[14, 18]` |
+| **Cover**<br>`cover`{#assemblylayout-cover} | How much ground is left over every buried piece, in blocks. | Whole number, 1 to 32 | `3` |
+| **Dig**<br>`dig`{#assemblylayout-dig} | Whether the ground is dug out wherever a piece leaves its box free. Off digs only what its doors lead into and what its walls enclose. | `true` or `false` | `false` |
+
 ## Values to choose from {#choices}
 
 ### Compound, Outline {#values-compoundoutline}
@@ -410,6 +445,17 @@ Used by [Compound: Outline](#compoundlayout-outline).
 | `RECTANGLE` | Four straight sides with square corners. |
 | `ROUNDED` | Many short sides around a circle or an oval. |
 | `FITTED` | Follows the land: around the top of a hill, or long and narrow along a slope. |
+
+### Door of an object, Side {#values-doorside}
+
+Used by [Door of an object: Side](#objectdoor-side).
+
+| Value | What it does |
+|---|---|
+| `NORTH` | The back. |
+| `EAST` | To the right for someone who looks at the front. |
+| `SOUTH` | The front. |
+| `WEST` | To the left for someone who looks at the front. |
 
 ### Contents of a dungeon, Area {#values-dungeonarea}
 

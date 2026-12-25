@@ -2,7 +2,7 @@
 title: "Iris Studio: Projects and templates"
 description: "Open, copy and keep your projects, and reuse a biome or a whole world in another one"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, projects, templates, drafts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -19,7 +19,7 @@ A project is one pack that you work on. The start page is where projects begin a
 | | Name | What it does |
 |---|---|---|
 | 1 | **Create dimension** | Starts the [wizard](/iris/studio/30-wizard-project), which asks you step by step |
-| 2 | **Open folder** | Opens a pack that is a folder on your computer |
+| 2 | **Open folder** | Opens a pack that is a folder on your computer. The app also [links it](/iris/studio/73b-linked-folder) |
 | 3 | **Open ZIP** | Opens a pack ZIP or an `.iris` file |
 | 4 | **Connect to server** | Works on a pack that is [on a server](/iris/studio/70-connect-server) |
 | 5 | **My templates** | Things you [kept for later](#my-templates) |
@@ -81,7 +81,7 @@ You can open any Iris pack, no matter who made it or with which program.
 - **Open folder** wants the folder that has `dimensions` in it, for example `plugins/Iris/packs/overworld` on a server.
 - **Open ZIP** takes a ZIP of such a folder. The files may be at the top of the ZIP or in one folder inside. It also opens an `.iris` file, which is a pack in one compiled file.
 
-Studio works on a copy. The folder or the ZIP on your disk does not change until you export.
+Studio works on a copy of a ZIP, and in the browser also on a copy of a folder. The original on your disk does not change until you export. In the [desktop app](/iris/studio/73-desktop-app), **Open folder** links the folder to the project: both have the same files from then on. [Linked folder](/iris/studio/73b-linked-folder) explains it.
 
 If the pack has more than one dimension, the one with the same name as the folder becomes the main dimension. For previews you can use another one: open **Pack → Dimension**, click it in the list, then click **Manage resource** and **Use for preview**.
 

@@ -2,7 +2,7 @@
 title: "Prismatic Caves"
 description: "Paired atlas entry for the 16 direct prismatic cave roots"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -195,7 +195,6 @@ Substitute any key from the table:
 ```none
 /iris goto cave prismatic-blue
 /iris what biome
-/iris edit biome carving/prismatic-blue
 ```
 
 On Bukkit, `goto cave` looks for a safe floor inside the cave. Use `/iris what biome` to confirm the biome at your feet.

@@ -2,12 +2,12 @@
 title: "Authored Subterrain Features"
 description: "Configure bounded faults, cenotes, lava tubes and galleries with underground biomes and retained fluids"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-04T12:39:17.121Z
 ---
-Add `subterrainFeatures` to a dimension to place deliberate underground rooms and passages. Each feature has a bounded volume, an absolute Y band, its own biome, solid boundaries and optional retained fluid. In a [Studio workspace](/iris/10-studio-vscode-schemas), use JSON completion to select `family`, `fluid` and the region keys inside `allowedRegions`. Use [named caves](/iris/15-caves-carving) alongside these features for surrounding noise caves.
+Add `subterrainFeatures` to a dimension to place deliberate underground rooms and passages. Each feature has a bounded volume, an absolute Y band, its own biome, solid boundaries and optional retained fluid. Iris Studio offers the valid choices for `family`, `fluid` and `allowedRegions`. Use [named caves](/iris/15-caves-carving) alongside these features for surrounding noise caves.
 
 Compare the built-in layouts with `/iris goto cave sulfur-colonnades` and `/iris goto cave travertine-gardens`. The first has pillars spaced about 12 blocks apart around a basin of water in Overworld and lava in Underworld. The second spreads seven basins along a passage. Use `/iris goto cave travertine-columns` for a domed chamber in the same biome with mineral pillars around a single pool. The [carving atlas](/iris/biomes/carving#authored-room-selection) lists the feature IDs.
 
@@ -31,7 +31,7 @@ Set `shapeWarp` toward `1` for asymmetric lobed chambers, variable-width winding
 
 Choose a block that the server treats as opaque for both `solid` and `accent`. Shroomlight works for luminous formations. CraftBukkit 26.4 treats sea lanterns and glowstone as non-occluding for these settings. Live pack validation checks both fields.
 
-Add this entry to the `subterrainFeatures` array in an Overworld dimension that includes the swamp biome files. Set the absolute Y band below the local terrain. On Bukkit, use `/iris goto cave quiet-shore` in a Studio world. Add `teleport=false` for coordinates.
+Add this entry to the `subterrainFeatures` array in an Overworld dimension that includes the swamp biome files. Set the absolute Y band below the local terrain. On Bukkit, use `/iris goto cave quiet-shore` in a studio world. Add `teleport=false` for coordinates.
 
 ```json
 {

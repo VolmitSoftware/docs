@@ -2,7 +2,7 @@
 title: "Caves & Carving"
 description: "Iris documentation: Caves & Carving"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -32,7 +32,7 @@ Create `caves/halls.json` in your pack.
 }
 ```
 
-Add `"caves": ["halls"]` to the biome where you want the chambers. If the biome already has a list, append `"halls"` to it. Generate fresh terrain in [Studio](/iris/10-studio-vscode-schemas) and look between world Y −48 and 30. The chambers narrow near both heights and keep at least 14 blocks of cover. More than one chamber can cross a chunk boundary.
+Add `"caves": ["halls"]` to the biome where you want the chambers. If the biome already has a list, append `"halls"` to it. Generate fresh terrain in a [studio world](/iris/25-pack-management#studio-worlds) and look between world Y −48 and 30. The chambers narrow near both heights and keep at least 14 blocks of cover. More than one chamber can cross a chunk boundary.
 
 The pillars are rock that this chamber leaves in place. Other caves and tunnels can cut through it. Increase `spacing` for fewer columns, increase `thickness` for wider centers, or set `flare` to 1 for straight sides. Omit `vertical` for columns that continue through the room. Add `"vertical": 32` for shapes that shift with height and can break apart.
 
@@ -50,7 +50,7 @@ To move an inline `caveProfile`, copy its complete value into `noise` in a new f
 }
 ```
 
-Replace the inline field on that host with `"caves": ["noise/base", "halls"]`. Use only `["noise/base"]` to keep the profile alone. Its vertical range, density modules, fluids and cave object anchors use the same settings as an inline profile. Inline profiles and `snippet/cave-profile/…` references remain supported. A named noise file contains only `noise`. Keep its tunnels and caverns in separate files.
+Replace the inline field on that host with `"caves": ["noise/base", "halls"]`. Use only `["noise/base"]` to keep the profile alone. Its vertical range, density modules, fluids and cave object anchors use the same settings as an inline profile. `caveProfile` also takes a `snippet/cave-profile/…` reference. A named noise file contains only `noise`. Keep its tunnels and caverns in separate files.
 
 ## Combine designs
 
@@ -75,7 +75,7 @@ For fields that take a range, write a number for a fixed value or `{ "min": 4, "
 
 ## Inspect a design
 
-Open [Studio’s cave explorer](/iris/10-studio-vscode-schemas#inspect-underground-shapes). Compare a named shape with **Combined carving** at the same coordinates. For `shapes/moss/pillar-forest`, compare a vertical slice through a column with the combined view to see where other tunnels pass through the rock.
+The [cave editor](/iris/studio/62-cave-explorer) of Iris Studio shows the shape alone and together with the noise caves of a biome. For `shapes/moss/pillar-forest`, compare a cut through a column with the combined picture to see where other tunnels pass through the rock.
 
 A named shape narrows near the edge of the biomes that use it. To carry a passage across a boundary, list the same shape key on both sides.
 
@@ -97,8 +97,7 @@ On Bukkit, run `/iris goto cave shapes/ice/hall` to visit vaulted rooms. Compare
 | `volcanic/magma-tubes.json` | Low passages with lava up to world Y −144. |
 | `deep/echo-halls.json` | The deep dark family replaces inherited shapes above Y −250 with a rolling ceiling near Y −175. |
 
-The [biome atlas](/iris/44-biome-catalog) lists each family’s noise and shape keys. Use an Iris world for the full shape set. [Vanilla export](/iris/49-datapack-export) supports noise profiles and stops when a referenced tunnel or cavern requires Iris.
-
+The [biome atlas](/iris/44-biome-catalog) lists each family’s noise and shape keys. Use an Iris world for the full shape set. The [datapack export](/iris/49-datapack-export) keeps noise profiles and leaves tunnels and caverns out.
 
 The built-in packs include [Sulfur Galleries](/iris/biomes/carving/sulfur), a 26.2 cave family with spring terraces, bubbling pools, chimneys, spikes and cinnabar veins. The paired Underworld uses the same shapes with lava and Nether ecology.
 
@@ -110,7 +109,7 @@ Configure tapered, irregularly positioned floor-to-ceiling pillars with `pillarS
 
 ## Biome overhangs and cave carving
 
-Dimension `focus` preserves the owning region when targeting a child or cave biome, including flooded cave targets. Its regional cave profile remains active in focused Studio previews.
+Dimension `focus` preserves the owning region when targeting a child or cave biome, including flooded cave targets. Its regional cave profile stays active under `focus`.
 
 Biome [`terrain3D`](/iris/47-volumetric-terrain) creates solid spans and open gaps during terrain generation. It works independently of `carvingEnabled` and can add volume as well as remove it. Cave profiles operate on the resulting terrain. Natural gaps beneath overhangs retain their surface biome and receive surface decoration on their ledges. Cave aquifers do not fill these gaps. Hydrology channels keep their terrain and fluids.
 
@@ -136,7 +135,7 @@ With the default `dimensionHeight` of `-64..320`, height `0` above the build flo
 
 Start from an `OVERWORLD` pack with `carvingEnabled` and `useMantle` enabled. Do not list `CARVED` in `disabledComponents`.
 
-1. Record seed `1337` and a surface coordinate in Studio before you touch anything. You can then compare the same spot afterwards.
+1. Open a studio world on seed `1337` and note a coordinate on the surface before you touch anything. You can then compare the same spot afterwards.
 2. Add this to the root object of `dimensions/<key>.json`. It uses production density defaults but seals the surface and disables both liquids:
 
 ```json
@@ -153,7 +152,7 @@ Start from an `OVERWORLD` pack with `carvingEnabled` and `useMantle` enabled. Do
 }
 ```
 
-3. Validate the pack and reopen Studio. Only **freshly generated** chunks change. Fly out past your previously generated area or use a new Studio world.
+3. Validate the pack and reopen the studio world. Only **freshly generated** chunks change.
 4. Dig down between world Y `-48` and `32` (engine-local 16 to 96 with the default height range). Success is open cave volume with intact grass overhead, no water pockets, and no lava at the bottom of the band.
 
 ## Give a biome its own noise profile
@@ -291,7 +290,7 @@ Every solid block touching the pool at or below its level is sealed and keeps th
 
 With `hydrology.underground.caveSprings.enabled` on (off by default), cave walls hold seep points: one fluid source in a rock wall above a drop. The source stays still until a player comes within one chunk of it; a block update then starts the game's fluid physics. The fluid is `caveSprings.fluid`, `lava` by default, unless a hydrology policy names another one for the cave biome at the seep. Water runs about 7 blocks per level and lava 3 in the overworld, and both keep falling as long as the cave drops.
 
-Dimensions with a `terrainTransform` place no springs. Springs keep `minDepthBelowSurface` blocks of ground above them and the flow next to them, and stay away from unroofed openings, cave lava, aquifers, rooms, chunks generated earlier, placements that can start a structure within 8 chunks and pieces of imported structures within 32 blocks to the side, at or below one block above the seep. Pool walls replace a spring in their block. Probes show the source block only, and `/iris find` does not list springs. See [36 - Hydrology](/iris/36-rivers#undergroundcavesprings).
+Dimensions with a `terrainTransform` place no springs. Springs keep `minDepthBelowSurface` blocks of ground above them and the flow next to them, and stay away from unroofed openings, cave lava, aquifers, rooms, chunks generated earlier, placements that can start a structure within 8 chunks and pieces of native structures within 32 blocks to the side, at or below one block above the seep. Pool walls replace a spring in their block. Probes show the source block only, and `/iris find` does not list springs. See [36 - Hydrology](/iris/36-rivers#undergroundcavesprings).
 
 ## Surface openings
 
@@ -463,60 +462,31 @@ Cave biomes still accept height generators, but nothing reads them underground. 
 
 Gravity-affected cave-floor layers are written only when the block beneath them is solid. Floor decorators also require stable support. A one-block shell above a second cave cannot turn into falling sand and leave its decorator suspended.
 
-## Cave-anchored jigsaw structures
+## Structures underground
 
-Editable Iris jigsaws can be placed on cave floors, ceilings or within open cave space. Put the placement in `structures[]` on a dimension, region, surface biome, or cave biome and use one of the explicit cave anchors. A cave-biome `structures[]` list contributes cave anchors only.
+A structure starts underground when its placement has `anchor: HEIGHT_BAND`. `minHeight` and `maxHeight` are world Y, and Iris picks a height between them. A `dungeon` layout digs its own rooms and corridors into the rock, and a buried `assembly` joins rooms you built.
 
 ```json
 {
   "structures": [
     {
-      "structures": ["stronghold/demo"],
-      "placementId": "stronghold-demo-cave-floor",
+      "structures": ["dungeons/catacombs"],
+      "placementId": "catacombs",
       "distribution": "RANDOM_SPREAD",
       "spacing": 24,
       "separation": 8,
       "salt": 984211,
-      "anchor": "CAVE_FLOOR",
+      "anchor": "HEIGHT_BAND",
       "minHeight": -48,
-      "maxHeight": 80,
-      "caveBiomes": ["carving/deep"],
-      "caveAnchorAttempts": 12,
-      "caveAnchorScanStep": 1,
-      "caveMinimumClearance": 5,
-      "terrain": {"mode": "PRESERVE"}
+      "maxHeight": 20
     }
   ]
 }
 ```
 
-| Field | Default | Runtime behavior |
-|---|---|---|
-| `anchor` | `LEGACY` | `CAVE_FLOOR`, `CAVE_CEILING`, `CAVE_CENTER`, or `CAVE_ANY` search carved cells instead of terrain height |
-| `minHeight` / `maxHeight` | `-2032` / `2032` | Inclusive absolute world-Y scan band, clipped to one block inside the dimension's usable height |
-| `caveBiomes` | empty | Allowlist rechecked against the cave biome at each candidate anchor. Keys are trimmed, case-normalized, and may include or omit the namespace |
-| `caveAnchorAttempts` | `8` | Number of locations checked inside the start chunk, clamped to `1..64` |
-| `caveAnchorScanStep` | `1` | Vertical scan increment, clamped to `1..16`. Above one it can skip valid single-block anchors |
-| `caveMinimumClearance` | `3` | Required contiguous vertical carved run, clamped to `1..64` |
-| `underwater` | `false` | False requires a dry cave location, including caves kept dry by `allowLava: false`. True also permits locations containing cave fluid |
+Put the placement on a dimension, a region or a surface biome. Iris does not read `structures[]` on a cave biome. For a camp or a ruin on a cave floor, place an object with [`carvingSupport: CARVING_ONLY`](/iris/20-object-placement#3-where-is-it-allowed-to-land) in the cave biome.
 
-Geometry and alignment:
-
-| Anchor | Candidate test | Alignment after assembly |
-|---|---|---|
-| `CAVE_FLOOR` | Candidate is carved, the cell below is not, and the clearance run continues upward | Lowest structure bound shifted to the anchor Y |
-| `CAVE_CEILING` | Candidate is carved, the cell above is not, and the clearance run continues downward | Highest structure bound shifted to the anchor Y |
-| `CAVE_CENTER` | Candidate is a midpoint of its contiguous carved run, and that run meets the clearance requirement | Bounding-box midpoint shifted to the anchor Y |
-| `CAVE_ANY` | A clearance-sized carved run is centered on the candidate | Bounding-box midpoint shifted to the anchor Y |
-
-When no location meets the cave-anchor requirements, the placement is skipped. It does not fall back to a surface or height-band placement.
-
-> `caveMinimumClearance` applies at the anchor and does not guarantee room for the whole structure. `SOURCE` and `PRESERVE` can leave pieces embedded in surrounding rock. Use `BORE` or `FORCE_CARVE` when the structure must clear its own space.
-{.is-warning}
-
-Scope is decided at chunk center, and surface-biome, cave-biome, region, and dimension lists all contribute candidates there. A locator cannot resolve a distant ungenerated cave anchor until terrain generation has produced that carved space.
-
-Cave anchors place structures underground without surface burial adjustments or tree clearing. Authored `ORGANIC_STILT` and `CEILING_HANG` placement modes remain active. The `anchor` field is unavailable for `nativeStructures`. Full authoring detail is in [21 - Jigsaw Structures](/iris/21-jigsaw-structures).
+[18 - Structures Overview](/iris/18-structures-overview#natural-placement) has every field of a placement, and [21c - Generated Structures](/iris/21c-generated-structures) explains both layouts.
 
 ## Vanilla carvers never run
 
@@ -531,7 +501,7 @@ Related:
 - [16 - Surfaces, Decorators & Deposits](/iris/16-surfaces-decorators-deposits)
 - [17 - Procedural Objects](/iris/17-procedural-objects)
 - [20 - Object Placement](/iris/20-object-placement)
-- [21 - Jigsaw Structures](/iris/21-jigsaw-structures)
+- [21c - Generated Structures](/iris/21c-generated-structures)
 - [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks)
 - [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough)
 - [47 - Volumetric Terrain](/iris/47-volumetric-terrain)

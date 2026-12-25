@@ -2,7 +2,7 @@
 title: "Worlds & Lifecycle"
 description: "Iris documentation: Worlds & Lifecycle"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -41,11 +41,11 @@ You can preview a pack before creating a permanent world:
 /iris studio close
 ```
 
-Studio worlds are temporary. On Paper 26.4, opening a Studio world uses a temporary generator entry in memory. Leave `config/paper-global.yml` unchanged for Studio and keep your edits in the pack folder. See [Studio & VSCode Schemas](/iris/10-studio-vscode-schemas).
+Studio worlds are temporary. On Paper 26.4, opening a Studio world uses a temporary generator entry in memory. Leave `config/paper-global.yml` unchanged for Studio and keep your edits in the pack folder. See [Pack Management](/iris/25-pack-management).
 
 ### Fabric, Forge, and NeoForge
 
-Install the pack and restart before creating its dimension. For custom packs with external datapacks, follow [Native Structures & Datapacks](/iris/22-native-structures-datapacks) first.
+Install the pack and restart before creating its dimension. Add datapacks from other authors before that restart. See [Native Structures & Datapacks](/iris/22-native-structures-datapacks#add-a-structure-datapack).
 
 ```none
 /iris pack validate overworld
@@ -66,9 +66,9 @@ Teleports require dry, non-hazardous footing and enough unobstructed space for t
 |---|---|
 | `/iris worlds` | List loaded worlds |
 | `/iris tp <world> [player=<name>]` | Teleport yourself or another player to the world's spawn |
-| `/iris load <name>` | Load an existing Iris world from disk; alias `/iris import` |
+| `/iris loadWorld <name>` | Load an existing Iris world from disk; alias `/iris import` |
 | `/iris evacuate <world>` | Move its players to another loaded world, or disconnect them if none is available |
-| `/iris unload <world>` | Unload the world and evacuate its players; keep its files |
+| `/iris unloadWorld <world>` | Unload the world and evacuate its players; keep its files |
 | `/iris remove <name> delete=false` | Unload and unregister the world; keep its files |
 | `/iris remove <name>` | Unregister the world and delete its files |
 
@@ -148,7 +148,7 @@ Iris never hands an Iris world to another generator. If a world's saved history,
 
 A world generator entry naming `Iris` for a world that has no Iris storage also stops startup. On Paper 26.4.1 that entry is `world-generators.<world name>.generator` in `config/paper-global.yml`; on Spigot and Paper 26.3 or older it is `worlds.<world name>.generator` in `bukkit.yml`. To turn an existing vanilla world into an Iris world, remove that entry, start the server, and use `/iris replace`. If the refused start left an empty `level.dat` behind, the error says to delete it first.
 
-Saved biome definitions are re-rendered for the running Minecraft version on every start, so Iris and Minecraft updates do not invalidate existing worlds.
+Saved biome definitions are re-rendered for the running Minecraft version on every start, so a Minecraft update does not invalidate existing worlds.
 
 ## Exact world-slot replacement
 

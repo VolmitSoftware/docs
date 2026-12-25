@@ -2,7 +2,7 @@
 title: "API - Terrain"
 description: "Iris documentation: API - Terrain"
 published: true
-date: 2026-11-03T18:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -123,11 +123,9 @@ Query filters can use a feature definition ID, family or biome; empty strings an
 
 Use `IrisTerrainService.biomeKey(world, x, absoluteY, z)` for the saved-aware biome key at a world coordinate. Engine feature reads use retained generation definitions for generated chunks and the active plan for eligible ungenerated coordinates. Saved logical biome queries preserve exact per-block XYZ ownership inside authored feature chunks. Minecraft physical biomes remain 4×4×4 cells, which can cover adjacent solids at a feature boundary. They do not inspect player changes. Saved biome and generation-history APIs remain authoritative for existing generated chunks.
 
-## Engine biome previews
+## Biome environment at a position
 
 `Engine.getBiomeOrMantleEnvironment(x, y, z)` returns the region, biome, and defining data together. It includes mantle cave and flooded-biome overrides where saved records do not apply. Saved records remain authoritative. A pending saved read throws `SavedBiomeUnavailableException` with `isLoading()` set; callers that display status should retry later without blocking the gameplay thread.
-
-`Engine.drawForPreview(x, z)` is an interruptible background-rendering operation. Iris waits for a bounded saved surface-biome read and retains its historical definitions until the color is computed. Call it from a renderer worker, never from a gameplay callback. The ordinary `draw(x, z)` path keeps its immediate-query behavior.
 
 ## Engine generation-history queries
 

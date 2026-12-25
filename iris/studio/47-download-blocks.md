@@ -2,7 +2,7 @@
 title: "Iris Studio: Download blocks"
 description: "Save a building, a tree or a piece of land as a schematic or an Iris object, load it with WorldEdit and bring it back into your pack"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, download, schematic, worldedit, objects"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -30,8 +30,8 @@ With the keyboard, move to the button with Tab, open it with Enter, choose with 
 
 | View | What you save |
 |---|---|
-| **Views → [Objects](/iris/studio/54-objects)** | The object or the variant that is open. An object from your pack that you have not cut is saved exactly as it is in the pack |
-| **Views → [Structures](/iris/studio/63-jigsaw)** | The structure as it stands at the present step, with the ground around it if the view shows it. Choose **Textured model** first if you see the floor plan |
+| **Views → [Objects](/iris/studio/54-objects)** | The object or the variant that is open. An object from your pack that you have not cut is saved exactly as it is in the pack. To save several at once, select them in the grid and click **Export** |
+| **Views → [Structures](/iris/studio/63-structures)** | The structure as it stands at the present step, with the ground around it. It needs the [desktop app](/iris/studio/73-desktop-app) or a browser linked to it. Choose **Textured model** first if you see the footprint |
 | **Views → [3D world](/iris/studio/51-world-3d)** | The region, 512 × 512 blocks at full height, or your cut of it |
 | **Pack**, tab **Design** | The object, recipe, building part or structure that you are working on |
 | **Iris → [Iris checks](/iris/studio/66-iris-checks)** | The chunk or the region that Iris has made |
@@ -71,18 +71,19 @@ If WorldEdit says that the schematic is from a newer version of Minecraft, your 
 ## Put the file back into a pack
 
 1. Click **Pack**, then **New**, the plus beside **Search pack**, and then **Object**.
-2. Type a name, for example `My farmhouse`.
-3. Click **Import object** and choose the `.iob` file.
+2. Choose the file. Studio reads `.schem`, `.nbt` and `.iob` files.
+3. Look at the picture and change the name, for example to `My farmhouse`.
+4. Click **Import 1 object**.
 
-The object opens on its tab **Design**. A biome or a structure can use it now like any other. [Objects](/iris/studio/54-objects) shows how to place it.
+You can also drop the file on the page. Chests, signs, banners and spawners keep what is in them.
 
-To bring a schematic that you changed in the game into your pack, save it again with `//schem save`, put it into the folder `plugins/Iris/convert` of a Paper or Spigot server with Iris, and type `/iris object convert` in the game. The server console cannot run this command. The `.iob` file appears in the same folder, and the `.schem` file is deleted, so keep a copy. This way brings back the blocks only: chests, signs, banners and spawners come back empty, and empty space around the building is cut away. To keep what is in them, paste the build into a world and save it with the Iris wand, as [Objects](/iris/19-objects#6-importing-existing-builds) in the Iris manual shows.
+To bring back a building that you changed, open the object in Pack and click **Replace object** on its tab **Design**. The name stays, so every biome and structure that uses it gets the changed building. [Import your own object](/iris/studio/54-objects#import-your-own-object) explains the other choices, such as what happens to the air around the building.
 
 ## What is not in the file
 
 - Chests that Iris fills are empty. Iris chooses their loot when it makes the world.
 - Item frames, paintings, armor stands, animals and villagers are missing, because they are not blocks.
-- Signs, banners, spawners and chests with loot from an `.iob` file in your pack keep their contents in both formats. Banners and spawners from very old object files are the exception: a schematic only gets the plain block. The Iris object still has them.
+- Signs, banners, spawners and chests with loot from an `.iob` file in your pack keep their contents in both formats.
 
 ## If the file is too large
 

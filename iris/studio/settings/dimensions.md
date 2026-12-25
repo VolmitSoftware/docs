@@ -63,7 +63,6 @@ The file `dimensions/amber-hills.json`:
 | **Logical height**<br>`logicalHeight`{#logicalHeight} | The highest point to which chorus fruit and nether portals can take a player. | Whole number, 0 to 4064 | `256` |
 | **Debug chunk cross sections**<br>`debugChunkCrossSections`{#debugChunkCrossSections} | For testing: leaves out rows of chunks so that you can look into the ground from the side. | `true` or `false` | `false` |
 | **Explode biome palettes**<br>`explodeBiomePalettes`{#explodeBiomePalettes} | For testing: pulls the layers of the ground apart with barrier blocks so that you can see each of them. | `true` or `false` | `false` |
-| **Studio mode**<br>`studioMode`{#studioMode} | A test world to open in a studio on a server, such as a grid with every biome. `NORMAL` generates the dimension itself. | One of [9 values](#values-studiomode) | `NORMAL` |
 | **Explode biome palette size**<br>`explodeBiomePaletteSize`{#explodeBiomePaletteSize} | How many barrier blocks [`explodeBiomePalettes`](#explodeBiomePalettes) puts between two layers. | Whole number, 1 to 16 | `3` |
 | **Debug cross sections mod**<br>`debugCrossSectionsMod`{#debugCrossSectionsMod} | Every how many chunks [`debugChunkCrossSections`](#debugChunkCrossSections) leaves a row out. | Whole number, 2 to 16 | `3` |
 | **Tree settings**<br>`treeSettings`{#treeSettings} | What happens when a player grows a tree from a sapling: objects of the pack can take the place of Minecraft's trees. | [Trees from saplings](#treesettings) | `{"enabled": false}` |
@@ -100,7 +99,7 @@ The file `dimensions/amber-hills.json`:
 | **Terrain transform**<br>`terrainTransform`{#terrainTransform} | A plugin or mod that reshapes the terrain, with its exact version and its settings. | [Terrain from another plugin](#terraintransform) | Not set |
 | **Require object surface support**<br>`requireObjectSurfaceSupport`{#requireObjectSurfaceSupport} | Keeps objects and trees off ground that has an open cave right below it. | `true` or `false` | `true` |
 | **Object surface support buffer**<br>`objectSurfaceSupportBuffer`{#objectSurfaceSupportBuffer} | How many blocks around the foot of every object have to be solid ground. An object can ask for more, not for less. | Whole number, 0 to 16 | `2` |
-| **All object scale factor**<br>`allObjectScaleFactor`{#allObjectScaleFactor} | The size of all objects that do not set their own. 0.5 makes them half as large and 2 twice as large. Jigsaw structures keep their size. | Number, 0.01 to 50 | `1` |
+| **All object scale factor**<br>`allObjectScaleFactor`{#allObjectScaleFactor} | The size of all objects that do not set their own. 0.5 makes them half as large and 2 twice as large. Structures keep their size. | Number, 0.01 to 50 | `1` |
 | **Environment**<br>`environment`{#environment} | The kind of world: overworld, nether, the end or your own. | `NORMAL`, `NETHER`, `THE_END` or `CUSTOM`, see [what they do](#values-environment) | `NORMAL` |
 | **Dimension height**<br>`dimensionHeight`{#dimensionHeight} | The lowest and the highest block of the world. The usual world goes from -64 to 320. Other settings, such as [`fluidHeight`](#fluidHeight), use the same world heights. | [Range](/iris/studio/settings/values#range) | `{"min": -64, "max": 320}` |
 | **Dimension options**<br>`dimensionOptions`{#dimensionOptions} | Light, time, clouds, beds and other rules of the dimension. | [Rules of the dimension](#dimensiontypeoptions) | The defaults of [Rules of the dimension](#dimensiontypeoptions) |
@@ -122,7 +121,6 @@ The file `dimensions/amber-hills.json`:
 | **Terrain sampling step**<br>`terrainSamplingStep`{#terrainSamplingStep} | How many blocks apart Iris measures the height of the ground: 1, 2, 4 or 8. 1 keeps every detail. Larger steps smooth small bumps and take less work. Image maps are not affected. Choose it before you create a world. | Whole number: `1`, `2`, `4` or `8` | `1` |
 | **Biome bounds sampling step**<br>`biomeBoundsSamplingStep`{#biomeBoundsSamplingStep} | How many blocks apart Iris measures the lowest and highest ground of each biome: 4, 8, 16 or 32. Larger steps smooth small changes between biomes and take less work. Choose it before you create a world. | Whole number: `4`, `8`, `16` or `32` | `4` |
 | **Cave density sampling step**<br>`caveDensitySamplingStep`{#caveDensitySamplingStep} | How many blocks apart Iris measures a noise cave from top to bottom: 1, 2, 4 or 8. Larger steps change the shape of the caves and take less work. Choose it before you create a world. | Whole number: `1`, `2`, `4` or `8` | `1` |
-| **Dimension angle deg**<br>`dimensionAngleDeg`{#dimensionAngleDeg} | Turns the whole map by this many degrees, so that coasts and borders do not run straight along the axes. 12 is a good start. 45 and 90 have the least effect. | Number, 0 to 360 | `0` |
 | **Coord fracture distance**<br>`coordFractureDistance`{#coordFractureDistance} | Has no effect. To bend borders and coasts, set a fracture in the noise style of the regions, the land or the biomes. | Number, 0 to 8192 | `20` |
 | **Coord fracture zoom**<br>`coordFractureZoom`{#coordFractureZoom} | Has no effect, like [`coordFractureDistance`](#coordFractureDistance). | Number, 0.0001 to 512 | `8` |
 | **Land zoom**<br>`landZoom`{#landZoom} | The size of the land biomes, on top of [`biomeZoom`](#biomeZoom). 2 makes them twice as wide. | Number, 0.0001 to 512 | `1` |
@@ -141,7 +139,6 @@ The file `dimensions/amber-hills.json`:
 | **Structures**<br>`structures`{#structures} | Structures that Iris places anywhere in the dimension, in addition to those of regions and biomes. | List. Each entry: [structure placement](/iris/studio/settings/structure-placement#structureplacement) | Empty |
 | **Imported structures**<br>`importedStructures`{#importedStructures} | Which structures of Minecraft, mods and datapacks generate on their own. All of them do until you turn some off here. | [Structures of Minecraft](/iris/studio/settings/structure-placement#importedstructurecontrol) | The defaults of [Structures of Minecraft](/iris/studio/settings/structure-placement#importedstructurecontrol) |
 | **Imported features**<br>`importedFeatures`{#importedFeatures} | Whether Minecraft's own ores, trees, plants and springs generate in this dimension as well. They are off until you set enabled to true. Caves of Minecraft never generate. | [Features of Minecraft](/iris/studio/settings/structure-placement#importedfeaturecontrol) | The defaults of [Features of Minecraft](/iris/studio/settings/structure-placement#importedfeaturecontrol) |
-| **Datapack imports**<br>`datapackImports`{#datapackImports} | Datapacks to load for this dimension, each as a web address or a file address. Their structures stay out of worlds that do not list the same address. ZIP files in Iris/datapacks/imports load for every Iris dimension without an entry here. | List of texts | Empty |
 | **Cave lava height**<br>`caveLavaHeight`{#caveLavaHeight} | How high lava stands in caves, counted from the bottom of the world. In a world that starts at -64, 8 means Y -56. | Whole number, 0 to 318 | `8` |
 | **Disabled components**<br>`disabledComponents`{#disabledComponents} | Parts of the generation to leave out, such as caves or rivers. Mostly for tests. | List. Each entry: `CARVED`, `FLOATING_OBJECT`, `JIGSAW`, `LOOSE_ROCK`, `OBJECT` or `RIVER_HYDROLOGY` | Empty |
 
@@ -307,22 +304,6 @@ Used on the page [Dimensions](/iris/studio/settings/dimensions).
 | `DEFAULT` | As in the kind of world that environment names. |
 | `TRUE` | Yes. |
 | `FALSE` | No. |
-
-### Studio mode {#values-studiomode}
-
-Used by [Studio mode](#studioMode).
-
-| Value | What it does |
-|---|---|
-| `NORMAL` | The dimension as it is. |
-| `BIOME_BUFFET_1x1` | A grid with every biome of the dimension, one chunk each. Only in a studio world on Bukkit servers. |
-| `BIOME_BUFFET_3x3` | A grid with every biome of the dimension, 3 by 3 chunks each. Only in a studio world on Bukkit servers. |
-| `BIOME_BUFFET_5x5` | A grid with every biome of the dimension, 5 by 5 chunks each. Only in a studio world on Bukkit servers. |
-| `BIOME_BUFFET_9x9` | A grid with every biome of the dimension, 9 by 9 chunks each. Only in a studio world on Bukkit servers. |
-| `BIOME_BUFFET_18x18` | A grid with every biome of the dimension, 18 by 18 chunks each. Only in a studio world on Bukkit servers. |
-| `BIOME_BUFFET_36x36` | A grid with every biome of the dimension, 36 by 36 chunks each. Only in a studio world on Bukkit servers. |
-| `REGION_BUFFET` | Works like `NORMAL`. |
-| `OBJECT_BUFFET` | A flat floor with every object of the pack in rows. Only in a studio world on Bukkit servers. |
 
 ### Environment {#values-environment}
 

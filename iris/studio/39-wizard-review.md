@@ -2,7 +2,7 @@
 title: "Iris Studio: Review"
 description: "Check a new dimension, create the project and find every design decision again later"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, wizard, review"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -142,7 +142,7 @@ Every decision of the twelve steps is a value in a file, and every value stays o
 | Shape, depth and pillars of the caves | **[Caves](/iris/studio/62-cave-explorer)**, then **Halls**, **Design** | `caves/halls.json` |
 | Trees and how many there are | **[Trees](/iris/studio/56-procedural)** for the tree, the **Geography** of the biome for the number | `procedural/trees/canopy.json`, and `proceduralObjects` in the biome |
 | Flowers, grass and other ground plants | **Biomes**, then the biome, **Design → Geography**, **Vegetation and objects** | `biomes/<key>.json`: `decorators` |
-| Villages, dungeons and their distance | **[Castles, Towns, Dungeons and Structures](/iris/studio/63-jigsaw)**, then the place, **Design** | `structures/<key>.json`, and `structures` in the dimension or region |
+| Villages, dungeons and their distance | **[Castles, Towns, Dungeons and Structures](/iris/studio/63b-generated-structures)**, then the place, **Design** | `structures/<key>.json`, and `structures` in the dimension or region |
 | Creatures and the contents of chests | **[Creatures, Spawns, Markers and Loot](/iris/studio/61-entities-loot)** | `spawners/`, `entities/`, `loot/` |
 | Anything else | [Search everywhere](/iris/studio/43-search-history) | Type the word you remember from the wizard |
 

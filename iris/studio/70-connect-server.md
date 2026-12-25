@@ -2,15 +2,24 @@
 title: "Iris Studio: Connect to a server"
 description: "Open the pack of a running server in Studio with a one-time code"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, server, pairing"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-Studio can open a pack straight from a running Minecraft server, so you do not have to move ZIP files around. A [pack](/iris/studio/01-concepts#pack) is the folder with all the files of your dimension. Use this page when the pack you want to change is installed on a server with the Iris plugin, for example a Paper, Purpur or Spigot server.
+Studio can open a pack straight from a running Minecraft server, so you do not have to move ZIP files around. A [pack](/iris/studio/01-concepts#pack) is the folder with all the files of your dimension. Use this page when the pack you want to change is installed on a server with Iris. It works with the plugin, for example on Paper, Purpur or Spigot, and with the mod on Fabric, Forge and NeoForge.
 
-You need the server, a pack in its `plugins/Iris/packs` folder and either the server console or a player with the permission `iris.all`. Studio may run in the browser or as the [desktop app](/iris/studio/73-desktop-app).
+You need the server, a pack that is installed there, and either the server console or a player who may use the command: with the permission `iris.all` for the plugin, or with permission level 2 or higher (an operator) for the mod.
+
+This guide writes the folders of the plugin. With the mod they have other names:
+
+| | Plugin | Mod |
+|---|---|---|
+| Packs | `plugins/Iris/packs` | `config/irisworldgen/packs` |
+| Settings, certificates and `.pair` files | `plugins/Iris` | `config/iris` |
+
+Studio may run in the browser or as the [desktop app](/iris/studio/73-desktop-app).
 
 ## Connect
 
@@ -26,8 +35,8 @@ You need the server, a pack in its `plugins/Iris/packs` folder and either the se
    ```
 
 2. Get the code:
-   - **As a player**, click the first chat message, **Copy the Studio code for pine-coast**. That copies the code. The second message opens Studio in your browser.
-   - **In the console**, look for the line that begins with `Studio code for pine-coast saved to`. It names a file such as `Iris/studio-1234567890.pair` in the `plugins` folder.
+   - **As a player**, click the first chat message, **Copy the Studio code for pine-coast**. That copies the code. The second message leads to Studio: with the plugin a click opens it in your browser, with the mod it copies the address.
+   - **In the console**, look for the line that begins with `Studio code for pine-coast saved to`. It names a file such as `studio-1234567890.pair` in the Iris folder.
 3. On the start page of Studio, click **Connect to server**. If a project is open, click **Iris** in the sidebar, then **Connection**, and **Connect to server** there. Studio keeps the open project.
 4. Paste the code into **Studio code**, or click **Open .pair file** and choose the file from the console.
 5. Check what Studio shows about the code: the pack, the address and what this connection is allowed to do.
@@ -64,8 +73,8 @@ You decide this on the server when you make the code. Add the words to the comma
 
 | Add to the command | Studio shows | What it allows | Who can make the code |
 |---|---|---|---|
-| nothing | **Read only** | Copy the pack, look for changes on the server and watch it on the page [Monitor](/iris/studio/72-server-monitor) | The console and players with `iris.all` |
-| `pregen=true` | **Pregeneration control** | Also pause, resume and cancel a running [pregeneration](/iris/studio/01-concepts#pregeneration) | The console and players with `iris.all` |
+| nothing | **Read only** | Copy the pack, look for changes on the server and watch it on the page [Monitor](/iris/studio/72-server-monitor) | The console and players who may use the command |
+| `pregen=true` | **Pregeneration control** | Also pause, resume and cancel a running [pregeneration](/iris/studio/01-concepts#pregeneration) | The console and players who may use the command |
 | `apply=true` | **Apply enabled** | Also write reviewed changes into the pack on the server | The console only |
 | `apply=true pregen=true` | **Apply and pregeneration control** | Both | The console only |
 
@@ -157,8 +166,8 @@ Your draft is an ordinary project from then on. To send more changes to the serv
 
 | Message | What happened and what to do |
 |---|---|
-| **This code expired. Issue a new one in Iris.** | The ten minutes are over. Run the command again |
-| **This link expired or was used. Request a fresh code in Iris.** | The code was used already, a second code replaced it or the hour is over. Run the command again |
+| **This code expired. …** | The ten minutes are over. Run the command again |
+| **This link expired or was used. Request a fresh code in Iris.** or **Session expired. Request a fresh code in Iris.** | The code was used already, a second code replaced it or the hour is over. Run the command again |
 | **Choose a valid, direct Iris Studio code.** | The text is not a complete code. Copy it again, or use **Open .pair file** |
 | **Cannot reach Iris. Check the server and local network access.** | The server is off, a firewall blocks the port or the browser may not use the local network. For `127.0.0.1`, Studio and the server must run on the same computer |
 | **The pack is busy, changed during transfer or could not be read. Retry or open a ZIP.** | Somebody saved a file while Studio copied the pack. Click **Retry snapshot** |

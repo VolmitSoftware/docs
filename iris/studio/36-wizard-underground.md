@@ -2,7 +2,7 @@
 title: "Iris Studio: Underground"
 description: "Choose the caves of a dimension in the Underground step and look inside them"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, wizard, caves"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -140,7 +140,7 @@ Two foundations add something. Cavernous and Underworld have a second layer of r
 ## What it affects in other steps
 
 - **Underground river** in [Water](/iris/studio/35-wizard-water) fills the floors of these caves with pools and small streams. The other water caves dig their own space.
-- **Basic dungeon** and **Branching tunnels** in [Structures](/iris/studio/38-wizard-structures) lie between the floor and the sea level, the same depth as most caves. A cave can cut into them.
+- **Crypt** and **Sunken vaults** in [Structures](/iris/studio/38-wizard-structures) lie below the ground, as the caves do. A cave can cut into them.
 - Creatures that need darkness appear in caves. A world with much hollow space has more of them below ground.
 
 ## Change it later

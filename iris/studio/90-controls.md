@@ -54,7 +54,7 @@ Explained on [Projects and templates](/iris/studio/44-projects-templates).
 | **Keep editing** | Goes back to the project. |
 | **Location …** | Shows one small sample place of this template in 3D. |
 | **My templates** | Opens the window with the templates that you saved. |
-| **Open folder** | Opens a pack from a folder on your disk. |
+| **Open folder** | Opens a pack from a folder on your disk. The desktop app also links the folder and saves into it. |
 | **Open ZIP** | Opens a pack from a ZIP file or a compiled `.iris` file. |
 | **Region 32 × 32** | Shows a sample region of 32 by 32 chunks in 3D. |
 | **Reload** | Loads the page again, after Studio could not load some of its files. |
@@ -83,6 +83,7 @@ Explained on [The workspace](/iris/studio/40-workspace).
 | **Export dimension** | Opens the page with all ways to save the pack. |
 | **History** | Opens the list of versions of the project. |
 | **Light** | Dark text on a light screen. |
+| **Linked folder** | Opens the page of the folder that the project saves into. The desktop app has it. |
 | **Match system** | Takes light or dark from your computer. |
 | **Open …** | Opens the file that has the problem, at the setting that causes it. |
 | **Open Pack** | Opens the list in **Pack** where you make the first one. |
@@ -121,12 +122,14 @@ Explained on [The workspace](/iris/studio/40-workspace).
 | **Delete …** | Takes the file out of the pack. **Undo** brings it back. |
 | **Duplicate** | Makes a copy of the file under another name. |
 | **Import image** | Asks for a PNG on your computer and copies it into the pack. |
-| **Import object** | Asks for an object file (`.iob`) on your computer and copies it into the pack. |
+| **Import object** | Asks for an `.iob`, `.schem` or `.nbt` file on your computer and adds it to the pack as an object. |
+| **Import objects** | Asks for files with builds and opens the window that adds them to the pack. |
 | **My templates** | Shows the parts that you have kept as templates. |
 | **Name** | The name that you see in Studio. The file name is made from it. |
 | **New …** | Opens the window that makes a new one of this kind. There you give it a name and choose how it starts. |
 | **New** | Asks what you want to make and opens the window for it. |
 | **New resource** | Opens the window with all kinds of things that a pack can hold. Click one to make it. |
+| **Object grid** | Shows all objects of the pack as pictures. |
 | **Open …** | Opens the file in the editor. |
 | **Rename** | Gives the file this name and changes it in every file that uses it. |
 | **Save file** | Saves this one file to your computer. |
@@ -365,21 +368,24 @@ Explained on [Check and export](/iris/studio/45-check-export).
 | **Block compatibility (…)** | Opens the list of blocks that Studio does not know. They can come from another version or from a mod. |
 | **Block compatibility** | Blocks and block states that Studio does not know, because they are from another version or from a mod. |
 | **Build and review** | Builds the file and shows what Iris says about it. Nothing is saved yet. |
+| **Check again** | Asks Iris once more what the datapack will do differently. It appears when the check failed. |
 | **Choose replacement** | Picks a file that exists to use instead. |
-| **Compile .iris** | Packs the files that the dimension uses into one `.iris` file for a server. |
+| **Compile .iris** | Compiles the pack into one `.iris` file for a server. |
 | **Create missing resource** | Opens the window for a new file with the missing name filled in. |
 | **Design observations (…)** | Opens the notes about things that are allowed and may still surprise you. |
 | **Design observations** | Notes about things that are allowed and may still surprise you. |
+| **Details of …** | Opens what Iris says about this difference, file by file. The button shows how many files that are, and how many messages if there are more of them. |
 | **Export dimension** | Opens the page with all ways to save the pack. |
 | **Export pack folder** | Writes the pack as a folder on your computer. |
 | **Filter results** | Keeps the lines that contain this word. |
 | **Geography** | Opens the dimension in **Pack** with its settings for land, sea and regions. |
 | **Git handoff** | Opens the window that saves the pack as a Git repository in one file, with a single version in it. |
 | **Hide ignored** | Takes the hidden warnings out of the list again. |
+| **Hide object names** | Gives every object in the `.iris` file a random name. The project keeps its names. |
 | **History** | Opens the list of versions of the project. |
 | **Ignore warning** | Hides this warning until you close the project. |
 | **Include objects** | Puts trees, rocks and other objects into the datapack. |
-| **Iris report** | What Iris found: errors that stop it, warnings, and parts that it left out. |
+| **Iris report** | What Iris found: errors that stop it, warnings, and what a datapack does differently. |
 | **Issue** | The whole text of an issue that belongs to no file. |
 | **Manage ignored warnings** | Opens the list of issues. The warnings that you hid can be shown again there. |
 | **Minecraft datapack** | Turns the dimension into a datapack that works without Iris, as far as Minecraft can do the same. |
@@ -388,8 +394,10 @@ Explained on [Check and export](/iris/studio/45-check-export).
 | **Namespace** | The first part of the names in the datapack, such as `iris_export`. |
 | **New noise design** | Opens the window for a noise design, a noise that you put together from other noises. |
 | **New resource** | Opens the window that adds a file. |
+| **Open …** | Closes the panel and opens this file. |
 | **Project issues** | Opens the list of all errors, with a search field. A click on an error opens the file at the right place. The symbol appears when there are errors or warnings. |
 | **Region screenshot** | Opens a 3D picture of the present region, 512 by 512 blocks. **Save region PNG** below it saves the picture. |
+| **Remove unused files** | Leaves out files that the pack does not use. The project keeps them. |
 | **Repair** | Opens the window for a name that leads to no file. |
 | **Repair reference** | Shows the missing file and who asks for it, with the ways to correct it. |
 | **Replacement resource** | The files that can stand in for the missing one. |
@@ -400,14 +408,17 @@ Explained on [Check and export](/iris/studio/45-check-export).
 | **Save Git bundle** | Saves the file. The command in the window turns it into a folder. |
 | **Save report** | Saves the messages as a file. |
 | **Save ZIP** | Saves the whole pack as a ZIP. It works when the project has no errors. |
+| **Show … more** | Adds more files or messages to the list. |
 | **Show ignored (…)** | Adds the warnings that you have hidden to the list. |
 | **Show more messages** | Adds the next 24 messages. |
 | **Unlisted keys (…)** | Opens the list of files with names of settings that Iris does not know, often a typing mistake. |
 | **Unlisted keys** | Files with names of settings that Iris does not know, often a typing mistake. |
-| **Unused (…)** | Opens the list of files that nothing in the pack uses. |
 | **Unused** | Files that nothing in the pack uses. Click one to open it. |
+| **Unused (…)** | Opens the list of files that nothing in the pack uses. |
+| **Unused files** | Opens the list of what **Remove unused files** leaves out. The button shows how many files that are and how large they are. |
 | **Update all … matching references** | Corrects every place that names the missing file, instead of this one alone. |
 | **Validate with Iris** | Lets Iris check the pack in a temporary copy. |
+| **VSCode and Zed files** | Adds the project files of both editors to the ZIP, the folder or the Git bundle, so that they know the settings of the pack. |
 
 ## Create dimension {#create-dimension}
 
@@ -552,18 +563,18 @@ Explained on [Structures](/iris/studio/38-wizard-structures).
 |---|---|
 | **Add set** | Adds the shown set of models to your selection. |
 | **Browse landmarks** | Opens **Surface landmarks**, where you pick sets of ready-made models. |
-| **Build a jigsaw structure** | Places your model as a structure, spaced by the number below. While this is off, each chunk has a 3% chance to get the model. |
 | **Clear landmarks** | Takes every landmark set out of the world. |
 | **… container loot** | Fills containers that have no loot table of their own with the loot of the ready-made pack. |
 | **Generated buildings, ruins and dungeons** | Keeps the structures that the ready-made regions bring with them. |
-| **Import a fixed model** | Opens a `.iob` object from your disk and adds it to the world. |
+| **Import a fixed model** | Opens an `.iob`, `.schem` or `.nbt` file from your disk and adds it to the world as an object. |
 | **Model …** | Shows another model of the same set. |
 | **Night spawner with zombie drops** | Lets zombies that drop iron nuggets appear at night. |
-| **None** | Builds the world without a structure kit. |
+| **None** | Builds the world without a structure template. |
 | **Overworld** | Lists the landmarks of the Overworld pack. |
+| **Place as a structure** | Places your model as a structure, spaced by the number below. While this is off, each chunk has a 3% chance to get the model. |
 | **Remove model** | Takes your imported model out of the world. |
 | **Remove set** | Takes the shown set of models out of your selection. |
-| **Replace the fixed model** | Opens another `.iob` object from your disk in place of the imported one. |
+| **Replace the fixed model** | Opens another `.iob`, `.schem` or `.nbt` file from your disk in place of the imported object. |
 | **Retry placement preview** | Draws the map again after an error. |
 | **Review region** | Goes to the **Review** step and shows the region there that you picked on the map. |
 | **Spacing in chunks** | The distance between two structures in chunks, from 9 to 4096. |
@@ -801,7 +812,7 @@ Explained on [Objects](/iris/studio/54-objects).
 | **Fit region** | Moves the view back so that the whole region is visible. |
 | **Focus changed blocks** | Moves the view to a spot where the object changed the land. Studio first draws the land without the object, to compare. |
 | **Highest headroom** | The highest cave, in blocks from floor to ceiling, where the object can go. |
-| **Import object** | Opens the window that adds an object file (`.iob`) from your disk to the pack. |
+| **Import objects** | Asks for files with builds and opens the window that adds them to the pack. |
 | **Inspect block** | Opens the highlighted block in the block browser, with its states. |
 | **Lowest headroom** | The lowest cave, in blocks from floor to ceiling, where the object can go. |
 | **Object** | Shows the model alone. |
@@ -812,11 +823,73 @@ Explained on [Objects](/iris/studio/54-objects).
 | **Place object** | Asks for a biome or region, then opens the window where you try the object out there. |
 | **Placed** | Shows the land with the object. **Original** shows it without, and **Object** shows the model alone. |
 | **Render model** | Lets Iris itself build the model for the preview. Only in the desktop app or in a browser linked to it. |
-| **Replace object** | Puts another `.iob` file from your disk in the place of this one. The name and all links to it stay. |
+| **Replace object** | Puts another `.iob`, `.schem` or `.nbt` file from your disk in the place of this object. The name and all links to it stay. |
 | **Retry placement preview** | Builds the preview again after an error. |
 | **Spacing** | The least distance in blocks between two of these objects. 0 uses the density instead. |
 | **Waterlog supported blocks** | Fills blocks that can hold water, such as stairs and fences, where they stand in water. |
 | **Y offset** | How many blocks the object moves up, or down with a negative number. |
+
+## Object grid {#object-grid}
+
+Explained on [Objects](/iris/studio/54-objects).
+
+| On screen | What it does |
+|---|---|
+| **All** | In the list of folders it shows every object. While you select, it selects everything in the grid. |
+| **All folders** | Opens the list of folders. The button stands there in a narrow window, with the name of the open folder. |
+| **Back to Objects** | Goes from the object back to the grid. The button stands there in a narrow window. |
+| **Delete** | Asks before the selected objects are taken out of the pack, and lists the files that use them. |
+| **Delete objects** | Says how many links would lead nowhere, and deletes the objects or leaves them. |
+| **Deselect …** | Takes this object out of the selection. |
+| **Done** | Ends selecting. `Escape` does it too. |
+| **Edit in Pack** | Shows the same grid in **Pack**, where you can import, place and delete. The key `E` does it too. |
+| **Export** | Opens the window that saves the selected objects to your computer. |
+| **Import** | Asks for files with builds and opens the window that adds them to the pack. |
+| **Import objects** | Asks for files with builds and opens the window that adds them to the pack. |
+| **Larger pictures** | Shows fewer and larger pictures. |
+| **None** | Takes everything in the grid out of the selection. |
+| **Object folders** | The folders of the pack with the number of objects in each. Click one to see only its objects. |
+| **Object placement** | Sets how often and how the object appears in that biome or region, next to a preview of the land with it. |
+| **Place** | Adds the selected objects to a biome or a region. |
+| **Place …** | The biome or region that gets the selected objects. |
+| **Search objects** | Keeps the objects whose name contains this text. |
+| **Select** | Turns selecting on. A click on a picture then selects the object. |
+| **Select …** | Selects this object. |
+| **Show in Views** | Shows the same grid in **Views**, where nothing changes the pack. The key `V` does it too. |
+| **Smaller pictures** | Shows more objects at once. |
+
+## Import and export objects {#import-and-export-objects}
+
+Explained on [Objects](/iris/studio/54-objects).
+
+| On screen | What it does |
+|---|---|
+| **Add files** | Asks for more files for this list. |
+| **Choose folder** | The folder below `objects/` that the files go to. You can pick one or type a new one. |
+| **Import** | Waits until a file in the list can be imported. |
+| **Import …** | Adds the objects to the pack and shows them. |
+| **Keep air** | Keeps the air of a build in the object. Structures clear those places, so a room stays free of rock. Placements in biomes and regions leave them as they are. `.iob` files do not change. |
+| **Keep both** | Gives an object whose name is taken a number, such as `hut-2`. |
+| **Replace** | Puts the new object in the place of the one with the same name. All links to it stay. |
+| **Save file** | Saves the object to your computer. |
+| **Save ZIP with … objects** | Saves the objects to your computer in one ZIP, with their folders. |
+
+## Doors {#doors}
+
+Explained on [Doors](/iris/studio/54b-doors).
+
+| On screen | What it does |
+|---|---|
+| **Add door** | Waits for a click on a doorway or a wall of the model and puts a door there. **North**, **East**, **South** and **West** put it into the middle of that side. |
+| **Delete door** | Takes the door out of the list. The blocks of the object stay as they are. |
+| **Doors** | Shows or hides the doors on the picture of the object. |
+| **Height** | Blocks from the lowest to the highest one of the opening, from 1 to 32. |
+| **Kind** | A name that you choose. Only doors of the same kind join. Without one a door has the kind `door`. |
+| **Move** | Waits for a click on another doorway or wall and moves the door there. **North**, **East**, **South** and **West** move it to the middle of that side. |
+| **Width** | Blocks from one side of the opening to the other, from 1 to 32. |
+| **X** | The western end of the doorway, counted from the western edge of the object. |
+| **Y** | The lowest block of the doorway, counted from the bottom of the object. |
+| **Z** | The northern end of the doorway, counted from the northern edge of the object. |
 
 ## Recipe editor {#recipe-editor}
 
@@ -891,6 +964,8 @@ Explained on [Recipe editor](/iris/studio/55-object-designer).
 | **Toggle …** | Folds or unfolds the parts that grow on that one. |
 | **Unlock all** | Removes all locks, so that **Mutate** changes every number again. |
 | **Use seed** | Writes the preview seed into the recipe. |
+| **Used by …** | Picks one of these structures and opens it. |
+| **Used by (…)** | Opens the list of structures that use this recipe. |
 | **Variant …** | Shows that variant in the large preview. |
 | **Variants** | Shows how many variants there are, their seeds, and **Mutate** for random changes. |
 | **Vary seed** | Writes a random seed into the file, so that every variant comes out different. |
@@ -941,7 +1016,7 @@ Explained on [Blocks and mods](/iris/studio/57-blocks-mods).
 | **Match blocks** | The blocks that the rule replaces. |
 | **New block** | Opens the window that creates another block of the pack. |
 | **Objects** | Rules that swap objects of the pack for others, or the objects that a placement adds. |
-| **Open …** | Opens the block with the same name in **Minecraft blocks**, where its tool, drops and growth are set. |
+| **Open …** | Opens the pack block whose file has the same name as this block. |
 | **Open linked backup** | Opens the backup in the **Settings** tab. Shown when it is a link instead of a block. |
 | **Place object in …** | Adds an object to a biome or region without a change to its file. You pick the place first and then the object. |
 | **Placement settings ….…** | Opens all settings of this placement in the **Settings** tab. |
@@ -1398,100 +1473,40 @@ Settings of the pack that you can change here: [Adaptive sampling](/iris/studio/
 
 ## Structures {#structures}
 
-Explained on [Structures](/iris/studio/63-jigsaw).
+Explained on [Structures](/iris/studio/63-structures).
 
 | On screen | What it does |
 |---|---|
 | **Add placement** | Asks for a dimension, region or biome and lets the structure generate there. |
-| **Add theme** | Adds a theme with weight 1. Each assembly draws one theme, and pieces can be limited to certain themes. |
-| **Allow river crossings** | Lets the structure cover rivers, ponds and lakes. Otherwise Iris skips a place with more than 10% of such water. |
+| **Allow river crossings** | Lets the structure cover rivers, ponds and lakes. Otherwise its objects keep out of such water. |
 | **Allow submerged starts** | Lets the structure generate where its start is under water. Otherwise Iris skips such a place. |
-| **Assemble** | Builds the structure with the assembly seed. In the desktop app or in a browser linked to it, Iris does it. Otherwise Studio draws a sketch. |
-| **Assembly seed** | The number that decides which pieces the preview draws. It does not change the file. |
-| **Assembly timeline** | Goes to any step of the assembly. The picture shows what stands at that step. |
-| **Block replacements** | Opens the list of blocks that Iris swaps for others in every piece of this structure. |
-| **Cave clearance** | How many blocks of open height the cave needs at the anchor. Only for cave anchors. |
-| **Create structure** | Writes the structure with its pools, pieces and objects into the pack and opens it here. |
-| **Cutaway** | Cuts the model off at half its height, so that you can look inside. |
+| **Assemble** | Has Iris plan the structure once more. Only in the desktop app or in a browser linked to it. |
+| **Assembly seed** | The number that decides which of the possible versions the preview shows. It does not change the file. |
+| **Assembly timeline** | Goes to any step. The picture shows what stands at that step. |
+| **Block replacements** | Opens the list of blocks that Iris swaps for others in everything this structure places. |
+| **Cutaway** | Cuts the model off at half its height, so that you can look inside. A structure with rooms under the ground has a button for each level in its place. |
 | **Decay** | How worn the structure looks in the preview, from 0 to 100%. It does not change the file. |
-| **Edit pool …** | Opens the start pool in its own editor. |
-| **Failed branch** | What happens when no piece fits an open connector: the whole assembly fails, or only that branch ends. |
-| **Filter graph** | Lists only the pools and pieces with this text in their file name. |
 | **Final layout** | Goes to the last step, which shows the finished structure. |
 | **Loot** | Opens the loot settings of this structure. |
-| **Missing … …** | The pool or piece of this step, which the pack does not have. |
-| **Missing …** | A pool or piece that the structure names but the pack does not have. |
-| **Name** | The name of the structure. Its pools, pieces and objects get the same name. |
-| **New piece** | Opens the window that makes a piece. Add it to a pool before the structure can use it. |
-| **New pool** | Opens the window that makes a pool. A connector or another pool has to name it before the structure uses it. |
-| **Next** | Goes one step on in the assembly. |
-| **Next piece** | Jumps to the next step that places a piece. |
-| **Next rejection** | Jumps to the next step where a piece did not fit. The reason is below the picture. |
-| **Next seed** | Adds one to the assembly seed, which gives another layout of the same structure. |
+| **Missing …** | The object of this step, which the pack does not have. |
+| **Next** | Goes one object on. |
+| **Next seed** | Adds one to the assembly seed, which gives another version of the same structure. |
 | **Open …** | Opens that object of the layout in its own editor. |
 | **Place …** | Picks the dimension, region or biome where the structure generates. |
-| **Place below ground** | Also places the structure underground in the dimension of the pack. When it is off, add a placement under **Placement**. |
-| **Place on the surface** | Also places the structure on the ground of the dimension of the pack. When it is off, add a placement under **Placement**. |
-| **Planar workcells** | Opens the settings of the workcells, one for each shape of a planar piece. Only when **Mode** is `PLANAR_JIGSAW`. |
-| **Previous** | Goes one step back in the assembly. |
-| **Radius in chunks** | How far the structure may reach from its start piece, in chunks. |
+| **Previous** | Goes one object back. |
+| **Radius in chunks** | How far the structure may reach from its middle, in chunks. |
 | **Remove from …** | Stops the structure from generating through this placement. The structure itself stays in the pack. |
 | **Reset decay** | Shows the decay that the structure sets again. |
 | **Retry placement preview** | Draws the map again after an error. |
 | **Sample placements** | Asks Iris for the places where the structure starts. Only in the desktop app or in a browser linked to it. |
-| **Save structure image** | Saves the picture of the structure at the current step as a PNG on your disk. |
-| **Search attempts** | How many columns of the chunk Iris searches for a cave before it gives up. Only for cave anchors. |
+| **Save structure image** | Saves the footprint of the structure at the current step as a PNG on your disk. |
 | **Spacing in chunks** | The side of a grid cell. Each cell gets one try at most, so a larger number makes the structure rarer. |
-| **Start** | Goes to the first step of the assembly. |
-| **Start pool** | Builds the structure from jigsaw pieces that begin with a pool. This removes the layout from the structure. |
-| **Structure templates** | Opens a window that makes a complete structure from a template: a dungeon, tunnels or a settlement. |
-| **Theme …** | The name of that theme. Pieces refer to it under **Allowed themes**. |
+| **Start** | Goes to the first object. |
 | **Use sketch** | Goes back to the places that Studio works out on its own. |
-| **Vertical step** | How many blocks Iris moves between two checks in a column, so 1 checks every block. Only for cave anchors. |
 | **View in 3D** | Opens the region that you picked on the map in the **3D world** view. |
-| **Workcell label** | The name of the workcell in Jigsaw Studio, the editor of Iris inside the game. Without one it reads `Spatial`. |
 | **World seed** | The seed of the world that the map and all other previews show. |
 
-Settings of the pack that you can change here: [Anchor](/iris/studio/settings/structure-placement#structureplacement-anchor), [Cave biomes](/iris/studio/settings/structure-placement#structureplacement-caveBiomes), [Channel](/iris/studio/settings/jigsaw-pieces#jigsawconnector-channel), [Collidable](/iris/studio/settings/jigsaw-pieces#collidable), [Compatibility](/iris/studio/settings/structures#compatibility), [Density](/iris/studio/settings/structure-placement#structureplacement-density), [Direction](/iris/studio/settings/jigsaw-pieces#jigsawconnector-direction), [Display name](/iris/studio/settings/a-z#key-displayName), [Distribution](/iris/studio/settings/structure-placement#structureplacement-distribution), [Joint](/iris/studio/settings/jigsaw-pieces#jigsawconnector-joint), [Max height](/iris/studio/settings/structure-placement#structureplacement-maxHeight), [Maximum depth](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-maximumDepth), [Maximum placements](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-maximumPlacements), [Min height](/iris/studio/settings/structure-placement#structureplacement-minHeight), [Minimum depth](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-minimumDepth), [Minimum placements](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-minimumPlacements), [Mode](/iris/studio/settings/a-z#key-mode), [Placement ID](/iris/studio/settings/structure-placement#structureplacement-placementId), [Placement priority](/iris/studio/settings/jigsaw-pieces#jigsawconnector-placementPriority), [Pool](/iris/studio/settings/jigsaw-pieces#jigsawconnector-pool), [Require caps](/iris/studio/settings/structures#requireCaps), [Ring count](/iris/studio/settings/structure-placement#structureplacement-ringCount), [Ring distance](/iris/studio/settings/structure-placement#structureplacement-ringDistance), [Ring spread](/iris/studio/settings/structure-placement#structureplacement-ringSpread), [Rotatable](/iris/studio/settings/jigsaw-pieces#rotatable), [Salt](/iris/studio/settings/structure-placement#structureplacement-salt), [Selection priority](/iris/studio/settings/jigsaw-pieces#jigsawconnector-selectionPriority), [Separation](/iris/studio/settings/structure-placement#structureplacement-separation), [Start pool](/iris/studio/settings/a-z#key-startPool), [Terminal](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-terminal), [Terrain](/iris/studio/settings/a-z#key-terrain), [Top](/iris/studio/settings/jigsaw-pieces#jigsawconnector-top), [Underground](/iris/studio/settings/structure-placement#structureplacement-underground), [Weight](/iris/studio/settings/a-z#key-weight).
-
-## Building parts {#building-parts}
-
-Explained on [Structures](/iris/studio/63-jigsaw).
-
-| On screen | What it does |
-|---|---|
-| **Add connector** | Adds a connector in the middle of the first side that has none. Needs an object on the piece. |
-| **Add piece** | Picks a piece and adds it to the pool with weight 1 and chance 1. |
-| **Check matches** | Shows which pieces of the pool fit this connector, and why the others do not. |
-| **Choose theme** | Opens the themes of all structures and limits the piece to the one you pick. A piece can have several. |
-| **Create piece** | Opens the window for a new piece and adds it to the pool. |
-| **Duplicate member** | Adds a copy of the selected entry at the end of the pool. |
-| **Edit …** | Opens the piece of the selected entry. |
-| **Edit entry …** | Opens the entries of the pool in its settings. For an entry that this view cannot show. |
-| **Edit pool** | Opens the pool that this connector draws from. |
-| **Empty** | An entry without a piece, which ends the branch. |
-| **Empty end** | Adds an entry without a piece. When Iris draws it, the branch ends there. |
-| **End branch** | An entry without a piece, which ends the branch. Select it to change its weight and chance. |
-| **Fallback …** | The pool that Iris tries after the one above. Opens that pool. |
-| **Fixed object** | The `.iob` object that the piece is made of. |
-| **Import object** | Opens a window that adds an `.iob` file from your disk to the pack and uses it for this piece. |
-| **Missing …** | A pool that is named here but that the pack does not have. |
-| **Missing Fallback …** | The pool that Iris tries next, which the pack does not have. |
-| **Missing Pool …** | The pool that the connector draws from, which the pack does not have. |
-| **Missing piece** | An entry that names no piece yet. Select it to choose one. |
-| **Move on grid** | Moves the selected connector to the next place you click in the picture. Its height stays. |
-| **Piece settings** | Shows the settings of the piece, where you choose its object. |
-| **Pool …** | The pool that the connector draws from. Opens that pool. |
-| **Replay …** | Goes back to the structure that you opened last. |
-| **Save structure image** | Saves the picture of the piece as a PNG on your disk. |
-| **Snap to face** | Moves the connector to the middle of the side it points to and sets its top to match. |
-| **Structure templates** | Opens a window that makes a complete structure from a template: a dungeon, tunnels or a settlement. |
-| **Target** | The name that the connector of the other piece must have. |
-| **Theme** | Picks a theme in which the piece may appear. |
-| **Used by (…)** | Opens the list of pools, pieces and structures that use this file. |
-| **Used by …** | Picks a pool, piece or structure that uses this file and opens it. |
-
-Settings of the pack that you can change here: [Chance](/iris/studio/settings/jigsaw-pools#jigsawpieceentry-chance), [Fallback](/iris/studio/settings/jigsaw-pools#fallback), [Mandatory fallback](/iris/studio/settings/jigsaw-pools#mandatoryFallback), [Piece](/iris/studio/settings/jigsaw-pools#jigsawpieceentry-piece).
+Settings of the pack that you can change here: [Anchor](/iris/studio/settings/structure-placement#structureplacement-anchor), [Density](/iris/studio/settings/structure-placement#structureplacement-density), [Distribution](/iris/studio/settings/structure-placement#structureplacement-distribution), [Max height](/iris/studio/settings/structure-placement#structureplacement-maxHeight), [Min height](/iris/studio/settings/structure-placement#structureplacement-minHeight), [Placement ID](/iris/studio/settings/structure-placement#structureplacement-placementId), [Ring count](/iris/studio/settings/structure-placement#structureplacement-ringCount), [Ring distance](/iris/studio/settings/structure-placement#structureplacement-ringDistance), [Ring spread](/iris/studio/settings/structure-placement#structureplacement-ringSpread), [Salt](/iris/studio/settings/structure-placement#structureplacement-salt), [Separation](/iris/studio/settings/structure-placement#structureplacement-separation), [Terrain](/iris/studio/settings/a-z#key-terrain).
 
 ## Uses {#uses}
 
@@ -1572,6 +1587,20 @@ Explained on [Watch a server](/iris/studio/72-server-monitor).
 | **Pause** | Holds the pregeneration on the server. |
 | **Resume** | Lets a paused pregeneration go on. |
 | **Retry** | Asks the server for its state again. |
+
+## Linked folder {#linked-folder}
+
+Explained on [Linked folder](/iris/studio/73b-linked-folder).
+
+| On screen | What it does |
+|---|---|
+| **Choose folder** | Asks for the folder that this project saves into. It can be empty or already hold this pack. |
+| **Import …, keep …** | Takes the selected files from the folder and writes the others from Studio. |
+| **Import selected (…)** | Takes the files from the folder into the project. |
+| **Keep Studio versions** | Writes the files as they are in Studio over those in the folder. |
+| **Refresh** | Reads the folder again at once. |
+| **Unlink** | Ends the link. The files in the folder and the project in Studio both stay. |
+| **VSCode and Zed files** | Writes the project files of both editors into the folder, so that they know the settings of the pack. |
 
 ## Agent access {#agent-access}
 

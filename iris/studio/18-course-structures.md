@@ -2,12 +2,12 @@
 title: "Course 8: Buildings and Structures"
 description: "Bring in a building of your own, put it at an exact spot and spread stone circles and dungeons over the land"
 published: true
-date: 2026-12-24T23:45:00.000Z
-tags: "iris, iris-studio, course, structures, objects, jigsaw"
+date: 2026-12-25T00:00:00.000Z
+tags: "iris, iris-studio, course, structures, objects, dungeon"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
-Something to find makes people explore. In this lesson Pine Coast gets a wooden lookout in the highlands, one more lookout at a spot you choose, stone circles in the meadow and small dungeons in the rock.
+Something to find makes people explore. In this lesson Pine Coast gets a wooden lookout in the highlands, one more lookout at a spot you choose, stone circles in the meadow and crypts in the rock.
 
 ![Finished land: a circle of standing stones in a meadow with patches of flowers, near the beach](https://media.volmitsoftware.com/iris-assets/studio/course2/structures-done.webp)
 
@@ -26,21 +26,20 @@ Something to find makes people explore. In this lesson Pine Coast gets a wooden 
 
 ## Bring in a building of your own
 
-Studio reads builds in Iris' own format, `.iob`. You can make one from anything you have built in Minecraft: select it with the Iris wand and save it, as [Objects](/iris/19-objects#capture-and-save-an-object) shows. A `.schem` file from another building tool becomes an `.iob` on a server with the command [`/iris object convert`](/iris/19-objects). Studio itself does not open `.schem`, `.litematic` or `.nbt` files.
+Studio takes `.schem` files, `.nbt` files of a structure block, and Iris' own format `.iob`. To make one, build something in Minecraft, select it with WorldEdit and save it with `//copy` and `//schem save lookout`. The Iris wand saves `.iob` files, as [Objects](/iris/19-objects#capture-and-save-an-object) shows.
 
 No build at hand? Take the lookout from this lesson. Choose **Overview**, **My templates**, **Browse Iris templates**, **Objects**, type `tower` and click **Tower**. Type `Lookout` in **Name** and click **Add to project**. Then go on with [the next section](#spread-the-lookout-over-the-highlands).
 
 <div class="studio-demo">
 <p><strong>Import an object</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/lookout-import-editor.webm" aria-label="Creating an object in Pack, naming it Lookout, choosing the file and turning the tower" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/lookout-import-editor.webm" aria-label="Choosing the file of a lookout tower, importing it and turning the tower" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Pack**, then **New**, the plus beside **Search pack**, and then **Object**.
-2. Type `Lookout` in **Name**.
-3. Click **Import object** and choose the file on your computer. The tower opens on its tab **Design**, with its size and a list of its blocks.
-4. Hold the right mouse button on the picture and drag to look at every side.
+1. Click **Pack**, then **New**, the plus beside **Search pack**, and then **Object**. Choose the file on your computer, here `lookout.schem`.
+2. The panel **Import objects** shows the size of the build. Click **Import 1 object**. The tower opens on its tab **Design** and has the name of the file, **Lookout**.
+3. Hold the right mouse button on the picture and drag to look at every side.
 
-The file is in your pack now, but no part of the world uses it yet.
+The object is in your pack now, but no part of the world uses it yet. [Objects](/iris/studio/54-objects#import-your-own-object) explains the panel, and how to import many files at once.
 
 ## Spread the lookout over the highlands
 
@@ -143,7 +142,7 @@ Use the map to judge how many there are and how far apart they lie. The meadows 
 | 2 | **Add placement** | Uses the same structure in one more biome, region or the whole dimension | | |
 | 3 | **Spacing in chunks** | Iris divides the world into squares of this size and tries one spot in each | `32`, which is 512 blocks | Smaller gives more structures. Half the number gives about four times as many. When the spacing is larger than the biome, there may be none |
 | 4 | **Separation** | The smallest distance between two of them, in chunks. It has to be smaller than the spacing | `8` | Close to the spacing gives an even grid. `0` lets two of them stand side by side |
-| 5 | **Anchor** | `SURFACE` stands on the ground, `HEIGHT_BAND` somewhere between **Min height** and **Max height**, the cave choices inside caves | `SURFACE` | |
+| 5 | **Anchor** | `SURFACE` starts on the ground, `HEIGHT_BAND` below it, somewhere between **Min height** and **Max height** | `SURFACE` | |
 | 6 | **Remove from Meadow** | Takes the structure out of this biome. Its files stay in the pack | | |
 
 | Spacing `32` | Spacing `12` |
@@ -160,24 +159,27 @@ Minecraft adds structures of its own: mineshafts and trial chambers in the rock,
 
 ## A dungeon under the ground
 
-You can also start a structure that you want to change yourself.
+You can also start a structure of your own from a template. The crypt has stairs that lead down to a few rooms, with chests and a skeleton spawner in the last one.
 
 <div class="studio-demo">
-<p><strong>Rooms that fit together</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/dungeon-editor.webm" aria-label="Creating the Basic dungeon from the structure templates and trying another assembly seed" autoplay muted loop playsinline controls preload="metadata"></video>
+<p><strong>A crypt from a template</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/dungeon-editor.webm" aria-label="Creating a crypt from the template, looking at its rooms and placing it in the whole dimension" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Structures → Northern henge** and click **Design**. Click the tab **Structure** at the top right, then **Structure templates** above the picture. Choose **Basic dungeon**.
-2. Leave `Dungeon` in **Name** and **Place below ground** switched on. Click **Create structure**.
-3. Click **Textured model** to see the blocks, then **Cutaway**. The upper half goes away, and you look into the rooms.
-4. Click **Next seed** (the +). Iris puts the rooms together in another way. The roof is back, so click **Cutaway** again to look inside.
+1. Click **Pack**. If a list of structures is open there, click **Back to Pack** at its top. Click **New**, the plus beside **Search pack**, and then **Dungeon**.
+2. Type `Old crypt` in **Name**. Click **Start with**, choose **Crypt** and click **Create**.
+3. The crypt opens on its tab **Design**. The two pictures show its kinds of rooms, a rectangle and a cross. **Count** on the right says how many rooms each crypt gets, here 6 to 8.
+4. Click the tab **Placement** and then **Add placement**. Choose **Pine Coast**, the dimension. The crypt can now be anywhere on the land.
+5. Type `24` in **Spacing in chunks** and press Enter. The line below the map counts the new dots.
 
-The dungeon belongs to the whole dimension and lies between the heights in **Min height** and **Max height** on its **Placement** tab. This kind of structure is called a **jigsaw**: every room has doors, and only doors that match are joined. [Structures](/iris/studio/63-jigsaw) shows how to add your own rooms.
+**Anchor** stays on `SURFACE`: the way in stands on the ground, and Iris digs the rooms below it. They keep away from the caves of lesson 6.
+
+The browser shows the rooms one by one. In the [desktop app](/iris/studio/73-desktop-app) you see the whole crypt under **Views → Structures**, with the ground cut open above its rooms. [Look into a dungeon](/iris/studio/63-structures#look-into-a-dungeon) shows it, and [Dungeons](/iris/studio/63b-generated-structures#dungeons) explains the settings, such as more floors or a room you built yourself.
 
 ## Check your work
 
 - Search for **Lookout** in **Pack** and open it. Its tab **Uses** names **Highlands** under **Used by**.
-- **Pack → Structures** lists **Northern henge** and **Dungeon**. Both have dots on the map under **Design → Placement**.
+- **Pack → Structures** lists **Northern henge**, and **Pack → Dungeons** lists **Old crypt**. Both have dots on the map under **Design → Placement**.
 - There is no **Project issues** sign at the top right.
 
 Save a ZIP and rename it to `pine-coast-8.zip`.

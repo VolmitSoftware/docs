@@ -2,7 +2,7 @@
 title: "Iris Studio: Open Studio"
 description: "Use Iris Studio in the browser or install the app for macOS, Windows or Linux, and move projects between computers"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, install, desktop"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -100,6 +100,7 @@ The start page shows your version at the bottom left. Use the Iris version with 
 | Map and 3D land | The land where Iris puts it, with sketched rivers, trees and caves | The finished land, made by Iris |
 | Templates, history, undo | Yes | Yes |
 | Save and open ZIP files | Yes | Yes |
+| Open a pack folder | As a copy | As a [linked folder](/iris/studio/73b-linked-folder) that stays the same as the project |
 | Save the pack as a folder | No | **Export pack folder** |
 | Compile the pack into one `.iris` file | No | **Compile .iris** |
 | Save as a Minecraft datapack | No | **Minecraft datapack** |
@@ -134,4 +135,4 @@ Studio does not send your projects anywhere. You carry them over as a ZIP. This 
 
 The two copies do not know about each other. A change on one computer does not reach the other until you carry a ZIP over again. The [history](/iris/studio/43-search-history) of a project stays on the first computer and is not in the ZIP.
 
-A pack that was not made in Studio opens in the same way. **Open ZIP** takes any Iris pack as a ZIP or as a compiled `.iris` file, and **Open folder** takes the folder of a pack.
+A pack that was not made in Studio opens in the same way. **Open ZIP** takes any Iris pack as a ZIP or as a compiled `.iris` file, and **Open folder** takes the folder of a pack. The app keeps that folder [linked](/iris/studio/73b-linked-folder) to the project, the browser copies it.

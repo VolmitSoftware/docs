@@ -1,15 +1,15 @@
 ---
 title: "Generated Structures"
-description: "Write villages, walled towns, forts, crypts, stone circles and other sites as rules instead of a set of connected pieces"
+description: "Write villages, walled towns, forts, crypts and stone circles as rules, or join rooms you built by hand door to door"
 published: true
-date: 2026-12-24T20:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-12-23T06:00:00.000Z
 ---
 A structure with a `layout` is planned by Iris. You say which buildings or objects it has, how many, and how they are arranged. Iris picks the ground, lays the roads and walls, levels the plots and places everything, a little differently each time.
 
-There are four kinds of layout:
+There are five kinds of layout:
 
 | Layout | What it makes |
 |--------|---------------|
@@ -17,8 +17,9 @@ There are four kinds of layout:
 | [`town`](#towns) | Buildings along roads around a square, with fields and gardens |
 | [`compound`](#compounds) | Buildings inside a wall with towers and a gate: castles, forts, monasteries |
 | [`dungeon`](#dungeons) | Rooms and corridors under the ground: crypts, dungeons, mines |
+| [`assembly`](#assemblies) | Your own halls, stairs and rooms joined door to door, on the surface, under the ground or both |
 
-A structure file sets either `layout` or `startPool`. Use a start pool for structures whose parts connect at fixed doorways, see [21 - Jigsaw Structures](/iris/21-jigsaw-structures).
+Every structure file sets `layout` with one of these in it.
 
 Iris Studio has a form for every setting on this page and a template for each kind. [Generated structures in Studio](/iris/studio/63b-generated-structures) shows the steps.
 
@@ -86,21 +87,21 @@ Look for one in new chunks with `/iris goto structure examples/stone-circle`. To
 
 ## Placing a layout
 
-Layouts use the same placements as other Iris structures, described under [Natural placement](/iris/21b-jigsaw-resources#natural-placement). A few things are different:
+Layouts use the same placements as other Iris structures, described under [Natural placement](/iris/18-structures-overview#natural-placement). A few things are different:
 
 - The layout must fit within `maxSizeChunks` of its start in every direction, 8 chunks unless you set it. Give a large town room, and keep the number small for small sites.
 - `spacing` counts chunks from start to start. Leave it well above twice the `maxSizeChunks`.
 - A layout looks for level, dry ground near its start and moves there. If it finds none, it isn't placed at that spot, so use a smaller `spacing` in mountains.
 - Set `allowWater` to `true` to let a layout reach into water, and `underwater` to `true` to let it start there.
 - The biome's plants grow in the yards and up to 10 blocks around a layout, except those that hurt: fire, cacti, sweet berries, wither roses, magma blocks and campfires.
-- When two layouts want the same ground, the one with the larger `maxSizeChunks` stands. Native structures keep their ground, except those that lie at least 8 blocks below it.
+- When two layouts want the same ground, the one with the larger `maxSizeChunks` stands. Native structures keep their ground, except those that lie at least 8 blocks below it. The land a native structure levels around itself stops at the layout.
 - To keep towns, castles and other large structures from standing side by side, give them all an `apart`. The smaller number of the two counts, and the one with the larger `maxSizeChunks` stands. This also works across placements with different spacing.
 
 Trees and scattered objects in the way of a layout are removed whole, even where their crowns reach past it. `/iris structure place` does the same with the trees, boulders and giant mushrooms Iris generated, and takes cacti and bamboo out whole. A tree you planted only loses the blocks the layout needs.
 
 ## Settings for every layout
 
-These go in `layout`, next to `site`, `town`, `compound` or `dungeon`.
+These go in `layout`, next to `site`, `town`, `compound`, `dungeon` or `assembly`.
 
 | Field | Default | What it does |
 |-------|---------|--------------|
@@ -108,7 +109,7 @@ These go in `layout`, next to `site`, `town`, `compound` or `dungeon`.
 | `decay` | each object's own | How ruined it is, from 0 to 1. `[0, 0.7]` gives every structure its own. Roads, fences, walls and corridors fall apart along with the buildings |
 | `apart` | `0` | How many blocks the middle of this structure keeps from the middle of any other one that sets `apart`, up to 512 |
 
-`loot` and `edit` on the structure apply to all its objects, as for a [jigsaw structure](/iris/21b-jigsaw-resources#structure-structureskeyjson).
+`loot` and `edit` on the structure apply to all its objects, as described under [Iris structures](/iris/18-structures-overview#iris-structures).
 
 Lists such as `buildings`, `objects` and `center` hold entries of this form:
 
@@ -116,11 +117,11 @@ Lists such as `buildings`, `objects` and `center` hold entries of this form:
 |-------|---------|--------------|
 | `place` | required | The recipes and saved objects to choose from. Their front faces south |
 | `weight` | `1` | How often this entry is chosen compared to the others |
-| `min`, `max` | `0`, no limit | How many the structure has at least, if they fit, and at most |
-| `zone` | `[0, 1]` | Where it may stand, from the middle (0) to the edge (1). `[0, 0.3]` keeps shops near the square. In a dungeon it runs from the entrance (0) to the end room (1) |
-| `sink` | `0` | How many of its lowest layers go into the ground. Saved houses with their floor in the lowest layer need 1 |
+| `min`, `max` | `0`, no limit | How many the structure has at least, if they fit, and at most. An assembly isn't placed without its `min` |
+| `zone` | `[0, 1]` | Where it may stand, from the middle (0) to the edge (1). `[0, 0.3]` keeps shops near the square. In a dungeon it runs from the entrance (0) to the end room (1), in an assembly from the start (0) to the last piece (1) |
+| `sink` | `0` | How many of its lowest layers go into the ground, up to 16. Saved houses with their floor in the lowest layer need 1 |
 
-A recipe with the params `width` and `depth` is built to the size of its plot, see [Fit a plot](/iris/17c-procedural-buildings#fit-a-plot). A path to a building leads to its door.
+A recipe with the params `width` and `depth` is built to the size of its plot, see [Fit a plot](/iris/17c-procedural-buildings#fit-a-plot). A path to a recipe leads to its door, and a path to a saved object to the middle of its front or to the door you [list](#object-doors) there.
 
 Surfaces such as `path`, `floor` and `blocks` are [palettes](/iris/16-surfaces-decorators-deposits#material-palette).
 
@@ -497,12 +498,15 @@ Place it on the surface like the stone circle. It needs dry, fairly level ground
 | `cover` | `4` | Blocks of rock left over every room and corridor |
 | `spacing` | `[8, 14]` | Length of the corridors. They get longer where a room is in the way |
 | `branches` | `0.4` | The share of the rooms on side branches instead of the way to the end room |
+| `branchesDown` | `0` | The share of the side branches that lead down to the level below. On the lowest level they stay |
 | `loops` | `0.25` | Extra corridors per room between rooms that are already connected. 0 leaves one way to every room |
 | `entrance` | stairs | The way in |
 | `corridors` | paved vaults | The kinds of corridors. Every corridor is one of them |
+| `passages` | none | Your own corridors and stairs, see [below](#your-own-rooms-and-passages) |
 | `chambers` | plain rooms | The kinds of rooms Iris builds |
-| `rooms` | none | Your own rooms among them. Their front is where they are entered |
+| `rooms` | none | Your own rooms among them, see [below](#your-own-rooms-and-passages) |
 | `end` | none | Your own end rooms to choose from |
+| `caps` | none | Your own objects with a door that close doors nothing goes on from |
 | `endChamber` | a pillared hall | The end room Iris builds when `end` is empty. It has the fields of `chambers` and a platform at its far end |
 | `contents` | none | What the rooms and corridors hold |
 | `lights` | `0.5` | The share of the lamps that are lit |
@@ -548,7 +552,7 @@ A dungeon with `NONE` can't be seen from the surface. Set the height of its firs
 | `chambers` | Default | What it does |
 |------------|---------|--------------|
 | `shape` | `RECTANGLE` | The floor plan, see below |
-| `weight`, `min`, `max` | `1`, `0`, no limit | How often it is chosen, and how many there are at least and at most |
+| `weight`, `min`, `max` | `1`, `0`, no limit | How often it is chosen, and how many there are at least, if they fit, and at most |
 | `zone` | `[0, 1]` | Where it may be, from the entrance (0) to the end room (1) |
 | `width`, `length`, `height` | `[7, 11]`, `[7, 13]`, `[4, 6]` | Size in blocks, up to 48 wide and long and 24 high. `length` runs from the way in to the far wall |
 | `ceiling` | what suits the room | `FLAT`, `VAULT`, `DOME`, `BEAMS` (timber across) or `ROCK` (uneven). `VAULT` and `DOME` want a height of 7 or more |
@@ -569,8 +573,6 @@ A dungeon with `NONE` can't be seen from the surface. Set the height of its firs
 | `RING` | A walk around a massive core. Make it 13 blocks wide or more |
 | `CAVERN` | A cave with uneven walls, ground and ceiling, lined with the blocks of the theme |
 | `LABYRINTH` | A maze with one way through and many dead ends. It needs 15 blocks, and from 25 it gets a clearing in the middle. It has no `dais` |
-
-Rooms of your own, in `rooms` and `end`, can have a pit. What the recipe clears below the floor stays open if the recipe also has a block at the bottom of it.
 
 This burrow has round tunnels between caves with roots under the ceiling. Save it as `structures/examples/burrow.json`.
 
@@ -684,6 +686,52 @@ These `chambers` are a flooded hall, a library with a gallery, and one hidden ro
 }
 ```
 
+### Your own rooms and passages
+
+![A dungeon on two levels with bends, stairs and an eight-sided end room, from above and from the side](/iris-assets/procedural/dungeon-passages.png)
+
+`rooms` and `end` take recipes and saved objects. Their front is the way in, and a corridor breaks through the middle of a wall. They can have a pit: what the recipe clears below the floor stays open if the recipe also has a block at the bottom of it.
+
+A saved room with [object doors](#object-doors) is entered through any of its doors, even several in one wall or on an upper floor. The rest of its walls stays closed, and its `sink` isn't used.
+
+`passages` are saved corridors, bends and stairs. Each needs two or more doors. Iris joins up to 12 of them in a row to get from one room to the next. The rooms it builds, and rooms without a door list, take any passage in the middle of a wall. With stairs among the passages, which are pieces whose doors lie at different heights, the levels lie as far apart as the stairs lead down.
+
+Iris still digs a corridor for the way in, for `loops` and wherever no passages fit. With passages, `spacing` is the shortest way between two rooms.
+
+`caps` close the doors of rooms and passages nothing goes on from. Without a cap that fits, Iris fills such a door with blocks of the object. If the `entrance` has the `way` `NONE` and a `caveReach`, the free doors of the first room are kept for a cave.
+
+This dungeon uses the pieces of the [sunken vaults](#sunken-vaults) between rooms Iris builds. Save it as `structures/halls.json`.
+
+```json
+{
+  "maxSizeChunks": 7,
+  "layout": {
+    "dungeon": {
+      "count": [10, 12],
+      "levels": 2,
+      "branches": 0.5,
+      "branchesDown": 0.5,
+      "loops": 0,
+      "chambers": [
+        {"shape": "HALL"},
+        {"shape": "OCTAGON"}
+      ],
+      "passages": [
+        {"place": ["keep/passage"], "weight": 3},
+        {"place": ["keep/bend"], "weight": 2},
+        {"place": ["keep/stairs"]}
+      ],
+      "end": [
+        {"place": ["keep/vault"]}
+      ],
+      "caps": [
+        {"place": ["keep/wall"]}
+      ]
+    }
+  }
+}
+```
+
 ### Contents and materials
 
 | `contents` | Default | What it does |
@@ -713,8 +761,263 @@ The theme can set these roles:
 | `rock` | Walls and bottom of a chasm | the rock around it |
 | `boards`, `fence` | Bridges and galleries, and their railings | `door`, `frame` |
 
+## Object doors
+
+A saved object can list its doorways. Dungeons and assemblies join objects at these doors, and the path to a building leads to the one in its front.
+
+The list has the key of the object: `doors/keep/hall.json` belongs to `objects/keep/hall.iob`. That hall is 13 blocks wide, 10 high and 13 deep, with a doorway in the front and one in the back:
+
+```json
+{
+  "doors": [
+    {"side": "SOUTH", "position": {"x": 5, "y": 1, "z": 12}, "width": 3, "height": 3},
+    {"side": "NORTH", "position": {"x": 5, "y": 1, "z": 0}, "width": 3, "height": 3}
+  ]
+}
+```
+
+| Field | Default | What it does |
+|-------|---------|--------------|
+| `side` | required | The side it leads out of. `SOUTH` is the front and `NORTH` the back. Seen from the front, `EAST` is on the right and `WEST` on the left |
+| `position` | required | The lowest block of the doorway at its western end, or at its northern end on the `EAST` and `WEST` sides |
+| `width`, `height` | `1`, `2` | Size of the opening in blocks, from 1 to 32 |
+| `kind` | `door` | A name you choose. Only doors of the same kind join |
+
+Positions count from the lowest north-western corner of the object, which is 0, 0, 0. x runs east, y up and z south. For a build that stands in the world, subtract the lowest x, y and z of your selection from the coordinates of the block. Build with the front to the south, and Iris turns the object as needed.
+
+Correct the positions when you save the object at another size or run `/iris object shrink` on it, because the corner moves.
+
+### How doors join
+
+- Two doors join when their `kind`, `width` and `height` are the same. With a kind such as `sewer`, the doors of a sewer stay apart from those of the halls.
+- Iris turns the second object in quarter turns until the two doors face each other. It then sets the objects wall to wall with the doorways in line and at the same height. A piece with doors at different heights leads up or down.
+- Matching doors that end up against each other join as well, so ways can close into a ring.
+- You can save a doorway open or walled up. Where two objects join, Iris takes the full blocks out of the opening. Doors, gates and bars stay.
+- A door nothing goes on from is closed. One of the `caps` goes there if it fits. Otherwise Iris fills the opening with the full block found most often around it.
+- In a dungeon or an assembly, a side without a listed door stays closed.
+
+In towns, compounds and sites, the path to a saved building leads to the `SOUTH` door nearest the ground. If the front has several at that height, it takes the one nearest the middle.
+
+## Assemblies
+
+An assembly starts with one saved object and joins others to its doors, then to theirs. Build a few halls, corners, stairs and rooms by hand and [list their doors](#object-doors), and Iris puts every site together differently. Only saved objects can have doors, so an assembly takes no recipes.
+
+The three examples below are templates in [Iris Studio](/iris/studio/63b-generated-structures), with all their objects and doors.
+
+| Field | Default | What it does |
+|-------|---------|--------------|
+| `start` | required | The first piece is one of these |
+| `pieces` | none | The pieces that go on from the doors |
+| `caps` | none | Pieces with a door, such as a bricked-up arch, that close the doors nothing goes on from. `weight`, `max` and `zone` apply to them, `min` doesn't |
+| `count` | `[6, 10]` | How many pieces, up to 64, with the start and without the caps |
+| `buried` | `false` | Puts the pieces under the ground. Those with a `sink` still stand on the surface |
+| `depth` | `[14, 18]` | Blocks from the ground down to the floor of a buried start, from 4 to 64. It lies deeper where `cover` asks for more |
+| `cover` | `3` | Blocks of ground left over every buried piece, from 1 to 32 |
+| `dig` | `false` | `true` digs out everything a piece leaves free in its box. `false` digs what its walls enclose, what its used doors lead into and the air saved in the object. Of a cap, only the doorway is opened |
+
+The entries have the [fields of every layout](#settings-for-every-layout), and two of them work differently here:
+
+- `min` is binding. A site without room for the `min` of every entry isn't placed. In a dungeon, `min` only makes Iris try an entry first.
+- `zone` follows the order in which the pieces are joined. `[0.7, 1]` makes a piece one of the last.
+
+The blocks of the objects stay as saved, so themes and `decay` don't change them. Of the theme, an assembly only uses the role `wall`, stone bricks when it is missing, to close off caves and to fill doors if the object has no full block for them. The `loot` and `edit` of the structure apply.
+
+All pieces must lie within `maxSizeChunks` of the start. `/iris structure info` puts one together on level ground and reports its parts and size.
+
+### Sunken vaults
+
+![The vaults from above without ceilings: halls, bends and a cell around three crossings, and the treasure room at the foot of the stairs one level below](/iris-assets/procedural/assembly-buried.png)
+
+These vaults lie completely under the ground. All doorways are 3 blocks wide and 3 high and have no `kind` of their own. The first number of each door is x, then y and z.
+
+| Object | Size (x, y, z) | Doors |
+|--------|----------------|-------|
+| `keep/cross`, a crossing | 13, 11, 13 | `SOUTH` 5, 1, 12; `NORTH` 5, 1, 0; `EAST` 12, 1, 5; `WEST` 0, 1, 5 |
+| `keep/hall` | 13, 10, 13 | `SOUTH` 5, 1, 12; `NORTH` 5, 1, 0 |
+| `keep/bend` | 11, 8, 11 | `SOUTH` 3, 1, 10; `EAST` 10, 1, 3 |
+| `keep/stairs`, 7 blocks down | 7, 12, 15 | `SOUTH` 2, 8, 14; `NORTH` 2, 1, 0 |
+| `keep/passage` | 7, 5, 9 | `SOUTH` 2, 1, 8; `NORTH` 2, 1, 0 |
+| `keep/cell` | 9, 7, 9 | `EAST` 8, 1, 3 |
+| `keep/vault`, the treasure room | 15, 11, 15 | `SOUTH` 6, 1, 14 |
+| `keep/wall`, the cap | 5, 5, 3 | `SOUTH` 1, 1, 2 |
+
+The file of the crossing, `doors/keep/cross.json`:
+
+```json
+{
+  "doors": [
+    {"side": "SOUTH", "position": {"x": 5, "y": 1, "z": 12}, "width": 3, "height": 3},
+    {"side": "NORTH", "position": {"x": 5, "y": 1, "z": 0}, "width": 3, "height": 3},
+    {"side": "EAST", "position": {"x": 12, "y": 1, "z": 5}, "width": 3, "height": 3},
+    {"side": "WEST", "position": {"x": 0, "y": 1, "z": 5}, "width": 3, "height": 3}
+  ]
+}
+```
+
+The structure, `structures/vaults.json`:
+
+```json
+{
+  "maxSizeChunks": 5,
+  "layout": {
+    "assembly": {
+      "count": [9, 13],
+      "buried": true,
+      "depth": [14, 20],
+      "start": [
+        {"place": ["keep/cross"]}
+      ],
+      "pieces": [
+        {"place": ["keep/hall", "keep/bend"], "weight": 3},
+        {"place": ["keep/cross"], "weight": 2},
+        {"place": ["keep/stairs"], "max": 2},
+        {"place": ["keep/cell"], "max": 3},
+        {"place": ["keep/vault"], "min": 1, "max": 1, "zone": [0.7, 1]}
+      ],
+      "caps": [
+        {"place": ["keep/wall"]}
+      ]
+    }
+  }
+}
+```
+
+Every site has one treasure room, far from the start. Nothing leads down to the vaults from the surface, and caves that touch them are walled off. To give players a way in, start with a building as in the [keep](#keep-over-crypts).
+
+To choose the height yourself, set `"anchor": "HEIGHT_BAND"` with `minHeight` and `maxHeight` on the placement. `depth` then has no effect.
+
+### Cloister
+
+![Two cloisters with red roofs: covered walks, corners and cells around a gatehouse, each with a chapel under a green spire](/iris-assets/procedural/assembly-surface.png)
+
+This monastery stands on the surface. Its floors are in the lowest layer of the objects, so every entry has a `sink` of 1 and the doors at y 1 lie level with the ground.
+
+| Object | Size (x, y, z) | Doors |
+|--------|----------------|-------|
+| `cloister/gate` | 15, 33, 15 | front door `SOUTH` 7, 1, 11; `NORTH` 6, 1, 0; `EAST` 14, 1, 6; `WEST` 0, 1, 6 |
+| `cloister/walk` | 9, 13, 9 | `SOUTH` 3, 1, 8; `NORTH` 3, 1, 0 |
+| `cloister/corner` | 9, 20, 9 | `SOUTH` 3, 1, 8; `EAST` 8, 1, 3 |
+| `cloister/cell` | 11, 24, 12 | `SOUTH` 3, 1, 11 |
+| `cloister/chapel` | 21, 38, 23 | `SOUTH` 6, 1, 22 |
+| `cloister/end`, the cap | 9, 13, 4 | `SOUTH` 3, 1, 3 |
+
+The doorways are 3 by 3 and of the kind `walk`. The front door has its own size and kind, so nothing is ever built against it. `doors/cloister/gate.json`:
+
+```json
+{
+  "doors": [
+    {"side": "SOUTH", "position": {"x": 7, "y": 1, "z": 11}, "width": 1, "height": 2, "kind": "front"},
+    {"side": "NORTH", "position": {"x": 6, "y": 1, "z": 0}, "width": 3, "height": 3, "kind": "walk"},
+    {"side": "EAST", "position": {"x": 14, "y": 1, "z": 6}, "width": 3, "height": 3, "kind": "walk"},
+    {"side": "WEST", "position": {"x": 0, "y": 1, "z": 6}, "width": 3, "height": 3, "kind": "walk"}
+  ]
+}
+```
+
+The structure, `structures/cloister.json`:
+
+```json
+{
+  "maxSizeChunks": 5,
+  "layout": {
+    "assembly": {
+      "count": [8, 12],
+      "start": [
+        {"place": ["cloister/gate"], "sink": 1}
+      ],
+      "pieces": [
+        {"place": ["cloister/walk"], "weight": 5, "sink": 1},
+        {"place": ["cloister/corner"], "weight": 2, "sink": 1},
+        {"place": ["cloister/cell"], "weight": 2, "max": 3, "sink": 1},
+        {"place": ["cloister/chapel"], "min": 1, "max": 1, "zone": [0.3, 1], "sink": 1}
+      ],
+      "caps": [
+        {"place": ["cloister/end"], "sink": 1}
+      ]
+    }
+  }
+}
+```
+
+The way in is a `SOUTH` door of the start at ground level. It stays open, and the 4 blocks in front of it stay free.
+
+An assembly on the surface is rigid. The doors set the height of every piece, so the building can't follow the land as a town does. The ground under a piece may lie up to 5 blocks higher or lower. Iris levels it there and slopes it off over 8 blocks around the pieces. On steep land fewer sites are placed for this reason. A lower `count`, smaller pieces and steps with doors at different heights help.
+
+### Keep over crypts
+
+![A crooked house on the surface with crypts below it: the cellar level and the treasure room from above, and the whole site from the side](/iris-assets/procedural/assembly-half-buried.png)
+
+A house or a tower has a cellar that leads to crypts. The crypts use the pieces of the [sunken vaults](#sunken-vaults). `keep/house` is 15 blocks wide, 37 high and 15 deep, and `keep/tower` is 2 blocks higher. The lowest 8 layers of both are the cellar, and their doors are the same. `doors/keep/house.json`:
+
+```json
+{
+  "doors": [
+    {"side": "SOUTH", "position": {"x": 7, "y": 8, "z": 11}, "width": 1, "height": 2, "kind": "front"},
+    {"side": "NORTH", "position": {"x": 6, "y": 1, "z": 0}, "width": 3, "height": 3},
+    {"side": "EAST", "position": {"x": 14, "y": 1, "z": 6}, "width": 3, "height": 3},
+    {"side": "SOUTH", "position": {"x": 6, "y": 1, "z": 14}, "width": 3, "height": 3}
+  ]
+}
+```
+
+The structure, `structures/keep.json`:
+
+```json
+{
+  "maxSizeChunks": 5,
+  "layout": {
+    "assembly": {
+      "count": [8, 12],
+      "buried": true,
+      "start": [
+        {"place": ["keep/house", "keep/tower"], "sink": 8}
+      ],
+      "pieces": [
+        {"place": ["keep/passage"], "weight": 2, "max": 3},
+        {"place": ["keep/hall", "keep/bend"], "weight": 3},
+        {"place": ["keep/cross"], "weight": 2},
+        {"place": ["keep/stairs"], "weight": 2, "max": 3},
+        {"place": ["keep/cell"], "max": 3},
+        {"place": ["keep/vault"], "min": 1, "max": 1, "zone": [0.7, 1]}
+      ],
+      "caps": [
+        {"place": ["keep/wall"]}
+      ]
+    }
+  }
+}
+```
+
+With `buried`, the `sink` of the start puts it on the surface with 8 layers in the ground. The front door at y 8 lies level with the ground, and the three doors at y 1 lead out of the cellar. The entries without a `sink` lie under the ground.
+
+`cover` also counts beside the house. Of its 8 layers in the ground, a `cover` of 3 leaves room for pieces 5 high. The passages and the upper end of the stairs fit there. Every other piece is taller and lies farther down, or where the land rises.
+
+### When a site is refused
+
+Iris puts the pieces together several times and builds the largest result. If none is complete, nothing is placed there. `/iris structure place` names the reason:
+
+| Reason | What it means for an assembly |
+|--------|-------------------------------|
+| there is not enough room | Fewer pieces fit than the lowest `count`, or one with a `min` found no place. Or the start itself doesn't fit, because it needs more than `maxSizeChunks`, touches a cave the pack plans or comes too close to lava or the bottom of the world |
+| the land is too steep | The ground under the start lies more than 5 blocks higher or lower in places |
+| there is too much water | The start would stand in water. `allowWater` on the placement permits it |
+| there is a cave right under the ground | The start would stand over a cave |
+| too little of the land has a fitting biome | The start reaches out of the biomes of the placement |
+| it would go past the height limits of the world | The pieces are too tall or too deep for the world |
+| the pack has none of its objects | None of the objects in `start` can be loaded |
+
+A piece isn't joined to a door when:
+
+- no door of it has the same kind and size
+- its `max` is reached, or its `zone` lies elsewhere
+- it overlaps another piece or reaches past `maxSizeChunks`
+- it lies under the ground with less than `cover` above it, too close to lava or the bottom of the world, or against a cave the pack plans
+- it stands on the surface in water, outside the biomes, over a cave, or on land more than 5 blocks higher or lower
+
+Pack validation reports assemblies that can never stand, for example a `min` whose doors fit nothing, or a `count` the pieces can't reach. See [Validate a pack](/iris/25-pack-management#validate).
+
 ## Share settings
 
 Entries, roads, fields, fences, walls and the parts of a dungeon can live in [snippets](/iris/24-pack-mods-snippets) under `snippet/layout-piece`, `snippet/town-road`, `snippet/town-field`, `snippet/layout-fence`, `snippet/layout-wall`, `snippet/dungeon-entrance`, `snippet/dungeon-corridor`, `snippet/dungeon-room` and `snippet/dungeon-content`. A village and a fort can then share one list of houses.
 
-Related: [17c - Procedural Buildings](/iris/17c-procedural-buildings), [18 - Structures Overview](/iris/18-structures-overview), [21 - Jigsaw Structures](/iris/21-jigsaw-structures), [21b - Jigsaw Resources](/iris/21b-jigsaw-resources), [23 - Loot](/iris/23-loot), [46 - Built-In Pack Structures](/iris/46-overworld-structures).
+Related: [17c - Procedural Buildings](/iris/17c-procedural-buildings), [18 - Structures Overview](/iris/18-structures-overview), [23 - Loot](/iris/23-loot), [46 - Built-In Pack Structures](/iris/46-overworld-structures).

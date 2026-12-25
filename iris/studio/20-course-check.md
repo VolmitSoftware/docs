@@ -2,7 +2,7 @@
 title: "Course 10: Check and Save"
 description: "Find mistakes before your players do, save the pack as a ZIP and keep versions you can go back to"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, course, check, export, history"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -91,16 +91,15 @@ pine-coast/
   caves/                         the cave halls and passages
   procedural/                    your pine and the stones of the circle
   snippet/                       the mix of blocks the stones are made of
-  objects/                       the boulder, the lookout and the rooms of the dungeon
-  structures/                    the stone circle and the dungeon
-  jigsaw-pools/, jigsaw-pieces/  how the rooms of the dungeon join
+  objects/                       the boulder and the lookout
+  structures/                    the stone circle and the crypt
   spawners/, entities/           foxes and sheep
   loot/                          what sheep drop and what chests hold
 ```
 
 Each file is plain text, except for the `.iob` objects. The folder name, the name of the file in `dimensions` and the identifier you chose in the first lesson are the same word, and they have to stay the same. Do not rename one of them by hand.
 
-You can drop the ZIP on Studio's start page at any time and go on working with it, on this computer or on another one. **Open folder** on the start page does the same with a pack you have extracted. In both cases Studio works on a copy: it does not notice when you change files in the folder later. Change the pack in Studio and save it again, or [connect Studio to the server](/iris/studio/70-connect-server).
+You can drop the ZIP on Studio's start page at any time and go on working with it, on this computer or on another one. **Open folder** on the start page does the same with a pack you have extracted. In the browser, Studio works on a copy: it does not notice when you change files in the folder later. Change the pack in Studio and save it again, or [connect Studio to the server](/iris/studio/70-connect-server). The app keeps the folder and the project [the same](/iris/studio/73b-linked-folder).
 
 > Your project lives in the storage of this browser. Clearing the browser's data deletes it. Save a ZIP after every session and keep it somewhere safe.
 {.is-warning}

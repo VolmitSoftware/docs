@@ -2,7 +2,7 @@
 title: "Iris Studio: Structures"
 description: "Add villages, dungeons, landmarks, loot and night creatures in the Structures step"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, wizard, structures, loot"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -14,40 +14,53 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Structure kit** | A building that connects itself from pieces |
+| 1 | **Structure template** | A stone circle, a hamlet, a fort, a crypt, vaults, a cloister or a keep that you can change later |
 | 2 | **Generated buildings, ruins and dungeons** | Keeps the towns, castles and ruins of the regions from the library |
 | 3 | **Browse landmarks** | Finished models, such as a watchtower or a giant skull |
 | 4 | **Import a fixed model** | A model of your own |
-| 5 | **Spacing in chunks** | How far apart the kits and landmarks stand |
+| 5 | **Spacing in chunks** | How far apart the template and the landmarks stand |
 | 6 | **Distribution** | A map with the places where they can stand |
 
 Scroll down for **Creatures and loot**.
 
-The preview shows the land of your dimension until you choose something to build. With a kit, a landmark or a model of your own it has two tabs: **Model** shows the building up close, and **Distribution** shows where it can stand.
+The preview shows the land of your dimension until you choose something to build. With a template, a landmark or a model of your own it has two tabs: **Model** shows the buildings up close, and **Distribution** shows where they can stand.
 
-## Add a village or a dungeon
+## Add a village, a fort, a crypt or another structure
 
-A structure kit is a small set of pieces, such as a square, a path and a cottage. Each piece has doorways. Iris starts with one piece and attaches others to its doorways, so every village has another plan.
+A structure template is a set of rules with the buildings it needs. Iris follows the rules anew at every place, so every village has another plan.
 
 <div class="studio-demo">
 <p><strong>A village and its distance to the next one</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/wizard2/kit-clip-editor.webm" aria-label="Choosing the Modular settlement kit, turning the model, opening Distribution and changing the spacing to 16 and 64 chunks" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-clip-editor.webm" aria-label="Choosing the Hamlet template, turning its buildings, opening Distribution and changing the spacing to 16 and 64 chunks" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Modular settlement**. The preview shows one village. For the two kits below ground it cuts off the ceiling, so that you can look in.
+1. Click **Hamlet**. The preview shows what a village is made of, side by side: a cottage, a tower, a well and a lamp.
 2. Hold the right mouse button on the picture and drag to turn it.
 3. Click **Distribution**. The map shows a dot for every place where a village can stand.
 4. Type `16` in **Spacing in chunks**. The dots move closer together. A chunk is a square of 16 by 16 blocks, so 16 chunks are 256 blocks.
 5. Type `64`. Only a few dots are left, about 1,000 blocks apart.
 
-| **Basic dungeon** | **Branching tunnels** | **Modular settlement** |
-|---|---|---|
-| ![Stone rooms in a row with a block of gold](https://media.volmitsoftware.com/iris-assets/studio/wizard2/kit-basic-dungeon.webp) | ![Dark tunnels with wooden beams and ore](https://media.volmitsoftware.com/iris-assets/studio/wizard2/kit-branching-tunnels.webp) | ![Wooden cottages around a well, joined by paths](https://media.volmitsoftware.com/iris-assets/studio/wizard2/kit-modular-settlement.webp) |
-| Below ground. An entry hall, passages, turns and vaults with blocks of gold, in stone brick | Below ground. A shaft, narrow passages, junctions and rooms with raw copper, in deepslate | On the surface. A square with a well, paths with lanterns, and cottages with a crafting table |
+| **Stone circle** | **Hamlet** |
+|---|---|
+| ![A tall grey stone beside a low altar](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-stone-circle.webp) | ![A cottage, a round tower, a well and a lamp in a row](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-hamlet.webp) |
+| 9 to 14 stones in a ring around an altar | 8 to 12 cottages and a tower along two or three roads, with a well, lamps and wheat fields |
+| **Border fort** | **Crypt** |
+| ![A round tower, a cottage of spruce and a well in a row](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-border-fort.webp) | ![A room of stone bricks, open to the front](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-crypt.webp) |
+| A tower, three to five spruce houses and a well inside a stone wall | Stairs down to 6 to 8 rooms below the ground, with chests, and a skeleton spawner in the last room |
 
-A dungeon grows up to 3 pieces away from its first piece, a village up to 4. The dungeon and the tunnels lie between 10 blocks above the floor of the world and 16 blocks below sea level. The village stands on the ground.
+Three more templates join rooms door to door, so every place has other halls and corners:
 
-You can have one kit in this step. More of them, and other pieces, come later under **Pack → [Structures](/iris/studio/63-jigsaw)**.
+| Template | What it makes |
+|---|---|
+| **Sunken vaults** | 9 to 13 halls, crossings, stairs and cells far below the ground, with one treasure room |
+| **Cloister** | A gatehouse with covered walks, cells and a chapel on the surface |
+| **Keep over crypts** | A house or a tower with vaults below its cellar |
+
+[Assemblies](/iris/21c-generated-structures#assemblies) has pictures of all three. Their rooms are saved objects, and you can [change them in Minecraft](/iris/studio/63c-own-pieces).
+
+The preview shows the buildings and not the finished plan. After creating the project, the [desktop app](/iris/studio/73-desktop-app) shows the whole place under **Views → [Structures](/iris/studio/63-structures#go-through-the-plan)**.
+
+You can have one template in this step. Add more of them later with **New** in **Pack**, as [Generated structures](/iris/studio/63b-generated-structures#make-a-village) shows.
 
 ### How far apart
 
@@ -57,9 +70,9 @@ Iris divides the world into squares as wide as the spacing and tries one structu
 |---|---|---|
 | ![A map full of dots in rows](https://media.volmitsoftware.com/iris-assets/studio/wizard2/spacing-9.webp) | ![A map with some dots](https://media.volmitsoftware.com/iris-assets/studio/wizard2/spacing-32.webp) | ![A map with a few dots](https://media.volmitsoftware.com/iris-assets/studio/wizard2/spacing-64.webp) |
 
-The dots are candidates. The line below the map says so: **Pick a start or drag to count. Terrain, water and assembly checks can reject candidates.** A village that would stand in a lake is left out, so there are fewer in the world than on the map. Drag over a part of the map to count the dots in it. Click a dot, then **Review region**, to look at the land around it in the last step.
+The dots are candidates. The line below the map says so: **Pick a start or drag to count. Terrain, water and layout checks can reject candidates.** Iris looks for level, dry ground near each dot. Where it finds none it builds nothing, so there are fewer villages in the world than on the map. Drag over a part of the map to count the dots in it. Click a dot, then **Review region**, to look at the land around it in the last step.
 
-A spacing between 32 and 48 suits villages in a normal world. A smaller number helps while you test, because you find one sooner.
+A spacing between 32 and 48 suits villages in a normal world. A smaller number helps while you test, because you find one sooner. Stay above 10 with **Hamlet**, because it reaches up to 5 chunks from its middle.
 
 ## Towns and castles of the library regions
 
@@ -88,7 +101,7 @@ The switch **Generated buildings, ruins and dungeons** keeps them all or removes
 
 Kinds in one row take turns: in every square of 26 by 26 chunks Iris picks a stone circle, a henge, a graveyard, a temple, a camp or a manor. No region has all of them. Magnetic badlands has only a dungeon.
 
-These buildings do not appear in the 3D previews of the browser. The samples on the start page have them: click **Rolling hills** or **Continental** there and look for the walled town. To see one from your own dimension, open it under **Views → [Structures](/iris/studio/63-jigsaw)** after creating the project, or look at the land in the [desktop app](/iris/studio/73-desktop-app). [Generated structures](/iris/21c-generated-structures) explains the rules behind them.
+These buildings do not appear in the 3D previews of the browser. The samples on the start page have them: click **Rolling hills** or **Continental** there and look for the walled town. To see one from your own dimension, open it under **Views → [Structures](/iris/studio/63-structures)** after creating the project, or look at the land in the [desktop app](/iris/studio/73-desktop-app). [Generated structures](/iris/21c-generated-structures) explains the rules behind them.
 
 ## Add landmarks
 
@@ -138,12 +151,12 @@ All sets share one spacing. If you add three sets, Iris picks one of the three f
 
 ## Use a model of your own
 
-Iris saves models as `.iob` files. You can build one from parts in the [recipe editor](/iris/studio/55-object-designer) and save it as an Iris object, or save a building from a Minecraft world with [Objects](/iris/19-objects).
+A model is a `.schem` file from WorldEdit, an `.nbt` file of a structure block or an `.iob` file from Iris. [Objects](/iris/studio/54-objects#import-your-own-object) says where they come from.
 
 1. Click **Import a fixed model** and choose the file.
 2. A picture of the model appears. **Replace the fixed model** takes another file, and **Remove model** takes it out.
 3. Decide how it appears. At the start each chunk of your own biomes gets it with a chance of 3 %, which is about one in every 33 chunks. That suits a rock or a dead tree.
-4. For a building, turn on **Build a jigsaw structure**. The model then follows **Spacing in chunks**, like a kit.
+4. For a building, turn on **Place as a structure**. The model then follows **Spacing in chunks**, Iris looks for level ground for it, and the lowest layer of the model takes the place of the ground.
 
 ![The step after importing a tower with three numbered places](https://media.volmitsoftware.com/iris-assets/studio/wizard2/import.webp)
 
@@ -151,7 +164,7 @@ Iris saves models as `.iob` files. You can build one from parts in the [recipe e
 |---|---|---|
 | 1 | **Replace the fixed model** | Chooses another file |
 | 2 | **Remove model** | Takes the model out |
-| 3 | **Build a jigsaw structure** | Places it by spacing, not by chance |
+| 3 | **Place as a structure** | Places it by spacing, not by chance |
 
 ## Creatures and loot
 
@@ -168,12 +181,12 @@ For more creatures and your own loot tables, use [Creatures and loot](/iris/stud
 
 | Name on screen | What it does | Start and limits | What changes in the world | File and field |
 |---|---|---|---|---|
-| **None**, **Basic dungeon**, **Branching tunnels**, **Modular settlement** | One kit, or none | None | Villages on the ground, or rooms below it | `structures/dungeon.json`, `tunnels.json` or `settlement.json`, with their pieces in `jigsaw-pieces/`, `jigsaw-pools/` and `objects/` |
+| **None**, **Stone circle**, **Hamlet**, **Border fort**, **Crypt**, **Sunken vaults**, **Cloister**, **Keep over crypts** | One structure to start with, or none | None | Villages, forts or stone circles on the ground, or rooms below it | `structures/hamlet.json` and so on, with the buildings in a folder of the same name in `procedural/`. The last three have them in `objects/`, with their doors in `doors/` |
 | **Generated buildings, ruins and dungeons** | Structures of the library regions | True | False leaves these regions without buildings, and makes the pack much smaller | `regions/wild/*.json`: `structures`, and `structures/generated/` |
 | **Browse landmarks** | Sets of finished models | None | One model per place, on the surface | `dimensions/<identifier>.json`: `structures`, and `structures/wild/` |
 | **Import a fixed model** | Your own model | None | The model on your own biomes | `objects/landmark.iob`, and `objects` in `biomes/*.json` |
-| **Build a jigsaw structure** | Spacing instead of chance | False | Fewer, evenly spread copies | `structures/landmark.json` |
-| **Spacing in chunks** | Width of the squares that get one structure each | 32, from 9 to 4096. Shown with a kit, a landmark or a jigsaw model | Half the number gives four times as many. It does not change the towns of the library regions | `dimensions/<identifier>.json`: `structures[].spacing`. `separation` is always 8 |
+| **Place as a structure** | Spacing instead of chance | False | Fewer, evenly spread copies | `structures/landmark.json` |
+| **Spacing in chunks** | Width of the squares that get one structure each | 32, from 9 to 4096. Shown with a template, a landmark or a model that is placed as a structure | Half the number gives four times as many. It does not change the towns of the library regions | `dimensions/<identifier>.json`: `structures[].spacing`. `separation` is always 8 |
 | **World seed** | The world on the map. Shown in **Distribution** | 1337 | Other places on the map only | No file |
 | **Overworld container loot** | Loot for containers without a table | True. Only with library regions | False leaves those containers empty | `dimensions/<identifier>.json`: `loot` |
 | **Underworld biome spawners** | Creatures of the Underworld regions | True. Only with Underworld regions | False leaves these regions to the creatures of Minecraft | `spawners/`, `entities/` |
@@ -181,9 +194,8 @@ For more creatures and your own loot tables, use [Creatures and loot](/iris/stud
 
 ## What it affects in other steps
 
-- **Sea level** and the floor in [World settings](/iris/studio/31-wizard-world) decide how much room dungeons and tunnels have.
-- Steep land and water reject places. A mountain world with **Modular settlement** has fewer villages than the map shows.
-- A cave from [Underground](/iris/studio/36-wizard-underground) can cut into a dungeon.
+- The floor in [World settings](/iris/studio/31-wizard-world) decides how deep a crypt or a dungeon can go.
+- Steep land and water reject places. A mountain world with **Hamlet** has fewer villages than the map shows.
 
 ## Structures of Minecraft itself
 
@@ -193,8 +205,8 @@ Villages, strongholds and temples of Minecraft are not part of this step. The se
 
 | I want | Where |
 |---|---|
-| Another spacing, or a structure in one biome only | **Pack → [Structures](/iris/studio/63-jigsaw#place-it-in-the-world)**, tab **Placement** |
-| A structure that levels the ground, or follows it | The same tab |
-| Other pieces in a kit | **Pack → [Building parts](/iris/studio/63-jigsaw#change-what-is-drawn)**, and [Jigsaw structures](/iris/21-jigsaw-structures) |
-| Other houses in a town | **Pack → [Recipes](/iris/studio/56-procedural)**, and [Procedural buildings](/iris/17c-procedural-buildings) |
+| Another spacing, or a structure in one biome only | **Pack → Towns**, **Castles**, **Dungeons** or **Structures**, tab **[Placement](/iris/studio/63-structures#where-it-may-stand)** |
+| Villages that keep off mountains | **Min height** and **Max height** on the same tab |
+| Other buildings, more of them, or a wall | The same place, tab **[Structure](/iris/studio/63b-generated-structures#choose-what-stands-in-it)** |
+| Another look for a house | **Pack → [Building parts](/iris/studio/63b-generated-structures#make-a-house)**, and [Procedural buildings](/iris/17c-procedural-buildings) |
 | Other things in the chests | **Pack → [Loot](/iris/studio/61-entities-loot)** |

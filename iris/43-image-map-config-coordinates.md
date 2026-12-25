@@ -2,12 +2,12 @@
 title: "Image Map Configuration & Coordinates"
 description: "Complete Iris image-map, binding, coordinate, sampling, and world-boundary reference"
 published: true
-date: 2026-12-21T19:51:10.290Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-24T00:00:00.000Z
 ---
-Image maps are typed JSON resources under `image-maps/`, bound to dimensions through an `imageMaps` list, and optionally referenced by generator styles. This page is the complete field and coordinate contract, including native world-boundary configuration. The model and the Studio workflow are on [37 - Image Maps](/iris/37-image-maps); per-type decoding is on [38 - Image Map Encodings](/iris/38-image-map-encodings).
+Image maps are typed JSON resources under `image-maps/`, bound to dimensions through an `imageMaps` list, and optionally referenced by generator styles. This page is the complete field and coordinate contract, including native world-boundary configuration. The model is on [37 - Image Maps](/iris/37-image-maps); per-type decoding is on [38 - Image Map Encodings](/iris/38-image-map-encodings).
 
 ## Complete example
 
@@ -131,7 +131,7 @@ Fields that do not apply to the selected `type` stay inert but must still be wel
 
 | Field | Type | Default | Contract |
 |---|---|---|---|
-| `key` | string | `""` | Unique binding name used by Studio, masks, and custom lookup |
+| `key` | string | `""` | Unique binding name used by masks and custom lookup |
 | `map` | image-map key | `""` | Resource under `image-maps/` |
 | `application` | enum | `CUSTOM` | `TERRAIN_HEIGHT`, `BIOME`, `REGION`, `SURFACE_BLOCK`, `MASK`, or `CUSTOM` |
 | `masks` | mask reference[] | `[]` | Named `MASK` bindings composed in order |
@@ -240,9 +240,9 @@ For `TERRAIN_HEIGHT`, validation also calculates the minimum and maximum output 
 
 When `worldBoundary` is absent, Iris does not apply or reset the native world border during initialization or reload. The world's current native border stays unchanged, including operator changes or a boundary applied by an earlier pack revision.
 
-> The boundary limits player movement. **It does not change image-map out-of-bounds behavior** — configure both explicitly. Studio overlays the boundary and warns when source coverage and the border do not align.
+> The boundary limits player movement. **It does not change image-map out-of-bounds behavior.** Configure both explicitly. **World boundary** in the image map editor of [Iris Studio](/iris/studio/59-image-maps) draws the border over the map.
 {.is-warning}
 
 ## Validate the configuration
 
-Run `/iris pack validate` to find invalid image formats, unresolved resources, mask cycles, and coverage errors. See [37 - Image Maps](/iris/37-image-maps#image-map-studio) for authoring and preview tools.
+Run `/iris pack validate` to find invalid image formats, unresolved resources, mask cycles, and coverage errors. To see the map while you change it, use the [image map editor](/iris/studio/59-image-maps) of Iris Studio.

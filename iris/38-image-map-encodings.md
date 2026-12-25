@@ -2,7 +2,7 @@
 title: "Image Map Encodings"
 description: "How each Iris image-map type decodes its pixels: grayscale height, RGB height, color legends, and masks"
 published: true
-date: 2026-10-13T14:45:24.665Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-24T00:00:00.000Z
@@ -74,7 +74,7 @@ Interpolation acts on decoded scalar values, not packed image bytes or final rou
 | `smoothingRadius` | `0` | Load-time box radius in source pixels, 0 through 32 |
 | `sampling` | `NEAREST` | World-space filter between source pixels |
 
-`minimumHeight` and `maximumHeight` are absolute world Y values for a `TERRAIN_HEIGHT` binding. Validation evaluates the effective endpoints after `verticalOffset` and `clamp`; **an output outside the owning dimension's build range is a blocking error rather than being silently clipped.** Studio's clipped-pixel count instead identifies source pixels whose offset result was clamped to the map's own configured height interval.
+`minimumHeight` and `maximumHeight` are absolute world Y values for a `TERRAIN_HEIGHT` binding. Validation evaluates the effective endpoints after `verticalOffset` and `clamp`; **an output outside the owning dimension's build range is a blocking error rather than being silently clipped.**
 
 ### Precision choice
 
@@ -184,7 +184,7 @@ Tolerance uses raw sRGB channel values. It is not Delta E, HSV distance, gamma-l
 | `FALLBACK` | The pixel resolves to `fallbackTarget` |
 | `IGNORE` | The map contributes no target at that pixel |
 
-With `FALLBACK`, `fallbackTarget` must be valid for the binding application. Studio reports the unknown-pixel count, and ambiguous tolerance matches are blocking validation errors that identify their source pixel coordinates, so the source or legend can be repaired without searching visually.
+With `FALLBACK`, `fallbackTarget` must be valid for the binding application. [Iris Studio](/iris/studio/59-image-maps) shows how many pixels are unknown. Ambiguous tolerance matches are blocking validation errors that name their source pixel coordinates.
 
 ### Alpha behavior
 
@@ -263,4 +263,4 @@ The final weight has application-specific meaning. `TERRAIN_HEIGHT` linearly ble
 
 A mask reference must name a dimension binding whose application is `MASK`, and a `MASK` binding cannot itself contain mask references. Missing keys, duplicate binding keys, references to non-mask applications, and nested mask composition are blocking errors.
 
-Use a separate mask resource when several maps share the same footprint, and preview unknown, ambiguous, transparent, and uncovered pixels before export.
+Use a separate mask resource when several maps share the same footprint.

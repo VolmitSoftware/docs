@@ -2,7 +2,7 @@
 title: "Client HUD & Maps"
 description: "Iris documentation: Client HUD & Maps"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -45,9 +45,7 @@ The display turns gray after five seconds without a progress report and disappea
 
 ## Clients without the Iris mod
 
-On Fabric, Forge, and NeoForge servers, the player who starts a pregeneration sees a boss bar. Clients with the Iris mod use the HUD instead.
-
-On Bukkit-family servers, use `/iris pregen status` or the server console. A graphical server host can also show the desktop pregeneration window.
+The player who starts a pregeneration sees its progress in a boss bar, on every platform. Clients with the Iris mod use the HUD instead. Other players and the console use `/iris pregen status`.
 
 ## Vision map and What overlay
 
@@ -55,7 +53,7 @@ Press `M` in an Iris world to open Vision. Drag to pan, scroll to zoom, and pres
 
 Press `J` to show information for the block under your cursor: biome, region, cave biome when present, and height. Vision and What show Iris data only in Iris worlds. Their data follows your current dimension when you teleport between worlds.
 
-Studio notifications report pack reloads. After a successful reload, Vision and What refresh the affected pack's data. See [Studio & VSCode Schemas](/iris/10-studio-vscode-schemas).
+Studio notifications report pack reloads. After a successful reload, Vision and What refresh the affected pack's data. See [Pack Management](/iris/25-pack-management).
 
 ## Language
 
