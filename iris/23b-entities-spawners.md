@@ -2,7 +2,7 @@
 title: "Entities & Spawners"
 description: "Iris documentation: Entities & Spawners"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -151,7 +151,7 @@ The `mythicmobs` namespace selects Iris's MythicMobs provider, and `JumpingSpide
 
 ### Entity drops in practice
 
-Both platforms replace the mob's vanilla drop table rather than adding to it. The tables are rolled at the mob **spawn** coordinates with the `STORAGE` slot type. Because entry rarity is position-derived, every mob spawned on the same block rolls identical drops. Vary `minAmount`/`maxAmount` if you want visible variation from a single-entry table.
+Both platforms replace the mob's vanilla drop table rather than adding to it. The tables are rolled at the mob **spawn** coordinates. Because entry rarity is position-derived, every mob spawned on the same block rolls identical drops. Vary `minAmount`/`maxAmount` if you want visible variation from a single-entry table.
 
 On Bukkit a synthetic loot table is bound to the mob. On modded the mob carries an `iris_loot|…` tag and Iris emits the items on death instead of the base table, and chest-carrying vehicles are filled directly at spawn. Any entity type that exposes no lootable path logs one warning per type and is skipped.
 

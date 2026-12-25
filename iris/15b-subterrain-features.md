@@ -288,7 +288,6 @@ Create these complete biome resources for the dimension example:
   "layers": [{ "minHeight": 1, "maxHeight": 1, "palette": [{ "block": "minecraft:calcite" }] }],
   "customDerivitives": [{
     "id": "cenote-water",
-    "category": "plains",
     "spawns": [{ "type": "minecraft:glow_squid", "minCount": 1, "maxCount": 2, "weight": 8, "group": "UNDERGROUND_WATER_CREATURE" }]
   }],
   "entitySpawners": ["subterrain/cenote-water"]

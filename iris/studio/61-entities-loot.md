@@ -269,7 +269,6 @@ The pencil next to an item opens all of its settings.
 | `leatherColor`, `dyeColor` | The color of leather armor, as `#RRGGBB`, and of a shield, as a name | none |
 | `customModel` | The number a resource pack uses to show another picture | none |
 | `itemFlags` | Hides parts of the description, such as the enchantments | none |
-| `slotTypes` | The kind of slot. Chests use only `STORAGE` | `STORAGE` |
 | `customNbt` | Raw item data for anything else | none |
 
 ### Where the loot goes

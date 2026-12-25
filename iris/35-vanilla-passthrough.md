@@ -2,7 +2,7 @@
 title: "Vanilla Passthrough"
 description: "Iris documentation: Vanilla Passthrough"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-20T00:00:00.000Z
@@ -138,7 +138,6 @@ An authored `subterrainFeatures` biome supplies native biome cells sampled from 
   "customDerivitives": [
     {
       "id": "meadow",
-      "category": "plains",
       "spawnRarity": 7,
       "spawns": [
         { "type": "minecraft:cow", "minCount": 2, "maxCount": 4, "weight": 8, "group": "CREATURE" },

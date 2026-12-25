@@ -8,7 +8,7 @@ editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-All 1090 names that settings have in the files of a pack. Look a name up with your browser's search (`Ctrl` + `F`, or `Command` + `F` on a Mac), and click the place where you found it.
+All 1088 names that settings have in the files of a pack. Look a name up with your browser's search (`Ctrl` + `F`, or `Command` + `F` on a Mac), and click the place where you found it.
 
 ## A {#letter-a}
 
@@ -152,7 +152,6 @@ All 1090 names that settings have in the files of a pack. Look a name up with yo
 | `carvingEnabled`{#key-carvingEnabled} | [Dimensions](/iris/studio/settings/dimensions#carvingEnabled) |
 | `carvingSupport`{#key-carvingSupport} | [Object placement](/iris/studio/settings/object-placement#objectplacement-carvingSupport) |
 | `cascades`{#key-cascades} | [River size](/iris/studio/settings/water#hydrologytier-cascades) |
-| `category`{#key-category} | [Biome of your own](/iris/studio/settings/biomes#biomecustom-category) |
 | `caveAnchorMode`{#key-caveAnchorMode} | [Object placement](/iris/studio/settings/object-placement#objectplacement-caveAnchorMode) |
 | `caveBiomes`{#key-caveBiomes} | [Regions](/iris/studio/settings/regions#caveBiomes) |
 | `caveBiomeStyle`{#key-caveBiomeStyle} | [Dimensions](/iris/studio/settings/dimensions#caveBiomeStyle) |
@@ -969,7 +968,6 @@ All 1090 names that settings have in the files of a pack. Look a name up with yo
 | `slopeCondition`{#key-slopeCondition} | [Layer of the ground](/iris/studio/settings/biomes#biomepalettelayer-slopeCondition), [Decorator](/iris/studio/settings/surface#decorator-slopeCondition), [Object placement](/iris/studio/settings/object-placement#objectplacement-slopeCondition) |
 | `sloped`{#key-sloped} | [Wall](/iris/studio/settings/procedural-buildings#partwall-sloped) |
 | `slopeFade`{#key-slopeFade} | [3D terrain](/iris/studio/settings/biomes#terrain3d-slopeFade) |
-| `slotTypes`{#key-slotTypes} | [Item](/iris/studio/settings/loot#loot-entry-slotTypes) |
 | `smallest`{#key-smallest} | [Room](/iris/studio/settings/procedural-buildings#buildingroom-smallest) |
 | `smartBore`{#key-smartBore} | [Object placement](/iris/studio/settings/object-placement#objectplacement-smartBore), [Object at a fixed place](/iris/studio/settings/object-placement#staticobject-smartBore) |
 | `smooth`{#key-smooth} | [Material](/iris/studio/settings/procedural-parts#proceduralmaterial-smooth) |

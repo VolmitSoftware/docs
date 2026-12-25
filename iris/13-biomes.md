@@ -310,7 +310,6 @@ When a biome has any custom derivative, that custom biome becomes the visible bi
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|
 | `id` | string | `""` | Readable biome ID, lowercased in the F3 identifier. Required. |
-| `category` | `IrisBiomeCustomCategory` | `plains` | Vanilla category written into the biome JSON. Required. |
 | `temperature` | double -3..3 | `0.8` | Vanilla temperature: drives snow versus rain, water freezing and some mob behavior. |
 | `humidity` | double -3..3 | `0.4` | Written as vanilla `downfall`. Affects foliage tint and fire spread. |
 | `downfallType` | `IrisBiomeCustomPrecipType` | `rain` | `none`, `rain` or `snow`. `none` also clears the `has_precipitation` flag. |
@@ -322,8 +321,8 @@ When a biome has any custom derivative, that custom biome becomes the visible bi
 | `fogColor` | hex | `#c0d8e1` | Horizon fog color. |
 | `waterColor` | hex | `#3f76e4` | Water surface tint. |
 | `waterFogColor` | hex | `#050533` | Underwater fog tint. |
-| `grassColor` | hex | `""` | Forces a grass tint. Empty means "leave it to the category", which is usually what you want unless you are matching a specific look. |
-| `foliageColor` | hex | `""` | Same for leaves. Empty means inherit. |
+| `grassColor` | hex | `""` | Forces a grass tint. When it is empty, the game picks the tint from `temperature` and `humidity`, which is usually what you want unless you are matching a specific look. |
+| `foliageColor` | hex | `""` | Same for leaves. |
 
 On Minecraft 26.2, sky, fog, water-fog and ambient-particle values are published through the biome environment-attribute registry. Water, grass and foliage stay biome effects. The same pack fields apply on every supported version.
 
@@ -339,8 +338,6 @@ Custom spawn entry (`IrisBiomeCustomSpawn`):
 | `group` | `IrisBiomeCustomSpawnType` | `MISC` | Vanilla spawn category, which also decides the mob cap the spawn counts against. |
 
 Spawn groups: `MONSTER`, `CREATURE`, `AMBIENT`, `AXOLOTLS`, `UNDERGROUND_WATER_CREATURE`, `WATER_CREATURE`, `WATER_AMBIENT`, `MISC`.
-
-Categories (`IrisBiomeCustomCategory`): `beach`, `desert`, `extreme_hills`, `forest`, `icy`, `jungle`, `mesa`, `mushroom`, `nether`, `none`, `ocean`, `plains`, `river`, `savanna`, `swamp`, `taiga`, `the_end`.
 
 Ambient particle (`IrisBiomeCustomParticle`):
 
@@ -523,7 +520,6 @@ A shallow band 7 to 23 blocks above the water. Four layers ending in a thick spe
   "vanillaDerivative": "minecraft:forest",
   "customDerivitives": [{
     "id": "oak_forest",
-    "category": "forest",
     "grassColor": "#77A620",
     "foliageColor": "#64B233"
   }],
@@ -561,7 +557,7 @@ Needs `generators/flat.json` to exist. Everything else in the file has a working
 6. Set the dimension `focus` to the key. Validate. Open a studio world. Confirm surface blocks, terrain Y and the relationship to the water line.
 7. Add `wall` if the biome makes cliffs. Then add decorators. Then add objects. One group at a time.
 8. For variants, create the child file and list it in the parent `children`. Never list it in a region.
-9. For colors, tags or mob spawns, add `customDerivitives` with a unique `id` and `category`. Then reopen the world so the datapack installs.
+9. For colors, tags or mob spawns, add `customDerivitives` with a unique `id`. Then reopen the world so the datapack installs.
 10. Remove `focus`. Confirm the biome still appears through ordinary region selection.
 
 Related:

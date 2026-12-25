@@ -60,7 +60,6 @@ Used on the pages [Entities](/iris/studio/settings/entities), [Loot](/iris/studi
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
 | **Type**<br>`type`{#loot-entry-type} | The item, such as `minecraft:diamond_sword`. | [Item](/iris/studio/80-settings#item) | **Required** |
-| **Slot types**<br>`slotTypes`{#loot-entry-slotTypes} | The kind of slot that gets the item. Iris only fills `STORAGE` when it generates the world. | `STORAGE`, `FUEL`, `FURNACE`, `BLAST_FURNACE` or `SMOKER`, see [what they do](#values-inventoryslottype) | `STORAGE` |
 | **Rarity**<br>`rarity`{#loot-entry-rarity} | How rare the item is within its table: 1 in this many times. | Whole number, 1 or more | `1` |
 | **Min amount**<br>`minAmount`{#loot-entry-minAmount} | The fewest of this item. | Whole number, 1 to 64 | `1` |
 | **Max amount**<br>`maxAmount`{#loot-entry-maxAmount} | The most of this item. | Whole number, 1 to 64 | `1` |
@@ -132,18 +131,6 @@ Used by [Biomes: Loot](/iris/studio/settings/biomes#loot), [Dimensions: Loot](/i
 | **Multiplier**<br>`multiplier`{#lootreference-multiplier} | How much loot there is, from 0 to 16 times the usual amount. | Number, 0 to 16 | `1` |
 
 ## Values to choose from {#choices}
-
-### Item, Slot types {#values-inventoryslottype}
-
-Used by [Item: Slot types](#loot-entry-slotTypes).
-
-| Value | What it does |
-|---|---|
-| `STORAGE` | The usual slots of a chest or another container. |
-| `FUEL` | The fuel slot of furnaces, blast furnaces and smokers. |
-| `FURNACE` | The upper slot of a furnace. |
-| `BLAST_FURNACE` | The upper slot of a blast furnace. |
-| `SMOKER` | The upper slot of a smoker. |
 
 ### Loot tables of an area, Mode {#values-lootmode}
 

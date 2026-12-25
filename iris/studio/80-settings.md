@@ -18,7 +18,7 @@ Each kind of file has a folder of its own, and a page of its own here. If the wo
 
 | Folder | What is in it | Settings | Where Studio shows it |
 |---|---|---|---|
-| [`biomes`](/iris/studio/settings/biomes) | One kind of landscape: ground, height, plants, objects | 133 | [Materials](/iris/studio/53-palettes) |
+| [`biomes`](/iris/studio/settings/biomes) | One kind of landscape: ground, height, plants, objects | 132 | [Materials](/iris/studio/53-palettes) |
 | [`blocks`](/iris/studio/settings/blocks) | A block with a name of your own | 6 | [Settings](/iris/studio/41-edit-settings) |
 | [`caves`](/iris/studio/settings/caves) | A cave design: tunnels, caverns, or a cave made of noise | 96 | [Caves](/iris/studio/62-cave-explorer) |
 | [`dimensions`](/iris/studio/settings/dimensions) | The world itself: size, water level, regions, caves, rivers | 126 | [Materials](/iris/studio/53-palettes) |
@@ -27,7 +27,7 @@ Each kind of file has a folder of its own, and a page of its own here. If the wo
 | [`expressions`](/iris/studio/settings/expressions) | A formula that works like a noise style | 12 | [Noise atlas](/iris/studio/68-noise-atlas) |
 | [`generators`](/iris/studio/settings/generators) | The noise that makes hills, plains and sea floors | 32 | [Noise atlas](/iris/studio/68-noise-atlas) |
 | [`image-maps`](/iris/studio/settings/image-maps) | A picture that decides heights, biomes or regions | 56 | [Image maps](/iris/studio/59-image-maps) |
-| [`loot`](/iris/studio/settings/loot) | What chests and mobs hold | 41 | [Settings](/iris/studio/41-edit-settings) |
+| [`loot`](/iris/studio/settings/loot) | What chests and mobs hold | 40 | [Settings](/iris/studio/41-edit-settings) |
 | [`markers`](/iris/studio/settings/markers) | Spots inside objects where mobs can spawn | 4 | [Settings](/iris/studio/41-edit-settings) |
 | [`mods`](/iris/studio/settings/mods) | A list of changes to the rest of a pack | 30 | [Settings](/iris/studio/41-edit-settings) |
 | [`procedural`](/iris/studio/settings/procedural) | A recipe that grows trees, rocks and ruins in many versions | 15 | [Objects](/iris/studio/54-objects) |

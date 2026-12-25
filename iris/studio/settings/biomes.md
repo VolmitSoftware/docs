@@ -134,7 +134,6 @@ Used by [Custom derivitives](#customDerivitives).
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
 | **Id**<br>`id`{#biomecustom-id} | A short name for the biome, in small letters, such as `amber_meadow`. | Text | **Required** |
-| **Category**<br>`category`{#biomecustom-category} | The old Minecraft category that other plugins may look at. | One of [17 values](#values-biomecustomcategory) | **Required.** Starts as `plains` |
 | **Temperature**<br>`temperature`{#biomecustom-temperature} | How warm the biome is. It decides the color of the grass and whether it snows. | Number, -3 to 3 | `0.8` |
 | **Humidity**<br>`humidity`{#biomecustom-humidity} | How wet the biome is. It decides the color of the grass and the leaves. | Number, -3 to 3 | `0.4` |
 | **Spawns**<br>`spawns`{#biomecustom-spawns} | The mobs that Minecraft spawns in this biome. | List. Each entry: [mobs of Minecraft](#biomecustomspawn) | Empty |
@@ -282,30 +281,6 @@ Used by [Floating island: Bottom palette mode](#floatingchildbiomes-bottomPalett
 | `DEPTH` | The layers of the biome go down through the whole island. |
 | `MIRROR_TOP` | The layers of the biome start at the top and also at the bottom, and meet in the middle. |
 | `CUSTOM` | `bottomPalette` at the bottom, and the layers of the biome at the top. |
-
-### Biome of your own, Category {#values-biomecustomcategory}
-
-Used by [Biome of your own: Category](#biomecustom-category).
-
-| Value | What it does |
-|---|---|
-| `beach` | Counts as a beach. |
-| `desert` | Counts as a desert. |
-| `extreme_hills` | Counts as mountains. |
-| `forest` | Counts as a forest. |
-| `icy` | Counts as a biome of snow and ice. |
-| `jungle` | Counts as a jungle. |
-| `mesa` | Counts as badlands. |
-| `mushroom` | Counts as mushroom fields. |
-| `nether` | Counts as a biome of the Nether. |
-| `none` | Belongs to no group. |
-| `ocean` | Counts as an ocean. |
-| `plains` | Counts as plains. |
-| `river` | Counts as a river. |
-| `savanna` | Counts as a savanna. |
-| `swamp` | Counts as a swamp. |
-| `taiga` | Counts as a taiga. |
-| `the_end` | Counts as a biome of the End. |
 
 ### Biome of your own, Downfall type {#values-biomecustompreciptype}
 

@@ -112,7 +112,6 @@ Folder: `loot/`.
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|
 | `type` | string | `""` | Required. The item key, such as `minecraft:diamond_sword`. `diamond_sword` and `DIAMOND_SWORD` name the same item. Items from mods and other plugins need their namespace |
-| `slotTypes` | `InventorySlotType` | `STORAGE` | Which inventory slot family the entry targets. Generated containers only ever request `STORAGE`, so `FUEL`, `FURNACE`, `BLAST_FURNACE`, and `SMOKER` entries are inert in world generation |
 | `rarity` | int >= 1 | `1` | 1-in-N chance for this entry, multiplied by the table's rarity and rolled once per container. Use it to make one entry rare inside an otherwise common table |
 | `minAmount` / `maxAmount` | int 1..64 | `1` / `1` | Inclusive stack-size range rolled per pick |
 | `displayName` | string | null | Item name. `&` color codes are translated |
