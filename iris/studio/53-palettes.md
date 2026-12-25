@@ -2,7 +2,7 @@
 title: "Iris Studio: Materials"
 description: "Choose the blocks your land is made of, layer by layer"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, palettes, blocks, biomes"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -30,7 +30,7 @@ Studio has two places for them:
 | 7 | Layer | How thick the chosen layer is and how its blocks are spread |
 | 8 | **Blocks** | The blocks of the chosen layer, with the share each one gets |
 
-Hold the right mouse button on the cross-section to turn it, and scroll to come closer. The three sliders **X**, **Y** and **Z** cut slices off, so you can look inside. **Frame selection** and **Surface** bring the camera back, and **Download** saves the picture or [the blocks](/iris/studio/47-download-blocks).
+Hold the right mouse button on the cross-section to turn it, and scroll to come closer. The three sliders **X**, **Y** and **Z** cut slices off, so you can look inside. **Frame selection** and **Surface** bring the camera back, **Perspective** draws near blocks [larger than far ones](/iris/studio/51-world-3d#turn-move-and-zoom), and **Download** saves the picture or [the blocks](/iris/studio/47-download-blocks).
 
 Every change is made in your project at once and can be undone with `Ctrl` + `Z`.
 

@@ -2,7 +2,7 @@
 title: "Iris Studio: Projects and templates"
 description: "Open, copy and keep your projects, and reuse a biome or a whole world in another one"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, projects, templates, drafts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -22,19 +22,59 @@ A project is one pack that you work on. The start page is where projects begin a
 | 2 | **Open folder** | Opens a pack that is a folder on your computer. The app also [links it](/iris/studio/73b-linked-folder) |
 | 3 | **Open ZIP** | Opens a pack ZIP or an `.iris` file |
 | 4 | **Connect to server** | Works on a pack that is [on a server](/iris/studio/70-connect-server) |
-| 5 | **My templates** | Things you [kept for later](#my-templates) |
-| 6 | **Browse blocks** | Shows [all blocks](/iris/studio/42-blocks-references#look-at-blocks-without-a-project) |
-| 7 | **Recent projects** | Your projects, the last one first |
-| 8 | **Start from a template** | Ready-made worlds. Click one to see it |
-| 9 | **Use template** | Starts a project with this world |
-| 10 | The tabs and regions | What the large picture shows |
-| 11 | The places | Other parts of the same world |
+| 5 | **Overworld** | Gets the [Overworld pack](#official-packs) from GitHub |
+| 6 | **Underworld** | Gets the Underworld pack from GitHub |
+| 7 | **My templates** | Things you [kept for later](#my-templates) |
+| 8 | **Browse blocks** | Shows [all blocks](/iris/studio/42-blocks-references#look-at-blocks-without-a-project) |
+| 9 | **Recent projects** | Your projects, the last one first |
+| 10 | **Start from a template** | Ready-made worlds. Click one to see it |
+| 11 | **Use template** | Starts a project with this world |
+| 12 | The tabs and regions | What the large picture shows |
+| 13 | The places | Other parts of the same world |
 
 On the right you can look at a ready-made world before you use it. **Iris samples** shows pieces of land that Iris really generated. **Terrain** shows the shape of the land. The names after them, such as **Painted mesas**, are regions of this world. The small pictures at the bottom show other places in it.
+
+## Official packs
+
+**Overworld** and **Underworld** are the two packs of Iris. Studio gets their current state from [GitHub](https://github.com/IrisDimensions) and makes a project of it. Use this when you want to change one of them for your server.
+
+This state can be ahead of the release that [`/iris download`](/iris/25-pack-management#download) puts on a server. To change exactly the pack that your server has, open its folder or connect to the server.
+
+In the desktop app, click **Overworld** or **Underworld**. The size of the download counts up beside the name, and then the project opens.
+
+On the website, the pack takes two steps:
+
+1. Click **Overworld**, then **Download ZIP**. The browser saves the ZIP from GitHub.
+2. Click **Open ZIP** and choose that file.
+
+The ZIP has to be the one from GitHub, unchanged.
+
+### Update an official pack
+
+The project shows its state as the name of the pack and the short number of the commit on GitHub, such as **Overworld 7a4c9b4**. You find it in the line at the bottom of a wide window and among the buttons of **Overview**.
+
+Studio asks GitHub for a later state when you open the project, and again when you click the button. If there is one, the button reads **Update Overworld to c8aa75e**.
+
+1. Click **Update Overworld to** and the number. The website asks for **Download ZIP** and **Open ZIP** again.
+2. If you have not changed the pack, the update is done.
+3. If you have, a panel lists the files you changed, each marked **Added**, **Changed**, **Removed** or **Changed in both**. The last one means that the update changes the same file.
+4. Choose what happens to them:
+
+| Button | What it does |
+|---|---|
+| **Keep my changes** | Updates everything else. Your files stay as they are, also those changed in both |
+| **Discard my changes** | The project becomes the state on GitHub |
+| **Cancel** | Leaves the project as it is |
+
+**Undo** takes the update back. In [History](/iris/studio/43-search-history#look-at-an-older-version) the update has the name of its commit.
+
+A copy that you make with **Duplicate** is a project of its own and gets no updates.
 
 ## Recent projects
 
 Click a project to go on with it. Your tabs, your view, its layer and your place on the map come back.
+
+Each project shows its name and the time of the last change. A linked project also shows the end of the path to its folder, and an official pack the short number of its commit.
 
 <div class="studio-demo">
 <p><strong>Make a copy to try things out</strong></p>
@@ -72,7 +112,12 @@ Another browser, another computer and a private window do not see them. To move 
 > If you delete the website data of your browser, your projects are gone. Save a ZIP of everything you want to keep.
 {.is-warning}
 
-The list has no button to delete a project. In the desktop app every project is a folder. Its name is `pack-` and a long number. Close Studio and delete the folder whose date fits the time in the list. In a browser, only deleting the website data removes a project, and that removes all of them.
+### Remove a project
+
+1. Click the bin behind the project.
+2. The panel **Remove project** names it. Click **Remove**.
+
+This deletes the project with its whole history from this device, and **Undo** does not bring it back. Save a ZIP first if you want to keep anything. A [linked folder](/iris/studio/73b-linked-folder) on your disk stays, and the panel shows its path.
 
 ## Open a pack
 

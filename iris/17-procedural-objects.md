@@ -2,7 +2,7 @@
 title: "Procedural Objects"
 description: "Write recipes for trees, rocks, crystals, ruins and other objects that Iris builds from parts"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -94,7 +94,7 @@ Parts are placed in the order you write them, and a later part replaces the bloc
 | `pattern` | `RANDOM` | How `density` thins the blocks: `RANDOM` for single blocks, `PATCHES` for whole patches |
 | `scale` | `3` | The size of those patches in blocks |
 | `falloff` | `0` | Thins the part toward its edge. 1 thins it evenly, 2 keeps a dense core |
-| `joined` | the parent's setting | `true` adds a block wherever a block of the part would meet another one only at an edge or corner. Thin leaning stems, spirals and small clusters then have no gaps. Leaves, plants, chains and pointed dripstone stay as they are, and so do buildings and placed objects |
+| `joined` | the parent's setting | `true` adds a block wherever a block of the part would meet another one only at an edge or corner. Thin leaning stems, spirals and small clusters then have no gaps. Leaves, plants, chains and pointed dripstone stay as they are, and so do buildings and placed objects. `false` marks a part that may float: `/iris pack validate` doesn't report its loose blocks |
 | `chance` | `1` | The chance that the part grows at all, together with its children |
 | `when` | none | A condition for the part, see [Params, choices and themes](#params-choices-and-themes) |
 | `mirror` | `false` | Swaps left and right of a box, wall, roof, steps, building, set of blocks or drawing, before it is turned. Its children stay as they are |
@@ -861,7 +861,23 @@ Then write `"snippet/procedural-material/weathered-bark"` in the place of a mate
 | `sink` | `0` | The share of the height that goes into the ground, from 0 to 1 |
 | `rootRole`, `canopyRole`, `rootExtension` | none, none, `4` | How a tree meets the ground, see [Roots](/iris/17b-procedural-trees#roots) |
 
-Limits for one variant: 16,384 parts with all copies, 256 copies in one `branches` or `cluster`, 24 levels of nesting, and 256 blocks from the middle in any direction. Pack validation reports a recipe that doesn't load, with the part that is wrong. `/iris pack validate` also warns about recipes with loose blocks: blocks that hold on only by an edge or corner, or touch nothing. The warning names the variants. Only this command looks for them, as it has to draw every recipe; server starts, downloads, new worlds and hotloads skip it.
+Limits for one variant: 16,384 parts with all copies, 256 copies in one `branches` or `cluster`, 24 levels of nesting, and 256 blocks from the middle in any direction. Pack validation reports a recipe that doesn't load, with the part that is wrong. `/iris pack validate` also warns about recipes with loose blocks. Only this command looks for them, as it has to draw every recipe; server starts, downloads, new worlds and hotloads skip it.
+
+### Loose blocks
+
+After the file of the recipe, the warning names the variants, then the number of loose blocks in the first of them and the position of the lowest one, counted from the middle of the object at ground level:
+
+```none
+blocks of #0, #3 hold on only by an edge or corner; #0 has 8, the first at right 2, up 8, out 6; joined connects them
+```
+
+| The line says | What it means | What to do |
+|---------------|---------------|------------|
+| `hold on only by an edge or corner` … `joined connects them` | The blocks meet the rest of the object only diagonally | Set `joined` to `true` for the part or the recipe |
+| `hold on only by an edge or corner` | A piece hangs on by a quarter of its blocks or fewer, and `joined` would not connect it | Move the part closer, or make it larger |
+| `touch nothing` | The blocks are apart from the object | Move the part, or lead another part to it |
+
+Curved shapes whose steps meet at the edges aren't reported when `joined` would not change them. If a part floats on purpose, such as a ring around a crystal, set `"joined": false` on that part.
 
 ## Which parts make what
 

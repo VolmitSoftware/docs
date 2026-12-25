@@ -2,7 +2,7 @@
 title: "Iris Studio: Underground"
 description: "Choose the caves of a dimension in the Underground step and look inside them"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, wizard, caves"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -29,7 +29,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 1. Open **Underground** in the list on the left.
 2. Click **Pillar halls**. The preview shows a cube of rock with a cave in it. The roof is cut off, so that you can look in.
 3. Hold the right mouse button on the picture and drag to turn it. Scroll to come closer.
-4. Click **Flooded chambers** and **Fungal caverns** to compare them. The picture always shows the same place.
+4. Click **Flooded chambers** and **Fungal caverns** to compare them. The picture always shows a cube of 64 blocks, at a place where the layout is easy to see.
 5. Click **Region caves**. This view takes the rock away and shows only the hollow space below 512 by 512 blocks.
 6. Click **Winding passages**. The same rock holds a net of tunnels instead.
 
@@ -37,7 +37,7 @@ At the start, caves are on for every foundation except Blank, Rolling hills and 
 
 ## The eleven layouts
 
-All pictures show the same place, from the same side.
+Every picture shows a cube of 64 blocks, from the same side.
 
 | **Pillar halls** | **Flooded chambers** | **Dripstone hall** |
 |---|---|---|

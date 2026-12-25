@@ -2,7 +2,7 @@
 title: "Iris Studio: Your first dimension"
 description: "Make a Minecraft dimension from a template, look at it in 3D and save it as a pack"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, tutorial, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -65,7 +65,7 @@ The map in the middle shows your world from above. Every color in the list on th
 3. Scroll to come closer. Hold the left mouse button and drag to move the land.
 4. Click the arrows beside **Seed** to go to the land next door. Each piece is 512 by 512 blocks.
 
-The browser works out the ground with the same code as Iris, so hills, coasts and biomes lie where the finished world has them. Trees, caves and rivers are a sketch: they have the right kind and number, but stand in other places. The line below the picture says **Iris ground · sketched details**. The [desktop app](/iris/studio/73-desktop-app) shows the finished land.
+The browser works out the ground with the same code as Iris, so hills, coasts and biomes lie where the finished world has them. Trees, plants and rivers are a sketch: they have the right kind and number, but stand in other places. The line below the picture says **Estimate**. The [desktop app](/iris/studio/73-desktop-app) shows the finished land.
 
 The number in **Seed** decides which version of the landscape you get. The same seed always gives the same land. Type another number and press Enter to see your dimension with other hills and coasts.
 

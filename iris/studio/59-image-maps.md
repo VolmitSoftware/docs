@@ -2,7 +2,7 @@
 title: "Iris Studio: Image maps"
 description: "Put your own drawing into the world as height, biomes, regions, surface blocks or a mask"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, image map, heightmap, png"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 An image map puts a picture you drew into the world. You paint an island in any drawing program, and the island appears at the place you choose, with the height you choose. Use one when a certain shape has to be in a certain place: a coast for your spawn, a map of a known world, or an arena.
 
-**Pack → Image maps** holds the pictures and the maps, and the tab **Design** of a map is its editor. **Views → Image maps**, key `I`, shows them without changing anything. **Edit in Pack**, or `E`, leads from there to the editor.
+**Pack → Image maps** lists the maps, each together with its picture, and the tab **Design** of a map is its editor. A picture has a line of its own when no map or more than one map uses it. **Views → Image maps**, key `I`, shows them without changing anything. **Edit in Pack**, or `E`, leads from there to the editor.
 
 ## The three parts
 
@@ -64,7 +64,7 @@ You can also make a map without a drawing: **Create heightmap** in the editor of
 
 | | Name | What it does |
 |---|---|---|
-| 1 | The list | Every map and picture of the pack |
+| 1 | The list | Every map of the pack, and the pictures that do not belong to a single map |
 | 2 | **Import image**, **Replace image** | Adds a picture, or puts another picture in place of the open one. Everything that uses it stays connected |
 | 3 | **Create image map** | Makes another map from the same picture |
 | 4 | **Save source**, and the arrow **Save interpretation** next to it | Downloads the picture as it is, or the picture as the map reads it |

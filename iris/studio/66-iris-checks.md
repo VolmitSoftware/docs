@@ -2,7 +2,7 @@
 title: "Iris Studio: Iris checks"
 description: "Generate one chunk or one region of your dimension with Iris and look inside"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, chunks, region, desktop"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -23,7 +23,7 @@ The checks need Iris. There are three cases:
 
 - **Desktop app:** Iris is part of the app. The checks run on your computer without any setup.
 - **Browser on the same computer as the desktop app:** the browser asks the app to generate. The page then asks for a **Preview code**. [Share the preview with the browser](/iris/studio/73-desktop-app#share-the-preview-with-the-browser) shows where it comes from. The first line of the side **Iris** says **Iris on Studio desktop** when it works.
-- **Browser alone:** the checks need the app. The [map](/iris/studio/50-maps) and the [3D world](/iris/studio/51-world-3d) work without it. They draw the land as Iris makes it, and rivers, ores and structures as a sketch.
+- **Browser alone:** the checks need the app. The [map](/iris/studio/50-maps) and the [3D world](/iris/studio/51-world-3d) work without it. They draw the land as Iris makes it, with rivers and plants as a sketch and without ores and structures.
 
 ## Check one chunk
 
@@ -59,7 +59,8 @@ The button with the arrow at the bottom right of the picture, **Download**, save
 </div>
 
 1. Click **Generate region 32 × 32**. Studio takes the region that contains your chunk.
-2. Wait until the region appears. The line next to **Cancel** counts the finished chunks. Depending on your computer this takes between ten seconds and a minute.
+2. Watch the region fill in from the middle outward: first the bare ground, then trees, structures, plants and ores. The line next to **Cancel** counts the finished chunks. Depending on your computer, the whole region takes between ten seconds and a minute. The chunks of a region that you have just seen in the [3D world](/iris/studio/51-world-3d) are there at once.
+   **Cancel** stops the rest. What is finished stays, and a line below the picture says how many chunks that is.
 3. Click **Show chunk** to go back to the single chunk, and **Show region** to see the region again.
 
 A region is numbered like the chunks: region 0, 0 holds the chunks 0 to 31, region -1, 0 the chunks -32 to -1 in X direction.
@@ -75,7 +76,8 @@ A region is numbered like the chunks: region 0, 0 holds the chunks 0 to 31, regi
 ## Read the result
 
 - **You see land.** Iris can load and use your files at this place.
-- **The page shows an error.** Iris stopped. The text names the file or the setting. Fix it and click the button again. **Project issues** in the top bar lists mistakes that Studio finds without Iris.
+- **The page says Iris cannot use this pack.** Iris stopped. Each line below names a problem, and a click on it opens the setting. Fix it, come back and click the button again. Until then the problem is also in [**Project issues**](/iris/studio/45-check-export#when-iris-refuses-the-pack) in the top bar.
+- **The page says Preview failed.** Iris stopped for a reason that has no place in the pack. The text says what happened.
 - **The rivers differ from the map.** The map in the browser sketches them. What you see here is what a server generates with the same version of Iris, the same pack and the same seed.
 
 One chunk tells you about one place. A dimension can still have trouble somewhere else, for example in a biome that is rare. To check a pack as a whole, use [Validate with Iris](/iris/studio/73-desktop-app#check-and-build-with-iris). To try many chunks in a row, use [Pregeneration](/iris/studio/65-pregeneration).

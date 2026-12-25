@@ -55,13 +55,18 @@ Explained on [Projects and templates](/iris/studio/44-projects-templates).
 | **Location …** | Shows one small sample place of this template in 3D. |
 | **My templates** | Opens the window with the templates that you saved. |
 | **Open folder** | Opens a pack from a folder on your disk. The desktop app also links the folder and saves into it. |
-| **Open ZIP** | Opens a pack from a ZIP file or a compiled `.iris` file. |
+| **Open ZIP** | Opens a pack from a ZIP file or a compiled `.iris` file. Opens the ZIP that you downloaded from GitHub. |
+| **Overworld** | Opens the newest state of the official Overworld from GitHub as a project. On the website you download the ZIP first and then open it. |
 | **Region 32 × 32** | Shows a sample region of 32 by 32 chunks in 3D. |
 | **Reload** | Loads the page again, after Studio could not load some of its files. |
+| **Remove …** | Asks before the project is removed from this device. |
+| **Remove** | Deletes the project with its history from this device. A linked folder stays on the disk. |
+| **Remove project** | Names the project, when it was saved and where it comes from. |
 | **Retry save** | Tries to store the project again. |
 | **Save recovery ZIP** | Saves every file of the project as a ZIP, also when it has errors. **Open ZIP** opens it again. |
 | **Saving draft** | Studio waits until your last changes are stored before it closes the project. |
 | **Terrain** | Shows a picture of the terrain with its main blocks, its height limits and its sea level. |
+| **Underworld** | Opens the newest state of the official Underworld from GitHub as a project. On the website you download the ZIP first and then open it. |
 | **Unsaved draft** | Opens when Studio could not store your last changes on this computer. |
 | **Use …** | Opens the dimension wizard with this template. |
 
@@ -85,10 +90,10 @@ Explained on [The workspace](/iris/studio/40-workspace).
 | **Light** | Dark text on a light screen. |
 | **Linked folder** | Opens the page of the folder that the project saves into. The desktop app has it. |
 | **Match system** | Takes light or dark from your computer. |
-| **Open …** | Opens the file that has the problem, at the setting that causes it. |
 | **Open Pack** | Opens the list in **Pack** where you make the first one. |
 | **Overview** | Opens the page with all kinds of files in the pack and the state of the project. |
 | **Pop out …** | Moves this picture into a window of its own. The desktop app has it. |
+| **Project issues** | Opens the list of all errors and warnings. It is part of the message that a view shows when Iris refuses the pack. |
 | **Projects** | Goes back to the start screen, after your last changes are stored. |
 | **Redo** | Makes the change again that you took back. |
 | **Refresh** | Draws the map again. |
@@ -118,12 +123,13 @@ Explained on [The workspace](/iris/studio/40-workspace).
 | **Choose start** | Opens the list **Start with**. |
 | **Choose type** | Opens the list **Shared settings**, where you pick which setting the file holds. |
 | **Create** | Makes the file and opens it. |
-| **Delete** | Asks before the file is taken out of the pack, and says how many links would lead nowhere. |
-| **Delete …** | Takes the file out of the pack. **Undo** brings it back. |
+| **Delete …** | Names the files that go, with the doors of an object, and lists what still uses them. `Enter` deletes, `Escape` cancels. |
+| **Delete** | Asks before the file is taken out of the pack, and lists what still uses it. **Undo** brings it back. |
 | **Duplicate** | Makes a copy of the file under another name. |
 | **Import image** | Asks for a PNG on your computer and copies it into the pack. |
 | **Import object** | Asks for an `.iob`, `.schem` or `.nbt` file on your computer and adds it to the pack as an object. |
 | **Import objects** | Asks for files with builds and opens the window that adds them to the pack. |
+| **Manage** | Opens the window to rename, copy, save or delete the file. |
 | **My templates** | Shows the parts that you have kept as templates. |
 | **Name** | The name that you see in Studio. The file name is made from it. |
 | **New …** | Opens the window that makes a new one of this kind. There you give it a name and choose how it starts. |
@@ -135,6 +141,7 @@ Explained on [The workspace](/iris/studio/40-workspace).
 | **Save file** | Saves this one file to your computer. |
 | **Search …** | Searches the names in this list. |
 | **Search pack** | Searches the names in the whole pack. |
+| **Select** | Turns selecting on in the object grid, with this object as the first. |
 | **Shared settings** | The settings that can be a file of their own, so that several places share them. |
 | **Show …** | Shows files of one type. The button has the name of the type that you see. |
 | **Show All** | Shows files of every type. The button is there when the list has more than one type. |
@@ -164,6 +171,7 @@ Explained on [Edit settings](/iris/studio/41-edit-settings).
 | **Close tabs to the left** | Closes the tabs before this one. |
 | **Close tabs to the right** | Closes the tabs after this one. |
 | **Compare …** | Shows the sketch of the current value next to the sketch of the value you try. |
+| **Delete resource** | Asks before the file is taken out of the pack. The keys `Delete` and `Backspace` do it too. |
 | **Details …** | Shows the details of the setting: its meaning, default, range and further actions. |
 | **Discard** | Puts the slider back to the value in the file. |
 | **Duplicate** | Puts a copy of the entry after it. |
@@ -199,8 +207,8 @@ Explained on [Edit settings](/iris/studio/41-edit-settings).
 | **Select …** | The free space behind a number or a switch. A click selects the setting, and turns a switch on or off. |
 | **Select variant** | Picks one variant of the recipe for this entry, or leaves the choice among all of them. |
 | **Selection** | Shows the text of the part that you have open. |
-| **Set …** | Lists only the settings that the file has. The number counts them. |
 | **Set** | Writes the text you typed into the file. **Enter** or a click elsewhere does the same. |
+| **Set …** | Lists only the settings that the file has. The number counts them. |
 | **Set … to …** | Writes this number into the setting. Shown when only a few numbers are allowed. |
 | **Set only** | Lists only the settings that the file already has. |
 | **Set text** | Writes the text from the window into the file. |
@@ -364,6 +372,7 @@ Explained on [Check and export](/iris/studio/45-check-export).
 
 | On screen | What it does |
 |---|---|
+| **All places of …** | Shows or hides every place with this issue. A click on a place opens the file there. |
 | **Apply replacement** | Writes the picked file into the settings. |
 | **Block compatibility (…)** | Opens the list of blocks that Studio does not know. They can come from another version or from a mod. |
 | **Block compatibility** | Blocks and block states that Studio does not know, because they are from another version or from a mod. |
@@ -375,6 +384,7 @@ Explained on [Check and export](/iris/studio/45-check-export).
 | **Design observations (…)** | Opens the notes about things that are allowed and may still surprise you. |
 | **Design observations** | Notes about things that are allowed and may still surprise you. |
 | **Details of …** | Opens what Iris says about this difference, file by file. The button shows how many files that are, and how many messages if there are more of them. |
+| **Discard my changes** | Takes the newer state for every file. **Undo** brings your changes back. |
 | **Export dimension** | Opens the page with all ways to save the pack. |
 | **Export pack folder** | Writes the pack as a folder on your computer. |
 | **Filter results** | Keeps the lines that contain this word. |
@@ -387,6 +397,7 @@ Explained on [Check and export](/iris/studio/45-check-export).
 | **Include objects** | Puts trees, rocks and other objects into the datapack. |
 | **Iris report** | What Iris found: errors that stop it, warnings, and what a datapack does differently. |
 | **Issue** | The whole text of an issue that belongs to no file. |
+| **Keep my changes** | Takes the newer state and keeps your files as they are, also those that changed in both. |
 | **Manage ignored warnings** | Opens the list of issues. The warnings that you hid can be shown again there. |
 | **Minecraft datapack** | Turns the dimension into a datapack that works without Iris, as far as Minecraft can do the same. |
 | **Minify JSON** | Leaves out spaces and line breaks, which makes the file smaller and harder to read. |
@@ -395,7 +406,7 @@ Explained on [Check and export](/iris/studio/45-check-export).
 | **New noise design** | Opens the window for a noise design, a noise that you put together from other noises. |
 | **New resource** | Opens the window that adds a file. |
 | **Open …** | Closes the panel and opens this file. |
-| **Project issues** | Opens the list of all errors, with a search field. A click on an error opens the file at the right place. The symbol appears when there are errors or warnings. |
+| **Project issues** | Opens the list of all errors and warnings, with a search field. Issues that say the same share one line. A click on an issue opens the file at the right place. The symbol appears when there are errors or warnings. |
 | **Region screenshot** | Opens a 3D picture of the present region, 512 by 512 blocks. **Save region PNG** below it saves the picture. |
 | **Remove unused files** | Leaves out files that the pack does not use. The project keeps them. |
 | **Repair** | Opens the window for a name that leads to no file. |
@@ -403,7 +414,7 @@ Explained on [Check and export](/iris/studio/45-check-export).
 | **Replacement resource** | The files that can stand in for the missing one. |
 | **Restore warning** | Counts a hidden warning again. |
 | **Retry** | Makes the region again after an error. |
-| **Review issues** | Lists every error that stops the export. |
+| **Review issues** | Opens the list of all errors and warnings. |
 | **Save …** | Saves the finished file and closes the window. |
 | **Save Git bundle** | Saves the file. The command in the window turns it into a folder. |
 | **Save report** | Saves the messages as a file. |
@@ -411,11 +422,13 @@ Explained on [Check and export](/iris/studio/45-check-export).
 | **Show … more** | Adds more files or messages to the list. |
 | **Show ignored (…)** | Adds the warnings that you have hidden to the list. |
 | **Show more messages** | Adds the next 24 messages. |
-| **Unlisted keys (…)** | Opens the list of files with names of settings that Iris does not know, often a typing mistake. |
-| **Unlisted keys** | Files with names of settings that Iris does not know, often a typing mistake. |
-| **Unused** | Files that nothing in the pack uses. Click one to open it. |
+| **Unlisted keys** | Names of settings that Iris does not know and leaves out. A name that looks like a slip of a real one is a warning. |
+| **Unlisted keys (…)** | Opens the list of names of settings that Iris does not know and leaves out. |
 | **Unused (…)** | Opens the list of files that nothing in the pack uses. |
+| **Unused** | Files that nothing in the pack uses. Click one to open it. |
 | **Unused files** | Opens the list of what **Remove unused files** leaves out. The button shows how many files that are and how large they are. |
+| **Update …** | Lists the files that you changed yourself since the state you started from, before the newer one comes in. |
+| **Update … to …** | Brings the newer state of the official pack from GitHub into the project. **Undo** goes back. |
 | **Update all … matching references** | Corrects every place that names the missing file, instead of this one alone. |
 | **Validate with Iris** | Lets Iris check the pack in a temporary copy. |
 | **VSCode and Zed files** | Adds the project files of both editors to the ZIP, the folder or the Git bundle, so that they know the settings of the pack. |
@@ -608,8 +621,8 @@ Explained on [Maps](/iris/studio/50-maps).
 | **Clear selection** | Drops the area that you dragged on the map. The numbers count the whole view again. |
 | **Density** | Sorts by how many objects Iris tries to place in a chunk when the chance hits. |
 | **Dock** | Brings the picture back from its own window into the main window. |
-| **Draw with Iris** | Draws the map with Iris itself. The desktop app has it. A second click goes back to the faster map of Studio. |
 | **Edit …** | Opens the placement of this row in **Pack**. |
+| **Exact map** | Draws the map exactly as the finished world has it, rivers included. The desktop app has it. A second click goes back to the quick map of Studio. |
 | **Go to position** | Closes the window and draws the map there. |
 | **Hide legend** | Hides the column with the legend. The **Legend** button on the map brings it back. |
 | **Hide objects** | Closes the list of objects. |
@@ -652,6 +665,7 @@ Explained on [3D world](/iris/studio/51-world-3d).
 | **Frame selection** | Centers the part between your cuts and makes it fill the view. |
 | **Live region** | Opens or closes a panel beside the editor that shows the region and follows your changes. |
 | **North region** | Goes to the region next to this one in the north, 512 blocks away. |
+| **Perspective** | Shows near blocks larger than far ones, in every 3D view. A second click goes back to the isometric view. |
 | **Pick starting block** | Lets you click a block and start walking there. A second click on the button turns this off. |
 | **Refresh region** | Makes the region again from the pack as it is. |
 | **Rivers in this region** | Opens the map **Rivers** with this region in its center. |
@@ -859,7 +873,6 @@ Explained on [Objects](/iris/studio/54-objects).
 | **All folders** | Opens the list of folders. The button stands there in a narrow window, with the name of the open folder. |
 | **Back to Objects** | Goes from the object back to the grid. The button stands there in a narrow window. |
 | **Delete** | Asks before the selected objects are taken out of the pack, and lists the files that use them. |
-| **Delete objects** | Says how many links would lead nowhere, and deletes the objects or leaves them. |
 | **Deselect …** | Takes this object out of the selection. |
 | **Done** | Ends selecting. `Escape` does it too. |
 | **Edit in Pack** | Shows the same grid in **Pack**, where you can import, place and delete. The key `E` does it too. |

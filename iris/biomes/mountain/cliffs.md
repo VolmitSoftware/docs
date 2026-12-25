@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mountain Cliffs"
 description: "Iris biome atlas entry for mountain/cliffs in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -45,7 +45,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:old_growth_spruce_taiga`; native-structure derivative `minecraft:old_growth_spruce_taiga`; no custom or scatter identities.
 - **Surface:** 1 block(s) at slope 0-2.6: `minecraft:grass_block`; 1-2 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:cyan_terracotta`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:cyan_terracotta`.
-- **Content:** No biome-local object, decorator, procedural, deposit, or effect rules.
+- **Content:** 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:sweet_berry_bush`, `minecraft:short_grass`, `minecraft:fern`.
 
 ## Underworld treatment
 
@@ -65,7 +65,7 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `cliffs` (20..240); combined authored contribution `20..240` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:old_growth_spruce_taiga` identity; surface 1 block(s) at slope 0-2.6: `minecraft:grass_block`; 1-2 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:cyan_terracotta`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; No biome-local object, decorator, procedural, deposit, or effect rules.
+- **Overworld:** `minecraft:old_growth_spruce_taiga` identity; surface 1 block(s) at slope 0-2.6: `minecraft:grass_block`; 1-2 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:cyan_terracotta`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:sweet_berry_bush`, `minecraft:short_grass`, `minecraft:fern`.
 - **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block(s) at slope 0-2.6: `minecraft:basalt`; 1-2 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:warped_nylium`; 6-18 block(s): `minecraft:blackstone`, `minecraft:basalt`; 1 decorator rule(s) (1 shared snippet reference(s)).
 
 ## Floating variants

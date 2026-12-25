@@ -2,7 +2,7 @@
 title: "Iris Studio: Uses"
 description: "See which file of a pack uses which, find missing files and check what a change will touch"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, references, pack, missing files"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -63,7 +63,7 @@ To repair it, click **Repair** at the end of the line. You can choose another fi
 
 ## Files that nothing uses
 
-An entry with `0` under **Used by** is not wrong, only unused. Iris does not load it into the world. [Export dimension](/iris/studio/45-check-export#project-health) and the overview list all of them under **Unused**.
+An entry with `0` under **Used by** is not wrong, only unused. Iris does not load it into the world. **Overview** lists all of them under [**Unused**](/iris/studio/45-check-export#project-health).
 
 An unused entry is often a forgotten step. If you made a biome and it never appears, look here first: some region has to name it.
 

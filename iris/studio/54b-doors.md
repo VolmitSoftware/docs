@@ -2,7 +2,7 @@
 title: "Iris Studio: Doors"
 description: "Mark the doorways of your own rooms and houses, so that Iris can join them to others"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, objects, doors, structures, dungeons"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -76,11 +76,11 @@ The list says what is wrong with it, and [Project issues](/iris/studio/45-check-
 | **Lies outside the object, which is …** | Correct **X**, **Y** or **Z**, or the size. This happens after you replace the object with a smaller or larger one |
 | **Overlaps door …** | Move one of the two |
 | **Needs a door** | The file has no door in it. Add one or delete the file |
-| **Needs …** with the name of an object | The object of these doors is not in the pack. Bring it back or delete the file |
+| **Needs …** with the name of an object | The object of these doors is not in the pack. Bring it back, or delete the file under **Pack → Doors**, which lists such files |
 
 ## The file
 
-The doors of `objects/keep/hall.iob` are in `doors/keep/hall.json`. **Pack** lists these files under **Doors**. Their tab **Design** has the same picture with the button **Open object**.
+The doors of `objects/keep/hall.iob` are in `doors/keep/hall.json`. The file belongs to the object, so the lists and the search show only the object.
 
 Studio makes the file with the first door and deletes it with the last one. It goes along when you rename, copy or delete the object, and when you [save a structure as a template](/iris/studio/63c-own-pieces#keep-the-set-as-a-template). All settings are in the [reference](/iris/studio/settings/doors).
 

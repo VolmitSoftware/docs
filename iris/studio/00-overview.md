@@ -2,7 +2,7 @@
 title: "Iris Studio: Overview"
 description: "What Iris Studio is for, how it works together with Iris and your server, and which pages to read"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -45,7 +45,7 @@ Studio does not need Iris or a server while you design. You need both when you w
 
 ## What Studio can do
 
-- Start a dimension from a finished landscape or from an empty field.
+- Start a dimension from a finished landscape, from an empty field or from one of the two packs of Iris.
 - Shape hills, coasts, rivers and caves with numbers, noise pictures or image maps.
 - Choose the blocks of the ground, down to the ores in the rock.
 - Place trees, rocks and buildings, import what you built in Minecraft and assemble towns from it.
@@ -70,6 +70,7 @@ Studio does not need Iris or a server while you design. You need both when you w
 | Find a button | [Screen tour](/iris/studio/03-screen-tour), or [Controls](/iris/studio/90-controls) for the complete list |
 | Understand one design step | The pages from [Project and Foundation](/iris/studio/30-wizard-project) to [Review](/iris/studio/39-wizard-review) |
 | Change a dimension that exists | [Workspace](/iris/studio/40-workspace) and [Change settings](/iris/studio/41-edit-settings) |
+| Change the Overworld or the Underworld of Iris | [Official packs](/iris/studio/44-projects-templates#official-packs) |
 | Know what one setting does | [Settings](/iris/studio/80-settings) |
 | Use something you built in Minecraft | [Objects](/iris/studio/54-objects#import-your-own-object), and [Structures from your own pieces](/iris/studio/63c-own-pieces) for whole buildings and dungeons |
 | Edit the files in VSCode, Zed or another program | [Linked folder](/iris/studio/73b-linked-folder) |

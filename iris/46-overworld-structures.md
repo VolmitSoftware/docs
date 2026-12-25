@@ -2,7 +2,7 @@
 title: "Built-In Pack Structures"
 description: "The towns, castles, ruins, sites and dungeons that generate in the built-in Overworld and Underworld packs, and where to find them"
 published: true
-date: 2026-12-24T20:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, overworld, underworld, structures"
 editor: markdown
 dateCreated: 2026-12-23T06:00:00.000Z
@@ -46,7 +46,7 @@ The tables name [regions](/iris/12-regions), single biomes, and these groups of 
 A few biomes differ from the rest of their region:
 
 - `tundra/autumn`, `tundra/forest` and `tundra/redwood-forest` belong to both Forests and Tundra. They have the buildings and sites of both.
-- `tundra/frosted-peaks`, `tundra/frosted-peaks-extended`, `vanilla/stony_peaks` and `vanilla/sunflower_plains` are snowy and have the buildings and sites of Frozen. Crypts, dungeons and mines are those of their own region.
+- `tundra/frosted-peaks`, `tundra/frosted-peaks-extended` and `vanilla/stony_peaks` are snowy and have the buildings and sites of Frozen. Crypts, dungeons and mines are those of their own region.
 - In Estranged, hamlets, towns and castles are [crooked](#crooked-places) or in ruins, and forts are ruins.
 - In `temperate/roughplains`, `vanilla/cherry_grove`, `tropical/volcanic-plains` and `tropical/volcanoes`, hamlets, towns and castles are ruins. Only [pagoda places](#pagoda-places) are lived in there: the town and the castle in `temperate/roughplains`, all of them in `vanilla/cherry_grove`, the castle and the shrine in the two volcanic biomes.
 
@@ -124,7 +124,7 @@ One ruin stands on its own: a wall, a corner, an arch, a few pillars, a colonnad
 |-----|-------------------|-------|
 | `generated/ruin/house-ruins` | One ruin of old stone | Forests, Swamp, Temperate, Tropical, Tundra, `mushroom/forest`, `mushroom/forest-extended`, `mushroom/plains` |
 | `generated/menhir/dark-menhir` | One standing stone of blackstone | `tropical/volcanic-plains`, `tropical/volcanoes` |
-| `generated/menhir/frozen-menhir` | One standing stone of pale stone bricks and diorite | `tundra/frosted-peaks`, `tundra/frosted-peaks-extended`, `vanilla/stony_peaks`, `vanilla/sunflower_plains` |
+| `generated/menhir/frozen-menhir` | One standing stone of pale stone bricks and diorite | `tundra/frosted-peaks`, `tundra/frosted-peaks-extended`, `vanilla/stony_peaks` |
 | `generated/menhir/pale-menhir` | One standing stone of white marble | `temperate/roughplains`, `vanilla/cherry_grove` |
 
 ## Hamlets
@@ -169,7 +169,7 @@ A town has townhouses, cottages, an inn, a chapel and a smithy around a square, 
 | `generated/ruined-town/ruined-plains-town` | A ruined town of white walls and dark timber | Estranged, Forests, Temperate |
 | `generated/ruined-walled-town/ruined-desert-walled-town` | A sandstone town and its wall in ruins | Hot deserts |
 | `generated/ruined-walled-town/ruined-jungle-walled-town` | A town of mossy stone and bamboo and its wall in ruins | Tropical |
-| `generated/ruined-walled-town/ruined-northern-walled-town` | A town of cobblestone and spruce and its wall in ruins | Tundra, `vanilla/stony_peaks`, `vanilla/sunflower_plains` |
+| `generated/ruined-walled-town/ruined-northern-walled-town` | A town of cobblestone and spruce and its wall in ruins | Tundra, `vanilla/stony_peaks` |
 | `generated/ruined-walled-town/ruined-plains-walled-town` | A town of white walls and dark timber and its wall in ruins | Forests, Temperate |
 
 ## Stockades and forts
@@ -184,7 +184,7 @@ A stockade is a longhouse, a stable, a smithy and a few cottages inside a timber
 | `generated/fort/savanna-fort` | A mud brick fort | Hot, outside the deserts |
 | `generated/ruined-fort/ruined-desert-fort` | A sandstone fort in ruins | Hot deserts |
 | `generated/ruined-fort/ruined-jungle-fort` | A mossy stone brick fort in ruins | Tropical |
-| `generated/ruined-fort/ruined-northern-fort` | A cobblestone fort in ruins | Frozen, Terralost, Tundra, `vanilla/stony_peaks`, `vanilla/sunflower_plains` |
+| `generated/ruined-fort/ruined-northern-fort` | A cobblestone fort in ruins | Frozen, Terralost, Tundra, `vanilla/stony_peaks` |
 | `generated/ruined-fort/ruined-plains-fort` | A stone brick fort in ruins | Estranged, Forests, Temperate |
 | `generated/ruined-fort/ruined-savanna-fort` | A mud brick fort in ruins | Hot, outside the deserts |
 

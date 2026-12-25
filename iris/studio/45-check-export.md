@@ -2,7 +2,7 @@
 title: "Iris Studio: Check and export"
 description: "What every message means, how to fix it, and all the ways to take your pack with you"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, export, issues, zip, datapack"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -18,7 +18,7 @@ The sign at the top right of the workspace tells you how the pack is doing:
 |---|---|
 | None | Nothing to do |
 | Yellow triangle | Warnings. The pack works, but something may not be what you want |
-| Red sign | At least one error. You cannot export until it is fixed |
+| Red sign | At least one error. Fix it before you export |
 
 Click it to see the list.
 
@@ -28,11 +28,14 @@ Click it to see the list.
 |---|---|
 | **Filter results** | Finds messages by a name or a word |
 | A message | The upper line says what is wrong, the lower one where. Click it to go to that setting |
+| A message with an arrow | Several places have the same problem, for example **4 places in 4 files**. Click it to see them below, then click one to go there |
 | **Repair** | Helps with a [missing file](#repair-a-missing-file) |
-| The crossed-out eye | **Ignore warning**. Hides it until you close the project |
+| The crossed-out eye | **Ignore warning**. Hides the message with all its places until you close the project |
 | **Show ignored** | Shows the hidden ones, where **Restore warning** brings them back |
 
-Errors cannot be ignored.
+An error is something that Iris refuses. A warning is something that Iris reads differently from what is written, or a name that looks like a typing mistake. Errors cannot be ignored.
+
+The numbers above the list count messages, not places. Hints about your world, unused files and unknown settings that don't look like a typing mistake are not in this list. You find them under [Project health](#project-health).
 
 ## Repair a missing file
 
@@ -66,12 +69,16 @@ If you deleted the entry by mistake, **Undo** is quicker.
 | **Needs …** | A setting names something that does not exist | Click **Repair** |
 | **Needs a region** | A dimension has no region, so it has no land | Open the dimension and add an entry to `regions` |
 | **Needs land biomes** | A region has no biome for land | Open the region and add an entry to `landBiomes` |
-| **Must be one of …** | A number that is not allowed here | Click the message and choose one of the listed numbers |
+| **Has no layout** | A structure has no `layout`, so Iris has nothing to build | Open the structure, choose its kind in the tab **Design**, and [fill it](/iris/studio/63b-generated-structures#start-without-a-template) |
+| **Unknown noise style “…”** | Iris has no noise of this name | Click the message and choose a style |
+| **Unknown value “…”** | The setting takes a name from a list, and this one is not in it | Click the message and choose one from the list |
+| **Unknown key “…”, which Iris refuses** | Caves, 3D terrain and the weighted biomes and regions of a list allow only settings that Iris knows | Correct the name of the setting or remove it |
+| **… is below the minimum of …**, **… is above the maximum of …**, **Must be one of …** | A number that Iris does not take here, for example in a loot table, a recipe, a cave or the layout of a structure | Click the message and choose a number that is allowed |
 | **Cannot read …** | The file is not valid JSON. This happens with packs that were edited by hand | Open the file in a text editor, fix the place it names and open the pack again |
 | **Must contain a JSON object** | The file is empty or holds something else | The same |
 | **Creates a circular block reference to …** | A block of your pack is based on itself, maybe through another one | Open one of them and choose a normal block |
-| **minPicked exceeds maxPicked** and similar | The smallest number is above the largest | Swap them or change one |
-| **logicalHeight must be between 0 and …**, **dimensionHeight needs a range …** | The height of the world, its logical height and the sea level do not fit together | Click the message, then **Edit build limits** |
+| **Min picked exceeds max picked** and similar | The smallest number is above the largest | Swap them or change one |
+| **Must be between 0 and … blocks**, **Needs a range …**, **Choose a floor …**, **Choose a height …** | The height of the world, its logical height and the sea level do not fit together | Click the message. The panel **Build limits** opens |
 | **Is not an object that Iris can load** | The `.iob` file of a placed object has an old format or holds something else | Click the message, then replace the object with a schematic or with a build you save with [`/iris object save`](/iris/19-objects) |
 | **… is not a tunnel or cavern.** | An underground river needs a cave that is a tunnel or a cavern | Choose another cave |
 | A message about `hydrology` or `hydrologyPolicy` | Rivers, lakes or cave water have a value that cannot work. The message says what to set, for example **Choose at least one block for …** | Click it. [Water](/iris/studio/60-hydrology) explains the settings |
@@ -83,12 +90,25 @@ A warning never stops an export.
 
 | Message | What it means | What to do |
 |---|---|---|
-| **Unlisted keys: …** | The entry has settings that this version of Iris does not know. Iris ignores them | Nothing. If you typed the name yourself, look for a typing mistake |
-| **Has an unlisted value …** | A name that is not in the list, for example a creature of a mod | Check the spelling, or leave it if the mod is on the server |
-| **Is outside the suggested range** | The number is allowed but unusual | Look at the preview. If it looks right, leave it |
-| **… is outside the block catalog** | Neither Minecraft nor a mod that Studio knows has a block of this name | Check the spelling or choose another block |
+| **Unknown key “…”, perhaps “…”** | Iris does not know the setting and ignores it. The name looks like a slip of the second one | If you meant the second one, set it and remove the first |
+| **Unknown value “…”** | The name is not in the list. Iris loads the pack, but does not use what is written here | Check the spelling or choose one from the list |
+| **… is below the minimum of …**, **… is above the maximum of …**, **Must be one of …** | Iris changes the number when it loads the pack, so the world does not use the one in the file | Choose a number that is allowed |
+| **… exceeds …** in a spawner | The smallest number is above the largest. Iris swaps them | Swap them or change one |
+| **… is outside the block catalog** | Minecraft, or a mod that Studio knows, has no block of this name | Check the spelling or choose another block |
 | **… has no listed state …** | The block does not have this state, for example after you changed the block but not its states | Open the block and choose the state again |
-| **Unused resources refer to …** | Something that nothing uses needs a thing that is missing | Delete the unused entry or repair it |
+
+Studio has no message for a block of a mod or plugin that it does not know, because it cannot say whether the block exists. [Blocks from mods](/iris/studio/57-blocks-mods) shows how Studio gets to know them.
+
+## When Iris refuses the pack
+
+When Iris can't load the pack, a view that needs it shows a red panel in place of the picture, or above the last one.
+
+| Title | What it means |
+|---|---|
+| **Iris cannot use this pack** | Lists up to five problems. Click one to open the setting that causes it. The button **Project issues** opens the whole list |
+| **Preview failed** | Iris stopped for a reason that has no place in the pack. The text says what happened |
+
+The problems from Iris are in **Project issues** too, as errors, until you change the setting. In the design steps there is no list, so the panel shows the text alone.
 
 ## Project health
 
@@ -99,15 +119,15 @@ A warning never stops an export.
 | | Name | What it does |
 |---|---|---|
 | 1 | The buttons | The [ways to export](#export) your pack |
-| 2 | The result | **Local reference checks passed.** means that you can export. Otherwise it says how many issues are left, with the first ones and **Review issues** below |
-| 3 | **Design observations** | Hints about your world, for example a land biome without trees and plants. If you want bare ground there, do nothing. Otherwise [add plants](/iris/studio/17-course-plants) |
+| 2 | The result | **Local reference checks passed.** means that you can export. Otherwise it says how many issues are left, with the first ones and **Review issues** below. **… errors from Iris** counts what only Iris [reported in a view](#when-iris-refuses-the-pack). You can still save the pack with these, but Iris will refuse it on a server too |
+| 3 | **Design observations** | Hints about your world, for example a land biome without trees and plants. If you want bare ground there, do nothing. Otherwise [add plants](/iris/studio/17-course-plants). **Unused resources refer to …** means that something nothing uses names a missing file |
 
 There can be more groups. Click one to see what is in it.
 
 | Group | What it lists |
 |---|---|
 | **Block compatibility** | Blocks and states that are not in the block catalog |
-| **Unlisted keys** | Entries with settings that Iris does not know |
+| **Unlisted keys** | Settings that Iris does not know and ignores, each with the places that have it. If you typed one yourself, look for a typing mistake |
 | **Unused** | Only in **Overview**. Everything that the dimension does not use. It does no harm. The export can [leave it out](#leave-out-unused-files) |
 
 If you ignored warnings, **Manage ignored warnings** brings you to them.

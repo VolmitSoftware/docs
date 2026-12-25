@@ -2,7 +2,7 @@
 title: "Course 3: Biomes"
 description: "Divide the land into pine forest, meadow, highlands, beach and sea, and choose how large they are"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, course, biomes, regions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -12,7 +12,7 @@ Pine Coast has hills and water, and everything on it is the same grass. In this 
 
 ![Finished land: a wide bay, green hills, a flat meadow and high mountains](https://media.volmitsoftware.com/iris-assets/studio/course/biomes-done.webp)
 
-Iris built the land in this picture. The preview in the browser shows the same hills and coasts in the same places. Only trees, caves and rivers are a [sketch](/iris/studio/01-concepts#sketch) there.
+Iris built the land in this picture. The preview in the browser shows the same hills and coasts in the same places. Only trees, plants and rivers are a [sketch](/iris/studio/01-concepts#sketch) there.
 
 This is the longest lesson of the course. The numbered steps are what you do. The tables explain the settings, and you can come back to them later. Studio saves by itself, so you can stop after any part.
 

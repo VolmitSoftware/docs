@@ -2,7 +2,7 @@
 title: "Caves & Carving"
 description: "Iris documentation: Caves & Carving"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -341,7 +341,7 @@ Snippet key: `cave-profile`. Valid on **dimension**, **region**, and **biome**.
 
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|
-| `sampleStep` | int 1..8 | `1` | Keep at 1 or 2 for detailed cave shapes. Values of 3 or higher produce blocky 2x2 walls and uncarved horizontal bands |
+| `sampleStep` | int 1..8 | `1` | Keep at 1 or 2 for detailed cave shapes. Values of 3 or higher produce blocky 2x2 walls |
 | `adaptiveSampling` | boolean | `true` | Reduces generation work when `sampleStep` is 1 or 2. Leave enabled for normal use |
 | `adaptiveSampleStep` | int 2..4 | `2` | Controls how conservatively adaptive sampling preserves detail: 2 favors detail, while 4 permits more approximation |
 | `adaptiveThresholdMargin` | double 0..1 | `0.04` | Raise to preserve more detail near cave edges when adaptive sampling clips thin tunnels |

@@ -2,7 +2,7 @@
 title: "Iris Studio: The workspace"
 description: "How Views, Pack, Iris, the tabs and the panels of a project fit together"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, workspace, pack, tabs"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -110,7 +110,7 @@ A pack is a folder of files. Studio sorts them by what they are for, so you do n
 | **Trees**, **Plants and rocks**, **Objects**, **Recipes** | Small things that stand in the land. A saved object is always the same, a recipe builds a new one each time | `objects`, `procedural` |
 | **Castles**, **Dungeons**, **Towns**, **Structures** | Large places that Iris puts together from many parts | `structures` |
 | **Building parts** | The houses, towers and other models these places are made of. Studio puts an object or a recipe here when structures use it | `objects`, `procedural` |
-| **Doors** | The [doorways](/iris/studio/54b-doors) of saved rooms and houses, which Iris joins to others | `doors` |
+| **Doors** | [Doorways](/iris/studio/54b-doors) whose saved room or house is missing from the pack. All others belong to their object and are set there | `doors` |
 | **Creatures**, **Spawns** | Animals and monsters, and where and when they appear | `entities`, `spawners` |
 | **Loot** | What chests and creatures give | `loot` |
 | **Markers** | Named places inside a build, for example where a creature stands | `markers` |
@@ -121,9 +121,18 @@ A pack is a folder of files. Studio sorts them by what they are for, so you do n
 
 Files that Iris does not read, such as a license or the settings of another editor, stay out of these lists. They are still in the ZIP when you export.
 
+Some files are a part of one other entry, and the lists show only that entry:
+
+- the doors of a saved object
+- an image that one image map uses
+- a building that only one structure has, when both have the same name
+- a shared setting that places one thing in a layout, when both have the same name
+
+You find and change such a part in the entry it belongs to. When you delete the entry, its parts go with it.
+
 ### Names
 
-Studio shows names, not files. A biome in the file `biomes/hot/beach.json` is called **Beach**. If the pack has a second beach, both names get an addition that tells them apart, such as **Beach · Hot**. The key, which is the path of the file without its ending, is only in the tab **Source**, in the exported pack and in the few settings that show their raw value. You can still paste a key into **Search pack**, and the entry comes first.
+Studio shows names, not files. A biome in the file `biomes/hot/beach.json` is called **Beach**. If the pack has a second beach, both names get an addition that tells them apart, such as **Beach · Hot**. The key, which is the path of the file without its ending, is only in the tab **Source**, in the exported pack and in the few settings that show their raw value. You can still paste a key into **Search pack**, and the entry comes first. The key of a part leads to the entry it belongs to.
 
 ### The list of a kind
 
@@ -136,7 +145,7 @@ Studio shows names, not files. A biome in the file `biomes/hot/beach.json` is ca
 | 3 | **Search** and the kind | Searches in this list only |
 | 4 | **By name**, **By use** | Sorts by name, or puts first what most other things use. With **By use**, every line shows how many places use it |
 | 5 | **All** | Limits the list to one type. It is there where a kind has several, such as objects and recipes |
-| 6 | An entry | Its picture and its name. Click it to open it |
+| 6 | An entry | Its picture and its name. Click it to open it. Right-click it for **Duplicate**, **Manage** and **Delete** |
 
 The lists of trees, plants, objects, recipes and building parts have one more button beside **New**: **Object grid** shows [all of them as pictures](/iris/studio/54-objects#the-object-grid).
 
@@ -192,8 +201,9 @@ Objects and images are not made of settings, so they come from files on your com
 | 7 | **Pop out Preview** | On **Preview** and **Design**: puts the picture into [a window of its own](#a-preview-in-its-own-window) |
 | 8 | **Find nested settings** | Searches all settings, also deep inside |
 | 9 | **Duplicate resource** | Makes a copy under another name |
-| 10 | **Manage resource** | Rename, copy, save or delete |
-| 11 | **Open editors** | Lists all open entries, for when the tabs do not fit |
+| 10 | **Delete resource** | Asks whether to [take the entry out of the pack](#delete-an-entry) |
+| 11 | **Manage resource** | Rename, copy, save or delete |
+| 12 | **Open editors** | Lists all open entries, for when the tabs do not fit |
 
 **Design** can have tabs of its own. A dimension and a biome have **Geography**, **Materials** and **Water**, and a region has **Geography** and **Water**. Studio remembers the one you chose last.
 
@@ -205,7 +215,7 @@ Right-click a tab for **Close tab**, **Close other tabs**, **Close tabs to the l
 
 ## Rename, copy and delete
 
-All of this is in **Manage resource**, the three dots at the top right of an open entry.
+**Manage resource**, the three dots at the top right of an open entry, has all of this in one panel.
 
 ![The Manage resource panel with numbered places](https://media.volmitsoftware.com/iris-assets/studio/workspace/manage.webp)
 
@@ -216,7 +226,7 @@ All of this is in **Manage resource**, the three dots at the top right of an ope
 | 3 | **Duplicate** | Asks for a name and makes a copy. Other entries keep using the original |
 | 4 | **Save as template** | Keeps the entry and all it needs for [other projects](/iris/studio/44-projects-templates#save-a-template) |
 | 5 | **Save file** | Downloads this one file |
-| 6 | **Delete** | Takes the entry out of the project |
+| 6 | **Delete** | [Takes the entry out of the project](#delete-an-entry) |
 | 7 | **Used by** | What uses this entry, each with the setting that does it. Click one to go to that setting |
 
 <div class="studio-demo">
@@ -228,12 +238,20 @@ All of this is in **Manage resource**, the three dots at the top right of an ope
 2. Type `Quiet Hills` into **Name** and click **Rename**. The file of the biome is now `biomes/quiet-hills.json`.
 3. Click the region under **Uses**. Its list of land biomes already names the biome by its new name.
 
-When you delete an entry, Studio first asks **Delete from the draft?** and tells you how many references would break. Click **Delete** with the name of the kind, for example **Delete biome**, to go on. What used it shows up in [Project issues](/iris/studio/45-check-export#repair-a-missing-file), where you can choose a replacement. **Undo** brings the entry back. The main dimension of a project has no **Delete**.
-
 A pack can hold a second dimension. **Use for preview** in its panel **Manage resource** makes it the main one, which all views show.
 
 > Renaming the main dimension changes the identifier of the project. Worlds and server settings that use the old identifier do not follow.
 {.is-warning}
+
+### Delete an entry
+
+1. Click **Delete resource**, the bin at the top right of an open entry. `Delete` or `Backspace` does the same. In a list, right-click the entry and choose **Delete**.
+2. The panel names the files that go. If something uses them, it says how many references will break and lists them under **Used by**. Click one to look at it first.
+3. Click **Delete** or press `Enter`. **Cancel** or `Escape` leaves everything as it is.
+
+The next entry of the list opens. What used the deleted entry shows up in [Project issues](/iris/studio/45-check-export#repair-a-missing-file), where you can choose a replacement. **Undo** brings the entry back with all its parts. The main dimension of a project can't be deleted.
+
+To delete several objects at once, [select them in the grid](/iris/studio/54-objects#the-object-grid).
 
 ## See what points where
 
@@ -256,6 +274,8 @@ The tab **Uses** of an open entry has two lists.
 | 3 | **My templates** | Adds something you or Iris made before |
 | 4 | **History**, **Export dimension** | The [earlier versions](/iris/studio/43-search-history#look-at-an-older-version), and [saving the pack](/iris/studio/45-check-export#export) |
 | 5 | **Project health** | What has to be fixed before you can export, and hints about the design |
+
+A project from an [official pack](/iris/studio/44-projects-templates#official-packs) also shows its state from GitHub among the buttons, such as **Overworld 7a4c9b4**.
 
 [Check and export](/iris/studio/45-check-export) explains every message.
 
@@ -310,6 +330,7 @@ More buttons can appear in this line:
 |---|---|
 | **Unsaved** | Studio could not store your work. Click it and see [Recover a draft](/iris/studio/43-search-history#recover-a-draft) |
 | **Folder not saved**, **… conflicts** and others | The [linked folder](/iris/studio/73b-linked-folder#is-everything-saved) needs you |
+| **Overworld 7a4c9b4** and similar | The project is an official pack. Click the button to ask GitHub for a [later state](/iris/studio/44-projects-templates#update-an-official-pack) |
 | **Agent access (MCP)** | Always, in the desktop app. It lets [other programs](/iris/studio/74-mcp) work on your project |
 | **Textures offline** | Studio could not load the pictures of the blocks. Click it, then **Retry** |
 

@@ -71,7 +71,7 @@ The number does not know how large an object is. A meadow with ten bushes per ch
 
 ### Colors with the desktop app
 
-When Iris itself draws the map, after a click on **Draw with Iris** in the [desktop app](/iris/studio/73-desktop-app), each layer has one hue: yellow-green for objects, green for decorators and blue for layers. White stands for nothing, a pale color for a small share and the full color for the heaviest biome. A plant that grows several blocks tall counts once.
+When Iris itself draws the map, after a click on **Exact map** in the [desktop app](/iris/studio/73-desktop-app), each layer has one hue: yellow-green for objects, green for decorators and blue for layers. White stands for nothing, a pale color for a small share and the full color for the heaviest biome. A plant that grows several blocks tall counts once.
 
 ## What the numbers do to a server
 

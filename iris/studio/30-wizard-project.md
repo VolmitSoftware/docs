@@ -2,7 +2,7 @@
 title: "Iris Studio: Design steps, Project and Foundation"
 description: "How the twelve design steps of a dimension work, and what the first two of them set"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, reference, design steps"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -118,7 +118,7 @@ Below the picture stand the foundation, the lowest and the highest block of the 
 
 Maps and **3D** open at the place nearest to X 0, Z 0 where Studio finds enough land and several biomes. Another foundation or another **World seed** can open another place. After you have moved or zoomed the map once, it stays where you put it, in every step.
 
-> **Iris** below a map means that the picture comes from the same calculation as the finished world. With the same seed, regions, biomes, coasts and hills lie where the map shows them. **Sketched rivers** behind it means that Studio drew the water itself, so a river can run somewhere else in the finished world. **No 3D terrain** means that the design has rock that hangs over or stands apart, and the picture leaves it out. Rivers, ponds and lakes are in **3D** and on the maps of the step [Water](/iris/studio/35-wizard-water). The map **Height** shows only the beds they cut into the land. The [desktop app](/iris/studio/73-desktop-app) shows the finished land with its rivers.
+> **Exact** below a map means that the finished world with the same seed looks like this: regions, biomes, coasts and hills lie where the map shows them. **Estimate** means that one part is missing, and the words behind it say which. With **sketched rivers**, Studio drew the water itself, so a river can run somewhere else in the finished world. With **no 3D terrain**, the design has rock that hangs over or stands apart, and the picture leaves it out. Rivers, ponds and lakes are in **3D** and on the maps of the step [Water](/iris/studio/35-wizard-water). The map **Height** shows only the beds they cut into the land. The [desktop app](/iris/studio/73-desktop-app) shows the finished land with its rivers.
 {.is-info}
 
 ### 3D land
@@ -132,7 +132,7 @@ Maps and **3D** open at the place nearest to X 0, Z 0 where Studio finds enough 
 | 3 | The **X** ruler | Cuts from the west and the east |
 | 4 | **Walk around** | Puts you on the ground. Walk with `W` `A` `S` `D` and drag to look around |
 | 5 | **Pick starting block** | Click a block to start the walk there |
-| 6 | **Frame selection** | Centers the part that the rulers leave over and shows all of it, however close you were |
+| 6 | **Frame selection** | Centers the part that the rulers leave over and shows all of it, however close you were. The button beside it, **Perspective**, draws near blocks [larger than far ones](/iris/studio/51-world-3d#turn-move-and-zoom) |
 | 7 | **Surface** | Removes all three cuts |
 | 8 | The status | How the picture was made, which region it shows and the seed |
 

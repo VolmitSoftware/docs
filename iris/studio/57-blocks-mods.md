@@ -2,7 +2,7 @@
 title: "Iris Studio: Blocks and mods"
 description: "Give a block a name of its own, choose a replacement for servers that don't have it, and use blocks from mods and plugins"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, blocks, mods, plugins, backup"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -107,7 +107,7 @@ There are two ways to choose such a block:
 - **With a connection.** [Connect Studio to the server](/iris/studio/70-connect-server). The picker then has all blocks of the server, and you search for them by name.
 - **Without one.** Type the full id into **Find a block**, with its colon. **No block matches this search.** appears, and below it the button **Select** with your id.
 
-Without a connection, Studio has no picture for the block. The picker and the editor show a small cube icon, and cross-sections and the land draw a plain light cube. The word **Unknown** stands beside the name, and [Project issues](/iris/studio/45-check-export#project-issues) reports that the block is outside the block catalog. The pack works all the same. Compare the id with the one in the mod, because a typing error looks exactly like this.
+Without a connection, Studio has no picture for the block. The picker and the editor show a small cube icon, and cross-sections and the land draw a plain light cube. The word **Unknown** stands beside the name. The pack works all the same. Compare the id with the one in the mod, because a typing error looks exactly like this. [Project issues](/iris/studio/45-check-export#project-issues) can't tell you either: without a connection, Studio does not know which blocks the mod has. With one, it reports an id that the server does not have.
 
 If the block has states that Studio doesn't know, click **Set state** in the picker. Type the name under **State name**, such as `facing`, and the value under **State value**, such as `north`. **Reset states** removes them all.
 

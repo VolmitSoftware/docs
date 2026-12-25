@@ -2,7 +2,7 @@
 title: "Iris Studio: Connect an assistant (MCP)"
 description: "Let a program on your computer read and edit the open project in the desktop app"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, desktop, mcp"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -70,9 +70,9 @@ If your program answers **Open a project in Iris Studio desktop and enable Agent
 | `iris_references` | Shows what a file uses and what uses it | **Read only** |
 | `iris_validate` | Lists errors and warnings of the project | **Read only** |
 | `iris_views`, `iris_viewport` | Take a picture of what you see in Studio at this moment | **Read only** |
-| `iris_render`, `iris_map`, `iris_region` | Make a picture of a resource, a map or a whole region of 512 by 512 blocks with Iris | **Read only** |
+| `iris_render`, `iris_map`, `iris_region` | Make a picture of a resource, a map or a whole region of 512 by 512 blocks with Iris. With `perspective` set to `true`, `iris_render` draws near blocks larger than far ones | **Read only** |
 | `iris_open` | Switches Studio to a view, a page or an entry of the pack | **Edit draft** |
-| `iris_edit` | Changes up to 256 places in one step. It can also try a change without keeping it | **Edit draft** |
+| `iris_edit` | Changes up to 256 places in one step. It can also try a change without keeping it. When it deletes a file, the parts of that file go too, such as the doors of an object, and the answer names them | **Edit draft** |
 | `iris_undo`, `iris_redo` | Take back the last change of the assistant, or repeat it. They refuse if you changed something since | **Edit draft** |
 
 `iris_open` takes the names that you see in Studio: a view such as `Structures`, a layer of the map as `Map: Rivers`, or a page of the side **Iris** such as `Monitor`.

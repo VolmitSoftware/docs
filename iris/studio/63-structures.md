@@ -2,7 +2,7 @@
 title: "Iris Studio: Structures"
 description: "Look at a town, a castle or a dungeon, go through its plan step by step, and choose where in the world it may stand"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, structures, villages, dungeons, placement"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -25,13 +25,13 @@ Both have the tabs **Structure** and **Placement**.
 
 | | Name | What it does |
 |---|---|---|
-| 1 | The list | Every castle, dungeon, town and other structure of the pack. Click one to look at it |
+| 1 | The list | Every castle, dungeon, town and other structure of the pack. Its picture has the theme, the wear and the wall of the structure. Click one to look at it |
 | 2 | **Structure**, **Placement** | The buildings, or the map with the places |
 | 3 | **Decay** | Shows everything older. This changes only the picture. **Reset decay** goes back to the value in the file |
 | 4 | A picture | One building of the structure. Click it to open its file. **Missing** in place of a picture means that the pack does not have this file |
 | 5 | **Edit in Pack** | Opens the structure with its settings |
 
-In the browser Studio draws each building on its own, and the walls, rooms and corridors that Iris builds for the structure. An [assembly](/iris/studio/63b-generated-structures#assemblies) also has a picture of its pieces joined together. **Sketch** and the number of objects above the pictures tell you that you see this. For the whole place with its roads and its ground you need the [desktop app](/iris/studio/73-desktop-app), or a [browser linked to it](/iris/studio/73-desktop-app#share-the-preview-with-the-browser). There Iris makes the plan, as it does in the world.
+In the browser Studio draws each building on its own, with the theme and the wear of the structure, and the walls, rooms and corridors that Iris builds for the structure. An [assembly](/iris/studio/63b-generated-structures#assemblies) also has a picture of its pieces joined together. **Sketch** and the number of objects above the pictures tell you that you see this. For the whole place with its roads and its ground you need the [desktop app](/iris/studio/73-desktop-app), or a [browser linked to it](/iris/studio/73-desktop-app#share-the-preview-with-the-browser). There Iris makes the plan, as it does in the world.
 
 ## Go through the plan
 

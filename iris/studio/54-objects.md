@@ -2,7 +2,7 @@
 title: "Iris Studio: Objects"
 description: "Find, import and export trees, rocks and buildings, and decide where they stand in the world"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, objects, placement, trees"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -28,7 +28,7 @@ The grid shows every object and recipe of the pack as a picture. Press `O` to op
 | 6 | **Import** | [Adds objects from files](#import-your-own-object) |
 | 7 | An object | Its picture, its name and its size: width, height and depth. Each variant of a recipe has a picture of its own, with its number after the name |
 
-In **Pack**, a click on an object opens [its editor](#the-editor). In **Views**, the object opens beside the grid, with its blocks and [doors](/iris/studio/54b-doors), and **Compare** puts [two of them side by side](/iris/studio/55-object-designer#compare-objects).
+In **Pack**, a click on an object opens [its editor](#the-editor), and a right-click offers **Select**, **Duplicate**, **Manage** and **Delete**. In **Views**, the object opens beside the grid, with its blocks and [doors](/iris/studio/54b-doors), and **Compare** puts [two of them side by side](/iris/studio/55-object-designer#compare-objects).
 
 **Fix leaves** beside **Import** looks at all objects that the grid shows and [gives their leaves the logs they need](#fix-leaves).
 
@@ -50,7 +50,7 @@ In a narrow window, the button **All folders** opens the list of folders, and an
 | **Export** | [Saves them as files](#export-objects) |
 | **Fix leaves** | [Grows branches to leaves without a log](#fix-leaves). Recipes have no such button |
 | **Place** | Asks for a biome or region and adds one placement with all of them. Iris picks one of them for every copy. The placement opens in the settings |
-| **Delete** | Removes them from the pack. The panel first lists the files that use them |
+| **Delete** | Removes them from the pack. The panel first names them and lists what uses them. The key `Delete` does the same |
 
 **Done** or `Esc` ends the selection. In **Views**, only **Export** is there.
 
@@ -65,7 +65,7 @@ The editor is the tab **Design** of an object in **Pack**. The pack sorts its ob
 | 1 | List | The entries of this kind, by name. **New** adds one |
 | 2 | Preview | The object. Right-drag turns it, scroll zooms, left-drag moves it |
 | 3 | **X**, **Y** and **Z** sliders | Cut slices off. The one on the right takes the top away, layer by layer |
-| 4 | **Frame selection**, **Surface**, **Fit object**, **Download** | Bring the camera to the part you left visible, take the cuts back, show the whole object, or [save it](/iris/studio/47-download-blocks) as a picture, a schematic or an object |
+| 4 | **Frame selection**, **Perspective**, **Surface**, **Fit object**, **Download** | Bring the camera to the part you left visible, draw near blocks [larger than far ones](/iris/studio/51-world-3d#turn-move-and-zoom), take the cuts back, show the whole object, or [save it](/iris/studio/47-download-blocks) as a picture, a schematic or an object |
 | 5 | **Import objects**, **Replace object** | Add objects from files, or swap the blocks of this one and keep its name |
 | 6 | **Place object** | Puts the object into a biome or region |
 | 7 | **Used by** | The files that place this object, each with the setting that names it. Click one to open it there |
@@ -182,7 +182,8 @@ The ZIP keeps the folders of the pack. A recipe is saved once for each marked va
 |---|---|
 | Work on an object in Minecraft | Export it as a schematic, load it with WorldEdit, change it and save it. Then open the object and click **Replace object**. [Download blocks](/iris/studio/47-download-blocks) has the commands |
 | Swap the blocks of an object that is placed already | Open its tab **Design** and click **Replace object**. The name stays, so all placements show the other model |
-| Rename, copy or delete one object | Click the three dots, **Manage resource**, above the preview |
+| Rename or copy one object | Click the three dots, **Manage resource**, above the preview |
+| Delete one object | Click the bin, **Delete resource**, beside them. Its [doors](/iris/studio/54b-doors) go with it |
 
 ## Place an object in a biome
 
@@ -438,7 +439,7 @@ A fixed object stands there whatever the land is like. Iris does not look for th
 ## Remove an object
 
 - **From a biome:** open **Design → Geography** of the biome and click **Remove** in the row of the object. The object itself stays in the pack.
-- **From the pack:** open the object, click **Manage resource** (the three dots) and then **Delete**. For several at once, mark them in [the grid](#work-on-several-objects). Look at **Used by** first, and remove the placements there. A placement whose object is missing puts nothing into the world, and [the check](/iris/studio/45-check-export) lists it as an error.
+- **From the pack:** open the object and click **Delete resource**, the bin above the preview. For several at once, mark them in [the grid](#work-on-several-objects). Look at **Used by** in the panel before you click **Delete**, and remove the placements there first. A placement whose object is missing puts nothing into the world, and [the check](/iris/studio/45-check-export) lists it as an error.
 
 Changes to a placement show in land that Iris has not made yet. Places where players have been keep what they have, see [Changes on a server](/iris/studio/71-server-changes).
 

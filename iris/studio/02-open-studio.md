@@ -2,7 +2,7 @@
 title: "Iris Studio: Open Studio"
 description: "Use Iris Studio in the browser or install the app for macOS, Windows or Linux, and move projects between computers"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, install, desktop"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -19,7 +19,7 @@ Any current desktop browser works, for example Chrome, Edge or Safari. Studio us
 | What | What for | Without it |
 |---|---|---|
 | Site data (cookies and storage) | Keeps your projects and the block pictures | You can work, and the project is gone when you close the page |
-| WebGL 2 | Draws the 3D land with the graphics card | Studio draws it with the processor. Turning the land is slower |
+| WebGL 2 | Draws the 3D land with the graphics card | Studio draws it with the processor. The picture can get coarser while you turn the land |
 
 Studio stores your projects in this browser, on this computer. They are not on a website. Another browser on the same computer has a list of its own.
 
@@ -97,7 +97,7 @@ The start page shows your version at the bottom left. Use the Iris version with 
 | | Browser | App |
 |---|---|---|
 | Every design step, view and setting | Yes | Yes |
-| Map and 3D land | The land where Iris puts it, with sketched rivers, trees and caves | The finished land, made by Iris |
+| Map and 3D land | The land where Iris puts it, with sketched rivers, trees and plants | The finished land, made by Iris |
 | Templates, history, undo | Yes | Yes |
 | Save and open ZIP files | Yes | Yes |
 | Open a pack folder | As a copy | As a [linked folder](/iris/studio/73b-linked-folder) that stays the same as the project |

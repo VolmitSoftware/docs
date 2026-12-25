@@ -2,7 +2,7 @@
 title: "Iris Studio: Recipe editor"
 description: "Design a tree, a rock or a house from parts, and compare two models side by side"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, objects, procedural, designer, compare"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -103,6 +103,7 @@ Give a part a **Role** early on. Parts with the same role are made of the same b
 | **Object layer**, the ruler on the right (**Y**) | Cuts off the top or the bottom, so you can look into a crown or a room |
 | **Z range**, **X range** | Cut off slices from the sides |
 | **Frame selection** | Centers the picture on what the rulers leave |
+| **Perspective** | Draws near blocks [larger than far ones](/iris/studio/51-world-3d#turn-move-and-zoom) |
 | **Surface** | Clears all three cuts |
 | **Fit object** | Puts the camera back to where it started and shows the whole object |
 | **Download** | [Saves the variant](/iris/studio/47-download-blocks) as a picture, a schematic or an object, with the cuts you made |

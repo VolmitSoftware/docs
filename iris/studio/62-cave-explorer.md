@@ -2,7 +2,7 @@
 title: "Iris Studio: Caves"
 description: "Look at the caves of a whole region, design rooms, tunnels and pillars, fill them with water or lava and decide where they appear"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, caves, carving, pillars"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -39,7 +39,7 @@ Two things make a cave. The **cave** in the pack is the shape: rooms, tunnels, p
 | 3 | **West region**, **North region**, **South region**, **East region**, **Rivers in this region**, **Refresh region** | The same buttons as in the [3D world](/iris/studio/51-world-3d). **Live region** and **Pop out Region caves** are here, too |
 | 4 | Rulers **X**, **Y** and **Z** | Cut the picture from any side. Drag one of the two numbers of a ruler |
 | 5 | **Fit view**, **3D**, **Section** | Brings all caves into view, and switches between the caves and a flat cut |
-| 6 | **Frame selection**, **All** | Zooms to the part that is left after cutting, and removes the cuts |
+| 6 | **Frame selection**, **Perspective**, **All** | Zooms to the part that is left after cutting, draws near caves [larger than far ones](/iris/studio/51-world-3d#turn-move-and-zoom), and removes the cuts |
 | 7 | **Opening**, **Water**, **Lava** | The colors |
 | 8 | **Save picture** | Saves what you see as an image |
 
@@ -59,7 +59,7 @@ Use this picture to answer the questions a single cave cannot answer: Are there 
 
 | | Name | What it does |
 |---|---|---|
-| 1 | List | Every cave of the pack. Some of them are [noise caves](#noise-caves), which have other settings |
+| 1 | List | Every cave of the pack, with a picture from above of 128 by 128 blocks, cut open at its height. Some of them are [noise caves](#noise-caves), which have other settings |
 | 2 | **Cave templates** | Makes a [new cave](#make-a-cave) |
 | 3 | **Assign cave** | Decides [where the cave is used](#decide-where-it-appears). The button beside it saves a picture |
 | 4 | **Across X**, **Across Z**, **From above**, **3D cutaway** | How the sample is cut: along the X axis, along the Z axis, level like a floor plan, or as a block you can turn |
@@ -275,6 +275,8 @@ Pools with plants, rims and lids are another setting. They belong to the cave bi
 
 The tab **Position** moves the cube that you see. It changes nothing in the world.
 
+A cave opens at X 0, Z 0, in the middle of the heights where it can lie. If there is almost no opening there, or almost no rock, Studio opens it at another place that shows more of its shape. With another seed or **Seed offset** Studio looks for a place again, unless you have chosen one yourself.
+
 | Name | What it does |
 |---|---|
 | **X**, **Y**, **Z** | The middle of the sample in block coordinates |
@@ -301,19 +303,30 @@ A **module** adds one more noise in a band of heights. **Add module** asks for i
 
 ## Sketch and Iris
 
-The browser draws a sketch. The line below the sample says so: **Iris noise · sketched caves**. The patterns are the ones of the game. Sizes, pillars and fluids are close, the exact place of each room is not.
+The code of Iris carves every cave you see here, with the settings of the file, in the browser and in the desktop app. The line below the sample says what it shows, for example **Iris · Pillar halls · flat ground at Y 77 · seed 1337**.
+
+| Part of the line | What it means |
+|---|---|
+| **Iris** | Shape, pillars and fluids are the ones of the game |
+| **Iris shape, sketched blocks** | The sample is painted with **Blocks**. Iris makes the shape, and Studio lays the blocks, plants and pools on it. The tab **Preview** says this too, with the heights that the picture covers |
+| **flat ground at Y …** | The cave lies alone below level ground, 14 blocks above the sea level of the dimension. In the game, hills and valleys change it near the surface |
+| **world terrain** | The cave lies below the land of your dimension. **Sample design** and **Combined carving** show it like this |
+| **seed …** | The seed of the world |
+
+**Region caves** is below flat ground too when the browser draws it alone, and it is cut from columns of 4 by 4 blocks. Rivers, plants and rocks in it are a sketch.
 
 The [desktop app](/iris/studio/73-desktop-app) and a [browser linked to it](/iris/studio/50-maps#get-exact-maps) have more buttons:
 
 | Name | What it does |
 |---|---|
-| **Sample design** | Lets Iris calculate this cave alone |
-| **Combined carving** | Calculates all caves that exist at this place |
+| **Sample design** | Shows this cave alone below the land of your dimension |
+| **Combined carving** | Shows all caves that exist at this place |
 | **Design**, **Combined** | Switches between the two |
-| **Density** | Shows how close the rock is to being carved. Blue is low, red is high |
-| **Difference** | Compares the two: mint is in both, gold only in this design, pink only in the combined caves |
+| **Difference** | There after both buttons. Compares the two: mint is in both, gold only in this design, pink only in the combined caves |
 
 **Difference** answers why a cave looks different in the game: pink areas come from another cave.
+
+[Noise caves](#noise-caves) also have **Density** beside **Blocks**, **Geometry** and **Biome**, in the browser as well. It shows how close the rock is to being carved. Blue is low, red is high.
 
 ## In the game
 

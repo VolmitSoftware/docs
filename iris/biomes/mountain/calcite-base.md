@@ -2,7 +2,7 @@
 title: "Biome Atlas — Calcite Peaks"
 description: "Iris biome atlas entry for mountain/calcite-base in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,7 +44,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:windswept_hills`; native-structure derivative `minecraft:windswept_hills`; no custom or scatter identities.
 - **Surface:** 2 block(s) at slope 0-3.6: `minecraft:grass_block`; 2 block(s) at slope 3.6-13.6: `minecraft:calcite`. Wall palette: `minecraft:stone`.
-- **Content:** No biome-local object, decorator, procedural, deposit, or effect rules.
+- **Content:** 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:oxeye_daisy`, `minecraft:pink_tulip`, `minecraft:lily_of_the_valley`, `minecraft:short_grass`.
 
 ## Underworld treatment
 

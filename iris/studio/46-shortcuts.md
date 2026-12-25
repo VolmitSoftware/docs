@@ -2,7 +2,7 @@
 title: "Iris Studio: Keyboard and mouse"
 description: "Every key and every mouse movement that Iris Studio understands"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, shortcuts, keyboard, mouse"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -40,6 +40,7 @@ On a Mac, use `Command` wherever this page says `Ctrl`. Both work.
 | `Ctrl` + `F` | Opens **Find nested settings** when something is open under **Pack** |
 | `E` | **Edit in Pack**: opens the thing you see in a view, or the grid of objects |
 | `V` | **Show in Views**: shows the thing that is open under **Pack** |
+| `Delete` or `Backspace` | [Deletes](/iris/studio/40-workspace#delete-an-entry) what is open under **Pack**, or the objects you marked in the grid. A panel asks first: `Enter` deletes, `Esc` cancels |
 | `/` | Opens the list of shortcuts |
 | `Esc` | Closes what is on top. See [Escape](#escape) |
 | Back and forward buttons of the mouse | Go to the place you visited before, and forward again |

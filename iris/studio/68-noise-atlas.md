@@ -137,7 +137,7 @@ These settings belong to the picture. The first three exist for styles only, bec
 
 ### Values
 
-The chart below the picture counts how often each value appears: bars on the left are low land, bars on the right are high land. Beside the word **Iris** you read the smallest and the largest value, the **Mean**, and how many values are *clipped* or *invalid*. [Read the picture](/iris/studio/58-noise#read-the-picture) explains them.
+The chart below the picture counts how often each value appears: bars on the left are low land, bars on the right are high land. Beside the word **Exact** you read the smallest and the largest value, the **Mean**, and how many values are *clipped* or *invalid*. [Read the picture](/iris/studio/58-noise#read-the-picture) explains them.
 
 The pictures are exact, in the browser too: Studio draws them with the same noise code as Iris. While it says **Refining…**, a coarse picture stands in for the fine one.
 

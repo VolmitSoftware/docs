@@ -2,7 +2,7 @@
 title: "Iris Studio: The words"
 description: "Dimension, region, biome, generator, palette, seed and every other word in Studio, explained with pictures"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, glossary, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -211,7 +211,7 @@ Minecraft saves 32 by 32 chunks in one file. That is a square of 512 by 512 bloc
 
 ![Nine region files on a map. The one in the middle, r.0.0, is divided into its 1024 chunks](https://media.volmitsoftware.com/iris-assets/studio/learn/files.webp)
 
-In the 3D world you type these numbers behind **MCA region**, in **X** and **Z**. The three letters are the ending of the file: `r.0.0.mca`.
+In the 3D world you type these numbers behind **Region**, in **X** and **Z**. The file itself ends in `.mca`, as in `r.0.0.mca`.
 
 ### Pregeneration
 
@@ -249,7 +249,7 @@ A ZIP is one file with the whole pack inside. You use it as a backup, to move a 
 
 ### Sketch
 
-In the browser, Studio works out the land with the same code as Iris. Regions, biomes, coasts and the height of the ground lie where the finished world has them. What runs through the ground and stands on it is a sketch: rivers, caves, trees and plants have the right kind, size and number, but other places. The line below the 3D picture then says **Iris ground · sketched details**. The [desktop app](/iris/studio/73-desktop-app) contains Iris itself and shows the finished land. [What a sketch leaves out](/iris/studio/51-world-3d#what-a-sketch-leaves-out) has the details.
+In the browser, Studio works out the land with the same code as Iris. Regions, biomes, coasts and the height of the ground lie where the finished world has them. The caves have the shape that Iris gives them, except close to the surface. What stands on the ground and flows over it is a sketch: rivers, trees and plants have the right kind, size and number, but other places. The line below the 3D picture then says **Estimate**. The [desktop app](/iris/studio/73-desktop-app) contains Iris itself and shows the finished land. [What a sketch leaves out](/iris/studio/51-world-3d#what-a-sketch-leaves-out) has the details.
 
 ### Schema version
 

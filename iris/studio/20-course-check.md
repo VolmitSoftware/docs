@@ -2,7 +2,7 @@
 title: "Course 10: Check and Save"
 description: "Find mistakes before your players do, save the pack as a ZIP and keep versions you can go back to"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, course, check, export, history"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -26,9 +26,9 @@ Pine Coast is complete. Before it goes to a server, you check it, save it and le
 </div>
 
 1. Look at the top right. A yellow triangle means warnings, a red sign means errors. No sign means that Studio found nothing. This is how Pine Coast looks when you have done all lessons.
-2. Break something on purpose to see an error. Open **Pack → Terrain shapes → Hills**. Click the three dots at the top right (**Manage resource**), then **Delete** and **Delete terrain shape**.
-3. The red sign appears. Click it. **Project issues** opens and lists everything, the errors first. Without the terrain shape **Hills**, four biomes have lost their shape, which gives four errors.
-4. Read a line. It names the biome and what is missing there. A click on the line opens the biome at the setting that causes the error.
+2. Break something on purpose to see an error. Open **Pack → Terrain shapes → Hills**. Click the bin at the top right (**Delete resource**). The panel lists the four biomes that use the shape. Click **Delete**.
+3. The red sign appears. Click it. **Project issues** opens and lists everything, the errors first. Four biomes have lost their terrain shape. They have the same problem, so they share one line.
+4. Read the line. It names what is missing, and below it says **4 places in 4 files**. Click it to see the four biomes. A click on one of them opens it at the setting that causes the error.
 5. Click **Undo** in the top bar. The terrain shape is back and the sign is gone.
 
 ![Project issues with three numbered places](https://media.volmitsoftware.com/iris-assets/studio/course2/issues.webp)
@@ -36,12 +36,12 @@ Pine Coast is complete. Before it goes to a server, you check it, save it and le
 | | Name | What it does |
 |---|---|---|
 | 1 | The count | Errors have to be fixed. Warnings are advice |
-| 2 | A line | Names the place and the problem. Click it to go there |
+| 2 | A line | Names the problem and how many places have it. Click it to see them. A problem in a single place names that place, and a click goes there |
 | 3 | **Repair** | Lets you choose another file in place of the missing one, or make a new one |
 
 **Undo** takes the last change back, which is the quickest way out right after a mistake. **Repair** helps when the mistake is older.
 
-A line with a warning has a crossed-out eye, **Ignore warning**, in place of **Repair**. It hides the line. **Show ignored** lists the hidden ones, and **Restore warning** beside a line makes it count again. Typical warnings name a block or a setting that Studio does not know.
+A line with a warning has a crossed-out eye, **Ignore warning**, in place of **Repair**. It hides the line. **Show ignored** lists the hidden ones, and **Restore warning** beside a line makes it count again. A typical warning names a block that does not exist, or a setting whose name looks like a typing mistake.
 
 Studio also has advice about the design. A biome without plants is no mistake, but maybe you forgot them. You find such advice under **Design observations**, in the **Overview** and in **Export dimension**. Pine Coast has none.
 

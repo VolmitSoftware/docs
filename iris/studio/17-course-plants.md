@@ -2,7 +2,7 @@
 title: "Course 7: Plants and Trees"
 description: "Fill the bare land with grass, flowers, pines, boulders and sea plants"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, course, plants, trees, decorators"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -197,7 +197,7 @@ You will add things that do not fit. Nothing is lost: every change can go back.
 |---|---|
 | A set of plants | Open the biome, click **Design** and **Geography**, and click the X (**Remove cover 2**) at the end of its line |
 | A tree or a boulder from one biome | The same place. Objects stand above the plants under **Vegetation and objects**, each with its own X |
-| The tree itself, everywhere | Remove it from the biomes first. Then open it in **Pack** and choose **Manage resource**, **Delete** and **Delete tree** |
+| The tree itself, everywhere | Remove it from the biomes first. Then open it in **Pack**, click the bin at the top right (**Delete resource**) and then **Delete** |
 | Your last step | **Undo** in the top bar, or `Ctrl` + `Z` (`Command` + `Z` on a Mac) |
 
 The X takes the plant out of the biome and leaves its file in the pack. You can place it again at any time.

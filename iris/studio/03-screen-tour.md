@@ -2,7 +2,7 @@
 title: "Iris Studio: Screen tour"
 description: "Every part of the screen in Iris Studio: the start page, the design steps and the workspace"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -14,16 +14,17 @@ Most buttons in the bars have a picture and no text. Rest the pointer on one and
 
 ## The start page
 
-![The start page with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/learn/start.webp)
+![The start page with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/learn/start.webp)
 
 | | Name | What it does |
 |---|---|---|
 | 1 | **Project** | **Create dimension** starts the design steps from nothing. **Open folder** opens a pack folder from your computer, and in the app it stays [linked](/iris/studio/73b-linked-folder). **Open ZIP** opens a pack as a ZIP or a compiled `.iris` file. **Connect to server** gets a pack from a [running server](/iris/studio/70-connect-server) |
-| 2 | **Library** | **My templates** keeps designs you want to use again, and has parts of Iris's own packs to copy from. **Browse blocks** shows every block |
-| 3 | **Recent projects** | Your projects on this computer, with the time of the last change. Click one to go on with it. The button beside it is **Duplicate** and makes a copy. Projects with the same name get a number, such as **amber-hills (2)** |
-| 4 | **Start from a template** | Thirteen beginnings, from an empty field to a whole overworld. Click one to see it on the right |
-| 5 | The preview | A real piece of the landscape, made by Iris. The next picture explains it |
-| 6 | **Theme** | Dark or light colors |
+| 2 | **Official packs** | **Overworld** and **Underworld**, the two packs of Iris. The app downloads the one you click and opens it as a project, the website shows the [two steps](/iris/studio/44-projects-templates#official-packs) for it |
+| 3 | **Library** | **My templates** keeps designs you want to use again, and has parts of Iris's own packs to copy from. **Browse blocks** shows every block |
+| 4 | **Recent projects** | Your projects on this computer, with the time of the last change. Click one to go on with it. **Duplicate** beside it makes a copy, and **Remove** deletes it. Projects with the same name get a number, such as **amber-hills (2)** |
+| 5 | **Start from a template** | Thirteen beginnings, from an empty field to a whole overworld. Click one to see it on the right |
+| 6 | The preview | A real piece of the landscape, made by Iris. The next picture explains it |
+| 7 | **Theme** | Dark or light colors |
 
 The line at the bottom shows the version of Studio and the Minecraft version whose blocks and mobs it knows. On the right it says **Offline authoring** in the browser and **Local Iris engine** in the app.
 
@@ -36,7 +37,7 @@ The line at the bottom shows the version of Studio and the Minecraft version who
 | 1 | **Use template** | Copies the landscape into the design steps |
 | 2 | The tabs | **Iris samples** shows finished land. **Terrain** shows a cut through the ground. The colored tabs show one [region](/iris/studio/01-concepts#region) each |
 | 3 | The rulers | Three blue bars, one for each direction. Drag an end to cut the land open and look inside |
-| 4 | The tools | **Walk around** and **Pick starting block** put you on the ground, **Frame selection** fits the land into the picture and **Surface** removes all cuts |
+| 4 | The tools | **Walk around** and **Pick starting block** put you on the ground, **Frame selection** fits the land into the picture, **Perspective** draws near blocks larger than far ones, and **Surface** removes all cuts |
 | 5 | The places | **Region 32 × 32** is the whole piece, 512 by 512 blocks. The small pictures show single spots up close, such as a house or a waterfall |
 
 Click the picture once to load the land. Then hold the right mouse button and drag to turn it. Hold the left button and drag to move it. Scroll to come closer. Every 3D picture in Studio works this way. Only the pictures of templates need the first click.
@@ -141,7 +142,7 @@ The header above the picture is the same everywhere. **Edit in Pack** opens the 
 | **World** | **Dimension**, **Regions**, **Biomes** |
 | **Land** | **Terrain shapes**, **Noise designs**, **Image maps**, **Water**, **Caves** |
 | **Nature** | **Trees**, **Plants and rocks**, **Objects**, **Recipes** |
-| **Buildings** | **Castles**, **Dungeons**, **Towns**, **Structures**, **Building parts**, **Doors** |
+| **Buildings** | **Castles**, **Dungeons**, **Towns**, **Structures**, **Building parts** |
 | **Life** | **Creatures**, **Spawns**, **Loot**, **Markers** |
 | **Shared** | **Shared settings**, **Blocks**, **Mods** |
 
@@ -175,7 +176,7 @@ The third side has the work that Iris does itself, and the connection to a serve
 
 ![The buttons in the corner of a map, with the scale beside them](https://media.volmitsoftware.com/iris-assets/studio/learn/map-tools.webp)
 
-From left to right: **Zoom in**, **Zoom out**, **Position** and **Legend**. **Position** moves the map to coordinates you type and changes the [seed](/iris/studio/01-concepts#seed). **Legend** hides or shows the side panel. The app has one more button, **Draw with Iris**. The text beside them is the scale. A larger number shows more land.
+From left to right: **Zoom in**, **Zoom out**, **Position** and **Legend**. **Position** moves the map to coordinates you type and changes the [seed](/iris/studio/01-concepts#seed). **Legend** hides or shows the side panel. The app has one more button, [**Exact map**](/iris/studio/73-desktop-app#exact-maps). The text beside them is the scale. A larger number shows more land.
 
 ### The bottom bar
 
@@ -197,6 +198,7 @@ More buttons appear here when they are needed:
 | **Unsaved** | Your browser or disk refused to store the project. Click it to try again or to save a ZIP |
 | **Textures offline** | The block pictures could not be loaded. Click it to try again |
 | **Folder not saved**, **… conflicts** and others | The [linked folder](/iris/studio/73b-linked-folder#is-everything-saved) needs you |
+| **Overworld 7a4c9b4** and similar | The project is an [official pack](/iris/studio/44-projects-templates#official-packs). The button names the state it has from GitHub, and reads **Update Overworld to c8aa75e** when there is a later one |
 | **Agent access (MCP)** | Only in the app. Lets [other programs](/iris/studio/74-mcp) edit the project |
 
 ## Panels and messages

@@ -2,7 +2,7 @@
 title: "Course 11: Play and Improve"
 description: "Take the finished pack to a Minecraft server, walk around in your dimension and keep improving it"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, course, server, paper, singleplayer"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -163,7 +163,7 @@ In the game you see the progress in a bar at the top of the screen. The console 
 
 ### Look around
 
-This is the land you know from the map in the browser. With the same seed the regions, biomes, coasts and hills lie at the same coordinates. The rivers, the lakes, the caves and every single tree are new to you: the browser only sketched them, and Iris chose their places when it built the world. Everybody who uses your pack with the seed `1337` gets the land you see now.
+This is the land you know from the map in the browser. With the same seed the regions, biomes, coasts and hills lie at the same coordinates. The halls and tunnels below it are the ones from **Region caves**, except close to the surface. The rivers, the lakes and every single tree are new to you: the browser only sketched them, and Iris chose their places when it built the world. Everybody who uses your pack with the seed `1337` gets the land you see now.
 
 A fresh server starts you in survival mode, where you walk. To fly, type `/gamemode creative` and press the space bar twice. `/gamemode spectator` also takes you through walls and into the caves, and `/gamemode survival` brings you back.
 

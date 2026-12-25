@@ -60,7 +60,7 @@ The keys work while you are not typing in a field or working in the settings of 
 | 1 | Toolbar | Refreshes the map and switches lines, shading and water. [More below](#the-toolbar) |
 | 2 | Layers | The tabs from **Biomes** to **Layer load** |
 | 3 | **Edit in Pack** | Opens the thing you clicked, ready to be changed. [More below](#from-the-map-to-the-settings) |
-| 4 | **Iris  ·  sketched rivers** | Says who calculated the map. [More below](#sketch-or-exact) |
+| 4 | **Estimate  ·  sketched rivers** | Says what the map is missing. An exact map has nothing here. [More below](#sketch-or-exact) |
 | 5 | **Zoom in**, **Zoom out**, **Position**, **Legend**, **Objects in view** | Zooms, jumps to coordinates, and shows the legend or the [objects of the area](#objects-of-the-area) on the right. The number is the [scale](#move-zoom-and-jump) |
 | 6 | Readout | The name, X and Z of the spot under the pointer. On the layer **Height** also Y, the height of the ground |
 | 7 | Map center | X and Z of the middle of the map |
@@ -280,16 +280,15 @@ Three things need Iris itself, and the map in the browser leaves them out or ske
 - **Terrain in three dimensions**, such as overhangs that a biome asks for with [`terrain3D`](/iris/47-volumetric-terrain). The map shows the ground without them.
 - **The terrain transform** of a dimension, with which [another program](/iris/11-dimensions#external-terrain-transforms) changes the land once more.
 
-### Who calculated the map
+### What the map is missing
 
-The label at the top left of the map tells you what is missing.
+The label at the top left of the map tells you what is missing. Without a label, everything on this layer is what the game generates.
 
 | Label | What it means |
 |---|---|
-| **Iris** | Everything on this layer is what the game generates |
-| **Iris  ·  sketched rivers** | The land is exact. The water, and the valleys it cuts, are a sketch |
-| **Iris  ·  no 3D terrain**, **no terrain transform** | On the layer **Height**: the pack uses one of the two and the browser leaves it out |
-| **Refining…** | The app shows a quick map first, and the finished one is on its way |
+| **Estimate  ·  sketched rivers** | The land is exact. The water, and the valleys it cuts, are a sketch |
+| **Estimate  ·  no 3D terrain**, **no terrain transform** | On the layer **Height**: the pack uses one of the two and the browser leaves it out |
+| **Refining…** | You see a quick map, and the exact one is on its way |
 | **Planning water…** | Iris is still working out where the water runs |
 | **Partial coverage** | The layer **Rivers** was stopped before it was finished |
 | **Some rivers are missing** | An exact map shows so much land that Iris leaves out rivers it has not planned yet. Zoom in, or open **Rivers** for this place first |
@@ -306,7 +305,7 @@ The layer **Biomes** leaves out water that would be too small to see:
 
 ### Get exact maps
 
-The [desktop app](/iris/studio/73-desktop-app) has Iris built in and needs no server. **Rivers** is exact there from the start. For the other layers, click **Draw with Iris** at the bottom left of the map.
+The [desktop app](/iris/studio/73-desktop-app) has Iris built in and needs no server. **Rivers** is exact there from the start. For the other layers, click **Exact map** at the bottom left of the map.
 
 A browser can borrow the Iris of a desktop app that runs on the same computer:
 
@@ -314,4 +313,4 @@ A browser can borrow the Iris of a desktop app that runs on the same computer:
 2. In the desktop app, open **Iris** in the sidebar, then **Connection**, and click **Share preview**. A code appears. It works once, for ten minutes.
 3. In the browser, open **Iris**, then **Connection**. Paste the code into **Preview code** and click **Connect preview**.
 
-The rivers on the map are now the ones of the finished world, and **sketched rivers** disappears from the label. Editing the project on either side ends the link, because the two no longer hold the same files. **End preview link** on the page **Connection** ends it by hand.
+The rivers on the map are now the ones of the finished world, and the label disappears. Editing the project on either side ends the link, because the two no longer hold the same files. **End preview link** on the page **Connection** ends it by hand.

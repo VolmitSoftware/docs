@@ -310,7 +310,7 @@ Every biome counts its height from the sea level. When you raise the sea by 10 b
 
 ## How exact the small map is
 
-The line below the map ends with the seed and names who drew it. **Iris** means that every border lies where Iris puts it in the game. The map shows regions and biomes only, without rivers. [Sketch or exact](/iris/studio/50-maps#sketch-or-exact) explains the maps that Studio has to sketch.
+The line below the map begins with **Exact** and ends with the seed. **Exact** means that every border lies where Iris puts it in the game. The map shows regions and biomes only, without rivers. [Sketch or exact](/iris/studio/50-maps#sketch-or-exact) explains the maps that Studio has to sketch.
 
 ## Everything in the game
 

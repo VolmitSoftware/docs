@@ -2,7 +2,7 @@
 title: "Course 6: Caves"
 description: "Carve halls and tunnels below Pine Coast, open them to the surface and cover them in moss"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, course, caves, underground"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -164,7 +164,7 @@ The blue lines at the back are sinking rivers, on their way down to their lakes.
 
 The page [Caves](/iris/studio/62-cave-explorer) explains every setting and shows the other nine templates.
 
-> This is a sketch: the size and the depth of the caves are right, the places are not. The [desktop app](/iris/studio/73-desktop-app) shows the caves that Iris builds.
+> The halls and tunnels have the shape and the place that Iris gives them. Only close to the surface they differ, because this picture leaves out the hills above them. The sinking rivers are a sketch. The [desktop app](/iris/studio/73-desktop-app) shows everything as Iris builds it.
 {.is-info}
 
 ## Check your work

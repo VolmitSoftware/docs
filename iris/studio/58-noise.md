@@ -81,7 +81,7 @@ Below the picture stands a small chart. Each bar counts how often a value appear
 
 ![Measuring a part of the picture](https://media.volmitsoftware.com/iris-assets/studio/generators/noise-measure.webp)
 
-The word **Iris** beside the numbers means that the picture shows the exact values. Studio uses the same noise code as Iris, in the browser too. While it still says **Refining…**, a coarse picture stands in. With **Solo** on, the word is **Layer**.
+The word **Exact** beside the numbers means that the picture shows the exact values. Studio uses the same noise code as Iris, in the browser too. While it still says **Refining…**, a coarse picture stands in. With **Solo** on, the word is **Layer**.
 
 Two things have no picture in the browser: a noise design that asks for something from the running world, such as the height of the land, and a layer that reads an [image map](/iris/studio/59-image-maps). With a [connected desktop app](/iris/studio/73-desktop-app) the button **Sample with Iris** asks Iris for it.
 

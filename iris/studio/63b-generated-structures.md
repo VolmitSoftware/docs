@@ -2,7 +2,7 @@
 title: "Iris Studio: Generated structures"
 description: "Make houses with rooms and furniture, then villages, castles, stone circles, dungeons and vaults that Iris arranges by your rules, and place them in the world"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, iris-studio, structures, buildings, villages, castles, dungeons"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -24,7 +24,7 @@ Everything on this page happens in **Pack**. The structure and each of its build
 |---|---|---|
 | The village, the castle, the dungeon | **Towns**, **Castles**, **Dungeons** and **Structures** | Which buildings, how many, roads, walls, themes |
 | A house, a tower, a well, a standing stone | **Recipes**, and **Building parts** as soon as a structure uses it | Size, walls, roof, rooms, furniture |
-| The doorways of a saved room | **Doors** | Where [other rooms join](/iris/studio/54b-doors) |
+| The doorways of a saved room | With the saved room, on its tab **Design** | Where [other rooms join](/iris/studio/54b-doors) |
 | A room, a theme, a field, a wall that several files share | **Shared settings** | One part of a structure or a recipe |
 
 ## Make a house
