@@ -2,7 +2,7 @@
 title: "Iris Studio: The workspace"
 description: "How Views, Pack, Iris, the tabs and the panels of a project fit together"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, workspace, pack, tabs"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -95,7 +95,9 @@ Studio remembers your place on each side. Click **Pack** and the entry you had o
 | 4 | A heading | The kinds below it belong together |
 | 5 | A kind | The number says how many there are. Click it to open the list |
 
-A pack is a folder of files. Studio sorts them by what they are for, so you do not have to know the folders. A kind only shows up when the pack has something of it. **Water** is always there.
+A pack is a folder of files. Studio sorts them by what they are for, so you do not have to know the folders. A kind only shows up when the pack has something of it. **Water** and **Mods and datapacks** are always there.
+
+In the desktop app, the gauge between the search and **New** opens the [speed test](/iris/studio/45-check-export#speed-test).
 
 | Kind | What it holds | Folder in the exported pack |
 |---|---|---|
@@ -116,7 +118,7 @@ A pack is a folder of files. Studio sorts them by what they are for, so you do n
 | **Markers** | Named places inside a build, for example where a creature stands | `markers` |
 | **Shared settings** | Parts that several files share, such as a list of blocks | `snippet` |
 | **Blocks** | Blocks under a name of their own | `blocks` |
-| **Mods** | Changes for a whole pack. Iris [does not apply them](/iris/studio/42-blocks-references#pack-mods) to a world | `mods` |
+| **Mods and datapacks** | The [mods and datapacks](/iris/studio/57-blocks-mods) that you use in this project | Not in the pack |
 | **Other files** | What the other kinds have no place for | |
 
 Files that Iris does not read, such as a license or the settings of another editor, stay out of these lists. They are still in the ZIP when you export.

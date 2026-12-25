@@ -2,7 +2,7 @@
 title: "Example - Configuring Overworld"
 description: "Iris documentation: Example - Configuring Overworld"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -105,7 +105,7 @@ Append `"tutorial/meadow"` to `landBiomes` in `regions/temperate.json`. Then mer
 
 These are field excerpts. Merge them into the existing files; do not replace either file with the fragment. Validate again after both edits.
 
-**A biome file that no region lists never generates, and nothing warns you about it.** `regions/temperate.json` already carries 30 land biomes, so a new one is hard to find by flying around. The two focus fields force the entire world to that region and biome, so you can check the biome first and its frequency later.
+**A biome file that no region lists never generates.** `/iris pack validate` names such a file. `regions/temperate.json` already carries 30 land biomes, so a new one is hard to find by flying around. The two focus fields force the entire world to that region and biome, so you can check the biome first and its frequency later.
 
 ## 4. Preview the biome
 

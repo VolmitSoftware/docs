@@ -2,7 +2,7 @@
 title: "Settings: Numbers, ranges and positions"
 description: "Small values that many files share"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, reference, settings, values"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -40,7 +40,7 @@ A **Curve** has one of these shapes. `from` is its value at the start and `to` t
 
 A point or a shift in blocks.
 
-Used by [Door of an object: Position](/iris/studio/settings/structure-layouts#objectdoor-position), [Object at a fixed place: Position](/iris/studio/settings/object-placement#staticobject-position).
+Used by [Door of an object: Position](/iris/studio/settings/structure-layouts#objectdoor-position), [Marker on a block of an object: Position](/iris/studio/settings/object-placement#blockmarker-position), [Object at a fixed place: Position](/iris/studio/settings/object-placement#staticobject-position).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|

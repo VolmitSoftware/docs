@@ -2,13 +2,13 @@
 title: "Settings: Markers"
 description: "Spots inside objects where mobs can spawn"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, reference, settings, markers"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A marker is a name for certain blocks, for example the hay in a barn. An object placement sets the marker, and this file says which spawners work there. In Studio you change it under **Pack → Markers**, see [Creatures and loot](/iris/studio/61-entities-loot).
+A marker is a name for certain blocks, for example the hay in a barn. An object placement sets the marker, or the object [brings it along](/iris/studio/54b-doors#set-a-marker), and this file says which spawners work there. In Studio you change it under **Pack → Markers**, see [Creatures and loot](/iris/studio/61-entities-loot).
 
 Studio edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Markers](/iris/23c-markers).
 

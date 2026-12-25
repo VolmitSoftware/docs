@@ -2,7 +2,7 @@
 title: "Generated Structures"
 description: "Write villages, walled towns, forts, crypts and stone circles as rules, or join rooms you built by hand door to door"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-12-23T06:00:00.000Z
@@ -120,6 +120,7 @@ Lists such as `buildings`, `objects` and `center` hold entries of this form:
 | `min`, `max` | `0`, no limit | How many the structure has at least, if they fit, and at most. An assembly isn't placed without its `min` |
 | `zone` | `[0, 1]` | Where it may stand, from the middle (0) to the edge (1). `[0, 0.3]` keeps shops near the square. In a dungeon it runs from the entrance (0) to the end room (1), in an assembly from the start (0) to the last piece (1) |
 | `sink` | `0` | How many of its lowest layers go into the ground, up to 16. Saved houses with their floor in the lowest layer need 1 |
+| `followGround` | `false` | Only for the pieces of an assembly. `true` moves each column of the piece up or down with the ground, like a road over a hill. The `sink` layers go into the ground in every column, and over water the piece lies on the surface |
 
 A recipe with the params `width` and `depth` is built to the size of its plot, see [Fit a plot](/iris/17c-procedural-buildings#fit-a-plot). A path to a recipe leads to its door, and a path to a saved object to the middle of its front or to the door you [list](#object-doors) there.
 
@@ -763,7 +764,7 @@ The theme can set these roles:
 
 ## Object doors
 
-A saved object can list its doorways. Dungeons and assemblies join objects at these doors, and the path to a building leads to the one in its front.
+A saved object can list its doorways. Dungeons and assemblies join objects at these doors, and the path to a building leads to the one in its front. The same file can put [markers](/iris/23c-markers#markers-in-a-saved-object) on blocks of the object.
 
 The list has the key of the object: `doors/keep/hall.json` belongs to `objects/keep/hall.iob`. That hall is 13 blocks wide, 10 high and 13 deep, with a doorway in the front and one in the back:
 
@@ -778,10 +779,15 @@ The list has the key of the object: `doors/keep/hall.json` belongs to `objects/k
 
 | Field | Default | What it does |
 |-------|---------|--------------|
-| `side` | required | The side it leads out of. `SOUTH` is the front and `NORTH` the back. Seen from the front, `EAST` is on the right and `WEST` on the left |
-| `position` | required | The lowest block of the doorway at its western end, or at its northern end on the `EAST` and `WEST` sides |
-| `width`, `height` | `1`, `2` | Size of the opening in blocks, from 1 to 32 |
-| `kind` | `door` | A name you choose. Only doors of the same kind join |
+| `side` | required | The side it leads out of. `SOUTH` is the front and `NORTH` the back. Seen from the front, `EAST` is on the right and `WEST` on the left. `UP` leads through the roof and `DOWN` through the floor |
+| `position` | required | The lowest block of the doorway at its western end, or at its northern end on the `EAST` and `WEST` sides. For `UP` and `DOWN`, the north-western corner of the opening |
+| `width`, `height` | `1`, `2` | Size of the opening in blocks, from 1 to 32. For `UP` and `DOWN`, `width` runs from west to east and `height` from north to south |
+| `kind` | `door` | A name you choose. Other doors lead to it by this name |
+| `leadsTo` | its own kind | The kinds of door a new piece may be joined by here. `["none"]` lets nothing go on from this door |
+| `turns` | `true` | For `UP` and `DOWN`. `false` keeps the front of the next piece on the same side as the front of this one |
+| `cuts` | `true` | `false` leaves the blocks of the doorway as saved. Iris then neither opens nor fills it |
+
+`none` cannot be the `kind` of a door, and it stands alone in `leadsTo`.
 
 Positions count from the lowest north-western corner of the object, which is 0, 0, 0. x runs east, y up and z south. For a build that stands in the world, subtract the lowest x, y and z of your selection from the coordinates of the block. Build with the front to the south, and Iris turns the object as needed.
 
@@ -789,12 +795,22 @@ Correct the positions when you save the object at another size or run `/iris obj
 
 ### How doors join
 
-- Two doors join when their `kind`, `width` and `height` are the same. With a kind such as `sewer`, the doors of a sewer stay apart from those of the halls.
+- A new piece joins a door when one of its own doors has the same size and a `kind` that the door leads to. Without `leadsTo`, a door leads to its own kind. With a kind such as `sewer`, the doors of a sewer stay apart from those of the halls.
+- Only the door of the piece that already stands is asked for its `leadsTo`, `turns` and `cuts`. So a street can lead to houses while no house leads back to a street:
+
+  ```json
+  {"side": "EAST", "position": {"x": 8, "y": 1, "z": 3}, "width": 3, "height": 3, "kind": "street", "leadsTo": ["street", "house"]}
+  ```
+
 - Iris turns the second object in quarter turns until the two doors face each other. It then sets the objects wall to wall with the doorways in line and at the same height. A piece with doors at different heights leads up or down.
+- An `UP` door only joins a `DOWN` door, and the second object stands on the first or hangs below it. It may be turned any way in which its opening fits, unless `turns` is off.
 - Matching doors that end up against each other join as well, so ways can close into a ring.
 - You can save a doorway open or walled up. Where two objects join, Iris takes the full blocks out of the opening. Doors, gates and bars stay.
 - A door nothing goes on from is closed. One of the `caps` goes there if it fits. Otherwise Iris fills the opening with the full block found most often around it.
+- With `cuts` off, both blocks and gaps stay as you saved them, whether something goes on there or not. Use it for a street that ends in the open, or for a floor that carries a house.
 - In a dungeon or an assembly, a side without a listed door stays closed.
+
+Dungeons join their rooms and passages through walls. Their `UP` and `DOWN` doors stay as saved.
 
 In towns, compounds and sites, the path to a saved building leads to the `SOUTH` door nearest the ground. If the front has several at that height, it takes the one nearest the middle.
 
@@ -806,13 +822,15 @@ The three examples below are templates in [Iris Studio](/iris/studio/63b-generat
 
 | Field | Default | What it does |
 |-------|---------|--------------|
-| `start` | required | The first piece is one of these |
+| `start` | required | The first piece is one of these. With nothing in `pieces`, it needs no doors |
 | `pieces` | none | The pieces that go on from the doors |
 | `caps` | none | Pieces with a door, such as a bricked-up arch, that close the doors nothing goes on from. `weight`, `max` and `zone` apply to them, `min` doesn't |
-| `count` | `[6, 10]` | How many pieces, up to 64, with the start and without the caps |
+| `count` | `[6, 10]` | How many pieces, up to 256, with the start and without the caps |
 | `buried` | `false` | Puts the pieces under the ground. Those with a `sink` still stand on the surface |
+| `openCorners` | `0` | How many of the four lowest corners of a buried start lie in a cave, from 0 to 4. See [Rooms at a cave](#rooms-at-a-cave) |
 | `depth` | `[14, 18]` | Blocks from the ground down to the floor of a buried start, from 4 to 64. It lies deeper where `cover` asks for more |
 | `cover` | `3` | Blocks of ground left over every buried piece, from 1 to 32 |
+| `levelLand` | `true` | Levels the land for the pieces on the surface. With `false` no ground is moved, and every piece takes its height from the one it goes on from |
 | `dig` | `false` | `true` digs out everything a piece leaves free in its box. `false` digs what its walls enclose, what its used doors lead into and the air saved in the object. Of a cap, only the doorway is opened |
 
 The entries have the [fields of every layout](#settings-for-every-layout), and two of them work differently here:
@@ -884,7 +902,7 @@ The structure, `structures/vaults.json`:
 
 Every site has one treasure room, far from the start. Nothing leads down to the vaults from the surface, and caves that touch them are walled off. To give players a way in, start with a building as in the [keep](#keep-over-crypts).
 
-To choose the height yourself, set `"anchor": "HEIGHT_BAND"` with `minHeight` and `maxHeight` on the placement. `depth` then has no effect.
+To choose the height yourself, set `"anchor": "HEIGHT_BAND"` with `minHeight` and `maxHeight` on the placement. `depth` then has no effect. A [cave biome](/iris/13-biomes) can list such a placement too.
 
 ### Cloister
 
@@ -943,6 +961,8 @@ The way in is a `SOUTH` door of the start at ground level. It stays open, and th
 
 An assembly on the surface is rigid. The doors set the height of every piece, so the building can't follow the land as a town does. The ground under a piece may lie up to 5 blocks higher or lower. Iris levels it there and slopes it off over 8 blocks around the pieces. On steep land fewer sites are placed for this reason. A lower `count`, smaller pieces and steps with doors at different heights help.
 
+Streets and fences that should run over the land get `"followGround": true` with a `sink` of at least 1 in a buried assembly. Between two neighboring columns the ground may rise by up to 5 blocks. An object with an `UP` or `DOWN` door cannot follow the ground.
+
 ### Keep over crypts
 
 ![A crooked house on the surface with crypts below it: the cellar level and the treasure room from above, and the whole site from the side](/iris-assets/procedural/assembly-half-buried.png)
@@ -992,6 +1012,42 @@ With `buried`, the `sink` of the start puts it on the surface with 8 layers in t
 
 `cover` also counts beside the house. Of its 8 layers in the ground, a `cover` of 3 leaves room for pieces 5 high. The passages and the upper end of the stairs fit there. Every other piece is taller and lies farther down, or where the land rises.
 
+### Rooms at a cave
+
+A buried room with `openCorners` stands where it meets a cave, so that players walk into it from there. Iris looks at the four corner blocks of the start in its lowest layer. With `[1, 3]`, one to three of them have to lie in a cave. At any other place nothing is built.
+
+```json
+{
+  "maxSizeChunks": 2,
+  "layout": {
+    "assembly": {
+      "count": 1,
+      "buried": true,
+      "openCorners": [1, 3],
+      "start": [
+        {"place": ["mine/outpost"]}
+      ]
+    }
+  }
+}
+```
+
+With a number above 0, nothing closes the walls toward the cave. Cave rooms, caves and flooded caves count. The count needs a start without a `sink`. Many places are turned down, so use a small `spacing`. In the Overworld pack, about one place in five has a cave that fits.
+
+Studio shows its plans on ground without caves, where `openCorners` turns nothing down.
+
+### Pieces at a height of their own
+
+A placement with `"anchor": "HEIGHT_BAND"` gives the start a height between `minHeight` and `maxHeight`. What happens there depends on the assembly:
+
+| Assembly | Where the start stands |
+|---|---|
+| `buried` | At that height, or deeper where `cover` asks for more |
+| `levelLand` is `false` | At that height, as if the ground were there: in the rock, in the air or over water. The start asks neither for a biome nor for dry land |
+| Neither | On the ground |
+
+For a tower on a floating island, use `levelLand: false` and set `minHeight` and `maxHeight` to the height of the island's top. Without `underwater: true` on the placement, nothing starts over a sea or a lake.
+
 ### When a site is refused
 
 Iris puts the pieces together several times and builds the largest result. If none is complete, nothing is placed there. `/iris structure place` names the reason:
@@ -1004,17 +1060,27 @@ Iris puts the pieces together several times and builds the largest result. If no
 | there is a cave right under the ground | The start would stand over a cave |
 | too little of the land has a fitting biome | The start reaches out of the biomes of the placement |
 | it would go past the height limits of the world | The pieces are too tall or too deep for the world |
+| too few or too many of its corners lie in a cave | The start doesn't meet a cave in the way `openCorners` asks for |
 | the pack has none of its objects | None of the objects in `start` can be loaded |
 
 A piece isn't joined to a door when:
 
-- no door of it has the same kind and size
+- no door of it has the same size and a kind that the door leads to
 - its `max` is reached, or its `zone` lies elsewhere
 - it overlaps another piece or reaches past `maxSizeChunks`
 - it lies under the ground with less than `cover` above it, too close to lava or the bottom of the world, or against a cave the pack plans
 - it stands on the surface in water, outside the biomes, over a cave, or on land more than 5 blocks higher or lower
+- it would be the last one, and it has no second door while pieces are still missing
 
-Pack validation reports assemblies that can never stand, for example a `min` whose doors fit nothing, or a `count` the pieces can't reach. See [Validate a pack](/iris/25-pack-management#validate).
+Pack validation reports assemblies that can never stand, and settings that contradict each other:
+
+- a `min` whose doors fit nothing, or a `count` the pieces can't reach
+- a door that leads to a kind and size no piece or cap has
+- `openCorners` without a start under the ground
+- `followGround` without a `sink` in a buried assembly, or on an object with a door in its top or bottom
+- doors that overlap or lie outside their object, and two markers on one block
+
+See [Validate a pack](/iris/25-pack-management#validate).
 
 ## Share settings
 

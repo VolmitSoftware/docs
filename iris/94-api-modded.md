@@ -2,7 +2,7 @@
 title: "API - Modded"
 description: "Iris documentation: API - Modded"
 published: true
-date: 2026-10-18T02:23:31.381Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -70,6 +70,14 @@ META-INF/services/art.arcane.iris.modded.api.ModdedDataProvider
 ```
 
 Use the mod ID `irisworldgen` for optional dependency checks. Poll `isIrisLevel` when needed; the modded API does not expose the Bukkit event surface.
+
+## Ores, plants and biomes of your mod
+
+Placed features that your mod adds to biomes generate on Iris terrain without any work on your side. Register them with a key in your own namespace and add them to biomes with a biome modifier or `BiomeModifications`. Iris runs them in every pack biome whose `vanillaDerivative`, or else `derivative`, is one of those biomes. Pack authors can turn them off with `importedFeatures`, see [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough#features-of-mods-and-datapacks).
+
+A feature that needs a certain block below it, such as stone, finds the blocks of the Iris pack there. Check for a block tag such as `#minecraft:stone_ore_replaceables` instead of a single block.
+
+Your biomes appear when a pack names them as `derivative`, see [48 - Mod Worldgen](/iris/48-mod-worldgen#adopt-a-mod-biome).
 
 ## Transform natural terrain
 

@@ -2,7 +2,7 @@
 title: "Object Placement"
 description: "Iris documentation: Object Placement"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -365,7 +365,7 @@ They anchor like `CENTER_HEIGHT`. They then raise or carve every column out to a
 
 **One case where Iris overrides your `mode`.** A cave placement left at the default `CENTER_HEIGHT` takes the active cave profile `defaultObjectPlaceMode` instead, if the profile sets one. Write any other mode and it is honored as-is.
 
-**Special.** `FLOATING` ignores terrain entirely. Y comes from the rotated object center plus `translate.y` and `translate.yRandom`. The terrain, water, cave-anchor, and surface-support checks are all skipped. Use it for sky islands and anything that must not fall to the ground. `STRUCTURE_PIECE` is reserved for structures; do not use it in `objects[]`.
+**Special.** `FLOATING` ignores terrain entirely. `translate.y` is the height of the lowest block above the bottom of the world, and `translate.yRandom` adds a random part to it: in a dimension that starts at Y -64, `"y": 100` puts the object at Y 36. The terrain, water, cave-anchor, and surface-support checks are all skipped. Use it for sky islands and for shapes inside the rock, such as geodes. `STRUCTURE_PIECE` is reserved for structures; do not use it in `objects[]`.
 
 **Fine positioning.** `translate` shifts the object after rotation, so the offsets rotate with it.
 
@@ -373,7 +373,7 @@ They anchor like `CENTER_HEIGHT`. They then raise or carve every column out to a
 { "translate": { "x": 0, "y": -1, "z": 0, "yRandom": 0 } }
 ```
 
-`translate.y: -1` seats clutter one block into the ground and is the standard fix for objects riding on top of grass. `yRandom` adds a random `0..yRandom` per placement. A negative value randomizes downward instead.
+`translate.y: -1` seats clutter one block into the ground and is the standard fix for objects riding on top of grass. `yRandom` adds a random `0..yRandom` per placement. A negative value randomizes downward instead. `y` and `yRandom` take values from -4064 to 4064, `x` and `z` from -128 to 128.
 
 `rotation` is on by default, with free Y rotation in 90-degree steps.
 
@@ -525,7 +525,7 @@ Candidate blocks are shuffled, so which ones get marked varies per placement. `m
 | Field | Default | Effect |
 |---|---|---|
 | `mode` | `CENTER_HEIGHT` | How Y is chosen and whether the terrain moves. See section 5 |
-| `translate` | `0,0,0` | Post-rotation offset. `y: -1` is the usual fix for clutter riding on grass |
+| `translate` | `0,0,0` | Post-rotation offset. `y: -1` is the usual fix for clutter riding on grass. With `FLOATING`, `y` is the height above the bottom of the world |
 | `translate.yRandom` | `0` | Random vertical spread per placement, downward if negative |
 | `rotation` | Y free, 90 degree steps | Random orientation per placement |
 | `mirror` | `NONE` | `RANDOM` flips half of the placements left to right |
@@ -592,7 +592,7 @@ Candidate blocks are shuffled, so which ones get marked varies per placement. `m
 | `VACUUM_FAST` | Same at radius 8 with every other column sampled, for bulk use |
 | `VACUUM_ORGANIC` | Same with a per-column jittered edge, so the bowl reads as natural ground |
 | `VACUUM_WAVY` | Same with a smooth wave rolling across the slope, flat under the object and at the rim |
-| `FLOATING` | Placed in mid-air at an absolute height. Terrain, water, cave, and support checks all skipped |
+| `FLOATING` | Placed in mid-air at a height above the bottom of the world. Terrain, water, cave, and support checks all skipped |
 | `STRUCTURE_PIECE` | Reserved for structures; do not use in `objects[]` |
 
 ## 9. Worked examples

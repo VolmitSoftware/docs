@@ -2,7 +2,7 @@
 title: "Iris Studio: Structures"
 description: "Look at a town, a castle or a dungeon, go through its plan step by step, and choose where in the world it may stand"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, structures, villages, dungeons, placement"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -36,12 +36,12 @@ In the browser Studio draws each building on its own, with the theme and the wea
 ## Go through the plan
 
 <div class="studio-demo">
-<p><strong>A hamlet and a crypt in the desktop app</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/server/plan-editor.webm" aria-label="Opening a hamlet in the desktop app, switching to the footprint, going through the plan step by step, trying another seed and looking into a crypt" autoplay muted loop playsinline controls preload="metadata"></video>
+<p><strong>A hamlet, a crypt and vaults in the desktop app</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/server/plan-editor.webm" aria-label="Opening a hamlet in the desktop app, switching to the footprint, going through the plan step by step, trying another seed, looking into a crypt and seeing vaults on several levels from the side" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. In the desktop app, press `J` and click a structure in the list. Iris plans it on level ground, and the picture shows it in blocks. Hold the right mouse button and drag to turn it.
-2. Click **Footprint** to see it from above.
+2. Click **Footprint** to see it from above, or **Side** to see it from the south.
 3. Click **Start**. Only the first building is there. Click **Next** a few times, and each click adds the next one.
 4. Click **Final layout** to see everything again.
 5. Click the plus beside **Assembly seed**, **Next seed**. Iris makes another plan from the same rules.
@@ -54,19 +54,21 @@ In the browser Studio draws each building on its own, with the theme and the wea
 | 2 | **Assembly seed** | The number that decides about this plan. The plus adds 1. Every place in the world has a number of its own |
 | 3 | The result | **COMPLETE** and the number of objects in the plan, lamps and wells included, or the reason why there is no plan |
 | 4 | **Decay** | How old the plan looks |
-| 5 | **Textured model**, **Footprint** | The blocks, or the plan from above |
+| 5 | **Textured model**, **Footprint**, **Side** | The blocks, the plan from above, or the plan from the south with its heights. **Side** is there when pieces lie at different heights |
 | 6 | **Cutaway** | Takes the upper half off, so that you see the ground floors |
 | 7 | **Assembly timeline** | Drag it to any step. **Previous** and **Next** go one step |
 | 8 | **Start**, **Final layout** | The first step and the last one |
 
 The line below the buttons names the building of the present step. Click it to open its file. Rooms, corridors and walls that Iris builds itself have no file. A crypt of such rooms is a single step, and the timeline is not there.
 
-| **Footprint** | **Textured model** |
-|---|---|
-| ![The hamlet from above: boxes with numbers along grey roads](https://media.volmitsoftware.com/iris-assets/studio/server/plan-footprint.webp) | ![The same hamlet in blocks](https://media.volmitsoftware.com/iris-assets/studio/server/plan-model.webp) |
-| The building of the present step is blue, the ones before it are green and carry their number. Roads, walls and ground are grey. North is at the top. Click a box to go to its step | The blocks as Iris places them. **Download** at the bottom right [saves them as a file](/iris/studio/47-download-blocks) |
+| **Footprint** | **Side** | **Textured model** |
+|---|---|---|
+| ![The hamlet from above: boxes with numbers along grey roads](https://media.volmitsoftware.com/iris-assets/studio/server/plan-footprint.webp) | ![Vaults on several levels from the south: boxes with numbers below a grey line](https://media.volmitsoftware.com/iris-assets/studio/server/plan-side.webp) | ![The same hamlet in blocks](https://media.volmitsoftware.com/iris-assets/studio/server/plan-model.webp) |
+| The building of the present step is blue, the ones before it are green and carry their number. Roads, walls and ground are grey. North is at the top. Click a box to go to its step | East is on the right and the land is grey. The colors are those of the footprint. Click a box to go to its step | The blocks as Iris places them. **Download** at the bottom right [saves them as a file](/iris/studio/47-download-blocks) |
 
-**Save structure image**, the small arrow at the top of the footprint, saves the plan as a PNG file.
+Where pieces lie above one another, every further click takes the next one below.
+
+**Save structure image**, the small arrow at the top of **Footprint** and **Side**, saves the plan you see as a PNG file.
 
 ### Look into a dungeon
 
@@ -87,7 +89,7 @@ For an assembly, and for a dungeon with **Passages**, Iris tries pieces at every
 
 | Reason | What helps |
 |---|---|
-| **No door of this kind and size** | Give both [doors](/iris/studio/54b-doors#which-doors-join) the same width, height and kind |
+| **No door of this kind and size** | Give both [doors](/iris/studio/54b-doors#which-doors-join) the same width and height, and add the kind under **Leads to** |
 | **Its maximum is reached** | Nothing, or raise **Max** |
 | **Outside its zone** | Widen **Zone** if the piece never appears |
 | **Has no other door to go on from** | More pieces with two or more doors |
@@ -95,6 +97,13 @@ For an assembly, and for a dungeon with **Passages**, Iris tries pieces at every
 | **Out of reach** | Raise **Radius in chunks** |
 | **Too little rock above** | Raise **Depth**, or lower **Cover** |
 | **Too close to lava or bedrock** | Lower **Depth**, or fewer stairs that lead down |
+| **The land lies at another height** | Switch **Level land** off, or **Follow ground** on for streets |
+
+Some reasons depend on the land. You see them in a world and not in Studio, which plans on dry, level ground without caves:
+
+- **Opens into a cave**, **Too few of its lowest corners lie in a cave** and **Too many of its lowest corners lie in a cave**
+- **Stands in water** and **Outside the biome**
+- **The ground under it is hollow**
 
 A long list is normal, because Iris tries many pieces at every door. It matters when a piece you want is never there.
 
@@ -119,7 +128,7 @@ A structure appears in the world when a dimension, a region or a biome places it
 | 1 | **World seed** | The world on the map |
 | 2 | The map | Your biomes from above. Each dot is a *candidate chunk*, a place where Iris tries to build. Scroll to see more or less of the world |
 | 3 | **View in 3D** | Opens the land around the chosen dot in the [3D world](/iris/studio/51-world-3d) |
-| 4 | **Add placement** | Places the structure in one more dimension, region or biome |
+| 4 | **Add placement** | Places the structure in one more dimension, region or biome. In a biome that lies only in caves it starts underground, with **Anchor** at `HEIGHT_BAND` |
 | 5 | **Spacing in chunks** | How far apart the places lie |
 | 6 | **Remove from …** | Takes this placement away. The structure stays in the pack |
 
@@ -140,7 +149,7 @@ The pencil beside the name of the dimension, region or biome opens the placement
 | **Density** | With `DENSITY`: the chance for each chunk | 0.02, from 0 to 1 | 0.02 is one in 50 chunks. Two can stand side by side |
 | **Ring count**, **Ring distance**, **Ring spread** | With `CONCENTRIC_RINGS`: how many there are in all, how many chunks lie between two rings, how many share a ring | 128, 32, 3 | |
 | **Salt** | A number that shifts the squares | 165745296 | Give two structures with the same spacing different numbers, or they want the same places |
-| **Anchor** | Where the structure starts | `SURFACE` | `SURFACE` starts on the ground. A dungeon digs down from there. `HEIGHT_BAND` starts below the ground, at any height between the two numbers below |
+| **Anchor** | Where the structure starts | `SURFACE` | `SURFACE` starts on the ground. A dungeon digs down from there. `HEIGHT_BAND` starts at any height between the two numbers below. A biome that lies only in caves needs `HEIGHT_BAND` |
 | **Min height**, **Max height** | The allowed heights | -2032 and 2032 | With `SURFACE`, places on lower or higher ground stay empty. Use it to keep villages off mountains |
 | **Terrain** | An extra change to the ground around it | `SOURCE` | `SOURCE` and `PRESERVE` add nothing, because a structure levels the ground it needs by itself. `BORE` clears the space around it. `FORCE_CARVE` carves a cavern around it |
 | **Allow submerged starts** | It may start under water | off | |

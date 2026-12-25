@@ -2,7 +2,7 @@
 title: "Structures Overview"
 description: "Iris documentation: Structures Overview"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -139,7 +139,7 @@ registered structure (vanilla, datapack, mod)                                   
 
 ## Natural placement
 
-The `structures[]` list on a dimension, a region or a biome says where structures start. Iris and native structures use the same list and mostly the same fields.
+The `structures[]` list on a dimension, a region or a biome says where structures start. A cave biome starts those with `"anchor": "HEIGHT_BAND"`. Iris and native structures use the same list and mostly the same fields.
 
 ```json
 {
@@ -165,7 +165,7 @@ The `structures[]` list on a dimension, a region or a biome says where structure
 | `nativeStructures` | none | Registered structures to choose from, see [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#place-a-native-structure-yourself). A placement has either `structures` or `nativeStructures` |
 | `placementId` | none | A name for the placement, see [below](#one-grid-for-several-biomes) |
 | `distribution` | `RANDOM_SPREAD` | How starts are spread, see the next table |
-| `anchor` | `SURFACE` | `SURFACE` starts on the ground. `HEIGHT_BAND` starts underground at a random height between `minHeight` and `maxHeight` |
+| `anchor` | `SURFACE` | `SURFACE` starts on the ground. `HEIGHT_BAND` starts at a random height between `minHeight` and `maxHeight`, under the ground for dungeons and buried assemblies. An assembly with `levelLand: false` can also stand [in the air or over water](/iris/21c-generated-structures#pieces-at-a-height-of-their-own) |
 | `minHeight`, `maxHeight` | `-2032`, `2032` | World Y. With `SURFACE`, the ground must lie between them. With `HEIGHT_BAND`, the structure starts between them |
 | `terrain` | `SOURCE` | How the ground is prepared, see [below](#terrain-around-a-structure) |
 | `stilt` | none | Columns of blocks under the structure, see [below](#stilts) |
@@ -192,7 +192,7 @@ Give placements with the same `spacing` a different `salt`. Otherwise their stru
 
 Without a `placementId`, Iris derives the identity of a placement from its settings. Two placements with the same settings and structures then collide, and the pack does not load. Give each its own `placementId`.
 
-Placements of Iris structures in different biomes and regions may share one `placementId`. They then share one grid, so their starts keep their distance across borders. A biome's placement replaces the one of its region, and the region's replaces the one of the dimension. Shared placements need the same distribution, `spacing`, `separation`, `density`, ring settings and `salt`. One file cannot use an id twice.
+Placements of Iris structures in different biomes and regions may share one `placementId`. They then share one grid, so their starts keep their distance across borders. A biome's placement replaces the one of its region, and the region's replaces the one of the dimension. In a cave, the placement of the cave biome comes before that of the biome on the surface. Shared placements need the same distribution, `spacing`, `separation`, `density`, ring settings and `salt`. One file cannot use an id twice.
 
 ### Terrain around a structure
 

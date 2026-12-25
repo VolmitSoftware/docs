@@ -2,12 +2,12 @@
 title: "Markers"
 description: "Iris documentation: Markers"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
 ---
-A marker is a tag written at a block position. An object placement tags specific blocks it places, and the marker file says which spawners fire there. That is how you get mobs that appear inside a specific ruin rather than anywhere in the biome.
+A marker is a tag written at a block position. An object placement tags specific blocks it places, and the marker file says which spawners fire there. That is how you get mobs that appear inside a specific ruin rather than anywhere in the biome. A saved object can also [bring its own markers](#markers-in-a-saved-object).
 
 Spawner and entity fields are on [23b - Entities & Spawners](/iris/23b-entities-spawners). Object placements are [20 - Object Placement](/iris/20-object-placement).
 
@@ -48,6 +48,27 @@ On an object placement's `markers[]`:
   ]
 }
 ```
+
+## Markers in a saved object
+
+A saved object can bring its markers along. They stand in the file with its [doors](/iris/21c-generated-structures#object-doors): `doors/keep/hall.json` belongs to `objects/keep/hall.iob`.
+
+```json
+{
+  "markers": [
+    {"position": {"x": 6, "y": 0, "z": 6}, "marker": "keep/guards"}
+  ]
+}
+```
+
+| Field | Default | What it does |
+|-------|---------|--------------|
+| `position` | required | The block that is marked, counted from the lowest north-western corner of the object, which is 0, 0, 0. Creatures stand on it |
+| `marker` | required | The key of the marker |
+
+These markers appear wherever the object is placed: scattered in a biome, in a town, a castle or a dungeon, or as a piece of an assembly. Use `markers[]` on a placement when only that placement should have them, or when Iris should choose among many blocks of one type.
+
+A marker needs a block of the object at its position, and a block holds one marker. To let several kinds of creatures appear at one block, list several spawners in the marker.
 
 ## Marker spawning
 

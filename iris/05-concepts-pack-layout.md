@@ -2,7 +2,7 @@
 title: "Concepts & Pack Layout"
 description: "Iris documentation: Concepts & Pack Layout"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -153,7 +153,6 @@ Use these folders and file extensions for pack resources.
 | `expressions/` | `.json` | Math expressions callable from generators and placement rules |
 | `images/` | `.png` | PNG files that image maps and noise styles read |
 | `image-maps/` | `.json` | [Image maps](/iris/37-image-maps): how a PNG becomes height, biomes or a mask |
-| `mods/` | `.json` | Does not affect generation. Use [snippets](/iris/24-pack-mods-snippets) for reusable definitions |
 
 ## What makes a pack loadable
 

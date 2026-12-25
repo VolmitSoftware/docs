@@ -2,7 +2,7 @@
 title: "Iris Studio"
 description: "Design Minecraft dimensions for Iris in your browser or in a desktop app"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -109,7 +109,7 @@ The side **Pack** changes things. Each page shows the editor and the view that b
 - [Structures from your own pieces *Build parts in Minecraft and let Iris combine them*](/iris/studio/63c-own-pieces)
 - [Creatures and loot *Mobs, spawns and treasure*](/iris/studio/61-entities-loot)
 - [Image maps *Use a picture as a map*](/iris/studio/59-image-maps)
-- [Blocks and mods *Every block, and blocks from mods*](/iris/studio/57-blocks-mods)
+- [Blocks and mods *Mods and datapacks in your pack, and blocks with a backup*](/iris/studio/57-blocks-mods)
 - [Uses *What needs what*](/iris/studio/64-pack-references)
 {.links-list}
 

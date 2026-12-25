@@ -2,7 +2,7 @@
 title: "Iris Studio: Blocks and references"
 description: "Pick blocks and their states, connect one thing with another, and make what is missing on the way"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, blocks, references, mods"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -60,7 +60,9 @@ After you use the block, its states are in `data` below `block`. You can change 
 
 ## Blocks of a mod
 
-Studio knows the blocks of Minecraft. A block that comes from a mod or another plugin is not in the list, but you can still use it:
+[Add the mod to your project](/iris/studio/57-blocks-mods#add-a-mod-or-a-datapack), and the list has its blocks with their names, pictures and states. While you are [connected to a server](/iris/studio/70-connect-server), the list also has the blocks of its mods and plugins.
+
+You can use a block that is not in the list as well:
 
 1. Type the full key into **Find a block**, for example `somemod:marble`. The part before the colon is the name of the mod.
 2. Click **Select somemod:marble**.
@@ -133,16 +135,3 @@ The biome exists, and the region already uses it. One **Undo** takes back both.
 A reference is broken when the thing it names is not there, for example after you deleted it. The name turns red, and **Project issues** at the top right turns red too. [Repair a missing file](/iris/studio/45-check-export#repair-a-missing-file) shows how to fix it.
 
 To find out where a biome, a tree or a table is used before you change it, open it and click [Uses](/iris/studio/40-workspace#see-what-points-where).
-
-## Pack mods
-
-**New** also offers the kind **Mod**. A mod describes changes for a whole pack: one block for another, a biome added to a region, another sea level. You edit it on its tab **Design**, which [Blocks and mods](/iris/studio/57-blocks-mods) explains.
-
-> Iris reads the mods of a pack but does not apply them when it makes a world. Do not rely on them for a server.
-{.is-warning}
-
-These ways do work:
-
-- To swap a block that has a [name of its own](#reuse-a-block-under-a-name-of-your-own), change it once under **Pack → Blocks**.
-- To change a palette or a plant that several biomes share, change it once under **Pack → Shared settings**. These parts are called [snippets](/iris/studio/41-edit-settings#snippets).
-- To change the pack of somebody else, [open it](/iris/studio/44-projects-templates#open-a-pack) and edit your copy.

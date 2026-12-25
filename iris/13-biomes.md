@@ -2,7 +2,7 @@
 title: "Biomes"
 description: "Iris documentation: Biomes"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -309,7 +309,7 @@ When a biome has any custom derivative, that custom biome becomes the visible bi
 
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|
-| `id` | string | `""` | Readable biome ID, lowercased in the F3 identifier. Required. |
+| `id` | string | `""` | Readable biome ID, lowercased in the F3 identifier. Required. Several biomes can share an ID when all their settings here and their derivative are the same. Otherwise a server can use the settings and the derivative of one biome for all of them, so use another ID. The [pack check](/iris/25-pack-management#validate) names the files and the settings that differ. |
 | `temperature` | double -3..3 | `0.8` | Vanilla temperature: drives snow versus rain, water freezing and some mob behavior. |
 | `humidity` | double -3..3 | `0.4` | Written as vanilla `downfall`. Affects foliage tint and fire spread. |
 | `downfallType` | `IrisBiomeCustomPrecipType` | `rain` | `none`, `rain` or `snow`. `none` also clears the `has_precipitation` flag. |
@@ -375,7 +375,9 @@ Custom biomes are installed by datapack compilation. A world usually has to be r
 
 The mountain biomes of Overworld and Underworld raise `rainfall` and `pondDensity`, so mountains carry more streams and ponds than the regions around them, and the volcanic biomes set `fluid` to `lava` and `climateZones` to `false`, so their ponds and lakes, and the streams and rivers that start in them, are lava in every climate zone, while a river that only crosses a volcanic biome keeps its own fluid.
 
-Placements are gathered per chunk from the biome at the chunk center, the cave biome at the same point, the region and the dimension. A cave biome adds objects and decorators, but no structures. Put the structures for a cave biome on its region or on the dimension, with `anchor: HEIGHT_BAND`.
+Placements are gathered per chunk from the biome at the chunk center, the cave biome at the same point, the region and the dimension. A cave biome adds objects and decorators, and those structures that start underground: placements with `"anchor": "HEIGHT_BAND"`. The land above has a biome of its own, so a placement with `SURFACE` never starts for a biome that lies only in caves. Pack validation names such placements.
+
+A structure of a cave biome belongs to the whole column, whatever its height. Set `minHeight` and `maxHeight` to the heights your caves have. The biomes that a dimension places with `carving`, or a cave places in its rooms, hold only at some heights and add no structures.
 
 ## When a biome uses content this version does not have
 
@@ -383,8 +385,9 @@ A pack authored on a newer Minecraft can name blocks, entities, and vanilla biom
 
 | What is missing | Effect on the biome |
 |-----------------|---------------------|
-| A block in `layers`, `slab`/`wall` palettes, a decorator palette, a deposit, or any other block field on the biome | The biome is excluded. It does not generate on that version and is removed from every region land, sea, shore, and cave pool that listed it, and from `children`, `floatingChildBiomes`, carving entries, and `hydrologyPolicy.shoreBiomes`. A dimension `subterrainFeatures` entry that names it as `biome` is dropped; one that names it as `childBiome` uses its `biome` instead |
-| `derivative` | The biome is excluded, exactly as for a block. `derivative` has no fallback of its own |
+| A block of Minecraft in `layers`, `slab`/`wall` palettes, a decorator palette, a deposit, or any other block field on the biome | The biome is excluded. It does not generate on that version and is removed from every region land, sea, shore, and cave pool that listed it, and from `children`, `floatingChildBiomes`, carving entries, and `hydrologyPolicy.shoreBiomes`. A dimension `subterrainFeatures` entry that names it as `biome` is dropped; one that names it as `childBiome` uses its `biome` instead |
+| A block of a mod or plugin in one of those fields | The block leaves its palette and the other blocks stay. A layer, decorator or deposit without a block left is dropped, and the biome keeps generating. A biome that loses all of its layers shows the `rockPalette` of the dimension |
+| `derivative` | The biome is excluded, exactly as for a missing block of Minecraft. `derivative` has no fallback of its own |
 | `vanillaDerivative` | The entry is dropped. Structure eligibility falls back to `derivative` and the biome keeps generating |
 | A `biomeScatter` or `biomeSkyScatter` entry | That entry is dropped from the list. Remaining entries still disperse; an emptied list falls through to `biomeScatter`, then to `derivative` |
 | An entity in a `customDerivitives` spawn | The spawn is dropped before the custom-biome datapack JSON is written, so the datapack stays loadable and the custom biome keeps generating |

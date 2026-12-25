@@ -2,7 +2,7 @@
 title: "Iris Studio: Desktop app"
 description: "See the finished land instead of a sketch, let Iris check and build your pack, and lend Iris to the browser"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, desktop, engine, datapack"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -67,6 +67,10 @@ The layer **Rivers** always comes from Iris in the app. The other layers of the 
 | 4 | The line at the bottom | Says what Iris is doing. **1,024 chunks** without anything before it means that you see your latest change |
 
 If you change something while Iris is still building, it starts over with the newest version.
+
+## Test the speed of a pack
+
+**Speed test** in Pack measures how long Iris works on one chunk, and which biomes, objects and structures take the time. [Check and export](/iris/studio/45-check-export#speed-test) explains the numbers.
 
 ## Check and build with Iris
 

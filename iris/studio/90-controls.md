@@ -2,7 +2,7 @@
 title: "Iris Studio: Every button and field"
 description: "What each button, field and list in Iris Studio does, by the part of the window it is in"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, reference, controls"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -432,6 +432,21 @@ Explained on [Check and export](/iris/studio/45-check-export).
 | **Update all … matching references** | Corrects every place that names the missing file, instead of this one alone. |
 | **Validate with Iris** | Lets Iris check the pack in a temporary copy. |
 | **VSCode and Zed files** | Adds the project files of both editors to the ZIP, the folder or the Git bundle, so that they know the settings of the pack. |
+
+## Speed test {#speed-test}
+
+Explained on [Check and export](/iris/studio/45-check-export).
+
+| On screen | What it does |
+|---|---|
+| **Choose dimension** | Opens the list of dimensions. Shown when the pack has several. |
+| **Choose result** | Opens the list of results. |
+| **Compare with** | The result that stands beside it. **None** shows one result alone. |
+| **Dimension** | The dimension that the test builds. |
+| **Result** | The last ten tests of this project. |
+| **Speed test** | Measures how long Iris works on one chunk, and what takes the time. The gauge in **Pack** opens it. Only in the desktop app. |
+| **Start** | Builds 512 chunks of the dimension with Iris and measures them. |
+| **Stop** | Ends the test without a result. |
 
 ## Create dimension {#create-dimension}
 
@@ -914,16 +929,31 @@ Explained on [Doors](/iris/studio/54b-doors).
 
 | On screen | What it does |
 |---|---|
-| **Add door** | Waits for a click on a doorway or a wall of the model and puts a door there. **North**, **East**, **South** and **West** put it into the middle of that side. |
+| **Add door** | Waits for a click on a doorway or a side of the model and puts a door there. **North**, **East**, **South**, **West**, **Up** and **Down** put it into the middle of that side. |
+| **Add kind** | Adds a kind of door that may join here. |
+| **Add marker** | Waits for a click on a block of the model and marks it. |
+| **Cancel** | Ends the wait for a click and changes nothing. |
+| **Choose …** | The list of markers. It opens after the click for the first marker of an object. Every further one starts with the marker of the last. |
+| **Cuts an opening** | Opens the doorway where something joins and fills it where nothing does. When it is off, its blocks stay as saved. |
 | **Delete door** | Takes the door out of the list. The blocks of the object stay as they are. |
+| **Delete marker** | Takes the marker off the block. |
 | **Doors** | Shows or hides the doors on the picture of the object. |
 | **Height** | Blocks from the lowest to the highest one of the opening, from 1 to 32. |
-| **Kind** | A name that you choose. Only doors of the same kind join. Without one a door has the kind `door`. |
-| **Move** | Waits for a click on another doorway or wall and moves the door there. **North**, **East**, **South** and **West** move it to the middle of that side. |
-| **Width** | Blocks from one side of the opening to the other, from 1 to 32. |
-| **X** | The western end of the doorway, counted from the western edge of the object. |
-| **Y** | The lowest block of the doorway, counted from the bottom of the object. |
-| **Z** | The northern end of the doorway, counted from the northern edge of the object. |
+| **Kind** | A name that you choose. Other doors lead to it by this name. Without one a door has the kind `door`. |
+| **Leads to** | The kinds of door that may join here. |
+| **Length** | Blocks of an opening in a roof or a floor from north to south, from 1 to 32. |
+| **Marker** | The marker that the block gets. |
+| **Markers** | Shows or hides the markers on the picture of the object. |
+| **Move** | Waits for a click and moves the door to that doorway or side, or the marker to that block. |
+| **Nothing** | Lets no piece go on from this door. |
+| **Open …** | Opens the file of the marker. |
+| **Own kind** | Lets only doors of the same kind join. |
+| **Remove …** | Takes this kind out of **Leads to**. |
+| **Turns freely** | Lets the piece above or below be turned any way in which its opening fits. When it is off, the front of that piece stays on the same side as the front of this one. |
+| **Width** | Blocks from one side of the opening to the other, from 1 to 32. In a roof or a floor it runs from west to east. |
+| **X** | The western end of the doorway, or the block of the marker, counted from the western edge of the object. |
+| **Y** | The lowest block of the doorway, or the block of the marker, counted from the bottom of the object. |
+| **Z** | The northern end of the doorway, or the block of the marker, counted from the northern edge of the object. |
 
 ## Recipe editor {#recipe-editor}
 
@@ -1030,39 +1060,63 @@ Explained on [Blocks and mods](/iris/studio/57-blocks-mods).
 
 | On screen | What it does |
 |---|---|
-| **Add …Replacers** | Adds a rule that swaps one thing for another. You pick what to look for and then what takes its place. |
 | **Add tile data** | Adds an empty group for extra data that some blocks carry besides their states. |
-| **All mod settings** | Opens this mod in the **Settings** tab. |
 | **All references** | Lists every file that uses this block. Shown when more than 12 places use it. |
-| **Biome / …** | An object that the mod adds to this biome. A click opens it in the **Settings** tab. |
-| **Block rule …** | Opens this rule in the **Settings** tab. |
-| **Choose a biome** | The biome that goes into the region, or that gets the object. |
-| **Choose a region** | The region that gets the biome or the object. |
-| **Choose an object** | The object that the biome or region also places. |
 | **Choose backup** | Picks the block that Iris uses when it cannot create the first one. |
 | **Clear backup** | Takes the backup block out of the file. |
-| **Density** | How many of the object to place in a chunk that passes the chance. |
-| **Dimension** | The dimension that the mod is made for. Empty means any dimension. |
 | **Edit block and states** | Opens the block browser, where you pick the Minecraft block and the states behind this pack block. |
-| **Find …** | What the rule looks for in the pack: a biome, a region, an object or a noise style. |
-| **Inject biome** | Adds a biome to a region without a change to the file of the region. You pick the region first. |
-| **Match block states exactly** | Only replaces blocks whose states are the same too, such as the side they face. |
-| **Match blocks** | The blocks that the rule replaces. |
 | **New block** | Opens the window that creates another block of the pack. |
-| **Objects** | Rules that swap objects of the pack for others, or the objects that a placement adds. |
 | **Open …** | Opens the pack block whose file has the same name as this block. |
 | **Open linked backup** | Opens the backup in the **Settings** tab. Shown when it is a link instead of a block. |
-| **Place object in …** | Adds an object to a biome or region without a change to its file. You pick the place first and then the object. |
-| **Placement settings ….…** | Opens all settings of this placement in the **Settings** tab. |
-| **Region / …** | An object that the mod adds to this region. A click opens it in the **Settings** tab. |
-| **Replace blocks** | Adds a rule that swaps one block for another. You pick both in the block browser. |
-| **Replace with** | What takes the place of the entry that you picked first. |
-| **Replacement** | The biome, region or object that takes the place of the one that the rule finds. |
-| **Replacement palette** | The blocks that take the place of the ones that the rule finds. |
-| **Sea level** | The sea level that the mod sets for the dimension. −1 keeps the one it has. |
 | **Tile data** | Opens the extra data that this block carries besides its states, in the **Settings** tab. |
 
-Settings of the pack that you can change here: [Biome](/iris/studio/settings/a-z#key-biome), [Chance](/iris/studio/settings/surface#decorator-chance), [Debug](/iris/studio/settings/blocks#debug), [Inject regions](/iris/studio/settings/mods#injectRegions), [Name](/iris/studio/settings/mods#mods-name), [Region](/iris/studio/settings/mods#modbiomeinjector-region), [Remove biomes](/iris/studio/settings/mods#removeBiomes), [Remove objects](/iris/studio/settings/mods#removeObjects), [Remove regions](/iris/studio/settings/mods#removeRegions), [Replace type only](/iris/studio/settings/mods#modnoisestylereplacer-replaceTypeOnly), [Weight](/iris/studio/settings/blocks#weight).
+Settings of the pack that you can change here: [Debug](/iris/studio/settings/blocks#debug), [Weight](/iris/studio/settings/blocks#weight).
+
+## Mods and datapacks {#mods-and-datapacks}
+
+Explained on [Blocks and mods](/iris/studio/57-blocks-mods).
+
+| On screen | What it does |
+|---|---|
+| **About …** | Names what differs from the original, and lists the files. |
+| **Add …** | Beside a name in the list, takes this mod or datapack from the server. As a window, lists the regions that can have this biome. |
+| **Add … to another region** | Puts the biome into one more region. |
+| **Add … to biomes** | Chooses biomes for something that no file of the datapack places. |
+| **Add … to loot** | Puts items of the mod into loot tables. |
+| **Add … to region** | Puts the biome into regions of your pack. |
+| **Add all** | Takes in everything that is listed below **On the server**. |
+| **Add datapack folder** | Takes in a datapack that is not packed. Only in the desktop app. |
+| **Add mod or datapack** | Takes in one or several `.jar` and `.zip` files. You can also drop them on Studio. |
+| **Add to …** | Adds it to everything that you marked. |
+| **Add to loot** | Puts items of the mod into loot tables. |
+| **All** | Marks every line of the list. |
+| **Back to Pack** | Goes back to the list of all kinds of files. |
+| **Cancel selection** | Takes all marks away and ends the selection. |
+| **Choose block** | Opens the list of blocks for **Into**. |
+| **Deselect …** | Takes the mark away. |
+| **Into** | The block of your pack that gives up a share. |
+| **Land in …** | Chooses another biome of the region. The new one copies its hills, its height and its caves. |
+| **Max** | The most of the item that a chest gets at a time. |
+| **Min** | The fewest of the item that a chest gets at a time. |
+| **Mix in …** | Gives blocks of the mod a share of a block that your pack has. |
+| **Mix in** | Gives blocks of the mod a share of a block that your pack has. |
+| **Mix into …** | Writes the new blocks into the marked files. |
+| **New loot table** | Makes a loot table. Shown while the pack has none. |
+| **None** | Takes the marks off every line of the list. |
+| **Open …** | Opens the page of a mod, or a file that the pack has from it. |
+| **Rarity** | How rare the item is within the table: 1 in this many times. |
+| **Remove …** | Takes the mod out of the project, or a biome or a feature out of the pack. |
+| **Remove** | Takes the mod out of the project, with everything that the pack has from it. Studio first lists the files that it deletes or changes. |
+| **Retry** | Asks the server for its mods again. |
+| **Search …** | Finds names and ids in the open tab, or files in a list to choose from. |
+| **Search mods and datapacks** | Keeps the entries whose name or namespace contains this text. |
+| **Select** | Lets you mark several blocks or items. |
+| **Select …** | Marks this block, item or file. |
+| **Share in percent** | How much of it becomes the new blocks, all of them together. |
+| **Stop building …** | Ends the work on this one. The pack stays as it is. |
+| **Update …** | Takes the file that the server has, because it is not the same as yours. |
+| **Update … from a file** | Takes another version of the same mod from a file. What you chose stays. |
+| **Update from a file** | Takes another version of the same mod from a file. What you chose stays. |
 
 ## Terrain shapes {#terrain-shapes}
 
@@ -1537,7 +1591,7 @@ Explained on [Structures](/iris/studio/63-structures).
 | **Reset decay** | Shows the decay that the structure sets again. |
 | **Retry placement preview** | Draws the map again after an error. |
 | **Sample placements** | Asks Iris for the places where the structure starts. Only in the desktop app or in a browser linked to it. |
-| **Save structure image** | Saves the footprint of the structure at the current step as a PNG on your disk. |
+| **Save structure image** | Saves the plan at the current step as a PNG on your disk, from above or from the south, whichever you see. |
 | **Spacing in chunks** | The side of a grid cell. Each cell gets one try at most, so a larger number makes the structure rarer. |
 | **Start** | Goes to the first object. |
 | **Use sketch** | Goes back to the places that Studio works out on its own. |

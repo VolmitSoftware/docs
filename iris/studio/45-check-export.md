@@ -2,7 +2,7 @@
 title: "Iris Studio: Check and export"
 description: "What every message means, how to fix it, and all the ways to take your pack with you"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, export, issues, zip, datapack"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -131,6 +131,76 @@ There can be more groups. Click one to see what is in it.
 | **Unused** | Only in **Overview**. Everything that the dimension does not use. It does no harm. The export can [leave it out](#leave-out-unused-files) |
 
 If you ignored warnings, **Manage ignored warnings** brings you to them.
+
+## Speed test
+
+The speed test measures how long a server works on one chunk of your dimension, and what takes the time. It needs the [desktop app](/iris/studio/73-desktop-app), because the browser has no Iris that builds a whole chunk.
+
+<div class="studio-demo">
+<p><strong>Test a pack and find the most expensive biome</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/speed-editor.webm" aria-label="Starting the speed test in Pack, reading the result and opening the tab Biomes" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Open **Pack** and click the gauge, **Speed test**, beside **Search pack**.
+2. If your pack has several dimensions, choose one on the right.
+3. Click **Start**. Iris builds 512 chunks at eight places that lie far apart, so that the test meets many regions and biomes. It does so once to warm up and three times to measure. A small pack takes about a minute, a large one several. The places and the seed are the same in every test.
+4. Read the result. **Stop** ends a test early, without a result.
+
+The test uses the pack as it is when you click **Start**, with every change you made. It does not hold up the maps and views, so you can close the panel and go on working. The gauge stays bright until the test is done.
+
+### Read the result
+
+![A result beside the one before it, with four numbered places](https://media.volmitsoftware.com/iris-assets/studio/workspace/speed.webp)
+
+| | Name | What it shows |
+|---|---|---|
+| 1 | The two times | The result you see, and the one it is compared with. Click a time to choose another |
+| 2 | **CPU time per chunk** | How long one processor core works on one chunk. This is the number to compare |
+| | **Chunks/s per core** | The same number the other way round. A server with several cores builds more, but not exactly as many times more |
+| | **Varies between rounds** | How far the round that differs most is from the average of all three |
+| | **Chunks measured** | The 512 chunks, and those around them that Iris has to begin so that caves and trees can reach across the border |
+| 3 | The tabs | What the time goes to, the most expensive first |
+| 4 | **Before**, **After**, **Difference** | What a change to the pack did |
+
+| Tab | What a line says |
+|---|---|
+| **Stages** | The time per chunk for one kind of work, such as **Caves** or **Objects**, and its share of the whole |
+| **Biomes**, **Regions** | What a chunk costs where this biome or region is, and how much of the tested area it covers |
+| **Objects**, **Structures** | What the object or structure adds to every chunk on average, how often the test placed it, and what placing it once costs |
+
+Click a biome, a region, an object or a structure to open it.
+
+A biome can be expensive because of its own settings, such as many objects or a high density of plants, or because of what is below it: caves count for the biome above them. Structures and the course of the rivers belong to an area with many biomes, so they are only in **Stages** and **Structures**. A biome is in the list when the test met at least eight chunks of it.
+
+### Compare a change
+
+1. Run the test.
+2. Change something, for example the `density` of a tree.
+3. Run it again. The new result stands beside the one before it.
+
+A difference in red means that the pack got slower. **No difference** means that the two results are as close together as two tests of the same pack are, so the change did not cost or save anything that the test can see:
+
+| | Differences that count |
+|---|---|
+| The whole chunk | Above 5 percent |
+| Biomes and regions | Above 8 percent |
+| Stages | Above 10 percent |
+| Structures | Above 15 percent |
+| Objects | Above 20 percent |
+
+When the three rounds of a test are far apart, the difference has to be larger than that.
+
+CPU time counts only the work on your pack, so other programs do not add to it. A computer that is busy with other things still works a little slower at everything, and that can move all numbers by some percent. Before you trust a small difference, run both versions again.
+
+Studio keeps the last ten results of every project. You can compare results of the same dimension from the same version of Iris.
+
+### What the test leaves out
+
+- Java clears its memory and translates its own code while Iris runs. Both cost time on a server, but they are not in the numbers because they do not belong to a chunk.
+- Saving, light and everything else that Minecraft does with a chunk.
+- Creatures.
+
+To see how many chunks per second a whole server gets out of your pack, run [`/iris developer pack-benchmark`](/iris/04-commands-permissions#developer-commands-on-bukkit) there.
 
 ## Export
 

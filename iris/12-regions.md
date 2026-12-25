@@ -2,7 +2,7 @@
 title: "Regions"
 description: "Iris documentation: Regions"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -190,7 +190,7 @@ For steep coastlines, set `shoreMinimumWidth` or adjust the terrain slope in the
 | `landBiomes` | keys or weighted biomes | Yes | Candidates for columns whose height ends up above the shore band. This is the list that defines the character of the region. |
 | `seaBiomes` | keys or weighted biomes | No | Candidates for columns below the water line. When empty, those columns keep their land biome. See [Land-only dimensions](#land-only-dimensions). |
 | `shoreBiomes` | keys or weighted biomes | No | Candidates for the vertical band around the water line. Usually beaches and stony shores. Land biomes with a negative summed generator `min` never take a shore biome; see [Land biomes below the water line](#land-biomes-below-the-water-line). |
-| `caveBiomes` | keys or weighted biomes | No | Candidates for the biome used underground for layers and decorators. Omitted or empty lists use the surface biome for biome queries and saved generation history, unless a dimension carving band selects another biome. |
+| `caveBiomes` | keys or weighted biomes | No | Candidates for the biome used underground for layers, decorators and the [structures that start there](/iris/18-structures-overview#natural-placement). Omitted or empty lists use the surface biome for biome queries and saved generation history, unless a dimension carving band selects another biome. |
 
 Packs without caves, including superflat packs, can omit `caveBiomes`. This fallback does not enable cave generation or add entries to the cave decoration.
 

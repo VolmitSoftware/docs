@@ -2,7 +2,7 @@
 title: "Iris Studio: Structures from your own pieces"
 description: "Take rooms from a template or from your own builds, change them in Minecraft, and let Iris join them door to door"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, structures, assemblies, objects, doors, worldedit"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -67,7 +67,7 @@ The structure uses the changed pieces at once. Look at one of them and check tha
 
 **Weight**, **Min**, **Max** and **Zone** decide [how often it appears and where](/iris/studio/63b-generated-structures#assemblies).
 
-To start with no template at all, import your pieces and set their doors first. Then choose **Structure** under **New** and **Assembly** under **Start with**. It begins with an object of your pack that has doors.
+To start with no template at all, import your pieces and set their doors first. Then choose **Structure** under **New** and **Assembly** under **Start with**. It begins with an object of your pack. Without doors it stays the only piece.
 
 ## Look at the result
 
@@ -78,7 +78,7 @@ When the plan looks right, [place it in the world](/iris/studio/63b-generated-st
 ## Keep the set as a template
 
 1. Open the structure, click **Manage resource** (the three dots) and then **Save as template**.
-2. Type a name and click **Save template**. The template holds the structure, its objects and their doors.
+2. Type a name and click **Save template**. The template holds the structure, its objects, their doors and their markers.
 3. To give it to somebody, open **Overview**, then **My templates**, choose the template and click **Export template ZIP**.
 
 The other person clicks **Import template ZIP** in **My templates**. [Projects and templates](/iris/studio/44-projects-templates#my-templates) has more about it.

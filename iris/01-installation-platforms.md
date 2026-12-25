@@ -2,7 +2,7 @@
 title: "Installation & Platforms"
 description: "Iris documentation: Installation & Platforms"
 published: true
-date: 2026-12-25T03:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -250,12 +250,13 @@ Configure vanilla and mod features in the pack dimension:
 | Vanilla / mod worldgen | Runs over Iris terrain? | Control |
 |---|---|---|
 | Structures (vanilla, datapack, mod) | Yes, on by default | Deny families with `importedStructures.disabled`, or one complete key with `importedStructures.disabledExact` |
-| Placed features: ores, trees, plants, springs, geodes | Yes, but **off by default** | `importedFeatures.enabled` per dimension, with per-step (`steps` / `disabledSteps`), per-key (`disabled` / `disabledExact`), and per-biome (`biomeRules`) filters |
+| Placed features of Minecraft: ores, trees, plants, springs, geodes | Yes, but **off by default** | `importedFeatures.enabled` per dimension, with per-step (`steps` / `disabledSteps`), per-key (`disabled` / `disabledExact`), and per-biome (`biomeRules`) filters |
+| Placed features of mods and datapacks | Yes, by default | `importedFeatures.mods` per dimension, with the same per-key and per-biome filters |
 | Carvers (caves, canyons, mod carvers) | Never | Use the pack's `caves` and `carvings` instead |
 | Surface builders and surface rules | Never | Iris builds surfaces from pack palettes |
-| Mod biomes | Only as a `derivative`, `vanillaDerivative`, `biomeScatter`, or `biomeSkyScatter` target | Iris always picks the biome from the pack. On mod loaders, `/iris ingest mods` builds a pack that adopts them |
+| Mod biomes | Only as a `derivative`, `vanillaDerivative`, `biomeScatter`, or `biomeSkyScatter` target | Iris always picks the biome from the pack. See [Adopt a mod biome](/iris/48-mod-worldgen#adopt-a-mod-biome) |
 | Mob spawning, including mod mobs | Yes | Biome spawn tables are merged with the vanilla derivative's |
 
-Pack-author examples are in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough). The worldgen catalog, mod ingest, borrowed dimension types, and mod-dimension replacement are covered in [48 - Mod Worldgen](/iris/48-mod-worldgen).
+Pack-author examples are in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough). The worldgen catalog, borrowed dimension types, and mod-dimension replacement are covered in [48 - Mod Worldgen](/iris/48-mod-worldgen).
 
 Separately from that flag, Iris custom biomes inherit the biome tags of their vanilla derivative on every platform. Tag-driven content such as `#minecraft:is_overworld` and mod spawn rules therefore applies to Iris custom biomes without any extra configuration.

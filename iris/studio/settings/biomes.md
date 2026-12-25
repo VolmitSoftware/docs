@@ -2,7 +2,7 @@
 title: "Settings: Biomes"
 description: "One kind of landscape: ground, height, plants, objects"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, reference, settings, biomes"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -98,7 +98,7 @@ The file `biomes/meadow.json`:
 | **Decorators**<br>`decorators`{#decorators} | Small things that cover the ground: grass, flowers, cactus, kelp. | List. Each entry: [decorator](/iris/studio/settings/surface#decorator) | Empty |
 | **Objects**<br>`objects`{#objects} | The objects that Iris places in this biome, such as trees and rocks, with how often and where. | List. Each entry: [object placement](/iris/studio/settings/object-placement#objectplacement) | Empty |
 | **Procedural objects**<br>`proceduralObjects`{#proceduralObjects} | Recipes from the procedural folder that Iris scatters in this biome, after the objects list. | [Scattered recipes](/iris/studio/settings/object-placement#proceduralobjects) | The defaults of [Scattered recipes](/iris/studio/settings/object-placement#proceduralobjects) |
-| **Structures**<br>`structures`{#structures} | Structures that Iris places in this biome, from your pack or from Minecraft and its datapacks. | List. Each entry: [structure placement](/iris/studio/settings/structure-placement#structureplacement) | Empty |
+| **Structures**<br>`structures`{#structures} | Structures that Iris places in this biome, from your pack or from Minecraft, mods and datapacks. A cave biome places only those whose anchor starts them underground. | List. Each entry: [structure placement](/iris/studio/settings/structure-placement#structureplacement) | Empty |
 | **Floating child biomes**<br>`floatingChildBiomes`{#floatingChildBiomes} | Floating islands above this biome. Each entry names the biome that covers the island and sets its size, shape, height, rarity and water. At every spot one entry is drawn by rarity, unless [`mergeFloatingChildBiomes`](#mergeFloatingChildBiomes) is on. | List. Each entry: [floating island](#floatingchildbiomes) | Empty |
 | **Merge floating child biomes**<br>`mergeFloatingChildBiomes`{#mergeFloatingChildBiomes} | When true, all entries of [`floatingChildBiomes`](#floatingChildBiomes) can make islands at the same spot, stacked or grown into each other, instead of one entry that is drawn per spot. | `true` or `false` | `false` |
 | **Generators**<br>`generators`{#generators} | The generators that shape the height of this biome, counted from the water level of the dimension. Use negative numbers for the bottom of a sea. Iris blends them into the neighboring biomes. | List. Each entry: [generator of a biome](#biomegeneratorlink) | One entry with its defaults |

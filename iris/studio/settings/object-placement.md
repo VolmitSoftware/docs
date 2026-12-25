@@ -2,7 +2,7 @@
 title: "Settings: Placing objects"
 description: "Where trees, rocks and houses stand, and how they meet the ground"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, reference, settings, object-placement"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -12,11 +12,22 @@ An object placement says which objects stand in a biome or region, how many of t
 
 How it works in the world is on [Object placement](/iris/20-object-placement).
 
+## Marker on a block of an object {#blockmarker}
+
+A marker on one block of a saved object. The object brings it along wherever it is placed.
+
+Used by [Doors: Markers](/iris/studio/settings/doors#markers).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Position**<br>`position`{#blockmarker-position} | The block that is marked, counted from the object's lowest north-western corner, which is 0, 0, 0. Creatures stand on it. A block holds one marker. | [Position](/iris/studio/settings/values#position) | **Required.** Starts as The defaults of [Position](/iris/studio/settings/values#position) |
+| **Marker**<br>`marker`{#blockmarker-marker} | The marker the block gets. | Name of a file in [`markers`](/iris/studio/settings/markers) | **Required** |
+
 ## Object placement {#objectplacement}
 
 Which objects stand somewhere, how often, and how they meet the ground.
 
-Used on the pages [Biomes](/iris/studio/settings/biomes), [Regions](/iris/studio/settings/regions), [Placing objects](/iris/studio/settings/object-placement), [Mods](/iris/studio/settings/mods).
+Used on the pages [Biomes](/iris/studio/settings/biomes), [Regions](/iris/studio/settings/regions), [Placing objects](/iris/studio/settings/object-placement).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
@@ -154,7 +165,7 @@ Used by [Object placement: Markers](#objectplacement-markers).
 
 Swaps blocks of an object for others where it is placed.
 
-Used by [Mods: Block replacers](/iris/studio/settings/mods#blockReplacers), [Structures: Edit](/iris/studio/settings/structures#edit), [Object placement: Edit](#objectplacement-edit), [Object at a fixed place: Edit](#staticobject-edit).
+Used by [Structures: Edit](/iris/studio/settings/structures#edit), [Object placement: Edit](#objectplacement-edit), [Object at a fixed place: Edit](#staticobject-edit).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
@@ -171,9 +182,9 @@ Used by [Object placement: Translate](#objectplacement-translate).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Y**<br>`y`{#objecttranslate-y} | How many blocks up. | Whole number, -128 to 128 | **Required.** Starts as `0` |
+| **Y**<br>`y`{#objecttranslate-y} | How many blocks the object moves up; negative values move it down. In the mode `FLOATING` this is the height of its lowest block above the bottom of the world: 100 puts it at y 36 in a world that starts at y -64. | Whole number, -4064 to 4064 | **Required.** Starts as `0` |
 | **X**<br>`x`{#objecttranslate-x} | How many blocks to the east. | Whole number, -128 to 128 | `0` |
-| **Y random**<br>`yRandom`{#objecttranslate-yRandom} | How many more blocks up are added at random. | Whole number, -128 to 128 | `0` |
+| **Y random**<br>`yRandom`{#objecttranslate-yRandom} | Moves the object up by a further random amount between 0 and this number; negative values move it down. | Whole number, -4064 to 4064 | `0` |
 | **Z**<br>`z`{#objecttranslate-z} | How many blocks to the south. | Whole number, -128 to 128 | `0` |
 
 ## Size of an object {#objectscale}
@@ -347,5 +358,5 @@ Used by [Noise cave: Default object place mode](/iris/studio/settings/caves#cave
 | `VACUUM_ORGANIC` | Like `VACUUM`, with an uneven edge instead of a clean bowl. |
 | `VACUUM_WAVY` | Like `VACUUM`, with gentle waves in the slope. `waveAmplitude` and `waveScale` in `vacuumSettings` change them. |
 | `PAINT` | Pushes every column of the object down to the ground, as if it melted over the hills. |
-| `FLOATING` | Places the object in the air. The y and `yRandom` of translate alone decide how high. |
+| `FLOATING` | Places the object at the height that y of translate sets, counted from the bottom of the world. Terrain, water and caves are not looked at. It is meant for things in the sky and for shapes inside the rock. |
 | `STRUCTURE_PIECE` | Used by Iris itself for the buildings of a structure. Do not pick it for objects. |

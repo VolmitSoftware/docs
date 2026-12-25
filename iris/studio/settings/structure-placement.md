@@ -2,7 +2,7 @@
 title: "Settings: Placing structures"
 description: "Where structures stand, and which ones Minecraft builds itself"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, reference, settings, structure-placement"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -112,12 +112,13 @@ Used by [Dimensions: Imported features](/iris/studio/settings/dimensions#importe
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Enabled**<br>`enabled`{#importedfeaturecontrol-enabled} | Whether Minecraft's own features, such as ores, trees and plants, are placed in the world of Iris at all. | `true` or `false` | `false` |
-| **Disabled**<br>`disabled`{#importedfeaturecontrol-disabled} | Features that are left out. The start of a name counts for all names that begin with it: `minecraft:ore` leaves out every ore of Minecraft, and `minecraft:trees` every group of trees. | List. Each entry: [minecraft feature](/iris/studio/80-settings#worldgen-placed-feature), or the start of one | Empty |
-| **Disabled exact**<br>`disabledExact`{#importedfeaturecontrol-disabledExact} | Features that are left out by their exact names: `minecraft:ore_iron` leaves `minecraft:ore_iron_small` in. | List. Each entry: [minecraft feature](/iris/studio/80-settings#worldgen-placed-feature) | Empty |
-| **Biome rules**<br>`biomeRules`{#importedfeaturecontrol-biomeRules} | Features that are left out in some biomes only, on top of disabled and [`disabledExact`](#importedfeaturecontrol-disabledExact). | List. Each entry: [features to leave out of a biome](#importedfeaturebiomerule) | Empty |
-| **Steps**<br>`steps`{#importedfeaturecontrol-steps} | Only the features of these steps are placed. `UNDERGROUND_ORES` gives you ores without plants. An empty list allows all steps. | List. Each entry: one of [11 values](/iris/studio/settings/surface#values-decorationstep) | Empty |
-| **Disabled steps**<br>`disabledSteps`{#importedfeaturecontrol-disabledSteps} | Steps that are left out, even when steps names them. `VEGETAL_DECORATION` is a good choice for a pack with trees of its own. | List. Each entry: one of [11 values](/iris/studio/settings/surface#values-decorationstep) | Empty |
+| **Enabled**<br>`enabled`{#importedfeaturecontrol-enabled} | Generates the features of Minecraft. The settings `steps` and [`disabledSteps`](#importedfeaturecontrol-disabledSteps) narrow them down. | `true` or `false` | `false` |
+| **Mods**<br>`mods`{#importedfeaturecontrol-mods} | Generates the features of mods and datapacks, in every step. | `true` or `false` | `true` |
+| **Disabled**<br>`disabled`{#importedfeaturecontrol-disabled} | Features that do not generate. The start of a name counts for all names that begin with it: `minecraft:ore` stops every ore of Minecraft, and `examplemod:` everything of that mod. | List. Each entry: [minecraft feature](/iris/studio/80-settings#worldgen-placed-feature), or the start of one | Empty |
+| **Disabled exact**<br>`disabledExact`{#importedfeaturecontrol-disabledExact} | Features that do not generate, by their full names. `minecraft:ore_iron` leaves `minecraft:ore_iron_small` alone. | List. Each entry: [minecraft feature](/iris/studio/80-settings#worldgen-placed-feature) | Empty |
+| **Biome rules**<br>`biomeRules`{#importedfeaturecontrol-biomeRules} | Features that do not generate in some biomes. This can stop a mod tree in the forests of Minecraft and keep it in the biomes of the mod. | List. Each entry: [features to leave out of a biome](#importedfeaturebiomerule) | Empty |
+| **Steps**<br>`steps`{#importedfeaturecontrol-steps} | The steps in which features of Minecraft generate. Empty means all. Only `UNDERGROUND_ORES` brings the ores without the plants. | List. Each entry: one of [11 values](/iris/studio/settings/surface#values-decorationstep) | Empty |
+| **Disabled steps**<br>`disabledSteps`{#importedfeaturecontrol-disabledSteps} | Steps in which no feature of Minecraft generates, even when `steps` lists them. `VEGETAL_DECORATION` is a good choice for a pack with trees of its own. | List. Each entry: one of [11 values](/iris/studio/settings/surface#values-decorationstep) | Empty |
 
 ## Features to leave out of a biome {#importedfeaturebiomerule}
 
@@ -127,9 +128,9 @@ Used by [Features of Minecraft: Biome rules](#importedfeaturecontrol-biomeRules)
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Biomes**<br>`biomes`{#importedfeaturebiomerule-biomes} | The Minecraft biomes to which the rule applies: a name such as `minecraft:forest`, a namespace such as minecraft:, or a tag such as #`minecraft:is_forest`. | List. Each entry: [minecraft biome](/iris/studio/80-settings#worldgen-biome) or a tag that starts with `#`, or a namespace with `:` | Empty |
-| **Disabled**<br>`disabled`{#importedfeaturebiomerule-disabled} | The features that these biomes do not get. The start of a name counts for all names that begin with it. | List. Each entry: [minecraft feature](/iris/studio/80-settings#worldgen-placed-feature), or the start of one | Empty |
-| **Disabled exact**<br>`disabledExact`{#importedfeaturebiomerule-disabledExact} | The features that these biomes do not get, by their exact names. | List. Each entry: [minecraft feature](/iris/studio/80-settings#worldgen-placed-feature) | Empty |
+| **Biomes**<br>`biomes`{#importedfeaturebiomerule-biomes} | The biomes to which the rule applies: a name such as `minecraft:forest`, `examplemod:` for all biomes of a mod, or a tag such as `#minecraft:is_forest`. | List. Each entry: [minecraft biome](/iris/studio/80-settings#worldgen-biome) or a tag that starts with `#`, or a namespace with `:` | Empty |
+| **Disabled**<br>`disabled`{#importedfeaturebiomerule-disabled} | Features that do not generate there. The start of a name counts for all names that begin with it, such as `examplemod:trees`. | List. Each entry: [minecraft feature](/iris/studio/80-settings#worldgen-placed-feature), or the start of one | Empty |
+| **Disabled exact**<br>`disabledExact`{#importedfeaturebiomerule-disabledExact} | Features that do not generate there, by their full names. | List. Each entry: [minecraft feature](/iris/studio/80-settings#worldgen-placed-feature) | Empty |
 
 ## Structures of Minecraft {#importedstructurecontrol}
 

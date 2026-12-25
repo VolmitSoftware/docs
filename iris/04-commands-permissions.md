@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Iris documentation: Commands & Permissions"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -104,7 +104,7 @@ An empty result means the whole pack generates on this version. Detail: [25 - Pa
 ### Modded
 
 - Same root and aliases.
-- Arguments are ordered literals and typed arguments. `download`, `replace`, `ingest mods` and `studio editor` also take `key=value` options.
+- Arguments are ordered literals and typed arguments. `download`, `replace` and `studio editor` also take `key=value` options.
 - `/iris` and `/iris help [section]` open command help.
 - Flags are literals where used, such as `sync` and `nocache` of `pregen start`.
 
@@ -128,7 +128,7 @@ An empty result means the whole pack generates on this version. Detail: [25 - Pa
 
 | Gate | Level | Applies to |
 |------|-----------------|------------|
-| Gamemaster | `Commands.LEVEL_GAMEMASTERS` (2) | Everything that mutates: create/world, studio, object tools, pregen, download, debug, reload, `language update`, evacuate, teleport, seed, find/goto, structure, datapack, pack, accesslist. Also `what`, `catalog` and `ingest` |
+| Gamemaster | `Commands.LEVEL_GAMEMASTERS` (2) | Everything that mutates: create/world, studio, object tools, pregen, download, debug, reload, `language update`, evacuate, teleport, seed, find/goto, structure, datapack, pack, accesslist. Also `what` and `catalog` |
 | Read-only | `Commands.LEVEL_ALL` (0) | `help`, `version`, `info` (seed field omitted unless gamemaster), `worlds`, `height` and `metrics` |
 
 Anyone can open `/iris` help. Commands that change state require gamemaster level 2.
@@ -163,7 +163,6 @@ Use the Bukkit command names shown below.
 | `download` | `dl` | Both | Exactly one of `pack=overworld`, `pack=underworld`, or `link=<http(s)-zip-url>`, plus optional `overwrite=false` | Install the latest stable built-in release or a direct ZIP. `overwrite=true` replaces the installed authoring pack and retains its backup. Close Studio first and restart after installation |
 | `reload` | | Both | — | Reload `iris.json` and locale. Modded also schedules forced datapack regeneration |
 | `catalog` | | **Modded** | `[namespace\|refresh]` | List the worldgen content of loaded mods, show one namespace, or capture the catalog again. See [48 - Mod Worldgen](/iris/48-mod-worldgen) |
-| `ingest` | | **Modded** | see Ingest | Build an Iris pack that adopts mod worldgen |
 | `seed` | | **Modded** | — | Print world and engine seeds |
 | `wand` | | **Modded** root (+ `object`) | — | Give object wand |
 | `dust` | `d` | **Modded** root (+ `object`) | — | Give reveal dust |
@@ -387,16 +386,6 @@ Datapacks from other authors go into the `datapacks` folder of the main world an
 
 ---
 
-## Ingest (modded-only group): `/iris ingest`
-
-| Command | Params | Description |
-|---------|--------|-------------|
-| `mods` | `<source> <target> [dimension=<key>] [namespaces=<a,b>] [excludeRegions=<a,b>] [replace=true]` | Copy the source pack into a new target pack and adopt the worldgen of loaded mods. Runs in the background. `replace=true` rebuilds only a pack that an earlier ingest wrote |
-
-Options follow the two pack names in any order. Details and output: [48 - Mod Worldgen](/iris/48-mod-worldgen#build-a-pack-with-mod-ingest).
-
----
-
 ## World (modded-only group): `/iris world` (`w`)
 
 Bukkit uses root `create` / `loadWorld` / `unloadWorld` / `remove` / `evacuate` instead. `[seed]` accepts a number or the literal `random`. Blank means `1337`.
@@ -422,7 +411,7 @@ Bukkit uses root `create` / `loadWorld` / `unloadWorld` / `remove` / `evacuate` 
 | World lifecycle | `create`, `loadWorld`, `unloadWorld`, `remove` | `world enable/disable/delete`, `create`, `mainworld` |
 | Replace a mod dimension | — | `replace <namespace:path>` |
 | Turn a replacement off | — | `replace <target> off` |
-| Worldgen catalog and mod ingest | — | `catalog`, `ingest mods` |
+| Worldgen catalog | — | `catalog` |
 | Seed print | — | `/iris seed` |
 | Object expand | — | `/iris object expand` |
 | `object we` and `object convert` | yes | — |

@@ -2,7 +2,7 @@
 title: "Dimensions"
 description: "Iris documentation: Dimensions"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -492,7 +492,7 @@ Dimension-level `structures` entries are Iris placements considered everywhere i
 |-------|------|---------|------------------------------------|
 | `structures` | `IrisStructurePlacement[]` | empty | Iris structure placements at dimension scope. Use this for content that must exist regardless of biome, such as one castle type for the whole world or a native structure at a height you choose |
 | `importedStructures` | `IrisImportedStructureControl` | default | Allow/deny and Y-adjustment rules for every registered native structure. Every registered structure generates by default. Deny families with `disabled`, one complete key with `disabledExact`. `frequencyOverrides` changes how often a structure set appears. `adjustments` can shift, band, encase, or stilt a structure into Iris terrain. Recipes in [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
-| `importedFeatures` | `IrisImportedFeatureControl` | disabled | Off by default. Setting `enabled` true runs the vanilla placed-feature decoration pass (ores, trees, plants, springs, geodes, snow layers) over Iris terrain. Filter by `disabled` families, `disabledExact` keys, per-biome `biomeRules`, `steps`, and `disabledSteps`. Carvers are never imported. Recipe in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
+| `importedFeatures` | `IrisImportedFeatureControl` | mods only | Which ores, trees, plants, springs, geodes and snow layers of Minecraft, mods and datapacks generate on Iris terrain. Those of mods and datapacks do unless `mods` is false. Those of Minecraft do when `enabled` is true, in the `steps` you choose. Filter both by `disabled` families, `disabledExact` keys and per-biome `biomeRules`. Carvers are never imported. Recipe in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
 
 The fields of a placement are in [18 - Structures Overview](/iris/18-structures-overview#natural-placement). [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) covers vanilla and datapack structures.
 

@@ -2,7 +2,7 @@
 title: "Iris Studio: Screen tour"
 description: "Every part of the screen in Iris Studio: the start page, the design steps and the workspace"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -144,9 +144,9 @@ The header above the picture is the same everywhere. **Edit in Pack** opens the 
 | **Nature** | **Trees**, **Plants and rocks**, **Objects**, **Recipes** |
 | **Buildings** | **Castles**, **Dungeons**, **Towns**, **Structures**, **Building parts** |
 | **Life** | **Creatures**, **Spawns**, **Loot**, **Markers** |
-| **Shared** | **Shared settings**, **Blocks**, **Mods** |
+| **Shared** | **Shared settings**, **Blocks**, **Mods and datapacks** |
 
-A kind that your pack does not use is not in the list. The button **New** makes one of any kind. **Dimension** and **Water** open at once, because there is one of each. Every other kind opens a list with a picture for each entry. **By name** sorts it from A to Z. **By use** puts first what the most other things use, with the number behind it. **Back to Pack** returns to the kinds.
+A kind that your pack does not use is not in the list, except for **Water** and **Mods and datapacks**. The button **New** makes one of any kind. **Dimension** and **Water** open at once, because there is one of each. Every other kind opens a list with a picture for each entry. **By name** sorts it from A to Z. **By use** puts first what the most other things use, with the number behind it. **Back to Pack** returns to the kinds.
 
 | | Name | What it does |
 |---|---|---|

@@ -2,7 +2,7 @@
 title: "Iris Studio: Maps"
 description: "Read the map of Iris Studio, switch its layers, measure land and get from a place to the settings that made it"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, maps, biomes, regions, height, rivers, objects"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -101,7 +101,7 @@ The keys work while you are not typing in a field or working in the settings of 
 | 2 | **Block X** | East and west. Larger numbers are further east. From -30,000,000 to 30,000,000 | The place that the project wizard showed |
 | 3 | **Block Z** | North and south. Larger numbers are further south. Same limits | As above |
 | 4 | **Blocks per pixel** | The scale, from `0.25` (close) to `64` (far) | `1` |
-| 5 | **Grid**, **Shading**, **Borders**, **Water** | The same switches as in the toolbar. When Iris draws the map, **Picks**, **Noise** and **Both** stand before them. [More below](#who-calculated-the-map) | On |
+| 5 | **Grid**, **Shading**, **Borders**, **Water** | The same switches as in the toolbar. When Iris draws the map, **Picks**, **Noise** and **Both** stand before them. [More below](#what-the-map-is-missing) | On |
 | 6 | **Go to position** | Draws the map at these values. **Reset zoom** beside it goes to X 0, Z 0 at scale `4` | |
 | 7 | **Save map** | Saves the map as a PNG picture | |
 

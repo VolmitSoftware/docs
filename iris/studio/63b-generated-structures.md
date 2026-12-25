@@ -2,7 +2,7 @@
 title: "Iris Studio: Generated structures"
 description: "Make houses with rooms and furniture, then villages, castles, stone circles, dungeons and vaults that Iris arranges by your rules, and place them in the world"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, structures, buildings, villages, castles, dungeons"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -201,6 +201,7 @@ The row at the top of the **Structure** tab shows the kind: **Town**, **Compound
 | **Min**, **Max** | How many there are at least, if they fit, and at most. 0 under **Max** sets no limit | 0 |
 | **Zone** | Where it may stand, from the middle (0) to the edge (1). `0` and `0.3` keeps shops at the square, `0.5` and `1` puts a watchtower outside. In a dungeon and an assembly it runs from the way in to the last room | 0 and 1 |
 | **Sink** | How many of its lowest layers go into the ground. Imported houses often need 1 | 0 |
+| **Follow ground** | Only in an assembly. **True** lets every column of the piece go up and down with the land, like a street over a hill | **False** |
 
 The fronts of all objects face south. The template buildings already do.
 
@@ -277,13 +278,15 @@ An assembly starts with one object and joins others to its doors, then to theirs
 
 | Name | What it does | Default |
 |---|---|---|
-| **Start** | The first piece is one of these | |
+| **Start** | The first piece is one of these. An assembly without **Pieces** can start with an object that has no doors | |
 | **Pieces** | What goes on from the doors. **Min** is binding here: a spot without room for it stays empty | |
 | **Caps** | What closes the doors nothing goes on from. Without one, Iris walls them up | |
-| **Count** | How many pieces, with the start and without the caps | 6 to 10, up to 64 |
+| **Count** | How many pieces, with the start and without the caps | 6 to 10, up to 256 |
 | **Buried** | **True** puts the pieces below the ground. A piece with a **Sink** still stands on it, like the house of **Keep over crypts** | **False** |
+| **Open corners** | How many of the four lowest corners of a buried start lie in a cave. With 1 to 3, the room opens into a cave, and spots without one stay empty | 0, up to 4 |
 | **Depth** | How many blocks the floor of a buried start lies below the ground | 14 to 18, from 4 to 64 |
 | **Cover** | How much ground stays above every buried piece | 3, from 1 to 32 |
+| **Level land** | **True** levels the ground for the pieces on it. **False** moves no ground, and each piece takes its height from the one before | **True** |
 | **Dig** | **True** clears the whole box of every piece. **False** clears its rooms only | **False** |
 
 On the surface, the front door of the start stays open as the way in. Buried vaults have none, so give them a start that stands on the ground, or let players find them.
@@ -356,9 +359,15 @@ The Standard Overworld has finished towns, castles, dungeons and more. They are 
 |---|---|---|
 | **needs an object** in [Project issues](/iris/studio/45-check-export#project-issues) | An entry has an empty **Place** | Choose an object, or remove the entry |
 | **needs objects or a center** | A site has nothing to arrange | Add an entry to **Objects** or **Center** |
+| **door … leads to …, and no piece or cap has a door of that kind and size** | The way ends at this door in every plan | Add a piece with such a door, correct its **Kind** or size, or set **Leads to** to **Nothing** |
+| **has no doors** | A piece of the assembly cannot be joined | [Set its doors](/iris/studio/54b-doors#set-a-door) |
+| **needs a start under the ground** at **Open corners** | The start stands on the surface | Set **Buried** to **True** and the **Sink** of the start to 0 |
+| **needs a sink of at least 1 in a buried assembly** at **Follow ground** | The piece lies under the ground and has none to follow | Give it a **Sink** |
+| **has a door in its top or bottom and cannot follow the ground** | Its columns would come apart at that door | Switch **Follow ground** off, or take the door away |
+| **is SURFACE, and the biome lies only in caves** | The placement never starts | Set **Anchor** to `HEIGHT_BAND`, or move the placement to a biome on the surface |
 | No dots on the map | The region or biome is not in this part of the world | Scroll on the map to see more of the world, or make **Spacing in chunks** smaller |
 | `/iris goto structure` finds none | No spot nearby had level, dry ground and enough room | Smaller spacing, a smaller **Count**, or a flatter biome |
 | An assembly is small, or there is none | Pieces do not fit at the doors, or one has no doors | Look at [what did not fit](/iris/studio/63-structures#what-did-not-fit) in the desktop app, or click [**Validate with Iris**](/iris/studio/45-check-export#validate-with-iris) there |
 | Buildings are missing | The land or the radius had no room for all of them | Raise **Radius in chunks**, or lower **Count** |
 
-The first two are errors. You cannot export until they are gone, because Iris refuses such a pack.
+You can export a pack with the message about `SURFACE`. The other messages in bold are errors. They have to be gone before you export, because Iris refuses such a pack.

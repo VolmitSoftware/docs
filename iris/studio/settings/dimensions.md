@@ -2,7 +2,7 @@
 title: "Settings: Dimensions"
 description: "The world itself: size, water level, regions, caves, rivers"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, reference, settings, dimensions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -138,7 +138,7 @@ The file `dimensions/amber-hills.json`:
 | **Ores**<br>`ores`{#ores} | Generators that scatter single ore blocks through the rock. | List. Each entry: [scattered ore](/iris/studio/settings/surface#oregenerator) | Empty |
 | **Structures**<br>`structures`{#structures} | Structures that Iris places anywhere in the dimension, in addition to those of regions and biomes. | List. Each entry: [structure placement](/iris/studio/settings/structure-placement#structureplacement) | Empty |
 | **Imported structures**<br>`importedStructures`{#importedStructures} | Which structures of Minecraft, mods and datapacks generate on their own. All of them do until you turn some off here. | [Structures of Minecraft](/iris/studio/settings/structure-placement#importedstructurecontrol) | The defaults of [Structures of Minecraft](/iris/studio/settings/structure-placement#importedstructurecontrol) |
-| **Imported features**<br>`importedFeatures`{#importedFeatures} | Whether Minecraft's own ores, trees, plants and springs generate in this dimension as well. They are off until you set enabled to true. Caves of Minecraft never generate. | [Features of Minecraft](/iris/studio/settings/structure-placement#importedfeaturecontrol) | The defaults of [Features of Minecraft](/iris/studio/settings/structure-placement#importedfeaturecontrol) |
+| **Imported features**<br>`importedFeatures`{#importedFeatures} | Ores, trees, plants and other features that Minecraft, mods and datapacks place in their biomes. Features of mods and datapacks generate by default, those of Minecraft do not. | [Features of Minecraft](/iris/studio/settings/structure-placement#importedfeaturecontrol) | The defaults of [Features of Minecraft](/iris/studio/settings/structure-placement#importedfeaturecontrol) |
 | **Cave lava height**<br>`caveLavaHeight`{#caveLavaHeight} | How high lava stands in caves, counted from the bottom of the world. In a world that starts at -64, 8 means Y -56. | Whole number, 0 to 318 | `8` |
 | **Disabled components**<br>`disabledComponents`{#disabledComponents} | Parts of the generation to leave out, such as caves or rivers. Mostly for tests. | List. Each entry: `CARVED`, `FLOATING_OBJECT`, `JIGSAW`, `LOOSE_ROCK`, `OBJECT` or `RIVER_HYDROLOGY` | Empty |
 

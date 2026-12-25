@@ -2,12 +2,12 @@
 title: "Vanilla Passthrough"
 description: "Iris documentation: Vanilla Passthrough"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-20T00:00:00.000Z
 ---
-Iris replaces the chunk generator, not every vanilla system. Native structures still generate unless you deny them, placed features stay off unless you opt in, carvers never run, and mob spawning, loot, saplings, and dimension-type gameplay each have their own default. Use these settings to select vanilla features, mobs, loot, sapling growth, and dimension gameplay.
+Iris replaces the chunk generator, not every vanilla system. Native structures still generate unless you deny them, the ores, trees and plants of mods and datapacks do too, those of Minecraft stay off unless you opt in, carvers never run, and mob spawning, loot, saplings, and dimension-type gameplay each have their own default. Use these settings to select vanilla features, mobs, loot, sapling growth, and dimension gameplay.
 
 Generation changes apply to new chunks. For a production world, stage edits with `/iris developer update-world world=<w> pack=<dim> confirm=true`, which restarts the server, or open a fresh world.
 
@@ -17,6 +17,7 @@ Generation changes apply to new chunks. For a production world, stage edits with
 |---|---|
 | Stop a vanilla structure, or place one only where you choose | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) Tasks 3 and 4 |
 | Import vanilla ores, geodes, springs, or snow without vanilla trees | Task 1 |
+| Turn off the ores, trees and plants of mods | Task 1, [Features of mods and datapacks](#features-of-mods-and-datapacks) |
 | Run a mod's trees only in its own biomes | Task 1, [Deny features in chosen biomes](#deny-features-in-chosen-biomes) |
 | Stop vanilla mobs, add pack mobs, or run both | Task 2 |
 | Keep vanilla chest loot, replace it, or fill only empty chests | Task 3 |
@@ -29,7 +30,8 @@ Vanilla and mod worldgen run only where Iris runs them.
 | System | Default | Control |
 |---|---|---|
 | Structures (vanilla, datapack, mod) | **On** | `importedStructures.disabled` / `disabledExact`. Re-place with `nativeStructures`. See [22](/iris/22-native-structures-datapacks) |
-| Placed features: ores, trees, plants, springs, geodes, monster rooms, lakes, snow layers | **Off** | `importedFeatures.enabled`, then `steps` / `disabledSteps` / `disabled` / `disabledExact` / `biomeRules` |
+| Placed features of Minecraft: ores, trees, plants, springs, geodes, monster rooms, lakes, snow layers | **Off** | `importedFeatures.enabled`, then `steps` / `disabledSteps` / `disabled` / `disabledExact` / `biomeRules` |
+| Placed features of mods and datapacks | **On** | `importedFeatures.mods`, then `disabled` / `disabledExact` / `biomeRules` |
 | Carvers (caves, canyons, mod carvers) | **Never** | No pack switch. Use `caves`, `caveProfile` and `carving[]` |
 | Surface builders and surface rules | **Never** | Pack palettes |
 | Vanilla natural mob spawning | **On** via `vanillaDerivative`, else `derivative` | There is no deny list. Custom `spawns` merge with vanilla. Iris `entitySpawners` are a second loop |
@@ -39,11 +41,11 @@ Vanilla and mod worldgen run only where Iris runs them.
 | Entity drops | Vanilla until an Iris entity `loot` is set | Entity loot **replaces** vanilla drops |
 | Block drops | Vanilla plus any `blockDrops` | `replaceVanillaDrops: true` suppresses vanilla |
 
-The bundled Overworld selects `LAKES`, `LOCAL_MODIFICATIONS` and `UNDERGROUND_DECORATION`. Its feature filters leave ordinary amethyst geodes, rare surface lava lakes and the vanilla ice cave features for large icicles, clusters, crystals and crevasses. Minecraft attempts a surface lava lake in one out of 200 eligible chunks on average. The terrain must also support the lake. Mods and datapacks can supply other features in these steps. Overworld keeps native structures on with terrain `adjustments` and replaces only ancient cities. It reimplements ores as Iris `deposits` and caves as [named noise profiles and shapes](/iris/15-caves-carving).
+The bundled Overworld selects `LAKES`, `LOCAL_MODIFICATIONS` and `UNDERGROUND_DECORATION`. Its feature filters leave ordinary amethyst geodes, rare surface lava lakes and the vanilla ice cave features for large icicles, clusters, crystals and crevasses. Minecraft attempts a surface lava lake in one out of 200 eligible chunks on average. The terrain must also support the lake. Overworld keeps native structures on with terrain `adjustments` and replaces only ancient cities. It reimplements ores as Iris `deposits` and caves as [named noise profiles and shapes](/iris/15-caves-carving).
 
 ## Task 1: Import selected vanilla features
 
-Use this when Iris terrain should also run Minecraft's placed-feature pass: ores, geodes, monster rooms, lava lakes, freeze/snow layers. The pass is **off** until you set `enabled: true`. Features come from the biome's `vanillaDerivative`, not from Iris biome files, and carvers are never imported.
+Use this when Iris terrain should also run Minecraft's placed-feature pass: ores, geodes, monster rooms, lava lakes, freeze/snow layers. Minecraft's own features are **off** until you set `enabled: true`. Features come from the biome's `vanillaDerivative`, or else its `derivative`, not from Iris biome files, and carvers are never imported.
 
 ### Keep Iris trees, import vanilla ores and snow
 
@@ -67,8 +69,9 @@ Use this when Iris terrain should also run Minecraft's placed-feature pass: ores
 
 | Field | Default | Meaning |
 |---|---|---|
-| `enabled` | `false` | Master switch. Absent or false leaves chunk output identical to a pack without this block |
-| `steps` | empty = all | Allow-list of decoration steps |
+| `enabled` | `false` | Whether the features of Minecraft generate |
+| `mods` | `true` | Whether the features of mods and datapacks generate |
+| `steps` | empty = all | Allow-list of decoration steps for the features of Minecraft |
 | `disabledSteps` | empty | Deny-list applied after `steps`. `VEGETAL_DECORATION` is the usual cut for packs that grow their own trees |
 | `disabled` | `[]` | Placed-feature key deny list. Prefix matching is the same as `importedStructures.disabled`: `"minecraft:ore"` covers every vanilla ore, `"minecraft:trees"` covers every tree placement, `"examplemod:"` covers a whole namespace |
 | `disabledExact` | `[]` | Complete placed-feature keys to deny, compared after trimming and lowercasing. Entries never match related keys: `"minecraft:ore_iron"` leaves `"minecraft:ore_iron_small"` running |
@@ -78,6 +81,33 @@ Vanilla step order: `RAW_GENERATION`, `LAKES`, `LOCAL_MODIFICATIONS`, `UNDERGROU
 
 The pass runs after Iris structures, so early-step features can cut into placed structures. Imported features replace generated custom blocks and object chest contents at the positions they overwrite.
 
+### Features of mods and datapacks
+
+A mod's ores, trees and plants generate on Iris terrain without a setting, also in a dimension that has no `importedFeatures` block. They appear in every biome whose `vanillaDerivative`, or else `derivative`, lists them. That includes biomes of Minecraft that the mod adds its features to, and the pack's own biomes that present as them. `enabled`, `steps` and `disabledSteps` have no say in this. On Bukkit-family servers the same applies to the features of datapacks.
+
+A feature belongs to the mod or datapack when its key does not start with `minecraft:`. When a datapack changes a feature that keeps its `minecraft:` key, it counts as one of Minecraft.
+
+Turn them all off:
+
+```json
+{
+  "importedFeatures": { "mods": false }
+}
+```
+
+Turn off one mod with its namespace, or a single feature with its key:
+
+```json
+{
+  "importedFeatures": {
+    "disabled": ["examplemod:"],
+    "disabledExact": ["othermod:ore_ruby"]
+  }
+}
+```
+
+A mod's ore keeps the heights its author gave it. In a dimension that starts far below Y -64 or has much higher mountains, place such an ore with [deposits](/iris/16-surfaces-decorators-deposits) and deny the feature.
+
 ### Deny features in chosen biomes
 
 Use `biomeRules` when a feature should run in some biomes but not others, such as a mod tree that the mod also adds to vanilla forests:
@@ -85,7 +115,6 @@ Use `biomeRules` when a feature should run in some biomes but not others, such a
 ```json
 {
   "importedFeatures": {
-    "enabled": true,
     "biomeRules": [
       {
         "biomes": ["#minecraft:is_forest"],
@@ -103,11 +132,11 @@ Use `biomeRules` when a feature should run in some biomes but not others, such a
 | `disabled` | Placed-feature families denied in those biomes, matched like `disabled` above |
 | `disabledExact` | Complete placed-feature keys denied in those biomes |
 
-An Iris biome matches through the registry biome that supplies its features and through that biome's tags. A rule for `minecraft:forest` therefore also covers every Iris biome derived from it. Matching ignores case, and tag entries need their full namespace. A feature denied by any matching rule does not generate in that biome. [48 - Mod Worldgen](/iris/48-mod-worldgen) shows the rule that mod ingest writes.
+An Iris biome matches through the registry biome that supplies its features and through that biome's tags. A rule for `minecraft:forest` therefore also covers every Iris biome derived from it. Matching ignores case, and tag entries need their full namespace. A feature denied by any matching rule does not generate in that biome.
 
 A cold `derivative` tints grass and can freeze water but does **not** stamp snow layers. Snow layers need Iris decorators, object `snow`, or this task with `TOP_LAYER_MODIFICATION`. Iris `postProcessing` only paints slabs and walls from biome palettes.
 
-The height warning for vanilla ores applies only when `UNDERGROUND_ORES` is active. The bundled Overworld excludes this step. It places ores with `deposits` using `shape: VANILLA_ELLIPSOID`. Deposit `minHeight` / `maxHeight` are engine-local Y (`worldY - dimensionHeight.min`), `depositVariants` bands are absolute world Y, and `biomeScope` defaults to `CAVE`. Palette `weight` is ignored on deposits; duplicate the block entry instead.
+Pack validation warns about the heights of Minecraft's ores only when `UNDERGROUND_ORES` is active. The bundled Overworld excludes this step. It places ores with `deposits` using `shape: VANILLA_ELLIPSOID`. Deposit `minHeight` / `maxHeight` are engine-local Y (`worldY - dimensionHeight.min`), `depositVariants` bands are absolute world Y, and `biomeScope` defaults to `CAVE`. Palette `weight` is ignored on deposits; duplicate the block entry instead.
 
 ## Task 2: Control mob spawning
 
@@ -279,7 +308,7 @@ Tri-state values are `DEFAULT`, `TRUE`, or `FALSE`. `DEFAULT` inherits from the 
 
 ## Related reference
 
-See [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks). Mod authors can find the `importedFeatures` API contract on [94 - API - Modded](/iris/94-api-modded). For mod biomes, the worldgen catalog, and mod ingest, see [48 - Mod Worldgen](/iris/48-mod-worldgen).
+See [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks). What this means for a mod is on [94 - API - Modded](/iris/94-api-modded#ores-plants-and-biomes-of-your-mod). For mod biomes and the worldgen catalog, see [48 - Mod Worldgen](/iris/48-mod-worldgen).
 
 Related:
 

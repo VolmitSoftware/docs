@@ -2,7 +2,7 @@
 title: "Snippets"
 description: "Reuse palettes, decorators, noise styles, and other JSON definitions across an Iris pack."
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -149,8 +149,6 @@ Each value is the folder name under `snippet/` and the required prefix for refer
 | `attribute-modifier` | Attribute modifier |
 | `axis-rotation` | Axis rotation clamp |
 | `biome-palette` | Biome palette layer |
-| `biome-injector` | Biomes that a pack mod adds to regions |
-| `biome-replacer` | Biomes that a pack mod exchanges |
 | `block-drops` | Block drops |
 | `cave-field-module` | Cave field module |
 | `cave-profile` | Cave profile |
@@ -183,15 +181,11 @@ Each value is the folder name under `snippet/` and the required prefix for refer
 | `layout-wall` | Defensive wall of a generated structure |
 | `loot` | Loot |
 | `loot-registry` | Loot reference |
-| `noise-style-replacer` | Noise styles that a pack mod exchanges |
 | `object-block-replacer` | Object replace |
 | `object-limit` | Object limit |
 | `object-loot` | Object loot |
 | `object-marker` | Object marker |
-| `object-placement-biome-injector` | Object placements that a pack mod adds to biomes |
-| `object-placement-region-injector` | Object placements that a pack mod adds to regions |
 | `object-placer` | Object placement |
-| `object-replacer` | Objects that a pack mod exchanges |
 | `object-rotator` | Object rotation |
 | `object-scale` | Object scale |
 | `object-translator` | Object translate |
@@ -208,7 +202,6 @@ Each value is the folder name under `snippet/` and the required prefix for refer
 | `procedural-theme` | Theme of a recipe or a generated structure |
 | `range` | Range |
 | `rate` | Rate |
-| `region-replacer` | Regions that a pack mod exchanges |
 | `shaped-style` | Shaped generator style |
 | `slope-clip` | Slope clip |
 | `stilt-settings` | Stilt settings |

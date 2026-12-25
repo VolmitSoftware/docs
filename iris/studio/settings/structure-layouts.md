@@ -2,7 +2,7 @@
 title: "Settings: Generated structures"
 description: "Towns, castles, stone circles, dungeons and buildings of your own pieces, made from rules"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, reference, settings, structure-layouts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -20,11 +20,14 @@ Used by [Doors: Doors](/iris/studio/settings/doors#doors).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Side**<br>`side`{#objectdoor-side} | The side of the object it leads out of. | `NORTH`, `EAST`, `SOUTH` or `WEST`, see [what they do](#values-doorside) | **Required.** Starts as `SOUTH` |
-| **Position**<br>`position`{#objectdoor-position} | The lowest block of the doorway, at its western end, or its northern end on the east and west sides. Counted from the object's lowest north-western corner, which is 0, 0, 0. | [Position](/iris/studio/settings/values#position) | **Required.** Starts as The defaults of [Position](/iris/studio/settings/values#position) |
-| **Width**<br>`width`{#objectdoor-width} | How many blocks wide the doorway is. | Whole number, 1 to 32 | `1` |
-| **Height**<br>`height`{#objectdoor-height} | How many blocks high the doorway is. | Whole number, 1 to 32 | `2` |
-| **Kind**<br>`kind`{#objectdoor-kind} | Doors join when they are of the same kind and size, so another name keeps halls and sewers apart. | Text | `door` |
+| **Side**<br>`side`{#objectdoor-side} | The side of the object it leads out of. | `NORTH`, `EAST`, `SOUTH`, `WEST`, `UP` or `DOWN`, see [what they do](#values-doorside) | **Required.** Starts as `SOUTH` |
+| **Position**<br>`position`{#objectdoor-position} | The lowest block of the doorway, at its western end, or at its northern end on the east and west sides. For `UP` and `DOWN` it is the north-western corner of the opening. Counted from the lowest north-western corner of the object, which is 0, 0, 0. | [Position](/iris/studio/settings/values#position) | **Required.** Starts as The defaults of [Position](/iris/studio/settings/values#position) |
+| **Width**<br>`width`{#objectdoor-width} | How many blocks wide the doorway is. For `UP` and `DOWN` it is counted from west to east. | Whole number, 1 to 32 | `1` |
+| **Height**<br>`height`{#objectdoor-height} | How many blocks high the doorway is. For `UP` and `DOWN` it is counted from north to south. | Whole number, 1 to 32 | `2` |
+| **Kind**<br>`kind`{#objectdoor-kind} | What the doorway is called. A new piece joins only by a door of the same size whose kind is in [`leadsTo`](#objectdoor-leadsTo), so another name keeps halls and sewers apart. | Text | `door` |
+| **Leads to**<br>`leadsTo`{#objectdoor-leadsTo} | The kinds of door by which a new piece may join here. An empty list takes the kind of the door itself, and `none` alone lets nothing go on. Only the door of the piece that already stands counts, not the one of the new piece. | List of texts | Empty |
+| **Turns**<br>`turns`{#objectdoor-turns} | Whether a piece over an `UP` door or under a `DOWN` door may be turned in any way that its own door fits. When false, its front stays on the same side as the front of the piece it goes on from. Only the door of the piece that already stands counts. | `true` or `false` | `true` |
+| **Cuts**<br>`cuts`{#objectdoor-cuts} | Whether Iris opens the doorway where something goes on and fills it where nothing does. When false, its blocks stay as saved. | `true` or `false` | `true` |
 
 ## Layout {#structurelayout}
 
@@ -82,6 +85,7 @@ Used on the page [Generated structures](/iris/studio/settings/structure-layouts)
 | **Place**<br>`place`{#layoutpiece-place} | The procedural objects or saved objects to choose from. Their front faces south. | List. Each entry: name of an object in `objects`, or of a [recipe](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
 | **Weight**<br>`weight`{#layoutpiece-weight} | How often this entry is chosen compared to the others. | Whole number, 1 to 1000 | `1` |
 | **Sink**<br>`sink`{#layoutpiece-sink} | How many of its lowest layers go into the ground. Saved houses often keep their floor in the lowest layer, which needs 1. | Whole number, 0 to 16 | `0` |
+| **Follow ground**<br>`followGround`{#layoutpiece-followGround} | Whether each column of the piece goes up and down with the ground, like a road over a hill, so that Iris does not level the ground for it. Its sink layers go into the ground in every column. Only pieces of an assembly can do so, and none with a door in its top or bottom. | `true` or `false` | `false` |
 | **Min**<br>`min`{#layoutpiece-min} | How many the site has at least, if they fit. An assembly is not placed without them. | Whole number, 0 to 256 | `0` |
 | **Max**<br>`max`{#layoutpiece-max} | How many the site has at most. 0 sets no limit. | Whole number, 0 to 256 | `0` |
 | **Zone**<br>`zone`{#layoutpiece-zone} | Where in the site it may stand, as \[from, to\] from the middle (0) to the edge (1). In a dungeon it runs from the entrance (0) to the end room (1), in an assembly from the start (0) to the last piece (1). | List of numbers, at least 2 | `[0, 1]` |
@@ -419,19 +423,21 @@ Used by [Dungeon: Contents](#dungeonlayout-contents).
 
 ## Assembly {#assemblylayout}
 
-Saved objects joined door to door: halls, stairs and rooms built by hand. Two of them join where their doors are of the same kind and size. The doors of an object are listed in the doors folder of the pack.
+Saved objects joined door to door: halls, stairs and rooms built by hand. A new piece joins where both doors have the same size and the door that already stands leads to the kind of the other. The doors of an object are listed in the doors folder of the pack.
 
 Used by [Layout: Assembly](#structurelayout-assembly).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Start**<br>`start`{#assemblylayout-start} | One of these is the first piece, and the others go on from its doors. On the surface the door in its front stays open as the way in. | List. Each entry: [objects to choose from](#layoutpiece) | **Required** |
+| **Start**<br>`start`{#assemblylayout-start} | One of these is the first piece, and the others go on from its doors. On the surface, the door in its front stays open as the way in, unless `cuts` of that door is `false`. Without pieces, the object needs no doors. | List. Each entry: [objects to choose from](#layoutpiece) | **Required** |
 | **Pieces**<br>`pieces`{#assemblylayout-pieces} | The pieces that go on from the doors of those that stand already. A site that has no room for the min of one of them is not placed. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
 | **Caps**<br>`caps`{#assemblylayout-caps} | Pieces with a door that close the doors nothing goes on from. Empty fills those doors with blocks of the object, as does a door none of them fits. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
-| **Count**<br>`count`{#assemblylayout-count} | How many pieces it has, the start included and the caps left out. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 64 | `[6, 10]` |
+| **Count**<br>`count`{#assemblylayout-count} | How many pieces it has, the start included and the caps left out. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 256 | `[6, 10]` |
 | **Buried**<br>`buried`{#assemblylayout-buried} | Whether the pieces lie under the ground. Those with a sink still stand on the surface, so a start with a cellar leads down to the others. | `true` or `false` | `false` |
-| **Depth**<br>`depth`{#assemblylayout-depth} | How far under the ground the floor of a buried start is, in blocks. It lies deeper where cover asks for more. A placement that starts underground uses its own height instead. | [Number, range or curve](/iris/studio/settings/values#numbers), 4 to 64 | `[14, 18]` |
+| **Open corners**<br>`openCorners`{#assemblylayout-openCorners} | How many of the four lowest corners of a buried start lie in a cave. A place with fewer or more stays empty, and nothing closes the walls where they meet the cave. 0 keeps the structure out of caves. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 4 | `0` |
+| **Depth**<br>`depth`{#assemblylayout-depth} | How far under the ground the floor of a buried start is, in blocks. It lies deeper where cover asks for more. A placement with the anchor `HEIGHT_BAND` uses its own height instead. | [Number, range or curve](/iris/studio/settings/values#numbers), 4 to 64 | `[14, 18]` |
 | **Cover**<br>`cover`{#assemblylayout-cover} | How much ground is left over every buried piece, in blocks. | Whole number, 1 to 32 | `3` |
+| **Level land**<br>`levelLand`{#assemblylayout-levelLand} | Whether Iris levels the land for the pieces on the surface, and leaves out pieces where the land is too high or too low. When false, each piece takes its height from the one it goes on from, whatever the land is like, and the start stands on the ground at its middle. With the anchor `HEIGHT_BAND`, the placement gives the start its height, in the ground, above it or over water. Pieces with `followGround` keep to the ground either way. | `true` or `false` | `true` |
 | **Dig**<br>`dig`{#assemblylayout-dig} | Whether the ground is dug out wherever a piece leaves its box free. Off digs only what its doors lead into and what its walls enclose. | `true` or `false` | `false` |
 
 ## Values to choose from {#choices}
@@ -456,6 +462,8 @@ Used by [Door of an object: Side](#objectdoor-side).
 | `EAST` | To the right for someone who looks at the front. |
 | `SOUTH` | The front. |
 | `WEST` | To the left for someone who looks at the front. |
+| `UP` | The top. The opening lies flat, and another piece stands on it. |
+| `DOWN` | The bottom. The opening lies flat, and another piece hangs under it. |
 
 ### Contents of a dungeon, Area {#values-dungeonarea}
 

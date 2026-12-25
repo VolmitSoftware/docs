@@ -2,7 +2,7 @@
 title: "Platform Differences"
 description: "Iris documentation: Platform Differences"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -57,7 +57,7 @@ Replacement is available on Paper, Purpur, Leaf and Folia and requires a manual 
 
 | Concern | Bukkit | Modded |
 |---------|--------|--------|
-| Syntax | `key=value` options in any order | Positional arguments and bare flag literals. `download`, `replace`, `ingest mods` and `studio editor` also take `key=value` |
+| Syntax | `key=value` options in any order | Positional arguments and bare flag literals. `download`, `replace` and `studio editor` also take `key=value` |
 | Root aliases | `iris`, `ir`, `irs` | `iris`, `ir`, `irs` |
 | Staff gate | `iris.all` (default `op`) — required for every `/iris` subcommand | Gamemaster access for anything that mutates, downloads, opens Studio, or starts a pregen |
 | Open to any player | Nothing | All players: `help`, `version`, `info`, `worlds`, `height`, `metrics` (alias `measure`) |
@@ -92,7 +92,7 @@ Full command tables: [04 - Commands & Permissions](/iris/04-commands-permissions
 | Structure list / info / place / verify | yes | yes | yes | yes |
 | Dimension-type datapack install / status | not applicable | yes | yes | yes |
 | Dimension `borrowedDimensionType` | rejected by pack validation | yes | yes | yes |
-| Worldgen catalog and mod ingest (`/iris catalog`, `/iris ingest mods`) | not registered | yes | yes | yes |
+| Worldgen catalog (`/iris catalog`) | not registered | yes | yes | yes |
 | Replace an existing world (`/iris replace`) | Paper family | dedicated server | dedicated server | dedicated server |
 | Replace a mod dimension (`/iris replace <namespace:path>`) | no | dedicated server | dedicated server | dedicated server |
 | PlaceholderAPI | optional | no | no | no |

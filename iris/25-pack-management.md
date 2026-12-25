@@ -2,7 +2,7 @@
 title: "Pack Management"
 description: "Iris documentation: Pack Management"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -310,12 +310,25 @@ Omitting the pack validates every visible pack and reports how many are broken. 
 | `nativeSuppression: REPLACE_SOURCE` outside a dimension, or for an Iris structure without a valid `vanillaSource` | Blocking |
 | Spawner entries pointing at entities that exist, across `spawns` and `initialSpawns` | Blocking |
 | Custom biome spawn category resolution | Blocking |
+| Entries of `customDerivitives` with the same `id` and different settings or a different derivative | Advisory. See [13 - Biomes](/iris/13-biomes#custom-biomes-customderivitives) |
 | Content keys and block properties | Blocking when `general.strictContentKeys` is on or `-Diris.strictContent` is set, otherwise warnings. Palette-sourced findings stay advisory either way |
 | Version content compatibility | Advisory, unless the cascade reaches the dimension, which is blocking |
 
 ## Version content compatibility
 
 Iris ships one Bukkit jar for several Minecraft versions, and pack authors build against whatever version they run. A pack that references a block, item, entity, biome, structure, enchantment or potion effect the running server does not have is gated: the content that composes the missing key is left out, everything else keeps generating, and the decisions are printed once at startup.
+
+A missing block of Minecraft takes the whole file with it, because half a biome from a newer version is rarely what you want. A missing block of a mod or plugin only leaves the place it is in:
+
+| Where the block is | What happens |
+|--------|---------|
+| A palette with other blocks | The other blocks stay |
+| The only block of a layer, decorator, deposit or `edit` rule | That one entry is dropped, also when it is a [snippet](/iris/24-pack-mods-snippets) |
+| A material of a [recipe](/iris/17-procedural-objects) | The recipe is excluded, and placements and structures use their other objects |
+| A saved object | The placement uses its other objects |
+| The only block of a file in `blocks/`, or all blocks of the dimension's `rockPalette` or `fluidPalette` | The file is excluded |
+
+A `backup` or a `blockFallbacks` entry comes first in every case. Set one where the pack needs a block in any case, such as for a wall. An ore of a mod needs none: without the mod there is no deposit.
 
 Compatibility checks include content supplied by installed mods. Use `/iris pack compat` to see which resources are unavailable on your server.
 
@@ -328,6 +341,12 @@ Compatibility checks include content supplied by installed mods. Use `/iris pack
 Exclusion cascades. A container that referenced an excluded unit drops the reference, and if that empties a required pool the container is excluded in turn: an object placement with no placeable object left, a structure whose layout has no usable object left, a spawner with no spawns left, a loot table with no entries left, a region whose declared land, sea, or shore pool has no compatible biomes left. Sea and shore pools that were omitted remain optional for land-only regions. **If the cascade reaches the dimension, the pack is unusable on that version.** Validation blocks it, and Iris refuses to create a world or a studio world from it.
 
 Lists that only select blocks which already exist are never gated: `edit[].find` and `markers[].mark` on an object placement, loot `filter` lists, `blockDrops[].blocks`, and decorator whitelists and blacklists. A missing key in one of those matches nothing and is not reported.
+
+### When a mod comes or goes later
+
+Every world records the blocks, biomes and entities that its pack names and the server lacks. When you install the mod later, these stay out of that world, so new chunks continue the land beside them. They join with the next [world update](#stage-a-production-world-update). Items, loot tables, structures, effects and [placed features](/iris/35-vanilla-passthrough#features-of-mods-and-datapacks) of the mod join new chunks at once.
+
+A world that was made with the mod's blocks or biomes does not load without them, and the console names what is missing. Install the mod again to open the world.
 
 ### Reading the report
 
@@ -348,6 +367,7 @@ It reads the published validation report and does not reload the pack, so it is 
 
 | Choice | Effect |
 |--------|--------|
+| Install or update the mod, datapack or plugin that the content comes from | It joins the pack at the next start. See [when a mod comes or goes later](#when-a-mod-comes-or-goes-later) for worlds that exist |
 | Update the server to a Minecraft version that has the content | Everything generates and the report goes empty |
 | `blockFallbacks` on the dimension | Pack-wide map from a base block key to the full block state to generate instead. Substitutes rather than excludes. See [11 - Dimensions](/iris/11-dimensions) |
 | `backup` on a block entry | Per-entry replacement for one block definition, resolved through the same chain, so a backup can itself be covered by a dimension fallback. See [16 - Surfaces, Decorators & Deposits](/iris/16-surfaces-decorators-deposits) |

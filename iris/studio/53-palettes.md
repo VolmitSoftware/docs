@@ -2,7 +2,7 @@
 title: "Iris Studio: Materials"
 description: "Choose the blocks your land is made of, layer by layer"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-25T18:00:00.000Z
 tags: "iris, iris-studio, palettes, blocks, biomes"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -143,7 +143,7 @@ The same picker opens everywhere in Studio when a block is asked for.
 3. Click `x` beside **axis**. The log in the picture lies down.
 4. Click **Use block**.
 
-**Pack blocks** appears beside the number of blocks when your pack has [blocks of its own](/iris/studio/57-blocks-mods). It hides the blocks of Minecraft. For a block of a mod or plugin that is not in the list, type its full id, such as `forest:amber_ore`, and click **Select forest:amber_ore**. The picker has no picture for it, and the cross-section draws it as a plain light cube. The pack stores the id you typed.
+**Pack blocks** appears beside the number of blocks when your pack has [blocks of its own](/iris/studio/57-blocks-mods). It hides the blocks of Minecraft. The blocks of the [mods in your project](/iris/studio/57-blocks-mods#add-a-mod-or-a-datapack) are in the list with their pictures. For any other block of a mod or plugin, type its full id, such as `forest:amber_ore`, and click **Select forest:amber_ore**. The picker has no picture for it, and the cross-section draws it as a plain light cube. The pack stores the id you typed.
 
 ## Start from a finished stack
 
