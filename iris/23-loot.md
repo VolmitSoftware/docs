@@ -2,7 +2,7 @@
 title: "Loot"
 description: "Iris documentation: Loot"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -76,7 +76,7 @@ The goal is a chest inside one placed object that rolls your table and ignores t
 
 `overrideGlobalLoot: true` means chests inside this object use only this table. Drop it if you want the pack's dimension and region tables mixed in.
 
-**3. Verify.** Open the pack in Studio, find a placement, and open the chest. Every chest in that object should hold 2-4 stacks drawn from the four entries. Diamonds show up in roughly one placement in six, swords in roughly one in eight. To check without hunting for a placement, stand on a block and run `/iris studio loot`: it previews the tables that would fill a chest at your feet and adds debug lore naming the source table and its combined chance. That command is Bukkit and Studio only.
+**3. Verify.** Open the table in [Iris Studio](/iris/studio/61-entities-loot#look-into-a-chest). Its page has a chest that Iris fills from the table, and **Roll** shows the next one. Each entry also says in how many chests it is: about 80% for the iron and the bread, 11% for the diamond and 8% for the sword. Then open the pack in a Studio world, find a placement, and open the chest. Iris spreads the 2-4 drawn stacks over more slots.
 
 ## Container loot selection
 
@@ -92,7 +92,7 @@ With `overrideGlobalLoot: true`, a selected placement table excludes the other s
 
 Scope multipliers combine and scale the number of tables rolled, not item stack sizes. A factor of `0.5` drops half the tables on average, while `2` doubles them, up to 256 sources.
 
-Each table makes up to `maxTries` attempts to reach a count between `minPicked` and `maxPicked`. Each entry has a 1-in-(`table rarity` × `entry rarity`) chance. Set `maxTries` above `maxPicked` to allow for unsuccessful attempts.
+Each table makes up to `maxTries` attempts to reach a count between `minPicked` and `maxPicked`. Each entry has a 1-in-(`table rarity` × `entry rarity`) chance. Iris rolls it once per container, so an entry that fails cannot appear in that container, however many tries are left. Set `maxTries` above `maxPicked` to allow for unsuccessful attempts.
 
 ## Loot tables (`IrisLootTable`)
 
@@ -100,7 +100,7 @@ Folder: `loot/`.
 
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|
-| `name` | string | `""` | Human label shown in Studio debug lore. Required, at least 2 characters. Not the lookup key — that is the file path |
+| `name` | string | `""` | Human label. Required, at least 2 characters. The lookup key is the file path, not this name |
 | `rarity` | int >= 1 | `1` | Multiplied into every entry's rarity. Raise it to make a whole table rare without editing each entry. Leave at 1 and tune entries individually |
 | `minPicked` | int 0..64 | `1` | Floor of the random target count. Set to 0 when a chest is allowed to come out empty |
 | `maxPicked` | int 1..64 | `5` | Ceiling of the random target count. This is the most items one table can contribute |
@@ -113,7 +113,7 @@ Folder: `loot/`.
 |-------|------|---------|--------------|
 | `type` | string | `""` | Required. The item key, such as `minecraft:diamond_sword`. `diamond_sword` and `DIAMOND_SWORD` name the same item. Items from mods and other plugins need their namespace |
 | `slotTypes` | `InventorySlotType` | `STORAGE` | Which inventory slot family the entry targets. Generated containers only ever request `STORAGE`, so `FUEL`, `FURNACE`, `BLAST_FURNACE`, and `SMOKER` entries are inert in world generation |
-| `rarity` | int >= 1 | `1` | 1-in-N chance for this entry, multiplied by the table's rarity. Use it to make one entry rare inside an otherwise common table |
+| `rarity` | int >= 1 | `1` | 1-in-N chance for this entry, multiplied by the table's rarity and rolled once per container. Use it to make one entry rare inside an otherwise common table |
 | `minAmount` / `maxAmount` | int 1..64 | `1` / `1` | Inclusive stack-size range rolled per pick |
 | `displayName` | string | null | Item name. `&` color codes are translated |
 | `lore` | string[] | `[]` | Lore lines. Lines over 24 characters are word-wrapped into several lines |
@@ -127,7 +127,7 @@ Folder: `loot/`.
 | `leatherColor` | string | null | `#RRGGBB`, applied to leather armour |
 | `customNbt` | object | null | Raw platform NBT merged into the item. Also carries the payload for namespaced third-party items |
 
-When Studio debug is on (`/iris studio loot`, or any roll in a Studio world), each item gains lore naming the source table and the combined 1-in-N chance. That lore is not written in production worlds.
+In a Studio world on Bukkit, the gear and the drops of Iris entities have extra lore: the 1-in-N chance and, for drops, the source table. Containers and production worlds never get that lore.
 
 ### Loot reference (`IrisLootReference`, snippet type `loot-registry`)
 
@@ -217,6 +217,6 @@ Items, enchantments, and potion effects added in a newer Minecraft do not exist 
 1. Write `loot/<key>.json` tables. Give `maxTries` room above `maxPicked` if any entry is rare.
 2. Reference them from `loot.tables` on a dimension, region, or biome, or from `loot[].name` on an object placement.
 3. Confirm `world.postLoadBlockUpdates` is true in `iris.json` (see [03 - Configuration](/iris/03-configuration)).
-4. Open Studio and use `/iris studio loot` for chest previews on Bukkit.
+4. Open the table in [Iris Studio](/iris/studio/61-entities-loot#look-into-a-chest) and check the chest and the share of each entry.
 
 Related: [05 - Concepts & Pack Layout](/iris/05-concepts-pack-layout), [11 - Dimensions](/iris/11-dimensions), [12 - Regions](/iris/12-regions), [13 - Biomes](/iris/13-biomes), [19 - Objects](/iris/19-objects), [20 - Object Placement](/iris/20-object-placement), [03 - Configuration](/iris/03-configuration), [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough).

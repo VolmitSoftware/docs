@@ -168,12 +168,8 @@ The root is `/iris studio`, with the aliases `std` and `s`. Permissions and the 
 | `editor [pack=overworld]` | | Makes a code that [connects Iris Studio](/iris/studio/70-connect-server) to the pack |
 | `version [dimension=default]` | | Prints the dimension's `version` field |
 | `scoreboard` | `board`, `sidebar`, `sb` | Toggles a sidebar with the region and biome under you, including cave and flooded biomes. Works in a studio world |
-| `regions [radius=500]` | | Samples the regions around you and lists the weight, the share of the noise range and the sampled share of each. Works in any Iris world |
-| `loot [fast=false] [add=true]` | | Opens a virtual chest with the loot tables for the block under you |
 | `spawn <entity> [location]` | `summon` | Spawns an entity of the pack |
 | `tpstudio` | `stp` | Teleports you to the entry point of the studio world |
-| `objects` | `find-objects` | Writes a report of object placements in nearby chunks |
-| `profile [dimension=default]` | | Measures the noise generators of a pack and writes a report |
 
 ### Fabric, Forge and NeoForge
 
@@ -189,11 +185,19 @@ Arguments are positional.
 | `create [name] [template]` | `+` | Copies a template pack. The defaults are `studio` and `example` |
 | `editor [options]` | | Makes a code that [connects Iris Studio](/iris/studio/70-connect-server) to a pack |
 | `version [pack]` | | Prints the dimension's `version` field |
-| `regions [radius]` | | Samples the regions around you, from 8 to 1000 blocks. The default is 500 |
 | `status` | | Shows the open studio world and pending definitions |
 | `tpstudio` | `stp` | Teleports you to the entry point of the studio world |
 
-`loot`, `profile`, `spawn` and `objects` need Bukkit. On a mod loader they only say so.
+`spawn` needs Bukkit. On a mod loader it only says so.
+
+### In Iris Studio
+
+| What you want to know | Where it is |
+|---|---|
+| The share of each region, and the objects of an area | [World map](/iris/studio/50-maps) |
+| What a chest may hold | The page of a [loot table](/iris/studio/61-entities-loot) |
+| How much a noise costs | [Noise view](/iris/studio/68-noise-atlas) |
+| Whether the leaves of a tree decay | [Object view and object grid](/iris/studio/54-objects) |
 
 ## Pack workspace
 

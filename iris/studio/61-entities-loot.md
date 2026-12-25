@@ -2,7 +2,7 @@
 title: "Iris Studio: Creatures and loot"
 description: "Add creatures to your dimension, decide when and where they appear, and choose what they drop and what chests hold"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, entities, spawners, loot, markers"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -213,11 +213,32 @@ A loot table is a list of items and the rules for drawing from it.
 
 ![A loot table with two items](https://media.volmitsoftware.com/iris-assets/studio/generators/loot.webp)
 
+### Look into a chest
+
+<div class="studio-demo">
+<p><strong>Roll some chests</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-chest-editor.webm" aria-label="Rolling the chest of a loot table four times and raising its picks, which puts more into the same chest" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+A chest with 27 slots stands above the list. Iris fills it as it fills the chests of a world. **Roll** shows the next chest.
+
+The chest follows every edit of the table. It stays the same chest, so you see what the edit changes in it. A chest that gets nothing is marked **Empty**.
+
+Each item of the list says in how many chests it is, for example `37.3% of chests`. Studio counts that in 1,000 chests. An item with `0% of chests` was in none of them, so it is very rare or never drawn.
+
+Blocks have a picture, and other items show their name. Point at a slot to read the full name and the amount.
+
+The tab **Preview** and the small preview next to **Settings** have the same chest. The bar under each item there is as long as its share of chests.
+
+The chest holds only this table. In a world, a chest can get several tables, see [Where the loot goes](#where-the-loot-goes).
+
 ### How a draw works
 
-Iris first rolls how many items the chest gets, between **Minimum picks** and **Maximum picks**. Then it draws. Each attempt takes one entry of the list by chance and rolls its **1 in**. If the roll fails, nothing comes out and the attempt is used up. Iris stops when it has enough items or no attempts are left.
+Iris first rolls how many items the chest gets, between **Minimum picks** and **Maximum picks**. It also rolls the **1 in** of each item, once for the whole chest. An item with 8 can be in one chest of eight, and the other seven never have it.
 
-So a table full of rare items often gives less than the minimum. Raise **Attempts** then.
+Then Iris draws. Each attempt takes one entry of the list by chance. If its roll failed, nothing comes out and the attempt is used up. Iris stops when it has enough items or no attempts are left.
+
+So a table full of rare items often gives less than the minimum. Add an item with **1 in** 1 if every chest should have something. More **Attempts** help only when rare items use them up.
 
 | Name on screen | What it does | Default and limits | What changes |
 |---|---|---|---|
@@ -225,9 +246,10 @@ So a table full of rare items often gives less than the minimum. Raise **Attempt
 | **Table rarity** | Multiplies the rarity of every item | 1, at least 1 | 3 makes everything in the table three times as rare |
 | **Minimum picks** | The fewest items Iris aims for | 1, from 0 to 64 | 0 allows an empty chest |
 | **Maximum picks** | The most items | 5, from 1 to 64 | The most one table can add to a chest |
-| **Attempts** | How often Iris draws | 10, from 1 to 256 | More attempts fill chests with rare items more reliably |
+| **Attempts** | How often Iris draws | 10, from 1 to 256 | More attempts reach the number of picks more often |
 | **Min**, **Max** of an item | The size of the stack | 1 and 1, from 1 to 64 | |
-| **1 in** of an item | The chance of this item | 1, at least 1 | 1 is always, 8 is one draw in eight |
+| **1 in** of an item | The chance that a chest can have this item | 1, at least 1 | 1 is every chest, 8 is one chest in eight |
+| **Roll** | Shows the next chest | | It changes nothing in the table |
 | **Add supplies** | Adds bread, torches and iron ingots | | A quick start |
 
 ### Item details

@@ -303,10 +303,11 @@ See [07 - Pregeneration](/iris/07-pregeneration).
 | `x&y` | `xay` (modded) | Both | — | Autoselect up, down, and out |
 | `analyze` | | Both | `<object>` | Composition stats |
 | `shrink` | | Both | `<object>` | Shrink the object to its minimum bounds |
-| `plausibilize` | | Both | **Bukkit:** `<target> [dryrun=false] [reach=12]`. `target` accepts a key or a `prefix/`. **Modded:** greedy `<args>` parsed as `key [dryrun] [reach]`, same defaults | Grow branches so leaves survive vanilla decay |
 | `undo` | `u` | Both | `[amount=1]` | Undo pastes |
 | `we` | | **Bukkit** | — | Wand plus import of the WorldEdit selection |
 | `convert` | | **Bukkit** | — | Convert the `.schem` files in the `convert/` folder to `.iob` |
+
+The [object view and the object grid](/iris/studio/54-objects) of Iris Studio fix trees whose leaves would decay.
 
 ---
 
@@ -323,13 +324,11 @@ See [07 - Pregeneration](/iris/07-pregeneration).
 | `status` | | **Modded** | — | Show open Studio dimensions, packs and pending biome registrations |
 | `create` | `+` | Both | **Bukkit:** `[name=studio] [template]`. **Modded:** `[name] [template=example]` | Create a pack project |
 | `version` | | Both | **Bukkit:** `[dimension=default]`. **Modded:** `[pack]` | Pack version |
-| `regions` | | Both | **Bukkit:** `[radius=500]`, player origin. **Modded:** `[radius]`, default 500 | Sample the active generator at chunk centers in a square twice the radius on each side. This includes unexplored terrain and ignores saved chunk counts. Weighted lists report weight, noise band and sampled percentage |
 | `editor` | | Both | `[pack=overworld] [stop=false] [apply=false] [pregen=false] [launch=manual]` | Link one installed pack to [Iris Studio](/iris/studio/70-connect-server) |
 | `scoreboard` | `board`, `sidebar`, `sb` | **Bukkit** | — | Toggle the studio debug scoreboard; supported clients hide the numeric score column |
-| `loot` | | **Bukkit** | `[fast=false] [add=true]` | Show the loot a chest at your position would hold |
 | `spawn` | `summon` | **Bukkit** | `<entity> <location>` (`location` is contextual) | Spawn an Iris entity |
-| `objects` | `find-objects` | **Bukkit** | — | Report the objects in nearby chunks |
-| `profile` | | **Bukkit** | `[dimension=default]`, player origin | Time noise styles, interpolators and the generators and biomes of a pack. Writes `plugins/Iris/profile.txt` |
+
+Iris Studio shows the [region shares and objects of an area](/iris/studio/50-maps), a [sample chest for each loot table](/iris/studio/61-entities-loot) and the [cost of a noise](/iris/studio/68-noise-atlas).
 
 ### Link Iris Studio: `/iris studio editor`
 
@@ -427,7 +426,7 @@ Bukkit uses root `create` / `loadWorld` / `unloadWorld` / `remove` / `evacuate` 
 | Seed print | — | `/iris seed` |
 | Object expand | — | `/iris object expand` |
 | `object we` and `object convert` | yes | — |
-| `studio loot`, `spawn`, `objects`, `profile` and `scoreboard` | yes | — |
+| `studio spawn` and `studio scoreboard` | yes | — |
 | Datapack status/install (dimension types) | — | yes |
 | Pregen flags | `serial`, center string | `sync`, `nocache`, `at x z` |
 | `pack validate` / `status` with no pack | validates/reports all packs | validates/reports all packs |

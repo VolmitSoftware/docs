@@ -30,6 +30,8 @@ The grid shows every object and recipe of the pack as a picture. Press `O` to op
 
 In **Pack**, a click on an object opens [its editor](#the-editor). In **Views**, the object opens beside the grid, with its blocks and [doors](/iris/studio/54b-doors), and **Compare** puts [two of them side by side](/iris/studio/55-object-designer#compare-objects).
 
+**Fix leaves** beside **Import** looks at all objects that the grid shows and [gives their leaves the logs they need](#fix-leaves).
+
 In a narrow window, the button **All folders** opens the list of folders, and an open object takes the whole width. **Back to Objects** leads back to the grid.
 
 ### Work on several objects
@@ -46,6 +48,7 @@ In a narrow window, the button **All folders** opens the list of folders, and an
 | Button | What it does |
 |---|---|
 | **Export** | [Saves them as files](#export-objects) |
+| **Fix leaves** | [Grows branches to leaves without a log](#fix-leaves). Recipes have no such button |
 | **Place** | Asks for a biome or region and adds one placement with all of them. Iris picks one of them for every copy. The placement opens in the settings |
 | **Delete** | Removes them from the pack. The panel first lists the files that use them |
 
@@ -70,6 +73,8 @@ The editor is the tab **Design** of an object in **Pack**. The pack sorts its ob
 
 The line under the name gives the size from west to east, bottom to top and north to south. **Tile records** are blocks with contents, such as chests and signs.
 
+An object with leaves also has **Fix leaves**, which [grows branches to leaves without a log](#fix-leaves).
+
 **Add door** above the preview marks a doorway of a room, so that Iris can join it to other rooms. [Doors](/iris/studio/54b-doors) shows how.
 
 ## Look inside an object
@@ -83,6 +88,51 @@ The line under the name gives the size from west to east, bottom to top and nort
 2. Hold the right mouse button and drag to turn the tree.
 3. Drag the slider at the right edge down. The layers above it disappear, and you see the branches between the leaves. **Surface** brings them back.
 4. Click a block in the list on the right. The preview marks all places where the object uses it. **Clear highlight** ends that, and **Inspect block** shows the block with its [states](/iris/studio/57-blocks-mods).
+
+## Fix leaves
+
+In Minecraft, a leaf stays only while a log is close: at most six blocks away, counted from leaf to leaf. Wide crowns often have leaves that no log reaches. These fall off after a while, or, when they are saved as `persistent=true`, they float in the air after somebody cuts the tree down.
+
+**Fix leaves** grows branches from the wood of the object to those leaves. They run through the gaps of the crown or take the place of leaves.
+
+<div class="studio-demo">
+<p><strong>Give a wide crown its branches</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-leaves-editor.webm" aria-label="Opening Fix leaves on an oak with a wide crown, hiding the leaves, comparing the new branches with the bare trunk and applying them" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Open the tree in **Pack**, click **Design** and then **Fix leaves**.
+2. Read the numbers. **Leaves without a log** shows how many there are now, and how many will be left.
+3. Click **Leaves** above the picture to hide them. **Fixed** and **Original** show the wood after and before.
+4. Click **Apply**. **Cancel** or `Esc` leaves the object as it is.
+
+| Name | What it says |
+|---|---|
+| **Fixed**, **Original** | Which of the two the picture shows |
+| **Leaves** | Shows or hides the leaves |
+| **Reach** | How many blocks a group of leaves may be away from the next log. Farther groups get no branch and never fall off. `0` has no limit |
+| **Leaves without a log** | Before and after |
+| **Leaves that fall off** | Leaves that Minecraft would remove from the object as it is saved now. Afterwards there are none |
+| **Branches** | How many are added |
+| **Wood added**, **Leaves turned into wood** | The blocks of the branches: in empty places, and where a leaf was |
+| **Leaves with a new state** | Leaves whose `distance` or `persistent` changes. A leaf near a log gets its true distance and `persistent=false`. One that is still without a log gets `persistent=true` |
+
+Branches are made of the wood that the object has most of. They stay inside the space of the object and never replace a block other than a leaf. Air that was [imported with the object](#import-your-own-object) counts as a block, too, so branches there only take the place of leaves. An object gets the same branches every time, as long as its name stays the same.
+
+Check trees whose leaves barely touch each other. Every small group needs wood of its own there, so the crown can end up with a lot of it. A smaller **Reach** or leaving the tree out keeps its look.
+
+### Many trees at once
+
+![The window Fix leaves with a list of trees, two of them with changes](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-leaves-several.webp)
+
+1. Open the [object grid](#the-object-grid) in **Pack** and choose a folder, or click **Select** and mark some objects.
+2. Click **Fix leaves**. The list shows what changes in each object. Those that stay as they are come last, with the reason: how many leaves have no log in reach, **All leaves near a log**, or **No leaves**.
+3. Click an object in the list to see it. The box beside it leaves the object out.
+4. Click **Apply to … objects**. One **Undo** takes all of it back.
+
+[Recipes](/iris/studio/56-procedural) have no such button. They [set the states of their leaves](/iris/17b-procedural-trees#leaf-decay) with every variant.
+
+> The setting `preventLeafDecay` of the [Iris configuration](/iris/03-configuration#generator) is on by default and makes all generated leaves persistent. Turn it off when leaves shall fall after a tree is cut down.
+{.is-info}
 
 ## Import your own object
 

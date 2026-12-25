@@ -160,9 +160,10 @@ Inspection and maintenance:
 
 - `/iris object analyze <object>`: dimensions, block count, and the top ten materials with their most common block-data variant. Read-only, and the fastest check that a file loads at all.
 - `/iris object shrink <object>`: shrinkwraps to the tightest box and **overwrites the file in place with no confirmation**. It re-centers, so any deliberate off-center padding is lost. If the object has a [door list](#doors), correct the positions in it.
-- `/iris object plausibilize <target> [dryrun=false] [reach=12]`: tree-specific. It grows organic branch connections through the canopy so leaves survive vanilla decay. Leaf clusters farther than `reach` blocks from wood are pinned persistent instead. `reach=0` grows without a limit. `target` accepts an object key, a folder prefix ending in `/`, or a filesystem path. `dryrun=true` reports and writes nothing.
 - `/iris object dust` (alias `d`): gives Glowstone Dust named "Dust of Revealing". Right-click a block in an Iris world and Iris names the placement that owns it. If saved biome information is still loading, Iris asks you to reveal the block again shortly. The inspection resumes on your next click after the data is ready.
 - `/iris find object <object> [teleport=true]`: `/iris goto object` is the same command under an alias. You have to be standing in an Iris world. It searches outward for a generated instance and gives up after 120 seconds. `teleport=false` prints the coordinates instead of moving you.
+
+Leaves decay when no log is within six blocks of them. To fix a tree, open it in the [object view](/iris/studio/54-objects) of Iris Studio, or select several trees in the object grid.
 
 ## 5. Importing and exporting files
 
@@ -249,7 +250,6 @@ All under `/iris object` (alias `/iris o`). On Bukkit, optional parameters are `
 | `undo` | `u` | `amount=1` |
 | `analyze` | | `<object>` |
 | `shrink` | | `<object>` |
-| `plausibilize` | | `<target>`, `dryrun=false`, `reach=12` |
 | `convert` | | Bukkit only |
 | `dust` | `d` | |
 

@@ -139,7 +139,7 @@ Two switches below the buttons change what **Save ZIP**, **Export pack folder** 
 
 | Name | What it adds or leaves out |
 |---|---|
-| **VSCode and Zed files** | Adds project files for these two text editors, so that they suggest settings and values while you [edit the JSON files](/iris/studio/73b-linked-folder#edit-the-files-in-vscode-or-zed). A server ignores them |
+| **VSCode and Zed files** | Adds project files for these two text editors, so that they suggest settings and values and mark mistakes while you [edit the JSON files](/iris/studio/73b-linked-folder#edit-the-files-in-vscode-or-zed). A server ignores them |
 | **Remove unused files** | Leaves out [files that the pack does not use](#leave-out-unused-files) |
 
 ### Leave out unused files

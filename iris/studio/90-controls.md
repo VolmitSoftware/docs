@@ -603,24 +603,36 @@ Explained on [Maps](/iris/studio/50-maps).
 | **Block X** | The place in the middle of the map, counted to the east. |
 | **Block Z** | The place in the middle of the map, counted to the south. |
 | **Blocks per pixel** | How many blocks one dot of the map covers. A smaller number zooms in. |
+| **Chance** | Sorts by how likely the placement is in a chunk. |
 | **Clear highlight** | Shows all colors of the map again instead of only the entry you picked. |
 | **Clear selection** | Drops the area that you dragged on the map. The numbers count the whole view again. |
+| **Density** | Sorts by how many objects Iris tries to place in a chunk when the chance hits. |
 | **Dock** | Brings the picture back from its own window into the main window. |
 | **Draw with Iris** | Draws the map with Iris itself. The desktop app has it. A second click goes back to the faster map of Studio. |
+| **Edit …** | Opens the placement of this row in **Pack**. |
 | **Go to position** | Closes the window and draws the map there. |
 | **Hide legend** | Hides the column with the legend. The **Legend** button on the map brings it back. |
+| **Hide objects** | Closes the list of objects. |
 | **Legend** | Shows or hides the list of colors with the share that each one has of the map. |
 | **Map layer** | The list of all maps with their keys. In a narrow window a button with this name opens it. |
 | **Map legend** | The colors of the map and the share of each one. |
 | **Map position** | The place, the zoom and the seed of the map. |
+| **Missing** | Stands in place of the size when the pack has no such object. |
+| **Object** | Sorts the list by the names of the objects. A second click turns the order around, as in every column. |
+| **Objects in view** | Shows the list of the objects that the biomes and regions on the map place. It takes the place of the legend. |
+| **Placed by** | Sorts by the biome or region that places the object. |
 | **Position** | Opens the window for the place, the zoom and the seed of the map. |
 | **Preview a region** | The region whose biomes fill the whole map. **Whole dimension** goes back to all regions. |
 | **Refresh** | Draws the map again. |
 | **Reset zoom** | Goes back to X 0 and Z 0 at 4 blocks per pixel. |
+| **Save list** | Saves the rows that you see as a CSV file, with the size of every object. |
 | **Save map** | Saves the map as a picture. |
+| **Search objects** | Keeps the rows that have your words in the name of the object, or of the biome or region that places it. |
 | **Selection** | What lies in the square that you have drawn on the map. |
+| **Share** | Sorts by the share of the area that the biome or region covers. |
 | **Show surface materials** | Colors the water map by the blocks on the surface. |
 | **Show water features** | Colors the water map by the kind of water, such as rivers and lakes. |
+| **Size** | Sorts by the number of blocks in the box around the object. |
 | **View in 3D** | Opens the region around this place in the view **3D world**. Without a place, it is the region at your selection or at the center of the map. |
 | **Whole dimension** | Opens a list of regions. The map then shows only the biomes of the one you pick, and the button has its name. |
 | **World seed** | The number that decides which version of the world you see. |
@@ -804,24 +816,32 @@ Explained on [Objects](/iris/studio/54-objects).
 |---|---|
 | **Add placement** | Writes the placement into the biome or region and opens it there. |
 | **All references** | Lists every file that uses this object. Shown when more than 8 places use it. |
+| **Apply** | Puts the fixed object into the pack. |
+| **Apply to …** | Puts all fixed objects into the pack. One **Undo** takes them back. |
 | **Chance per chunk** | How likely a chunk gets the object at all, from 0 for never to 1 for always. |
 | **Clear highlight** | Shows all blocks of the model the same again. |
 | **Density per chunk** | How often Iris tries to place the object in a chunk that the chance picked. Only while **Spacing** is 0. |
 | **Filter materials** | Shows only blocks of the model whose name has this text. |
 | **Fit object** | Puts the camera back to its first angle and makes the object fill the view. |
 | **Fit region** | Moves the view back so that the whole region is visible. |
+| **Fix leaves** | Opens the window that grows branches to leaves without a log. Shown when the object has leaves. |
+| **Fixed** | Shows the object with the new branches. |
 | **Focus changed blocks** | Moves the view to a spot where the object changed the land. Studio first draws the land without the object, to compare. |
 | **Highest headroom** | The highest cave, in blocks from floor to ceiling, where the object can go. |
 | **Import objects** | Asks for files with builds and opens the window that adds them to the pack. |
+| **Include …** | Fixes this object as well. |
 | **Inspect block** | Opens the highlighted block in the block browser, with its states. |
+| **Leave out …** | Leaves this object as it is. |
+| **Leaves** | Shows or hides the leaves, so that you see the branches. |
 | **Lowest headroom** | The lowest cave, in blocks from floor to ceiling, where the object can go. |
 | **Object** | Shows the model alone. |
 | **Object placement** | Sets how often and how the object appears in that biome or region, next to a preview of the land with it. |
-| **Original** | Shows the land without the object, to compare. |
-| **Place …** | The biome or region that gets the object. |
+| **Original** | Shows the land without the object, to compare. Shows the object as it is in the pack. |
 | **Place … #…** | The biome or region that gets this one variant. |
+| **Place …** | The biome or region that gets the object. |
 | **Place object** | Asks for a biome or region, then opens the window where you try the object out there. |
 | **Placed** | Shows the land with the object. **Original** shows it without, and **Object** shows the model alone. |
+| **Reach** | How many blocks a group of leaves may be away from the next log. Farther ones get no branch. 0 has no limit. |
 | **Render model** | Lets Iris itself build the model for the preview. Only in the desktop app or in a browser linked to it. |
 | **Replace object** | Puts another `.iob`, `.schem` or `.nbt` file from your disk in the place of this object. The name and all links to it stay. |
 | **Retry placement preview** | Builds the preview again after an error. |
@@ -844,6 +864,7 @@ Explained on [Objects](/iris/studio/54-objects).
 | **Done** | Ends selecting. `Escape` does it too. |
 | **Edit in Pack** | Shows the same grid in **Pack**, where you can import, place and delete. The key `E` does it too. |
 | **Export** | Opens the window that saves the selected objects to your computer. |
+| **Fix leaves** | Opens the window that grows branches to leaves without a log, for all selected objects or for all that the grid shows. |
 | **Import** | Asks for files with builds and opens the window that adds them to the pack. |
 | **Import objects** | Asks for files with builds and opens the window that adds them to the pack. |
 | **Larger pictures** | Shows fewer and larger pictures. |
@@ -1110,9 +1131,11 @@ Explained on [Noise atlas](/iris/studio/68-noise-atlas).
 | **3D height** | How tall the relief looks in **3D**. It does not change the noise. |
 | **All** | Shows all pictures again. The number says how many there are. |
 | **All families** | Opens the list of families in a narrow window. The button then has the name of the family that you see. |
+| **Biomes** | Opens the list of biomes with the cost of all their terrain shapes together. |
 | **Copy name** | Copies the name, so that you can paste it into a setting or a message. |
 | **Fit range** | Spreads the colors over the values in the picture, from the lowest to the highest. The noise itself stays the same. |
 | **Larger pictures** | Shows fewer and larger pictures. |
+| **Measure cost** | Measures how long Iris takes for each picture. When all have a cost, it measures them again. |
 | **New noise design** | Makes a noise design from this style with the zoom, octaves and exponent that you set. Studio goes to **Pack** and asks for a name. Only for styles. |
 | **New terrain shape** | Makes a terrain shape from this style with the zoom, octaves, exponent and seed that you set. Studio goes to **Pack** and asks for a name. Only for styles. |
 | **Next noise** | Opens the picture after this one. Only pictures that match your search and family count. |
@@ -1122,6 +1145,7 @@ Explained on [Noise atlas](/iris/studio/68-noise-atlas).
 | **Save noise image** | Saves the picture of the noise as a PNG on your disk. |
 | **Search noise** | Keeps the pictures whose name or description contains your text. |
 | **Smaller pictures** | Puts more pictures side by side. |
+| **Sort by cost** | Puts the most expensive noise first. A second click brings the old order back. |
 | **Span** | How many blocks the picture is wide, from 4 to 65536. |
 | **X** | The X coordinate in the middle of the picture. |
 | **Z** | The Z coordinate in the middle of the picture. |
@@ -1380,6 +1404,7 @@ Explained on [Creatures and loot](/iris/studio/61-entities-loot).
 | **offHand · …** | The item in this slot comes from a snippet file. Opens the slot in the settings of the entity. |
 | **Place spawner** | Picks the dimension, region or biome where the spawner works. |
 | **Position** | Where the mobs appear: on the ground, in caves, under water or on beaches. |
+| **Roll** | Shows the next chest. It changes nothing in the table. |
 | **Spawn in** | The dimension, region or biome that gets the spawner. |
 | **Start hour** | The hour of the Minecraft day from which the mobs can spawn, from 0 to 24. |
 | **Table rarity** | Lowers the chance of every item in the table: at 2, each one is half as likely. |
@@ -1598,9 +1623,10 @@ Explained on [Linked folder](/iris/studio/73b-linked-folder).
 | **Import …, keep …** | Takes the selected files from the folder and writes the others from Studio. |
 | **Import selected (…)** | Takes the files from the folder into the project. |
 | **Keep Studio versions** | Writes the files as they are in Studio over those in the folder. |
+| **Open in …** | Opens the pack in this text editor, with files that let it suggest settings and find mistakes. Without a linked folder, it asks for one first. The button is there for every VSCode, VSCodium and Zed on your computer. |
 | **Refresh** | Reads the folder again at once. |
 | **Unlink** | Ends the link. The files in the folder and the project in Studio both stay. |
-| **VSCode and Zed files** | Writes the project files of both editors into the folder, so that they know the settings of the pack. |
+| **VSCode and Zed files** | Writes the project files of both editors into the folder without opening one. |
 
 ## Agent access {#agent-access}
 

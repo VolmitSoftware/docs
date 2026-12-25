@@ -23,7 +23,7 @@ Region zooms multiply the dimension zooms. For example, `landBiomeZoom: 3.5` mak
 
 In a list made entirely of keys, `rarity` controls relative frequency. For example, a candidate with `rarity: 2` has half the selection weight of one with `rarity: 1`; `rarity: 10` has a tenth. Region rarity is capped at `128`, and biome rarity at `512`. These ratios do not guarantee an exact percentage of the map.
 
-Array order affects adjacency. Nearby entries tend to become neighbors in the world, so reordering a list can change biome borders. Distribution also depends on the dimension's `regionStyle` and `regionZoom`. Use `/iris studio regions` to measure each region's share of a sample area.
+Array order affects adjacency. Nearby entries tend to become neighbors in the world, so reordering a list can change biome borders. Distribution also depends on the dimension's `regionStyle` and `regionZoom`. The [world map](/iris/studio/50-maps) in Iris Studio lists the share of each region in the area you look at.
 
 To give a biome a different share in each pool, edit the corresponding lists in the region file. Each list with at least one object uses weights for the whole list. Plain keys and objects without a weight each count as one. Choose whole numbers from 1 to 1,000. The weights of entries available on the server determine their shares.
 

@@ -2,8 +2,8 @@
 title: "Iris Studio: Maps"
 description: "Read the map of Iris Studio, switch its layers, measure land and get from a place to the settings that made it"
 published: true
-date: 2026-12-24T23:45:00.000Z
-tags: "iris, iris-studio, maps, biomes, regions, height, rivers"
+date: 2026-12-25T00:00:00.000Z
+tags: "iris, iris-studio, maps, biomes, regions, height, rivers, objects"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
@@ -61,7 +61,7 @@ The keys work while you are not typing in a field or working in the settings of 
 | 2 | Layers | The tabs from **Biomes** to **Layer load** |
 | 3 | **Edit in Pack** | Opens the thing you clicked, ready to be changed. [More below](#from-the-map-to-the-settings) |
 | 4 | **Iris  ·  sketched rivers** | Says who calculated the map. [More below](#sketch-or-exact) |
-| 5 | **Zoom in**, **Zoom out**, **Position**, **Legend** | Zooms, jumps to coordinates and shows or hides the panel on the right. The number is the [scale](#move-zoom-and-jump) |
+| 5 | **Zoom in**, **Zoom out**, **Position**, **Legend**, **Objects in view** | Zooms, jumps to coordinates, and shows the legend or the [objects of the area](#objects-of-the-area) on the right. The number is the [scale](#move-zoom-and-jump) |
 | 6 | Readout | The name, X and Z of the spot under the pointer. On the layer **Height** also Y, the height of the ground |
 | 7 | Map center | X and Z of the middle of the map |
 | 8 | The place you clicked | What is there, and what belongs to it. [More below](#from-the-map-to-the-settings) |
@@ -195,6 +195,38 @@ On the layer **Regions**, click **Whole dimension** above the list and choose a 
 | ![The layer Regions](https://media.volmitsoftware.com/iris-assets/studio/world/map-region-all.webp) | ![The biomes of the region Golden orchards on the whole map](https://media.volmitsoftware.com/iris-assets/studio/world/map-region-one.webp) |
 
 To go back, click the button again, which now has the name of the region, and choose **Whole dimension**. Opening another layer also ends it.
+
+## Objects of the area
+
+Click the tree at the bottom left of the map to see what can stand on the land you are looking at. The list names every object and recipe that the biomes on the map place, together with those of their regions and of the caves below. Use it when you see a tree that does not belong there and want to know who puts it there.
+
+<div class="studio-demo">
+<p><strong>Find an object and its placement</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/world/map-objects-editor.webm" aria-label="Opening the list of objects beside the map, sorting it by chance, searching it for fallen trees and opening the placement of one" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Click **Objects in view**. The list takes the place of the legend.
+2. Click **Chance** above the list. The most frequent objects come first. Click it again to turn the order around.
+3. Type `fallen` in **Search objects**. Only rows with that word in the name of the object, or in the name of the biome or region that places it, remain.
+4. Click a row to open the object in [Objects](/iris/studio/54-objects).
+5. Click the sliders at the end of a row to open the placement in **Pack**, where you change it.
+
+The list follows the map. It is read again when you move or zoom the map, take another seed or change the pack, and counts only the frame while you [measure an area](#measure-an-area). An object that several biomes place has a row for each of them.
+
+| Column | What it says |
+|---|---|
+| **Object** | The name and picture of the object. A recipe that one placement reduces to a single variant has the number of that variant behind its name |
+| **Placed by** | The second line of a row: the biome or region, and which of its placements it is |
+| **Size** | Width, height and depth in blocks. `≈` marks a recipe with several variants, and gives the size of the first. **Missing** means that the pack has no such file |
+| **Chance** | How likely the placement is in a chunk |
+| **Density** | How many of the object Iris tries to place in a chunk that passes the chance |
+| **Share** | How much of the area the biome or region covers |
+
+**Save list** saves the rows you see, in their order, as a CSV file that opens in any spreadsheet. The file also has the path of each object and the number of its variants. Recipes have no size before Studio has grown them, so this takes a moment for a long list. **Cancel** stops it.
+
+In a narrow window the list opens over the map. A narrow list leaves out **Share**, and has the size in the second line instead of the placement. Beside the map you can drag its left edge to make it wider.
+
+The structures of a biome are not in the list, and neither are the objects that a dimension puts at fixed coordinates. The [place you clicked](#from-the-map-to-the-settings) names the structures.
 
 ## Measure an area
 

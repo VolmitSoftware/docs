@@ -37,9 +37,10 @@ The page **Linked folder** then shows the path, the state and these buttons:
 | Button | What it does |
 |---|---|
 | **Refresh** | Looks through the whole folder for changes. Studio also finds them by itself |
-| **VSCode and Zed files** | Prepares the folder for [these two editors](#edit-the-files-in-vscode-or-zed) |
 | **Choose folder** | Links another folder, or the same one in its new place |
 | **Unlink** | Ends the link. The project and the folder both keep their files |
+| **Open in VSCode**, **Open in Zed** | Opens the pack in [that editor](#edit-the-files-in-vscode-or-zed). There is a button for each one on your computer, also for VSCode Insiders, VSCodium and Zed Preview |
+| **VSCode and Zed files** | Prepares the folder for these editors without opening one |
 
 The link stays when you close Studio. What another program changed in the meantime comes in when you open the project again.
 
@@ -75,18 +76,31 @@ A conflict is one file that you changed in Studio and that another program chang
 
 ## Files Studio leaves alone
 
-Files and folders whose name starts with a dot, such as `.git` and `.vscode`, files that end in `.code-workspace` and backup files that end in `~` are not part of the pack. Studio neither shows nor changes them.
+Files and folders whose name starts with a dot, such as `.git` and `.vscode`, files that end in `.code-workspace` and backup files that end in `~` are not part of the pack. Studio does not show them, and only changes the ones it made itself [for VSCode and Zed](#edit-the-files-in-vscode-or-zed).
 
 Shortcuts to files elsewhere (symbolic links) are not supported and appear under **Not read**. Two files whose names differ only in capital letters cannot both be used either.
 
 ## Edit the files in VSCode or Zed
 
-Apart from objects and pictures, every file of a pack is plain text. With the project files of Studio, VSCode and Zed know the settings of Iris: they suggest names and values, show the description and the default when the pointer rests on a setting, and mark names that Iris does not know.
+You can write a whole pack in a text editor and keep Studio beside it for the maps. Apart from objects and pictures, every file of a pack is plain text, and Studio adds files that tell VSCode and Zed which settings Iris has.
 
-1. Link a folder and click **VSCode and Zed files**. The message says how many files Studio wrote.
-2. In VSCode, choose **File → Open Workspace from File** and open the file that ends in `.code-workspace`, for example `amber-hills.code-workspace`. In Zed, open the folder.
-3. Open `biomes/temperate/meadows.json` and start a line with `"`. The list shows the settings of a biome.
-4. Save the file. The map in Studio follows.
+1. Click **Linked folder** in the toolbar.
+2. Click **Open in VSCode** or **Open in Zed**. If the project has no folder yet, Studio asks for one first. An empty folder is fine.
+3. When Zed asks whether you trust the project, say yes. Without that it suggests nothing.
+4. Open `biomes/temperate/meadows.json` and start a line with `"`. The list shows the settings of a biome.
+5. Save the file. The map in Studio follows.
+
+While you type, the editor
+
+- suggests the settings that fit in this place, and their values: blocks, items, noise styles, and the biomes, objects, loot tables and other files of your pack
+- shows what a setting does and its default when the pointer rests on it
+- marks what Iris cannot use: a setting that does not exist here, a number outside its range, a block state that the block does not have, a file that is not in the pack, or a block, item or biome that Minecraft does not have
+
+Names with the prefix of a plugin or mod, such as `nexo:ruby_ore`, are not marked, because only the server knows them. [Connect your server](/iris/studio/70-connect-server) to get them as suggestions too.
+
+After the first time, Studio keeps the suggestions up to date by itself. A biome that you add, in Studio or in the editor, is on the list as soon as Studio has read it. Keep Studio open for that. If you delete the folder `.iris`, Studio stops.
+
+If there is no button for your editor, click **VSCode and Zed files**. Then choose **File → Open Workspace from File** in VSCode and open the file that ends in `.code-workspace`, for example `amber-hills.code-workspace`. In Zed, open the folder.
 
 | File | For |
 |---|---|
@@ -96,6 +110,4 @@ Apart from objects and pictures, every file of a pack is plain text. With the pr
 
 If you have a `.code-workspace` file or Zed settings of your own there, Studio adds its lines and keeps the rest. A settings file with comments or mistakes in it stays as it is, and the message says so.
 
-The suggestions include the biomes, objects, loot tables and other files of your pack as they were when you clicked the button, and the names from a [connected server](/iris/studio/70-connect-server). Click **VSCode and Zed files** again after you added files. A value that is not on the list is still allowed.
-
-Without a linked folder, switch on **VSCode and Zed files** on the page [Export](/iris/studio/45-check-export#export) to get the same files with the pack.
+In the browser version, switch on **VSCode and Zed files** on the page [Export](/iris/studio/45-check-export#export) to get the same files with the pack. They know the files that the pack has at that moment.

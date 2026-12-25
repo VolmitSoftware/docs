@@ -2,7 +2,7 @@
 title: "Iris Studio: Noise atlas"
 description: "See every noise style of Iris and every terrain shape and noise design of your pack as a picture, and start a new one from a style"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, noise, generator, styles"
 editor: markdown
 dateCreated: 2026-12-24T23:45:00.000Z
@@ -57,6 +57,32 @@ On a narrow screen the button **All families** stands beside the search and open
 | **Land shapes** | Landforms: plateaus, mountain chains, canyons, towers, dunes of snow and more. Most of them keep level ground to build on |
 
 [Choose a style](/iris/studio/58-noise#choose-a-style) shows the most useful ones, and the [Iris page](/iris/45-noise-atlas) has a line of text for each of the 67.
+
+## Find out what a noise costs
+
+Iris calculates noise for every column of the world, so a slow one makes every chunk slower. Studio can measure how long each picture of the wall takes, with the code that Iris uses.
+
+<div class="studio-demo">
+<p><strong>Find the most expensive terrain shape</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/atlas-cost-editor.webm" aria-label="Measuring three terrain shapes, sorting them by cost and opening the list of biomes with their sums" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Click **Terrain shapes** in the list of families, or leave it on **All**.
+2. Click **Measure cost** above the wall. The bar shows how far it is, and the cost of each noise appears under its name. The pictures you see in the list come first. **Cancel** stops the measuring and keeps what is there.
+3. Click **Sort by cost**. The most expensive noise comes first.
+4. Click **Biomes** for a list of the biomes. Each one has the sum of the terrain shapes that it uses. Click a biome to open its terrain shapes in **Pack**.
+
+The unit is one layer of `SIMPLEX`, the plain noise that most others are made of. `3.4× simplex` means that Iris could calculate 3.4 layers of simplex in the same time. The simplex is measured again and again beside the others, so the numbers do not depend on how fast your computer is.
+
+Read them as a comparison, not as an exact time:
+
+- Two numbers that differ by less than a fifth are about the same. Run it a second time when a single one looks odd.
+- The [desktop app](/iris/studio/73-desktop-app) measures the Java code that also runs on a server. The browser measures its own version of that code, where a [noise design](/iris/studio/69-noise-designer) can have up to three times the number and a style about half of it. Trust the desktop app when you decide what to change.
+- The sum of a biome counts its terrain shapes only. Mixing the heights of neighboring biomes, blocks, caves and objects take time as well.
+
+A cost stays until the file, or another one that it uses, changes. **Measure cost** then measures only what has no cost. When everything has one, it measures all of them again.
+
+To make a terrain shape cheaper, take out layers that you cannot see in its picture, lower **Octaves**, or replace the style of its most expensive layer. [What noise is](/iris/studio/58-noise#what-noise-is) explains both.
 
 ## Look at one closely
 

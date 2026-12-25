@@ -267,7 +267,7 @@ The group has the aliases `std` and `s`. The default name for `create` is `studi
 /iris studio open overworld 1337
 ```
 
-`studio loot`, `profile`, `spawn` and `objects` and `object we` and `convert` work on Bukkit only. On a mod loader they print a message.
+`studio spawn`, `object we` and `object convert` work on Bukkit only. On a mod loader they print a message.
 
 ## Quick reference
 

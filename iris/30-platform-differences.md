@@ -14,7 +14,7 @@ The mod jars target Minecraft 1.21.1 on Java 21 and Minecraft 26.1.2, 26.2, 26.3
 ## What actually differs
 
 - Bukkit commands use `key=value` options; most mod-loader commands use positional arguments.
-- Bukkit has a few more tools for pack authors, such as the WorldEdit import and the loot preview. [Iris Studio](/iris/studio) connects to every platform.
+- Bukkit has a few more tools for pack authors, such as the WorldEdit import and the schematic converter. [Iris Studio](/iris/studio) connects to every platform.
 - Bukkit requires `iris.all` for `/iris` commands. Mod loaders allow inspection commands for all players and require gamemaster access for changes.
 - Packs and settings use different directories on mod loaders.
 
@@ -83,7 +83,7 @@ Full command tables: [04 - Commands & Permissions](/iris/04-commands-permissions
 | Pregen | yes (Paper-like / Folia modes) | yes (`moddedPregenInFlight`) | yes | yes |
 | Boss bar of a pregeneration | yes | yes | yes | yes |
 | Studio worlds: open / close / hotload / regen | yes | yes | yes | yes |
-| Studio loot GUI / entity spawn / profile / objects report | yes | message only | message only | message only |
+| Studio entity spawn (`/iris studio spawn`) | yes | message only | message only | message only |
 | Object wand / paste / save / undo | yes | yes | yes | yes |
 | Object contract / shift selection | yes | yes | yes | yes |
 | Object expand selection | no | yes | yes | yes |
